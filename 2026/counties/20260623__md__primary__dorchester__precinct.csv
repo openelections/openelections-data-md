@@ -1,0 +1,2473 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Dorchester,001-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,14,0,1,4,9
+Dorchester,001-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,40,3,13,7,17
+Dorchester,001-001,Comptroller,,DEM,Brooke Elizabeth Lierman,44,3,11,8,22
+Dorchester,001-001,Attorney General,,DEM,Anthony G. Brown,48,3,13,9,23
+Dorchester,001-001,U.S. Congress,01,DEM,Victor Allen Guidice,9,0,3,2,4
+Dorchester,001-001,U.S. Congress,01,DEM,Dan Schwartz,16,0,3,3,10
+Dorchester,001-001,U.S. Congress,01,DEM,George Walish,3,0,1,1,1
+Dorchester,001-001,U.S. Congress,01,DEM,Randi White,18,1,3,4,10
+Dorchester,001-001,State Senator,37,DEM,Edmund J. Barrett,14,2,1,4,7
+Dorchester,001-001,State Senator,37,DEM,Katie G. Clendaniel,38,1,10,7,20
+Dorchester,001-001,House of Delegates,37B,DEM,Marco Antonio Garcia,39,2,11,5,21
+Dorchester,001-001,House of Delegates,37B,DEM,Michele W. Johnson,42,2,9,9,22
+Dorchester,001-001,County Council,005,DEM,Christopher Luke Posko,20,1,6,4,9
+Dorchester,001-001,County Council,005,DEM,"Semuel Thompson, Jr.",25,1,5,5,14
+Dorchester,001-001,Register of Wills,,DEM,Terry Dayton Wheatley,46,2,12,8,24
+Dorchester,001-001,Judge Orphans' Court,002,DEM,Benjamin James Cullen,34,2,8,6,18
+Dorchester,001-001,Judge Orphans' Court,002,DEM,Amy J. Sareen,45,2,11,9,23
+Dorchester,001-001,Sheriff,,DEM,Christine LaMonica,31,2,6,4,19
+Dorchester,001-001,Sheriff,,DEM,LeRoi Robinson-Grant,17,0,6,4,7
+Dorchester,001-001,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,43,2,11,8,22
+Dorchester,001-001,Dem Cent Comm at Large,,DEM,James N. Sicks,35,1,8,8,18
+Dorchester,001-001,DEM Cent Committee,005,DEM,Christopher Luke Posko,42,2,11,9,20
+Dorchester,002-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,13,2,0,1,10
+Dorchester,002-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,26,4,1,8,13
+Dorchester,002-001,Comptroller,,DEM,Brooke Elizabeth Lierman,32,4,1,7,20
+Dorchester,002-001,Attorney General,,DEM,Anthony G. Brown,29,4,1,6,18
+Dorchester,002-001,U.S. Congress,01,DEM,Victor Allen Guidice,5,1,0,1,3
+Dorchester,002-001,U.S. Congress,01,DEM,Dan Schwartz,19,3,1,2,13
+Dorchester,002-001,U.S. Congress,01,DEM,George Walish,0,0,0,0,0
+Dorchester,002-001,U.S. Congress,01,DEM,Randi White,11,2,0,3,6
+Dorchester,002-001,State Senator,37,DEM,Edmund J. Barrett,12,2,0,5,5
+Dorchester,002-001,State Senator,37,DEM,Katie G. Clendaniel,28,4,1,4,19
+Dorchester,002-001,House of Delegates,37B,DEM,Marco Antonio Garcia,27,3,1,5,18
+Dorchester,002-001,House of Delegates,37B,DEM,Michele W. Johnson,28,4,1,4,19
+Dorchester,002-001,Register of Wills,,DEM,Terry Dayton Wheatley,35,5,1,6,23
+Dorchester,002-001,Judge Orphans' Court,002,DEM,Benjamin James Cullen,26,4,1,4,17
+Dorchester,002-001,Judge Orphans' Court,002,DEM,Amy J. Sareen,32,4,1,6,21
+Dorchester,002-001,Sheriff,,DEM,Christine LaMonica,27,3,1,6,17
+Dorchester,002-001,Sheriff,,DEM,LeRoi Robinson-Grant,8,2,0,0,6
+Dorchester,002-001,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,28,3,1,5,19
+Dorchester,002-001,Dem Cent Comm at Large,,DEM,James N. Sicks,26,4,1,4,17
+Dorchester,002-001,DEM Cent Committee,004,DEM,LeRoi Robinson-Grant,28,3,1,5,19
+Dorchester,002-002,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,3,1,0,1,1
+Dorchester,002-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,37,8,3,10,16
+Dorchester,002-002,Comptroller,,DEM,Brooke Elizabeth Lierman,36,8,2,10,16
+Dorchester,002-002,Attorney General,,DEM,Anthony G. Brown,37,8,3,10,16
+Dorchester,002-002,U.S. Congress,01,DEM,Victor Allen Guidice,10,2,0,3,5
+Dorchester,002-002,U.S. Congress,01,DEM,Dan Schwartz,11,2,1,4,4
+Dorchester,002-002,U.S. Congress,01,DEM,George Walish,2,1,0,0,1
+Dorchester,002-002,U.S. Congress,01,DEM,Randi White,12,3,1,4,4
+Dorchester,002-002,State Senator,37,DEM,Edmund J. Barrett,9,2,1,2,4
+Dorchester,002-002,State Senator,37,DEM,Katie G. Clendaniel,30,6,1,9,14
+Dorchester,002-002,House of Delegates,37A,DEM,Sheree Sample-Hughes,38,8,3,10,17
+Dorchester,002-002,Register of Wills,,DEM,Terry Dayton Wheatley,39,9,2,10,18
+Dorchester,002-002,Judge Orphans' Court,001,DEM,Jerome Junior Harris,31,7,2,7,15
+Dorchester,002-002,Judge Orphans' Court,001,DEM,Arnell Tyron Limberry,9,2,1,4,2
+Dorchester,002-002,Sheriff,,DEM,Christine LaMonica,22,5,1,6,10
+Dorchester,002-002,Sheriff,,DEM,LeRoi Robinson-Grant,11,2,1,5,3
+Dorchester,002-002,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,34,9,2,7,16
+Dorchester,002-002,Dem Cent Comm at Large,,DEM,James N. Sicks,21,7,1,4,9
+Dorchester,002-002,DEM Cent Committee,004,DEM,LeRoi Robinson-Grant,34,9,2,8,15
+Dorchester,002-003,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,5,2,0,2,1
+Dorchester,002-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,4,2,0,0,2
+Dorchester,002-003,Comptroller,,DEM,Brooke Elizabeth Lierman,9,4,0,2,3
+Dorchester,002-003,Attorney General,,DEM,Anthony G. Brown,9,4,0,2,3
+Dorchester,002-003,U.S. Congress,01,DEM,Victor Allen Guidice,1,0,0,0,1
+Dorchester,002-003,U.S. Congress,01,DEM,Dan Schwartz,6,3,0,2,1
+Dorchester,002-003,U.S. Congress,01,DEM,George Walish,0,0,0,0,0
+Dorchester,002-003,U.S. Congress,01,DEM,Randi White,1,1,0,0,0
+Dorchester,002-003,State Senator,37,DEM,Edmund J. Barrett,3,1,0,1,1
+Dorchester,002-003,State Senator,37,DEM,Katie G. Clendaniel,7,4,0,1,2
+Dorchester,002-003,House of Delegates,37B,DEM,Marco Antonio Garcia,6,4,0,1,1
+Dorchester,002-003,House of Delegates,37B,DEM,Michele W. Johnson,8,4,0,2,2
+Dorchester,002-003,County Council,005,DEM,Christopher Luke Posko,3,1,0,2,0
+Dorchester,002-003,County Council,005,DEM,"Semuel Thompson, Jr.",5,3,0,0,2
+Dorchester,002-003,Register of Wills,,DEM,Terry Dayton Wheatley,10,5,0,2,3
+Dorchester,002-003,Judge Orphans' Court,002,DEM,Benjamin James Cullen,7,4,0,2,1
+Dorchester,002-003,Judge Orphans' Court,002,DEM,Amy J. Sareen,8,4,0,2,2
+Dorchester,002-003,Sheriff,,DEM,Christine LaMonica,5,3,0,2,0
+Dorchester,002-003,Sheriff,,DEM,LeRoi Robinson-Grant,3,1,0,0,2
+Dorchester,002-003,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,8,4,0,2,2
+Dorchester,002-003,Dem Cent Comm at Large,,DEM,James N. Sicks,7,4,0,2,1
+Dorchester,002-003,DEM Cent Committee,005,DEM,Christopher Luke Posko,8,4,0,2,2
+Dorchester,002-004,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,1,0,0,1,0
+Dorchester,002-004,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,6,1,0,2,3
+Dorchester,002-004,Comptroller,,DEM,Brooke Elizabeth Lierman,6,1,0,3,2
+Dorchester,002-004,Attorney General,,DEM,Anthony G. Brown,6,1,0,3,2
+Dorchester,002-004,U.S. Congress,01,DEM,Victor Allen Guidice,0,0,0,0,0
+Dorchester,002-004,U.S. Congress,01,DEM,Dan Schwartz,2,0,0,0,2
+Dorchester,002-004,U.S. Congress,01,DEM,George Walish,0,0,0,0,0
+Dorchester,002-004,U.S. Congress,01,DEM,Randi White,4,1,0,3,0
+Dorchester,002-004,State Senator,37,DEM,Edmund J. Barrett,0,0,0,0,0
+Dorchester,002-004,State Senator,37,DEM,Katie G. Clendaniel,7,1,0,3,3
+Dorchester,002-004,House of Delegates,37A,DEM,Sheree Sample-Hughes,7,1,0,3,3
+Dorchester,002-004,County Council,005,DEM,Christopher Luke Posko,2,0,0,0,2
+Dorchester,002-004,County Council,005,DEM,"Semuel Thompson, Jr.",4,1,0,3,0
+Dorchester,002-004,Register of Wills,,DEM,Terry Dayton Wheatley,6,1,0,3,2
+Dorchester,002-004,Judge Orphans' Court,001,DEM,Jerome Junior Harris,3,1,0,2,0
+Dorchester,002-004,Judge Orphans' Court,001,DEM,Arnell Tyron Limberry,3,0,0,1,2
+Dorchester,002-004,Sheriff,,DEM,Christine LaMonica,5,1,0,3,1
+Dorchester,002-004,Sheriff,,DEM,LeRoi Robinson-Grant,0,0,0,0,0
+Dorchester,002-004,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,6,1,0,3,2
+Dorchester,002-004,Dem Cent Comm at Large,,DEM,James N. Sicks,1,1,0,0,0
+Dorchester,002-004,DEM Cent Committee,005,DEM,Christopher Luke Posko,6,1,0,3,2
+Dorchester,002-005,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,2,1,0,0,1
+Dorchester,002-005,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,1,0,0,1,0
+Dorchester,002-005,Comptroller,,DEM,Brooke Elizabeth Lierman,3,1,0,1,1
+Dorchester,002-005,Attorney General,,DEM,Anthony G. Brown,3,1,0,1,1
+Dorchester,002-005,U.S. Congress,01,DEM,Victor Allen Guidice,0,0,0,0,0
+Dorchester,002-005,U.S. Congress,01,DEM,Dan Schwartz,0,0,0,0,0
+Dorchester,002-005,U.S. Congress,01,DEM,George Walish,1,0,0,1,0
+Dorchester,002-005,U.S. Congress,01,DEM,Randi White,2,1,0,0,1
+Dorchester,002-005,State Senator,37,DEM,Edmund J. Barrett,1,1,0,0,0
+Dorchester,002-005,State Senator,37,DEM,Katie G. Clendaniel,2,0,0,1,1
+Dorchester,002-005,House of Delegates,37B,DEM,Marco Antonio Garcia,1,1,0,0,0
+Dorchester,002-005,House of Delegates,37B,DEM,Michele W. Johnson,2,1,0,1,0
+Dorchester,002-005,Register of Wills,,DEM,Terry Dayton Wheatley,2,1,0,1,0
+Dorchester,002-005,Judge Orphans' Court,002,DEM,Benjamin James Cullen,1,1,0,0,0
+Dorchester,002-005,Judge Orphans' Court,002,DEM,Amy J. Sareen,2,1,0,1,0
+Dorchester,002-005,Sheriff,,DEM,Christine LaMonica,1,0,0,0,1
+Dorchester,002-005,Sheriff,,DEM,LeRoi Robinson-Grant,1,0,0,1,0
+Dorchester,002-005,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,1,0,0,1,0
+Dorchester,002-005,Dem Cent Comm at Large,,DEM,James N. Sicks,0,0,0,0,0
+Dorchester,002-005,DEM Cent Committee,004,DEM,LeRoi Robinson-Grant,2,1,0,1,0
+Dorchester,003-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,4,0,0,0,4
+Dorchester,003-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,12,2,0,2,8
+Dorchester,003-001,Comptroller,,DEM,Brooke Elizabeth Lierman,11,2,0,0,9
+Dorchester,003-001,Attorney General,,DEM,Anthony G. Brown,12,2,0,1,9
+Dorchester,003-001,U.S. Congress,01,DEM,Victor Allen Guidice,0,0,0,0,0
+Dorchester,003-001,U.S. Congress,01,DEM,Dan Schwartz,11,1,0,2,8
+Dorchester,003-001,U.S. Congress,01,DEM,George Walish,0,0,0,0,0
+Dorchester,003-001,U.S. Congress,01,DEM,Randi White,3,1,0,0,2
+Dorchester,003-001,State Senator,37,DEM,Edmund J. Barrett,2,0,0,1,1
+Dorchester,003-001,State Senator,37,DEM,Katie G. Clendaniel,14,2,0,1,11
+Dorchester,003-001,House of Delegates,37B,DEM,Marco Antonio Garcia,9,1,0,1,7
+Dorchester,003-001,House of Delegates,37B,DEM,Michele W. Johnson,12,2,0,1,9
+Dorchester,003-001,County Council,005,DEM,Christopher Luke Posko,7,1,0,1,5
+Dorchester,003-001,County Council,005,DEM,"Semuel Thompson, Jr.",6,0,0,1,5
+Dorchester,003-001,Register of Wills,,DEM,Terry Dayton Wheatley,12,1,0,1,10
+Dorchester,003-001,Judge Orphans' Court,002,DEM,Benjamin James Cullen,10,1,0,1,8
+Dorchester,003-001,Judge Orphans' Court,002,DEM,Amy J. Sareen,11,2,0,1,8
+Dorchester,003-001,Sheriff,,DEM,Christine LaMonica,10,2,0,0,8
+Dorchester,003-001,Sheriff,,DEM,LeRoi Robinson-Grant,4,0,0,2,2
+Dorchester,003-001,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,12,1,0,2,9
+Dorchester,003-001,Dem Cent Comm at Large,,DEM,James N. Sicks,9,1,0,1,7
+Dorchester,003-001,DEM Cent Committee,005,DEM,Christopher Luke Posko,10,1,0,1,8
+Dorchester,003-002,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,7,2,0,3,2
+Dorchester,003-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,28,8,0,5,15
+Dorchester,003-002,Comptroller,,DEM,Brooke Elizabeth Lierman,31,8,0,8,15
+Dorchester,003-002,Attorney General,,DEM,Anthony G. Brown,29,7,0,8,14
+Dorchester,003-002,U.S. Congress,01,DEM,Victor Allen Guidice,8,3,0,0,5
+Dorchester,003-002,U.S. Congress,01,DEM,Dan Schwartz,5,2,0,1,2
+Dorchester,003-002,U.S. Congress,01,DEM,George Walish,3,1,0,1,1
+Dorchester,003-002,U.S. Congress,01,DEM,Randi White,11,3,0,5,3
+Dorchester,003-002,State Senator,37,DEM,Edmund J. Barrett,8,3,0,2,3
+Dorchester,003-002,State Senator,37,DEM,Katie G. Clendaniel,25,7,0,6,12
+Dorchester,003-002,House of Delegates,37A,DEM,Sheree Sample-Hughes,33,9,0,8,16
+Dorchester,003-002,County Council,005,DEM,Christopher Luke Posko,6,2,0,3,1
+Dorchester,003-002,County Council,005,DEM,"Semuel Thompson, Jr.",28,8,0,5,15
+Dorchester,003-002,Register of Wills,,DEM,Terry Dayton Wheatley,33,9,0,8,16
+Dorchester,003-002,Judge Orphans' Court,001,DEM,Jerome Junior Harris,29,8,0,5,16
+Dorchester,003-002,Judge Orphans' Court,001,DEM,Arnell Tyron Limberry,5,2,0,3,0
+Dorchester,003-002,Sheriff,,DEM,Christine LaMonica,19,3,0,7,9
+Dorchester,003-002,Sheriff,,DEM,LeRoi Robinson-Grant,15,7,0,1,7
+Dorchester,003-002,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,26,9,0,7,10
+Dorchester,003-002,Dem Cent Comm at Large,,DEM,James N. Sicks,19,6,0,4,9
+Dorchester,003-002,DEM Cent Committee,005,DEM,Christopher Luke Posko,29,8,0,7,14
+Dorchester,003-003,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,0,0,0,0,0
+Dorchester,003-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,0,0,0,0,0
+Dorchester,003-003,Comptroller,,DEM,Brooke Elizabeth Lierman,0,0,0,0,0
+Dorchester,003-003,Attorney General,,DEM,Anthony G. Brown,0,0,0,0,0
+Dorchester,003-003,U.S. Congress,01,DEM,Victor Allen Guidice,0,0,0,0,0
+Dorchester,003-003,U.S. Congress,01,DEM,Dan Schwartz,0,0,0,0,0
+Dorchester,003-003,U.S. Congress,01,DEM,George Walish,0,0,0,0,0
+Dorchester,003-003,U.S. Congress,01,DEM,Randi White,0,0,0,0,0
+Dorchester,003-003,State Senator,37,DEM,Edmund J. Barrett,0,0,0,0,0
+Dorchester,003-003,State Senator,37,DEM,Katie G. Clendaniel,0,0,0,0,0
+Dorchester,003-003,House of Delegates,37B,DEM,Marco Antonio Garcia,0,0,0,0,0
+Dorchester,003-003,House of Delegates,37B,DEM,Michele W. Johnson,0,0,0,0,0
+Dorchester,003-003,County Council,005,DEM,Christopher Luke Posko,0,0,0,0,0
+Dorchester,003-003,County Council,005,DEM,"Semuel Thompson, Jr.",0,0,0,0,0
+Dorchester,003-003,Register of Wills,,DEM,Terry Dayton Wheatley,0,0,0,0,0
+Dorchester,003-003,Judge Orphans' Court,002,DEM,Benjamin James Cullen,0,0,0,0,0
+Dorchester,003-003,Judge Orphans' Court,002,DEM,Amy J. Sareen,0,0,0,0,0
+Dorchester,003-003,Sheriff,,DEM,Christine LaMonica,0,0,0,0,0
+Dorchester,003-003,Sheriff,,DEM,LeRoi Robinson-Grant,0,0,0,0,0
+Dorchester,003-003,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,0,0,0,0,0
+Dorchester,003-003,Dem Cent Comm at Large,,DEM,James N. Sicks,0,0,0,0,0
+Dorchester,003-003,DEM Cent Committee,005,DEM,Christopher Luke Posko,0,0,0,0,0
+Dorchester,004-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,5,1,0,2,2
+Dorchester,004-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,7,0,1,4,2
+Dorchester,004-001,Comptroller,,DEM,Brooke Elizabeth Lierman,12,1,1,6,4
+Dorchester,004-001,Attorney General,,DEM,Anthony G. Brown,12,1,1,6,4
+Dorchester,004-001,U.S. Congress,01,DEM,Victor Allen Guidice,3,0,0,2,1
+Dorchester,004-001,U.S. Congress,01,DEM,Dan Schwartz,4,1,1,2,0
+Dorchester,004-001,U.S. Congress,01,DEM,George Walish,1,0,0,1,0
+Dorchester,004-001,U.S. Congress,01,DEM,Randi White,4,0,0,1,3
+Dorchester,004-001,State Senator,37,DEM,Edmund J. Barrett,0,0,0,0,0
+Dorchester,004-001,State Senator,37,DEM,Katie G. Clendaniel,12,1,1,6,4
+Dorchester,004-001,House of Delegates,37B,DEM,Marco Antonio Garcia,8,1,1,4,2
+Dorchester,004-001,House of Delegates,37B,DEM,Michele W. Johnson,12,1,1,6,4
+Dorchester,004-001,County Council,001,DEM,"David Wayne Beverley, II",12,1,1,6,4
+Dorchester,004-001,Register of Wills,,DEM,Terry Dayton Wheatley,12,1,1,6,4
+Dorchester,004-001,Judge Orphans' Court,002,DEM,Benjamin James Cullen,9,0,1,5,3
+Dorchester,004-001,Judge Orphans' Court,002,DEM,Amy J. Sareen,11,1,1,6,3
+Dorchester,004-001,Sheriff,,DEM,Christine LaMonica,12,1,1,6,4
+Dorchester,004-001,Sheriff,,DEM,LeRoi Robinson-Grant,0,0,0,0,0
+Dorchester,004-001,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,11,1,1,6,3
+Dorchester,004-001,Dem Cent Comm at Large,,DEM,James N. Sicks,12,1,1,6,4
+Dorchester,004-001,DEM Cent Committee,001,DEM,Gregory Meekins,12,1,1,6,4
+Dorchester,005-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,4,1,0,2,1
+Dorchester,005-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,8,1,0,3,4
+Dorchester,005-001,Comptroller,,DEM,Brooke Elizabeth Lierman,8,1,0,5,2
+Dorchester,005-001,Attorney General,,DEM,Anthony G. Brown,9,1,0,5,3
+Dorchester,005-001,U.S. Congress,01,DEM,Victor Allen Guidice,2,0,0,2,0
+Dorchester,005-001,U.S. Congress,01,DEM,Dan Schwartz,3,0,0,1,2
+Dorchester,005-001,U.S. Congress,01,DEM,George Walish,1,0,0,1,0
+Dorchester,005-001,U.S. Congress,01,DEM,Randi White,5,1,0,1,3
+Dorchester,005-001,State Senator,37,DEM,Edmund J. Barrett,2,0,0,1,1
+Dorchester,005-001,State Senator,37,DEM,Katie G. Clendaniel,10,1,0,4,5
+Dorchester,005-001,House of Delegates,37B,DEM,Marco Antonio Garcia,4,0,0,2,2
+Dorchester,005-001,House of Delegates,37B,DEM,Michele W. Johnson,8,1,0,4,3
+Dorchester,005-001,County Council,001,DEM,"David Wayne Beverley, II",5,0,0,2,3
+Dorchester,005-001,Register of Wills,,DEM,Terry Dayton Wheatley,8,0,0,4,4
+Dorchester,005-001,Judge Orphans' Court,002,DEM,Benjamin James Cullen,4,1,0,1,2
+Dorchester,005-001,Judge Orphans' Court,002,DEM,Amy J. Sareen,8,1,0,4,3
+Dorchester,005-001,Sheriff,,DEM,Christine LaMonica,7,0,0,2,5
+Dorchester,005-001,Sheriff,,DEM,LeRoi Robinson-Grant,1,0,0,1,0
+Dorchester,005-001,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,8,0,0,4,4
+Dorchester,005-001,Dem Cent Comm at Large,,DEM,James N. Sicks,6,0,0,3,3
+Dorchester,005-001,DEM Cent Committee,001,DEM,Gregory Meekins,9,0,0,5,4
+Dorchester,006-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,12,1,0,2,9
+Dorchester,006-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,13,2,1,2,8
+Dorchester,006-001,Comptroller,,DEM,Brooke Elizabeth Lierman,21,3,1,3,14
+Dorchester,006-001,Attorney General,,DEM,Anthony G. Brown,21,3,1,3,14
+Dorchester,006-001,U.S. Congress,01,DEM,Victor Allen Guidice,3,0,0,2,1
+Dorchester,006-001,U.S. Congress,01,DEM,Dan Schwartz,10,2,1,0,7
+Dorchester,006-001,U.S. Congress,01,DEM,George Walish,2,0,0,0,2
+Dorchester,006-001,U.S. Congress,01,DEM,Randi White,6,1,0,2,3
+Dorchester,006-001,State Senator,37,DEM,Edmund J. Barrett,3,0,0,1,2
+Dorchester,006-001,State Senator,37,DEM,Katie G. Clendaniel,24,3,1,4,16
+Dorchester,006-001,House of Delegates,37B,DEM,Marco Antonio Garcia,13,3,1,2,7
+Dorchester,006-001,House of Delegates,37B,DEM,Michele W. Johnson,18,3,1,2,12
+Dorchester,006-001,County Council,001,DEM,"David Wayne Beverley, II",17,3,1,2,11
+Dorchester,006-001,Register of Wills,,DEM,Terry Dayton Wheatley,23,3,1,3,16
+Dorchester,006-001,Judge Orphans' Court,002,DEM,Benjamin James Cullen,16,3,1,2,10
+Dorchester,006-001,Judge Orphans' Court,002,DEM,Amy J. Sareen,18,3,1,3,11
+Dorchester,006-001,Sheriff,,DEM,Christine LaMonica,17,2,1,3,11
+Dorchester,006-001,Sheriff,,DEM,LeRoi Robinson-Grant,5,1,0,2,2
+Dorchester,006-001,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,16,3,1,3,9
+Dorchester,006-001,Dem Cent Comm at Large,,DEM,James N. Sicks,13,2,1,3,7
+Dorchester,006-001,DEM Cent Committee,001,DEM,Gregory Meekins,22,3,1,4,14
+Dorchester,007-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,18,6,3,0,9
+Dorchester,007-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,106,16,46,11,33
+Dorchester,007-001,Comptroller,,DEM,Brooke Elizabeth Lierman,99,19,39,10,31
+Dorchester,007-001,Attorney General,,DEM,Anthony G. Brown,107,19,41,11,36
+Dorchester,007-001,U.S. Congress,01,DEM,Victor Allen Guidice,7,1,1,0,5
+Dorchester,007-001,U.S. Congress,01,DEM,Dan Schwartz,66,13,27,6,20
+Dorchester,007-001,U.S. Congress,01,DEM,George Walish,2,2,0,0,0
+Dorchester,007-001,U.S. Congress,01,DEM,Randi White,27,3,14,0,10
+Dorchester,007-001,State Senator,37,DEM,Edmund J. Barrett,30,6,12,4,8
+Dorchester,007-001,State Senator,37,DEM,Katie G. Clendaniel,88,16,36,5,31
+Dorchester,007-001,House of Delegates,37B,DEM,Marco Antonio Garcia,82,15,28,8,31
+Dorchester,007-001,House of Delegates,37B,DEM,Michele W. Johnson,92,18,35,9,30
+Dorchester,007-001,County Council,003,DEM,Ricky C. Travers,101,19,36,10,36
+Dorchester,007-001,Register of Wills,,DEM,Terry Dayton Wheatley,104,20,38,9,37
+Dorchester,007-001,Judge Orphans' Court,002,DEM,Benjamin James Cullen,79,17,28,8,26
+Dorchester,007-001,Judge Orphans' Court,002,DEM,Amy J. Sareen,85,15,31,7,32
+Dorchester,007-001,Sheriff,,DEM,Christine LaMonica,88,12,35,8,33
+Dorchester,007-001,Sheriff,,DEM,LeRoi Robinson-Grant,17,6,5,2,4
+Dorchester,007-001,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,94,16,36,9,33
+Dorchester,007-001,Dem Cent Comm at Large,,DEM,James N. Sicks,78,16,30,7,25
+Dorchester,007-001,DEM Cent Committee,003,DEM,Sarah Gavian,96,19,35,10,32
+Dorchester,007-002,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,37,9,12,2,14
+Dorchester,007-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,361,96,110,14,141
+Dorchester,007-002,Comptroller,,DEM,Brooke Elizabeth Lierman,331,94,101,15,121
+Dorchester,007-002,Attorney General,,DEM,Anthony G. Brown,348,95,106,15,132
+Dorchester,007-002,U.S. Congress,01,DEM,Victor Allen Guidice,46,9,17,1,19
+Dorchester,007-002,U.S. Congress,01,DEM,Dan Schwartz,106,26,30,4,46
+Dorchester,007-002,U.S. Congress,01,DEM,George Walish,32,8,10,0,14
+Dorchester,007-002,U.S. Congress,01,DEM,Randi White,174,49,52,9,64
+Dorchester,007-002,State Senator,37,DEM,Edmund J. Barrett,82,15,25,4,38
+Dorchester,007-002,State Senator,37,DEM,Katie G. Clendaniel,293,88,84,11,110
+Dorchester,007-002,House of Delegates,37A,DEM,Sheree Sample-Hughes,363,102,105,16,140
+Dorchester,007-002,County Council,002,DEM,William Nichols,151,42,60,8,41
+Dorchester,007-002,County Council,002,DEM,Yvonne D. Penn,246,65,61,7,113
+Dorchester,007-002,Register of Wills,,DEM,Terry Dayton Wheatley,338,95,98,15,130
+Dorchester,007-002,Judge Orphans' Court,001,DEM,Jerome Junior Harris,302,88,85,8,121
+Dorchester,007-002,Judge Orphans' Court,001,DEM,Arnell Tyron Limberry,82,14,29,7,32
+Dorchester,007-002,Sheriff,,DEM,Christine LaMonica,259,78,69,8,104
+Dorchester,007-002,Sheriff,,DEM,LeRoi Robinson-Grant,119,26,42,6,45
+Dorchester,007-002,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,318,89,88,16,125
+Dorchester,007-002,Dem Cent Comm at Large,,DEM,James N. Sicks,197,59,52,3,83
+Dorchester,007-003,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,11,4,3,1,3
+Dorchester,007-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,43,10,9,10,14
+Dorchester,007-003,Comptroller,,DEM,Brooke Elizabeth Lierman,47,10,12,10,15
+Dorchester,007-003,Attorney General,,DEM,Anthony G. Brown,48,12,11,10,15
+Dorchester,007-003,U.S. Congress,01,DEM,Victor Allen Guidice,2,0,1,0,1
+Dorchester,007-003,U.S. Congress,01,DEM,Dan Schwartz,35,9,6,7,13
+Dorchester,007-003,U.S. Congress,01,DEM,George Walish,3,1,1,1,0
+Dorchester,007-003,U.S. Congress,01,DEM,Randi White,8,2,3,2,1
+Dorchester,007-003,State Senator,37,DEM,Edmund J. Barrett,14,4,4,1,5
+Dorchester,007-003,State Senator,37,DEM,Katie G. Clendaniel,37,8,9,8,12
+Dorchester,007-003,House of Delegates,37B,DEM,Marco Antonio Garcia,45,12,10,9,14
+Dorchester,007-003,House of Delegates,37B,DEM,Michele W. Johnson,43,10,10,9,14
+Dorchester,007-003,County Council,001,DEM,"David Wayne Beverley, II",47,12,12,9,14
+Dorchester,007-003,Register of Wills,,DEM,Terry Dayton Wheatley,50,12,13,10,15
+Dorchester,007-003,Judge Orphans' Court,002,DEM,Benjamin James Cullen,40,9,9,8,14
+Dorchester,007-003,Judge Orphans' Court,002,DEM,Amy J. Sareen,42,10,10,9,13
+Dorchester,007-003,Sheriff,,DEM,Christine LaMonica,40,14,7,6,13
+Dorchester,007-003,Sheriff,,DEM,LeRoi Robinson-Grant,7,0,4,1,2
+Dorchester,007-003,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,43,11,10,8,14
+Dorchester,007-003,Dem Cent Comm at Large,,DEM,James N. Sicks,38,7,9,8,14
+Dorchester,007-003,DEM Cent Committee,001,DEM,Gregory Meekins,48,10,13,9,16
+Dorchester,007-004,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,16,6,1,3,6
+Dorchester,007-004,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,36,13,4,8,11
+Dorchester,007-004,Comptroller,,DEM,Brooke Elizabeth Lierman,47,15,5,11,16
+Dorchester,007-004,Attorney General,,DEM,Anthony G. Brown,50,18,5,11,16
+Dorchester,007-004,U.S. Congress,01,DEM,Victor Allen Guidice,7,4,1,1,1
+Dorchester,007-004,U.S. Congress,01,DEM,Dan Schwartz,16,4,0,3,9
+Dorchester,007-004,U.S. Congress,01,DEM,George Walish,2,2,0,0,0
+Dorchester,007-004,U.S. Congress,01,DEM,Randi White,25,9,4,6,6
+Dorchester,007-004,State Senator,37,DEM,Edmund J. Barrett,8,3,1,1,3
+Dorchester,007-004,State Senator,37,DEM,Katie G. Clendaniel,45,16,4,10,15
+Dorchester,007-004,House of Delegates,37A,DEM,Sheree Sample-Hughes,50,19,5,11,15
+Dorchester,007-004,County Council,001,DEM,"David Wayne Beverley, II",47,16,5,10,16
+Dorchester,007-004,Register of Wills,,DEM,Terry Dayton Wheatley,48,16,5,11,16
+Dorchester,007-004,Judge Orphans' Court,001,DEM,Jerome Junior Harris,33,16,4,3,10
+Dorchester,007-004,Judge Orphans' Court,001,DEM,Arnell Tyron Limberry,17,3,0,8,6
+Dorchester,007-004,Sheriff,,DEM,Christine LaMonica,36,13,4,8,11
+Dorchester,007-004,Sheriff,,DEM,LeRoi Robinson-Grant,14,4,1,3,6
+Dorchester,007-004,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,48,18,4,9,17
+Dorchester,007-004,Dem Cent Comm at Large,,DEM,James N. Sicks,39,14,4,10,11
+Dorchester,007-004,DEM Cent Committee,001,DEM,Gregory Meekins,50,18,5,10,17
+Dorchester,007-005,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,6,0,0,1,5
+Dorchester,007-005,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,17,3,0,9,5
+Dorchester,007-005,Comptroller,,DEM,Brooke Elizabeth Lierman,19,2,0,8,9
+Dorchester,007-005,Attorney General,,DEM,Anthony G. Brown,20,3,0,8,9
+Dorchester,007-005,U.S. Congress,01,DEM,Victor Allen Guidice,4,1,0,1,2
+Dorchester,007-005,U.S. Congress,01,DEM,Dan Schwartz,5,0,0,3,2
+Dorchester,007-005,U.S. Congress,01,DEM,George Walish,1,0,0,1,0
+Dorchester,007-005,U.S. Congress,01,DEM,Randi White,9,2,0,3,4
+Dorchester,007-005,State Senator,37,DEM,Edmund J. Barrett,4,1,0,3,0
+Dorchester,007-005,State Senator,37,DEM,Katie G. Clendaniel,19,1,0,8,10
+Dorchester,007-005,House of Delegates,37A,DEM,Sheree Sample-Hughes,21,3,0,9,9
+Dorchester,007-005,County Council,003,DEM,Ricky C. Travers,21,2,0,10,9
+Dorchester,007-005,Register of Wills,,DEM,Terry Dayton Wheatley,21,2,0,10,9
+Dorchester,007-005,Judge Orphans' Court,001,DEM,Jerome Junior Harris,18,2,0,9,7
+Dorchester,007-005,Judge Orphans' Court,001,DEM,Arnell Tyron Limberry,3,1,0,0,2
+Dorchester,007-005,Sheriff,,DEM,Christine LaMonica,11,0,0,7,4
+Dorchester,007-005,Sheriff,,DEM,LeRoi Robinson-Grant,7,2,0,3,2
+Dorchester,007-005,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,16,2,0,7,7
+Dorchester,007-005,Dem Cent Comm at Large,,DEM,James N. Sicks,6,1,0,2,3
+Dorchester,007-005,DEM Cent Committee,003,DEM,Sarah Gavian,16,2,0,7,7
+Dorchester,007-006,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,74,9,26,3,36
+Dorchester,007-006,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,324,74,104,15,131
+Dorchester,007-006,Comptroller,,DEM,Brooke Elizabeth Lierman,344,74,105,16,149
+Dorchester,007-006,Attorney General,,DEM,Anthony G. Brown,349,74,109,16,150
+Dorchester,007-006,U.S. Congress,01,DEM,Victor Allen Guidice,20,3,9,1,7
+Dorchester,007-006,U.S. Congress,01,DEM,Dan Schwartz,227,53,68,11,95
+Dorchester,007-006,U.S. Congress,01,DEM,George Walish,22,4,7,0,11
+Dorchester,007-006,U.S. Congress,01,DEM,Randi White,84,12,30,3,39
+Dorchester,007-006,State Senator,37,DEM,Edmund J. Barrett,89,12,39,4,34
+Dorchester,007-006,State Senator,37,DEM,Katie G. Clendaniel,298,70,84,14,130
+Dorchester,007-006,House of Delegates,37B,DEM,Marco Antonio Garcia,294,66,88,15,125
+Dorchester,007-006,House of Delegates,37B,DEM,Michele W. Johnson,319,68,97,17,137
+Dorchester,007-006,County Council,003,DEM,Ricky C. Travers,338,69,106,17,146
+Dorchester,007-006,Register of Wills,,DEM,Terry Dayton Wheatley,340,72,106,17,145
+Dorchester,007-006,Judge Orphans' Court,002,DEM,Benjamin James Cullen,289,65,89,13,122
+Dorchester,007-006,Judge Orphans' Court,002,DEM,Amy J. Sareen,291,64,87,17,123
+Dorchester,007-006,Sheriff,,DEM,Christine LaMonica,306,71,97,15,123
+Dorchester,007-006,Sheriff,,DEM,LeRoi Robinson-Grant,58,8,20,2,28
+Dorchester,007-006,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,319,73,91,17,138
+Dorchester,007-006,Dem Cent Comm at Large,,DEM,James N. Sicks,284,70,88,15,111
+Dorchester,007-006,DEM Cent Committee,003,DEM,Sarah Gavian,337,78,100,17,142
+Dorchester,007-007,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,8,0,3,1,4
+Dorchester,007-007,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,62,11,30,11,10
+Dorchester,007-007,Comptroller,,DEM,Brooke Elizabeth Lierman,63,8,31,11,13
+Dorchester,007-007,Attorney General,,DEM,Anthony G. Brown,64,9,31,10,14
+Dorchester,007-007,U.S. Congress,01,DEM,Victor Allen Guidice,13,3,5,2,3
+Dorchester,007-007,U.S. Congress,01,DEM,Dan Schwartz,14,1,6,1,6
+Dorchester,007-007,U.S. Congress,01,DEM,George Walish,7,0,4,2,1
+Dorchester,007-007,U.S. Congress,01,DEM,Randi White,30,5,14,6,5
+Dorchester,007-007,State Senator,37,DEM,Edmund J. Barrett,14,0,8,4,2
+Dorchester,007-007,State Senator,37,DEM,Katie G. Clendaniel,51,8,24,7,12
+Dorchester,007-007,House of Delegates,37A,DEM,Sheree Sample-Hughes,68,10,32,12,14
+Dorchester,007-007,County Council,003,DEM,Ricky C. Travers,65,9,32,10,14
+Dorchester,007-007,Register of Wills,,DEM,Terry Dayton Wheatley,65,9,32,11,13
+Dorchester,007-007,Judge Orphans' Court,001,DEM,Jerome Junior Harris,51,6,23,11,11
+Dorchester,007-007,Judge Orphans' Court,001,DEM,Arnell Tyron Limberry,14,4,8,0,2
+Dorchester,007-007,Sheriff,,DEM,Christine LaMonica,40,6,19,6,9
+Dorchester,007-007,Sheriff,,DEM,LeRoi Robinson-Grant,27,5,13,4,5
+Dorchester,007-007,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,54,9,25,9,11
+Dorchester,007-007,Dem Cent Comm at Large,,DEM,James N. Sicks,34,5,14,7,8
+Dorchester,007-007,DEM Cent Committee,003,DEM,Sarah Gavian,62,10,30,10,12
+Dorchester,007-008,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,13,4,1,2,6
+Dorchester,007-008,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,81,17,15,12,37
+Dorchester,007-008,Comptroller,,DEM,Brooke Elizabeth Lierman,80,19,13,12,36
+Dorchester,007-008,Attorney General,,DEM,Anthony G. Brown,80,18,14,12,36
+Dorchester,007-008,U.S. Congress,01,DEM,Victor Allen Guidice,14,3,1,2,8
+Dorchester,007-008,U.S. Congress,01,DEM,Dan Schwartz,30,5,6,7,12
+Dorchester,007-008,U.S. Congress,01,DEM,George Walish,4,1,2,0,1
+Dorchester,007-008,U.S. Congress,01,DEM,Randi White,36,9,6,2,19
+Dorchester,007-008,State Senator,37,DEM,Edmund J. Barrett,21,5,2,5,9
+Dorchester,007-008,State Senator,37,DEM,Katie G. Clendaniel,68,14,15,6,33
+Dorchester,007-008,House of Delegates,37A,DEM,Sheree Sample-Hughes,82,18,14,13,37
+Dorchester,007-008,County Council,002,DEM,William Nichols,28,5,5,3,15
+Dorchester,007-008,County Council,002,DEM,Yvonne D. Penn,66,16,12,11,27
+Dorchester,007-008,Register of Wills,,DEM,Terry Dayton Wheatley,80,18,14,12,36
+Dorchester,007-008,Judge Orphans' Court,001,DEM,Jerome Junior Harris,65,16,12,9,28
+Dorchester,007-008,Judge Orphans' Court,001,DEM,Arnell Tyron Limberry,17,4,2,2,9
+Dorchester,007-008,Sheriff,,DEM,Christine LaMonica,49,12,8,7,22
+Dorchester,007-008,Sheriff,,DEM,LeRoi Robinson-Grant,38,8,7,5,18
+Dorchester,007-008,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,77,19,10,9,39
+Dorchester,007-008,Dem Cent Comm at Large,,DEM,James N. Sicks,60,13,9,9,29
+Dorchester,007-009,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,15,7,4,0,4
+Dorchester,007-009,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,73,24,12,10,27
+Dorchester,007-009,Comptroller,,DEM,Brooke Elizabeth Lierman,80,28,15,11,26
+Dorchester,007-009,Attorney General,,DEM,Anthony G. Brown,79,29,14,11,25
+Dorchester,007-009,U.S. Congress,01,DEM,Victor Allen Guidice,5,2,2,1,0
+Dorchester,007-009,U.S. Congress,01,DEM,Dan Schwartz,43,16,7,5,15
+Dorchester,007-009,U.S. Congress,01,DEM,George Walish,3,1,0,0,2
+Dorchester,007-009,U.S. Congress,01,DEM,Randi White,33,10,7,5,11
+Dorchester,007-009,State Senator,37,DEM,Edmund J. Barrett,22,10,3,5,4
+Dorchester,007-009,State Senator,37,DEM,Katie G. Clendaniel,67,20,13,6,28
+Dorchester,007-009,House of Delegates,37A,DEM,Sheree Sample-Hughes,83,30,14,11,28
+Dorchester,007-009,County Council,003,DEM,Ricky C. Travers,73,25,14,11,23
+Dorchester,007-009,Register of Wills,,DEM,Terry Dayton Wheatley,78,25,15,11,27
+Dorchester,007-009,Judge Orphans' Court,001,DEM,Jerome Junior Harris,60,21,10,6,23
+Dorchester,007-009,Judge Orphans' Court,001,DEM,Arnell Tyron Limberry,24,9,6,3,6
+Dorchester,007-009,Sheriff,,DEM,Christine LaMonica,65,20,8,9,28
+Dorchester,007-009,Sheriff,,DEM,LeRoi Robinson-Grant,24,10,8,2,4
+Dorchester,007-009,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,79,29,15,8,27
+Dorchester,007-009,Dem Cent Comm at Large,,DEM,James N. Sicks,49,21,7,5,16
+Dorchester,007-009,DEM Cent Committee,003,DEM,Sarah Gavian,78,29,14,9,26
+Dorchester,007-010,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,3,2,0,1,0
+Dorchester,007-010,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,43,11,5,9,18
+Dorchester,007-010,Comptroller,,DEM,Brooke Elizabeth Lierman,43,12,5,9,17
+Dorchester,007-010,Attorney General,,DEM,Anthony G. Brown,42,11,5,9,17
+Dorchester,007-010,U.S. Congress,01,DEM,Victor Allen Guidice,4,0,0,2,2
+Dorchester,007-010,U.S. Congress,01,DEM,Dan Schwartz,13,4,4,2,3
+Dorchester,007-010,U.S. Congress,01,DEM,George Walish,5,4,0,0,1
+Dorchester,007-010,U.S. Congress,01,DEM,Randi White,21,4,1,5,11
+Dorchester,007-010,State Senator,37,DEM,Edmund J. Barrett,13,1,1,5,6
+Dorchester,007-010,State Senator,37,DEM,Katie G. Clendaniel,32,11,4,5,12
+Dorchester,007-010,House of Delegates,37A,DEM,Sheree Sample-Hughes,42,11,5,9,17
+Dorchester,007-010,County Council,001,DEM,"David Wayne Beverley, II",42,11,5,9,17
+Dorchester,007-010,Register of Wills,,DEM,Terry Dayton Wheatley,40,11,4,9,16
+Dorchester,007-010,Judge Orphans' Court,001,DEM,Jerome Junior Harris,33,11,3,6,13
+Dorchester,007-010,Judge Orphans' Court,001,DEM,Arnell Tyron Limberry,10,1,1,3,5
+Dorchester,007-010,Sheriff,,DEM,Christine LaMonica,30,7,3,5,15
+Dorchester,007-010,Sheriff,,DEM,LeRoi Robinson-Grant,14,4,2,5,3
+Dorchester,007-010,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,43,12,5,9,17
+Dorchester,007-010,Dem Cent Comm at Large,,DEM,James N. Sicks,28,7,3,3,15
+Dorchester,007-010,DEM Cent Committee,001,DEM,Gregory Meekins,41,11,4,9,17
+Dorchester,007-011,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,2,0,1,1,0
+Dorchester,007-011,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,17,1,4,8,4
+Dorchester,007-011,Comptroller,,DEM,Brooke Elizabeth Lierman,17,1,4,8,4
+Dorchester,007-011,Attorney General,,DEM,Anthony G. Brown,18,1,4,9,4
+Dorchester,007-011,U.S. Congress,01,DEM,Victor Allen Guidice,3,0,1,1,1
+Dorchester,007-011,U.S. Congress,01,DEM,Dan Schwartz,9,1,2,3,3
+Dorchester,007-011,U.S. Congress,01,DEM,George Walish,0,0,0,0,0
+Dorchester,007-011,U.S. Congress,01,DEM,Randi White,5,0,2,3,0
+Dorchester,007-011,State Senator,37,DEM,Edmund J. Barrett,0,0,0,0,0
+Dorchester,007-011,State Senator,37,DEM,Katie G. Clendaniel,18,1,5,8,4
+Dorchester,007-011,House of Delegates,37B,DEM,Marco Antonio Garcia,15,1,4,7,3
+Dorchester,007-011,House of Delegates,37B,DEM,Michele W. Johnson,17,1,4,8,4
+Dorchester,007-011,County Council,001,DEM,"David Wayne Beverley, II",16,1,4,7,4
+Dorchester,007-011,Register of Wills,,DEM,Terry Dayton Wheatley,17,1,4,8,4
+Dorchester,007-011,Judge Orphans' Court,002,DEM,Benjamin James Cullen,15,1,4,7,3
+Dorchester,007-011,Judge Orphans' Court,002,DEM,Amy J. Sareen,17,1,4,8,4
+Dorchester,007-011,Sheriff,,DEM,Christine LaMonica,12,1,3,4,4
+Dorchester,007-011,Sheriff,,DEM,LeRoi Robinson-Grant,6,0,2,4,0
+Dorchester,007-011,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,17,1,5,7,4
+Dorchester,007-011,Dem Cent Comm at Large,,DEM,James N. Sicks,13,1,2,7,3
+Dorchester,007-011,DEM Cent Committee,001,DEM,Gregory Meekins,15,1,4,6,4
+Dorchester,007-012,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,0,0,0,0,0
+Dorchester,007-012,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,0,0,0,0,0
+Dorchester,007-012,Comptroller,,DEM,Brooke Elizabeth Lierman,0,0,0,0,0
+Dorchester,007-012,Attorney General,,DEM,Anthony G. Brown,0,0,0,0,0
+Dorchester,007-012,U.S. Congress,01,DEM,Victor Allen Guidice,0,0,0,0,0
+Dorchester,007-012,U.S. Congress,01,DEM,Dan Schwartz,0,0,0,0,0
+Dorchester,007-012,U.S. Congress,01,DEM,George Walish,0,0,0,0,0
+Dorchester,007-012,U.S. Congress,01,DEM,Randi White,0,0,0,0,0
+Dorchester,007-012,State Senator,37,DEM,Edmund J. Barrett,0,0,0,0,0
+Dorchester,007-012,State Senator,37,DEM,Katie G. Clendaniel,0,0,0,0,0
+Dorchester,007-012,House of Delegates,37A,DEM,Sheree Sample-Hughes,0,0,0,0,0
+Dorchester,007-012,County Council,001,DEM,"David Wayne Beverley, II",0,0,0,0,0
+Dorchester,007-012,Register of Wills,,DEM,Terry Dayton Wheatley,0,0,0,0,0
+Dorchester,007-012,Judge Orphans' Court,001,DEM,Jerome Junior Harris,0,0,0,0,0
+Dorchester,007-012,Judge Orphans' Court,001,DEM,Arnell Tyron Limberry,0,0,0,0,0
+Dorchester,007-012,Sheriff,,DEM,Christine LaMonica,0,0,0,0,0
+Dorchester,007-012,Sheriff,,DEM,LeRoi Robinson-Grant,0,0,0,0,0
+Dorchester,007-012,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,0,0,0,0,0
+Dorchester,007-012,Dem Cent Comm at Large,,DEM,James N. Sicks,0,0,0,0,0
+Dorchester,007-012,DEM Cent Committee,001,DEM,Gregory Meekins,0,0,0,0,0
+Dorchester,008-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,12,0,4,2,6
+Dorchester,008-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,55,3,16,10,26
+Dorchester,008-001,Comptroller,,DEM,Brooke Elizabeth Lierman,58,3,16,9,30
+Dorchester,008-001,Attorney General,,DEM,Anthony G. Brown,57,3,17,9,28
+Dorchester,008-001,U.S. Congress,01,DEM,Victor Allen Guidice,3,0,0,1,2
+Dorchester,008-001,U.S. Congress,01,DEM,Dan Schwartz,35,3,9,2,21
+Dorchester,008-001,U.S. Congress,01,DEM,George Walish,1,0,0,0,1
+Dorchester,008-001,U.S. Congress,01,DEM,Randi White,19,0,8,3,8
+Dorchester,008-001,State Senator,37,DEM,Edmund J. Barrett,13,0,4,3,6
+Dorchester,008-001,State Senator,37,DEM,Katie G. Clendaniel,52,3,15,6,28
+Dorchester,008-001,House of Delegates,37B,DEM,Marco Antonio Garcia,45,3,11,8,23
+Dorchester,008-001,House of Delegates,37B,DEM,Michele W. Johnson,53,3,13,9,28
+Dorchester,008-001,County Council,001,DEM,"David Wayne Beverley, II",53,4,13,9,27
+Dorchester,008-001,Register of Wills,,DEM,Terry Dayton Wheatley,58,3,15,10,30
+Dorchester,008-001,Judge Orphans' Court,002,DEM,Benjamin James Cullen,47,2,12,8,25
+Dorchester,008-001,Judge Orphans' Court,002,DEM,Amy J. Sareen,52,3,13,8,28
+Dorchester,008-001,Sheriff,,DEM,Christine LaMonica,48,3,16,6,23
+Dorchester,008-001,Sheriff,,DEM,LeRoi Robinson-Grant,7,0,0,1,6
+Dorchester,008-001,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,49,3,12,8,26
+Dorchester,008-001,Dem Cent Comm at Large,,DEM,James N. Sicks,44,3,12,7,22
+Dorchester,008-001,DEM Cent Committee,001,DEM,Gregory Meekins,51,3,13,8,27
+Dorchester,009-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,9,2,0,1,6
+Dorchester,009-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,30,4,2,8,16
+Dorchester,009-001,Comptroller,,DEM,Brooke Elizabeth Lierman,35,7,2,8,18
+Dorchester,009-001,Attorney General,,DEM,Anthony G. Brown,32,6,2,7,17
+Dorchester,009-001,U.S. Congress,01,DEM,Victor Allen Guidice,2,0,0,1,1
+Dorchester,009-001,U.S. Congress,01,DEM,Dan Schwartz,22,3,2,2,15
+Dorchester,009-001,U.S. Congress,01,DEM,George Walish,1,0,0,0,1
+Dorchester,009-001,U.S. Congress,01,DEM,Randi White,12,3,0,5,4
+Dorchester,009-001,State Senator,37,DEM,Edmund J. Barrett,6,2,1,0,3
+Dorchester,009-001,State Senator,37,DEM,Katie G. Clendaniel,34,5,1,9,19
+Dorchester,009-001,House of Delegates,37B,DEM,Marco Antonio Garcia,28,7,2,3,16
+Dorchester,009-001,House of Delegates,37B,DEM,Michele W. Johnson,36,7,2,9,18
+Dorchester,009-001,County Council,001,DEM,"David Wayne Beverley, II",32,7,2,6,17
+Dorchester,009-001,Register of Wills,,DEM,Terry Dayton Wheatley,36,7,2,9,18
+Dorchester,009-001,Judge Orphans' Court,002,DEM,Benjamin James Cullen,31,7,2,5,17
+Dorchester,009-001,Judge Orphans' Court,002,DEM,Amy J. Sareen,33,7,2,7,17
+Dorchester,009-001,Sheriff,,DEM,Christine LaMonica,27,3,1,5,18
+Dorchester,009-001,Sheriff,,DEM,LeRoi Robinson-Grant,8,3,1,1,3
+Dorchester,009-001,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,31,7,2,6,16
+Dorchester,009-001,Dem Cent Comm at Large,,DEM,James N. Sicks,29,5,2,5,17
+Dorchester,009-001,DEM Cent Committee,001,DEM,Gregory Meekins,38,7,2,9,20
+Dorchester,010-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,4,1,0,2,1
+Dorchester,010-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,8,1,0,5,2
+Dorchester,010-001,Comptroller,,DEM,Brooke Elizabeth Lierman,10,2,0,6,2
+Dorchester,010-001,Attorney General,,DEM,Anthony G. Brown,9,2,0,5,2
+Dorchester,010-001,U.S. Congress,01,DEM,Victor Allen Guidice,0,0,0,0,0
+Dorchester,010-001,U.S. Congress,01,DEM,Dan Schwartz,4,1,0,2,1
+Dorchester,010-001,U.S. Congress,01,DEM,George Walish,3,1,0,1,1
+Dorchester,010-001,U.S. Congress,01,DEM,Randi White,3,0,0,2,1
+Dorchester,010-001,State Senator,37,DEM,Edmund J. Barrett,2,0,0,1,1
+Dorchester,010-001,State Senator,37,DEM,Katie G. Clendaniel,8,2,0,5,1
+Dorchester,010-001,House of Delegates,37B,DEM,Marco Antonio Garcia,8,1,0,5,2
+Dorchester,010-001,House of Delegates,37B,DEM,Michele W. Johnson,10,2,0,6,2
+Dorchester,010-001,County Council,001,DEM,"David Wayne Beverley, II",13,2,0,9,2
+Dorchester,010-001,Register of Wills,,DEM,Terry Dayton Wheatley,13,2,0,9,2
+Dorchester,010-001,Judge Orphans' Court,002,DEM,Benjamin James Cullen,9,2,0,4,3
+Dorchester,010-001,Judge Orphans' Court,002,DEM,Amy J. Sareen,9,2,0,4,3
+Dorchester,010-001,Sheriff,,DEM,Christine LaMonica,7,2,0,4,1
+Dorchester,010-001,Sheriff,,DEM,LeRoi Robinson-Grant,2,0,0,1,1
+Dorchester,010-001,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,8,2,0,4,2
+Dorchester,010-001,Dem Cent Comm at Large,,DEM,James N. Sicks,8,2,0,3,3
+Dorchester,010-001,DEM Cent Committee,001,DEM,Gregory Meekins,10,2,0,6,2
+Dorchester,011-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,0,0,0,0,0
+Dorchester,011-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,4,1,0,2,1
+Dorchester,011-001,Comptroller,,DEM,Brooke Elizabeth Lierman,4,1,0,2,1
+Dorchester,011-001,Attorney General,,DEM,Anthony G. Brown,4,1,0,2,1
+Dorchester,011-001,U.S. Congress,01,DEM,Victor Allen Guidice,0,0,0,0,0
+Dorchester,011-001,U.S. Congress,01,DEM,Dan Schwartz,4,1,0,2,1
+Dorchester,011-001,U.S. Congress,01,DEM,George Walish,0,0,0,0,0
+Dorchester,011-001,U.S. Congress,01,DEM,Randi White,0,0,0,0,0
+Dorchester,011-001,State Senator,37,DEM,Edmund J. Barrett,1,1,0,0,0
+Dorchester,011-001,State Senator,37,DEM,Katie G. Clendaniel,3,0,0,2,1
+Dorchester,011-001,House of Delegates,37B,DEM,Marco Antonio Garcia,1,1,0,0,0
+Dorchester,011-001,House of Delegates,37B,DEM,Michele W. Johnson,4,1,0,2,1
+Dorchester,011-001,County Council,001,DEM,"David Wayne Beverley, II",4,1,0,2,1
+Dorchester,011-001,Register of Wills,,DEM,Terry Dayton Wheatley,4,1,0,2,1
+Dorchester,011-001,Judge Orphans' Court,002,DEM,Benjamin James Cullen,4,1,0,2,1
+Dorchester,011-001,Judge Orphans' Court,002,DEM,Amy J. Sareen,3,1,0,2,0
+Dorchester,011-001,Sheriff,,DEM,Christine LaMonica,3,0,0,2,1
+Dorchester,011-001,Sheriff,,DEM,LeRoi Robinson-Grant,1,1,0,0,0
+Dorchester,011-001,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,3,0,0,2,1
+Dorchester,011-001,Dem Cent Comm at Large,,DEM,James N. Sicks,4,1,0,2,1
+Dorchester,011-001,DEM Cent Committee,001,DEM,Gregory Meekins,3,1,0,2,0
+Dorchester,012-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,4,0,2,0,2
+Dorchester,012-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,15,0,1,8,6
+Dorchester,012-001,Comptroller,,DEM,Brooke Elizabeth Lierman,17,0,3,6,8
+Dorchester,012-001,Attorney General,,DEM,Anthony G. Brown,18,0,3,8,7
+Dorchester,012-001,U.S. Congress,01,DEM,Victor Allen Guidice,3,0,0,0,3
+Dorchester,012-001,U.S. Congress,01,DEM,Dan Schwartz,5,0,3,1,1
+Dorchester,012-001,U.S. Congress,01,DEM,George Walish,1,0,0,1,0
+Dorchester,012-001,U.S. Congress,01,DEM,Randi White,7,0,0,4,3
+Dorchester,012-001,State Senator,37,DEM,Edmund J. Barrett,2,0,0,0,2
+Dorchester,012-001,State Senator,37,DEM,Katie G. Clendaniel,16,0,3,8,5
+Dorchester,012-001,House of Delegates,37B,DEM,Marco Antonio Garcia,10,0,3,3,4
+Dorchester,012-001,House of Delegates,37B,DEM,Michele W. Johnson,18,0,3,7,8
+Dorchester,012-001,County Council,005,DEM,Christopher Luke Posko,5,0,3,0,2
+Dorchester,012-001,County Council,005,DEM,"Semuel Thompson, Jr.",11,0,0,6,5
+Dorchester,012-001,Register of Wills,,DEM,Terry Dayton Wheatley,16,0,3,7,6
+Dorchester,012-001,Judge Orphans' Court,002,DEM,Benjamin James Cullen,10,0,3,3,4
+Dorchester,012-001,Judge Orphans' Court,002,DEM,Amy J. Sareen,16,0,3,6,7
+Dorchester,012-001,Sheriff,,DEM,Christine LaMonica,6,0,1,2,3
+Dorchester,012-001,Sheriff,,DEM,LeRoi Robinson-Grant,10,0,2,5,3
+Dorchester,012-001,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,15,0,3,7,5
+Dorchester,012-001,Dem Cent Comm at Large,,DEM,James N. Sicks,10,0,3,1,6
+Dorchester,012-001,DEM Cent Committee,005,DEM,Christopher Luke Posko,15,0,3,5,7
+Dorchester,012-002,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,8,0,3,1,4
+Dorchester,012-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,34,1,9,10,14
+Dorchester,012-002,Comptroller,,DEM,Brooke Elizabeth Lierman,38,1,11,10,16
+Dorchester,012-002,Attorney General,,DEM,Anthony G. Brown,39,1,11,10,17
+Dorchester,012-002,U.S. Congress,01,DEM,Victor Allen Guidice,3,0,0,2,1
+Dorchester,012-002,U.S. Congress,01,DEM,Dan Schwartz,10,0,2,2,6
+Dorchester,012-002,U.S. Congress,01,DEM,George Walish,3,0,0,0,3
+Dorchester,012-002,U.S. Congress,01,DEM,Randi White,21,1,8,6,6
+Dorchester,012-002,State Senator,37,DEM,Edmund J. Barrett,13,0,4,3,6
+Dorchester,012-002,State Senator,37,DEM,Katie G. Clendaniel,26,1,7,7,11
+Dorchester,012-002,House of Delegates,37A,DEM,Sheree Sample-Hughes,41,1,11,11,18
+Dorchester,012-002,County Council,005,DEM,Christopher Luke Posko,11,0,1,5,5
+Dorchester,012-002,County Council,005,DEM,"Semuel Thompson, Jr.",26,1,9,5,11
+Dorchester,012-002,Register of Wills,,DEM,Terry Dayton Wheatley,38,1,11,10,16
+Dorchester,012-002,Judge Orphans' Court,001,DEM,Jerome Junior Harris,27,1,7,7,12
+Dorchester,012-002,Judge Orphans' Court,001,DEM,Arnell Tyron Limberry,10,0,4,4,2
+Dorchester,012-002,Sheriff,,DEM,Christine LaMonica,27,0,6,7,14
+Dorchester,012-002,Sheriff,,DEM,LeRoi Robinson-Grant,11,1,5,4,1
+Dorchester,012-002,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,36,1,11,10,14
+Dorchester,012-002,Dem Cent Comm at Large,,DEM,James N. Sicks,24,1,4,8,11
+Dorchester,012-002,DEM Cent Committee,005,DEM,Christopher Luke Posko,37,1,11,11,14
+Dorchester,013-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,7,2,0,1,4
+Dorchester,013-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,6,0,0,3,3
+Dorchester,013-001,Comptroller,,DEM,Brooke Elizabeth Lierman,11,2,0,3,6
+Dorchester,013-001,Attorney General,,DEM,Anthony G. Brown,11,2,0,3,6
+Dorchester,013-001,U.S. Congress,01,DEM,Victor Allen Guidice,2,0,0,0,2
+Dorchester,013-001,U.S. Congress,01,DEM,Dan Schwartz,5,2,0,2,1
+Dorchester,013-001,U.S. Congress,01,DEM,George Walish,4,0,0,1,3
+Dorchester,013-001,U.S. Congress,01,DEM,Randi White,2,0,0,1,1
+Dorchester,013-001,State Senator,37,DEM,Edmund J. Barrett,1,0,0,0,1
+Dorchester,013-001,State Senator,37,DEM,Katie G. Clendaniel,12,2,0,4,6
+Dorchester,013-001,House of Delegates,37B,DEM,Marco Antonio Garcia,11,2,0,3,6
+Dorchester,013-001,House of Delegates,37B,DEM,Michele W. Johnson,12,2,0,3,7
+Dorchester,013-001,County Council,001,DEM,"David Wayne Beverley, II",11,2,0,3,6
+Dorchester,013-001,Register of Wills,,DEM,Terry Dayton Wheatley,11,2,0,3,6
+Dorchester,013-001,Judge Orphans' Court,002,DEM,Benjamin James Cullen,9,1,0,3,5
+Dorchester,013-001,Judge Orphans' Court,002,DEM,Amy J. Sareen,11,2,0,3,6
+Dorchester,013-001,Sheriff,,DEM,Christine LaMonica,10,1,0,3,6
+Dorchester,013-001,Sheriff,,DEM,LeRoi Robinson-Grant,3,1,0,1,1
+Dorchester,013-001,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,11,2,0,3,6
+Dorchester,013-001,Dem Cent Comm at Large,,DEM,James N. Sicks,12,2,0,4,6
+Dorchester,013-001,DEM Cent Committee,001,DEM,Gregory Meekins,12,2,0,4,6
+Dorchester,013-002,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,2,0,0,1,1
+Dorchester,013-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,18,6,0,8,4
+Dorchester,013-002,Comptroller,,DEM,Brooke Elizabeth Lierman,20,6,0,9,5
+Dorchester,013-002,Attorney General,,DEM,Anthony G. Brown,20,6,0,9,5
+Dorchester,013-002,U.S. Congress,01,DEM,Victor Allen Guidice,2,1,0,1,0
+Dorchester,013-002,U.S. Congress,01,DEM,Dan Schwartz,8,2,0,5,1
+Dorchester,013-002,U.S. Congress,01,DEM,George Walish,0,0,0,0,0
+Dorchester,013-002,U.S. Congress,01,DEM,Randi White,7,3,0,1,3
+Dorchester,013-002,State Senator,37,DEM,Edmund J. Barrett,4,0,0,4,0
+Dorchester,013-002,State Senator,37,DEM,Katie G. Clendaniel,16,6,0,5,5
+Dorchester,013-002,House of Delegates,37A,DEM,Sheree Sample-Hughes,20,6,0,9,5
+Dorchester,013-002,County Council,001,DEM,"David Wayne Beverley, II",18,5,0,9,4
+Dorchester,013-002,Register of Wills,,DEM,Terry Dayton Wheatley,19,6,0,9,4
+Dorchester,013-002,Judge Orphans' Court,001,DEM,Jerome Junior Harris,16,5,0,7,4
+Dorchester,013-002,Judge Orphans' Court,001,DEM,Arnell Tyron Limberry,2,1,0,1,0
+Dorchester,013-002,Sheriff,,DEM,Christine LaMonica,11,4,0,5,2
+Dorchester,013-002,Sheriff,,DEM,LeRoi Robinson-Grant,6,2,0,2,2
+Dorchester,013-002,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,18,5,0,9,4
+Dorchester,013-002,Dem Cent Comm at Large,,DEM,James N. Sicks,12,3,0,7,2
+Dorchester,013-002,DEM Cent Committee,001,DEM,Gregory Meekins,20,6,0,9,5
+Dorchester,014-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,24,4,5,1,14
+Dorchester,014-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,99,23,28,11,37
+Dorchester,014-001,Comptroller,,DEM,Brooke Elizabeth Lierman,110,25,30,10,45
+Dorchester,014-001,Attorney General,,DEM,Anthony G. Brown,110,25,31,10,44
+Dorchester,014-001,U.S. Congress,01,DEM,Victor Allen Guidice,11,0,4,0,7
+Dorchester,014-001,U.S. Congress,01,DEM,Dan Schwartz,52,14,11,5,22
+Dorchester,014-001,U.S. Congress,01,DEM,George Walish,10,2,4,0,4
+Dorchester,014-001,U.S. Congress,01,DEM,Randi White,39,9,11,5,14
+Dorchester,014-001,State Senator,37,DEM,Edmund J. Barrett,28,10,2,4,12
+Dorchester,014-001,State Senator,37,DEM,Katie G. Clendaniel,91,16,30,7,38
+Dorchester,014-001,House of Delegates,37B,DEM,Marco Antonio Garcia,82,18,23,9,32
+Dorchester,014-001,House of Delegates,37B,DEM,Michele W. Johnson,96,23,24,10,39
+Dorchester,014-001,County Council,005,DEM,Christopher Luke Posko,49,9,17,5,18
+Dorchester,014-001,County Council,005,DEM,"Semuel Thompson, Jr.",52,15,12,2,23
+Dorchester,014-001,Register of Wills,,DEM,Terry Dayton Wheatley,105,25,30,8,42
+Dorchester,014-001,Judge Orphans' Court,002,DEM,Benjamin James Cullen,89,21,24,7,37
+Dorchester,014-001,Judge Orphans' Court,002,DEM,Amy J. Sareen,90,19,25,8,38
+Dorchester,014-001,Sheriff,,DEM,Christine LaMonica,89,18,21,6,44
+Dorchester,014-001,Sheriff,,DEM,LeRoi Robinson-Grant,21,6,10,3,2
+Dorchester,014-001,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,93,21,28,7,37
+Dorchester,014-001,Dem Cent Comm at Large,,DEM,James N. Sicks,80,21,21,7,31
+Dorchester,014-001,DEM Cent Committee,005,DEM,Christopher Luke Posko,93,23,28,7,35
+Dorchester,014-002,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,1,0,0,0,1
+Dorchester,014-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,5,2,3,0,0
+Dorchester,014-002,Comptroller,,DEM,Brooke Elizabeth Lierman,6,2,3,0,1
+Dorchester,014-002,Attorney General,,DEM,Anthony G. Brown,6,2,3,0,1
+Dorchester,014-002,U.S. Congress,01,DEM,Victor Allen Guidice,0,0,0,0,0
+Dorchester,014-002,U.S. Congress,01,DEM,Dan Schwartz,2,1,0,0,1
+Dorchester,014-002,U.S. Congress,01,DEM,George Walish,0,0,0,0,0
+Dorchester,014-002,U.S. Congress,01,DEM,Randi White,4,1,3,0,0
+Dorchester,014-002,State Senator,37,DEM,Edmund J. Barrett,1,1,0,0,0
+Dorchester,014-002,State Senator,37,DEM,Katie G. Clendaniel,6,1,3,0,2
+Dorchester,014-002,House of Delegates,37A,DEM,Sheree Sample-Hughes,7,2,3,0,2
+Dorchester,014-002,County Council,005,DEM,Christopher Luke Posko,0,0,0,0,0
+Dorchester,014-002,County Council,005,DEM,"Semuel Thompson, Jr.",6,2,3,0,1
+Dorchester,014-002,Register of Wills,,DEM,Terry Dayton Wheatley,7,2,3,0,2
+Dorchester,014-002,Judge Orphans' Court,001,DEM,Jerome Junior Harris,6,2,3,0,1
+Dorchester,014-002,Judge Orphans' Court,001,DEM,Arnell Tyron Limberry,0,0,0,0,0
+Dorchester,014-002,Sheriff,,DEM,Christine LaMonica,6,1,3,0,2
+Dorchester,014-002,Sheriff,,DEM,LeRoi Robinson-Grant,1,1,0,0,0
+Dorchester,014-002,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,6,2,3,0,1
+Dorchester,014-002,Dem Cent Comm at Large,,DEM,James N. Sicks,2,1,0,0,1
+Dorchester,014-002,DEM Cent Committee,005,DEM,Christopher Luke Posko,7,2,3,0,2
+Dorchester,014-003,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,7,2,0,3,2
+Dorchester,014-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,16,4,0,3,9
+Dorchester,014-003,Comptroller,,DEM,Brooke Elizabeth Lierman,16,5,0,4,7
+Dorchester,014-003,Attorney General,,DEM,Anthony G. Brown,17,5,0,4,8
+Dorchester,014-003,U.S. Congress,01,DEM,Victor Allen Guidice,1,0,0,0,1
+Dorchester,014-003,U.S. Congress,01,DEM,Dan Schwartz,10,2,0,3,5
+Dorchester,014-003,U.S. Congress,01,DEM,George Walish,1,1,0,0,0
+Dorchester,014-003,U.S. Congress,01,DEM,Randi White,6,2,0,1,3
+Dorchester,014-003,State Senator,37,DEM,Edmund J. Barrett,2,0,0,1,1
+Dorchester,014-003,State Senator,37,DEM,Katie G. Clendaniel,19,5,0,4,10
+Dorchester,014-003,House of Delegates,37B,DEM,Marco Antonio Garcia,6,2,0,2,2
+Dorchester,014-003,House of Delegates,37B,DEM,Michele W. Johnson,15,3,0,5,7
+Dorchester,014-003,County Council,001,DEM,"David Wayne Beverley, II",14,5,0,5,4
+Dorchester,014-003,Register of Wills,,DEM,Terry Dayton Wheatley,18,5,0,6,7
+Dorchester,014-003,Judge Orphans' Court,002,DEM,Benjamin James Cullen,10,2,0,3,5
+Dorchester,014-003,Judge Orphans' Court,002,DEM,Amy J. Sareen,14,5,0,4,5
+Dorchester,014-003,Sheriff,,DEM,Christine LaMonica,17,5,0,2,10
+Dorchester,014-003,Sheriff,,DEM,LeRoi Robinson-Grant,4,1,0,2,1
+Dorchester,014-003,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,15,5,0,4,6
+Dorchester,014-003,Dem Cent Comm at Large,,DEM,James N. Sicks,9,2,0,3,4
+Dorchester,014-003,DEM Cent Committee,001,DEM,Gregory Meekins,18,5,0,5,8
+Dorchester,014-004,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,0,0,0,0,0
+Dorchester,014-004,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,6,2,1,1,2
+Dorchester,014-004,Comptroller,,DEM,Brooke Elizabeth Lierman,6,2,1,1,2
+Dorchester,014-004,Attorney General,,DEM,Anthony G. Brown,6,2,1,1,2
+Dorchester,014-004,U.S. Congress,01,DEM,Victor Allen Guidice,0,0,0,0,0
+Dorchester,014-004,U.S. Congress,01,DEM,Dan Schwartz,2,0,1,0,1
+Dorchester,014-004,U.S. Congress,01,DEM,George Walish,0,0,0,0,0
+Dorchester,014-004,U.S. Congress,01,DEM,Randi White,4,2,0,1,1
+Dorchester,014-004,State Senator,37,DEM,Edmund J. Barrett,2,0,0,1,1
+Dorchester,014-004,State Senator,37,DEM,Katie G. Clendaniel,4,2,1,0,1
+Dorchester,014-004,House of Delegates,37A,DEM,Sheree Sample-Hughes,6,2,1,1,2
+Dorchester,014-004,County Council,001,DEM,"David Wayne Beverley, II",6,2,1,1,2
+Dorchester,014-004,Register of Wills,,DEM,Terry Dayton Wheatley,6,2,1,1,2
+Dorchester,014-004,Judge Orphans' Court,001,DEM,Jerome Junior Harris,5,2,0,1,2
+Dorchester,014-004,Judge Orphans' Court,001,DEM,Arnell Tyron Limberry,1,0,1,0,0
+Dorchester,014-004,Sheriff,,DEM,Christine LaMonica,6,2,1,1,2
+Dorchester,014-004,Sheriff,,DEM,LeRoi Robinson-Grant,0,0,0,0,0
+Dorchester,014-004,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,5,2,0,1,2
+Dorchester,014-004,Dem Cent Comm at Large,,DEM,James N. Sicks,3,1,1,1,0
+Dorchester,014-004,DEM Cent Committee,001,DEM,Gregory Meekins,6,2,1,1,2
+Dorchester,015-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,14,4,4,1,5
+Dorchester,015-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,66,21,13,10,22
+Dorchester,015-001,Comptroller,,DEM,Brooke Elizabeth Lierman,72,23,13,10,26
+Dorchester,015-001,Attorney General,,DEM,Anthony G. Brown,74,23,14,10,27
+Dorchester,015-001,U.S. Congress,01,DEM,Victor Allen Guidice,14,4,5,2,3
+Dorchester,015-001,U.S. Congress,01,DEM,Dan Schwartz,34,9,7,5,13
+Dorchester,015-001,U.S. Congress,01,DEM,George Walish,2,2,0,0,0
+Dorchester,015-001,U.S. Congress,01,DEM,Randi White,25,8,3,4,10
+Dorchester,015-001,State Senator,37,DEM,Edmund J. Barrett,25,9,2,4,10
+Dorchester,015-001,State Senator,37,DEM,Katie G. Clendaniel,54,15,15,7,17
+Dorchester,015-001,House of Delegates,37B,DEM,Marco Antonio Garcia,63,18,12,9,24
+Dorchester,015-001,House of Delegates,37B,DEM,Michele W. Johnson,66,22,12,6,26
+Dorchester,015-001,Register of Wills,,DEM,Terry Dayton Wheatley,73,23,14,10,26
+Dorchester,015-001,Judge Orphans' Court,002,DEM,Benjamin James Cullen,59,18,10,7,24
+Dorchester,015-001,Judge Orphans' Court,002,DEM,Amy J. Sareen,65,20,12,7,26
+Dorchester,015-001,Sheriff,,DEM,Christine LaMonica,50,18,10,7,15
+Dorchester,015-001,Sheriff,,DEM,LeRoi Robinson-Grant,28,6,6,4,12
+Dorchester,015-001,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,70,21,15,9,25
+Dorchester,015-001,Dem Cent Comm at Large,,DEM,James N. Sicks,52,19,8,1,24
+Dorchester,015-001,DEM Cent Committee,004,DEM,LeRoi Robinson-Grant,72,23,14,9,26
+Dorchester,015-002,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,5,2,0,3,0
+Dorchester,015-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,4,0,0,2,2
+Dorchester,015-002,Comptroller,,DEM,Brooke Elizabeth Lierman,9,2,0,5,2
+Dorchester,015-002,Attorney General,,DEM,Anthony G. Brown,9,2,0,5,2
+Dorchester,015-002,U.S. Congress,01,DEM,Victor Allen Guidice,1,0,0,0,1
+Dorchester,015-002,U.S. Congress,01,DEM,Dan Schwartz,6,2,0,3,1
+Dorchester,015-002,U.S. Congress,01,DEM,George Walish,0,0,0,0,0
+Dorchester,015-002,U.S. Congress,01,DEM,Randi White,1,0,0,1,0
+Dorchester,015-002,State Senator,37,DEM,Edmund J. Barrett,1,0,0,0,1
+Dorchester,015-002,State Senator,37,DEM,Katie G. Clendaniel,7,2,0,4,1
+Dorchester,015-002,House of Delegates,37B,DEM,Marco Antonio Garcia,6,1,0,3,2
+Dorchester,015-002,House of Delegates,37B,DEM,Michele W. Johnson,8,2,0,4,2
+Dorchester,015-002,County Council,005,DEM,Christopher Luke Posko,3,0,0,3,0
+Dorchester,015-002,County Council,005,DEM,"Semuel Thompson, Jr.",5,2,0,1,2
+Dorchester,015-002,Register of Wills,,DEM,Terry Dayton Wheatley,8,2,0,4,2
+Dorchester,015-002,Judge Orphans' Court,002,DEM,Benjamin James Cullen,7,2,0,3,2
+Dorchester,015-002,Judge Orphans' Court,002,DEM,Amy J. Sareen,8,2,0,4,2
+Dorchester,015-002,Sheriff,,DEM,Christine LaMonica,5,2,0,2,1
+Dorchester,015-002,Sheriff,,DEM,LeRoi Robinson-Grant,3,0,0,2,1
+Dorchester,015-002,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,8,2,0,4,2
+Dorchester,015-002,Dem Cent Comm at Large,,DEM,James N. Sicks,7,2,0,3,2
+Dorchester,015-002,DEM Cent Committee,005,DEM,Christopher Luke Posko,8,2,0,4,2
+Dorchester,015-003,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,19,2,6,3,8
+Dorchester,015-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,129,11,40,11,67
+Dorchester,015-003,Comptroller,,DEM,Brooke Elizabeth Lierman,135,12,44,12,67
+Dorchester,015-003,Attorney General,,DEM,Anthony G. Brown,137,12,44,11,70
+Dorchester,015-003,U.S. Congress,01,DEM,Victor Allen Guidice,14,2,4,0,8
+Dorchester,015-003,U.S. Congress,01,DEM,Dan Schwartz,47,2,9,6,30
+Dorchester,015-003,U.S. Congress,01,DEM,George Walish,16,2,6,1,7
+Dorchester,015-003,U.S. Congress,01,DEM,Randi White,57,6,20,5,26
+Dorchester,015-003,State Senator,37,DEM,Edmund J. Barrett,40,4,12,2,22
+Dorchester,015-003,State Senator,37,DEM,Katie G. Clendaniel,101,8,31,10,52
+Dorchester,015-003,House of Delegates,37A,DEM,Sheree Sample-Hughes,137,12,44,12,69
+Dorchester,015-003,Register of Wills,,DEM,Terry Dayton Wheatley,130,12,40,11,67
+Dorchester,015-003,Judge Orphans' Court,001,DEM,Jerome Junior Harris,103,10,26,11,56
+Dorchester,015-003,Judge Orphans' Court,001,DEM,Arnell Tyron Limberry,35,3,14,2,16
+Dorchester,015-003,Sheriff,,DEM,Christine LaMonica,78,10,27,9,32
+Dorchester,015-003,Sheriff,,DEM,LeRoi Robinson-Grant,63,3,17,3,40
+Dorchester,015-003,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,130,10,41,12,67
+Dorchester,015-003,Dem Cent Comm at Large,,DEM,James N. Sicks,82,10,31,5,36
+Dorchester,015-003,DEM Cent Committee,004,DEM,LeRoi Robinson-Grant,125,13,37,10,65
+Dorchester,015-004,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,0,0,0,0,0
+Dorchester,015-004,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,0,0,0,0,0
+Dorchester,015-004,Comptroller,,DEM,Brooke Elizabeth Lierman,0,0,0,0,0
+Dorchester,015-004,Attorney General,,DEM,Anthony G. Brown,0,0,0,0,0
+Dorchester,015-004,U.S. Congress,01,DEM,Victor Allen Guidice,0,0,0,0,0
+Dorchester,015-004,U.S. Congress,01,DEM,Dan Schwartz,0,0,0,0,0
+Dorchester,015-004,U.S. Congress,01,DEM,George Walish,0,0,0,0,0
+Dorchester,015-004,U.S. Congress,01,DEM,Randi White,0,0,0,0,0
+Dorchester,015-004,State Senator,37,DEM,Edmund J. Barrett,0,0,0,0,0
+Dorchester,015-004,State Senator,37,DEM,Katie G. Clendaniel,0,0,0,0,0
+Dorchester,015-004,House of Delegates,37B,DEM,Marco Antonio Garcia,0,0,0,0,0
+Dorchester,015-004,House of Delegates,37B,DEM,Michele W. Johnson,0,0,0,0,0
+Dorchester,015-004,Register of Wills,,DEM,Terry Dayton Wheatley,0,0,0,0,0
+Dorchester,015-004,Judge Orphans' Court,002,DEM,Benjamin James Cullen,0,0,0,0,0
+Dorchester,015-004,Judge Orphans' Court,002,DEM,Amy J. Sareen,0,0,0,0,0
+Dorchester,015-004,Sheriff,,DEM,Christine LaMonica,0,0,0,0,0
+Dorchester,015-004,Sheriff,,DEM,LeRoi Robinson-Grant,0,0,0,0,0
+Dorchester,015-004,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,0,0,0,0,0
+Dorchester,015-004,Dem Cent Comm at Large,,DEM,James N. Sicks,0,0,0,0,0
+Dorchester,015-004,DEM Cent Committee,004,DEM,LeRoi Robinson-Grant,0,0,0,0,0
+Dorchester,016-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,6,1,0,2,3
+Dorchester,016-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,20,3,5,8,4
+Dorchester,016-001,Comptroller,,DEM,Brooke Elizabeth Lierman,22,4,3,8,7
+Dorchester,016-001,Attorney General,,DEM,Anthony G. Brown,22,4,3,7,8
+Dorchester,016-001,U.S. Congress,01,DEM,Victor Allen Guidice,0,0,0,0,0
+Dorchester,016-001,U.S. Congress,01,DEM,Dan Schwartz,15,2,1,5,7
+Dorchester,016-001,U.S. Congress,01,DEM,George Walish,0,0,0,0,0
+Dorchester,016-001,U.S. Congress,01,DEM,Randi White,8,2,2,3,1
+Dorchester,016-001,State Senator,37,DEM,Edmund J. Barrett,3,0,1,2,0
+Dorchester,016-001,State Senator,37,DEM,Katie G. Clendaniel,23,4,4,8,7
+Dorchester,016-001,House of Delegates,37B,DEM,Marco Antonio Garcia,18,4,3,6,5
+Dorchester,016-001,House of Delegates,37B,DEM,Michele W. Johnson,22,4,4,8,6
+Dorchester,016-001,County Council,001,DEM,"David Wayne Beverley, II",21,4,3,7,7
+Dorchester,016-001,Register of Wills,,DEM,Terry Dayton Wheatley,23,4,3,8,8
+Dorchester,016-001,Judge Orphans' Court,002,DEM,Benjamin James Cullen,21,3,3,7,8
+Dorchester,016-001,Judge Orphans' Court,002,DEM,Amy J. Sareen,19,4,3,7,5
+Dorchester,016-001,Sheriff,,DEM,Christine LaMonica,17,3,3,6,5
+Dorchester,016-001,Sheriff,,DEM,LeRoi Robinson-Grant,2,1,0,0,1
+Dorchester,016-001,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,17,4,4,4,5
+Dorchester,016-001,Dem Cent Comm at Large,,DEM,James N. Sicks,14,3,3,3,5
+Dorchester,016-001,DEM Cent Committee,001,DEM,Gregory Meekins,22,4,5,6,7
+Dorchester,017-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,2,1,0,0,1
+Dorchester,017-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,15,3,0,3,9
+Dorchester,017-001,Comptroller,,DEM,Brooke Elizabeth Lierman,14,3,0,3,8
+Dorchester,017-001,Attorney General,,DEM,Anthony G. Brown,14,3,0,3,8
+Dorchester,017-001,U.S. Congress,01,DEM,Victor Allen Guidice,2,1,0,0,1
+Dorchester,017-001,U.S. Congress,01,DEM,Dan Schwartz,3,0,0,0,3
+Dorchester,017-001,U.S. Congress,01,DEM,George Walish,4,2,0,1,1
+Dorchester,017-001,U.S. Congress,01,DEM,Randi White,6,1,0,0,5
+Dorchester,017-001,State Senator,37,DEM,Edmund J. Barrett,5,1,0,1,3
+Dorchester,017-001,State Senator,37,DEM,Katie G. Clendaniel,11,3,0,1,7
+Dorchester,017-001,House of Delegates,37A,DEM,Sheree Sample-Hughes,18,4,0,3,11
+Dorchester,017-001,County Council,005,DEM,Christopher Luke Posko,2,2,0,0,0
+Dorchester,017-001,County Council,005,DEM,"Semuel Thompson, Jr.",13,2,0,1,10
+Dorchester,017-001,Register of Wills,,DEM,Terry Dayton Wheatley,15,4,0,3,8
+Dorchester,017-001,Judge Orphans' Court,001,DEM,Jerome Junior Harris,12,3,0,1,8
+Dorchester,017-001,Judge Orphans' Court,001,DEM,Arnell Tyron Limberry,3,1,0,0,2
+Dorchester,017-001,Sheriff,,DEM,Christine LaMonica,11,2,0,1,8
+Dorchester,017-001,Sheriff,,DEM,LeRoi Robinson-Grant,3,1,0,0,2
+Dorchester,017-001,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,16,3,0,3,10
+Dorchester,017-001,Dem Cent Comm at Large,,DEM,James N. Sicks,7,2,0,2,3
+Dorchester,017-001,DEM Cent Committee,005,DEM,Christopher Luke Posko,17,4,0,3,10
+Dorchester,017-002,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,3,0,0,0,3
+Dorchester,017-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,0,0,0,0,0
+Dorchester,017-002,Comptroller,,DEM,Brooke Elizabeth Lierman,3,0,0,0,3
+Dorchester,017-002,Attorney General,,DEM,Anthony G. Brown,3,0,0,0,3
+Dorchester,017-002,U.S. Congress,01,DEM,Victor Allen Guidice,0,0,0,0,0
+Dorchester,017-002,U.S. Congress,01,DEM,Dan Schwartz,2,0,0,0,2
+Dorchester,017-002,U.S. Congress,01,DEM,George Walish,1,0,0,0,1
+Dorchester,017-002,U.S. Congress,01,DEM,Randi White,0,0,0,0,0
+Dorchester,017-002,State Senator,37,DEM,Edmund J. Barrett,0,0,0,0,0
+Dorchester,017-002,State Senator,37,DEM,Katie G. Clendaniel,3,0,0,0,3
+Dorchester,017-002,House of Delegates,37B,DEM,Marco Antonio Garcia,2,0,0,0,2
+Dorchester,017-002,House of Delegates,37B,DEM,Michele W. Johnson,3,0,0,0,3
+Dorchester,017-002,County Council,005,DEM,Christopher Luke Posko,1,0,0,0,1
+Dorchester,017-002,County Council,005,DEM,"Semuel Thompson, Jr.",1,0,0,0,1
+Dorchester,017-002,Register of Wills,,DEM,Terry Dayton Wheatley,2,0,0,0,2
+Dorchester,017-002,Judge Orphans' Court,002,DEM,Benjamin James Cullen,1,0,0,0,1
+Dorchester,017-002,Judge Orphans' Court,002,DEM,Amy J. Sareen,1,0,0,0,1
+Dorchester,017-002,Sheriff,,DEM,Christine LaMonica,2,0,0,0,2
+Dorchester,017-002,Sheriff,,DEM,LeRoi Robinson-Grant,0,0,0,0,0
+Dorchester,017-002,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,0,0,0,0,0
+Dorchester,017-002,Dem Cent Comm at Large,,DEM,James N. Sicks,0,0,0,0,0
+Dorchester,017-002,DEM Cent Committee,005,DEM,Christopher Luke Posko,1,0,0,0,1
+Dorchester,018-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,0,0,0,0,0
+Dorchester,018-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,2,0,0,1,1
+Dorchester,018-001,Comptroller,,DEM,Brooke Elizabeth Lierman,2,0,0,1,1
+Dorchester,018-001,Attorney General,,DEM,Anthony G. Brown,2,0,0,1,1
+Dorchester,018-001,U.S. Congress,01,DEM,Victor Allen Guidice,0,0,0,0,0
+Dorchester,018-001,U.S. Congress,01,DEM,Dan Schwartz,0,0,0,0,0
+Dorchester,018-001,U.S. Congress,01,DEM,George Walish,0,0,0,0,0
+Dorchester,018-001,U.S. Congress,01,DEM,Randi White,1,0,0,1,0
+Dorchester,018-001,State Senator,37,DEM,Edmund J. Barrett,1,0,0,1,0
+Dorchester,018-001,State Senator,37,DEM,Katie G. Clendaniel,1,0,0,0,1
+Dorchester,018-001,House of Delegates,37B,DEM,Marco Antonio Garcia,2,0,0,1,1
+Dorchester,018-001,House of Delegates,37B,DEM,Michele W. Johnson,2,0,0,1,1
+Dorchester,018-001,County Council,001,DEM,"David Wayne Beverley, II",2,0,0,1,1
+Dorchester,018-001,Register of Wills,,DEM,Terry Dayton Wheatley,2,0,0,1,1
+Dorchester,018-001,Judge Orphans' Court,002,DEM,Benjamin James Cullen,2,0,0,1,1
+Dorchester,018-001,Judge Orphans' Court,002,DEM,Amy J. Sareen,2,0,0,1,1
+Dorchester,018-001,Sheriff,,DEM,Christine LaMonica,1,0,0,0,1
+Dorchester,018-001,Sheriff,,DEM,LeRoi Robinson-Grant,1,0,0,1,0
+Dorchester,018-001,Dem Cent Comm at Large,,DEM,Sydney Bradner-Jacobs,2,0,0,1,1
+Dorchester,018-001,Dem Cent Comm at Large,,DEM,James N. Sicks,2,0,0,1,1
+Dorchester,018-001,DEM Cent Committee,001,DEM,Gregory Meekins,2,0,0,1,1
+Dorchester,001-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",17,2,3,0,12
+Dorchester,001-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,1,0,0,0,1
+Dorchester,001-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,143,14,2,9,118
+Dorchester,001-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",39,8,1,1,29
+Dorchester,001-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Dorchester,001-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,5,0,1,1,3
+Dorchester,001-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,4,0,0,0,4
+Dorchester,001-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",3,0,0,0,3
+Dorchester,001-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,8,0,1,1,6
+Dorchester,001-001,Comptroller,,REP,Sonya Dunn,166,21,4,7,134
+Dorchester,001-001,Attorney General,,REP,"James B. Rutledge, III",166,21,3,6,136
+Dorchester,001-001,U.S. Congress,01,REP,Chris Bruneau,29,2,2,2,23
+Dorchester,001-001,U.S. Congress,01,REP,Andy Harris,193,21,6,11,155
+Dorchester,001-001,State Senator,37,REP,Johnny Mautz,193,22,5,8,158
+Dorchester,001-001,House of Delegates,37B,REP,Chris Adams,178,22,5,8,143
+Dorchester,001-001,House of Delegates,37B,REP,Tom Hutchinson,163,21,4,6,132
+Dorchester,001-001,County Council,005,REP,Mike Detmer,180,22,4,8,146
+Dorchester,001-001,State's Attorney,,REP,Kenneth E. Thalheimer,162,20,4,7,131
+Dorchester,001-001,Clerk Circuit Court,,REP,Amy J. Craig,170,21,4,7,138
+Dorchester,001-001,Register of Wills,,REP,Andrew D. Citrone,66,5,0,6,55
+Dorchester,001-001,Register of Wills,,REP,"Walter ""Dan"" Kurth",102,13,4,5,80
+Dorchester,001-001,Judge Orphans' Court,002,REP,Bernie Dryden,142,18,3,7,114
+Dorchester,001-001,Judge Orphans' Court,002,REP,Don Murphy,156,20,4,6,126
+Dorchester,001-001,Sheriff,,REP,Mark K. Lewis,164,17,5,9,133
+Dorchester,001-001,Sheriff,,REP,"James W. Phillips, Jr.",59,7,1,5,46
+Dorchester,001-001,REP Cent Committee,,REP,"Buddy Bloom, III",125,17,2,3,103
+Dorchester,001-001,REP Cent Committee,,REP,Ted Bryant,96,11,2,3,80
+Dorchester,001-001,REP Cent Committee,,REP,"David Cooper, II",94,8,2,3,81
+Dorchester,001-001,REP Cent Committee,,REP,Mike Diaz,119,11,1,7,100
+Dorchester,001-001,REP Cent Committee,,REP,Michael R. Dodd,129,16,2,8,103
+Dorchester,001-001,REP Cent Committee,,REP,Benjamin C. Doyle,108,13,3,4,88
+Dorchester,001-001,REP Cent Committee,,REP,Janet M. Livingston,91,11,2,6,72
+Dorchester,001-001,REP Cent Committee,,REP,Richard Newcomb,115,8,3,5,99
+Dorchester,001-001,REP Cent Committee,,REP,"John J. Rigney, Jr.",66,5,0,2,59
+Dorchester,001-001,REP Cent Committee,,REP,Tracy Simmons Taylor,101,11,4,5,81
+Dorchester,001-001,REP Cent Committee,,REP,Debbie Tribble,75,10,2,5,58
+Dorchester,001-001,REP Cent Committee,,REP,Lindsay Mydra Wheatley,97,9,2,4,82
+Dorchester,002-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",14,4,0,2,8
+Dorchester,002-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,2,1,0,0,1
+Dorchester,002-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,202,31,5,7,159
+Dorchester,002-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",19,2,1,1,15
+Dorchester,002-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Dorchester,002-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,3,2,0,0,1
+Dorchester,002-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,3,0,0,0,3
+Dorchester,002-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",2,0,0,1,1
+Dorchester,002-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,7,2,0,0,5
+Dorchester,002-001,Comptroller,,REP,Sonya Dunn,178,31,3,7,137
+Dorchester,002-001,Attorney General,,REP,"James B. Rutledge, III",178,30,4,7,137
+Dorchester,002-001,U.S. Congress,01,REP,Chris Bruneau,25,4,2,2,17
+Dorchester,002-001,U.S. Congress,01,REP,Andy Harris,227,37,6,9,175
+Dorchester,002-001,State Senator,37,REP,Johnny Mautz,228,39,5,10,174
+Dorchester,002-001,House of Delegates,37B,REP,Chris Adams,171,30,4,9,128
+Dorchester,002-001,House of Delegates,37B,REP,Tom Hutchinson,187,36,3,9,139
+Dorchester,002-001,County Council,004,REP,Lenny Pfeffer,205,36,4,10,155
+Dorchester,002-001,State's Attorney,,REP,Kenneth E. Thalheimer,182,34,3,7,138
+Dorchester,002-001,Clerk Circuit Court,,REP,Amy J. Craig,208,35,5,10,158
+Dorchester,002-001,Register of Wills,,REP,Andrew D. Citrone,66,12,1,3,50
+Dorchester,002-001,Register of Wills,,REP,"Walter ""Dan"" Kurth",113,19,3,6,85
+Dorchester,002-001,Judge Orphans' Court,002,REP,Bernie Dryden,138,27,3,8,100
+Dorchester,002-001,Judge Orphans' Court,002,REP,Don Murphy,161,29,3,8,121
+Dorchester,002-001,Sheriff,,REP,Mark K. Lewis,191,36,5,6,144
+Dorchester,002-001,Sheriff,,REP,"James W. Phillips, Jr.",76,7,3,5,61
+Dorchester,002-001,REP Cent Committee,,REP,"Buddy Bloom, III",127,21,4,6,96
+Dorchester,002-001,REP Cent Committee,,REP,Ted Bryant,74,12,2,4,56
+Dorchester,002-001,REP Cent Committee,,REP,"David Cooper, II",62,11,0,3,48
+Dorchester,002-001,REP Cent Committee,,REP,Mike Diaz,101,14,1,5,81
+Dorchester,002-001,REP Cent Committee,,REP,Michael R. Dodd,136,27,3,5,101
+Dorchester,002-001,REP Cent Committee,,REP,Benjamin C. Doyle,117,22,2,5,88
+Dorchester,002-001,REP Cent Committee,,REP,Janet M. Livingston,84,17,0,6,61
+Dorchester,002-001,REP Cent Committee,,REP,Richard Newcomb,98,15,2,7,74
+Dorchester,002-001,REP Cent Committee,,REP,"John J. Rigney, Jr.",48,8,1,4,35
+Dorchester,002-001,REP Cent Committee,,REP,Tracy Simmons Taylor,110,23,3,6,78
+Dorchester,002-001,REP Cent Committee,,REP,Debbie Tribble,63,12,1,5,45
+Dorchester,002-001,REP Cent Committee,,REP,Lindsay Mydra Wheatley,86,19,4,4,59
+Dorchester,002-002,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",5,1,0,2,2
+Dorchester,002-002,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,1,0,0,0,1
+Dorchester,002-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,72,18,0,2,52
+Dorchester,002-002,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",14,0,1,1,12
+Dorchester,002-002,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Dorchester,002-002,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,3,1,0,0,2
+Dorchester,002-002,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,2,0,0,1,1
+Dorchester,002-002,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",0,0,0,0,0
+Dorchester,002-002,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,3,0,0,1,2
+Dorchester,002-002,Comptroller,,REP,Sonya Dunn,79,14,1,5,59
+Dorchester,002-002,Attorney General,,REP,"James B. Rutledge, III",78,14,1,5,58
+Dorchester,002-002,U.S. Congress,01,REP,Chris Bruneau,11,1,0,2,8
+Dorchester,002-002,U.S. Congress,01,REP,Andy Harris,91,19,1,6,65
+Dorchester,002-002,State Senator,37,REP,Johnny Mautz,88,17,1,5,65
+Dorchester,002-002,County Council,004,REP,Lenny Pfeffer,84,14,1,6,63
+Dorchester,002-002,State's Attorney,,REP,Kenneth E. Thalheimer,82,16,1,5,60
+Dorchester,002-002,Clerk Circuit Court,,REP,Amy J. Craig,83,17,1,5,60
+Dorchester,002-002,Register of Wills,,REP,Andrew D. Citrone,47,7,1,2,37
+Dorchester,002-002,Register of Wills,,REP,"Walter ""Dan"" Kurth",38,7,0,4,27
+Dorchester,002-002,Sheriff,,REP,Mark K. Lewis,85,19,1,6,59
+Dorchester,002-002,Sheriff,,REP,"James W. Phillips, Jr.",19,1,0,2,16
+Dorchester,002-002,REP Cent Committee,,REP,"Buddy Bloom, III",58,14,0,4,40
+Dorchester,002-002,REP Cent Committee,,REP,Ted Bryant,26,4,0,1,21
+Dorchester,002-002,REP Cent Committee,,REP,"David Cooper, II",35,4,1,4,26
+Dorchester,002-002,REP Cent Committee,,REP,Mike Diaz,47,7,0,6,34
+Dorchester,002-002,REP Cent Committee,,REP,Michael R. Dodd,59,13,0,4,42
+Dorchester,002-002,REP Cent Committee,,REP,Benjamin C. Doyle,55,11,0,4,40
+Dorchester,002-002,REP Cent Committee,,REP,Janet M. Livingston,29,3,1,1,24
+Dorchester,002-002,REP Cent Committee,,REP,Richard Newcomb,47,8,0,4,35
+Dorchester,002-002,REP Cent Committee,,REP,"John J. Rigney, Jr.",22,3,0,2,17
+Dorchester,002-002,REP Cent Committee,,REP,Tracy Simmons Taylor,50,11,0,3,36
+Dorchester,002-002,REP Cent Committee,,REP,Debbie Tribble,30,4,1,3,22
+Dorchester,002-002,REP Cent Committee,,REP,Lindsay Mydra Wheatley,42,8,0,2,32
+Dorchester,002-003,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",3,1,0,0,2
+Dorchester,002-003,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,1,0,0,0,1
+Dorchester,002-003,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,36,4,0,2,30
+Dorchester,002-003,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",6,2,0,2,2
+Dorchester,002-003,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,1,1,0,0,0
+Dorchester,002-003,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,0,0,0,0,0
+Dorchester,002-003,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,0,0,0,0,0
+Dorchester,002-003,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",0,0,0,0,0
+Dorchester,002-003,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,1,0,0,0,1
+Dorchester,002-003,Comptroller,,REP,Sonya Dunn,30,6,0,3,21
+Dorchester,002-003,Attorney General,,REP,"James B. Rutledge, III",33,7,0,3,23
+Dorchester,002-003,U.S. Congress,01,REP,Chris Bruneau,6,2,0,0,4
+Dorchester,002-003,U.S. Congress,01,REP,Andy Harris,41,7,0,3,31
+Dorchester,002-003,State Senator,37,REP,Johnny Mautz,44,9,0,3,32
+Dorchester,002-003,House of Delegates,37B,REP,Chris Adams,32,9,0,2,21
+Dorchester,002-003,House of Delegates,37B,REP,Tom Hutchinson,36,8,0,2,26
+Dorchester,002-003,County Council,005,REP,Mike Detmer,40,9,0,2,29
+Dorchester,002-003,State's Attorney,,REP,Kenneth E. Thalheimer,35,8,0,3,24
+Dorchester,002-003,Clerk Circuit Court,,REP,Amy J. Craig,42,9,0,3,30
+Dorchester,002-003,Register of Wills,,REP,Andrew D. Citrone,10,4,0,0,6
+Dorchester,002-003,Register of Wills,,REP,"Walter ""Dan"" Kurth",28,4,0,3,21
+Dorchester,002-003,Judge Orphans' Court,002,REP,Bernie Dryden,26,8,0,2,16
+Dorchester,002-003,Judge Orphans' Court,002,REP,Don Murphy,29,7,0,3,19
+Dorchester,002-003,Sheriff,,REP,Mark K. Lewis,32,5,0,3,24
+Dorchester,002-003,Sheriff,,REP,"James W. Phillips, Jr.",18,4,0,1,13
+Dorchester,002-003,REP Cent Committee,,REP,"Buddy Bloom, III",26,4,0,3,19
+Dorchester,002-003,REP Cent Committee,,REP,Ted Bryant,21,3,0,2,16
+Dorchester,002-003,REP Cent Committee,,REP,"David Cooper, II",17,4,0,2,11
+Dorchester,002-003,REP Cent Committee,,REP,Mike Diaz,23,6,0,3,14
+Dorchester,002-003,REP Cent Committee,,REP,Michael R. Dodd,25,4,0,3,18
+Dorchester,002-003,REP Cent Committee,,REP,Benjamin C. Doyle,22,5,0,2,15
+Dorchester,002-003,REP Cent Committee,,REP,Janet M. Livingston,19,4,0,2,13
+Dorchester,002-003,REP Cent Committee,,REP,Richard Newcomb,21,4,0,3,14
+Dorchester,002-003,REP Cent Committee,,REP,"John J. Rigney, Jr.",9,2,0,1,6
+Dorchester,002-003,REP Cent Committee,,REP,Tracy Simmons Taylor,17,4,0,0,13
+Dorchester,002-003,REP Cent Committee,,REP,Debbie Tribble,10,4,0,0,6
+Dorchester,002-003,REP Cent Committee,,REP,Lindsay Mydra Wheatley,14,3,0,1,10
+Dorchester,002-004,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",2,0,0,0,2
+Dorchester,002-004,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,1,1,0,0,0
+Dorchester,002-004,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,37,4,0,3,30
+Dorchester,002-004,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",10,2,0,0,8
+Dorchester,002-004,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Dorchester,002-004,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,2,0,0,0,2
+Dorchester,002-004,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,0,0,0,0,0
+Dorchester,002-004,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",0,0,0,0,0
+Dorchester,002-004,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,1,1,0,0,0
+Dorchester,002-004,Comptroller,,REP,Sonya Dunn,40,5,0,3,32
+Dorchester,002-004,Attorney General,,REP,"James B. Rutledge, III",38,3,0,3,32
+Dorchester,002-004,U.S. Congress,01,REP,Chris Bruneau,5,3,0,0,2
+Dorchester,002-004,U.S. Congress,01,REP,Andy Harris,47,5,0,3,39
+Dorchester,002-004,State Senator,37,REP,Johnny Mautz,45,5,0,3,37
+Dorchester,002-004,County Council,005,REP,Mike Detmer,42,5,0,2,35
+Dorchester,002-004,State's Attorney,,REP,Kenneth E. Thalheimer,39,5,0,3,31
+Dorchester,002-004,Clerk Circuit Court,,REP,Amy J. Craig,41,5,0,3,33
+Dorchester,002-004,Register of Wills,,REP,Andrew D. Citrone,17,2,0,0,15
+Dorchester,002-004,Register of Wills,,REP,"Walter ""Dan"" Kurth",24,4,0,2,18
+Dorchester,002-004,Sheriff,,REP,Mark K. Lewis,39,7,0,3,29
+Dorchester,002-004,Sheriff,,REP,"James W. Phillips, Jr.",15,1,0,0,14
+Dorchester,002-004,REP Cent Committee,,REP,"Buddy Bloom, III",32,3,0,3,26
+Dorchester,002-004,REP Cent Committee,,REP,Ted Bryant,12,1,0,0,11
+Dorchester,002-004,REP Cent Committee,,REP,"David Cooper, II",15,2,0,1,12
+Dorchester,002-004,REP Cent Committee,,REP,Mike Diaz,22,5,0,0,17
+Dorchester,002-004,REP Cent Committee,,REP,Michael R. Dodd,36,7,0,2,27
+Dorchester,002-004,REP Cent Committee,,REP,Benjamin C. Doyle,30,4,0,0,26
+Dorchester,002-004,REP Cent Committee,,REP,Janet M. Livingston,12,2,0,0,10
+Dorchester,002-004,REP Cent Committee,,REP,Richard Newcomb,22,3,0,1,18
+Dorchester,002-004,REP Cent Committee,,REP,"John J. Rigney, Jr.",10,1,0,0,9
+Dorchester,002-004,REP Cent Committee,,REP,Tracy Simmons Taylor,26,5,0,2,19
+Dorchester,002-004,REP Cent Committee,,REP,Debbie Tribble,16,3,0,1,12
+Dorchester,002-004,REP Cent Committee,,REP,Lindsay Mydra Wheatley,24,4,0,1,19
+Dorchester,002-005,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",2,0,0,0,2
+Dorchester,002-005,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,0,0,0,0,0
+Dorchester,002-005,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,35,4,0,2,29
+Dorchester,002-005,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",2,0,0,2,0
+Dorchester,002-005,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,1,0,0,0,1
+Dorchester,002-005,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,0,0,0,0,0
+Dorchester,002-005,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,0,0,0,0,0
+Dorchester,002-005,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",1,0,0,0,1
+Dorchester,002-005,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,2,2,0,0,0
+Dorchester,002-005,Comptroller,,REP,Sonya Dunn,31,6,0,2,23
+Dorchester,002-005,Attorney General,,REP,"James B. Rutledge, III",32,6,0,2,24
+Dorchester,002-005,U.S. Congress,01,REP,Chris Bruneau,4,0,0,0,4
+Dorchester,002-005,U.S. Congress,01,REP,Andy Harris,37,6,0,4,27
+Dorchester,002-005,State Senator,37,REP,Johnny Mautz,35,6,0,2,27
+Dorchester,002-005,House of Delegates,37B,REP,Chris Adams,28,6,0,2,20
+Dorchester,002-005,House of Delegates,37B,REP,Tom Hutchinson,29,6,0,1,22
+Dorchester,002-005,County Council,004,REP,Lenny Pfeffer,32,6,0,2,24
+Dorchester,002-005,State's Attorney,,REP,Kenneth E. Thalheimer,31,6,0,2,23
+Dorchester,002-005,Clerk Circuit Court,,REP,Amy J. Craig,32,6,0,2,24
+Dorchester,002-005,Register of Wills,,REP,Andrew D. Citrone,17,2,0,2,13
+Dorchester,002-005,Register of Wills,,REP,"Walter ""Dan"" Kurth",18,3,0,0,15
+Dorchester,002-005,Judge Orphans' Court,002,REP,Bernie Dryden,26,4,0,1,21
+Dorchester,002-005,Judge Orphans' Court,002,REP,Don Murphy,26,5,0,2,19
+Dorchester,002-005,Sheriff,,REP,Mark K. Lewis,30,3,0,4,23
+Dorchester,002-005,Sheriff,,REP,"James W. Phillips, Jr.",13,3,0,0,10
+Dorchester,002-005,REP Cent Committee,,REP,"Buddy Bloom, III",21,5,0,1,15
+Dorchester,002-005,REP Cent Committee,,REP,Ted Bryant,19,3,0,1,15
+Dorchester,002-005,REP Cent Committee,,REP,"David Cooper, II",18,4,0,1,13
+Dorchester,002-005,REP Cent Committee,,REP,Mike Diaz,23,4,0,1,18
+Dorchester,002-005,REP Cent Committee,,REP,Michael R. Dodd,26,5,0,1,20
+Dorchester,002-005,REP Cent Committee,,REP,Benjamin C. Doyle,29,5,0,2,22
+Dorchester,002-005,REP Cent Committee,,REP,Janet M. Livingston,14,4,0,0,10
+Dorchester,002-005,REP Cent Committee,,REP,Richard Newcomb,17,4,0,1,12
+Dorchester,002-005,REP Cent Committee,,REP,"John J. Rigney, Jr.",10,2,0,0,8
+Dorchester,002-005,REP Cent Committee,,REP,Tracy Simmons Taylor,16,2,0,1,13
+Dorchester,002-005,REP Cent Committee,,REP,Debbie Tribble,7,1,0,0,6
+Dorchester,002-005,REP Cent Committee,,REP,Lindsay Mydra Wheatley,13,3,0,1,9
+Dorchester,003-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",2,0,0,0,2
+Dorchester,003-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,0,0,0,0,0
+Dorchester,003-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,31,2,0,1,28
+Dorchester,003-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",9,0,0,1,8
+Dorchester,003-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,1,0,0,0,1
+Dorchester,003-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,0,0,0,0,0
+Dorchester,003-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,1,0,0,0,1
+Dorchester,003-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",2,1,0,0,1
+Dorchester,003-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,3,0,0,2,1
+Dorchester,003-001,Comptroller,,REP,Sonya Dunn,31,3,0,2,26
+Dorchester,003-001,Attorney General,,REP,"James B. Rutledge, III",31,3,0,2,26
+Dorchester,003-001,U.S. Congress,01,REP,Chris Bruneau,7,0,0,3,4
+Dorchester,003-001,U.S. Congress,01,REP,Andy Harris,42,4,0,1,37
+Dorchester,003-001,State Senator,37,REP,Johnny Mautz,44,3,0,3,38
+Dorchester,003-001,House of Delegates,37B,REP,Chris Adams,29,2,0,2,25
+Dorchester,003-001,House of Delegates,37B,REP,Tom Hutchinson,30,2,0,1,27
+Dorchester,003-001,County Council,005,REP,Mike Detmer,42,4,0,3,35
+Dorchester,003-001,State's Attorney,,REP,Kenneth E. Thalheimer,32,3,0,2,27
+Dorchester,003-001,Clerk Circuit Court,,REP,Amy J. Craig,41,3,0,2,36
+Dorchester,003-001,Register of Wills,,REP,Andrew D. Citrone,16,1,0,2,13
+Dorchester,003-001,Register of Wills,,REP,"Walter ""Dan"" Kurth",25,1,0,1,23
+Dorchester,003-001,Judge Orphans' Court,002,REP,Bernie Dryden,24,2,0,2,20
+Dorchester,003-001,Judge Orphans' Court,002,REP,Don Murphy,28,2,0,1,25
+Dorchester,003-001,Sheriff,,REP,Mark K. Lewis,32,3,0,1,28
+Dorchester,003-001,Sheriff,,REP,"James W. Phillips, Jr.",18,0,0,1,17
+Dorchester,003-001,REP Cent Committee,,REP,"Buddy Bloom, III",18,1,0,1,16
+Dorchester,003-001,REP Cent Committee,,REP,Ted Bryant,24,1,0,3,20
+Dorchester,003-001,REP Cent Committee,,REP,"David Cooper, II",14,1,0,0,13
+Dorchester,003-001,REP Cent Committee,,REP,Mike Diaz,16,2,0,1,13
+Dorchester,003-001,REP Cent Committee,,REP,Michael R. Dodd,17,2,0,1,14
+Dorchester,003-001,REP Cent Committee,,REP,Benjamin C. Doyle,14,1,0,2,11
+Dorchester,003-001,REP Cent Committee,,REP,Janet M. Livingston,8,2,0,0,6
+Dorchester,003-001,REP Cent Committee,,REP,Richard Newcomb,17,2,0,1,14
+Dorchester,003-001,REP Cent Committee,,REP,"John J. Rigney, Jr.",7,0,0,0,7
+Dorchester,003-001,REP Cent Committee,,REP,Tracy Simmons Taylor,14,2,0,1,11
+Dorchester,003-001,REP Cent Committee,,REP,Debbie Tribble,11,1,0,1,9
+Dorchester,003-001,REP Cent Committee,,REP,Lindsay Mydra Wheatley,15,1,0,1,13
+Dorchester,003-002,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",4,1,0,0,3
+Dorchester,003-002,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,0,0,0,0,0
+Dorchester,003-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,39,6,0,2,31
+Dorchester,003-002,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",12,1,0,0,11
+Dorchester,003-002,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Dorchester,003-002,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,1,0,0,0,1
+Dorchester,003-002,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,0,0,0,0,0
+Dorchester,003-002,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",1,0,0,0,1
+Dorchester,003-002,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,1,0,0,1,0
+Dorchester,003-002,Comptroller,,REP,Sonya Dunn,43,5,0,3,35
+Dorchester,003-002,Attorney General,,REP,"James B. Rutledge, III",43,5,0,3,35
+Dorchester,003-002,U.S. Congress,01,REP,Chris Bruneau,7,0,0,1,6
+Dorchester,003-002,U.S. Congress,01,REP,Andy Harris,51,8,0,3,40
+Dorchester,003-002,State Senator,37,REP,Johnny Mautz,53,7,0,4,42
+Dorchester,003-002,County Council,005,REP,Mike Detmer,54,8,0,4,42
+Dorchester,003-002,State's Attorney,,REP,Kenneth E. Thalheimer,42,5,0,2,35
+Dorchester,003-002,Clerk Circuit Court,,REP,Amy J. Craig,51,7,0,4,40
+Dorchester,003-002,Register of Wills,,REP,Andrew D. Citrone,21,1,0,2,18
+Dorchester,003-002,Register of Wills,,REP,"Walter ""Dan"" Kurth",22,2,0,2,18
+Dorchester,003-002,Sheriff,,REP,Mark K. Lewis,43,7,0,3,33
+Dorchester,003-002,Sheriff,,REP,"James W. Phillips, Jr.",18,1,0,2,15
+Dorchester,003-002,REP Cent Committee,,REP,"Buddy Bloom, III",24,2,0,1,21
+Dorchester,003-002,REP Cent Committee,,REP,Ted Bryant,31,1,0,2,28
+Dorchester,003-002,REP Cent Committee,,REP,"David Cooper, II",17,2,0,0,15
+Dorchester,003-002,REP Cent Committee,,REP,Mike Diaz,17,2,0,2,13
+Dorchester,003-002,REP Cent Committee,,REP,Michael R. Dodd,28,7,0,2,19
+Dorchester,003-002,REP Cent Committee,,REP,Benjamin C. Doyle,32,4,0,1,27
+Dorchester,003-002,REP Cent Committee,,REP,Janet M. Livingston,19,2,0,1,16
+Dorchester,003-002,REP Cent Committee,,REP,Richard Newcomb,31,2,0,2,27
+Dorchester,003-002,REP Cent Committee,,REP,"John J. Rigney, Jr.",13,2,0,0,11
+Dorchester,003-002,REP Cent Committee,,REP,Tracy Simmons Taylor,30,5,0,2,23
+Dorchester,003-002,REP Cent Committee,,REP,Debbie Tribble,22,3,0,2,17
+Dorchester,003-002,REP Cent Committee,,REP,Lindsay Mydra Wheatley,28,4,0,2,22
+Dorchester,003-003,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",0,0,0,0,0
+Dorchester,003-003,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,0,0,0,0,0
+Dorchester,003-003,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,4,0,0,0,4
+Dorchester,003-003,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",0,0,0,0,0
+Dorchester,003-003,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Dorchester,003-003,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,0,0,0,0,0
+Dorchester,003-003,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,0,0,0,0,0
+Dorchester,003-003,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",0,0,0,0,0
+Dorchester,003-003,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,0,0,0,0,0
+Dorchester,003-003,Comptroller,,REP,Sonya Dunn,3,0,0,0,3
+Dorchester,003-003,Attorney General,,REP,"James B. Rutledge, III",3,0,0,0,3
+Dorchester,003-003,U.S. Congress,01,REP,Chris Bruneau,0,0,0,0,0
+Dorchester,003-003,U.S. Congress,01,REP,Andy Harris,5,0,0,0,5
+Dorchester,003-003,State Senator,37,REP,Johnny Mautz,5,0,0,0,5
+Dorchester,003-003,House of Delegates,37B,REP,Chris Adams,4,0,0,0,4
+Dorchester,003-003,House of Delegates,37B,REP,Tom Hutchinson,4,0,0,0,4
+Dorchester,003-003,County Council,005,REP,Mike Detmer,5,0,0,0,5
+Dorchester,003-003,State's Attorney,,REP,Kenneth E. Thalheimer,3,0,0,0,3
+Dorchester,003-003,Clerk Circuit Court,,REP,Amy J. Craig,4,0,0,0,4
+Dorchester,003-003,Register of Wills,,REP,Andrew D. Citrone,2,0,0,0,2
+Dorchester,003-003,Register of Wills,,REP,"Walter ""Dan"" Kurth",1,0,0,0,1
+Dorchester,003-003,Judge Orphans' Court,002,REP,Bernie Dryden,2,0,0,0,2
+Dorchester,003-003,Judge Orphans' Court,002,REP,Don Murphy,2,0,0,0,2
+Dorchester,003-003,Sheriff,,REP,Mark K. Lewis,0,0,0,0,0
+Dorchester,003-003,Sheriff,,REP,"James W. Phillips, Jr.",5,0,0,0,5
+Dorchester,003-003,REP Cent Committee,,REP,"Buddy Bloom, III",4,0,0,0,4
+Dorchester,003-003,REP Cent Committee,,REP,Ted Bryant,3,0,0,0,3
+Dorchester,003-003,REP Cent Committee,,REP,"David Cooper, II",3,0,0,0,3
+Dorchester,003-003,REP Cent Committee,,REP,Mike Diaz,2,0,0,0,2
+Dorchester,003-003,REP Cent Committee,,REP,Michael R. Dodd,4,0,0,0,4
+Dorchester,003-003,REP Cent Committee,,REP,Benjamin C. Doyle,3,0,0,0,3
+Dorchester,003-003,REP Cent Committee,,REP,Janet M. Livingston,3,0,0,0,3
+Dorchester,003-003,REP Cent Committee,,REP,Richard Newcomb,2,0,0,0,2
+Dorchester,003-003,REP Cent Committee,,REP,"John J. Rigney, Jr.",0,0,0,0,0
+Dorchester,003-003,REP Cent Committee,,REP,Tracy Simmons Taylor,3,0,0,0,3
+Dorchester,003-003,REP Cent Committee,,REP,Debbie Tribble,0,0,0,0,0
+Dorchester,003-003,REP Cent Committee,,REP,Lindsay Mydra Wheatley,3,0,0,0,3
+Dorchester,004-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",1,0,0,0,1
+Dorchester,004-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,0,0,0,0,0
+Dorchester,004-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,26,0,0,4,22
+Dorchester,004-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",16,1,0,0,15
+Dorchester,004-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Dorchester,004-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,0,0,0,0,0
+Dorchester,004-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,0,0,0,0,0
+Dorchester,004-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",2,0,0,0,2
+Dorchester,004-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,0,0,0,0,0
+Dorchester,004-001,Comptroller,,REP,Sonya Dunn,34,1,0,2,31
+Dorchester,004-001,Attorney General,,REP,"James B. Rutledge, III",32,1,0,2,29
+Dorchester,004-001,U.S. Congress,01,REP,Chris Bruneau,2,0,0,0,2
+Dorchester,004-001,U.S. Congress,01,REP,Andy Harris,43,1,0,4,38
+Dorchester,004-001,State Senator,37,REP,Johnny Mautz,41,1,0,2,38
+Dorchester,004-001,House of Delegates,37B,REP,Chris Adams,32,0,0,0,32
+Dorchester,004-001,House of Delegates,37B,REP,Tom Hutchinson,41,1,0,2,38
+Dorchester,004-001,County Council,001,REP,"Robert Edwin Kramer, Jr.",39,1,0,2,36
+Dorchester,004-001,State's Attorney,,REP,Kenneth E. Thalheimer,34,1,0,2,31
+Dorchester,004-001,Clerk Circuit Court,,REP,Amy J. Craig,38,0,0,2,36
+Dorchester,004-001,Register of Wills,,REP,Andrew D. Citrone,14,0,0,0,14
+Dorchester,004-001,Register of Wills,,REP,"Walter ""Dan"" Kurth",20,0,0,2,18
+Dorchester,004-001,Judge Orphans' Court,002,REP,Bernie Dryden,29,0,0,0,29
+Dorchester,004-001,Judge Orphans' Court,002,REP,Don Murphy,33,1,0,2,30
+Dorchester,004-001,Sheriff,,REP,Mark K. Lewis,28,0,0,2,26
+Dorchester,004-001,Sheriff,,REP,"James W. Phillips, Jr.",16,1,0,2,13
+Dorchester,004-001,REP Cent Committee,,REP,"Buddy Bloom, III",19,1,0,2,16
+Dorchester,004-001,REP Cent Committee,,REP,Ted Bryant,8,0,0,0,8
+Dorchester,004-001,REP Cent Committee,,REP,"David Cooper, II",4,0,0,0,4
+Dorchester,004-001,REP Cent Committee,,REP,Mike Diaz,22,1,0,2,19
+Dorchester,004-001,REP Cent Committee,,REP,Michael R. Dodd,28,1,0,2,25
+Dorchester,004-001,REP Cent Committee,,REP,Benjamin C. Doyle,23,1,0,2,20
+Dorchester,004-001,REP Cent Committee,,REP,Janet M. Livingston,36,1,0,4,31
+Dorchester,004-001,REP Cent Committee,,REP,Richard Newcomb,16,0,0,0,16
+Dorchester,004-001,REP Cent Committee,,REP,"John J. Rigney, Jr.",14,1,0,2,11
+Dorchester,004-001,REP Cent Committee,,REP,Tracy Simmons Taylor,38,1,0,2,35
+Dorchester,004-001,REP Cent Committee,,REP,Debbie Tribble,21,1,0,2,18
+Dorchester,004-001,REP Cent Committee,,REP,Lindsay Mydra Wheatley,25,1,0,2,22
+Dorchester,005-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",4,0,0,2,2
+Dorchester,005-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,1,1,0,0,0
+Dorchester,005-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,36,3,1,1,31
+Dorchester,005-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",3,1,0,0,2
+Dorchester,005-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Dorchester,005-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,1,0,0,0,1
+Dorchester,005-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,2,2,0,0,0
+Dorchester,005-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",0,0,0,0,0
+Dorchester,005-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,1,0,0,0,1
+Dorchester,005-001,Comptroller,,REP,Sonya Dunn,36,7,1,2,26
+Dorchester,005-001,Attorney General,,REP,"James B. Rutledge, III",37,6,1,2,28
+Dorchester,005-001,U.S. Congress,01,REP,Chris Bruneau,4,0,1,1,2
+Dorchester,005-001,U.S. Congress,01,REP,Andy Harris,47,7,0,2,38
+Dorchester,005-001,State Senator,37,REP,Johnny Mautz,46,7,1,2,36
+Dorchester,005-001,House of Delegates,37B,REP,Chris Adams,34,4,1,2,27
+Dorchester,005-001,House of Delegates,37B,REP,Tom Hutchinson,41,7,0,2,32
+Dorchester,005-001,County Council,001,REP,"Robert Edwin Kramer, Jr.",36,6,1,2,27
+Dorchester,005-001,State's Attorney,,REP,Kenneth E. Thalheimer,36,7,1,2,26
+Dorchester,005-001,Clerk Circuit Court,,REP,Amy J. Craig,40,7,1,2,30
+Dorchester,005-001,Register of Wills,,REP,Andrew D. Citrone,11,1,1,1,8
+Dorchester,005-001,Register of Wills,,REP,"Walter ""Dan"" Kurth",26,6,0,1,19
+Dorchester,005-001,Judge Orphans' Court,002,REP,Bernie Dryden,26,5,1,2,18
+Dorchester,005-001,Judge Orphans' Court,002,REP,Don Murphy,31,7,1,2,21
+Dorchester,005-001,Sheriff,,REP,Mark K. Lewis,36,6,1,2,27
+Dorchester,005-001,Sheriff,,REP,"James W. Phillips, Jr.",15,1,0,1,13
+Dorchester,005-001,REP Cent Committee,,REP,"Buddy Bloom, III",18,1,0,2,15
+Dorchester,005-001,REP Cent Committee,,REP,Ted Bryant,10,2,0,1,7
+Dorchester,005-001,REP Cent Committee,,REP,"David Cooper, II",13,2,0,1,10
+Dorchester,005-001,REP Cent Committee,,REP,Mike Diaz,26,3,0,2,21
+Dorchester,005-001,REP Cent Committee,,REP,Michael R. Dodd,27,2,0,2,23
+Dorchester,005-001,REP Cent Committee,,REP,Benjamin C. Doyle,24,3,0,2,19
+Dorchester,005-001,REP Cent Committee,,REP,Janet M. Livingston,22,4,1,1,16
+Dorchester,005-001,REP Cent Committee,,REP,Richard Newcomb,18,3,0,2,13
+Dorchester,005-001,REP Cent Committee,,REP,"John J. Rigney, Jr.",9,1,0,1,7
+Dorchester,005-001,REP Cent Committee,,REP,Tracy Simmons Taylor,31,5,1,1,24
+Dorchester,005-001,REP Cent Committee,,REP,Debbie Tribble,14,2,1,1,10
+Dorchester,005-001,REP Cent Committee,,REP,Lindsay Mydra Wheatley,35,5,1,1,28
+Dorchester,006-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",4,0,2,0,2
+Dorchester,006-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,1,0,0,0,1
+Dorchester,006-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,51,0,0,4,47
+Dorchester,006-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",12,0,0,0,12
+Dorchester,006-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Dorchester,006-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,0,0,0,0,0
+Dorchester,006-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,1,0,0,0,1
+Dorchester,006-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",0,0,0,0,0
+Dorchester,006-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,1,0,0,0,1
+Dorchester,006-001,Comptroller,,REP,Sonya Dunn,46,0,2,1,43
+Dorchester,006-001,Attorney General,,REP,"James B. Rutledge, III",48,0,2,1,45
+Dorchester,006-001,U.S. Congress,01,REP,Chris Bruneau,2,0,0,0,2
+Dorchester,006-001,U.S. Congress,01,REP,Andy Harris,68,0,2,4,62
+Dorchester,006-001,State Senator,37,REP,Johnny Mautz,62,0,2,4,56
+Dorchester,006-001,House of Delegates,37B,REP,Chris Adams,49,0,1,3,45
+Dorchester,006-001,House of Delegates,37B,REP,Tom Hutchinson,58,0,2,3,53
+Dorchester,006-001,County Council,001,REP,"Robert Edwin Kramer, Jr.",56,0,2,4,50
+Dorchester,006-001,State's Attorney,,REP,Kenneth E. Thalheimer,50,0,2,1,47
+Dorchester,006-001,Clerk Circuit Court,,REP,Amy J. Craig,57,0,2,4,51
+Dorchester,006-001,Register of Wills,,REP,Andrew D. Citrone,19,0,0,0,19
+Dorchester,006-001,Register of Wills,,REP,"Walter ""Dan"" Kurth",28,0,2,2,24
+Dorchester,006-001,Judge Orphans' Court,002,REP,Bernie Dryden,42,0,2,1,39
+Dorchester,006-001,Judge Orphans' Court,002,REP,Don Murphy,46,0,2,1,43
+Dorchester,006-001,Sheriff,,REP,Mark K. Lewis,54,0,2,4,48
+Dorchester,006-001,Sheriff,,REP,"James W. Phillips, Jr.",18,0,0,1,17
+Dorchester,006-001,REP Cent Committee,,REP,"Buddy Bloom, III",31,0,0,1,30
+Dorchester,006-001,REP Cent Committee,,REP,Ted Bryant,17,0,0,1,16
+Dorchester,006-001,REP Cent Committee,,REP,"David Cooper, II",11,0,0,0,11
+Dorchester,006-001,REP Cent Committee,,REP,Mike Diaz,36,0,2,2,32
+Dorchester,006-001,REP Cent Committee,,REP,Michael R. Dodd,36,0,1,3,32
+Dorchester,006-001,REP Cent Committee,,REP,Benjamin C. Doyle,25,0,0,3,22
+Dorchester,006-001,REP Cent Committee,,REP,Janet M. Livingston,23,0,1,1,21
+Dorchester,006-001,REP Cent Committee,,REP,Richard Newcomb,27,0,0,0,27
+Dorchester,006-001,REP Cent Committee,,REP,"John J. Rigney, Jr.",9,0,0,0,9
+Dorchester,006-001,REP Cent Committee,,REP,Tracy Simmons Taylor,50,0,2,3,45
+Dorchester,006-001,REP Cent Committee,,REP,Debbie Tribble,20,0,0,1,19
+Dorchester,006-001,REP Cent Committee,,REP,Lindsay Mydra Wheatley,32,0,0,1,31
+Dorchester,007-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",4,1,1,1,1
+Dorchester,007-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,2,1,0,0,1
+Dorchester,007-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,70,24,3,3,40
+Dorchester,007-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",39,9,9,4,17
+Dorchester,007-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,1,0,1,0,0
+Dorchester,007-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,5,0,1,1,3
+Dorchester,007-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,3,0,0,2,1
+Dorchester,007-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",1,0,1,0,0
+Dorchester,007-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,3,1,1,0,1
+Dorchester,007-001,Comptroller,,REP,Sonya Dunn,96,30,12,12,42
+Dorchester,007-001,Attorney General,,REP,"James B. Rutledge, III",98,29,13,12,44
+Dorchester,007-001,U.S. Congress,01,REP,Chris Bruneau,29,11,5,1,12
+Dorchester,007-001,U.S. Congress,01,REP,Andy Harris,110,26,15,12,57
+Dorchester,007-001,State Senator,37,REP,Johnny Mautz,118,34,18,13,53
+Dorchester,007-001,House of Delegates,37B,REP,Chris Adams,95,28,12,12,43
+Dorchester,007-001,House of Delegates,37B,REP,Tom Hutchinson,110,30,15,12,53
+Dorchester,007-001,County Council,003,REP,"Grady Wilson, Jr.",95,27,13,12,43
+Dorchester,007-001,State's Attorney,,REP,Kenneth E. Thalheimer,101,30,13,12,46
+Dorchester,007-001,Clerk Circuit Court,,REP,Amy J. Craig,116,33,17,13,53
+Dorchester,007-001,Register of Wills,,REP,Andrew D. Citrone,37,14,3,4,16
+Dorchester,007-001,Register of Wills,,REP,"Walter ""Dan"" Kurth",60,17,9,7,27
+Dorchester,007-001,Judge Orphans' Court,002,REP,Bernie Dryden,82,24,10,11,37
+Dorchester,007-001,Judge Orphans' Court,002,REP,Don Murphy,86,25,11,11,39
+Dorchester,007-001,Sheriff,,REP,Mark K. Lewis,110,26,15,10,59
+Dorchester,007-001,Sheriff,,REP,"James W. Phillips, Jr.",28,11,4,3,10
+Dorchester,007-001,REP Cent Committee,,REP,"Buddy Bloom, III",59,19,8,8,24
+Dorchester,007-001,REP Cent Committee,,REP,Ted Bryant,43,11,7,5,20
+Dorchester,007-001,REP Cent Committee,,REP,"David Cooper, II",38,6,7,5,20
+Dorchester,007-001,REP Cent Committee,,REP,Mike Diaz,70,22,11,5,32
+Dorchester,007-001,REP Cent Committee,,REP,Michael R. Dodd,81,20,9,11,41
+Dorchester,007-001,REP Cent Committee,,REP,Benjamin C. Doyle,73,23,7,7,36
+Dorchester,007-001,REP Cent Committee,,REP,Janet M. Livingston,50,9,9,8,24
+Dorchester,007-001,REP Cent Committee,,REP,Richard Newcomb,47,10,8,5,24
+Dorchester,007-001,REP Cent Committee,,REP,"John J. Rigney, Jr.",27,6,3,7,11
+Dorchester,007-001,REP Cent Committee,,REP,Tracy Simmons Taylor,72,19,7,8,38
+Dorchester,007-001,REP Cent Committee,,REP,Debbie Tribble,50,9,9,9,23
+Dorchester,007-001,REP Cent Committee,,REP,Lindsay Mydra Wheatley,53,9,11,10,23
+Dorchester,007-002,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",7,0,0,3,4
+Dorchester,007-002,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,1,0,0,1,0
+Dorchester,007-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,40,17,1,3,19
+Dorchester,007-002,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",10,3,0,2,5
+Dorchester,007-002,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Dorchester,007-002,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,1,0,0,0,1
+Dorchester,007-002,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,0,0,0,0,0
+Dorchester,007-002,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",1,0,0,0,1
+Dorchester,007-002,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,6,1,0,2,3
+Dorchester,007-002,Comptroller,,REP,Sonya Dunn,47,15,2,6,24
+Dorchester,007-002,Attorney General,,REP,"James B. Rutledge, III",49,16,2,6,25
+Dorchester,007-002,U.S. Congress,01,REP,Chris Bruneau,17,6,1,5,5
+Dorchester,007-002,U.S. Congress,01,REP,Andy Harris,51,16,1,6,28
+Dorchester,007-002,State Senator,37,REP,Johnny Mautz,51,17,2,7,25
+Dorchester,007-002,State's Attorney,,REP,Kenneth E. Thalheimer,47,16,1,6,24
+Dorchester,007-002,Clerk Circuit Court,,REP,Amy J. Craig,47,14,1,7,25
+Dorchester,007-002,Register of Wills,,REP,Andrew D. Citrone,15,7,1,2,5
+Dorchester,007-002,Register of Wills,,REP,"Walter ""Dan"" Kurth",36,11,1,3,21
+Dorchester,007-002,Sheriff,,REP,Mark K. Lewis,54,17,1,7,29
+Dorchester,007-002,Sheriff,,REP,"James W. Phillips, Jr.",18,7,1,4,6
+Dorchester,007-002,REP Cent Committee,,REP,"Buddy Bloom, III",39,8,2,5,24
+Dorchester,007-002,REP Cent Committee,,REP,Ted Bryant,28,12,2,2,12
+Dorchester,007-002,REP Cent Committee,,REP,"David Cooper, II",20,6,1,3,10
+Dorchester,007-002,REP Cent Committee,,REP,Mike Diaz,34,14,2,3,15
+Dorchester,007-002,REP Cent Committee,,REP,Michael R. Dodd,40,10,2,7,21
+Dorchester,007-002,REP Cent Committee,,REP,Benjamin C. Doyle,34,13,2,6,13
+Dorchester,007-002,REP Cent Committee,,REP,Janet M. Livingston,24,9,0,6,9
+Dorchester,007-002,REP Cent Committee,,REP,Richard Newcomb,31,13,2,2,14
+Dorchester,007-002,REP Cent Committee,,REP,"John J. Rigney, Jr.",17,5,1,3,8
+Dorchester,007-002,REP Cent Committee,,REP,Tracy Simmons Taylor,31,10,1,3,17
+Dorchester,007-002,REP Cent Committee,,REP,Debbie Tribble,24,8,1,3,12
+Dorchester,007-002,REP Cent Committee,,REP,Lindsay Mydra Wheatley,26,7,1,5,13
+Dorchester,007-003,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",5,2,0,0,3
+Dorchester,007-003,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,1,0,0,0,1
+Dorchester,007-003,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,94,26,4,2,62
+Dorchester,007-003,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",21,4,5,2,10
+Dorchester,007-003,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,1,0,0,0,1
+Dorchester,007-003,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,0,0,0,0,0
+Dorchester,007-003,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,1,0,0,0,1
+Dorchester,007-003,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",6,2,2,0,2
+Dorchester,007-003,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,1,0,0,0,1
+Dorchester,007-003,Comptroller,,REP,Sonya Dunn,90,27,5,3,55
+Dorchester,007-003,Attorney General,,REP,"James B. Rutledge, III",89,26,5,4,54
+Dorchester,007-003,U.S. Congress,01,REP,Chris Bruneau,15,3,4,1,7
+Dorchester,007-003,U.S. Congress,01,REP,Andy Harris,122,32,9,5,76
+Dorchester,007-003,State Senator,37,REP,Johnny Mautz,116,33,7,5,71
+Dorchester,007-003,House of Delegates,37B,REP,Chris Adams,84,27,6,4,47
+Dorchester,007-003,House of Delegates,37B,REP,Tom Hutchinson,98,30,6,4,58
+Dorchester,007-003,County Council,001,REP,"Robert Edwin Kramer, Jr.",111,32,6,5,68
+Dorchester,007-003,State's Attorney,,REP,Kenneth E. Thalheimer,87,26,5,3,53
+Dorchester,007-003,Clerk Circuit Court,,REP,Amy J. Craig,103,30,6,4,63
+Dorchester,007-003,Register of Wills,,REP,Andrew D. Citrone,20,5,0,1,14
+Dorchester,007-003,Register of Wills,,REP,"Walter ""Dan"" Kurth",75,20,7,3,45
+Dorchester,007-003,Judge Orphans' Court,002,REP,Bernie Dryden,73,21,5,3,44
+Dorchester,007-003,Judge Orphans' Court,002,REP,Don Murphy,83,21,5,4,53
+Dorchester,007-003,Sheriff,,REP,Mark K. Lewis,100,28,7,3,62
+Dorchester,007-003,Sheriff,,REP,"James W. Phillips, Jr.",33,7,3,2,21
+Dorchester,007-003,REP Cent Committee,,REP,"Buddy Bloom, III",59,13,6,3,37
+Dorchester,007-003,REP Cent Committee,,REP,Ted Bryant,34,11,2,0,21
+Dorchester,007-003,REP Cent Committee,,REP,"David Cooper, II",29,7,4,1,17
+Dorchester,007-003,REP Cent Committee,,REP,Mike Diaz,63,25,5,3,30
+Dorchester,007-003,REP Cent Committee,,REP,Michael R. Dodd,60,20,3,2,35
+Dorchester,007-003,REP Cent Committee,,REP,Benjamin C. Doyle,64,23,3,1,37
+Dorchester,007-003,REP Cent Committee,,REP,Janet M. Livingston,47,15,4,2,26
+Dorchester,007-003,REP Cent Committee,,REP,Richard Newcomb,49,15,4,1,29
+Dorchester,007-003,REP Cent Committee,,REP,"John J. Rigney, Jr.",26,9,1,0,16
+Dorchester,007-003,REP Cent Committee,,REP,Tracy Simmons Taylor,71,18,4,2,47
+Dorchester,007-003,REP Cent Committee,,REP,Debbie Tribble,39,13,4,1,21
+Dorchester,007-003,REP Cent Committee,,REP,Lindsay Mydra Wheatley,50,17,6,2,25
+Dorchester,007-004,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",3,0,0,1,2
+Dorchester,007-004,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,0,0,0,0,0
+Dorchester,007-004,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,50,19,0,3,28
+Dorchester,007-004,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",5,1,0,2,2
+Dorchester,007-004,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Dorchester,007-004,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,0,0,0,0,0
+Dorchester,007-004,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,0,0,0,0,0
+Dorchester,007-004,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",0,0,0,0,0
+Dorchester,007-004,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,0,0,0,0,0
+Dorchester,007-004,Comptroller,,REP,Sonya Dunn,44,19,0,4,21
+Dorchester,007-004,Attorney General,,REP,"James B. Rutledge, III",43,18,0,4,21
+Dorchester,007-004,U.S. Congress,01,REP,Chris Bruneau,6,4,0,1,1
+Dorchester,007-004,U.S. Congress,01,REP,Andy Harris,53,16,0,5,32
+Dorchester,007-004,State Senator,37,REP,Johnny Mautz,51,18,0,4,29
+Dorchester,007-004,County Council,001,REP,"Robert Edwin Kramer, Jr.",51,19,0,4,28
+Dorchester,007-004,State's Attorney,,REP,Kenneth E. Thalheimer,45,17,0,4,24
+Dorchester,007-004,Clerk Circuit Court,,REP,Amy J. Craig,48,17,0,4,27
+Dorchester,007-004,Register of Wills,,REP,Andrew D. Citrone,13,4,0,2,7
+Dorchester,007-004,Register of Wills,,REP,"Walter ""Dan"" Kurth",35,16,0,3,16
+Dorchester,007-004,Sheriff,,REP,Mark K. Lewis,48,16,0,5,27
+Dorchester,007-004,Sheriff,,REP,"James W. Phillips, Jr.",12,4,0,1,7
+Dorchester,007-004,REP Cent Committee,,REP,"Buddy Bloom, III",31,13,0,1,17
+Dorchester,007-004,REP Cent Committee,,REP,Ted Bryant,19,9,0,1,9
+Dorchester,007-004,REP Cent Committee,,REP,"David Cooper, II",13,3,0,1,9
+Dorchester,007-004,REP Cent Committee,,REP,Mike Diaz,26,9,0,2,15
+Dorchester,007-004,REP Cent Committee,,REP,Michael R. Dodd,36,12,0,1,23
+Dorchester,007-004,REP Cent Committee,,REP,Benjamin C. Doyle,38,14,0,2,22
+Dorchester,007-004,REP Cent Committee,,REP,Janet M. Livingston,17,5,0,0,12
+Dorchester,007-004,REP Cent Committee,,REP,Richard Newcomb,26,11,0,1,14
+Dorchester,007-004,REP Cent Committee,,REP,"John J. Rigney, Jr.",11,4,0,1,6
+Dorchester,007-004,REP Cent Committee,,REP,Tracy Simmons Taylor,36,14,0,3,19
+Dorchester,007-004,REP Cent Committee,,REP,Debbie Tribble,16,5,0,0,11
+Dorchester,007-004,REP Cent Committee,,REP,Lindsay Mydra Wheatley,25,10,0,1,14
+Dorchester,007-005,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",0,0,0,0,0
+Dorchester,007-005,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,1,0,0,1,0
+Dorchester,007-005,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,4,1,2,0,1
+Dorchester,007-005,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",1,0,0,0,1
+Dorchester,007-005,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Dorchester,007-005,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,4,1,0,0,3
+Dorchester,007-005,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,2,0,0,0,2
+Dorchester,007-005,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",0,0,0,0,0
+Dorchester,007-005,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,0,0,0,0,0
+Dorchester,007-005,Comptroller,,REP,Sonya Dunn,11,1,2,1,7
+Dorchester,007-005,Attorney General,,REP,"James B. Rutledge, III",11,1,2,1,7
+Dorchester,007-005,U.S. Congress,01,REP,Chris Bruneau,4,1,0,1,2
+Dorchester,007-005,U.S. Congress,01,REP,Andy Harris,9,1,2,1,5
+Dorchester,007-005,State Senator,37,REP,Johnny Mautz,12,2,2,1,7
+Dorchester,007-005,County Council,003,REP,"Grady Wilson, Jr.",12,2,2,1,7
+Dorchester,007-005,State's Attorney,,REP,Kenneth E. Thalheimer,11,1,2,1,7
+Dorchester,007-005,Clerk Circuit Court,,REP,Amy J. Craig,12,2,2,1,7
+Dorchester,007-005,Register of Wills,,REP,Andrew D. Citrone,6,0,1,1,4
+Dorchester,007-005,Register of Wills,,REP,"Walter ""Dan"" Kurth",6,2,1,0,3
+Dorchester,007-005,Sheriff,,REP,Mark K. Lewis,13,2,2,2,7
+Dorchester,007-005,Sheriff,,REP,"James W. Phillips, Jr.",0,0,0,0,0
+Dorchester,007-005,REP Cent Committee,,REP,"Buddy Bloom, III",9,1,2,0,6
+Dorchester,007-005,REP Cent Committee,,REP,Ted Bryant,5,0,2,0,3
+Dorchester,007-005,REP Cent Committee,,REP,"David Cooper, II",7,0,2,0,5
+Dorchester,007-005,REP Cent Committee,,REP,Mike Diaz,7,1,0,0,6
+Dorchester,007-005,REP Cent Committee,,REP,Michael R. Dodd,5,1,0,0,4
+Dorchester,007-005,REP Cent Committee,,REP,Benjamin C. Doyle,8,2,2,0,4
+Dorchester,007-005,REP Cent Committee,,REP,Janet M. Livingston,7,1,2,1,3
+Dorchester,007-005,REP Cent Committee,,REP,Richard Newcomb,5,1,0,0,4
+Dorchester,007-005,REP Cent Committee,,REP,"John J. Rigney, Jr.",3,0,0,0,3
+Dorchester,007-005,REP Cent Committee,,REP,Tracy Simmons Taylor,8,2,2,1,3
+Dorchester,007-005,REP Cent Committee,,REP,Debbie Tribble,2,1,0,1,0
+Dorchester,007-005,REP Cent Committee,,REP,Lindsay Mydra Wheatley,4,2,0,1,1
+Dorchester,007-006,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",25,5,5,0,15
+Dorchester,007-006,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,2,0,0,0,2
+Dorchester,007-006,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,198,49,15,5,129
+Dorchester,007-006,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",104,36,17,3,48
+Dorchester,007-006,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,1,0,1,0,0
+Dorchester,007-006,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,13,5,3,0,5
+Dorchester,007-006,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,4,0,0,1,3
+Dorchester,007-006,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",5,3,0,1,1
+Dorchester,007-006,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,6,0,2,0,4
+Dorchester,007-006,Comptroller,,REP,Sonya Dunn,249,70,28,3,148
+Dorchester,007-006,Attorney General,,REP,"James B. Rutledge, III",253,74,28,3,148
+Dorchester,007-006,U.S. Congress,01,REP,Chris Bruneau,74,18,16,1,39
+Dorchester,007-006,U.S. Congress,01,REP,Andy Harris,298,83,35,10,170
+Dorchester,007-006,State Senator,37,REP,Johnny Mautz,324,93,39,6,186
+Dorchester,007-006,House of Delegates,37B,REP,Chris Adams,247,69,28,3,147
+Dorchester,007-006,House of Delegates,37B,REP,Tom Hutchinson,304,89,34,4,177
+Dorchester,007-006,County Council,003,REP,"Grady Wilson, Jr.",245,65,23,3,154
+Dorchester,007-006,State's Attorney,,REP,Kenneth E. Thalheimer,260,74,27,4,155
+Dorchester,007-006,Clerk Circuit Court,,REP,Amy J. Craig,313,88,37,6,182
+Dorchester,007-006,Register of Wills,,REP,Andrew D. Citrone,106,24,16,0,66
+Dorchester,007-006,Register of Wills,,REP,"Walter ""Dan"" Kurth",184,58,20,4,102
+Dorchester,007-006,Judge Orphans' Court,002,REP,Bernie Dryden,222,64,20,3,135
+Dorchester,007-006,Judge Orphans' Court,002,REP,Don Murphy,243,70,22,2,149
+Dorchester,007-006,Sheriff,,REP,Mark K. Lewis,318,82,39,8,189
+Dorchester,007-006,Sheriff,,REP,"James W. Phillips, Jr.",62,20,18,5,19
+Dorchester,007-006,REP Cent Committee,,REP,"Buddy Bloom, III",161,39,20,3,99
+Dorchester,007-006,REP Cent Committee,,REP,Ted Bryant,126,31,14,1,80
+Dorchester,007-006,REP Cent Committee,,REP,"David Cooper, II",98,20,12,1,65
+Dorchester,007-006,REP Cent Committee,,REP,Mike Diaz,189,55,24,3,107
+Dorchester,007-006,REP Cent Committee,,REP,Michael R. Dodd,245,63,29,7,146
+Dorchester,007-006,REP Cent Committee,,REP,Benjamin C. Doyle,195,51,22,4,118
+Dorchester,007-006,REP Cent Committee,,REP,Janet M. Livingston,133,41,17,1,74
+Dorchester,007-006,REP Cent Committee,,REP,Richard Newcomb,156,40,20,2,94
+Dorchester,007-006,REP Cent Committee,,REP,"John J. Rigney, Jr.",80,22,12,0,46
+Dorchester,007-006,REP Cent Committee,,REP,Tracy Simmons Taylor,195,57,22,3,113
+Dorchester,007-006,REP Cent Committee,,REP,Debbie Tribble,109,33,9,0,67
+Dorchester,007-006,REP Cent Committee,,REP,Lindsay Mydra Wheatley,151,46,14,2,89
+Dorchester,007-007,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",1,0,0,1,0
+Dorchester,007-007,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,4,1,1,0,2
+Dorchester,007-007,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,8,5,0,0,3
+Dorchester,007-007,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",3,2,0,0,1
+Dorchester,007-007,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Dorchester,007-007,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,2,1,0,1,0
+Dorchester,007-007,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,0,0,0,0,0
+Dorchester,007-007,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",2,1,0,1,0
+Dorchester,007-007,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,1,0,0,0,1
+Dorchester,007-007,Comptroller,,REP,Sonya Dunn,18,10,0,3,5
+Dorchester,007-007,Attorney General,,REP,"James B. Rutledge, III",18,9,0,3,6
+Dorchester,007-007,U.S. Congress,01,REP,Chris Bruneau,8,5,0,0,3
+Dorchester,007-007,U.S. Congress,01,REP,Andy Harris,15,6,2,3,4
+Dorchester,007-007,State Senator,37,REP,Johnny Mautz,20,10,0,3,7
+Dorchester,007-007,County Council,003,REP,"Grady Wilson, Jr.",13,6,0,2,5
+Dorchester,007-007,State's Attorney,,REP,Kenneth E. Thalheimer,14,7,0,1,6
+Dorchester,007-007,Clerk Circuit Court,,REP,Amy J. Craig,18,9,0,3,6
+Dorchester,007-007,Register of Wills,,REP,Andrew D. Citrone,3,2,0,0,1
+Dorchester,007-007,Register of Wills,,REP,"Walter ""Dan"" Kurth",15,7,1,2,5
+Dorchester,007-007,Sheriff,,REP,Mark K. Lewis,16,6,2,1,7
+Dorchester,007-007,Sheriff,,REP,"James W. Phillips, Jr.",7,5,0,2,0
+Dorchester,007-007,REP Cent Committee,,REP,"Buddy Bloom, III",13,6,1,2,4
+Dorchester,007-007,REP Cent Committee,,REP,Ted Bryant,8,2,1,1,4
+Dorchester,007-007,REP Cent Committee,,REP,"David Cooper, II",8,2,1,2,3
+Dorchester,007-007,REP Cent Committee,,REP,Mike Diaz,10,4,1,1,4
+Dorchester,007-007,REP Cent Committee,,REP,Michael R. Dodd,14,8,1,1,4
+Dorchester,007-007,REP Cent Committee,,REP,Benjamin C. Doyle,13,6,2,2,3
+Dorchester,007-007,REP Cent Committee,,REP,Janet M. Livingston,9,4,1,1,3
+Dorchester,007-007,REP Cent Committee,,REP,Richard Newcomb,8,2,1,2,3
+Dorchester,007-007,REP Cent Committee,,REP,"John J. Rigney, Jr.",9,3,1,2,3
+Dorchester,007-007,REP Cent Committee,,REP,Tracy Simmons Taylor,15,9,0,2,4
+Dorchester,007-007,REP Cent Committee,,REP,Debbie Tribble,8,5,0,1,2
+Dorchester,007-007,REP Cent Committee,,REP,Lindsay Mydra Wheatley,9,6,0,1,2
+Dorchester,007-008,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",1,0,0,1,0
+Dorchester,007-008,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,3,0,0,3,0
+Dorchester,007-008,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,19,10,0,2,7
+Dorchester,007-008,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",15,5,0,2,8
+Dorchester,007-008,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Dorchester,007-008,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,0,0,0,0,0
+Dorchester,007-008,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,0,0,0,0,0
+Dorchester,007-008,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",1,1,0,0,0
+Dorchester,007-008,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,1,0,0,1,0
+Dorchester,007-008,Comptroller,,REP,Sonya Dunn,30,13,0,5,12
+Dorchester,007-008,Attorney General,,REP,"James B. Rutledge, III",29,12,0,5,12
+Dorchester,007-008,U.S. Congress,01,REP,Chris Bruneau,8,3,0,4,1
+Dorchester,007-008,U.S. Congress,01,REP,Andy Harris,31,12,0,5,14
+Dorchester,007-008,State Senator,37,REP,Johnny Mautz,31,12,0,6,13
+Dorchester,007-008,State's Attorney,,REP,Kenneth E. Thalheimer,33,14,0,6,13
+Dorchester,007-008,Clerk Circuit Court,,REP,Amy J. Craig,31,12,0,6,13
+Dorchester,007-008,Register of Wills,,REP,Andrew D. Citrone,12,5,0,3,4
+Dorchester,007-008,Register of Wills,,REP,"Walter ""Dan"" Kurth",20,7,0,5,8
+Dorchester,007-008,Sheriff,,REP,Mark K. Lewis,36,14,0,8,14
+Dorchester,007-008,Sheriff,,REP,"James W. Phillips, Jr.",3,1,0,1,1
+Dorchester,007-008,REP Cent Committee,,REP,"Buddy Bloom, III",20,7,0,3,10
+Dorchester,007-008,REP Cent Committee,,REP,Ted Bryant,12,7,0,3,2
+Dorchester,007-008,REP Cent Committee,,REP,"David Cooper, II",11,3,0,1,7
+Dorchester,007-008,REP Cent Committee,,REP,Mike Diaz,22,10,0,3,9
+Dorchester,007-008,REP Cent Committee,,REP,Michael R. Dodd,30,11,0,5,14
+Dorchester,007-008,REP Cent Committee,,REP,Benjamin C. Doyle,21,13,0,0,8
+Dorchester,007-008,REP Cent Committee,,REP,Janet M. Livingston,15,7,0,3,5
+Dorchester,007-008,REP Cent Committee,,REP,Richard Newcomb,15,6,0,3,6
+Dorchester,007-008,REP Cent Committee,,REP,"John J. Rigney, Jr.",7,4,0,1,2
+Dorchester,007-008,REP Cent Committee,,REP,Tracy Simmons Taylor,24,8,0,5,11
+Dorchester,007-008,REP Cent Committee,,REP,Debbie Tribble,9,2,0,3,4
+Dorchester,007-008,REP Cent Committee,,REP,Lindsay Mydra Wheatley,13,5,0,3,5
+Dorchester,007-009,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",6,3,1,0,2
+Dorchester,007-009,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,1,0,0,0,1
+Dorchester,007-009,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,45,20,0,6,19
+Dorchester,007-009,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",7,3,0,1,3
+Dorchester,007-009,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,2,1,0,0,1
+Dorchester,007-009,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,1,0,0,0,1
+Dorchester,007-009,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,1,1,0,0,0
+Dorchester,007-009,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",1,0,0,0,1
+Dorchester,007-009,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,0,0,0,0,0
+Dorchester,007-009,Comptroller,,REP,Sonya Dunn,43,20,0,3,20
+Dorchester,007-009,Attorney General,,REP,"James B. Rutledge, III",42,20,0,4,18
+Dorchester,007-009,U.S. Congress,01,REP,Chris Bruneau,11,5,1,1,4
+Dorchester,007-009,U.S. Congress,01,REP,Andy Harris,55,24,0,8,23
+Dorchester,007-009,State Senator,37,REP,Johnny Mautz,55,26,0,6,23
+Dorchester,007-009,County Council,003,REP,"Grady Wilson, Jr.",44,22,0,3,19
+Dorchester,007-009,State's Attorney,,REP,Kenneth E. Thalheimer,46,20,0,5,21
+Dorchester,007-009,Clerk Circuit Court,,REP,Amy J. Craig,54,27,0,4,23
+Dorchester,007-009,Register of Wills,,REP,Andrew D. Citrone,24,11,0,3,10
+Dorchester,007-009,Register of Wills,,REP,"Walter ""Dan"" Kurth",32,16,1,3,12
+Dorchester,007-009,Sheriff,,REP,Mark K. Lewis,54,22,1,7,24
+Dorchester,007-009,Sheriff,,REP,"James W. Phillips, Jr.",14,8,0,2,4
+Dorchester,007-009,REP Cent Committee,,REP,"Buddy Bloom, III",36,17,0,5,14
+Dorchester,007-009,REP Cent Committee,,REP,Ted Bryant,17,7,0,0,10
+Dorchester,007-009,REP Cent Committee,,REP,"David Cooper, II",17,10,0,1,6
+Dorchester,007-009,REP Cent Committee,,REP,Mike Diaz,27,9,1,3,14
+Dorchester,007-009,REP Cent Committee,,REP,Michael R. Dodd,42,20,1,5,16
+Dorchester,007-009,REP Cent Committee,,REP,Benjamin C. Doyle,35,17,0,4,14
+Dorchester,007-009,REP Cent Committee,,REP,Janet M. Livingston,23,11,0,1,11
+Dorchester,007-009,REP Cent Committee,,REP,Richard Newcomb,34,13,0,4,17
+Dorchester,007-009,REP Cent Committee,,REP,"John J. Rigney, Jr.",15,4,0,1,10
+Dorchester,007-009,REP Cent Committee,,REP,Tracy Simmons Taylor,40,19,0,4,17
+Dorchester,007-009,REP Cent Committee,,REP,Debbie Tribble,23,10,0,1,12
+Dorchester,007-009,REP Cent Committee,,REP,Lindsay Mydra Wheatley,30,13,0,1,16
+Dorchester,007-010,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",0,0,0,0,0
+Dorchester,007-010,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,0,0,0,0,0
+Dorchester,007-010,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,7,1,0,0,6
+Dorchester,007-010,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",3,3,0,0,0
+Dorchester,007-010,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,1,0,0,0,1
+Dorchester,007-010,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,0,0,0,0,0
+Dorchester,007-010,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,1,0,0,0,1
+Dorchester,007-010,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",0,0,0,0,0
+Dorchester,007-010,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,0,0,0,0,0
+Dorchester,007-010,Comptroller,,REP,Sonya Dunn,9,4,0,0,5
+Dorchester,007-010,Attorney General,,REP,"James B. Rutledge, III",9,4,0,0,5
+Dorchester,007-010,U.S. Congress,01,REP,Chris Bruneau,3,0,0,0,3
+Dorchester,007-010,U.S. Congress,01,REP,Andy Harris,9,4,0,0,5
+Dorchester,007-010,State Senator,37,REP,Johnny Mautz,9,3,0,0,6
+Dorchester,007-010,County Council,001,REP,"Robert Edwin Kramer, Jr.",8,3,0,0,5
+Dorchester,007-010,State's Attorney,,REP,Kenneth E. Thalheimer,8,3,0,0,5
+Dorchester,007-010,Clerk Circuit Court,,REP,Amy J. Craig,9,3,0,0,6
+Dorchester,007-010,Register of Wills,,REP,Andrew D. Citrone,2,1,0,0,1
+Dorchester,007-010,Register of Wills,,REP,"Walter ""Dan"" Kurth",10,3,0,0,7
+Dorchester,007-010,Sheriff,,REP,Mark K. Lewis,9,3,0,0,6
+Dorchester,007-010,Sheriff,,REP,"James W. Phillips, Jr.",3,1,0,0,2
+Dorchester,007-010,REP Cent Committee,,REP,"Buddy Bloom, III",6,2,0,0,4
+Dorchester,007-010,REP Cent Committee,,REP,Ted Bryant,3,1,0,0,2
+Dorchester,007-010,REP Cent Committee,,REP,"David Cooper, II",5,3,0,0,2
+Dorchester,007-010,REP Cent Committee,,REP,Mike Diaz,8,3,0,0,5
+Dorchester,007-010,REP Cent Committee,,REP,Michael R. Dodd,9,3,0,0,6
+Dorchester,007-010,REP Cent Committee,,REP,Benjamin C. Doyle,11,4,0,0,7
+Dorchester,007-010,REP Cent Committee,,REP,Janet M. Livingston,10,4,0,0,6
+Dorchester,007-010,REP Cent Committee,,REP,Richard Newcomb,6,2,0,0,4
+Dorchester,007-010,REP Cent Committee,,REP,"John J. Rigney, Jr.",6,3,0,0,3
+Dorchester,007-010,REP Cent Committee,,REP,Tracy Simmons Taylor,7,3,0,0,4
+Dorchester,007-010,REP Cent Committee,,REP,Debbie Tribble,6,2,0,0,4
+Dorchester,007-010,REP Cent Committee,,REP,Lindsay Mydra Wheatley,8,3,0,0,5
+Dorchester,007-011,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",0,0,0,0,0
+Dorchester,007-011,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,0,0,0,0,0
+Dorchester,007-011,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,13,3,0,1,9
+Dorchester,007-011,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",3,1,0,1,1
+Dorchester,007-011,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Dorchester,007-011,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,1,0,0,1,0
+Dorchester,007-011,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,0,0,0,0,0
+Dorchester,007-011,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",1,0,0,0,1
+Dorchester,007-011,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,2,0,0,2,0
+Dorchester,007-011,Comptroller,,REP,Sonya Dunn,14,4,0,3,7
+Dorchester,007-011,Attorney General,,REP,"James B. Rutledge, III",14,3,0,3,8
+Dorchester,007-011,U.S. Congress,01,REP,Chris Bruneau,5,1,0,0,4
+Dorchester,007-011,U.S. Congress,01,REP,Andy Harris,13,3,0,4,6
+Dorchester,007-011,State Senator,37,REP,Johnny Mautz,18,4,0,5,9
+Dorchester,007-011,House of Delegates,37B,REP,Chris Adams,15,4,0,3,8
+Dorchester,007-011,House of Delegates,37B,REP,Tom Hutchinson,17,4,0,4,9
+Dorchester,007-011,County Council,001,REP,"Robert Edwin Kramer, Jr.",17,4,0,3,10
+Dorchester,007-011,State's Attorney,,REP,Kenneth E. Thalheimer,17,4,0,3,10
+Dorchester,007-011,Clerk Circuit Court,,REP,Amy J. Craig,18,4,0,4,10
+Dorchester,007-011,Register of Wills,,REP,Andrew D. Citrone,4,1,0,1,2
+Dorchester,007-011,Register of Wills,,REP,"Walter ""Dan"" Kurth",12,3,0,2,7
+Dorchester,007-011,Judge Orphans' Court,002,REP,Bernie Dryden,12,3,0,2,7
+Dorchester,007-011,Judge Orphans' Court,002,REP,Don Murphy,15,4,0,3,8
+Dorchester,007-011,Sheriff,,REP,Mark K. Lewis,18,4,0,5,9
+Dorchester,007-011,Sheriff,,REP,"James W. Phillips, Jr.",2,0,0,0,2
+Dorchester,007-011,REP Cent Committee,,REP,"Buddy Bloom, III",13,4,0,2,7
+Dorchester,007-011,REP Cent Committee,,REP,Ted Bryant,12,1,0,3,8
+Dorchester,007-011,REP Cent Committee,,REP,"David Cooper, II",11,2,0,2,7
+Dorchester,007-011,REP Cent Committee,,REP,Mike Diaz,8,1,0,1,6
+Dorchester,007-011,REP Cent Committee,,REP,Michael R. Dodd,14,4,0,3,7
+Dorchester,007-011,REP Cent Committee,,REP,Benjamin C. Doyle,12,3,0,2,7
+Dorchester,007-011,REP Cent Committee,,REP,Janet M. Livingston,12,3,0,3,6
+Dorchester,007-011,REP Cent Committee,,REP,Richard Newcomb,6,1,0,2,3
+Dorchester,007-011,REP Cent Committee,,REP,"John J. Rigney, Jr.",5,1,0,1,3
+Dorchester,007-011,REP Cent Committee,,REP,Tracy Simmons Taylor,11,3,0,4,4
+Dorchester,007-011,REP Cent Committee,,REP,Debbie Tribble,9,3,0,2,4
+Dorchester,007-011,REP Cent Committee,,REP,Lindsay Mydra Wheatley,11,3,0,3,5
+Dorchester,007-012,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",0,0,0,0,0
+Dorchester,007-012,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,0,0,0,0,0
+Dorchester,007-012,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,2,0,0,0,2
+Dorchester,007-012,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",1,1,0,0,0
+Dorchester,007-012,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Dorchester,007-012,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,0,0,0,0,0
+Dorchester,007-012,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,0,0,0,0,0
+Dorchester,007-012,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",0,0,0,0,0
+Dorchester,007-012,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,0,0,0,0,0
+Dorchester,007-012,Comptroller,,REP,Sonya Dunn,2,1,0,0,1
+Dorchester,007-012,Attorney General,,REP,"James B. Rutledge, III",2,1,0,0,1
+Dorchester,007-012,U.S. Congress,01,REP,Chris Bruneau,0,0,0,0,0
+Dorchester,007-012,U.S. Congress,01,REP,Andy Harris,3,1,0,0,2
+Dorchester,007-012,State Senator,37,REP,Johnny Mautz,2,1,0,0,1
+Dorchester,007-012,County Council,001,REP,"Robert Edwin Kramer, Jr.",2,1,0,0,1
+Dorchester,007-012,State's Attorney,,REP,Kenneth E. Thalheimer,2,1,0,0,1
+Dorchester,007-012,Clerk Circuit Court,,REP,Amy J. Craig,2,1,0,0,1
+Dorchester,007-012,Register of Wills,,REP,Andrew D. Citrone,2,0,0,0,2
+Dorchester,007-012,Register of Wills,,REP,"Walter ""Dan"" Kurth",1,1,0,0,0
+Dorchester,007-012,Sheriff,,REP,Mark K. Lewis,3,1,0,0,2
+Dorchester,007-012,Sheriff,,REP,"James W. Phillips, Jr.",0,0,0,0,0
+Dorchester,007-012,REP Cent Committee,,REP,"Buddy Bloom, III",1,1,0,0,0
+Dorchester,007-012,REP Cent Committee,,REP,Ted Bryant,1,1,0,0,0
+Dorchester,007-012,REP Cent Committee,,REP,"David Cooper, II",0,0,0,0,0
+Dorchester,007-012,REP Cent Committee,,REP,Mike Diaz,1,1,0,0,0
+Dorchester,007-012,REP Cent Committee,,REP,Michael R. Dodd,1,1,0,0,0
+Dorchester,007-012,REP Cent Committee,,REP,Benjamin C. Doyle,0,0,0,0,0
+Dorchester,007-012,REP Cent Committee,,REP,Janet M. Livingston,1,1,0,0,0
+Dorchester,007-012,REP Cent Committee,,REP,Richard Newcomb,1,1,0,0,0
+Dorchester,007-012,REP Cent Committee,,REP,"John J. Rigney, Jr.",0,0,0,0,0
+Dorchester,007-012,REP Cent Committee,,REP,Tracy Simmons Taylor,2,1,0,0,1
+Dorchester,007-012,REP Cent Committee,,REP,Debbie Tribble,1,1,0,0,0
+Dorchester,007-012,REP Cent Committee,,REP,Lindsay Mydra Wheatley,3,1,0,0,2
+Dorchester,008-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",7,0,0,3,4
+Dorchester,008-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,1,0,0,0,1
+Dorchester,008-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,107,17,1,3,86
+Dorchester,008-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",29,4,0,2,23
+Dorchester,008-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Dorchester,008-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,2,0,2,0,0
+Dorchester,008-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,0,0,0,0,0
+Dorchester,008-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",2,0,0,0,2
+Dorchester,008-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,4,2,1,0,1
+Dorchester,008-001,Comptroller,,REP,Sonya Dunn,107,15,4,6,82
+Dorchester,008-001,Attorney General,,REP,"James B. Rutledge, III",108,15,4,7,82
+Dorchester,008-001,U.S. Congress,01,REP,Chris Bruneau,28,5,2,2,19
+Dorchester,008-001,U.S. Congress,01,REP,Andy Harris,123,17,2,7,97
+Dorchester,008-001,State Senator,37,REP,Johnny Mautz,126,17,4,8,97
+Dorchester,008-001,House of Delegates,37B,REP,Chris Adams,97,15,3,4,75
+Dorchester,008-001,House of Delegates,37B,REP,Tom Hutchinson,111,18,3,7,83
+Dorchester,008-001,County Council,001,REP,"Robert Edwin Kramer, Jr.",127,17,3,9,98
+Dorchester,008-001,State's Attorney,,REP,Kenneth E. Thalheimer,115,16,3,7,89
+Dorchester,008-001,Clerk Circuit Court,,REP,Amy J. Craig,118,17,3,8,90
+Dorchester,008-001,Register of Wills,,REP,Andrew D. Citrone,39,5,0,3,31
+Dorchester,008-001,Register of Wills,,REP,"Walter ""Dan"" Kurth",76,14,3,4,55
+Dorchester,008-001,Judge Orphans' Court,002,REP,Bernie Dryden,99,14,3,7,75
+Dorchester,008-001,Judge Orphans' Court,002,REP,Don Murphy,92,12,3,3,74
+Dorchester,008-001,Sheriff,,REP,Mark K. Lewis,126,21,3,7,95
+Dorchester,008-001,Sheriff,,REP,"James W. Phillips, Jr.",27,2,1,1,23
+Dorchester,008-001,REP Cent Committee,,REP,"Buddy Bloom, III",64,13,2,7,42
+Dorchester,008-001,REP Cent Committee,,REP,Ted Bryant,44,10,2,2,30
+Dorchester,008-001,REP Cent Committee,,REP,"David Cooper, II",31,6,2,4,19
+Dorchester,008-001,REP Cent Committee,,REP,Mike Diaz,72,16,3,5,48
+Dorchester,008-001,REP Cent Committee,,REP,Michael R. Dodd,77,16,3,6,52
+Dorchester,008-001,REP Cent Committee,,REP,Benjamin C. Doyle,73,13,3,4,53
+Dorchester,008-001,REP Cent Committee,,REP,Janet M. Livingston,46,9,3,5,29
+Dorchester,008-001,REP Cent Committee,,REP,Richard Newcomb,59,15,3,6,35
+Dorchester,008-001,REP Cent Committee,,REP,"John J. Rigney, Jr.",32,6,3,3,20
+Dorchester,008-001,REP Cent Committee,,REP,Tracy Simmons Taylor,74,10,1,5,58
+Dorchester,008-001,REP Cent Committee,,REP,Debbie Tribble,43,9,1,3,30
+Dorchester,008-001,REP Cent Committee,,REP,Lindsay Mydra Wheatley,54,9,1,3,41
+Dorchester,009-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",2,0,0,0,2
+Dorchester,009-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,0,0,0,0,0
+Dorchester,009-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,99,11,2,8,78
+Dorchester,009-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",32,0,0,3,29
+Dorchester,009-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Dorchester,009-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,1,0,0,0,1
+Dorchester,009-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,2,0,0,0,2
+Dorchester,009-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",1,1,0,0,0
+Dorchester,009-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,1,0,0,1,0
+Dorchester,009-001,Comptroller,,REP,Sonya Dunn,89,7,1,4,77
+Dorchester,009-001,Attorney General,,REP,"James B. Rutledge, III",89,7,1,5,76
+Dorchester,009-001,U.S. Congress,01,REP,Chris Bruneau,7,1,0,2,4
+Dorchester,009-001,U.S. Congress,01,REP,Andy Harris,132,12,2,10,108
+Dorchester,009-001,State Senator,37,REP,Johnny Mautz,121,11,2,10,98
+Dorchester,009-001,House of Delegates,37B,REP,Chris Adams,89,9,1,7,72
+Dorchester,009-001,House of Delegates,37B,REP,Tom Hutchinson,108,11,1,9,87
+Dorchester,009-001,County Council,001,REP,"Robert Edwin Kramer, Jr.",118,12,1,10,95
+Dorchester,009-001,State's Attorney,,REP,Kenneth E. Thalheimer,87,6,1,5,75
+Dorchester,009-001,Clerk Circuit Court,,REP,Amy J. Craig,108,10,0,7,91
+Dorchester,009-001,Register of Wills,,REP,Andrew D. Citrone,24,2,0,0,22
+Dorchester,009-001,Register of Wills,,REP,"Walter ""Dan"" Kurth",76,7,1,6,62
+Dorchester,009-001,Judge Orphans' Court,002,REP,Bernie Dryden,76,6,1,2,67
+Dorchester,009-001,Judge Orphans' Court,002,REP,Don Murphy,82,5,1,4,72
+Dorchester,009-001,Sheriff,,REP,Mark K. Lewis,121,10,1,10,100
+Dorchester,009-001,Sheriff,,REP,"James W. Phillips, Jr.",24,3,1,2,18
+Dorchester,009-001,REP Cent Committee,,REP,"Buddy Bloom, III",62,6,1,2,53
+Dorchester,009-001,REP Cent Committee,,REP,Ted Bryant,40,4,0,1,35
+Dorchester,009-001,REP Cent Committee,,REP,"David Cooper, II",32,4,0,1,27
+Dorchester,009-001,REP Cent Committee,,REP,Mike Diaz,65,7,1,2,55
+Dorchester,009-001,REP Cent Committee,,REP,Michael R. Dodd,86,9,1,6,70
+Dorchester,009-001,REP Cent Committee,,REP,Benjamin C. Doyle,74,5,1,6,62
+Dorchester,009-001,REP Cent Committee,,REP,Janet M. Livingston,48,4,1,2,41
+Dorchester,009-001,REP Cent Committee,,REP,Richard Newcomb,59,6,0,2,51
+Dorchester,009-001,REP Cent Committee,,REP,"John J. Rigney, Jr.",26,4,1,0,21
+Dorchester,009-001,REP Cent Committee,,REP,Tracy Simmons Taylor,84,7,1,6,70
+Dorchester,009-001,REP Cent Committee,,REP,Debbie Tribble,30,2,1,1,26
+Dorchester,009-001,REP Cent Committee,,REP,Lindsay Mydra Wheatley,54,5,1,4,44
+Dorchester,010-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",0,0,0,0,0
+Dorchester,010-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,0,0,0,0,0
+Dorchester,010-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,30,0,0,2,28
+Dorchester,010-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",4,0,0,1,3
+Dorchester,010-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Dorchester,010-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,0,0,0,0,0
+Dorchester,010-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,1,0,1,0,0
+Dorchester,010-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",1,0,0,0,1
+Dorchester,010-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,0,0,0,0,0
+Dorchester,010-001,Comptroller,,REP,Sonya Dunn,25,0,1,1,23
+Dorchester,010-001,Attorney General,,REP,"James B. Rutledge, III",25,0,1,1,23
+Dorchester,010-001,U.S. Congress,01,REP,Chris Bruneau,2,0,0,1,1
+Dorchester,010-001,U.S. Congress,01,REP,Andy Harris,34,0,1,3,30
+Dorchester,010-001,State Senator,37,REP,Johnny Mautz,31,0,1,3,27
+Dorchester,010-001,House of Delegates,37B,REP,Chris Adams,24,0,1,1,22
+Dorchester,010-001,House of Delegates,37B,REP,Tom Hutchinson,28,0,0,3,25
+Dorchester,010-001,County Council,001,REP,"Robert Edwin Kramer, Jr.",29,0,0,2,27
+Dorchester,010-001,State's Attorney,,REP,Kenneth E. Thalheimer,26,0,1,1,24
+Dorchester,010-001,Clerk Circuit Court,,REP,Amy J. Craig,30,0,1,3,26
+Dorchester,010-001,Register of Wills,,REP,Andrew D. Citrone,9,0,1,0,8
+Dorchester,010-001,Register of Wills,,REP,"Walter ""Dan"" Kurth",17,0,0,1,16
+Dorchester,010-001,Judge Orphans' Court,002,REP,Bernie Dryden,22,0,0,0,22
+Dorchester,010-001,Judge Orphans' Court,002,REP,Don Murphy,26,0,1,1,24
+Dorchester,010-001,Sheriff,,REP,Mark K. Lewis,24,0,1,1,22
+Dorchester,010-001,Sheriff,,REP,"James W. Phillips, Jr.",13,0,0,3,10
+Dorchester,010-001,REP Cent Committee,,REP,"Buddy Bloom, III",18,0,1,2,15
+Dorchester,010-001,REP Cent Committee,,REP,Ted Bryant,15,0,1,1,13
+Dorchester,010-001,REP Cent Committee,,REP,"David Cooper, II",12,0,1,1,10
+Dorchester,010-001,REP Cent Committee,,REP,Mike Diaz,15,0,0,1,14
+Dorchester,010-001,REP Cent Committee,,REP,Michael R. Dodd,24,0,1,2,21
+Dorchester,010-001,REP Cent Committee,,REP,Benjamin C. Doyle,19,0,0,2,17
+Dorchester,010-001,REP Cent Committee,,REP,Janet M. Livingston,13,0,0,2,11
+Dorchester,010-001,REP Cent Committee,,REP,Richard Newcomb,18,0,1,1,16
+Dorchester,010-001,REP Cent Committee,,REP,"John J. Rigney, Jr.",8,0,1,1,6
+Dorchester,010-001,REP Cent Committee,,REP,Tracy Simmons Taylor,20,0,1,1,18
+Dorchester,010-001,REP Cent Committee,,REP,Debbie Tribble,7,0,1,0,6
+Dorchester,010-001,REP Cent Committee,,REP,Lindsay Mydra Wheatley,29,0,1,2,26
+Dorchester,011-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",2,1,0,0,1
+Dorchester,011-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,0,0,0,0,0
+Dorchester,011-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,9,2,0,0,7
+Dorchester,011-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",1,0,0,0,1
+Dorchester,011-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Dorchester,011-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,0,0,0,0,0
+Dorchester,011-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,1,0,0,0,1
+Dorchester,011-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",0,0,0,0,0
+Dorchester,011-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,0,0,0,0,0
+Dorchester,011-001,Comptroller,,REP,Sonya Dunn,10,3,0,0,7
+Dorchester,011-001,Attorney General,,REP,"James B. Rutledge, III",10,3,0,0,7
+Dorchester,011-001,U.S. Congress,01,REP,Chris Bruneau,1,0,0,0,1
+Dorchester,011-001,U.S. Congress,01,REP,Andy Harris,12,3,0,0,9
+Dorchester,011-001,State Senator,37,REP,Johnny Mautz,12,3,0,0,9
+Dorchester,011-001,House of Delegates,37B,REP,Chris Adams,12,3,0,0,9
+Dorchester,011-001,House of Delegates,37B,REP,Tom Hutchinson,11,3,0,0,8
+Dorchester,011-001,County Council,001,REP,"Robert Edwin Kramer, Jr.",11,3,0,0,8
+Dorchester,011-001,State's Attorney,,REP,Kenneth E. Thalheimer,11,3,0,0,8
+Dorchester,011-001,Clerk Circuit Court,,REP,Amy J. Craig,12,3,0,0,9
+Dorchester,011-001,Register of Wills,,REP,Andrew D. Citrone,3,1,0,0,2
+Dorchester,011-001,Register of Wills,,REP,"Walter ""Dan"" Kurth",8,2,0,0,6
+Dorchester,011-001,Judge Orphans' Court,002,REP,Bernie Dryden,11,3,0,0,8
+Dorchester,011-001,Judge Orphans' Court,002,REP,Don Murphy,10,3,0,0,7
+Dorchester,011-001,Sheriff,,REP,Mark K. Lewis,12,3,0,0,9
+Dorchester,011-001,Sheriff,,REP,"James W. Phillips, Jr.",2,0,0,0,2
+Dorchester,011-001,REP Cent Committee,,REP,"Buddy Bloom, III",7,3,0,0,4
+Dorchester,011-001,REP Cent Committee,,REP,Ted Bryant,8,3,0,0,5
+Dorchester,011-001,REP Cent Committee,,REP,"David Cooper, II",6,3,0,0,3
+Dorchester,011-001,REP Cent Committee,,REP,Mike Diaz,8,3,0,0,5
+Dorchester,011-001,REP Cent Committee,,REP,Michael R. Dodd,6,2,0,0,4
+Dorchester,011-001,REP Cent Committee,,REP,Benjamin C. Doyle,11,3,0,0,8
+Dorchester,011-001,REP Cent Committee,,REP,Janet M. Livingston,3,2,0,0,1
+Dorchester,011-001,REP Cent Committee,,REP,Richard Newcomb,8,2,0,0,6
+Dorchester,011-001,REP Cent Committee,,REP,"John J. Rigney, Jr.",5,1,0,0,4
+Dorchester,011-001,REP Cent Committee,,REP,Tracy Simmons Taylor,3,1,0,0,2
+Dorchester,011-001,REP Cent Committee,,REP,Debbie Tribble,2,1,0,0,1
+Dorchester,011-001,REP Cent Committee,,REP,Lindsay Mydra Wheatley,4,2,0,0,2
+Dorchester,012-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",1,0,0,0,1
+Dorchester,012-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,0,0,0,0,0
+Dorchester,012-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,19,2,1,1,15
+Dorchester,012-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",7,0,0,0,7
+Dorchester,012-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Dorchester,012-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,1,0,0,0,1
+Dorchester,012-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,1,0,0,0,1
+Dorchester,012-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",0,0,0,0,0
+Dorchester,012-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,1,0,0,1,0
+Dorchester,012-001,Comptroller,,REP,Sonya Dunn,22,0,1,1,20
+Dorchester,012-001,Attorney General,,REP,"James B. Rutledge, III",24,2,1,1,20
+Dorchester,012-001,U.S. Congress,01,REP,Chris Bruneau,3,0,0,0,3
+Dorchester,012-001,U.S. Congress,01,REP,Andy Harris,27,2,1,2,22
+Dorchester,012-001,State Senator,37,REP,Johnny Mautz,27,2,1,2,22
+Dorchester,012-001,House of Delegates,37B,REP,Chris Adams,21,2,1,1,17
+Dorchester,012-001,House of Delegates,37B,REP,Tom Hutchinson,24,2,1,2,19
+Dorchester,012-001,County Council,005,REP,Mike Detmer,25,2,1,2,20
+Dorchester,012-001,State's Attorney,,REP,Kenneth E. Thalheimer,21,0,1,1,19
+Dorchester,012-001,Clerk Circuit Court,,REP,Amy J. Craig,24,2,1,2,19
+Dorchester,012-001,Register of Wills,,REP,Andrew D. Citrone,8,1,1,1,5
+Dorchester,012-001,Register of Wills,,REP,"Walter ""Dan"" Kurth",16,0,0,0,16
+Dorchester,012-001,Judge Orphans' Court,002,REP,Bernie Dryden,17,0,1,1,15
+Dorchester,012-001,Judge Orphans' Court,002,REP,Don Murphy,21,0,1,1,19
+Dorchester,012-001,Sheriff,,REP,Mark K. Lewis,18,0,1,2,15
+Dorchester,012-001,Sheriff,,REP,"James W. Phillips, Jr.",12,2,0,0,10
+Dorchester,012-001,REP Cent Committee,,REP,"Buddy Bloom, III",15,2,0,1,12
+Dorchester,012-001,REP Cent Committee,,REP,Ted Bryant,10,1,0,1,8
+Dorchester,012-001,REP Cent Committee,,REP,"David Cooper, II",15,1,0,1,13
+Dorchester,012-001,REP Cent Committee,,REP,Mike Diaz,13,0,0,1,12
+Dorchester,012-001,REP Cent Committee,,REP,Michael R. Dodd,19,2,0,1,16
+Dorchester,012-001,REP Cent Committee,,REP,Benjamin C. Doyle,15,0,0,1,14
+Dorchester,012-001,REP Cent Committee,,REP,Janet M. Livingston,10,0,0,1,9
+Dorchester,012-001,REP Cent Committee,,REP,Richard Newcomb,17,2,0,1,14
+Dorchester,012-001,REP Cent Committee,,REP,"John J. Rigney, Jr.",10,0,0,1,9
+Dorchester,012-001,REP Cent Committee,,REP,Tracy Simmons Taylor,17,1,0,1,15
+Dorchester,012-001,REP Cent Committee,,REP,Debbie Tribble,11,0,0,0,11
+Dorchester,012-001,REP Cent Committee,,REP,Lindsay Mydra Wheatley,10,1,0,0,9
+Dorchester,012-002,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",2,0,0,0,2
+Dorchester,012-002,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,1,0,0,1,0
+Dorchester,012-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,20,0,0,1,19
+Dorchester,012-002,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",7,1,0,1,5
+Dorchester,012-002,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Dorchester,012-002,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,0,0,0,0,0
+Dorchester,012-002,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,1,0,0,0,1
+Dorchester,012-002,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",1,0,0,0,1
+Dorchester,012-002,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,2,1,0,0,1
+Dorchester,012-002,Comptroller,,REP,Sonya Dunn,27,1,0,3,23
+Dorchester,012-002,Attorney General,,REP,"James B. Rutledge, III",27,1,0,3,23
+Dorchester,012-002,U.S. Congress,01,REP,Chris Bruneau,4,1,0,0,3
+Dorchester,012-002,U.S. Congress,01,REP,Andy Harris,30,1,0,3,26
+Dorchester,012-002,State Senator,37,REP,Johnny Mautz,30,1,0,3,26
+Dorchester,012-002,County Council,005,REP,Mike Detmer,27,1,0,2,24
+Dorchester,012-002,State's Attorney,,REP,Kenneth E. Thalheimer,28,1,0,3,24
+Dorchester,012-002,Clerk Circuit Court,,REP,Amy J. Craig,28,1,0,3,24
+Dorchester,012-002,Register of Wills,,REP,Andrew D. Citrone,14,0,0,2,12
+Dorchester,012-002,Register of Wills,,REP,"Walter ""Dan"" Kurth",14,2,0,1,11
+Dorchester,012-002,Sheriff,,REP,Mark K. Lewis,22,1,0,0,21
+Dorchester,012-002,Sheriff,,REP,"James W. Phillips, Jr.",12,1,0,3,8
+Dorchester,012-002,REP Cent Committee,,REP,"Buddy Bloom, III",20,1,0,2,17
+Dorchester,012-002,REP Cent Committee,,REP,Ted Bryant,12,0,0,3,9
+Dorchester,012-002,REP Cent Committee,,REP,"David Cooper, II",18,1,0,1,16
+Dorchester,012-002,REP Cent Committee,,REP,Mike Diaz,17,1,0,1,15
+Dorchester,012-002,REP Cent Committee,,REP,Michael R. Dodd,19,1,0,2,16
+Dorchester,012-002,REP Cent Committee,,REP,Benjamin C. Doyle,16,1,0,2,13
+Dorchester,012-002,REP Cent Committee,,REP,Janet M. Livingston,15,1,0,1,13
+Dorchester,012-002,REP Cent Committee,,REP,Richard Newcomb,20,0,0,1,19
+Dorchester,012-002,REP Cent Committee,,REP,"John J. Rigney, Jr.",9,0,0,2,7
+Dorchester,012-002,REP Cent Committee,,REP,Tracy Simmons Taylor,15,2,0,2,11
+Dorchester,012-002,REP Cent Committee,,REP,Debbie Tribble,18,1,0,2,15
+Dorchester,012-002,REP Cent Committee,,REP,Lindsay Mydra Wheatley,15,1,0,1,13
+Dorchester,013-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",0,0,0,0,0
+Dorchester,013-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,0,0,0,0,0
+Dorchester,013-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,57,7,0,3,47
+Dorchester,013-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",4,0,0,0,4
+Dorchester,013-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Dorchester,013-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,2,0,0,1,1
+Dorchester,013-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,2,1,0,0,1
+Dorchester,013-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",1,0,0,0,1
+Dorchester,013-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,2,1,0,0,1
+Dorchester,013-001,Comptroller,,REP,Sonya Dunn,45,5,0,3,37
+Dorchester,013-001,Attorney General,,REP,"James B. Rutledge, III",46,5,0,3,38
+Dorchester,013-001,U.S. Congress,01,REP,Chris Bruneau,2,0,0,0,2
+Dorchester,013-001,U.S. Congress,01,REP,Andy Harris,68,10,1,4,53
+Dorchester,013-001,State Senator,37,REP,Johnny Mautz,60,8,0,3,49
+Dorchester,013-001,House of Delegates,37B,REP,Chris Adams,48,7,0,3,38
+Dorchester,013-001,House of Delegates,37B,REP,Tom Hutchinson,56,10,0,2,44
+Dorchester,013-001,County Council,001,REP,"Robert Edwin Kramer, Jr.",57,8,1,4,44
+Dorchester,013-001,State's Attorney,,REP,Kenneth E. Thalheimer,47,5,0,3,39
+Dorchester,013-001,Clerk Circuit Court,,REP,Amy J. Craig,55,7,0,3,45
+Dorchester,013-001,Register of Wills,,REP,Andrew D. Citrone,16,2,0,2,12
+Dorchester,013-001,Register of Wills,,REP,"Walter ""Dan"" Kurth",33,6,0,1,26
+Dorchester,013-001,Judge Orphans' Court,002,REP,Bernie Dryden,37,4,0,2,31
+Dorchester,013-001,Judge Orphans' Court,002,REP,Don Murphy,42,5,0,3,34
+Dorchester,013-001,Sheriff,,REP,Mark K. Lewis,49,8,1,4,36
+Dorchester,013-001,Sheriff,,REP,"James W. Phillips, Jr.",23,3,0,0,20
+Dorchester,013-001,REP Cent Committee,,REP,"Buddy Bloom, III",32,3,0,3,26
+Dorchester,013-001,REP Cent Committee,,REP,Ted Bryant,30,6,0,1,23
+Dorchester,013-001,REP Cent Committee,,REP,"David Cooper, II",17,1,0,2,14
+Dorchester,013-001,REP Cent Committee,,REP,Mike Diaz,35,4,0,2,29
+Dorchester,013-001,REP Cent Committee,,REP,Michael R. Dodd,43,9,1,2,31
+Dorchester,013-001,REP Cent Committee,,REP,Benjamin C. Doyle,38,4,0,2,32
+Dorchester,013-001,REP Cent Committee,,REP,Janet M. Livingston,21,3,0,0,18
+Dorchester,013-001,REP Cent Committee,,REP,Richard Newcomb,29,2,0,2,25
+Dorchester,013-001,REP Cent Committee,,REP,"John J. Rigney, Jr.",10,0,0,0,10
+Dorchester,013-001,REP Cent Committee,,REP,Tracy Simmons Taylor,47,7,0,4,36
+Dorchester,013-001,REP Cent Committee,,REP,Debbie Tribble,22,2,0,2,18
+Dorchester,013-001,REP Cent Committee,,REP,Lindsay Mydra Wheatley,31,4,0,3,24
+Dorchester,013-002,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",0,0,0,0,0
+Dorchester,013-002,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,0,0,0,0,0
+Dorchester,013-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,15,3,0,0,12
+Dorchester,013-002,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",2,1,0,0,1
+Dorchester,013-002,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Dorchester,013-002,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,1,0,0,0,1
+Dorchester,013-002,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,0,0,0,0,0
+Dorchester,013-002,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",0,0,0,0,0
+Dorchester,013-002,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,0,0,0,0,0
+Dorchester,013-002,Comptroller,,REP,Sonya Dunn,11,3,0,0,8
+Dorchester,013-002,Attorney General,,REP,"James B. Rutledge, III",11,3,0,0,8
+Dorchester,013-002,U.S. Congress,01,REP,Chris Bruneau,2,0,0,0,2
+Dorchester,013-002,U.S. Congress,01,REP,Andy Harris,16,4,0,0,12
+Dorchester,013-002,State Senator,37,REP,Johnny Mautz,16,4,0,0,12
+Dorchester,013-002,County Council,001,REP,"Robert Edwin Kramer, Jr.",14,4,0,0,10
+Dorchester,013-002,State's Attorney,,REP,Kenneth E. Thalheimer,12,3,0,0,9
+Dorchester,013-002,Clerk Circuit Court,,REP,Amy J. Craig,13,3,0,0,10
+Dorchester,013-002,Register of Wills,,REP,Andrew D. Citrone,4,2,0,0,2
+Dorchester,013-002,Register of Wills,,REP,"Walter ""Dan"" Kurth",11,1,0,0,10
+Dorchester,013-002,Sheriff,,REP,Mark K. Lewis,17,4,0,0,13
+Dorchester,013-002,Sheriff,,REP,"James W. Phillips, Jr.",1,0,0,0,1
+Dorchester,013-002,REP Cent Committee,,REP,"Buddy Bloom, III",8,0,0,0,8
+Dorchester,013-002,REP Cent Committee,,REP,Ted Bryant,8,1,0,0,7
+Dorchester,013-002,REP Cent Committee,,REP,"David Cooper, II",5,1,0,0,4
+Dorchester,013-002,REP Cent Committee,,REP,Mike Diaz,8,2,0,0,6
+Dorchester,013-002,REP Cent Committee,,REP,Michael R. Dodd,9,1,0,0,8
+Dorchester,013-002,REP Cent Committee,,REP,Benjamin C. Doyle,10,3,0,0,7
+Dorchester,013-002,REP Cent Committee,,REP,Janet M. Livingston,3,1,0,0,2
+Dorchester,013-002,REP Cent Committee,,REP,Richard Newcomb,10,2,0,0,8
+Dorchester,013-002,REP Cent Committee,,REP,"John J. Rigney, Jr.",2,1,0,0,1
+Dorchester,013-002,REP Cent Committee,,REP,Tracy Simmons Taylor,13,3,0,0,10
+Dorchester,013-002,REP Cent Committee,,REP,Debbie Tribble,6,1,0,0,5
+Dorchester,013-002,REP Cent Committee,,REP,Lindsay Mydra Wheatley,8,3,0,0,5
+Dorchester,014-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",21,5,0,1,15
+Dorchester,014-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,4,1,0,0,3
+Dorchester,014-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,269,69,13,9,178
+Dorchester,014-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",53,7,2,2,42
+Dorchester,014-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,1,0,0,0,1
+Dorchester,014-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,3,1,0,0,2
+Dorchester,014-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,3,0,0,0,3
+Dorchester,014-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",6,3,1,0,2
+Dorchester,014-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,12,2,0,0,10
+Dorchester,014-001,Comptroller,,REP,Sonya Dunn,267,66,10,7,184
+Dorchester,014-001,Attorney General,,REP,"James B. Rutledge, III",265,64,10,7,184
+Dorchester,014-001,U.S. Congress,01,REP,Chris Bruneau,46,8,1,4,33
+Dorchester,014-001,U.S. Congress,01,REP,Andy Harris,342,87,14,12,229
+Dorchester,014-001,State Senator,37,REP,Johnny Mautz,333,83,12,8,230
+Dorchester,014-001,House of Delegates,37B,REP,Chris Adams,247,67,10,8,162
+Dorchester,014-001,House of Delegates,37B,REP,Tom Hutchinson,303,81,11,10,201
+Dorchester,014-001,County Council,005,REP,Mike Detmer,318,79,12,9,218
+Dorchester,014-001,State's Attorney,,REP,Kenneth E. Thalheimer,283,71,11,9,192
+Dorchester,014-001,Clerk Circuit Court,,REP,Amy J. Craig,312,77,12,7,216
+Dorchester,014-001,Register of Wills,,REP,Andrew D. Citrone,94,16,5,1,72
+Dorchester,014-001,Register of Wills,,REP,"Walter ""Dan"" Kurth",210,59,7,8,136
+Dorchester,014-001,Judge Orphans' Court,002,REP,Bernie Dryden,232,59,9,7,157
+Dorchester,014-001,Judge Orphans' Court,002,REP,Don Murphy,258,64,11,6,177
+Dorchester,014-001,Sheriff,,REP,Mark K. Lewis,326,80,13,11,222
+Dorchester,014-001,Sheriff,,REP,"James W. Phillips, Jr.",72,16,4,5,47
+Dorchester,014-001,REP Cent Committee,,REP,"Buddy Bloom, III",175,47,7,4,117
+Dorchester,014-001,REP Cent Committee,,REP,Ted Bryant,122,32,5,6,79
+Dorchester,014-001,REP Cent Committee,,REP,"David Cooper, II",96,26,2,6,62
+Dorchester,014-001,REP Cent Committee,,REP,Mike Diaz,181,42,5,5,129
+Dorchester,014-001,REP Cent Committee,,REP,Michael R. Dodd,224,58,8,7,151
+Dorchester,014-001,REP Cent Committee,,REP,Benjamin C. Doyle,225,60,8,12,145
+Dorchester,014-001,REP Cent Committee,,REP,Janet M. Livingston,120,26,3,5,86
+Dorchester,014-001,REP Cent Committee,,REP,Richard Newcomb,157,38,8,5,106
+Dorchester,014-001,REP Cent Committee,,REP,"John J. Rigney, Jr.",84,17,1,5,61
+Dorchester,014-001,REP Cent Committee,,REP,Tracy Simmons Taylor,192,49,7,4,132
+Dorchester,014-001,REP Cent Committee,,REP,Debbie Tribble,100,22,5,4,69
+Dorchester,014-001,REP Cent Committee,,REP,Lindsay Mydra Wheatley,152,45,5,4,98
+Dorchester,014-002,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",0,0,0,0,0
+Dorchester,014-002,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,0,0,0,0,0
+Dorchester,014-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,9,1,0,0,8
+Dorchester,014-002,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",2,0,0,0,2
+Dorchester,014-002,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Dorchester,014-002,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,0,0,0,0,0
+Dorchester,014-002,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,0,0,0,0,0
+Dorchester,014-002,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",0,0,0,0,0
+Dorchester,014-002,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,0,0,0,0,0
+Dorchester,014-002,Comptroller,,REP,Sonya Dunn,5,0,0,0,5
+Dorchester,014-002,Attorney General,,REP,"James B. Rutledge, III",3,0,0,0,3
+Dorchester,014-002,U.S. Congress,01,REP,Chris Bruneau,3,0,0,0,3
+Dorchester,014-002,U.S. Congress,01,REP,Andy Harris,7,1,0,0,6
+Dorchester,014-002,State Senator,37,REP,Johnny Mautz,9,1,0,0,8
+Dorchester,014-002,County Council,005,REP,Mike Detmer,8,0,0,0,8
+Dorchester,014-002,State's Attorney,,REP,Kenneth E. Thalheimer,4,0,0,0,4
+Dorchester,014-002,Clerk Circuit Court,,REP,Amy J. Craig,7,1,0,0,6
+Dorchester,014-002,Register of Wills,,REP,Andrew D. Citrone,1,0,0,0,1
+Dorchester,014-002,Register of Wills,,REP,"Walter ""Dan"" Kurth",3,1,0,0,2
+Dorchester,014-002,Sheriff,,REP,Mark K. Lewis,11,1,0,0,10
+Dorchester,014-002,Sheriff,,REP,"James W. Phillips, Jr.",0,0,0,0,0
+Dorchester,014-002,REP Cent Committee,,REP,"Buddy Bloom, III",3,1,0,0,2
+Dorchester,014-002,REP Cent Committee,,REP,Ted Bryant,2,0,0,0,2
+Dorchester,014-002,REP Cent Committee,,REP,"David Cooper, II",2,0,0,0,2
+Dorchester,014-002,REP Cent Committee,,REP,Mike Diaz,5,0,0,0,5
+Dorchester,014-002,REP Cent Committee,,REP,Michael R. Dodd,8,0,0,0,8
+Dorchester,014-002,REP Cent Committee,,REP,Benjamin C. Doyle,3,0,0,0,3
+Dorchester,014-002,REP Cent Committee,,REP,Janet M. Livingston,1,0,0,0,1
+Dorchester,014-002,REP Cent Committee,,REP,Richard Newcomb,1,0,0,0,1
+Dorchester,014-002,REP Cent Committee,,REP,"John J. Rigney, Jr.",2,0,0,0,2
+Dorchester,014-002,REP Cent Committee,,REP,Tracy Simmons Taylor,6,1,0,0,5
+Dorchester,014-002,REP Cent Committee,,REP,Debbie Tribble,0,0,0,0,0
+Dorchester,014-002,REP Cent Committee,,REP,Lindsay Mydra Wheatley,7,0,0,0,7
+Dorchester,014-003,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",3,0,0,1,2
+Dorchester,014-003,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,1,1,0,0,0
+Dorchester,014-003,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,50,13,0,3,34
+Dorchester,014-003,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",4,2,0,1,1
+Dorchester,014-003,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,1,1,0,0,0
+Dorchester,014-003,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,0,0,0,0,0
+Dorchester,014-003,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,2,1,0,0,1
+Dorchester,014-003,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",2,1,0,1,0
+Dorchester,014-003,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,3,0,0,2,1
+Dorchester,014-003,Comptroller,,REP,Sonya Dunn,43,13,0,5,25
+Dorchester,014-003,Attorney General,,REP,"James B. Rutledge, III",43,13,0,5,25
+Dorchester,014-003,U.S. Congress,01,REP,Chris Bruneau,14,2,0,5,7
+Dorchester,014-003,U.S. Congress,01,REP,Andy Harris,56,16,0,4,36
+Dorchester,014-003,State Senator,37,REP,Johnny Mautz,50,12,0,5,33
+Dorchester,014-003,House of Delegates,37B,REP,Chris Adams,44,12,0,5,27
+Dorchester,014-003,House of Delegates,37B,REP,Tom Hutchinson,41,14,0,4,23
+Dorchester,014-003,County Council,001,REP,"Robert Edwin Kramer, Jr.",47,13,0,5,29
+Dorchester,014-003,State's Attorney,,REP,Kenneth E. Thalheimer,43,12,0,5,26
+Dorchester,014-003,Clerk Circuit Court,,REP,Amy J. Craig,47,12,0,5,30
+Dorchester,014-003,Register of Wills,,REP,Andrew D. Citrone,15,4,0,2,9
+Dorchester,014-003,Register of Wills,,REP,"Walter ""Dan"" Kurth",38,12,0,5,21
+Dorchester,014-003,Judge Orphans' Court,002,REP,Bernie Dryden,31,11,0,3,17
+Dorchester,014-003,Judge Orphans' Court,002,REP,Don Murphy,43,12,0,5,26
+Dorchester,014-003,Sheriff,,REP,Mark K. Lewis,58,17,0,5,36
+Dorchester,014-003,Sheriff,,REP,"James W. Phillips, Jr.",15,3,0,4,8
+Dorchester,014-003,REP Cent Committee,,REP,"Buddy Bloom, III",32,10,0,3,19
+Dorchester,014-003,REP Cent Committee,,REP,Ted Bryant,16,5,0,2,9
+Dorchester,014-003,REP Cent Committee,,REP,"David Cooper, II",14,4,0,3,7
+Dorchester,014-003,REP Cent Committee,,REP,Mike Diaz,32,10,0,4,18
+Dorchester,014-003,REP Cent Committee,,REP,Michael R. Dodd,38,14,0,4,20
+Dorchester,014-003,REP Cent Committee,,REP,Benjamin C. Doyle,30,9,0,4,17
+Dorchester,014-003,REP Cent Committee,,REP,Janet M. Livingston,19,5,0,3,11
+Dorchester,014-003,REP Cent Committee,,REP,Richard Newcomb,21,6,0,2,13
+Dorchester,014-003,REP Cent Committee,,REP,"John J. Rigney, Jr.",10,2,0,2,6
+Dorchester,014-003,REP Cent Committee,,REP,Tracy Simmons Taylor,40,13,0,4,23
+Dorchester,014-003,REP Cent Committee,,REP,Debbie Tribble,22,7,0,4,11
+Dorchester,014-003,REP Cent Committee,,REP,Lindsay Mydra Wheatley,24,8,0,2,14
+Dorchester,014-004,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",0,0,0,0,0
+Dorchester,014-004,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,0,0,0,0,0
+Dorchester,014-004,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,14,2,0,3,9
+Dorchester,014-004,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",1,1,0,0,0
+Dorchester,014-004,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Dorchester,014-004,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,0,0,0,0,0
+Dorchester,014-004,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,1,0,0,0,1
+Dorchester,014-004,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",0,0,0,0,0
+Dorchester,014-004,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,0,0,0,0,0
+Dorchester,014-004,Comptroller,,REP,Sonya Dunn,14,2,0,3,9
+Dorchester,014-004,Attorney General,,REP,"James B. Rutledge, III",13,2,0,3,8
+Dorchester,014-004,U.S. Congress,01,REP,Chris Bruneau,3,0,0,0,3
+Dorchester,014-004,U.S. Congress,01,REP,Andy Harris,13,3,0,3,7
+Dorchester,014-004,State Senator,37,REP,Johnny Mautz,13,2,0,3,8
+Dorchester,014-004,County Council,001,REP,"Robert Edwin Kramer, Jr.",14,2,0,3,9
+Dorchester,014-004,State's Attorney,,REP,Kenneth E. Thalheimer,14,2,0,3,9
+Dorchester,014-004,Clerk Circuit Court,,REP,Amy J. Craig,14,2,0,3,9
+Dorchester,014-004,Register of Wills,,REP,Andrew D. Citrone,3,1,0,0,2
+Dorchester,014-004,Register of Wills,,REP,"Walter ""Dan"" Kurth",11,2,0,3,6
+Dorchester,014-004,Sheriff,,REP,Mark K. Lewis,13,3,0,1,9
+Dorchester,014-004,Sheriff,,REP,"James W. Phillips, Jr.",3,0,0,2,1
+Dorchester,014-004,REP Cent Committee,,REP,"Buddy Bloom, III",14,3,0,3,8
+Dorchester,014-004,REP Cent Committee,,REP,Ted Bryant,8,1,0,3,4
+Dorchester,014-004,REP Cent Committee,,REP,"David Cooper, II",5,1,0,2,2
+Dorchester,014-004,REP Cent Committee,,REP,Mike Diaz,7,1,0,0,6
+Dorchester,014-004,REP Cent Committee,,REP,Michael R. Dodd,9,1,0,1,7
+Dorchester,014-004,REP Cent Committee,,REP,Benjamin C. Doyle,7,0,0,2,5
+Dorchester,014-004,REP Cent Committee,,REP,Janet M. Livingston,6,2,0,2,2
+Dorchester,014-004,REP Cent Committee,,REP,Richard Newcomb,9,2,0,1,6
+Dorchester,014-004,REP Cent Committee,,REP,"John J. Rigney, Jr.",3,1,0,0,2
+Dorchester,014-004,REP Cent Committee,,REP,Tracy Simmons Taylor,13,3,0,3,7
+Dorchester,014-004,REP Cent Committee,,REP,Debbie Tribble,5,1,0,0,4
+Dorchester,014-004,REP Cent Committee,,REP,Lindsay Mydra Wheatley,8,1,0,3,4
+Dorchester,015-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",22,5,1,5,11
+Dorchester,015-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,4,1,1,0,2
+Dorchester,015-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,146,30,10,6,100
+Dorchester,015-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",52,3,15,0,34
+Dorchester,015-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,1,0,0,0,1
+Dorchester,015-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,3,1,0,0,2
+Dorchester,015-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,3,0,2,0,1
+Dorchester,015-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",3,0,2,1,0
+Dorchester,015-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,5,0,0,0,5
+Dorchester,015-001,Comptroller,,REP,Sonya Dunn,175,26,21,11,117
+Dorchester,015-001,Attorney General,,REP,"James B. Rutledge, III",177,26,21,11,119
+Dorchester,015-001,U.S. Congress,01,REP,Chris Bruneau,31,2,11,4,14
+Dorchester,015-001,U.S. Congress,01,REP,Andy Harris,209,39,21,9,140
+Dorchester,015-001,State Senator,37,REP,Johnny Mautz,211,33,23,11,144
+Dorchester,015-001,House of Delegates,37B,REP,Chris Adams,179,29,19,12,119
+Dorchester,015-001,House of Delegates,37B,REP,Tom Hutchinson,177,30,20,10,117
+Dorchester,015-001,County Council,004,REP,Lenny Pfeffer,194,29,23,10,132
+Dorchester,015-001,State's Attorney,,REP,Kenneth E. Thalheimer,183,26,21,11,125
+Dorchester,015-001,Clerk Circuit Court,,REP,Amy J. Craig,192,32,23,11,126
+Dorchester,015-001,Register of Wills,,REP,Andrew D. Citrone,73,12,7,7,47
+Dorchester,015-001,Register of Wills,,REP,"Walter ""Dan"" Kurth",116,18,14,4,80
+Dorchester,015-001,Judge Orphans' Court,002,REP,Bernie Dryden,147,26,19,9,93
+Dorchester,015-001,Judge Orphans' Court,002,REP,Don Murphy,160,25,19,9,107
+Dorchester,015-001,Sheriff,,REP,Mark K. Lewis,182,34,23,10,115
+Dorchester,015-001,Sheriff,,REP,"James W. Phillips, Jr.",64,9,9,2,44
+Dorchester,015-001,REP Cent Committee,,REP,"Buddy Bloom, III",129,19,9,9,92
+Dorchester,015-001,REP Cent Committee,,REP,Ted Bryant,100,17,12,8,63
+Dorchester,015-001,REP Cent Committee,,REP,"David Cooper, II",96,17,10,7,62
+Dorchester,015-001,REP Cent Committee,,REP,Mike Diaz,100,15,12,7,66
+Dorchester,015-001,REP Cent Committee,,REP,Michael R. Dodd,136,24,16,8,88
+Dorchester,015-001,REP Cent Committee,,REP,Benjamin C. Doyle,118,26,7,7,78
+Dorchester,015-001,REP Cent Committee,,REP,Janet M. Livingston,87,17,11,8,51
+Dorchester,015-001,REP Cent Committee,,REP,Richard Newcomb,115,16,13,9,77
+Dorchester,015-001,REP Cent Committee,,REP,"John J. Rigney, Jr.",58,11,6,6,35
+Dorchester,015-001,REP Cent Committee,,REP,Tracy Simmons Taylor,98,16,12,8,62
+Dorchester,015-001,REP Cent Committee,,REP,Debbie Tribble,77,14,9,8,46
+Dorchester,015-001,REP Cent Committee,,REP,Lindsay Mydra Wheatley,94,19,8,10,57
+Dorchester,015-002,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",0,0,0,0,0
+Dorchester,015-002,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,0,0,0,0,0
+Dorchester,015-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,14,1,0,1,12
+Dorchester,015-002,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",1,0,0,1,0
+Dorchester,015-002,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Dorchester,015-002,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,1,0,0,0,1
+Dorchester,015-002,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,2,0,0,1,1
+Dorchester,015-002,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",0,0,0,0,0
+Dorchester,015-002,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,0,0,0,0,0
+Dorchester,015-002,Comptroller,,REP,Sonya Dunn,13,1,0,2,10
+Dorchester,015-002,Attorney General,,REP,"James B. Rutledge, III",14,1,0,2,11
+Dorchester,015-002,U.S. Congress,01,REP,Chris Bruneau,0,0,0,0,0
+Dorchester,015-002,U.S. Congress,01,REP,Andy Harris,18,1,0,3,14
+Dorchester,015-002,State Senator,37,REP,Johnny Mautz,17,1,0,3,13
+Dorchester,015-002,House of Delegates,37B,REP,Chris Adams,12,1,0,2,9
+Dorchester,015-002,House of Delegates,37B,REP,Tom Hutchinson,12,1,0,2,9
+Dorchester,015-002,County Council,005,REP,Mike Detmer,13,1,0,2,10
+Dorchester,015-002,State's Attorney,,REP,Kenneth E. Thalheimer,12,1,0,2,9
+Dorchester,015-002,Clerk Circuit Court,,REP,Amy J. Craig,14,1,0,3,10
+Dorchester,015-002,Register of Wills,,REP,Andrew D. Citrone,1,1,0,0,0
+Dorchester,015-002,Register of Wills,,REP,"Walter ""Dan"" Kurth",12,0,0,3,9
+Dorchester,015-002,Judge Orphans' Court,002,REP,Bernie Dryden,10,1,0,2,7
+Dorchester,015-002,Judge Orphans' Court,002,REP,Don Murphy,11,1,0,3,7
+Dorchester,015-002,Sheriff,,REP,Mark K. Lewis,16,1,0,2,13
+Dorchester,015-002,Sheriff,,REP,"James W. Phillips, Jr.",4,0,0,2,2
+Dorchester,015-002,REP Cent Committee,,REP,"Buddy Bloom, III",8,1,0,2,5
+Dorchester,015-002,REP Cent Committee,,REP,Ted Bryant,5,0,0,1,4
+Dorchester,015-002,REP Cent Committee,,REP,"David Cooper, II",10,1,0,3,6
+Dorchester,015-002,REP Cent Committee,,REP,Mike Diaz,10,1,0,2,7
+Dorchester,015-002,REP Cent Committee,,REP,Michael R. Dodd,11,1,0,3,7
+Dorchester,015-002,REP Cent Committee,,REP,Benjamin C. Doyle,8,1,0,3,4
+Dorchester,015-002,REP Cent Committee,,REP,Janet M. Livingston,10,1,0,2,7
+Dorchester,015-002,REP Cent Committee,,REP,Richard Newcomb,9,1,0,2,6
+Dorchester,015-002,REP Cent Committee,,REP,"John J. Rigney, Jr.",2,0,0,1,1
+Dorchester,015-002,REP Cent Committee,,REP,Tracy Simmons Taylor,11,1,0,2,8
+Dorchester,015-002,REP Cent Committee,,REP,Debbie Tribble,8,1,0,1,6
+Dorchester,015-002,REP Cent Committee,,REP,Lindsay Mydra Wheatley,7,0,0,2,5
+Dorchester,015-003,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",7,1,0,0,6
+Dorchester,015-003,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,2,0,0,0,2
+Dorchester,015-003,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,93,20,3,3,67
+Dorchester,015-003,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",24,5,2,3,14
+Dorchester,015-003,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,1,1,0,0,0
+Dorchester,015-003,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,3,0,0,0,3
+Dorchester,015-003,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,0,0,0,0,0
+Dorchester,015-003,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",2,1,0,1,0
+Dorchester,015-003,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,7,1,0,0,6
+Dorchester,015-003,Comptroller,,REP,Sonya Dunn,100,19,4,7,70
+Dorchester,015-003,Attorney General,,REP,"James B. Rutledge, III",102,19,4,7,72
+Dorchester,015-003,U.S. Congress,01,REP,Chris Bruneau,27,6,1,3,17
+Dorchester,015-003,U.S. Congress,01,REP,Andy Harris,117,25,4,5,83
+Dorchester,015-003,State Senator,37,REP,Johnny Mautz,120,25,4,7,84
+Dorchester,015-003,County Council,004,REP,Lenny Pfeffer,111,22,4,8,77
+Dorchester,015-003,State's Attorney,,REP,Kenneth E. Thalheimer,109,19,4,8,78
+Dorchester,015-003,Clerk Circuit Court,,REP,Amy J. Craig,112,22,4,8,78
+Dorchester,015-003,Register of Wills,,REP,Andrew D. Citrone,54,10,0,1,43
+Dorchester,015-003,Register of Wills,,REP,"Walter ""Dan"" Kurth",64,13,5,6,40
+Dorchester,015-003,Sheriff,,REP,Mark K. Lewis,112,25,5,6,76
+Dorchester,015-003,Sheriff,,REP,"James W. Phillips, Jr.",33,5,0,2,26
+Dorchester,015-003,REP Cent Committee,,REP,"Buddy Bloom, III",87,19,2,3,63
+Dorchester,015-003,REP Cent Committee,,REP,Ted Bryant,55,6,3,5,41
+Dorchester,015-003,REP Cent Committee,,REP,"David Cooper, II",51,9,2,5,35
+Dorchester,015-003,REP Cent Committee,,REP,Mike Diaz,62,11,2,4,45
+Dorchester,015-003,REP Cent Committee,,REP,Michael R. Dodd,71,13,3,4,51
+Dorchester,015-003,REP Cent Committee,,REP,Benjamin C. Doyle,56,8,2,3,43
+Dorchester,015-003,REP Cent Committee,,REP,Janet M. Livingston,47,9,2,4,32
+Dorchester,015-003,REP Cent Committee,,REP,Richard Newcomb,59,8,4,4,43
+Dorchester,015-003,REP Cent Committee,,REP,"John J. Rigney, Jr.",41,6,3,1,31
+Dorchester,015-003,REP Cent Committee,,REP,Tracy Simmons Taylor,66,14,3,5,44
+Dorchester,015-003,REP Cent Committee,,REP,Debbie Tribble,48,8,2,5,33
+Dorchester,015-003,REP Cent Committee,,REP,Lindsay Mydra Wheatley,58,12,2,5,39
+Dorchester,015-004,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",0,0,0,0,0
+Dorchester,015-004,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,0,0,0,0,0
+Dorchester,015-004,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,2,0,0,0,2
+Dorchester,015-004,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",0,0,0,0,0
+Dorchester,015-004,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Dorchester,015-004,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,0,0,0,0,0
+Dorchester,015-004,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,1,0,0,0,1
+Dorchester,015-004,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",0,0,0,0,0
+Dorchester,015-004,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,0,0,0,0,0
+Dorchester,015-004,Comptroller,,REP,Sonya Dunn,3,0,0,0,3
+Dorchester,015-004,Attorney General,,REP,"James B. Rutledge, III",3,0,0,0,3
+Dorchester,015-004,U.S. Congress,01,REP,Chris Bruneau,0,0,0,0,0
+Dorchester,015-004,U.S. Congress,01,REP,Andy Harris,3,0,0,0,3
+Dorchester,015-004,State Senator,37,REP,Johnny Mautz,3,0,0,0,3
+Dorchester,015-004,House of Delegates,37B,REP,Chris Adams,3,0,0,0,3
+Dorchester,015-004,House of Delegates,37B,REP,Tom Hutchinson,3,0,0,0,3
+Dorchester,015-004,County Council,004,REP,Lenny Pfeffer,3,0,0,0,3
+Dorchester,015-004,State's Attorney,,REP,Kenneth E. Thalheimer,3,0,0,0,3
+Dorchester,015-004,Clerk Circuit Court,,REP,Amy J. Craig,3,0,0,0,3
+Dorchester,015-004,Register of Wills,,REP,Andrew D. Citrone,0,0,0,0,0
+Dorchester,015-004,Register of Wills,,REP,"Walter ""Dan"" Kurth",3,0,0,0,3
+Dorchester,015-004,Judge Orphans' Court,002,REP,Bernie Dryden,3,0,0,0,3
+Dorchester,015-004,Judge Orphans' Court,002,REP,Don Murphy,3,0,0,0,3
+Dorchester,015-004,Sheriff,,REP,Mark K. Lewis,3,0,0,0,3
+Dorchester,015-004,Sheriff,,REP,"James W. Phillips, Jr.",0,0,0,0,0
+Dorchester,015-004,REP Cent Committee,,REP,"Buddy Bloom, III",2,0,0,0,2
+Dorchester,015-004,REP Cent Committee,,REP,Ted Bryant,2,0,0,0,2
+Dorchester,015-004,REP Cent Committee,,REP,"David Cooper, II",2,0,0,0,2
+Dorchester,015-004,REP Cent Committee,,REP,Mike Diaz,2,0,0,0,2
+Dorchester,015-004,REP Cent Committee,,REP,Michael R. Dodd,3,0,0,0,3
+Dorchester,015-004,REP Cent Committee,,REP,Benjamin C. Doyle,3,0,0,0,3
+Dorchester,015-004,REP Cent Committee,,REP,Janet M. Livingston,1,0,0,0,1
+Dorchester,015-004,REP Cent Committee,,REP,Richard Newcomb,3,0,0,0,3
+Dorchester,015-004,REP Cent Committee,,REP,"John J. Rigney, Jr.",3,0,0,0,3
+Dorchester,015-004,REP Cent Committee,,REP,Tracy Simmons Taylor,2,0,0,0,2
+Dorchester,015-004,REP Cent Committee,,REP,Debbie Tribble,3,0,0,0,3
+Dorchester,015-004,REP Cent Committee,,REP,Lindsay Mydra Wheatley,1,0,0,0,1
+Dorchester,016-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",6,0,2,1,3
+Dorchester,016-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,0,0,0,0,0
+Dorchester,016-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,69,12,1,5,51
+Dorchester,016-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",18,2,1,5,10
+Dorchester,016-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,1,1,0,0,0
+Dorchester,016-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,6,3,0,0,3
+Dorchester,016-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,5,0,0,1,4
+Dorchester,016-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",0,0,0,0,0
+Dorchester,016-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,1,0,0,0,1
+Dorchester,016-001,Comptroller,,REP,Sonya Dunn,76,14,3,6,53
+Dorchester,016-001,Attorney General,,REP,"James B. Rutledge, III",74,14,3,5,52
+Dorchester,016-001,U.S. Congress,01,REP,Chris Bruneau,21,2,2,6,11
+Dorchester,016-001,U.S. Congress,01,REP,Andy Harris,88,16,2,6,64
+Dorchester,016-001,State Senator,37,REP,Johnny Mautz,91,16,4,7,64
+Dorchester,016-001,House of Delegates,37B,REP,Chris Adams,75,15,4,7,49
+Dorchester,016-001,House of Delegates,37B,REP,Tom Hutchinson,91,16,4,8,63
+Dorchester,016-001,County Council,001,REP,"Robert Edwin Kramer, Jr.",93,14,4,9,66
+Dorchester,016-001,State's Attorney,,REP,Kenneth E. Thalheimer,76,15,3,6,52
+Dorchester,016-001,Clerk Circuit Court,,REP,Amy J. Craig,84,15,3,7,59
+Dorchester,016-001,Register of Wills,,REP,Andrew D. Citrone,17,5,0,1,11
+Dorchester,016-001,Register of Wills,,REP,"Walter ""Dan"" Kurth",53,10,3,4,36
+Dorchester,016-001,Judge Orphans' Court,002,REP,Bernie Dryden,63,11,4,5,43
+Dorchester,016-001,Judge Orphans' Court,002,REP,Don Murphy,67,14,3,5,45
+Dorchester,016-001,Sheriff,,REP,Mark K. Lewis,86,14,2,6,64
+Dorchester,016-001,Sheriff,,REP,"James W. Phillips, Jr.",24,4,2,6,12
+Dorchester,016-001,REP Cent Committee,,REP,"Buddy Bloom, III",38,8,2,2,26
+Dorchester,016-001,REP Cent Committee,,REP,Ted Bryant,26,5,3,2,16
+Dorchester,016-001,REP Cent Committee,,REP,"David Cooper, II",24,5,3,2,14
+Dorchester,016-001,REP Cent Committee,,REP,Mike Diaz,63,8,2,7,46
+Dorchester,016-001,REP Cent Committee,,REP,Michael R. Dodd,59,8,2,6,43
+Dorchester,016-001,REP Cent Committee,,REP,Benjamin C. Doyle,52,10,1,3,38
+Dorchester,016-001,REP Cent Committee,,REP,Janet M. Livingston,42,8,2,2,30
+Dorchester,016-001,REP Cent Committee,,REP,Richard Newcomb,39,7,1,1,30
+Dorchester,016-001,REP Cent Committee,,REP,"John J. Rigney, Jr.",24,6,2,1,15
+Dorchester,016-001,REP Cent Committee,,REP,Tracy Simmons Taylor,61,10,4,4,43
+Dorchester,016-001,REP Cent Committee,,REP,Debbie Tribble,39,8,3,1,27
+Dorchester,016-001,REP Cent Committee,,REP,Lindsay Mydra Wheatley,58,12,4,5,37
+Dorchester,017-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",5,0,0,0,5
+Dorchester,017-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,0,0,0,0,0
+Dorchester,017-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,17,4,0,2,11
+Dorchester,017-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",4,0,0,0,4
+Dorchester,017-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Dorchester,017-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,4,1,1,1,1
+Dorchester,017-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,0,0,0,0,0
+Dorchester,017-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",1,0,0,0,1
+Dorchester,017-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,1,0,0,0,1
+Dorchester,017-001,Comptroller,,REP,Sonya Dunn,25,2,1,3,19
+Dorchester,017-001,Attorney General,,REP,"James B. Rutledge, III",23,1,1,3,18
+Dorchester,017-001,U.S. Congress,01,REP,Chris Bruneau,5,0,0,1,4
+Dorchester,017-001,U.S. Congress,01,REP,Andy Harris,29,4,1,2,22
+Dorchester,017-001,State Senator,37,REP,Johnny Mautz,27,3,1,3,20
+Dorchester,017-001,County Council,005,REP,Mike Detmer,28,3,1,3,21
+Dorchester,017-001,State's Attorney,,REP,Kenneth E. Thalheimer,26,3,1,3,19
+Dorchester,017-001,Clerk Circuit Court,,REP,Amy J. Craig,29,3,1,3,22
+Dorchester,017-001,Register of Wills,,REP,Andrew D. Citrone,9,0,0,0,9
+Dorchester,017-001,Register of Wills,,REP,"Walter ""Dan"" Kurth",17,0,1,2,14
+Dorchester,017-001,Sheriff,,REP,Mark K. Lewis,29,4,1,2,22
+Dorchester,017-001,Sheriff,,REP,"James W. Phillips, Jr.",6,1,0,1,4
+Dorchester,017-001,REP Cent Committee,,REP,"Buddy Bloom, III",21,1,0,2,18
+Dorchester,017-001,REP Cent Committee,,REP,Ted Bryant,17,2,1,1,13
+Dorchester,017-001,REP Cent Committee,,REP,"David Cooper, II",5,2,0,0,3
+Dorchester,017-001,REP Cent Committee,,REP,Mike Diaz,15,0,0,1,14
+Dorchester,017-001,REP Cent Committee,,REP,Michael R. Dodd,16,2,0,1,13
+Dorchester,017-001,REP Cent Committee,,REP,Benjamin C. Doyle,15,1,0,2,12
+Dorchester,017-001,REP Cent Committee,,REP,Janet M. Livingston,8,0,1,1,6
+Dorchester,017-001,REP Cent Committee,,REP,Richard Newcomb,11,2,1,1,7
+Dorchester,017-001,REP Cent Committee,,REP,"John J. Rigney, Jr.",8,1,1,1,5
+Dorchester,017-001,REP Cent Committee,,REP,Tracy Simmons Taylor,20,2,1,3,14
+Dorchester,017-001,REP Cent Committee,,REP,Debbie Tribble,3,0,0,0,3
+Dorchester,017-001,REP Cent Committee,,REP,Lindsay Mydra Wheatley,13,2,0,0,11
+Dorchester,017-002,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",1,0,0,0,1
+Dorchester,017-002,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,0,0,0,0,0
+Dorchester,017-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,5,0,0,0,5
+Dorchester,017-002,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",0,0,0,0,0
+Dorchester,017-002,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Dorchester,017-002,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,1,1,0,0,0
+Dorchester,017-002,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,0,0,0,0,0
+Dorchester,017-002,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",1,0,0,0,1
+Dorchester,017-002,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,0,0,0,0,0
+Dorchester,017-002,Comptroller,,REP,Sonya Dunn,6,1,0,0,5
+Dorchester,017-002,Attorney General,,REP,"James B. Rutledge, III",5,1,0,0,4
+Dorchester,017-002,U.S. Congress,01,REP,Chris Bruneau,2,0,0,0,2
+Dorchester,017-002,U.S. Congress,01,REP,Andy Harris,6,1,0,0,5
+Dorchester,017-002,State Senator,37,REP,Johnny Mautz,6,1,0,0,5
+Dorchester,017-002,House of Delegates,37B,REP,Chris Adams,7,1,0,0,6
+Dorchester,017-002,House of Delegates,37B,REP,Tom Hutchinson,5,1,0,0,4
+Dorchester,017-002,County Council,005,REP,Mike Detmer,7,1,0,0,6
+Dorchester,017-002,State's Attorney,,REP,Kenneth E. Thalheimer,6,1,0,0,5
+Dorchester,017-002,Clerk Circuit Court,,REP,Amy J. Craig,7,1,0,0,6
+Dorchester,017-002,Register of Wills,,REP,Andrew D. Citrone,3,1,0,0,2
+Dorchester,017-002,Register of Wills,,REP,"Walter ""Dan"" Kurth",3,0,0,0,3
+Dorchester,017-002,Judge Orphans' Court,002,REP,Bernie Dryden,6,1,0,0,5
+Dorchester,017-002,Judge Orphans' Court,002,REP,Don Murphy,5,1,0,0,4
+Dorchester,017-002,Sheriff,,REP,Mark K. Lewis,5,0,0,0,5
+Dorchester,017-002,Sheriff,,REP,"James W. Phillips, Jr.",3,1,0,0,2
+Dorchester,017-002,REP Cent Committee,,REP,"Buddy Bloom, III",2,1,0,0,1
+Dorchester,017-002,REP Cent Committee,,REP,Ted Bryant,4,1,0,0,3
+Dorchester,017-002,REP Cent Committee,,REP,"David Cooper, II",3,1,0,0,2
+Dorchester,017-002,REP Cent Committee,,REP,Mike Diaz,3,1,0,0,2
+Dorchester,017-002,REP Cent Committee,,REP,Michael R. Dodd,3,1,0,0,2
+Dorchester,017-002,REP Cent Committee,,REP,Benjamin C. Doyle,1,0,0,0,1
+Dorchester,017-002,REP Cent Committee,,REP,Janet M. Livingston,2,1,0,0,1
+Dorchester,017-002,REP Cent Committee,,REP,Richard Newcomb,2,0,0,0,2
+Dorchester,017-002,REP Cent Committee,,REP,"John J. Rigney, Jr.",2,0,0,0,2
+Dorchester,017-002,REP Cent Committee,,REP,Tracy Simmons Taylor,3,1,0,0,2
+Dorchester,017-002,REP Cent Committee,,REP,Debbie Tribble,3,1,0,0,2
+Dorchester,017-002,REP Cent Committee,,REP,Lindsay Mydra Wheatley,4,1,0,0,3
+Dorchester,018-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",1,0,0,0,1
+Dorchester,018-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,1,0,0,0,1
+Dorchester,018-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,11,1,0,0,10
+Dorchester,018-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",1,0,0,0,1
+Dorchester,018-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Dorchester,018-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,0,0,0,0,0
+Dorchester,018-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,0,0,0,0,0
+Dorchester,018-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",0,0,0,0,0
+Dorchester,018-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,0,0,0,0,0
+Dorchester,018-001,Comptroller,,REP,Sonya Dunn,7,1,0,0,6
+Dorchester,018-001,Attorney General,,REP,"James B. Rutledge, III",7,1,0,0,6
+Dorchester,018-001,U.S. Congress,01,REP,Chris Bruneau,0,0,0,0,0
+Dorchester,018-001,U.S. Congress,01,REP,Andy Harris,15,2,0,0,13
+Dorchester,018-001,State Senator,37,REP,Johnny Mautz,11,2,0,0,9
+Dorchester,018-001,House of Delegates,37B,REP,Chris Adams,9,1,0,0,8
+Dorchester,018-001,House of Delegates,37B,REP,Tom Hutchinson,7,1,0,0,6
+Dorchester,018-001,County Council,001,REP,"Robert Edwin Kramer, Jr.",8,1,0,0,7
+Dorchester,018-001,State's Attorney,,REP,Kenneth E. Thalheimer,7,1,0,0,6
+Dorchester,018-001,Clerk Circuit Court,,REP,Amy J. Craig,8,1,0,0,7
+Dorchester,018-001,Register of Wills,,REP,Andrew D. Citrone,2,0,0,0,2
+Dorchester,018-001,Register of Wills,,REP,"Walter ""Dan"" Kurth",4,1,0,0,3
+Dorchester,018-001,Judge Orphans' Court,002,REP,Bernie Dryden,6,1,0,0,5
+Dorchester,018-001,Judge Orphans' Court,002,REP,Don Murphy,4,1,0,0,3
+Dorchester,018-001,Sheriff,,REP,Mark K. Lewis,8,2,0,0,6
+Dorchester,018-001,Sheriff,,REP,"James W. Phillips, Jr.",7,0,0,0,7
+Dorchester,018-001,REP Cent Committee,,REP,"Buddy Bloom, III",8,1,0,0,7
+Dorchester,018-001,REP Cent Committee,,REP,Ted Bryant,7,0,0,0,7
+Dorchester,018-001,REP Cent Committee,,REP,"David Cooper, II",6,1,0,0,5
+Dorchester,018-001,REP Cent Committee,,REP,Mike Diaz,3,1,0,0,2
+Dorchester,018-001,REP Cent Committee,,REP,Michael R. Dodd,2,1,0,0,1
+Dorchester,018-001,REP Cent Committee,,REP,Benjamin C. Doyle,4,1,0,0,3
+Dorchester,018-001,REP Cent Committee,,REP,Janet M. Livingston,2,0,0,0,2
+Dorchester,018-001,REP Cent Committee,,REP,Richard Newcomb,4,1,0,0,3
+Dorchester,018-001,REP Cent Committee,,REP,"John J. Rigney, Jr.",3,0,0,0,3
+Dorchester,018-001,REP Cent Committee,,REP,Tracy Simmons Taylor,4,1,0,0,3
+Dorchester,018-001,REP Cent Committee,,REP,Debbie Tribble,3,1,0,0,2
+Dorchester,018-001,REP Cent Committee,,REP,Lindsay Mydra Wheatley,6,1,0,0,5

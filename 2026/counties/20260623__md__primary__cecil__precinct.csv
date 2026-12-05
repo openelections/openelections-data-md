@@ -1,0 +1,2112 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Cecil,001-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,76,5,32,0,39
+Cecil,001-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,152,18,87,0,47
+Cecil,001-001,Comptroller,,DEM,Brooke Elizabeth Lierman,183,22,94,0,67
+Cecil,001-001,Attorney General,,DEM,Anthony G. Brown,187,21,99,0,67
+Cecil,001-001,U.S. Congress,01,DEM,Victor Allen Guidice,19,0,9,0,10
+Cecil,001-001,U.S. Congress,01,DEM,Dan Schwartz,103,15,54,0,34
+Cecil,001-001,U.S. Congress,01,DEM,George Walish,15,0,8,0,7
+Cecil,001-001,U.S. Congress,01,DEM,Randi White,60,8,27,0,25
+Cecil,001-001,State Senator,36,DEM,Nivek Johnson,64,5,34,0,25
+Cecil,001-001,State Senator,36,DEM,John Queen,117,13,55,0,49
+Cecil,001-001,House of Delegates,36,DEM,Nevin Crouse (Caroline County),160,21,74,0,65
+Cecil,001-001,House of Delegates,36,DEM,Michelle Ravert (Cecil County),177,21,90,0,66
+Cecil,001-001,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),160,21,74,0,65
+Cecil,001-001,County Council,002,DEM,Jasmin R. Howell,163,19,77,0,67
+Cecil,001-001,County Council,003,DEM,Krystal Gorman,158,19,74,0,65
+Cecil,001-001,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Robert E. Sentman,170,20,83,0,67
+Cecil,001-001,Clerk Circuit Court,,DEM,Jamie Marshall,167,21,80,0,66
+Cecil,001-001,Judge Orphans' Court,,DEM,Teresa M. DiFabbio-Crawley,156,18,77,0,61
+Cecil,001-001,Judge Orphans' Court,,DEM,"David M. Schaeffer, Sr.",145,16,74,0,55
+Cecil,001-001,DEM Cent Committee,,DEM,Sean D. Brimm,124,15,59,0,50
+Cecil,001-001,DEM Cent Committee,,DEM,"John E. Dixon, III",151,15,76,0,60
+Cecil,001-001,DEM Cent Committee,,DEM,Krystal Gorman,134,18,59,0,57
+Cecil,001-001,DEM Cent Committee,,DEM,Hayden Marshall,110,15,55,0,40
+Cecil,001-001,DEM Cent Committee,,DEM,Jamie Marshall,126,17,57,0,52
+Cecil,001-001,DEM Cent Committee,,DEM,Doris Miklitz,103,14,43,0,46
+Cecil,001-001,DEM Cent Committee,,DEM,Michelle Ravert,130,16,60,0,54
+Cecil,001-001,DEM Cent Committee,,DEM,Janice Stenger,125,17,58,0,50
+Cecil,002-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,21,1,6,1,13
+Cecil,002-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,100,12,56,0,32
+Cecil,002-001,Comptroller,,DEM,Brooke Elizabeth Lierman,105,12,53,1,39
+Cecil,002-001,Attorney General,,DEM,Anthony G. Brown,102,12,52,1,37
+Cecil,002-001,U.S. Congress,01,DEM,Victor Allen Guidice,13,1,5,0,7
+Cecil,002-001,U.S. Congress,01,DEM,Dan Schwartz,60,5,31,1,23
+Cecil,002-001,U.S. Congress,01,DEM,George Walish,5,1,1,0,3
+Cecil,002-001,U.S. Congress,01,DEM,Randi White,37,6,19,0,12
+Cecil,002-001,State Senator,36,DEM,Nivek Johnson,70,9,31,0,30
+Cecil,002-001,State Senator,36,DEM,John Queen,41,3,26,1,11
+Cecil,002-001,House of Delegates,36,DEM,Nevin Crouse (Caroline County),93,11,44,1,37
+Cecil,002-001,House of Delegates,36,DEM,Michelle Ravert (Cecil County),100,10,49,1,40
+Cecil,002-001,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),92,11,42,1,38
+Cecil,002-001,County Council,002,DEM,Jasmin R. Howell,91,10,43,1,37
+Cecil,002-001,County Council,003,DEM,Krystal Gorman,92,10,44,1,37
+Cecil,002-001,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Robert E. Sentman,96,11,46,1,38
+Cecil,002-001,Clerk Circuit Court,,DEM,Jamie Marshall,96,11,48,1,36
+Cecil,002-001,Judge Orphans' Court,,DEM,Teresa M. DiFabbio-Crawley,97,10,45,1,41
+Cecil,002-001,Judge Orphans' Court,,DEM,"David M. Schaeffer, Sr.",86,9,47,1,29
+Cecil,002-001,DEM Cent Committee,,DEM,Sean D. Brimm,76,7,35,1,33
+Cecil,002-001,DEM Cent Committee,,DEM,"John E. Dixon, III",71,7,33,1,30
+Cecil,002-001,DEM Cent Committee,,DEM,Krystal Gorman,80,9,35,1,35
+Cecil,002-001,DEM Cent Committee,,DEM,Hayden Marshall,76,7,38,1,30
+Cecil,002-001,DEM Cent Committee,,DEM,Jamie Marshall,81,10,38,1,32
+Cecil,002-001,DEM Cent Committee,,DEM,Doris Miklitz,79,9,40,1,29
+Cecil,002-001,DEM Cent Committee,,DEM,Michelle Ravert,78,8,37,1,32
+Cecil,002-001,DEM Cent Committee,,DEM,Janice Stenger,80,9,37,1,33
+Cecil,002-002,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,34,4,18,1,11
+Cecil,002-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,113,13,66,1,33
+Cecil,002-002,Comptroller,,DEM,Brooke Elizabeth Lierman,117,15,61,1,40
+Cecil,002-002,Attorney General,,DEM,Anthony G. Brown,115,14,62,1,38
+Cecil,002-002,U.S. Congress,01,DEM,Victor Allen Guidice,11,0,7,1,3
+Cecil,002-002,U.S. Congress,01,DEM,Dan Schwartz,69,9,37,0,23
+Cecil,002-002,U.S. Congress,01,DEM,George Walish,16,4,5,0,7
+Cecil,002-002,U.S. Congress,01,DEM,Randi White,37,4,24,0,9
+Cecil,002-002,State Senator,36,DEM,Nivek Johnson,73,10,42,1,20
+Cecil,002-002,State Senator,36,DEM,John Queen,56,7,29,0,20
+Cecil,002-002,House of Delegates,36,DEM,Nevin Crouse (Caroline County),99,13,51,1,34
+Cecil,002-002,House of Delegates,36,DEM,Michelle Ravert (Cecil County),113,13,62,1,37
+Cecil,002-002,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),98,12,53,1,32
+Cecil,002-002,County Council,002,DEM,Jasmin R. Howell,104,14,55,1,34
+Cecil,002-002,County Council,003,DEM,Krystal Gorman,104,15,55,1,33
+Cecil,002-002,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Robert E. Sentman,111,15,59,1,36
+Cecil,002-002,Clerk Circuit Court,,DEM,Jamie Marshall,106,15,57,1,33
+Cecil,002-002,Judge Orphans' Court,,DEM,Teresa M. DiFabbio-Crawley,101,13,53,1,34
+Cecil,002-002,Judge Orphans' Court,,DEM,"David M. Schaeffer, Sr.",98,12,53,1,32
+Cecil,002-002,DEM Cent Committee,,DEM,Sean D. Brimm,79,9,44,1,25
+Cecil,002-002,DEM Cent Committee,,DEM,"John E. Dixon, III",83,11,46,0,26
+Cecil,002-002,DEM Cent Committee,,DEM,Krystal Gorman,91,14,47,1,29
+Cecil,002-002,DEM Cent Committee,,DEM,Hayden Marshall,72,9,39,2,22
+Cecil,002-002,DEM Cent Committee,,DEM,Jamie Marshall,86,11,44,2,29
+Cecil,002-002,DEM Cent Committee,,DEM,Doris Miklitz,72,8,39,2,23
+Cecil,002-002,DEM Cent Committee,,DEM,Michelle Ravert,84,10,48,0,26
+Cecil,002-002,DEM Cent Committee,,DEM,Janice Stenger,78,13,36,0,29
+Cecil,003-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,42,7,16,2,17
+Cecil,003-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,176,41,75,1,59
+Cecil,003-001,Comptroller,,DEM,Brooke Elizabeth Lierman,189,44,75,3,67
+Cecil,003-001,Attorney General,,DEM,Anthony G. Brown,190,44,77,3,66
+Cecil,003-001,U.S. Congress,01,DEM,Victor Allen Guidice,23,5,9,1,8
+Cecil,003-001,U.S. Congress,01,DEM,Dan Schwartz,62,18,20,2,22
+Cecil,003-001,U.S. Congress,01,DEM,George Walish,19,3,7,0,9
+Cecil,003-001,U.S. Congress,01,DEM,Randi White,94,19,43,0,32
+Cecil,003-001,State Senator,36,DEM,Nivek Johnson,122,31,52,2,37
+Cecil,003-001,State Senator,36,DEM,John Queen,76,15,26,1,34
+Cecil,003-001,House of Delegates,36,DEM,Nevin Crouse (Caroline County),165,42,59,3,61
+Cecil,003-001,House of Delegates,36,DEM,Michelle Ravert (Cecil County),189,44,72,3,70
+Cecil,003-001,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),168,43,61,3,61
+Cecil,003-001,County Council,002,DEM,Jasmin R. Howell,174,41,65,3,65
+Cecil,003-001,County Council,003,DEM,Krystal Gorman,172,41,65,3,63
+Cecil,003-001,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Robert E. Sentman,175,40,66,3,66
+Cecil,003-001,Clerk Circuit Court,,DEM,Jamie Marshall,178,43,66,3,66
+Cecil,003-001,Judge Orphans' Court,,DEM,Teresa M. DiFabbio-Crawley,164,41,60,3,60
+Cecil,003-001,Judge Orphans' Court,,DEM,"David M. Schaeffer, Sr.",139,35,54,3,47
+Cecil,003-001,DEM Cent Committee,,DEM,Sean D. Brimm,117,29,47,3,38
+Cecil,003-001,DEM Cent Committee,,DEM,"John E. Dixon, III",134,34,53,3,44
+Cecil,003-001,DEM Cent Committee,,DEM,Krystal Gorman,138,30,57,3,48
+Cecil,003-001,DEM Cent Committee,,DEM,Hayden Marshall,116,29,43,3,41
+Cecil,003-001,DEM Cent Committee,,DEM,Jamie Marshall,131,31,52,3,45
+Cecil,003-001,DEM Cent Committee,,DEM,Doris Miklitz,118,29,49,3,37
+Cecil,003-001,DEM Cent Committee,,DEM,Michelle Ravert,133,35,49,3,46
+Cecil,003-001,DEM Cent Committee,,DEM,Janice Stenger,136,33,55,3,45
+Cecil,003-002,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,39,10,17,0,12
+Cecil,003-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,170,37,85,0,48
+Cecil,003-002,Comptroller,,DEM,Brooke Elizabeth Lierman,159,37,76,0,46
+Cecil,003-002,Attorney General,,DEM,Anthony G. Brown,164,37,77,0,50
+Cecil,003-002,U.S. Congress,01,DEM,Victor Allen Guidice,20,1,10,0,9
+Cecil,003-002,U.S. Congress,01,DEM,Dan Schwartz,75,23,39,0,13
+Cecil,003-002,U.S. Congress,01,DEM,George Walish,22,5,12,0,5
+Cecil,003-002,U.S. Congress,01,DEM,Randi White,65,15,23,0,27
+Cecil,003-002,State Senator,36,DEM,Nivek Johnson,88,24,34,0,30
+Cecil,003-002,State Senator,36,DEM,John Queen,83,20,42,0,21
+Cecil,003-002,House of Delegates,36,DEM,Nevin Crouse (Caroline County),138,29,65,0,44
+Cecil,003-002,House of Delegates,36,DEM,Michelle Ravert (Cecil County),160,37,73,0,50
+Cecil,003-002,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),124,26,58,0,40
+Cecil,003-002,County Council,002,DEM,Jasmin R. Howell,142,33,62,0,47
+Cecil,003-002,County Council,003,DEM,Krystal Gorman,142,35,63,0,44
+Cecil,003-002,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Robert E. Sentman,141,35,62,0,44
+Cecil,003-002,Clerk Circuit Court,,DEM,Jamie Marshall,141,35,64,0,42
+Cecil,003-002,Judge Orphans' Court,,DEM,Teresa M. DiFabbio-Crawley,136,37,61,0,38
+Cecil,003-002,Judge Orphans' Court,,DEM,"David M. Schaeffer, Sr.",121,30,53,0,38
+Cecil,003-002,DEM Cent Committee,,DEM,Sean D. Brimm,104,28,48,0,28
+Cecil,003-002,DEM Cent Committee,,DEM,"John E. Dixon, III",118,28,57,0,33
+Cecil,003-002,DEM Cent Committee,,DEM,Krystal Gorman,119,27,57,0,35
+Cecil,003-002,DEM Cent Committee,,DEM,Hayden Marshall,105,24,48,0,33
+Cecil,003-002,DEM Cent Committee,,DEM,Jamie Marshall,125,30,56,0,39
+Cecil,003-002,DEM Cent Committee,,DEM,Doris Miklitz,99,24,44,0,31
+Cecil,003-002,DEM Cent Committee,,DEM,Michelle Ravert,126,29,56,0,41
+Cecil,003-002,DEM Cent Committee,,DEM,Janice Stenger,103,32,44,0,27
+Cecil,003-003,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,40,7,13,0,20
+Cecil,003-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,199,50,82,5,62
+Cecil,003-003,Comptroller,,DEM,Brooke Elizabeth Lierman,192,49,74,3,66
+Cecil,003-003,Attorney General,,DEM,Anthony G. Brown,198,48,77,3,70
+Cecil,003-003,U.S. Congress,01,DEM,Victor Allen Guidice,24,3,9,1,11
+Cecil,003-003,U.S. Congress,01,DEM,Dan Schwartz,88,24,34,1,29
+Cecil,003-003,U.S. Congress,01,DEM,George Walish,20,6,4,1,9
+Cecil,003-003,U.S. Congress,01,DEM,Randi White,87,22,36,1,28
+Cecil,003-003,State Senator,36,DEM,Nivek Johnson,116,34,38,2,42
+Cecil,003-003,State Senator,36,DEM,John Queen,101,19,44,2,36
+Cecil,003-003,House of Delegates,36,DEM,Nevin Crouse (Caroline County),174,45,64,2,63
+Cecil,003-003,House of Delegates,36,DEM,Michelle Ravert (Cecil County),189,50,70,3,66
+Cecil,003-003,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),174,45,62,3,64
+Cecil,003-003,County Council,002,DEM,Jasmin R. Howell,172,45,63,3,61
+Cecil,003-003,County Council,003,DEM,Krystal Gorman,178,47,66,3,62
+Cecil,003-003,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Robert E. Sentman,178,45,66,3,64
+Cecil,003-003,Clerk Circuit Court,,DEM,Jamie Marshall,182,45,67,3,67
+Cecil,003-003,Judge Orphans' Court,,DEM,Teresa M. DiFabbio-Crawley,175,46,62,3,64
+Cecil,003-003,Judge Orphans' Court,,DEM,"David M. Schaeffer, Sr.",156,37,64,2,53
+Cecil,003-003,DEM Cent Committee,,DEM,Sean D. Brimm,139,35,55,1,48
+Cecil,003-003,DEM Cent Committee,,DEM,"John E. Dixon, III",153,38,57,1,57
+Cecil,003-003,DEM Cent Committee,,DEM,Krystal Gorman,166,47,59,3,57
+Cecil,003-003,DEM Cent Committee,,DEM,Hayden Marshall,138,34,53,2,49
+Cecil,003-003,DEM Cent Committee,,DEM,Jamie Marshall,158,42,58,3,55
+Cecil,003-003,DEM Cent Committee,,DEM,Doris Miklitz,129,37,44,2,46
+Cecil,003-003,DEM Cent Committee,,DEM,Michelle Ravert,152,43,55,2,52
+Cecil,003-003,DEM Cent Committee,,DEM,Janice Stenger,148,38,58,1,51
+Cecil,003-004,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,30,4,12,0,14
+Cecil,003-004,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,50,11,19,2,18
+Cecil,003-004,Comptroller,,DEM,Brooke Elizabeth Lierman,55,13,15,2,25
+Cecil,003-004,Attorney General,,DEM,Anthony G. Brown,53,13,15,1,24
+Cecil,003-004,U.S. Congress,01,DEM,Victor Allen Guidice,2,0,0,0,2
+Cecil,003-004,U.S. Congress,01,DEM,Dan Schwartz,32,7,11,2,12
+Cecil,003-004,U.S. Congress,01,DEM,George Walish,8,0,5,0,3
+Cecil,003-004,U.S. Congress,01,DEM,Randi White,27,7,9,0,11
+Cecil,003-004,State Senator,36,DEM,Nivek Johnson,33,4,19,1,9
+Cecil,003-004,State Senator,36,DEM,John Queen,38,10,10,0,18
+Cecil,003-004,House of Delegates,36,DEM,Nevin Crouse (Caroline County),51,13,14,1,23
+Cecil,003-004,House of Delegates,36,DEM,Michelle Ravert (Cecil County),57,13,18,1,25
+Cecil,003-004,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),50,11,13,1,25
+Cecil,003-004,County Council,002,DEM,Jasmin R. Howell,50,12,13,1,24
+Cecil,003-004,County Council,003,DEM,Krystal Gorman,51,12,13,1,25
+Cecil,003-004,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Robert E. Sentman,50,12,14,1,23
+Cecil,003-004,Clerk Circuit Court,,DEM,Jamie Marshall,51,12,13,1,25
+Cecil,003-004,Judge Orphans' Court,,DEM,Teresa M. DiFabbio-Crawley,55,14,14,1,26
+Cecil,003-004,Judge Orphans' Court,,DEM,"David M. Schaeffer, Sr.",39,7,13,0,19
+Cecil,003-004,DEM Cent Committee,,DEM,Sean D. Brimm,39,4,15,1,19
+Cecil,003-004,DEM Cent Committee,,DEM,"John E. Dixon, III",41,7,13,0,21
+Cecil,003-004,DEM Cent Committee,,DEM,Krystal Gorman,45,7,16,1,21
+Cecil,003-004,DEM Cent Committee,,DEM,Hayden Marshall,37,5,12,0,20
+Cecil,003-004,DEM Cent Committee,,DEM,Jamie Marshall,39,8,11,1,19
+Cecil,003-004,DEM Cent Committee,,DEM,Doris Miklitz,39,8,12,0,19
+Cecil,003-004,DEM Cent Committee,,DEM,Michelle Ravert,47,8,14,0,25
+Cecil,003-004,DEM Cent Committee,,DEM,Janice Stenger,38,5,10,0,23
+Cecil,003-005,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,7,2,0,0,5
+Cecil,003-005,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,11,3,5,0,3
+Cecil,003-005,Comptroller,,DEM,Brooke Elizabeth Lierman,12,4,2,0,6
+Cecil,003-005,Attorney General,,DEM,Anthony G. Brown,12,5,3,0,4
+Cecil,003-005,U.S. Congress,01,DEM,Victor Allen Guidice,0,0,0,0,0
+Cecil,003-005,U.S. Congress,01,DEM,Dan Schwartz,9,3,2,0,4
+Cecil,003-005,U.S. Congress,01,DEM,George Walish,0,0,0,0,0
+Cecil,003-005,U.S. Congress,01,DEM,Randi White,5,1,2,0,2
+Cecil,003-005,State Senator,35,DEM,Neil Jennings,11,4,3,0,4
+Cecil,003-005,House of Delegates,35B,DEM,Blessing T. Oluwadare,9,3,2,0,4
+Cecil,003-005,County Council,002,DEM,Jasmin R. Howell,11,4,3,0,4
+Cecil,003-005,County Council,003,DEM,Krystal Gorman,10,3,3,0,4
+Cecil,003-005,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Robert E. Sentman,11,4,3,0,4
+Cecil,003-005,Clerk Circuit Court,,DEM,Jamie Marshall,11,4,3,0,4
+Cecil,003-005,Judge Orphans' Court,,DEM,Teresa M. DiFabbio-Crawley,9,3,3,0,3
+Cecil,003-005,Judge Orphans' Court,,DEM,"David M. Schaeffer, Sr.",9,3,2,0,4
+Cecil,003-005,DEM Cent Committee,,DEM,Sean D. Brimm,10,2,3,0,5
+Cecil,003-005,DEM Cent Committee,,DEM,"John E. Dixon, III",9,2,2,0,5
+Cecil,003-005,DEM Cent Committee,,DEM,Krystal Gorman,8,3,2,0,3
+Cecil,003-005,DEM Cent Committee,,DEM,Hayden Marshall,11,4,3,0,4
+Cecil,003-005,DEM Cent Committee,,DEM,Jamie Marshall,12,3,4,0,5
+Cecil,003-005,DEM Cent Committee,,DEM,Doris Miklitz,10,3,3,0,4
+Cecil,003-005,DEM Cent Committee,,DEM,Michelle Ravert,11,3,4,0,4
+Cecil,003-005,DEM Cent Committee,,DEM,Janice Stenger,8,2,1,0,5
+Cecil,004-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,15,2,7,0,6
+Cecil,004-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,181,25,90,7,59
+Cecil,004-001,Comptroller,,DEM,Brooke Elizabeth Lierman,166,23,78,5,60
+Cecil,004-001,Attorney General,,DEM,Anthony G. Brown,168,23,80,5,60
+Cecil,004-001,U.S. Congress,01,DEM,Victor Allen Guidice,20,4,8,2,6
+Cecil,004-001,U.S. Congress,01,DEM,Dan Schwartz,94,13,43,2,36
+Cecil,004-001,U.S. Congress,01,DEM,George Walish,9,0,6,0,3
+Cecil,004-001,U.S. Congress,01,DEM,Randi White,60,9,31,2,18
+Cecil,004-001,State Senator,36,DEM,Nivek Johnson,96,12,45,3,36
+Cecil,004-001,State Senator,36,DEM,John Queen,71,10,35,3,23
+Cecil,004-001,House of Delegates,36,DEM,Nevin Crouse (Caroline County),144,23,61,5,55
+Cecil,004-001,House of Delegates,36,DEM,Michelle Ravert (Cecil County),170,25,81,5,59
+Cecil,004-001,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),140,23,57,5,55
+Cecil,004-001,County Council,002,DEM,Jasmin R. Howell,146,23,62,5,56
+Cecil,004-001,County Council,003,DEM,Krystal Gorman,158,23,68,5,62
+Cecil,004-001,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Robert E. Sentman,151,23,67,5,56
+Cecil,004-001,Clerk Circuit Court,,DEM,Jamie Marshall,157,24,72,5,56
+Cecil,004-001,Judge Orphans' Court,,DEM,Teresa M. DiFabbio-Crawley,150,22,71,5,52
+Cecil,004-001,Judge Orphans' Court,,DEM,"David M. Schaeffer, Sr.",135,23,64,4,44
+Cecil,004-001,DEM Cent Committee,,DEM,Sean D. Brimm,115,22,44,5,44
+Cecil,004-001,DEM Cent Committee,,DEM,"John E. Dixon, III",116,21,50,4,41
+Cecil,004-001,DEM Cent Committee,,DEM,Krystal Gorman,136,23,59,5,49
+Cecil,004-001,DEM Cent Committee,,DEM,Hayden Marshall,110,23,46,4,37
+Cecil,004-001,DEM Cent Committee,,DEM,Jamie Marshall,126,24,52,5,45
+Cecil,004-001,DEM Cent Committee,,DEM,Doris Miklitz,120,23,50,5,42
+Cecil,004-001,DEM Cent Committee,,DEM,Michelle Ravert,130,22,54,5,49
+Cecil,004-001,DEM Cent Committee,,DEM,Janice Stenger,118,23,49,4,42
+Cecil,004-002,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,30,4,16,0,10
+Cecil,004-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,106,20,48,4,34
+Cecil,004-002,Comptroller,,DEM,Brooke Elizabeth Lierman,108,20,54,3,31
+Cecil,004-002,Attorney General,,DEM,Anthony G. Brown,110,20,54,3,33
+Cecil,004-002,U.S. Congress,01,DEM,Victor Allen Guidice,14,1,7,0,6
+Cecil,004-002,U.S. Congress,01,DEM,Dan Schwartz,51,10,17,3,21
+Cecil,004-002,U.S. Congress,01,DEM,George Walish,14,3,9,1,1
+Cecil,004-002,U.S. Congress,01,DEM,Randi White,46,10,23,0,13
+Cecil,004-002,State Senator,36,DEM,Nivek Johnson,68,15,26,3,24
+Cecil,004-002,State Senator,36,DEM,John Queen,54,9,30,1,14
+Cecil,004-002,House of Delegates,36,DEM,Nevin Crouse (Caroline County),95,20,41,3,31
+Cecil,004-002,House of Delegates,36,DEM,Michelle Ravert (Cecil County),102,19,47,3,33
+Cecil,004-002,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),96,19,42,3,32
+Cecil,004-002,County Council,002,DEM,Jasmin R. Howell,95,20,40,3,32
+Cecil,004-002,County Council,003,DEM,Krystal Gorman,96,19,41,4,32
+Cecil,004-002,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Robert E. Sentman,95,20,41,3,31
+Cecil,004-002,Clerk Circuit Court,,DEM,Jamie Marshall,100,20,43,4,33
+Cecil,004-002,Judge Orphans' Court,,DEM,Teresa M. DiFabbio-Crawley,96,20,42,3,31
+Cecil,004-002,Judge Orphans' Court,,DEM,"David M. Schaeffer, Sr.",84,19,38,2,25
+Cecil,004-002,DEM Cent Committee,,DEM,Sean D. Brimm,77,19,36,1,21
+Cecil,004-002,DEM Cent Committee,,DEM,"John E. Dixon, III",73,16,31,1,25
+Cecil,004-002,DEM Cent Committee,,DEM,Krystal Gorman,86,19,39,3,25
+Cecil,004-002,DEM Cent Committee,,DEM,Hayden Marshall,70,14,34,0,22
+Cecil,004-002,DEM Cent Committee,,DEM,Jamie Marshall,83,14,38,4,27
+Cecil,004-002,DEM Cent Committee,,DEM,Doris Miklitz,75,16,31,4,24
+Cecil,004-002,DEM Cent Committee,,DEM,Michelle Ravert,78,13,35,2,28
+Cecil,004-002,DEM Cent Committee,,DEM,Janice Stenger,78,14,37,3,24
+Cecil,004-003,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,8,1,3,0,4
+Cecil,004-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,46,7,26,0,13
+Cecil,004-003,Comptroller,,DEM,Brooke Elizabeth Lierman,46,8,25,0,13
+Cecil,004-003,Attorney General,,DEM,Anthony G. Brown,46,7,26,0,13
+Cecil,004-003,U.S. Congress,01,DEM,Victor Allen Guidice,4,0,4,0,0
+Cecil,004-003,U.S. Congress,01,DEM,Dan Schwartz,29,6,13,0,10
+Cecil,004-003,U.S. Congress,01,DEM,George Walish,3,0,1,0,2
+Cecil,004-003,U.S. Congress,01,DEM,Randi White,14,1,9,0,4
+Cecil,004-003,State Senator,35,DEM,Neil Jennings,46,8,25,0,13
+Cecil,004-003,House of Delegates,35B,DEM,Blessing T. Oluwadare,46,7,26,0,13
+Cecil,004-003,County Council,002,DEM,Jasmin R. Howell,44,7,25,0,12
+Cecil,004-003,County Council,003,DEM,Krystal Gorman,47,7,25,0,15
+Cecil,004-003,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Robert E. Sentman,47,8,26,0,13
+Cecil,004-003,Clerk Circuit Court,,DEM,Jamie Marshall,41,6,23,0,12
+Cecil,004-003,Judge Orphans' Court,,DEM,Teresa M. DiFabbio-Crawley,45,8,24,0,13
+Cecil,004-003,Judge Orphans' Court,,DEM,"David M. Schaeffer, Sr.",40,8,22,0,10
+Cecil,004-003,DEM Cent Committee,,DEM,Sean D. Brimm,29,3,16,0,10
+Cecil,004-003,DEM Cent Committee,,DEM,"John E. Dixon, III",34,5,16,0,13
+Cecil,004-003,DEM Cent Committee,,DEM,Krystal Gorman,34,3,20,0,11
+Cecil,004-003,DEM Cent Committee,,DEM,Hayden Marshall,31,3,18,0,10
+Cecil,004-003,DEM Cent Committee,,DEM,Jamie Marshall,32,3,20,0,9
+Cecil,004-003,DEM Cent Committee,,DEM,Doris Miklitz,31,4,17,0,10
+Cecil,004-003,DEM Cent Committee,,DEM,Michelle Ravert,32,4,19,0,9
+Cecil,004-003,DEM Cent Committee,,DEM,Janice Stenger,35,3,20,0,12
+Cecil,005-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,8,2,4,0,2
+Cecil,005-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,37,5,21,0,11
+Cecil,005-001,Comptroller,,DEM,Brooke Elizabeth Lierman,34,6,17,0,11
+Cecil,005-001,Attorney General,,DEM,Anthony G. Brown,35,6,18,0,11
+Cecil,005-001,U.S. Congress,01,DEM,Victor Allen Guidice,4,1,1,0,2
+Cecil,005-001,U.S. Congress,01,DEM,Dan Schwartz,21,5,10,0,6
+Cecil,005-001,U.S. Congress,01,DEM,George Walish,7,1,3,0,3
+Cecil,005-001,U.S. Congress,01,DEM,Randi White,7,0,6,0,1
+Cecil,005-001,State Senator,36,DEM,Nivek Johnson,24,5,12,0,7
+Cecil,005-001,State Senator,36,DEM,John Queen,15,2,8,0,5
+Cecil,005-001,House of Delegates,36,DEM,Nevin Crouse (Caroline County),27,7,11,0,9
+Cecil,005-001,House of Delegates,36,DEM,Michelle Ravert (Cecil County),36,7,18,0,11
+Cecil,005-001,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),29,7,12,0,10
+Cecil,005-001,County Council,002,DEM,Jasmin R. Howell,32,7,15,0,10
+Cecil,005-001,County Council,003,DEM,Krystal Gorman,31,7,14,0,10
+Cecil,005-001,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Robert E. Sentman,32,7,14,0,11
+Cecil,005-001,Clerk Circuit Court,,DEM,Jamie Marshall,34,7,15,0,12
+Cecil,005-001,Judge Orphans' Court,,DEM,Teresa M. DiFabbio-Crawley,29,7,13,0,9
+Cecil,005-001,Judge Orphans' Court,,DEM,"David M. Schaeffer, Sr.",30,7,14,0,9
+Cecil,005-001,DEM Cent Committee,,DEM,Sean D. Brimm,34,7,18,0,9
+Cecil,005-001,DEM Cent Committee,,DEM,"John E. Dixon, III",31,7,15,0,9
+Cecil,005-001,DEM Cent Committee,,DEM,Krystal Gorman,28,7,15,0,6
+Cecil,005-001,DEM Cent Committee,,DEM,Hayden Marshall,25,7,13,0,5
+Cecil,005-001,DEM Cent Committee,,DEM,Jamie Marshall,28,6,15,0,7
+Cecil,005-001,DEM Cent Committee,,DEM,Doris Miklitz,22,6,9,0,7
+Cecil,005-001,DEM Cent Committee,,DEM,Michelle Ravert,27,6,14,0,7
+Cecil,005-001,DEM Cent Committee,,DEM,Janice Stenger,31,7,17,0,7
+Cecil,005-002,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,45,8,17,1,19
+Cecil,005-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,144,21,76,0,47
+Cecil,005-002,Comptroller,,DEM,Brooke Elizabeth Lierman,152,25,76,1,50
+Cecil,005-002,Attorney General,,DEM,Anthony G. Brown,153,27,74,1,51
+Cecil,005-002,U.S. Congress,01,DEM,Victor Allen Guidice,16,4,4,0,8
+Cecil,005-002,U.S. Congress,01,DEM,Dan Schwartz,70,10,39,0,21
+Cecil,005-002,U.S. Congress,01,DEM,George Walish,15,1,8,0,6
+Cecil,005-002,U.S. Congress,01,DEM,Randi White,75,12,35,1,27
+Cecil,005-002,State Senator,35,DEM,Neil Jennings,144,26,68,1,49
+Cecil,005-002,House of Delegates,35B,DEM,Blessing T. Oluwadare,148,27,69,1,51
+Cecil,005-002,County Council,002,DEM,Jasmin R. Howell,145,27,69,1,48
+Cecil,005-002,County Council,003,DEM,Krystal Gorman,142,26,69,1,46
+Cecil,005-002,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Robert E. Sentman,145,28,70,1,46
+Cecil,005-002,Clerk Circuit Court,,DEM,Jamie Marshall,142,27,67,1,47
+Cecil,005-002,Judge Orphans' Court,,DEM,Teresa M. DiFabbio-Crawley,134,27,66,0,41
+Cecil,005-002,Judge Orphans' Court,,DEM,"David M. Schaeffer, Sr.",121,22,58,1,40
+Cecil,005-002,DEM Cent Committee,,DEM,Sean D. Brimm,105,18,52,1,34
+Cecil,005-002,DEM Cent Committee,,DEM,"John E. Dixon, III",106,18,50,1,37
+Cecil,005-002,DEM Cent Committee,,DEM,Krystal Gorman,120,16,60,0,44
+Cecil,005-002,DEM Cent Committee,,DEM,Hayden Marshall,93,14,48,0,31
+Cecil,005-002,DEM Cent Committee,,DEM,Jamie Marshall,120,21,62,0,37
+Cecil,005-002,DEM Cent Committee,,DEM,Doris Miklitz,106,19,55,0,32
+Cecil,005-002,DEM Cent Committee,,DEM,Michelle Ravert,114,20,62,0,32
+Cecil,005-002,DEM Cent Committee,,DEM,Janice Stenger,118,20,60,0,38
+Cecil,005-003,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,47,5,22,0,20
+Cecil,005-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,177,32,89,2,54
+Cecil,005-003,Comptroller,,DEM,Brooke Elizabeth Lierman,187,30,89,2,66
+Cecil,005-003,Attorney General,,DEM,Anthony G. Brown,181,30,87,2,62
+Cecil,005-003,U.S. Congress,01,DEM,Victor Allen Guidice,22,4,15,0,3
+Cecil,005-003,U.S. Congress,01,DEM,Dan Schwartz,102,17,39,1,45
+Cecil,005-003,U.S. Congress,01,DEM,George Walish,23,2,13,0,8
+Cecil,005-003,U.S. Congress,01,DEM,Randi White,52,13,24,1,14
+Cecil,005-003,State Senator,36,DEM,Nivek Johnson,92,18,41,1,32
+Cecil,005-003,State Senator,36,DEM,John Queen,96,17,41,1,37
+Cecil,005-003,House of Delegates,36,DEM,Nevin Crouse (Caroline County),167,30,78,2,57
+Cecil,005-003,House of Delegates,36,DEM,Michelle Ravert (Cecil County),184,32,88,2,62
+Cecil,005-003,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),161,25,76,2,58
+Cecil,005-003,County Council,002,DEM,Jasmin R. Howell,168,28,77,2,61
+Cecil,005-003,County Council,003,DEM,Krystal Gorman,167,28,77,2,60
+Cecil,005-003,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Robert E. Sentman,169,29,80,2,58
+Cecil,005-003,Clerk Circuit Court,,DEM,Jamie Marshall,169,30,79,2,58
+Cecil,005-003,Judge Orphans' Court,,DEM,Teresa M. DiFabbio-Crawley,165,26,78,2,59
+Cecil,005-003,Judge Orphans' Court,,DEM,"David M. Schaeffer, Sr.",152,25,73,1,53
+Cecil,005-003,DEM Cent Committee,,DEM,Sean D. Brimm,126,22,59,1,44
+Cecil,005-003,DEM Cent Committee,,DEM,"John E. Dixon, III",132,24,63,1,44
+Cecil,005-003,DEM Cent Committee,,DEM,Krystal Gorman,147,29,64,2,52
+Cecil,005-003,DEM Cent Committee,,DEM,Hayden Marshall,117,19,54,1,43
+Cecil,005-003,DEM Cent Committee,,DEM,Jamie Marshall,139,27,63,2,47
+Cecil,005-003,DEM Cent Committee,,DEM,Doris Miklitz,126,22,60,1,43
+Cecil,005-003,DEM Cent Committee,,DEM,Michelle Ravert,132,25,60,2,45
+Cecil,005-003,DEM Cent Committee,,DEM,Janice Stenger,135,19,64,2,50
+Cecil,005-004,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,50,10,16,0,24
+Cecil,005-004,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,175,28,82,5,60
+Cecil,005-004,Comptroller,,DEM,Brooke Elizabeth Lierman,187,35,79,5,68
+Cecil,005-004,Attorney General,,DEM,Anthony G. Brown,186,34,81,4,67
+Cecil,005-004,U.S. Congress,01,DEM,Victor Allen Guidice,20,3,8,0,9
+Cecil,005-004,U.S. Congress,01,DEM,Dan Schwartz,85,15,39,1,30
+Cecil,005-004,U.S. Congress,01,DEM,George Walish,10,1,4,0,5
+Cecil,005-004,U.S. Congress,01,DEM,Randi White,86,17,32,4,33
+Cecil,005-004,State Senator,35,DEM,Neil Jennings,185,34,76,5,70
+Cecil,005-004,House of Delegates,35B,DEM,Blessing T. Oluwadare,186,35,76,5,70
+Cecil,005-004,County Council,002,DEM,Jasmin R. Howell,187,34,79,5,69
+Cecil,005-004,County Council,003,DEM,Krystal Gorman,185,35,77,5,68
+Cecil,005-004,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Robert E. Sentman,182,34,73,5,70
+Cecil,005-004,Clerk Circuit Court,,DEM,Jamie Marshall,182,34,75,5,68
+Cecil,005-004,Judge Orphans' Court,,DEM,Teresa M. DiFabbio-Crawley,173,31,73,5,64
+Cecil,005-004,Judge Orphans' Court,,DEM,"David M. Schaeffer, Sr.",153,32,63,3,55
+Cecil,005-004,DEM Cent Committee,,DEM,Sean D. Brimm,136,25,59,2,50
+Cecil,005-004,DEM Cent Committee,,DEM,"John E. Dixon, III",131,22,59,2,48
+Cecil,005-004,DEM Cent Committee,,DEM,Krystal Gorman,153,26,66,2,59
+Cecil,005-004,DEM Cent Committee,,DEM,Hayden Marshall,131,23,55,2,51
+Cecil,005-004,DEM Cent Committee,,DEM,Jamie Marshall,148,25,64,3,56
+Cecil,005-004,DEM Cent Committee,,DEM,Doris Miklitz,137,27,62,3,45
+Cecil,005-004,DEM Cent Committee,,DEM,Michelle Ravert,133,26,55,5,47
+Cecil,005-004,DEM Cent Committee,,DEM,Janice Stenger,140,24,65,3,48
+Cecil,005-005,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,45,7,18,1,19
+Cecil,005-005,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,122,9,50,1,62
+Cecil,005-005,Comptroller,,DEM,Brooke Elizabeth Lierman,148,13,61,1,73
+Cecil,005-005,Attorney General,,DEM,Anthony G. Brown,150,14,60,1,75
+Cecil,005-005,U.S. Congress,01,DEM,Victor Allen Guidice,17,1,7,1,8
+Cecil,005-005,U.S. Congress,01,DEM,Dan Schwartz,68,8,23,1,36
+Cecil,005-005,U.S. Congress,01,DEM,George Walish,14,2,9,0,3
+Cecil,005-005,U.S. Congress,01,DEM,Randi White,58,3,24,0,31
+Cecil,005-005,State Senator,35,DEM,Neil Jennings,138,12,56,1,69
+Cecil,005-005,House of Delegates,35B,DEM,Blessing T. Oluwadare,142,12,58,1,71
+Cecil,005-005,County Council,002,DEM,Jasmin R. Howell,138,11,57,1,69
+Cecil,005-005,County Council,003,DEM,Krystal Gorman,141,11,58,1,71
+Cecil,005-005,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Robert E. Sentman,136,11,55,1,69
+Cecil,005-005,Clerk Circuit Court,,DEM,Jamie Marshall,137,10,57,1,69
+Cecil,005-005,Judge Orphans' Court,,DEM,Teresa M. DiFabbio-Crawley,132,12,52,1,67
+Cecil,005-005,Judge Orphans' Court,,DEM,"David M. Schaeffer, Sr.",116,9,46,1,60
+Cecil,005-005,DEM Cent Committee,,DEM,Sean D. Brimm,93,10,32,1,50
+Cecil,005-005,DEM Cent Committee,,DEM,"John E. Dixon, III",110,11,40,1,58
+Cecil,005-005,DEM Cent Committee,,DEM,Krystal Gorman,112,9,43,1,59
+Cecil,005-005,DEM Cent Committee,,DEM,Hayden Marshall,98,6,36,1,55
+Cecil,005-005,DEM Cent Committee,,DEM,Jamie Marshall,120,9,45,1,65
+Cecil,005-005,DEM Cent Committee,,DEM,Doris Miklitz,93,6,40,1,46
+Cecil,005-005,DEM Cent Committee,,DEM,Michelle Ravert,104,9,39,1,55
+Cecil,005-005,DEM Cent Committee,,DEM,Janice Stenger,107,7,43,1,56
+Cecil,005-006,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,9,1,3,1,4
+Cecil,005-006,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,55,8,23,0,24
+Cecil,005-006,Comptroller,,DEM,Brooke Elizabeth Lierman,53,8,20,1,24
+Cecil,005-006,Attorney General,,DEM,Anthony G. Brown,53,8,20,1,24
+Cecil,005-006,U.S. Congress,01,DEM,Victor Allen Guidice,9,1,4,0,4
+Cecil,005-006,U.S. Congress,01,DEM,Dan Schwartz,31,6,13,0,12
+Cecil,005-006,U.S. Congress,01,DEM,George Walish,2,1,1,0,0
+Cecil,005-006,U.S. Congress,01,DEM,Randi White,17,0,5,1,11
+Cecil,005-006,State Senator,36,DEM,Nivek Johnson,40,6,12,1,21
+Cecil,005-006,State Senator,36,DEM,John Queen,19,2,11,0,6
+Cecil,005-006,House of Delegates,36,DEM,Nevin Crouse (Caroline County),52,8,20,1,23
+Cecil,005-006,House of Delegates,36,DEM,Michelle Ravert (Cecil County),56,9,21,1,25
+Cecil,005-006,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),52,8,20,1,23
+Cecil,005-006,County Council,002,DEM,Jasmin R. Howell,54,8,21,1,24
+Cecil,005-006,County Council,003,DEM,Krystal Gorman,54,8,21,1,24
+Cecil,005-006,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Robert E. Sentman,53,8,20,1,24
+Cecil,005-006,Clerk Circuit Court,,DEM,Jamie Marshall,51,8,19,1,23
+Cecil,005-006,Judge Orphans' Court,,DEM,Teresa M. DiFabbio-Crawley,51,7,19,1,24
+Cecil,005-006,Judge Orphans' Court,,DEM,"David M. Schaeffer, Sr.",44,6,16,1,21
+Cecil,005-006,DEM Cent Committee,,DEM,Sean D. Brimm,44,4,17,1,22
+Cecil,005-006,DEM Cent Committee,,DEM,"John E. Dixon, III",47,4,21,1,21
+Cecil,005-006,DEM Cent Committee,,DEM,Krystal Gorman,44,4,16,1,23
+Cecil,005-006,DEM Cent Committee,,DEM,Hayden Marshall,43,4,18,1,20
+Cecil,005-006,DEM Cent Committee,,DEM,Jamie Marshall,39,4,13,1,21
+Cecil,005-006,DEM Cent Committee,,DEM,Doris Miklitz,38,2,15,1,20
+Cecil,005-006,DEM Cent Committee,,DEM,Michelle Ravert,43,5,17,1,20
+Cecil,005-006,DEM Cent Committee,,DEM,Janice Stenger,39,3,16,1,19
+Cecil,006-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,43,12,14,0,17
+Cecil,006-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,103,11,54,0,38
+Cecil,006-001,Comptroller,,DEM,Brooke Elizabeth Lierman,119,18,54,0,47
+Cecil,006-001,Attorney General,,DEM,Anthony G. Brown,118,17,53,0,48
+Cecil,006-001,U.S. Congress,01,DEM,Victor Allen Guidice,9,2,4,0,3
+Cecil,006-001,U.S. Congress,01,DEM,Dan Schwartz,62,11,26,0,25
+Cecil,006-001,U.S. Congress,01,DEM,George Walish,10,0,6,0,4
+Cecil,006-001,U.S. Congress,01,DEM,Randi White,44,6,19,0,19
+Cecil,006-001,State Senator,35,DEM,Neil Jennings,107,16,46,0,45
+Cecil,006-001,House of Delegates,35B,DEM,Blessing T. Oluwadare,105,14,46,0,45
+Cecil,006-001,County Council,002,DEM,Jasmin R. Howell,106,14,46,0,46
+Cecil,006-001,County Council,003,DEM,Krystal Gorman,107,15,46,0,46
+Cecil,006-001,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Robert E. Sentman,106,15,49,0,42
+Cecil,006-001,Clerk Circuit Court,,DEM,Jamie Marshall,107,15,46,0,46
+Cecil,006-001,Judge Orphans' Court,,DEM,Teresa M. DiFabbio-Crawley,102,14,48,0,40
+Cecil,006-001,Judge Orphans' Court,,DEM,"David M. Schaeffer, Sr.",98,15,44,0,39
+Cecil,006-001,DEM Cent Committee,,DEM,Sean D. Brimm,87,12,37,0,38
+Cecil,006-001,DEM Cent Committee,,DEM,"John E. Dixon, III",89,15,36,0,38
+Cecil,006-001,DEM Cent Committee,,DEM,Krystal Gorman,82,14,32,0,36
+Cecil,006-001,DEM Cent Committee,,DEM,Hayden Marshall,83,14,34,0,35
+Cecil,006-001,DEM Cent Committee,,DEM,Jamie Marshall,80,13,34,0,33
+Cecil,006-001,DEM Cent Committee,,DEM,Doris Miklitz,73,14,29,0,30
+Cecil,006-001,DEM Cent Committee,,DEM,Michelle Ravert,70,12,25,0,33
+Cecil,006-001,DEM Cent Committee,,DEM,Janice Stenger,78,13,34,0,31
+Cecil,006-002,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,38,12,13,0,13
+Cecil,006-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,82,15,41,4,22
+Cecil,006-002,Comptroller,,DEM,Brooke Elizabeth Lierman,97,24,42,3,28
+Cecil,006-002,Attorney General,,DEM,Anthony G. Brown,99,22,45,3,29
+Cecil,006-002,U.S. Congress,01,DEM,Victor Allen Guidice,21,8,12,1,0
+Cecil,006-002,U.S. Congress,01,DEM,Dan Schwartz,48,8,23,1,16
+Cecil,006-002,U.S. Congress,01,DEM,George Walish,8,1,4,0,3
+Cecil,006-002,U.S. Congress,01,DEM,Randi White,34,9,11,2,12
+Cecil,006-002,State Senator,35,DEM,Neil Jennings,91,22,41,3,25
+Cecil,006-002,House of Delegates,35B,DEM,Blessing T. Oluwadare,91,21,41,3,26
+Cecil,006-002,County Council,002,DEM,Jasmin R. Howell,90,21,40,3,26
+Cecil,006-002,County Council,003,DEM,Krystal Gorman,91,21,39,3,28
+Cecil,006-002,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Robert E. Sentman,90,21,38,3,28
+Cecil,006-002,Clerk Circuit Court,,DEM,Jamie Marshall,89,21,38,3,27
+Cecil,006-002,Judge Orphans' Court,,DEM,Teresa M. DiFabbio-Crawley,86,22,36,3,25
+Cecil,006-002,Judge Orphans' Court,,DEM,"David M. Schaeffer, Sr.",81,19,36,3,23
+Cecil,006-002,DEM Cent Committee,,DEM,Sean D. Brimm,80,18,38,3,21
+Cecil,006-002,DEM Cent Committee,,DEM,"John E. Dixon, III",72,15,35,3,19
+Cecil,006-002,DEM Cent Committee,,DEM,Krystal Gorman,73,17,31,2,23
+Cecil,006-002,DEM Cent Committee,,DEM,Hayden Marshall,67,14,31,3,19
+Cecil,006-002,DEM Cent Committee,,DEM,Jamie Marshall,78,21,33,3,21
+Cecil,006-002,DEM Cent Committee,,DEM,Doris Miklitz,63,15,27,2,19
+Cecil,006-002,DEM Cent Committee,,DEM,Michelle Ravert,74,16,35,2,21
+Cecil,006-002,DEM Cent Committee,,DEM,Janice Stenger,64,11,31,3,19
+Cecil,006-003,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,11,4,5,0,2
+Cecil,006-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,20,5,12,0,3
+Cecil,006-003,Comptroller,,DEM,Brooke Elizabeth Lierman,25,8,14,0,3
+Cecil,006-003,Attorney General,,DEM,Anthony G. Brown,25,8,14,0,3
+Cecil,006-003,U.S. Congress,01,DEM,Victor Allen Guidice,3,2,1,0,0
+Cecil,006-003,U.S. Congress,01,DEM,Dan Schwartz,13,2,8,0,3
+Cecil,006-003,U.S. Congress,01,DEM,George Walish,2,0,2,0,0
+Cecil,006-003,U.S. Congress,01,DEM,Randi White,9,4,5,0,0
+Cecil,006-003,State Senator,35,DEM,Neil Jennings,23,6,14,0,3
+Cecil,006-003,House of Delegates,35B,DEM,Blessing T. Oluwadare,24,7,14,0,3
+Cecil,006-003,County Council,002,DEM,Jasmin R. Howell,24,7,14,0,3
+Cecil,006-003,County Council,003,DEM,Krystal Gorman,24,7,14,0,3
+Cecil,006-003,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Robert E. Sentman,25,8,14,0,3
+Cecil,006-003,Clerk Circuit Court,,DEM,Jamie Marshall,25,8,14,0,3
+Cecil,006-003,Judge Orphans' Court,,DEM,Teresa M. DiFabbio-Crawley,25,7,15,0,3
+Cecil,006-003,Judge Orphans' Court,,DEM,"David M. Schaeffer, Sr.",22,6,14,0,2
+Cecil,006-003,DEM Cent Committee,,DEM,Sean D. Brimm,15,3,11,0,1
+Cecil,006-003,DEM Cent Committee,,DEM,"John E. Dixon, III",20,5,14,0,1
+Cecil,006-003,DEM Cent Committee,,DEM,Krystal Gorman,19,4,14,0,1
+Cecil,006-003,DEM Cent Committee,,DEM,Hayden Marshall,17,4,11,0,2
+Cecil,006-003,DEM Cent Committee,,DEM,Jamie Marshall,20,6,13,0,1
+Cecil,006-003,DEM Cent Committee,,DEM,Doris Miklitz,16,4,11,0,1
+Cecil,006-003,DEM Cent Committee,,DEM,Michelle Ravert,17,4,12,0,1
+Cecil,006-003,DEM Cent Committee,,DEM,Janice Stenger,19,5,12,0,2
+Cecil,006-004,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,10,3,6,0,1
+Cecil,006-004,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,11,1,8,0,2
+Cecil,006-004,Comptroller,,DEM,Brooke Elizabeth Lierman,20,4,13,0,3
+Cecil,006-004,Attorney General,,DEM,Anthony G. Brown,19,4,12,0,3
+Cecil,006-004,U.S. Congress,01,DEM,Victor Allen Guidice,1,0,1,0,0
+Cecil,006-004,U.S. Congress,01,DEM,Dan Schwartz,13,5,7,0,1
+Cecil,006-004,U.S. Congress,01,DEM,George Walish,1,0,1,0,0
+Cecil,006-004,U.S. Congress,01,DEM,Randi White,4,0,3,0,1
+Cecil,006-004,State Senator,35,DEM,Neil Jennings,20,4,13,0,3
+Cecil,006-004,House of Delegates,35A,DEM,Gregory V. Anderson,17,4,11,0,2
+Cecil,006-004,House of Delegates,35A,DEM,"Michael A. Eckels, Jr.",13,3,9,0,1
+Cecil,006-004,County Council,002,DEM,Jasmin R. Howell,19,4,12,0,3
+Cecil,006-004,County Council,003,DEM,Krystal Gorman,18,4,12,0,2
+Cecil,006-004,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Robert E. Sentman,19,4,13,0,2
+Cecil,006-004,Clerk Circuit Court,,DEM,Jamie Marshall,19,4,13,0,2
+Cecil,006-004,Judge Orphans' Court,,DEM,Teresa M. DiFabbio-Crawley,15,3,10,0,2
+Cecil,006-004,Judge Orphans' Court,,DEM,"David M. Schaeffer, Sr.",13,4,8,0,1
+Cecil,006-004,DEM Cent Committee,,DEM,Sean D. Brimm,12,2,8,0,2
+Cecil,006-004,DEM Cent Committee,,DEM,"John E. Dixon, III",13,2,9,0,2
+Cecil,006-004,DEM Cent Committee,,DEM,Krystal Gorman,9,2,5,0,2
+Cecil,006-004,DEM Cent Committee,,DEM,Hayden Marshall,9,1,6,0,2
+Cecil,006-004,DEM Cent Committee,,DEM,Jamie Marshall,14,3,8,0,3
+Cecil,006-004,DEM Cent Committee,,DEM,Doris Miklitz,9,3,4,0,2
+Cecil,006-004,DEM Cent Committee,,DEM,Michelle Ravert,11,2,7,0,2
+Cecil,006-004,DEM Cent Committee,,DEM,Janice Stenger,11,3,6,0,2
+Cecil,007-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,44,9,14,1,20
+Cecil,007-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,141,21,80,6,34
+Cecil,007-001,Comptroller,,DEM,Brooke Elizabeth Lierman,158,25,79,6,48
+Cecil,007-001,Attorney General,,DEM,Anthony G. Brown,164,25,84,5,50
+Cecil,007-001,U.S. Congress,01,DEM,Victor Allen Guidice,14,1,7,1,5
+Cecil,007-001,U.S. Congress,01,DEM,Dan Schwartz,78,10,42,2,24
+Cecil,007-001,U.S. Congress,01,DEM,George Walish,9,2,3,0,4
+Cecil,007-001,U.S. Congress,01,DEM,Randi White,62,14,28,2,18
+Cecil,007-001,State Senator,35,DEM,Neil Jennings,150,24,74,5,47
+Cecil,007-001,House of Delegates,35B,DEM,Blessing T. Oluwadare,146,24,70,6,46
+Cecil,007-001,County Council,002,DEM,Jasmin R. Howell,151,23,74,6,48
+Cecil,007-001,County Council,003,DEM,Krystal Gorman,145,22,73,4,46
+Cecil,007-001,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Robert E. Sentman,155,22,78,5,50
+Cecil,007-001,Clerk Circuit Court,,DEM,Jamie Marshall,150,22,74,6,48
+Cecil,007-001,Judge Orphans' Court,,DEM,Teresa M. DiFabbio-Crawley,138,21,67,5,45
+Cecil,007-001,Judge Orphans' Court,,DEM,"David M. Schaeffer, Sr.",132,19,69,5,39
+Cecil,007-001,DEM Cent Committee,,DEM,Sean D. Brimm,116,17,58,5,36
+Cecil,007-001,DEM Cent Committee,,DEM,"John E. Dixon, III",120,19,59,5,37
+Cecil,007-001,DEM Cent Committee,,DEM,Krystal Gorman,120,19,57,7,37
+Cecil,007-001,DEM Cent Committee,,DEM,Hayden Marshall,115,20,56,4,35
+Cecil,007-001,DEM Cent Committee,,DEM,Jamie Marshall,109,17,48,7,37
+Cecil,007-001,DEM Cent Committee,,DEM,Doris Miklitz,101,17,46,4,34
+Cecil,007-001,DEM Cent Committee,,DEM,Michelle Ravert,115,19,52,6,38
+Cecil,007-001,DEM Cent Committee,,DEM,Janice Stenger,104,16,54,5,29
+Cecil,007-002,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,45,5,25,0,15
+Cecil,007-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,181,24,84,4,69
+Cecil,007-002,Comptroller,,DEM,Brooke Elizabeth Lierman,186,27,81,2,76
+Cecil,007-002,Attorney General,,DEM,Anthony G. Brown,189,26,83,2,78
+Cecil,007-002,U.S. Congress,01,DEM,Victor Allen Guidice,27,3,12,1,11
+Cecil,007-002,U.S. Congress,01,DEM,Dan Schwartz,88,17,37,2,32
+Cecil,007-002,U.S. Congress,01,DEM,George Walish,15,0,6,0,9
+Cecil,007-002,U.S. Congress,01,DEM,Randi White,65,6,30,1,28
+Cecil,007-002,State Senator,35,DEM,Neil Jennings,169,23,73,3,70
+Cecil,007-002,House of Delegates,35B,DEM,Blessing T. Oluwadare,176,24,73,3,76
+Cecil,007-002,County Council,002,DEM,Jasmin R. Howell,169,24,71,3,71
+Cecil,007-002,County Council,003,DEM,Krystal Gorman,176,24,74,4,74
+Cecil,007-002,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Robert E. Sentman,171,25,75,3,68
+Cecil,007-002,Clerk Circuit Court,,DEM,Jamie Marshall,169,24,75,3,67
+Cecil,007-002,Judge Orphans' Court,,DEM,Teresa M. DiFabbio-Crawley,167,25,71,3,68
+Cecil,007-002,Judge Orphans' Court,,DEM,"David M. Schaeffer, Sr.",149,22,68,2,57
+Cecil,007-002,DEM Cent Committee,,DEM,Sean D. Brimm,133,17,66,2,48
+Cecil,007-002,DEM Cent Committee,,DEM,"John E. Dixon, III",129,17,63,0,49
+Cecil,007-002,DEM Cent Committee,,DEM,Krystal Gorman,150,19,70,3,58
+Cecil,007-002,DEM Cent Committee,,DEM,Hayden Marshall,125,15,64,0,46
+Cecil,007-002,DEM Cent Committee,,DEM,Jamie Marshall,142,15,65,3,59
+Cecil,007-002,DEM Cent Committee,,DEM,Doris Miklitz,130,18,56,3,53
+Cecil,007-002,DEM Cent Committee,,DEM,Michelle Ravert,138,20,57,3,58
+Cecil,007-002,DEM Cent Committee,,DEM,Janice Stenger,133,15,63,2,53
+Cecil,007-003,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,12,2,5,0,5
+Cecil,007-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,12,2,8,1,1
+Cecil,007-003,Comptroller,,DEM,Brooke Elizabeth Lierman,18,3,10,1,4
+Cecil,007-003,Attorney General,,DEM,Anthony G. Brown,18,3,10,1,4
+Cecil,007-003,U.S. Congress,01,DEM,Victor Allen Guidice,2,0,1,0,1
+Cecil,007-003,U.S. Congress,01,DEM,Dan Schwartz,10,2,6,1,1
+Cecil,007-003,U.S. Congress,01,DEM,George Walish,3,1,0,0,2
+Cecil,007-003,U.S. Congress,01,DEM,Randi White,4,0,3,0,1
+Cecil,007-003,State Senator,35,DEM,Neil Jennings,17,3,10,1,3
+Cecil,007-003,House of Delegates,35A,DEM,Gregory V. Anderson,14,3,7,1,3
+Cecil,007-003,House of Delegates,35A,DEM,"Michael A. Eckels, Jr.",16,4,8,1,3
+Cecil,007-003,County Council,002,DEM,Jasmin R. Howell,17,3,10,1,3
+Cecil,007-003,County Council,003,DEM,Krystal Gorman,17,3,10,1,3
+Cecil,007-003,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Robert E. Sentman,17,3,10,1,3
+Cecil,007-003,Clerk Circuit Court,,DEM,Jamie Marshall,16,3,10,1,2
+Cecil,007-003,Judge Orphans' Court,,DEM,Teresa M. DiFabbio-Crawley,16,3,10,1,2
+Cecil,007-003,Judge Orphans' Court,,DEM,"David M. Schaeffer, Sr.",16,3,9,1,3
+Cecil,007-003,DEM Cent Committee,,DEM,Sean D. Brimm,10,1,7,1,1
+Cecil,007-003,DEM Cent Committee,,DEM,"John E. Dixon, III",11,1,7,1,2
+Cecil,007-003,DEM Cent Committee,,DEM,Krystal Gorman,13,3,7,1,2
+Cecil,007-003,DEM Cent Committee,,DEM,Hayden Marshall,11,1,7,1,2
+Cecil,007-003,DEM Cent Committee,,DEM,Jamie Marshall,12,2,8,1,1
+Cecil,007-003,DEM Cent Committee,,DEM,Doris Miklitz,12,3,7,1,1
+Cecil,007-003,DEM Cent Committee,,DEM,Michelle Ravert,12,3,7,1,1
+Cecil,007-003,DEM Cent Committee,,DEM,Janice Stenger,12,3,6,1,2
+Cecil,007-004,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,3,0,1,0,2
+Cecil,007-004,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,9,4,3,0,2
+Cecil,007-004,Comptroller,,DEM,Brooke Elizabeth Lierman,12,5,4,0,3
+Cecil,007-004,Attorney General,,DEM,Anthony G. Brown,12,5,4,0,3
+Cecil,007-004,U.S. Congress,01,DEM,Victor Allen Guidice,2,2,0,0,0
+Cecil,007-004,U.S. Congress,01,DEM,Dan Schwartz,4,2,0,0,2
+Cecil,007-004,U.S. Congress,01,DEM,George Walish,0,0,0,0,0
+Cecil,007-004,U.S. Congress,01,DEM,Randi White,3,1,2,0,0
+Cecil,007-004,State Senator,35,DEM,Neil Jennings,12,5,4,0,3
+Cecil,007-004,House of Delegates,35B,DEM,Blessing T. Oluwadare,12,5,4,0,3
+Cecil,007-004,County Council,002,DEM,Jasmin R. Howell,12,5,4,0,3
+Cecil,007-004,County Council,003,DEM,Krystal Gorman,12,5,4,0,3
+Cecil,007-004,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Robert E. Sentman,12,5,4,0,3
+Cecil,007-004,Clerk Circuit Court,,DEM,Jamie Marshall,12,5,4,0,3
+Cecil,007-004,Judge Orphans' Court,,DEM,Teresa M. DiFabbio-Crawley,10,4,4,0,2
+Cecil,007-004,Judge Orphans' Court,,DEM,"David M. Schaeffer, Sr.",12,5,4,0,3
+Cecil,007-004,DEM Cent Committee,,DEM,Sean D. Brimm,7,4,2,0,1
+Cecil,007-004,DEM Cent Committee,,DEM,"John E. Dixon, III",7,4,2,0,1
+Cecil,007-004,DEM Cent Committee,,DEM,Krystal Gorman,8,4,1,0,3
+Cecil,007-004,DEM Cent Committee,,DEM,Hayden Marshall,6,4,1,0,1
+Cecil,007-004,DEM Cent Committee,,DEM,Jamie Marshall,9,4,3,0,2
+Cecil,007-004,DEM Cent Committee,,DEM,Doris Miklitz,8,5,1,0,2
+Cecil,007-004,DEM Cent Committee,,DEM,Michelle Ravert,6,4,0,0,2
+Cecil,007-004,DEM Cent Committee,,DEM,Janice Stenger,8,2,3,0,3
+Cecil,008-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,28,7,9,0,12
+Cecil,008-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,68,6,40,0,22
+Cecil,008-001,Comptroller,,DEM,Brooke Elizabeth Lierman,84,10,42,0,32
+Cecil,008-001,Attorney General,,DEM,Anthony G. Brown,85,10,43,0,32
+Cecil,008-001,U.S. Congress,01,DEM,Victor Allen Guidice,11,1,2,0,8
+Cecil,008-001,U.S. Congress,01,DEM,Dan Schwartz,34,5,18,0,11
+Cecil,008-001,U.S. Congress,01,DEM,George Walish,10,1,3,0,6
+Cecil,008-001,U.S. Congress,01,DEM,Randi White,30,3,20,0,7
+Cecil,008-001,State Senator,35,DEM,Neil Jennings,79,10,38,0,31
+Cecil,008-001,House of Delegates,35A,DEM,Gregory V. Anderson,72,10,34,0,28
+Cecil,008-001,House of Delegates,35A,DEM,"Michael A. Eckels, Jr.",69,8,32,0,29
+Cecil,008-001,County Council,002,DEM,Jasmin R. Howell,76,10,35,0,31
+Cecil,008-001,County Council,003,DEM,Krystal Gorman,77,10,36,0,31
+Cecil,008-001,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Robert E. Sentman,76,10,35,0,31
+Cecil,008-001,Clerk Circuit Court,,DEM,Jamie Marshall,77,9,38,0,30
+Cecil,008-001,Judge Orphans' Court,,DEM,Teresa M. DiFabbio-Crawley,69,7,32,0,30
+Cecil,008-001,Judge Orphans' Court,,DEM,"David M. Schaeffer, Sr.",72,9,36,0,27
+Cecil,008-001,DEM Cent Committee,,DEM,Sean D. Brimm,60,7,31,0,22
+Cecil,008-001,DEM Cent Committee,,DEM,"John E. Dixon, III",63,9,31,0,23
+Cecil,008-001,DEM Cent Committee,,DEM,Krystal Gorman,63,9,36,0,18
+Cecil,008-001,DEM Cent Committee,,DEM,Hayden Marshall,65,8,34,0,23
+Cecil,008-001,DEM Cent Committee,,DEM,Jamie Marshall,66,7,35,0,24
+Cecil,008-001,DEM Cent Committee,,DEM,Doris Miklitz,52,6,26,0,20
+Cecil,008-001,DEM Cent Committee,,DEM,Michelle Ravert,57,8,27,0,22
+Cecil,008-001,DEM Cent Committee,,DEM,Janice Stenger,59,9,28,0,22
+Cecil,009-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,30,7,9,0,14
+Cecil,009-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,56,10,29,0,17
+Cecil,009-001,Comptroller,,DEM,Brooke Elizabeth Lierman,74,16,32,0,26
+Cecil,009-001,Attorney General,,DEM,Anthony G. Brown,70,15,31,0,24
+Cecil,009-001,U.S. Congress,01,DEM,Victor Allen Guidice,9,3,3,0,3
+Cecil,009-001,U.S. Congress,01,DEM,Dan Schwartz,35,6,15,0,14
+Cecil,009-001,U.S. Congress,01,DEM,George Walish,4,2,1,0,1
+Cecil,009-001,U.S. Congress,01,DEM,Randi White,28,5,13,0,10
+Cecil,009-001,State Senator,35,DEM,Neil Jennings,66,14,29,0,23
+Cecil,009-001,House of Delegates,35B,DEM,Blessing T. Oluwadare,66,14,29,0,23
+Cecil,009-001,County Council,002,DEM,Jasmin R. Howell,68,14,30,0,24
+Cecil,009-001,County Council,003,DEM,Krystal Gorman,68,14,30,0,24
+Cecil,009-001,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Robert E. Sentman,69,16,30,0,23
+Cecil,009-001,Clerk Circuit Court,,DEM,Jamie Marshall,67,14,29,0,24
+Cecil,009-001,Judge Orphans' Court,,DEM,Teresa M. DiFabbio-Crawley,59,13,27,0,19
+Cecil,009-001,Judge Orphans' Court,,DEM,"David M. Schaeffer, Sr.",59,13,26,0,20
+Cecil,009-001,DEM Cent Committee,,DEM,Sean D. Brimm,47,9,21,0,17
+Cecil,009-001,DEM Cent Committee,,DEM,"John E. Dixon, III",53,12,21,0,20
+Cecil,009-001,DEM Cent Committee,,DEM,Krystal Gorman,47,11,20,0,16
+Cecil,009-001,DEM Cent Committee,,DEM,Hayden Marshall,47,9,23,0,15
+Cecil,009-001,DEM Cent Committee,,DEM,Jamie Marshall,52,11,23,0,18
+Cecil,009-001,DEM Cent Committee,,DEM,Doris Miklitz,49,13,21,0,15
+Cecil,009-001,DEM Cent Committee,,DEM,Michelle Ravert,51,9,23,0,19
+Cecil,009-001,DEM Cent Committee,,DEM,Janice Stenger,50,8,22,0,20
+Cecil,009-002,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,12,1,2,0,9
+Cecil,009-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,60,10,30,2,18
+Cecil,009-002,Comptroller,,DEM,Brooke Elizabeth Lierman,65,9,26,2,28
+Cecil,009-002,Attorney General,,DEM,Anthony G. Brown,66,11,26,2,27
+Cecil,009-002,U.S. Congress,01,DEM,Victor Allen Guidice,7,0,4,0,3
+Cecil,009-002,U.S. Congress,01,DEM,Dan Schwartz,36,7,14,2,13
+Cecil,009-002,U.S. Congress,01,DEM,George Walish,6,1,1,0,4
+Cecil,009-002,U.S. Congress,01,DEM,Randi White,18,3,8,0,7
+Cecil,009-002,State Senator,35,DEM,Neil Jennings,59,9,24,1,25
+Cecil,009-002,House of Delegates,35B,DEM,Blessing T. Oluwadare,62,11,24,1,26
+Cecil,009-002,County Council,002,DEM,Jasmin R. Howell,62,11,24,2,25
+Cecil,009-002,County Council,003,DEM,Krystal Gorman,60,9,24,2,25
+Cecil,009-002,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Robert E. Sentman,57,8,23,1,25
+Cecil,009-002,Clerk Circuit Court,,DEM,Jamie Marshall,56,8,23,1,24
+Cecil,009-002,Judge Orphans' Court,,DEM,Teresa M. DiFabbio-Crawley,52,8,22,1,21
+Cecil,009-002,Judge Orphans' Court,,DEM,"David M. Schaeffer, Sr.",49,7,22,1,19
+Cecil,009-002,DEM Cent Committee,,DEM,Sean D. Brimm,44,7,17,0,20
+Cecil,009-002,DEM Cent Committee,,DEM,"John E. Dixon, III",48,7,22,0,19
+Cecil,009-002,DEM Cent Committee,,DEM,Krystal Gorman,51,7,23,1,20
+Cecil,009-002,DEM Cent Committee,,DEM,Hayden Marshall,37,6,15,0,16
+Cecil,009-002,DEM Cent Committee,,DEM,Jamie Marshall,48,6,22,0,20
+Cecil,009-002,DEM Cent Committee,,DEM,Doris Miklitz,50,6,20,2,22
+Cecil,009-002,DEM Cent Committee,,DEM,Michelle Ravert,47,8,18,2,19
+Cecil,009-002,DEM Cent Committee,,DEM,Janice Stenger,50,8,21,2,19
+Cecil,001-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",48,3,5,3,37
+Cecil,001-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,14,1,2,0,11
+Cecil,001-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,262,37,49,1,175
+Cecil,001-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",87,10,17,2,58
+Cecil,001-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,9,1,4,0,4
+Cecil,001-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,13,1,4,0,8
+Cecil,001-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,10,3,3,1,3
+Cecil,001-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",12,2,2,0,8
+Cecil,001-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,16,2,1,0,13
+Cecil,001-001,Comptroller,,REP,Sonya Dunn,354,50,61,5,238
+Cecil,001-001,Attorney General,,REP,"James B. Rutledge, III",358,48,64,5,241
+Cecil,001-001,U.S. Congress,01,REP,Chris Bruneau,125,21,28,3,73
+Cecil,001-001,U.S. Congress,01,REP,Andy Harris,354,39,62,4,249
+Cecil,001-001,State Senator,36,REP,Steve Hershey,367,51,62,5,249
+Cecil,001-001,House of Delegates,36,REP,Jeff Ghrist (Caroline County),354,50,60,5,239
+Cecil,001-001,House of Delegates,36,REP,Jay A. Jacobs (Kent County),355,51,61,4,239
+Cecil,001-001,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),350,50,61,4,235
+Cecil,001-001,County Council,002,REP,Ray Conger,193,19,42,3,129
+Cecil,001-001,County Council,002,REP,Aaron K. Wright,236,41,38,3,154
+Cecil,001-001,County Council,003,REP,Al Miller,282,44,49,3,186
+Cecil,001-001,County Council,003,REP,Ken Schmid,167,18,33,3,113
+Cecil,001-001,County Council,004,REP,"Wayne L. Tome, Sr.",349,50,61,6,232
+Cecil,001-001,Judge Circuit Court,Cecil County Circuit Court 02,REP,Robert E. Sentman,356,51,63,4,238
+Cecil,001-001,State's Attorney,,REP,James A. Dellmyer,357,52,61,5,239
+Cecil,001-001,Clerk Circuit Court,,REP,Charlene M. Notarcola,346,49,60,4,233
+Cecil,001-001,Register of Wills,,REP,Amanda J. Pierce,356,50,64,4,238
+Cecil,001-001,Judge Orphans' Court,,REP,Donna Caudell,193,17,34,5,137
+Cecil,001-001,Judge Orphans' Court,,REP,Carolyn L. Crouch,235,40,39,2,154
+Cecil,001-001,Judge Orphans' Court,,REP,Jackie Gregory,237,28,48,2,159
+Cecil,001-001,Judge Orphans' Court,,REP,Robin Peck,212,26,45,5,136
+Cecil,001-001,Sheriff,,REP,"""Todd"" Creek",123,16,25,1,81
+Cecil,001-001,Sheriff,,REP,Nick Jaskiewicz,31,3,7,2,19
+Cecil,001-001,Sheriff,,REP,Bilton D. Morgan,175,25,29,4,117
+Cecil,001-001,Sheriff,,REP,Chris Sutton,168,19,25,1,123
+Cecil,001-001,REP Cent Committee,,REP,Ernest Beck,223,32,43,3,145
+Cecil,001-001,REP Cent Committee,,REP,Nathan P. Davies,164,21,37,2,104
+Cecil,001-001,REP Cent Committee,,REP,Valerie Ferrell,217,22,46,3,146
+Cecil,001-001,REP Cent Committee,,REP,Jackie Gregory,236,29,54,2,151
+Cecil,001-001,REP Cent Committee,,REP,Derek J. Howell,221,26,42,2,151
+Cecil,001-001,REP Cent Committee,,REP,Shawn M. Kennedy,214,26,42,2,144
+Cecil,001-001,REP Cent Committee,,REP,Kathie Kennedy Stubbs,212,29,37,3,143
+Cecil,001-001,REP Cent Committee,,REP,Colin Rice,170,19,36,1,114
+Cecil,001-001,REP Cent Committee,,REP,Brandon J. Stewart,202,23,46,0,133
+Cecil,001-001,REP Cent Committee,,REP,Caleb Villars,152,24,34,1,93
+Cecil,001-001,REP Cent Committee,,REP,Sandra D. Ward,219,32,49,2,136
+Cecil,001-001,REP Cent Committee,,REP,Travis B. Ward,161,25,26,0,110
+Cecil,002-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",12,2,2,0,8
+Cecil,002-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,3,1,2,0,0
+Cecil,002-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,121,19,14,0,88
+Cecil,002-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",54,8,15,1,30
+Cecil,002-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,3,0,1,0,2
+Cecil,002-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,8,0,4,0,4
+Cecil,002-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,1,0,0,0,1
+Cecil,002-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",3,0,2,0,1
+Cecil,002-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,3,1,0,0,2
+Cecil,002-001,Comptroller,,REP,Sonya Dunn,140,27,28,0,85
+Cecil,002-001,Attorney General,,REP,"James B. Rutledge, III",140,28,27,0,85
+Cecil,002-001,U.S. Congress,01,REP,Chris Bruneau,66,8,21,1,36
+Cecil,002-001,U.S. Congress,01,REP,Andy Harris,147,26,23,0,98
+Cecil,002-001,State Senator,36,REP,Steve Hershey,147,30,27,1,89
+Cecil,002-001,House of Delegates,36,REP,Jeff Ghrist (Caroline County),136,29,25,0,82
+Cecil,002-001,House of Delegates,36,REP,Jay A. Jacobs (Kent County),137,29,25,1,82
+Cecil,002-001,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),131,27,25,0,79
+Cecil,002-001,County Council,002,REP,Ray Conger,74,14,15,0,45
+Cecil,002-001,County Council,002,REP,Aaron K. Wright,109,22,17,1,69
+Cecil,002-001,County Council,003,REP,Al Miller,119,23,23,1,72
+Cecil,002-001,County Council,003,REP,Ken Schmid,79,12,12,0,55
+Cecil,002-001,County Council,004,REP,"Wayne L. Tome, Sr.",133,28,25,0,80
+Cecil,002-001,Judge Circuit Court,Cecil County Circuit Court 02,REP,Robert E. Sentman,138,27,28,1,82
+Cecil,002-001,State's Attorney,,REP,James A. Dellmyer,136,28,27,1,80
+Cecil,002-001,Clerk Circuit Court,,REP,Charlene M. Notarcola,137,31,27,0,79
+Cecil,002-001,Register of Wills,,REP,Amanda J. Pierce,134,27,27,0,80
+Cecil,002-001,Judge Orphans' Court,,REP,Donna Caudell,84,18,17,1,48
+Cecil,002-001,Judge Orphans' Court,,REP,Carolyn L. Crouch,101,17,18,1,65
+Cecil,002-001,Judge Orphans' Court,,REP,Jackie Gregory,105,21,16,0,68
+Cecil,002-001,Judge Orphans' Court,,REP,Robin Peck,78,11,21,0,46
+Cecil,002-001,Sheriff,,REP,"""Todd"" Creek",111,25,18,1,67
+Cecil,002-001,Sheriff,,REP,Nick Jaskiewicz,20,4,7,0,9
+Cecil,002-001,Sheriff,,REP,Bilton D. Morgan,31,3,6,0,22
+Cecil,002-001,Sheriff,,REP,Chris Sutton,59,4,13,0,42
+Cecil,002-001,REP Cent Committee,,REP,Ernest Beck,93,18,20,1,54
+Cecil,002-001,REP Cent Committee,,REP,Nathan P. Davies,41,7,10,0,24
+Cecil,002-001,REP Cent Committee,,REP,Valerie Ferrell,83,14,13,1,55
+Cecil,002-001,REP Cent Committee,,REP,Jackie Gregory,94,22,15,0,57
+Cecil,002-001,REP Cent Committee,,REP,Derek J. Howell,74,11,12,0,51
+Cecil,002-001,REP Cent Committee,,REP,Shawn M. Kennedy,78,16,12,0,50
+Cecil,002-001,REP Cent Committee,,REP,Kathie Kennedy Stubbs,99,18,16,1,64
+Cecil,002-001,REP Cent Committee,,REP,Colin Rice,60,11,14,0,35
+Cecil,002-001,REP Cent Committee,,REP,Brandon J. Stewart,78,13,13,0,52
+Cecil,002-001,REP Cent Committee,,REP,Caleb Villars,70,12,13,0,45
+Cecil,002-001,REP Cent Committee,,REP,Sandra D. Ward,90,14,15,0,61
+Cecil,002-001,REP Cent Committee,,REP,Travis B. Ward,70,13,15,0,42
+Cecil,002-002,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",9,3,2,0,4
+Cecil,002-002,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,6,1,4,0,1
+Cecil,002-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,123,35,9,0,79
+Cecil,002-002,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",52,15,9,0,28
+Cecil,002-002,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Cecil,002-002,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,5,1,1,0,3
+Cecil,002-002,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,4,2,0,0,2
+Cecil,002-002,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",5,0,2,1,2
+Cecil,002-002,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,8,2,0,0,6
+Cecil,002-002,Comptroller,,REP,Sonya Dunn,166,43,21,1,101
+Cecil,002-002,Attorney General,,REP,"James B. Rutledge, III",163,42,21,1,99
+Cecil,002-002,U.S. Congress,01,REP,Chris Bruneau,66,17,13,1,35
+Cecil,002-002,U.S. Congress,01,REP,Andy Harris,159,47,16,0,96
+Cecil,002-002,State Senator,36,REP,Steve Hershey,173,48,24,0,101
+Cecil,002-002,House of Delegates,36,REP,Jeff Ghrist (Caroline County),164,45,20,0,99
+Cecil,002-002,House of Delegates,36,REP,Jay A. Jacobs (Kent County),164,45,20,1,98
+Cecil,002-002,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),162,44,20,1,97
+Cecil,002-002,County Council,002,REP,Ray Conger,103,29,11,0,63
+Cecil,002-002,County Council,002,REP,Aaron K. Wright,113,39,15,1,58
+Cecil,002-002,County Council,003,REP,Al Miller,147,39,18,1,89
+Cecil,002-002,County Council,003,REP,Ken Schmid,76,28,9,0,39
+Cecil,002-002,County Council,004,REP,"Wayne L. Tome, Sr.",162,42,21,1,98
+Cecil,002-002,Judge Circuit Court,Cecil County Circuit Court 02,REP,Robert E. Sentman,166,46,21,1,98
+Cecil,002-002,State's Attorney,,REP,James A. Dellmyer,167,44,21,1,101
+Cecil,002-002,Clerk Circuit Court,,REP,Charlene M. Notarcola,175,48,22,1,104
+Cecil,002-002,Register of Wills,,REP,Amanda J. Pierce,174,46,24,1,103
+Cecil,002-002,Judge Orphans' Court,,REP,Donna Caudell,112,40,11,0,61
+Cecil,002-002,Judge Orphans' Court,,REP,Carolyn L. Crouch,119,34,16,1,68
+Cecil,002-002,Judge Orphans' Court,,REP,Jackie Gregory,121,33,18,0,70
+Cecil,002-002,Judge Orphans' Court,,REP,Robin Peck,112,31,16,1,64
+Cecil,002-002,Sheriff,,REP,"""Todd"" Creek",123,43,6,1,73
+Cecil,002-002,Sheriff,,REP,Nick Jaskiewicz,28,6,6,0,16
+Cecil,002-002,Sheriff,,REP,Bilton D. Morgan,29,4,7,0,18
+Cecil,002-002,Sheriff,,REP,Chris Sutton,55,15,10,0,30
+Cecil,002-002,REP Cent Committee,,REP,Ernest Beck,113,36,14,0,63
+Cecil,002-002,REP Cent Committee,,REP,Nathan P. Davies,64,22,10,0,32
+Cecil,002-002,REP Cent Committee,,REP,Valerie Ferrell,98,27,14,0,57
+Cecil,002-002,REP Cent Committee,,REP,Jackie Gregory,112,30,16,0,66
+Cecil,002-002,REP Cent Committee,,REP,Derek J. Howell,119,31,15,0,73
+Cecil,002-002,REP Cent Committee,,REP,Shawn M. Kennedy,108,27,15,0,66
+Cecil,002-002,REP Cent Committee,,REP,Kathie Kennedy Stubbs,110,28,15,0,67
+Cecil,002-002,REP Cent Committee,,REP,Colin Rice,86,25,12,0,49
+Cecil,002-002,REP Cent Committee,,REP,Brandon J. Stewart,113,31,18,0,64
+Cecil,002-002,REP Cent Committee,,REP,Caleb Villars,85,27,10,0,48
+Cecil,002-002,REP Cent Committee,,REP,Sandra D. Ward,97,27,14,0,56
+Cecil,002-002,REP Cent Committee,,REP,Travis B. Ward,66,16,14,1,35
+Cecil,003-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",21,8,6,0,7
+Cecil,003-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,5,3,1,0,1
+Cecil,003-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,135,55,16,0,64
+Cecil,003-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",53,18,14,0,21
+Cecil,003-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Cecil,003-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,6,0,4,0,2
+Cecil,003-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,1,1,0,0,0
+Cecil,003-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",4,2,0,0,2
+Cecil,003-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,10,5,1,0,4
+Cecil,003-001,Comptroller,,REP,Sonya Dunn,163,64,25,0,74
+Cecil,003-001,Attorney General,,REP,"James B. Rutledge, III",160,64,24,0,72
+Cecil,003-001,U.S. Congress,01,REP,Chris Bruneau,81,23,24,0,34
+Cecil,003-001,U.S. Congress,01,REP,Andy Harris,154,66,18,0,70
+Cecil,003-001,State Senator,36,REP,Steve Hershey,170,70,26,0,74
+Cecil,003-001,House of Delegates,36,REP,Jeff Ghrist (Caroline County),159,65,22,0,72
+Cecil,003-001,House of Delegates,36,REP,Jay A. Jacobs (Kent County),161,68,23,0,70
+Cecil,003-001,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),158,65,23,0,70
+Cecil,003-001,County Council,002,REP,Ray Conger,111,39,19,0,53
+Cecil,003-001,County Council,002,REP,Aaron K. Wright,106,51,14,0,41
+Cecil,003-001,County Council,003,REP,Al Miller,129,49,28,0,52
+Cecil,003-001,County Council,003,REP,Ken Schmid,97,43,8,0,46
+Cecil,003-001,County Council,004,REP,"Wayne L. Tome, Sr.",161,68,23,0,70
+Cecil,003-001,Judge Circuit Court,Cecil County Circuit Court 02,REP,Robert E. Sentman,164,67,24,0,73
+Cecil,003-001,State's Attorney,,REP,James A. Dellmyer,162,65,24,0,73
+Cecil,003-001,Clerk Circuit Court,,REP,Charlene M. Notarcola,165,63,26,0,76
+Cecil,003-001,Register of Wills,,REP,Amanda J. Pierce,162,61,24,0,77
+Cecil,003-001,Judge Orphans' Court,,REP,Donna Caudell,100,35,24,0,41
+Cecil,003-001,Judge Orphans' Court,,REP,Carolyn L. Crouch,118,54,17,0,47
+Cecil,003-001,Judge Orphans' Court,,REP,Jackie Gregory,119,50,10,0,59
+Cecil,003-001,Judge Orphans' Court,,REP,Robin Peck,103,42,18,0,43
+Cecil,003-001,Sheriff,,REP,"""Todd"" Creek",131,53,26,0,52
+Cecil,003-001,Sheriff,,REP,Nick Jaskiewicz,16,4,3,0,9
+Cecil,003-001,Sheriff,,REP,Bilton D. Morgan,33,16,3,0,14
+Cecil,003-001,Sheriff,,REP,Chris Sutton,61,22,8,0,31
+Cecil,003-001,REP Cent Committee,,REP,Ernest Beck,112,40,20,0,52
+Cecil,003-001,REP Cent Committee,,REP,Nathan P. Davies,75,25,13,0,37
+Cecil,003-001,REP Cent Committee,,REP,Valerie Ferrell,113,48,15,0,50
+Cecil,003-001,REP Cent Committee,,REP,Jackie Gregory,121,46,12,0,63
+Cecil,003-001,REP Cent Committee,,REP,Derek J. Howell,120,51,14,0,55
+Cecil,003-001,REP Cent Committee,,REP,Shawn M. Kennedy,112,48,13,0,51
+Cecil,003-001,REP Cent Committee,,REP,Kathie Kennedy Stubbs,118,53,16,0,49
+Cecil,003-001,REP Cent Committee,,REP,Colin Rice,93,38,11,0,44
+Cecil,003-001,REP Cent Committee,,REP,Brandon J. Stewart,109,41,16,0,52
+Cecil,003-001,REP Cent Committee,,REP,Caleb Villars,86,35,9,0,42
+Cecil,003-001,REP Cent Committee,,REP,Sandra D. Ward,113,49,13,0,51
+Cecil,003-001,REP Cent Committee,,REP,Travis B. Ward,88,33,11,0,44
+Cecil,003-002,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",31,12,7,0,12
+Cecil,003-002,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,8,4,0,0,4
+Cecil,003-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,140,54,14,2,70
+Cecil,003-002,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",55,22,11,0,22
+Cecil,003-002,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,5,1,0,0,4
+Cecil,003-002,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,14,6,2,0,6
+Cecil,003-002,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,6,2,0,0,4
+Cecil,003-002,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",8,5,1,0,2
+Cecil,003-002,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,14,2,4,0,8
+Cecil,003-002,Comptroller,,REP,Sonya Dunn,216,82,27,1,106
+Cecil,003-002,Attorney General,,REP,"James B. Rutledge, III",216,82,26,1,107
+Cecil,003-002,U.S. Congress,01,REP,Chris Bruneau,95,40,16,2,37
+Cecil,003-002,U.S. Congress,01,REP,Andy Harris,200,72,27,0,101
+Cecil,003-002,State Senator,36,REP,Steve Hershey,225,85,30,1,109
+Cecil,003-002,House of Delegates,36,REP,Jeff Ghrist (Caroline County),209,81,26,1,101
+Cecil,003-002,House of Delegates,36,REP,Jay A. Jacobs (Kent County),206,78,26,1,101
+Cecil,003-002,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),207,78,26,1,102
+Cecil,003-002,County Council,002,REP,Ray Conger,130,52,18,2,58
+Cecil,003-002,County Council,002,REP,Aaron K. Wright,158,60,20,1,77
+Cecil,003-002,County Council,003,REP,Al Miller,192,71,30,1,90
+Cecil,003-002,County Council,003,REP,Ken Schmid,103,42,11,2,48
+Cecil,003-002,County Council,004,REP,"Wayne L. Tome, Sr.",215,81,27,1,106
+Cecil,003-002,Judge Circuit Court,Cecil County Circuit Court 02,REP,Robert E. Sentman,229,86,33,1,109
+Cecil,003-002,State's Attorney,,REP,James A. Dellmyer,218,87,28,1,102
+Cecil,003-002,Clerk Circuit Court,,REP,Charlene M. Notarcola,228,92,28,1,107
+Cecil,003-002,Register of Wills,,REP,Amanda J. Pierce,226,91,29,1,105
+Cecil,003-002,Judge Orphans' Court,,REP,Donna Caudell,137,60,16,1,60
+Cecil,003-002,Judge Orphans' Court,,REP,Carolyn L. Crouch,175,72,23,3,77
+Cecil,003-002,Judge Orphans' Court,,REP,Jackie Gregory,158,63,16,1,78
+Cecil,003-002,Judge Orphans' Court,,REP,Robin Peck,125,47,18,2,58
+Cecil,003-002,Sheriff,,REP,"""Todd"" Creek",137,50,15,1,71
+Cecil,003-002,Sheriff,,REP,Nick Jaskiewicz,32,12,9,0,11
+Cecil,003-002,Sheriff,,REP,Bilton D. Morgan,46,11,2,0,33
+Cecil,003-002,Sheriff,,REP,Chris Sutton,95,43,16,2,34
+Cecil,003-002,REP Cent Committee,,REP,Ernest Beck,132,53,16,2,61
+Cecil,003-002,REP Cent Committee,,REP,Nathan P. Davies,96,43,15,1,37
+Cecil,003-002,REP Cent Committee,,REP,Valerie Ferrell,127,52,20,1,54
+Cecil,003-002,REP Cent Committee,,REP,Jackie Gregory,154,63,18,1,72
+Cecil,003-002,REP Cent Committee,,REP,Derek J. Howell,123,54,21,1,47
+Cecil,003-002,REP Cent Committee,,REP,Shawn M. Kennedy,127,59,18,1,49
+Cecil,003-002,REP Cent Committee,,REP,Kathie Kennedy Stubbs,137,58,20,0,59
+Cecil,003-002,REP Cent Committee,,REP,Colin Rice,105,41,18,1,45
+Cecil,003-002,REP Cent Committee,,REP,Brandon J. Stewart,132,53,17,1,61
+Cecil,003-002,REP Cent Committee,,REP,Caleb Villars,78,36,11,0,31
+Cecil,003-002,REP Cent Committee,,REP,Sandra D. Ward,128,54,20,0,54
+Cecil,003-002,REP Cent Committee,,REP,Travis B. Ward,94,35,13,1,45
+Cecil,003-003,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",32,8,13,0,11
+Cecil,003-003,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,8,7,0,0,1
+Cecil,003-003,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,206,72,26,0,108
+Cecil,003-003,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",92,28,20,1,43
+Cecil,003-003,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,1,1,0,0,0
+Cecil,003-003,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,14,2,4,1,7
+Cecil,003-003,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,6,0,2,0,4
+Cecil,003-003,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",9,5,0,0,4
+Cecil,003-003,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,11,6,1,1,3
+Cecil,003-003,Comptroller,,REP,Sonya Dunn,280,106,45,3,126
+Cecil,003-003,Attorney General,,REP,"James B. Rutledge, III",283,103,47,3,130
+Cecil,003-003,U.S. Congress,01,REP,Chris Bruneau,112,34,23,0,55
+Cecil,003-003,U.S. Congress,01,REP,Andy Harris,273,101,45,3,124
+Cecil,003-003,State Senator,36,REP,Steve Hershey,306,117,54,3,132
+Cecil,003-003,House of Delegates,36,REP,Jeff Ghrist (Caroline County),272,101,49,3,119
+Cecil,003-003,House of Delegates,36,REP,Jay A. Jacobs (Kent County),272,102,48,3,119
+Cecil,003-003,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),269,101,46,3,119
+Cecil,003-003,County Council,002,REP,Ray Conger,175,59,33,1,82
+Cecil,003-003,County Council,002,REP,Aaron K. Wright,185,67,27,4,87
+Cecil,003-003,County Council,003,REP,Al Miller,216,70,41,2,103
+Cecil,003-003,County Council,003,REP,Ken Schmid,164,67,25,2,70
+Cecil,003-003,County Council,004,REP,"Wayne L. Tome, Sr.",274,100,50,3,121
+Cecil,003-003,Judge Circuit Court,Cecil County Circuit Court 02,REP,Robert E. Sentman,292,108,49,3,132
+Cecil,003-003,State's Attorney,,REP,James A. Dellmyer,283,106,49,3,125
+Cecil,003-003,Clerk Circuit Court,,REP,Charlene M. Notarcola,295,111,50,3,131
+Cecil,003-003,Register of Wills,,REP,Amanda J. Pierce,290,109,52,3,126
+Cecil,003-003,Judge Orphans' Court,,REP,Donna Caudell,164,58,28,1,77
+Cecil,003-003,Judge Orphans' Court,,REP,Carolyn L. Crouch,213,77,41,1,94
+Cecil,003-003,Judge Orphans' Court,,REP,Jackie Gregory,214,82,32,2,98
+Cecil,003-003,Judge Orphans' Court,,REP,Robin Peck,155,63,21,1,70
+Cecil,003-003,Sheriff,,REP,"""Todd"" Creek",208,76,32,0,100
+Cecil,003-003,Sheriff,,REP,Nick Jaskiewicz,46,15,11,1,19
+Cecil,003-003,Sheriff,,REP,Bilton D. Morgan,34,14,3,1,16
+Cecil,003-003,Sheriff,,REP,Chris Sutton,118,32,26,2,58
+Cecil,003-003,REP Cent Committee,,REP,Ernest Beck,170,68,28,2,72
+Cecil,003-003,REP Cent Committee,,REP,Nathan P. Davies,103,44,11,2,46
+Cecil,003-003,REP Cent Committee,,REP,Valerie Ferrell,169,67,28,1,73
+Cecil,003-003,REP Cent Committee,,REP,Jackie Gregory,221,82,38,2,99
+Cecil,003-003,REP Cent Committee,,REP,Derek J. Howell,188,78,29,2,79
+Cecil,003-003,REP Cent Committee,,REP,Shawn M. Kennedy,179,71,30,3,75
+Cecil,003-003,REP Cent Committee,,REP,Kathie Kennedy Stubbs,176,68,35,1,72
+Cecil,003-003,REP Cent Committee,,REP,Colin Rice,120,47,21,1,51
+Cecil,003-003,REP Cent Committee,,REP,Brandon J. Stewart,162,63,27,3,69
+Cecil,003-003,REP Cent Committee,,REP,Caleb Villars,120,46,19,0,55
+Cecil,003-003,REP Cent Committee,,REP,Sandra D. Ward,178,64,35,1,78
+Cecil,003-003,REP Cent Committee,,REP,Travis B. Ward,133,54,23,2,54
+Cecil,003-004,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",15,3,3,1,8
+Cecil,003-004,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,6,0,1,0,5
+Cecil,003-004,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,128,34,10,1,83
+Cecil,003-004,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",41,8,9,1,23
+Cecil,003-004,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,1,0,0,0,1
+Cecil,003-004,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,11,2,1,0,8
+Cecil,003-004,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,4,0,2,0,2
+Cecil,003-004,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",4,0,2,0,2
+Cecil,003-004,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,12,1,5,1,5
+Cecil,003-004,Comptroller,,REP,Sonya Dunn,140,33,22,2,83
+Cecil,003-004,Attorney General,,REP,"James B. Rutledge, III",142,33,22,2,85
+Cecil,003-004,U.S. Congress,01,REP,Chris Bruneau,72,16,16,3,37
+Cecil,003-004,U.S. Congress,01,REP,Andy Harris,156,33,21,3,99
+Cecil,003-004,State Senator,36,REP,Steve Hershey,148,33,22,2,91
+Cecil,003-004,House of Delegates,36,REP,Jeff Ghrist (Caroline County),136,32,20,2,82
+Cecil,003-004,House of Delegates,36,REP,Jay A. Jacobs (Kent County),135,31,19,2,83
+Cecil,003-004,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),133,30,20,2,81
+Cecil,003-004,County Council,002,REP,Ray Conger,96,22,7,1,66
+Cecil,003-004,County Council,002,REP,Aaron K. Wright,109,23,24,3,59
+Cecil,003-004,County Council,003,REP,Al Miller,141,28,27,4,82
+Cecil,003-004,County Council,003,REP,Ken Schmid,84,21,7,1,55
+Cecil,003-004,County Council,004,REP,"Wayne L. Tome, Sr.",138,30,21,2,85
+Cecil,003-004,Judge Circuit Court,Cecil County Circuit Court 02,REP,Robert E. Sentman,145,34,25,2,84
+Cecil,003-004,State's Attorney,,REP,James A. Dellmyer,138,32,21,2,83
+Cecil,003-004,Clerk Circuit Court,,REP,Charlene M. Notarcola,145,34,21,3,87
+Cecil,003-004,Register of Wills,,REP,Amanda J. Pierce,143,35,22,3,83
+Cecil,003-004,Judge Orphans' Court,,REP,Donna Caudell,112,23,20,4,65
+Cecil,003-004,Judge Orphans' Court,,REP,Carolyn L. Crouch,120,30,19,2,69
+Cecil,003-004,Judge Orphans' Court,,REP,Jackie Gregory,112,23,11,2,76
+Cecil,003-004,Judge Orphans' Court,,REP,Robin Peck,98,23,15,2,58
+Cecil,003-004,Sheriff,,REP,"""Todd"" Creek",144,29,23,3,89
+Cecil,003-004,Sheriff,,REP,Nick Jaskiewicz,18,0,2,0,16
+Cecil,003-004,Sheriff,,REP,Bilton D. Morgan,15,4,3,1,7
+Cecil,003-004,Sheriff,,REP,Chris Sutton,57,18,8,2,29
+Cecil,003-004,REP Cent Committee,,REP,Ernest Beck,84,20,16,1,47
+Cecil,003-004,REP Cent Committee,,REP,Nathan P. Davies,65,10,18,1,36
+Cecil,003-004,REP Cent Committee,,REP,Valerie Ferrell,104,24,15,2,63
+Cecil,003-004,REP Cent Committee,,REP,Jackie Gregory,114,24,13,1,76
+Cecil,003-004,REP Cent Committee,,REP,Derek J. Howell,101,26,13,1,61
+Cecil,003-004,REP Cent Committee,,REP,Shawn M. Kennedy,103,23,13,1,66
+Cecil,003-004,REP Cent Committee,,REP,Kathie Kennedy Stubbs,101,24,17,1,59
+Cecil,003-004,REP Cent Committee,,REP,Colin Rice,77,19,8,1,49
+Cecil,003-004,REP Cent Committee,,REP,Brandon J. Stewart,94,22,14,2,56
+Cecil,003-004,REP Cent Committee,,REP,Caleb Villars,76,20,8,0,48
+Cecil,003-004,REP Cent Committee,,REP,Sandra D. Ward,93,22,18,0,53
+Cecil,003-004,REP Cent Committee,,REP,Travis B. Ward,57,9,14,0,34
+Cecil,003-005,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",3,0,0,0,3
+Cecil,003-005,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,2,0,0,0,2
+Cecil,003-005,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,26,2,4,0,20
+Cecil,003-005,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",15,1,1,0,13
+Cecil,003-005,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,1,0,0,0,1
+Cecil,003-005,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,2,0,0,0,2
+Cecil,003-005,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,1,0,1,0,0
+Cecil,003-005,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",0,0,0,0,0
+Cecil,003-005,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,3,1,0,0,2
+Cecil,003-005,Comptroller,,REP,Sonya Dunn,34,4,4,0,26
+Cecil,003-005,Attorney General,,REP,"James B. Rutledge, III",34,4,4,0,26
+Cecil,003-005,U.S. Congress,01,REP,Chris Bruneau,12,2,1,0,9
+Cecil,003-005,U.S. Congress,01,REP,Andy Harris,42,2,5,0,35
+Cecil,003-005,State Senator,35,REP,Jason C. Gallion,37,4,4,0,29
+Cecil,003-005,House of Delegates,35B,REP,Erica Berge,11,2,2,0,7
+Cecil,003-005,House of Delegates,35B,REP,Kevin B. Hornberger,12,1,1,0,10
+Cecil,003-005,House of Delegates,35B,REP,Derek J. Howell,31,1,3,0,27
+Cecil,003-005,County Council,002,REP,Ray Conger,27,1,2,0,24
+Cecil,003-005,County Council,002,REP,Aaron K. Wright,19,3,4,0,12
+Cecil,003-005,County Council,003,REP,Al Miller,36,4,5,0,27
+Cecil,003-005,County Council,003,REP,Ken Schmid,16,0,1,0,15
+Cecil,003-005,County Council,004,REP,"Wayne L. Tome, Sr.",36,4,5,0,27
+Cecil,003-005,Judge Circuit Court,Cecil County Circuit Court 02,REP,Robert E. Sentman,34,4,4,0,26
+Cecil,003-005,State's Attorney,,REP,James A. Dellmyer,36,4,4,0,28
+Cecil,003-005,Clerk Circuit Court,,REP,Charlene M. Notarcola,39,5,5,0,29
+Cecil,003-005,Register of Wills,,REP,Amanda J. Pierce,38,4,4,0,30
+Cecil,003-005,Judge Orphans' Court,,REP,Donna Caudell,21,3,1,0,17
+Cecil,003-005,Judge Orphans' Court,,REP,Carolyn L. Crouch,28,2,4,0,22
+Cecil,003-005,Judge Orphans' Court,,REP,Jackie Gregory,28,2,1,0,25
+Cecil,003-005,Judge Orphans' Court,,REP,Robin Peck,20,3,1,0,16
+Cecil,003-005,Sheriff,,REP,"""Todd"" Creek",18,2,5,0,11
+Cecil,003-005,Sheriff,,REP,Nick Jaskiewicz,10,0,0,0,10
+Cecil,003-005,Sheriff,,REP,Bilton D. Morgan,9,1,0,0,8
+Cecil,003-005,Sheriff,,REP,Chris Sutton,18,2,1,0,15
+Cecil,003-005,REP Cent Committee,,REP,Ernest Beck,12,3,0,0,9
+Cecil,003-005,REP Cent Committee,,REP,Nathan P. Davies,14,1,1,0,12
+Cecil,003-005,REP Cent Committee,,REP,Valerie Ferrell,18,2,1,0,15
+Cecil,003-005,REP Cent Committee,,REP,Jackie Gregory,26,2,2,0,22
+Cecil,003-005,REP Cent Committee,,REP,Derek J. Howell,38,3,4,0,31
+Cecil,003-005,REP Cent Committee,,REP,Shawn M. Kennedy,18,2,0,0,16
+Cecil,003-005,REP Cent Committee,,REP,Kathie Kennedy Stubbs,23,2,2,0,19
+Cecil,003-005,REP Cent Committee,,REP,Colin Rice,16,2,1,0,13
+Cecil,003-005,REP Cent Committee,,REP,Brandon J. Stewart,23,2,1,0,20
+Cecil,003-005,REP Cent Committee,,REP,Caleb Villars,16,2,1,0,13
+Cecil,003-005,REP Cent Committee,,REP,Sandra D. Ward,18,3,1,0,14
+Cecil,003-005,REP Cent Committee,,REP,Travis B. Ward,20,2,1,0,17
+Cecil,004-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",26,6,3,0,17
+Cecil,004-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,10,3,3,0,4
+Cecil,004-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,180,43,17,1,119
+Cecil,004-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",38,6,13,0,19
+Cecil,004-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,3,1,2,0,0
+Cecil,004-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,12,1,3,0,8
+Cecil,004-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,1,0,0,0,1
+Cecil,004-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",3,0,2,0,1
+Cecil,004-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,3,0,2,0,1
+Cecil,004-001,Comptroller,,REP,Sonya Dunn,198,50,31,1,116
+Cecil,004-001,Attorney General,,REP,"James B. Rutledge, III",197,49,31,1,116
+Cecil,004-001,U.S. Congress,01,REP,Chris Bruneau,88,13,33,1,41
+Cecil,004-001,U.S. Congress,01,REP,Andy Harris,199,47,20,1,131
+Cecil,004-001,State Senator,36,REP,Steve Hershey,203,49,32,1,121
+Cecil,004-001,House of Delegates,36,REP,Jeff Ghrist (Caroline County),188,45,28,1,114
+Cecil,004-001,House of Delegates,36,REP,Jay A. Jacobs (Kent County),193,46,29,1,117
+Cecil,004-001,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),185,44,28,1,112
+Cecil,004-001,County Council,002,REP,Ray Conger,143,38,19,0,86
+Cecil,004-001,County Council,002,REP,Aaron K. Wright,112,19,24,1,68
+Cecil,004-001,County Council,003,REP,Al Miller,151,34,31,1,85
+Cecil,004-001,County Council,003,REP,Ken Schmid,134,28,19,1,86
+Cecil,004-001,County Council,004,REP,"Wayne L. Tome, Sr.",191,45,29,1,116
+Cecil,004-001,Judge Circuit Court,Cecil County Circuit Court 02,REP,Robert E. Sentman,195,45,30,1,119
+Cecil,004-001,State's Attorney,,REP,James A. Dellmyer,197,46,32,1,118
+Cecil,004-001,Clerk Circuit Court,,REP,Charlene M. Notarcola,202,48,34,1,119
+Cecil,004-001,Register of Wills,,REP,Amanda J. Pierce,198,48,32,1,117
+Cecil,004-001,Judge Orphans' Court,,REP,Donna Caudell,117,24,15,2,76
+Cecil,004-001,Judge Orphans' Court,,REP,Carolyn L. Crouch,161,40,30,2,89
+Cecil,004-001,Judge Orphans' Court,,REP,Jackie Gregory,138,35,20,0,83
+Cecil,004-001,Judge Orphans' Court,,REP,Robin Peck,103,15,18,2,68
+Cecil,004-001,Sheriff,,REP,"""Todd"" Creek",129,25,23,0,81
+Cecil,004-001,Sheriff,,REP,Nick Jaskiewicz,31,4,4,0,23
+Cecil,004-001,Sheriff,,REP,Bilton D. Morgan,36,13,7,1,15
+Cecil,004-001,Sheriff,,REP,Chris Sutton,104,21,20,1,62
+Cecil,004-001,REP Cent Committee,,REP,Ernest Beck,92,25,16,1,50
+Cecil,004-001,REP Cent Committee,,REP,Nathan P. Davies,68,17,4,1,46
+Cecil,004-001,REP Cent Committee,,REP,Valerie Ferrell,125,32,17,0,76
+Cecil,004-001,REP Cent Committee,,REP,Jackie Gregory,148,37,25,1,85
+Cecil,004-001,REP Cent Committee,,REP,Derek J. Howell,135,32,12,0,91
+Cecil,004-001,REP Cent Committee,,REP,Shawn M. Kennedy,131,31,15,1,84
+Cecil,004-001,REP Cent Committee,,REP,Kathie Kennedy Stubbs,121,29,16,1,75
+Cecil,004-001,REP Cent Committee,,REP,Colin Rice,71,13,6,0,52
+Cecil,004-001,REP Cent Committee,,REP,Brandon J. Stewart,115,28,10,1,76
+Cecil,004-001,REP Cent Committee,,REP,Caleb Villars,89,21,10,1,57
+Cecil,004-001,REP Cent Committee,,REP,Sandra D. Ward,122,34,20,1,67
+Cecil,004-001,REP Cent Committee,,REP,Travis B. Ward,92,26,11,1,54
+Cecil,004-002,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",6,3,0,0,3
+Cecil,004-002,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,7,3,0,0,4
+Cecil,004-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,59,7,8,4,40
+Cecil,004-002,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",20,5,2,0,13
+Cecil,004-002,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,3,1,1,0,1
+Cecil,004-002,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,4,2,1,0,1
+Cecil,004-002,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,2,1,0,0,1
+Cecil,004-002,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",3,2,0,1,0
+Cecil,004-002,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,1,0,0,0,1
+Cecil,004-002,Comptroller,,REP,Sonya Dunn,77,21,13,2,41
+Cecil,004-002,Attorney General,,REP,"James B. Rutledge, III",75,20,13,3,39
+Cecil,004-002,U.S. Congress,01,REP,Chris Bruneau,33,5,9,0,19
+Cecil,004-002,U.S. Congress,01,REP,Andy Harris,72,15,7,5,45
+Cecil,004-002,State Senator,36,REP,Steve Hershey,76,19,13,2,42
+Cecil,004-002,House of Delegates,36,REP,Jeff Ghrist (Caroline County),72,16,13,2,41
+Cecil,004-002,House of Delegates,36,REP,Jay A. Jacobs (Kent County),70,15,13,2,40
+Cecil,004-002,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),67,14,13,1,39
+Cecil,004-002,County Council,002,REP,Ray Conger,43,7,6,3,27
+Cecil,004-002,County Council,002,REP,Aaron K. Wright,51,12,7,2,30
+Cecil,004-002,County Council,003,REP,Al Miller,54,10,7,3,34
+Cecil,004-002,County Council,003,REP,Ken Schmid,46,11,6,2,27
+Cecil,004-002,County Council,004,REP,"Wayne L. Tome, Sr.",74,19,13,2,40
+Cecil,004-002,Judge Circuit Court,Cecil County Circuit Court 02,REP,Robert E. Sentman,76,17,13,2,44
+Cecil,004-002,State's Attorney,,REP,James A. Dellmyer,76,18,13,2,43
+Cecil,004-002,Clerk Circuit Court,,REP,Charlene M. Notarcola,78,21,13,1,43
+Cecil,004-002,Register of Wills,,REP,Amanda J. Pierce,77,21,13,1,42
+Cecil,004-002,Judge Orphans' Court,,REP,Donna Caudell,43,10,6,2,25
+Cecil,004-002,Judge Orphans' Court,,REP,Carolyn L. Crouch,67,17,10,2,38
+Cecil,004-002,Judge Orphans' Court,,REP,Jackie Gregory,55,9,8,4,34
+Cecil,004-002,Judge Orphans' Court,,REP,Robin Peck,51,11,11,1,28
+Cecil,004-002,Sheriff,,REP,"""Todd"" Creek",54,11,7,3,33
+Cecil,004-002,Sheriff,,REP,Nick Jaskiewicz,21,4,4,0,13
+Cecil,004-002,Sheriff,,REP,Bilton D. Morgan,9,5,1,0,3
+Cecil,004-002,Sheriff,,REP,Chris Sutton,26,4,2,2,18
+Cecil,004-002,REP Cent Committee,,REP,Ernest Beck,43,13,4,0,26
+Cecil,004-002,REP Cent Committee,,REP,Nathan P. Davies,31,9,6,0,16
+Cecil,004-002,REP Cent Committee,,REP,Valerie Ferrell,43,10,8,2,23
+Cecil,004-002,REP Cent Committee,,REP,Jackie Gregory,55,7,8,3,37
+Cecil,004-002,REP Cent Committee,,REP,Derek J. Howell,50,13,6,3,28
+Cecil,004-002,REP Cent Committee,,REP,Shawn M. Kennedy,48,12,7,2,27
+Cecil,004-002,REP Cent Committee,,REP,Kathie Kennedy Stubbs,54,12,7,2,33
+Cecil,004-002,REP Cent Committee,,REP,Colin Rice,36,7,6,1,22
+Cecil,004-002,REP Cent Committee,,REP,Brandon J. Stewart,50,9,6,2,33
+Cecil,004-002,REP Cent Committee,,REP,Caleb Villars,27,4,4,2,17
+Cecil,004-002,REP Cent Committee,,REP,Sandra D. Ward,50,11,5,3,31
+Cecil,004-002,REP Cent Committee,,REP,Travis B. Ward,36,9,3,3,21
+Cecil,004-003,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",8,1,2,0,5
+Cecil,004-003,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,4,1,1,0,2
+Cecil,004-003,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,111,27,15,0,69
+Cecil,004-003,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",30,7,4,0,19
+Cecil,004-003,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,1,0,0,0,1
+Cecil,004-003,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,6,1,1,0,4
+Cecil,004-003,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,1,0,0,0,1
+Cecil,004-003,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",3,1,1,0,1
+Cecil,004-003,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,2,0,1,0,1
+Cecil,004-003,Comptroller,,REP,Sonya Dunn,122,30,19,0,73
+Cecil,004-003,Attorney General,,REP,"James B. Rutledge, III",118,30,19,0,69
+Cecil,004-003,U.S. Congress,01,REP,Chris Bruneau,56,13,13,0,30
+Cecil,004-003,U.S. Congress,01,REP,Andy Harris,114,28,16,0,70
+Cecil,004-003,State Senator,35,REP,Jason C. Gallion,123,32,19,0,72
+Cecil,004-003,House of Delegates,35B,REP,Erica Berge,66,17,13,0,36
+Cecil,004-003,House of Delegates,35B,REP,Kevin B. Hornberger,43,11,6,0,26
+Cecil,004-003,House of Delegates,35B,REP,Derek J. Howell,67,13,8,0,46
+Cecil,004-003,County Council,002,REP,Ray Conger,85,20,11,0,54
+Cecil,004-003,County Council,002,REP,Aaron K. Wright,74,20,14,0,40
+Cecil,004-003,County Council,003,REP,Al Miller,112,25,15,0,72
+Cecil,004-003,County Council,003,REP,Ken Schmid,62,16,12,0,34
+Cecil,004-003,County Council,004,REP,"Wayne L. Tome, Sr.",119,29,17,0,73
+Cecil,004-003,Judge Circuit Court,Cecil County Circuit Court 02,REP,Robert E. Sentman,117,31,17,0,69
+Cecil,004-003,State's Attorney,,REP,James A. Dellmyer,120,30,19,0,71
+Cecil,004-003,Clerk Circuit Court,,REP,Charlene M. Notarcola,125,32,19,0,74
+Cecil,004-003,Register of Wills,,REP,Amanda J. Pierce,119,29,18,0,72
+Cecil,004-003,Judge Orphans' Court,,REP,Donna Caudell,74,15,16,0,43
+Cecil,004-003,Judge Orphans' Court,,REP,Carolyn L. Crouch,96,29,17,0,50
+Cecil,004-003,Judge Orphans' Court,,REP,Jackie Gregory,75,24,12,0,39
+Cecil,004-003,Judge Orphans' Court,,REP,Robin Peck,72,18,17,0,37
+Cecil,004-003,Sheriff,,REP,"""Todd"" Creek",109,27,15,0,67
+Cecil,004-003,Sheriff,,REP,Nick Jaskiewicz,14,3,1,0,10
+Cecil,004-003,Sheriff,,REP,Bilton D. Morgan,20,6,2,0,12
+Cecil,004-003,Sheriff,,REP,Chris Sutton,31,5,10,0,16
+Cecil,004-003,REP Cent Committee,,REP,Ernest Beck,71,20,14,0,37
+Cecil,004-003,REP Cent Committee,,REP,Nathan P. Davies,54,17,15,0,22
+Cecil,004-003,REP Cent Committee,,REP,Valerie Ferrell,69,18,13,0,38
+Cecil,004-003,REP Cent Committee,,REP,Jackie Gregory,81,23,12,0,46
+Cecil,004-003,REP Cent Committee,,REP,Derek J. Howell,102,27,18,0,57
+Cecil,004-003,REP Cent Committee,,REP,Shawn M. Kennedy,72,13,17,0,42
+Cecil,004-003,REP Cent Committee,,REP,Kathie Kennedy Stubbs,68,17,14,0,37
+Cecil,004-003,REP Cent Committee,,REP,Colin Rice,60,12,17,0,31
+Cecil,004-003,REP Cent Committee,,REP,Brandon J. Stewart,72,15,16,0,41
+Cecil,004-003,REP Cent Committee,,REP,Caleb Villars,60,13,14,0,33
+Cecil,004-003,REP Cent Committee,,REP,Sandra D. Ward,70,20,11,0,39
+Cecil,004-003,REP Cent Committee,,REP,Travis B. Ward,54,15,11,0,28
+Cecil,005-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",6,3,1,0,2
+Cecil,005-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,2,0,2,0,0
+Cecil,005-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,55,18,11,0,26
+Cecil,005-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",28,11,7,0,10
+Cecil,005-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Cecil,005-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,3,0,1,0,2
+Cecil,005-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,3,1,1,0,1
+Cecil,005-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",3,0,2,0,1
+Cecil,005-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,5,2,1,0,2
+Cecil,005-001,Comptroller,,REP,Sonya Dunn,90,27,25,0,38
+Cecil,005-001,Attorney General,,REP,"James B. Rutledge, III",87,25,25,0,37
+Cecil,005-001,U.S. Congress,01,REP,Chris Bruneau,28,8,8,0,12
+Cecil,005-001,U.S. Congress,01,REP,Andy Harris,83,28,21,0,34
+Cecil,005-001,State Senator,36,REP,Steve Hershey,90,27,25,0,38
+Cecil,005-001,House of Delegates,36,REP,Jeff Ghrist (Caroline County),82,26,21,0,35
+Cecil,005-001,House of Delegates,36,REP,Jay A. Jacobs (Kent County),81,24,21,0,36
+Cecil,005-001,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),79,25,21,0,33
+Cecil,005-001,County Council,002,REP,Ray Conger,53,20,13,0,20
+Cecil,005-001,County Council,002,REP,Aaron K. Wright,49,12,14,0,23
+Cecil,005-001,County Council,003,REP,Al Miller,57,15,16,0,26
+Cecil,005-001,County Council,003,REP,Ken Schmid,48,19,11,0,18
+Cecil,005-001,County Council,004,REP,"Wayne L. Tome, Sr.",85,26,24,0,35
+Cecil,005-001,Judge Circuit Court,Cecil County Circuit Court 02,REP,Robert E. Sentman,89,26,24,0,39
+Cecil,005-001,State's Attorney,,REP,James A. Dellmyer,90,28,24,0,38
+Cecil,005-001,Clerk Circuit Court,,REP,Charlene M. Notarcola,92,29,24,0,39
+Cecil,005-001,Register of Wills,,REP,Amanda J. Pierce,91,28,24,0,39
+Cecil,005-001,Judge Orphans' Court,,REP,Donna Caudell,36,13,8,0,15
+Cecil,005-001,Judge Orphans' Court,,REP,Carolyn L. Crouch,55,20,17,0,18
+Cecil,005-001,Judge Orphans' Court,,REP,Jackie Gregory,65,22,12,0,31
+Cecil,005-001,Judge Orphans' Court,,REP,Robin Peck,42,16,11,0,15
+Cecil,005-001,Sheriff,,REP,"""Todd"" Creek",53,12,16,0,25
+Cecil,005-001,Sheriff,,REP,Nick Jaskiewicz,16,9,2,0,5
+Cecil,005-001,Sheriff,,REP,Bilton D. Morgan,13,4,4,0,5
+Cecil,005-001,Sheriff,,REP,Chris Sutton,28,10,6,0,12
+Cecil,005-001,REP Cent Committee,,REP,Ernest Beck,48,13,13,0,22
+Cecil,005-001,REP Cent Committee,,REP,Nathan P. Davies,38,12,11,0,15
+Cecil,005-001,REP Cent Committee,,REP,Valerie Ferrell,48,17,13,0,18
+Cecil,005-001,REP Cent Committee,,REP,Jackie Gregory,61,21,14,0,26
+Cecil,005-001,REP Cent Committee,,REP,Derek J. Howell,56,20,14,0,22
+Cecil,005-001,REP Cent Committee,,REP,Shawn M. Kennedy,54,21,12,0,21
+Cecil,005-001,REP Cent Committee,,REP,Kathie Kennedy Stubbs,55,19,15,0,21
+Cecil,005-001,REP Cent Committee,,REP,Colin Rice,40,16,11,0,13
+Cecil,005-001,REP Cent Committee,,REP,Brandon J. Stewart,51,20,13,0,18
+Cecil,005-001,REP Cent Committee,,REP,Caleb Villars,35,16,7,0,12
+Cecil,005-001,REP Cent Committee,,REP,Sandra D. Ward,51,21,11,0,19
+Cecil,005-001,REP Cent Committee,,REP,Travis B. Ward,36,11,8,0,17
+Cecil,005-002,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",23,5,7,0,11
+Cecil,005-002,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,2,1,0,0,1
+Cecil,005-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,149,27,14,2,106
+Cecil,005-002,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",96,24,14,2,56
+Cecil,005-002,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,3,0,0,1,2
+Cecil,005-002,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,12,1,3,0,8
+Cecil,005-002,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,2,0,1,0,1
+Cecil,005-002,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",8,0,4,1,3
+Cecil,005-002,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,6,0,0,0,6
+Cecil,005-002,Comptroller,,REP,Sonya Dunn,230,50,36,4,140
+Cecil,005-002,Attorney General,,REP,"James B. Rutledge, III",226,49,36,4,137
+Cecil,005-002,U.S. Congress,01,REP,Chris Bruneau,87,21,13,4,49
+Cecil,005-002,U.S. Congress,01,REP,Andy Harris,217,38,35,3,141
+Cecil,005-002,State Senator,35,REP,Jason C. Gallion,232,52,35,4,141
+Cecil,005-002,House of Delegates,35B,REP,Erica Berge,94,22,13,4,55
+Cecil,005-002,House of Delegates,35B,REP,Kevin B. Hornberger,118,20,23,2,73
+Cecil,005-002,House of Delegates,35B,REP,Derek J. Howell,98,17,14,2,65
+Cecil,005-002,County Council,002,REP,Ray Conger,134,25,18,2,89
+Cecil,005-002,County Council,002,REP,Aaron K. Wright,145,29,26,5,85
+Cecil,005-002,County Council,003,REP,Al Miller,174,35,33,4,102
+Cecil,005-002,County Council,003,REP,Ken Schmid,117,20,13,3,81
+Cecil,005-002,County Council,004,REP,"Wayne L. Tome, Sr.",233,49,36,5,143
+Cecil,005-002,Judge Circuit Court,Cecil County Circuit Court 02,REP,Robert E. Sentman,225,50,36,4,135
+Cecil,005-002,State's Attorney,,REP,James A. Dellmyer,230,51,35,4,140
+Cecil,005-002,Clerk Circuit Court,,REP,Charlene M. Notarcola,235,52,37,5,141
+Cecil,005-002,Register of Wills,,REP,Amanda J. Pierce,233,51,36,5,141
+Cecil,005-002,Judge Orphans' Court,,REP,Donna Caudell,135,27,21,4,83
+Cecil,005-002,Judge Orphans' Court,,REP,Carolyn L. Crouch,177,29,31,5,112
+Cecil,005-002,Judge Orphans' Court,,REP,Jackie Gregory,139,24,22,3,90
+Cecil,005-002,Judge Orphans' Court,,REP,Robin Peck,107,24,24,2,57
+Cecil,005-002,Sheriff,,REP,"""Todd"" Creek",129,29,18,4,78
+Cecil,005-002,Sheriff,,REP,Nick Jaskiewicz,51,2,14,1,34
+Cecil,005-002,Sheriff,,REP,Bilton D. Morgan,42,11,6,1,24
+Cecil,005-002,Sheriff,,REP,Chris Sutton,86,16,11,3,56
+Cecil,005-002,REP Cent Committee,,REP,Ernest Beck,109,24,22,2,61
+Cecil,005-002,REP Cent Committee,,REP,Nathan P. Davies,96,16,19,5,56
+Cecil,005-002,REP Cent Committee,,REP,Valerie Ferrell,156,30,21,4,101
+Cecil,005-002,REP Cent Committee,,REP,Jackie Gregory,162,30,28,5,99
+Cecil,005-002,REP Cent Committee,,REP,Derek J. Howell,185,32,27,4,122
+Cecil,005-002,REP Cent Committee,,REP,Shawn M. Kennedy,148,25,21,5,97
+Cecil,005-002,REP Cent Committee,,REP,Kathie Kennedy Stubbs,140,25,21,4,90
+Cecil,005-002,REP Cent Committee,,REP,Colin Rice,120,21,20,2,77
+Cecil,005-002,REP Cent Committee,,REP,Brandon J. Stewart,144,21,21,2,100
+Cecil,005-002,REP Cent Committee,,REP,Caleb Villars,113,17,15,3,78
+Cecil,005-002,REP Cent Committee,,REP,Sandra D. Ward,142,28,16,4,94
+Cecil,005-002,REP Cent Committee,,REP,Travis B. Ward,96,20,13,2,61
+Cecil,005-003,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",49,11,11,0,27
+Cecil,005-003,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,8,1,1,0,6
+Cecil,005-003,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,330,86,50,3,191
+Cecil,005-003,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",195,40,50,2,103
+Cecil,005-003,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,5,3,0,0,2
+Cecil,005-003,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,42,6,5,0,31
+Cecil,005-003,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,3,2,0,0,1
+Cecil,005-003,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",20,5,6,1,8
+Cecil,005-003,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,16,4,4,0,8
+Cecil,005-003,Comptroller,,REP,Sonya Dunn,474,113,85,4,272
+Cecil,005-003,Attorney General,,REP,"James B. Rutledge, III",472,113,84,3,272
+Cecil,005-003,U.S. Congress,01,REP,Chris Bruneau,231,53,69,6,103
+Cecil,005-003,U.S. Congress,01,REP,Andy Harris,460,111,70,1,278
+Cecil,005-003,State Senator,36,REP,Steve Hershey,497,123,93,4,277
+Cecil,005-003,House of Delegates,36,REP,Jeff Ghrist (Caroline County),474,116,87,4,267
+Cecil,005-003,House of Delegates,36,REP,Jay A. Jacobs (Kent County),472,115,85,4,268
+Cecil,005-003,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),461,111,84,3,263
+Cecil,005-003,County Council,002,REP,Ray Conger,338,80,55,1,202
+Cecil,005-003,County Council,002,REP,Aaron K. Wright,302,82,62,5,153
+Cecil,005-003,County Council,003,REP,Al Miller,411,103,90,5,213
+Cecil,005-003,County Council,003,REP,Ken Schmid,258,66,35,1,156
+Cecil,005-003,County Council,004,REP,"Wayne L. Tome, Sr.",465,112,85,2,266
+Cecil,005-003,Judge Circuit Court,Cecil County Circuit Court 02,REP,Robert E. Sentman,475,115,91,4,265
+Cecil,005-003,State's Attorney,,REP,James A. Dellmyer,480,112,93,4,271
+Cecil,005-003,Clerk Circuit Court,,REP,Charlene M. Notarcola,503,123,97,4,279
+Cecil,005-003,Register of Wills,,REP,Amanda J. Pierce,480,118,95,3,264
+Cecil,005-003,Judge Orphans' Court,,REP,Donna Caudell,306,87,58,2,159
+Cecil,005-003,Judge Orphans' Court,,REP,Carolyn L. Crouch,414,111,84,3,216
+Cecil,005-003,Judge Orphans' Court,,REP,Jackie Gregory,344,82,58,1,203
+Cecil,005-003,Judge Orphans' Court,,REP,Robin Peck,278,73,62,1,142
+Cecil,005-003,Sheriff,,REP,"""Todd"" Creek",344,97,60,4,183
+Cecil,005-003,Sheriff,,REP,Nick Jaskiewicz,89,24,16,1,48
+Cecil,005-003,Sheriff,,REP,Bilton D. Morgan,95,19,24,1,51
+Cecil,005-003,Sheriff,,REP,Chris Sutton,186,32,45,1,108
+Cecil,005-003,REP Cent Committee,,REP,Ernest Beck,283,70,59,1,153
+Cecil,005-003,REP Cent Committee,,REP,Nathan P. Davies,210,52,46,2,110
+Cecil,005-003,REP Cent Committee,,REP,Valerie Ferrell,316,82,52,2,180
+Cecil,005-003,REP Cent Committee,,REP,Jackie Gregory,356,86,62,1,207
+Cecil,005-003,REP Cent Committee,,REP,Derek J. Howell,342,88,47,1,206
+Cecil,005-003,REP Cent Committee,,REP,Shawn M. Kennedy,320,78,49,2,191
+Cecil,005-003,REP Cent Committee,,REP,Kathie Kennedy Stubbs,313,66,59,1,187
+Cecil,005-003,REP Cent Committee,,REP,Colin Rice,265,65,56,0,144
+Cecil,005-003,REP Cent Committee,,REP,Brandon J. Stewart,311,79,51,0,181
+Cecil,005-003,REP Cent Committee,,REP,Caleb Villars,227,51,35,1,140
+Cecil,005-003,REP Cent Committee,,REP,Sandra D. Ward,318,79,53,2,184
+Cecil,005-003,REP Cent Committee,,REP,Travis B. Ward,241,64,42,1,134
+Cecil,005-004,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",28,5,9,1,13
+Cecil,005-004,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,5,0,1,1,3
+Cecil,005-004,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,194,40,13,3,138
+Cecil,005-004,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",93,24,11,1,57
+Cecil,005-004,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,4,0,0,0,4
+Cecil,005-004,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,17,0,7,1,9
+Cecil,005-004,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,6,1,1,0,4
+Cecil,005-004,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",10,2,2,0,6
+Cecil,005-004,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,10,4,1,0,5
+Cecil,005-004,Comptroller,,REP,Sonya Dunn,271,55,32,7,177
+Cecil,005-004,Attorney General,,REP,"James B. Rutledge, III",267,57,32,7,171
+Cecil,005-004,U.S. Congress,01,REP,Chris Bruneau,127,24,20,3,80
+Cecil,005-004,U.S. Congress,01,REP,Andy Harris,247,51,31,4,161
+Cecil,005-004,State Senator,35,REP,Jason C. Gallion,276,62,36,6,172
+Cecil,005-004,House of Delegates,35B,REP,Erica Berge,106,26,15,2,63
+Cecil,005-004,House of Delegates,35B,REP,Kevin B. Hornberger,125,24,19,4,78
+Cecil,005-004,House of Delegates,35B,REP,Derek J. Howell,145,26,14,1,104
+Cecil,005-004,County Council,002,REP,Ray Conger,154,29,21,2,102
+Cecil,005-004,County Council,002,REP,Aaron K. Wright,189,41,24,5,119
+Cecil,005-004,County Council,003,REP,Al Miller,230,51,39,3,137
+Cecil,005-004,County Council,003,REP,Ken Schmid,127,25,11,4,87
+Cecil,005-004,County Council,004,REP,"Wayne L. Tome, Sr.",274,56,38,7,173
+Cecil,005-004,Judge Circuit Court,Cecil County Circuit Court 02,REP,Robert E. Sentman,271,55,35,7,174
+Cecil,005-004,State's Attorney,,REP,James A. Dellmyer,278,60,34,6,178
+Cecil,005-004,Clerk Circuit Court,,REP,Charlene M. Notarcola,284,61,34,7,182
+Cecil,005-004,Register of Wills,,REP,Amanda J. Pierce,281,60,34,7,180
+Cecil,005-004,Judge Orphans' Court,,REP,Donna Caudell,164,34,20,3,107
+Cecil,005-004,Judge Orphans' Court,,REP,Carolyn L. Crouch,203,40,29,4,130
+Cecil,005-004,Judge Orphans' Court,,REP,Jackie Gregory,184,39,26,5,114
+Cecil,005-004,Judge Orphans' Court,,REP,Robin Peck,142,32,15,3,92
+Cecil,005-004,Sheriff,,REP,"""Todd"" Creek",147,24,18,3,102
+Cecil,005-004,Sheriff,,REP,Nick Jaskiewicz,82,21,8,1,52
+Cecil,005-004,Sheriff,,REP,Bilton D. Morgan,75,18,10,1,46
+Cecil,005-004,Sheriff,,REP,Chris Sutton,78,13,15,2,48
+Cecil,005-004,REP Cent Committee,,REP,Ernest Beck,148,30,22,2,94
+Cecil,005-004,REP Cent Committee,,REP,Nathan P. Davies,97,16,14,2,65
+Cecil,005-004,REP Cent Committee,,REP,Valerie Ferrell,154,33,20,3,98
+Cecil,005-004,REP Cent Committee,,REP,Jackie Gregory,187,43,25,5,114
+Cecil,005-004,REP Cent Committee,,REP,Derek J. Howell,206,41,24,3,138
+Cecil,005-004,REP Cent Committee,,REP,Shawn M. Kennedy,153,31,16,2,104
+Cecil,005-004,REP Cent Committee,,REP,Kathie Kennedy Stubbs,160,28,20,3,109
+Cecil,005-004,REP Cent Committee,,REP,Colin Rice,122,28,17,3,74
+Cecil,005-004,REP Cent Committee,,REP,Brandon J. Stewart,158,31,17,3,107
+Cecil,005-004,REP Cent Committee,,REP,Caleb Villars,97,12,9,2,74
+Cecil,005-004,REP Cent Committee,,REP,Sandra D. Ward,146,32,18,3,93
+Cecil,005-004,REP Cent Committee,,REP,Travis B. Ward,109,22,15,3,69
+Cecil,005-005,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",41,8,9,0,24
+Cecil,005-005,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,7,0,2,0,5
+Cecil,005-005,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,266,69,32,2,163
+Cecil,005-005,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",114,38,18,0,58
+Cecil,005-005,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,2,1,0,0,1
+Cecil,005-005,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,14,5,4,0,5
+Cecil,005-005,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,8,2,3,0,3
+Cecil,005-005,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",2,0,1,0,1
+Cecil,005-005,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,10,4,2,0,4
+Cecil,005-005,Comptroller,,REP,Sonya Dunn,324,90,55,1,178
+Cecil,005-005,Attorney General,,REP,"James B. Rutledge, III",326,90,55,1,180
+Cecil,005-005,U.S. Congress,01,REP,Chris Bruneau,121,28,25,0,68
+Cecil,005-005,U.S. Congress,01,REP,Andy Harris,349,95,48,2,204
+Cecil,005-005,State Senator,35,REP,Jason C. Gallion,339,96,54,1,188
+Cecil,005-005,House of Delegates,35B,REP,Erica Berge,150,54,23,0,73
+Cecil,005-005,House of Delegates,35B,REP,Kevin B. Hornberger,160,39,30,0,91
+Cecil,005-005,House of Delegates,35B,REP,Derek J. Howell,161,35,20,1,105
+Cecil,005-005,County Council,002,REP,Ray Conger,183,55,33,2,93
+Cecil,005-005,County Council,002,REP,Aaron K. Wright,233,60,33,0,140
+Cecil,005-005,County Council,003,REP,Al Miller,287,79,41,1,166
+Cecil,005-005,County Council,003,REP,Ken Schmid,166,46,24,1,95
+Cecil,005-005,County Council,004,REP,"Wayne L. Tome, Sr.",334,90,56,2,186
+Cecil,005-005,Judge Circuit Court,Cecil County Circuit Court 02,REP,Robert E. Sentman,324,90,53,1,180
+Cecil,005-005,State's Attorney,,REP,James A. Dellmyer,324,92,52,1,179
+Cecil,005-005,Clerk Circuit Court,,REP,Charlene M. Notarcola,340,96,53,1,190
+Cecil,005-005,Register of Wills,,REP,Amanda J. Pierce,336,95,55,1,185
+Cecil,005-005,Judge Orphans' Court,,REP,Donna Caudell,187,50,29,0,108
+Cecil,005-005,Judge Orphans' Court,,REP,Carolyn L. Crouch,240,70,37,1,132
+Cecil,005-005,Judge Orphans' Court,,REP,Jackie Gregory,210,53,30,1,126
+Cecil,005-005,Judge Orphans' Court,,REP,Robin Peck,173,49,29,0,95
+Cecil,005-005,Sheriff,,REP,"""Todd"" Creek",187,60,22,0,105
+Cecil,005-005,Sheriff,,REP,Nick Jaskiewicz,81,22,10,0,49
+Cecil,005-005,Sheriff,,REP,Bilton D. Morgan,72,17,8,1,46
+Cecil,005-005,Sheriff,,REP,Chris Sutton,134,29,30,1,74
+Cecil,005-005,REP Cent Committee,,REP,Ernest Beck,186,60,30,1,95
+Cecil,005-005,REP Cent Committee,,REP,Nathan P. Davies,130,34,27,0,69
+Cecil,005-005,REP Cent Committee,,REP,Valerie Ferrell,186,44,36,1,105
+Cecil,005-005,REP Cent Committee,,REP,Jackie Gregory,217,63,27,1,126
+Cecil,005-005,REP Cent Committee,,REP,Derek J. Howell,251,64,40,2,145
+Cecil,005-005,REP Cent Committee,,REP,Shawn M. Kennedy,205,61,31,1,112
+Cecil,005-005,REP Cent Committee,,REP,Kathie Kennedy Stubbs,186,45,41,1,99
+Cecil,005-005,REP Cent Committee,,REP,Colin Rice,162,46,29,2,85
+Cecil,005-005,REP Cent Committee,,REP,Brandon J. Stewart,198,55,35,1,107
+Cecil,005-005,REP Cent Committee,,REP,Caleb Villars,148,46,26,1,75
+Cecil,005-005,REP Cent Committee,,REP,Sandra D. Ward,192,55,42,1,94
+Cecil,005-005,REP Cent Committee,,REP,Travis B. Ward,154,51,28,1,74
+Cecil,005-006,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",9,0,4,0,5
+Cecil,005-006,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,4,1,1,0,2
+Cecil,005-006,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,55,21,3,0,31
+Cecil,005-006,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",29,4,9,0,16
+Cecil,005-006,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,2,1,1,0,0
+Cecil,005-006,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,0,0,0,0,0
+Cecil,005-006,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,1,0,0,0,1
+Cecil,005-006,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",3,1,0,0,2
+Cecil,005-006,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,5,0,2,0,3
+Cecil,005-006,Comptroller,,REP,Sonya Dunn,82,20,15,0,47
+Cecil,005-006,Attorney General,,REP,"James B. Rutledge, III",80,20,15,0,45
+Cecil,005-006,U.S. Congress,01,REP,Chris Bruneau,38,7,8,0,23
+Cecil,005-006,U.S. Congress,01,REP,Andy Harris,71,22,13,0,36
+Cecil,005-006,State Senator,36,REP,Steve Hershey,87,25,16,0,46
+Cecil,005-006,House of Delegates,36,REP,Jeff Ghrist (Caroline County),85,24,15,0,46
+Cecil,005-006,House of Delegates,36,REP,Jay A. Jacobs (Kent County),86,24,15,0,47
+Cecil,005-006,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),86,24,16,0,46
+Cecil,005-006,County Council,002,REP,Ray Conger,42,10,11,0,21
+Cecil,005-006,County Council,002,REP,Aaron K. Wright,58,16,7,0,35
+Cecil,005-006,County Council,003,REP,Al Miller,74,20,15,0,39
+Cecil,005-006,County Council,003,REP,Ken Schmid,32,7,5,0,20
+Cecil,005-006,County Council,004,REP,"Wayne L. Tome, Sr.",80,21,14,0,45
+Cecil,005-006,Judge Circuit Court,Cecil County Circuit Court 02,REP,Robert E. Sentman,86,25,16,0,45
+Cecil,005-006,State's Attorney,,REP,James A. Dellmyer,84,24,16,0,44
+Cecil,005-006,Clerk Circuit Court,,REP,Charlene M. Notarcola,87,26,17,0,44
+Cecil,005-006,Register of Wills,,REP,Amanda J. Pierce,89,25,19,0,45
+Cecil,005-006,Judge Orphans' Court,,REP,Donna Caudell,47,12,7,0,28
+Cecil,005-006,Judge Orphans' Court,,REP,Carolyn L. Crouch,69,19,10,0,40
+Cecil,005-006,Judge Orphans' Court,,REP,Jackie Gregory,57,12,11,0,34
+Cecil,005-006,Judge Orphans' Court,,REP,Robin Peck,53,13,10,0,30
+Cecil,005-006,Sheriff,,REP,"""Todd"" Creek",54,17,9,0,28
+Cecil,005-006,Sheriff,,REP,Nick Jaskiewicz,18,7,1,0,10
+Cecil,005-006,Sheriff,,REP,Bilton D. Morgan,14,2,5,0,7
+Cecil,005-006,Sheriff,,REP,Chris Sutton,24,4,5,0,15
+Cecil,005-006,REP Cent Committee,,REP,Ernest Beck,55,14,13,0,28
+Cecil,005-006,REP Cent Committee,,REP,Nathan P. Davies,45,6,10,0,29
+Cecil,005-006,REP Cent Committee,,REP,Valerie Ferrell,43,9,8,0,26
+Cecil,005-006,REP Cent Committee,,REP,Jackie Gregory,51,17,7,0,27
+Cecil,005-006,REP Cent Committee,,REP,Derek J. Howell,48,12,8,0,28
+Cecil,005-006,REP Cent Committee,,REP,Shawn M. Kennedy,55,13,11,0,31
+Cecil,005-006,REP Cent Committee,,REP,Kathie Kennedy Stubbs,41,13,4,0,24
+Cecil,005-006,REP Cent Committee,,REP,Colin Rice,45,8,8,0,29
+Cecil,005-006,REP Cent Committee,,REP,Brandon J. Stewart,45,11,8,0,26
+Cecil,005-006,REP Cent Committee,,REP,Caleb Villars,35,10,6,0,19
+Cecil,005-006,REP Cent Committee,,REP,Sandra D. Ward,41,13,8,0,20
+Cecil,005-006,REP Cent Committee,,REP,Travis B. Ward,33,9,9,0,15
+Cecil,006-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",41,9,10,1,21
+Cecil,006-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,8,3,2,0,3
+Cecil,006-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,388,118,32,6,232
+Cecil,006-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",127,48,15,0,64
+Cecil,006-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,4,0,3,0,1
+Cecil,006-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,9,5,1,0,3
+Cecil,006-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,6,1,0,1,4
+Cecil,006-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",12,5,2,0,5
+Cecil,006-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,23,8,3,0,12
+Cecil,006-001,Comptroller,,REP,Sonya Dunn,450,141,50,6,253
+Cecil,006-001,Attorney General,,REP,"James B. Rutledge, III",457,143,50,6,258
+Cecil,006-001,U.S. Congress,01,REP,Chris Bruneau,186,62,29,3,92
+Cecil,006-001,U.S. Congress,01,REP,Andy Harris,437,136,43,5,253
+Cecil,006-001,State Senator,35,REP,Jason C. Gallion,473,149,49,7,268
+Cecil,006-001,House of Delegates,35B,REP,Erica Berge,213,78,27,5,103
+Cecil,006-001,House of Delegates,35B,REP,Kevin B. Hornberger,165,51,25,0,89
+Cecil,006-001,House of Delegates,35B,REP,Derek J. Howell,252,72,22,1,157
+Cecil,006-001,County Council,002,REP,Ray Conger,306,104,37,2,163
+Cecil,006-001,County Council,002,REP,Aaron K. Wright,273,82,28,4,159
+Cecil,006-001,County Council,003,REP,Al Miller,373,114,48,7,204
+Cecil,006-001,County Council,003,REP,Ken Schmid,254,86,28,1,139
+Cecil,006-001,County Council,004,REP,"Wayne L. Tome, Sr.",472,146,55,6,265
+Cecil,006-001,Judge Circuit Court,Cecil County Circuit Court 02,REP,Robert E. Sentman,457,144,52,6,255
+Cecil,006-001,State's Attorney,,REP,James A. Dellmyer,459,144,51,6,258
+Cecil,006-001,Clerk Circuit Court,,REP,Charlene M. Notarcola,470,148,53,6,263
+Cecil,006-001,Register of Wills,,REP,Amanda J. Pierce,475,151,54,6,264
+Cecil,006-001,Judge Orphans' Court,,REP,Donna Caudell,245,79,28,4,134
+Cecil,006-001,Judge Orphans' Court,,REP,Carolyn L. Crouch,269,87,31,3,148
+Cecil,006-001,Judge Orphans' Court,,REP,Jackie Gregory,335,117,34,6,178
+Cecil,006-001,Judge Orphans' Court,,REP,Robin Peck,242,82,19,0,141
+Cecil,006-001,Sheriff,,REP,"""Todd"" Creek",313,106,34,6,167
+Cecil,006-001,Sheriff,,REP,Nick Jaskiewicz,134,45,15,1,73
+Cecil,006-001,Sheriff,,REP,Bilton D. Morgan,57,19,2,0,36
+Cecil,006-001,Sheriff,,REP,Chris Sutton,134,32,20,1,81
+Cecil,006-001,REP Cent Committee,,REP,Ernest Beck,201,72,18,4,107
+Cecil,006-001,REP Cent Committee,,REP,Nathan P. Davies,160,49,20,4,87
+Cecil,006-001,REP Cent Committee,,REP,Valerie Ferrell,249,74,24,3,148
+Cecil,006-001,REP Cent Committee,,REP,Jackie Gregory,329,112,33,5,179
+Cecil,006-001,REP Cent Committee,,REP,Derek J. Howell,361,114,35,6,206
+Cecil,006-001,REP Cent Committee,,REP,Shawn M. Kennedy,316,113,33,5,165
+Cecil,006-001,REP Cent Committee,,REP,Kathie Kennedy Stubbs,263,84,29,3,147
+Cecil,006-001,REP Cent Committee,,REP,Colin Rice,242,84,17,4,137
+Cecil,006-001,REP Cent Committee,,REP,Brandon J. Stewart,288,100,27,4,157
+Cecil,006-001,REP Cent Committee,,REP,Caleb Villars,209,71,18,2,118
+Cecil,006-001,REP Cent Committee,,REP,Sandra D. Ward,262,87,25,3,147
+Cecil,006-001,REP Cent Committee,,REP,Travis B. Ward,189,61,23,5,100
+Cecil,006-002,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",31,10,7,0,14
+Cecil,006-002,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,10,2,0,0,8
+Cecil,006-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,229,87,18,2,122
+Cecil,006-002,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",122,41,17,1,63
+Cecil,006-002,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Cecil,006-002,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,11,1,2,0,8
+Cecil,006-002,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,6,1,1,0,4
+Cecil,006-002,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",4,2,0,0,2
+Cecil,006-002,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,11,2,4,0,5
+Cecil,006-002,Comptroller,,REP,Sonya Dunn,307,106,39,3,159
+Cecil,006-002,Attorney General,,REP,"James B. Rutledge, III",311,106,39,3,163
+Cecil,006-002,U.S. Congress,01,REP,Chris Bruneau,93,25,17,0,51
+Cecil,006-002,U.S. Congress,01,REP,Andy Harris,334,115,35,4,180
+Cecil,006-002,State Senator,35,REP,Jason C. Gallion,323,108,39,3,173
+Cecil,006-002,House of Delegates,35B,REP,Erica Berge,153,57,21,1,74
+Cecil,006-002,House of Delegates,35B,REP,Kevin B. Hornberger,100,31,20,0,49
+Cecil,006-002,House of Delegates,35B,REP,Derek J. Howell,181,59,12,3,107
+Cecil,006-002,County Council,002,REP,Ray Conger,229,79,25,3,122
+Cecil,006-002,County Council,002,REP,Aaron K. Wright,161,50,21,1,89
+Cecil,006-002,County Council,003,REP,Al Miller,265,88,37,2,138
+Cecil,006-002,County Council,003,REP,Ken Schmid,162,53,14,2,93
+Cecil,006-002,County Council,004,REP,"Wayne L. Tome, Sr.",320,108,39,3,170
+Cecil,006-002,Judge Circuit Court,Cecil County Circuit Court 02,REP,Robert E. Sentman,308,103,39,3,163
+Cecil,006-002,State's Attorney,,REP,James A. Dellmyer,310,106,39,3,162
+Cecil,006-002,Clerk Circuit Court,,REP,Charlene M. Notarcola,324,112,40,3,169
+Cecil,006-002,Register of Wills,,REP,Amanda J. Pierce,318,110,39,3,166
+Cecil,006-002,Judge Orphans' Court,,REP,Donna Caudell,166,60,14,2,90
+Cecil,006-002,Judge Orphans' Court,,REP,Carolyn L. Crouch,195,64,27,1,103
+Cecil,006-002,Judge Orphans' Court,,REP,Jackie Gregory,250,94,21,2,133
+Cecil,006-002,Judge Orphans' Court,,REP,Robin Peck,162,55,17,2,88
+Cecil,006-002,Sheriff,,REP,"""Todd"" Creek",226,81,22,3,120
+Cecil,006-002,Sheriff,,REP,Nick Jaskiewicz,75,24,4,1,46
+Cecil,006-002,Sheriff,,REP,Bilton D. Morgan,44,21,3,0,20
+Cecil,006-002,Sheriff,,REP,Chris Sutton,87,22,22,0,43
+Cecil,006-002,REP Cent Committee,,REP,Ernest Beck,147,66,16,0,65
+Cecil,006-002,REP Cent Committee,,REP,Nathan P. Davies,113,42,11,0,60
+Cecil,006-002,REP Cent Committee,,REP,Valerie Ferrell,159,55,17,1,86
+Cecil,006-002,REP Cent Committee,,REP,Jackie Gregory,231,83,24,2,122
+Cecil,006-002,REP Cent Committee,,REP,Derek J. Howell,276,98,30,3,145
+Cecil,006-002,REP Cent Committee,,REP,Shawn M. Kennedy,215,78,22,2,113
+Cecil,006-002,REP Cent Committee,,REP,Kathie Kennedy Stubbs,182,70,17,2,93
+Cecil,006-002,REP Cent Committee,,REP,Colin Rice,165,53,14,3,95
+Cecil,006-002,REP Cent Committee,,REP,Brandon J. Stewart,200,76,21,2,101
+Cecil,006-002,REP Cent Committee,,REP,Caleb Villars,130,50,11,1,68
+Cecil,006-002,REP Cent Committee,,REP,Sandra D. Ward,180,62,18,0,100
+Cecil,006-002,REP Cent Committee,,REP,Travis B. Ward,131,52,17,0,62
+Cecil,006-003,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",6,4,0,0,2
+Cecil,006-003,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,2,0,0,0,2
+Cecil,006-003,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,77,31,9,0,37
+Cecil,006-003,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",41,11,11,1,18
+Cecil,006-003,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,1,1,0,0,0
+Cecil,006-003,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,3,3,0,0,0
+Cecil,006-003,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,1,0,0,0,1
+Cecil,006-003,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",3,2,0,0,1
+Cecil,006-003,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,1,0,0,0,1
+Cecil,006-003,Comptroller,,REP,Sonya Dunn,86,40,12,0,34
+Cecil,006-003,Attorney General,,REP,"James B. Rutledge, III",90,43,11,0,36
+Cecil,006-003,U.S. Congress,01,REP,Chris Bruneau,36,15,6,1,14
+Cecil,006-003,U.S. Congress,01,REP,Andy Harris,102,38,17,0,47
+Cecil,006-003,State Senator,35,REP,Jason C. Gallion,97,44,13,0,40
+Cecil,006-003,House of Delegates,35B,REP,Erica Berge,54,21,16,1,16
+Cecil,006-003,House of Delegates,35B,REP,Kevin B. Hornberger,36,19,1,0,16
+Cecil,006-003,House of Delegates,35B,REP,Derek J. Howell,52,16,5,0,31
+Cecil,006-003,County Council,002,REP,Ray Conger,54,14,8,0,32
+Cecil,006-003,County Council,002,REP,Aaron K. Wright,68,33,12,1,22
+Cecil,006-003,County Council,003,REP,Al Miller,66,28,11,1,26
+Cecil,006-003,County Council,003,REP,Ken Schmid,66,25,8,0,33
+Cecil,006-003,County Council,004,REP,"Wayne L. Tome, Sr.",91,40,11,0,40
+Cecil,006-003,Judge Circuit Court,Cecil County Circuit Court 02,REP,Robert E. Sentman,87,41,12,0,34
+Cecil,006-003,State's Attorney,,REP,James A. Dellmyer,88,41,12,0,35
+Cecil,006-003,Clerk Circuit Court,,REP,Charlene M. Notarcola,91,45,12,0,34
+Cecil,006-003,Register of Wills,,REP,Amanda J. Pierce,92,43,12,0,37
+Cecil,006-003,Judge Orphans' Court,,REP,Donna Caudell,48,26,6,0,16
+Cecil,006-003,Judge Orphans' Court,,REP,Carolyn L. Crouch,60,24,13,1,22
+Cecil,006-003,Judge Orphans' Court,,REP,Jackie Gregory,75,27,12,0,36
+Cecil,006-003,Judge Orphans' Court,,REP,Robin Peck,44,24,6,0,14
+Cecil,006-003,Sheriff,,REP,"""Todd"" Creek",49,18,7,0,24
+Cecil,006-003,Sheriff,,REP,Nick Jaskiewicz,27,8,6,0,13
+Cecil,006-003,Sheriff,,REP,Bilton D. Morgan,40,17,8,1,14
+Cecil,006-003,Sheriff,,REP,Chris Sutton,26,13,2,0,11
+Cecil,006-003,REP Cent Committee,,REP,Ernest Beck,51,23,11,1,16
+Cecil,006-003,REP Cent Committee,,REP,Nathan P. Davies,34,16,2,0,16
+Cecil,006-003,REP Cent Committee,,REP,Valerie Ferrell,50,22,5,0,23
+Cecil,006-003,REP Cent Committee,,REP,Jackie Gregory,72,26,4,0,42
+Cecil,006-003,REP Cent Committee,,REP,Derek J. Howell,81,29,11,0,41
+Cecil,006-003,REP Cent Committee,,REP,Shawn M. Kennedy,70,31,4,0,35
+Cecil,006-003,REP Cent Committee,,REP,Kathie Kennedy Stubbs,42,20,3,0,19
+Cecil,006-003,REP Cent Committee,,REP,Colin Rice,41,17,2,0,22
+Cecil,006-003,REP Cent Committee,,REP,Brandon J. Stewart,65,31,8,0,26
+Cecil,006-003,REP Cent Committee,,REP,Caleb Villars,42,20,4,0,18
+Cecil,006-003,REP Cent Committee,,REP,Sandra D. Ward,52,24,7,0,21
+Cecil,006-003,REP Cent Committee,,REP,Travis B. Ward,43,17,6,0,20
+Cecil,006-004,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",2,1,0,0,1
+Cecil,006-004,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,2,1,0,0,1
+Cecil,006-004,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,38,12,2,0,24
+Cecil,006-004,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",17,4,2,1,10
+Cecil,006-004,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,2,0,1,0,1
+Cecil,006-004,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,2,0,2,0,0
+Cecil,006-004,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,1,0,0,0,1
+Cecil,006-004,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",0,0,0,0,0
+Cecil,006-004,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,1,1,0,0,0
+Cecil,006-004,Comptroller,,REP,Sonya Dunn,49,15,5,1,28
+Cecil,006-004,Attorney General,,REP,"James B. Rutledge, III",48,15,5,1,27
+Cecil,006-004,U.S. Congress,01,REP,Chris Bruneau,17,6,3,0,8
+Cecil,006-004,U.S. Congress,01,REP,Andy Harris,47,14,3,1,29
+Cecil,006-004,State Senator,35,REP,Jason C. Gallion,52,17,5,1,29
+Cecil,006-004,House of Delegates,35A,REP,Michelle Christman,27,12,2,0,13
+Cecil,006-004,House of Delegates,35A,REP,Mike Griffith,37,9,1,0,27
+Cecil,006-004,House of Delegates,35A,REP,Teresa Reilly,29,7,3,1,18
+Cecil,006-004,County Council,002,REP,Ray Conger,34,10,2,1,21
+Cecil,006-004,County Council,002,REP,Aaron K. Wright,24,7,3,0,14
+Cecil,006-004,County Council,003,REP,Al Miller,35,8,2,1,24
+Cecil,006-004,County Council,003,REP,Ken Schmid,31,11,5,0,15
+Cecil,006-004,County Council,004,REP,"Wayne L. Tome, Sr.",48,16,5,1,26
+Cecil,006-004,Judge Circuit Court,Cecil County Circuit Court 02,REP,Robert E. Sentman,49,16,5,1,27
+Cecil,006-004,State's Attorney,,REP,James A. Dellmyer,52,16,5,1,30
+Cecil,006-004,Clerk Circuit Court,,REP,Charlene M. Notarcola,49,15,5,1,28
+Cecil,006-004,Register of Wills,,REP,Amanda J. Pierce,51,16,5,1,29
+Cecil,006-004,Judge Orphans' Court,,REP,Donna Caudell,18,8,0,0,10
+Cecil,006-004,Judge Orphans' Court,,REP,Carolyn L. Crouch,40,16,5,1,18
+Cecil,006-004,Judge Orphans' Court,,REP,Jackie Gregory,33,8,3,1,21
+Cecil,006-004,Judge Orphans' Court,,REP,Robin Peck,24,5,1,1,17
+Cecil,006-004,Sheriff,,REP,"""Todd"" Creek",45,13,6,1,25
+Cecil,006-004,Sheriff,,REP,Nick Jaskiewicz,12,5,0,0,7
+Cecil,006-004,Sheriff,,REP,Bilton D. Morgan,3,0,0,0,3
+Cecil,006-004,Sheriff,,REP,Chris Sutton,9,2,1,0,6
+Cecil,006-004,REP Cent Committee,,REP,Ernest Beck,18,4,2,1,11
+Cecil,006-004,REP Cent Committee,,REP,Nathan P. Davies,17,6,1,1,9
+Cecil,006-004,REP Cent Committee,,REP,Valerie Ferrell,31,11,3,1,16
+Cecil,006-004,REP Cent Committee,,REP,Jackie Gregory,35,9,3,1,22
+Cecil,006-004,REP Cent Committee,,REP,Derek J. Howell,36,13,0,1,22
+Cecil,006-004,REP Cent Committee,,REP,Shawn M. Kennedy,35,12,2,1,20
+Cecil,006-004,REP Cent Committee,,REP,Kathie Kennedy Stubbs,34,12,3,1,18
+Cecil,006-004,REP Cent Committee,,REP,Colin Rice,25,8,1,0,16
+Cecil,006-004,REP Cent Committee,,REP,Brandon J. Stewart,32,11,1,0,20
+Cecil,006-004,REP Cent Committee,,REP,Caleb Villars,27,9,1,0,17
+Cecil,006-004,REP Cent Committee,,REP,Sandra D. Ward,24,9,1,1,13
+Cecil,006-004,REP Cent Committee,,REP,Travis B. Ward,18,6,0,1,11
+Cecil,007-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",24,10,2,0,12
+Cecil,007-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,10,2,3,0,5
+Cecil,007-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,272,82,32,5,153
+Cecil,007-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",156,49,24,0,83
+Cecil,007-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,5,0,2,0,3
+Cecil,007-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,22,8,6,0,8
+Cecil,007-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,4,1,0,0,3
+Cecil,007-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",11,1,4,0,6
+Cecil,007-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,10,2,0,0,8
+Cecil,007-001,Comptroller,,REP,Sonya Dunn,377,111,47,5,214
+Cecil,007-001,Attorney General,,REP,"James B. Rutledge, III",379,110,47,5,217
+Cecil,007-001,U.S. Congress,01,REP,Chris Bruneau,137,34,34,0,69
+Cecil,007-001,U.S. Congress,01,REP,Andy Harris,374,120,43,5,206
+Cecil,007-001,State Senator,35,REP,Jason C. Gallion,404,121,50,5,228
+Cecil,007-001,House of Delegates,35B,REP,Erica Berge,167,57,35,3,72
+Cecil,007-001,House of Delegates,35B,REP,Kevin B. Hornberger,107,28,15,0,64
+Cecil,007-001,House of Delegates,35B,REP,Derek J. Howell,256,73,32,2,149
+Cecil,007-001,County Council,002,REP,Ray Conger,299,94,45,3,157
+Cecil,007-001,County Council,002,REP,Aaron K. Wright,169,49,24,2,94
+Cecil,007-001,County Council,003,REP,Al Miller,276,78,52,4,142
+Cecil,007-001,County Council,003,REP,Ken Schmid,211,72,20,1,118
+Cecil,007-001,County Council,004,REP,"Wayne L. Tome, Sr.",381,112,47,5,217
+Cecil,007-001,Judge Circuit Court,Cecil County Circuit Court 02,REP,Robert E. Sentman,375,112,48,5,210
+Cecil,007-001,State's Attorney,,REP,James A. Dellmyer,377,108,47,5,217
+Cecil,007-001,Clerk Circuit Court,,REP,Charlene M. Notarcola,394,114,52,5,223
+Cecil,007-001,Register of Wills,,REP,Amanda J. Pierce,390,114,48,5,223
+Cecil,007-001,Judge Orphans' Court,,REP,Donna Caudell,199,66,23,0,110
+Cecil,007-001,Judge Orphans' Court,,REP,Carolyn L. Crouch,211,74,38,2,97
+Cecil,007-001,Judge Orphans' Court,,REP,Jackie Gregory,301,82,34,2,183
+Cecil,007-001,Judge Orphans' Court,,REP,Robin Peck,214,68,25,0,121
+Cecil,007-001,Sheriff,,REP,"""Todd"" Creek",207,61,35,1,110
+Cecil,007-001,Sheriff,,REP,Nick Jaskiewicz,92,30,14,0,48
+Cecil,007-001,Sheriff,,REP,Bilton D. Morgan,103,37,12,1,53
+Cecil,007-001,Sheriff,,REP,Chris Sutton,109,30,14,2,63
+Cecil,007-001,REP Cent Committee,,REP,Ernest Beck,154,49,27,2,76
+Cecil,007-001,REP Cent Committee,,REP,Nathan P. Davies,121,34,15,0,72
+Cecil,007-001,REP Cent Committee,,REP,Valerie Ferrell,240,63,35,2,140
+Cecil,007-001,REP Cent Committee,,REP,Jackie Gregory,295,80,34,2,179
+Cecil,007-001,REP Cent Committee,,REP,Derek J. Howell,341,96,43,2,200
+Cecil,007-001,REP Cent Committee,,REP,Shawn M. Kennedy,250,65,33,1,151
+Cecil,007-001,REP Cent Committee,,REP,Kathie Kennedy Stubbs,234,56,32,1,145
+Cecil,007-001,REP Cent Committee,,REP,Colin Rice,222,73,23,3,123
+Cecil,007-001,REP Cent Committee,,REP,Brandon J. Stewart,246,62,35,1,148
+Cecil,007-001,REP Cent Committee,,REP,Caleb Villars,201,45,29,1,126
+Cecil,007-001,REP Cent Committee,,REP,Sandra D. Ward,249,70,33,1,145
+Cecil,007-001,REP Cent Committee,,REP,Travis B. Ward,148,46,19,1,82
+Cecil,007-002,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",17,1,8,0,8
+Cecil,007-002,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,6,1,1,0,4
+Cecil,007-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,155,24,19,1,111
+Cecil,007-002,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",125,20,34,1,70
+Cecil,007-002,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,2,0,1,0,1
+Cecil,007-002,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,22,5,6,0,11
+Cecil,007-002,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,2,1,0,0,1
+Cecil,007-002,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",7,1,2,0,4
+Cecil,007-002,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,8,1,2,1,4
+Cecil,007-002,Comptroller,,REP,Sonya Dunn,232,44,51,2,135
+Cecil,007-002,Attorney General,,REP,"James B. Rutledge, III",233,43,50,2,138
+Cecil,007-002,U.S. Congress,01,REP,Chris Bruneau,121,21,30,1,69
+Cecil,007-002,U.S. Congress,01,REP,Andy Harris,235,34,46,0,155
+Cecil,007-002,State Senator,35,REP,Jason C. Gallion,263,44,60,2,157
+Cecil,007-002,House of Delegates,35B,REP,Erica Berge,123,25,29,1,68
+Cecil,007-002,House of Delegates,35B,REP,Kevin B. Hornberger,120,15,30,1,74
+Cecil,007-002,House of Delegates,35B,REP,Derek J. Howell,115,16,20,0,79
+Cecil,007-002,County Council,002,REP,Ray Conger,144,21,30,1,92
+Cecil,007-002,County Council,002,REP,Aaron K. Wright,156,28,36,0,92
+Cecil,007-002,County Council,003,REP,Al Miller,217,36,46,1,134
+Cecil,007-002,County Council,003,REP,Ken Schmid,117,16,24,0,77
+Cecil,007-002,County Council,004,REP,"Wayne L. Tome, Sr.",256,44,55,1,156
+Cecil,007-002,Judge Circuit Court,Cecil County Circuit Court 02,REP,Robert E. Sentman,240,44,53,1,142
+Cecil,007-002,State's Attorney,,REP,James A. Dellmyer,245,45,53,1,146
+Cecil,007-002,Clerk Circuit Court,,REP,Charlene M. Notarcola,266,48,59,1,158
+Cecil,007-002,Register of Wills,,REP,Amanda J. Pierce,245,45,56,1,143
+Cecil,007-002,Judge Orphans' Court,,REP,Donna Caudell,125,16,27,1,81
+Cecil,007-002,Judge Orphans' Court,,REP,Carolyn L. Crouch,152,28,38,1,85
+Cecil,007-002,Judge Orphans' Court,,REP,Jackie Gregory,166,28,39,0,99
+Cecil,007-002,Judge Orphans' Court,,REP,Robin Peck,108,17,25,1,65
+Cecil,007-002,Sheriff,,REP,"""Todd"" Creek",177,18,42,0,117
+Cecil,007-002,Sheriff,,REP,Nick Jaskiewicz,40,5,11,1,23
+Cecil,007-002,Sheriff,,REP,Bilton D. Morgan,57,14,7,1,35
+Cecil,007-002,Sheriff,,REP,Chris Sutton,80,18,15,1,46
+Cecil,007-002,REP Cent Committee,,REP,Ernest Beck,119,26,29,0,64
+Cecil,007-002,REP Cent Committee,,REP,Nathan P. Davies,85,11,23,0,51
+Cecil,007-002,REP Cent Committee,,REP,Valerie Ferrell,124,18,24,0,82
+Cecil,007-002,REP Cent Committee,,REP,Jackie Gregory,157,23,31,0,103
+Cecil,007-002,REP Cent Committee,,REP,Derek J. Howell,177,27,34,0,116
+Cecil,007-002,REP Cent Committee,,REP,Shawn M. Kennedy,118,12,23,0,83
+Cecil,007-002,REP Cent Committee,,REP,Kathie Kennedy Stubbs,121,17,21,0,83
+Cecil,007-002,REP Cent Committee,,REP,Colin Rice,136,22,27,0,87
+Cecil,007-002,REP Cent Committee,,REP,Brandon J. Stewart,121,15,23,0,83
+Cecil,007-002,REP Cent Committee,,REP,Caleb Villars,94,12,19,1,62
+Cecil,007-002,REP Cent Committee,,REP,Sandra D. Ward,119,19,18,1,81
+Cecil,007-002,REP Cent Committee,,REP,Travis B. Ward,90,11,25,1,53
+Cecil,007-003,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",3,0,1,0,2
+Cecil,007-003,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,0,0,0,0,0
+Cecil,007-003,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,55,20,5,0,30
+Cecil,007-003,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",21,2,3,3,13
+Cecil,007-003,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,1,0,0,0,1
+Cecil,007-003,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,1,0,0,0,1
+Cecil,007-003,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,0,0,0,0,0
+Cecil,007-003,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",0,0,0,0,0
+Cecil,007-003,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,0,0,0,0,0
+Cecil,007-003,Comptroller,,REP,Sonya Dunn,59,19,4,1,35
+Cecil,007-003,Attorney General,,REP,"James B. Rutledge, III",56,17,3,1,35
+Cecil,007-003,U.S. Congress,01,REP,Chris Bruneau,20,2,7,1,10
+Cecil,007-003,U.S. Congress,01,REP,Andy Harris,62,20,4,2,36
+Cecil,007-003,State Senator,35,REP,Jason C. Gallion,58,18,4,2,34
+Cecil,007-003,House of Delegates,35A,REP,Michelle Christman,22,9,1,1,11
+Cecil,007-003,House of Delegates,35A,REP,Mike Griffith,46,12,7,2,25
+Cecil,007-003,House of Delegates,35A,REP,Teresa Reilly,32,9,3,0,20
+Cecil,007-003,County Council,002,REP,Ray Conger,49,15,7,2,25
+Cecil,007-003,County Council,002,REP,Aaron K. Wright,24,5,2,1,16
+Cecil,007-003,County Council,003,REP,Al Miller,35,6,6,1,22
+Cecil,007-003,County Council,003,REP,Ken Schmid,43,15,4,2,22
+Cecil,007-003,County Council,004,REP,"Wayne L. Tome, Sr.",66,22,4,3,37
+Cecil,007-003,Judge Circuit Court,Cecil County Circuit Court 02,REP,Robert E. Sentman,54,17,3,2,32
+Cecil,007-003,State's Attorney,,REP,James A. Dellmyer,56,19,4,2,31
+Cecil,007-003,Clerk Circuit Court,,REP,Charlene M. Notarcola,58,19,4,2,33
+Cecil,007-003,Register of Wills,,REP,Amanda J. Pierce,58,19,3,2,34
+Cecil,007-003,Judge Orphans' Court,,REP,Donna Caudell,37,15,3,0,19
+Cecil,007-003,Judge Orphans' Court,,REP,Carolyn L. Crouch,31,11,5,0,15
+Cecil,007-003,Judge Orphans' Court,,REP,Jackie Gregory,51,15,5,2,29
+Cecil,007-003,Judge Orphans' Court,,REP,Robin Peck,35,9,4,1,21
+Cecil,007-003,Sheriff,,REP,"""Todd"" Creek",32,8,4,2,18
+Cecil,007-003,Sheriff,,REP,Nick Jaskiewicz,15,5,1,1,8
+Cecil,007-003,Sheriff,,REP,Bilton D. Morgan,16,7,4,0,5
+Cecil,007-003,Sheriff,,REP,Chris Sutton,19,3,1,0,15
+Cecil,007-003,REP Cent Committee,,REP,Ernest Beck,20,5,4,0,11
+Cecil,007-003,REP Cent Committee,,REP,Nathan P. Davies,22,4,5,0,13
+Cecil,007-003,REP Cent Committee,,REP,Valerie Ferrell,30,13,0,1,16
+Cecil,007-003,REP Cent Committee,,REP,Jackie Gregory,51,15,4,1,31
+Cecil,007-003,REP Cent Committee,,REP,Derek J. Howell,55,16,5,2,32
+Cecil,007-003,REP Cent Committee,,REP,Shawn M. Kennedy,47,16,6,1,24
+Cecil,007-003,REP Cent Committee,,REP,Kathie Kennedy Stubbs,40,16,3,2,19
+Cecil,007-003,REP Cent Committee,,REP,Colin Rice,42,16,3,1,22
+Cecil,007-003,REP Cent Committee,,REP,Brandon J. Stewart,45,15,5,1,24
+Cecil,007-003,REP Cent Committee,,REP,Caleb Villars,39,12,3,1,23
+Cecil,007-003,REP Cent Committee,,REP,Sandra D. Ward,44,17,2,2,23
+Cecil,007-003,REP Cent Committee,,REP,Travis B. Ward,30,8,3,0,19
+Cecil,007-004,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",4,0,0,0,4
+Cecil,007-004,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,0,0,0,0,0
+Cecil,007-004,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,36,9,4,0,23
+Cecil,007-004,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",15,2,6,0,7
+Cecil,007-004,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,1,1,0,0,0
+Cecil,007-004,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,0,0,0,0,0
+Cecil,007-004,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,0,0,0,0,0
+Cecil,007-004,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",3,1,0,0,2
+Cecil,007-004,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,1,0,0,0,1
+Cecil,007-004,Comptroller,,REP,Sonya Dunn,38,9,4,0,25
+Cecil,007-004,Attorney General,,REP,"James B. Rutledge, III",40,9,4,0,27
+Cecil,007-004,U.S. Congress,01,REP,Chris Bruneau,18,2,5,0,11
+Cecil,007-004,U.S. Congress,01,REP,Andy Harris,44,12,6,0,26
+Cecil,007-004,State Senator,35,REP,Jason C. Gallion,41,10,4,0,27
+Cecil,007-004,House of Delegates,35B,REP,Erica Berge,19,2,5,0,12
+Cecil,007-004,House of Delegates,35B,REP,Kevin B. Hornberger,13,2,1,0,10
+Cecil,007-004,House of Delegates,35B,REP,Derek J. Howell,31,10,5,0,16
+Cecil,007-004,County Council,002,REP,Ray Conger,23,6,4,0,13
+Cecil,007-004,County Council,002,REP,Aaron K. Wright,34,5,6,0,23
+Cecil,007-004,County Council,003,REP,Al Miller,42,8,8,0,26
+Cecil,007-004,County Council,003,REP,Ken Schmid,19,5,2,0,12
+Cecil,007-004,County Council,004,REP,"Wayne L. Tome, Sr.",42,10,5,0,27
+Cecil,007-004,Judge Circuit Court,Cecil County Circuit Court 02,REP,Robert E. Sentman,40,10,4,0,26
+Cecil,007-004,State's Attorney,,REP,James A. Dellmyer,41,10,4,0,27
+Cecil,007-004,Clerk Circuit Court,,REP,Charlene M. Notarcola,43,11,5,0,27
+Cecil,007-004,Register of Wills,,REP,Amanda J. Pierce,42,11,4,0,27
+Cecil,007-004,Judge Orphans' Court,,REP,Donna Caudell,24,6,4,0,14
+Cecil,007-004,Judge Orphans' Court,,REP,Carolyn L. Crouch,24,2,4,0,18
+Cecil,007-004,Judge Orphans' Court,,REP,Jackie Gregory,23,10,1,0,12
+Cecil,007-004,Judge Orphans' Court,,REP,Robin Peck,22,2,4,0,16
+Cecil,007-004,Sheriff,,REP,"""Todd"" Creek",37,8,8,0,21
+Cecil,007-004,Sheriff,,REP,Nick Jaskiewicz,5,2,0,0,3
+Cecil,007-004,Sheriff,,REP,Bilton D. Morgan,6,1,0,0,5
+Cecil,007-004,Sheriff,,REP,Chris Sutton,14,3,3,0,8
+Cecil,007-004,REP Cent Committee,,REP,Ernest Beck,20,4,2,0,14
+Cecil,007-004,REP Cent Committee,,REP,Nathan P. Davies,15,5,4,0,6
+Cecil,007-004,REP Cent Committee,,REP,Valerie Ferrell,28,5,5,0,18
+Cecil,007-004,REP Cent Committee,,REP,Jackie Gregory,28,10,1,0,17
+Cecil,007-004,REP Cent Committee,,REP,Derek J. Howell,36,9,5,0,22
+Cecil,007-004,REP Cent Committee,,REP,Shawn M. Kennedy,23,5,3,0,15
+Cecil,007-004,REP Cent Committee,,REP,Kathie Kennedy Stubbs,20,4,3,0,13
+Cecil,007-004,REP Cent Committee,,REP,Colin Rice,21,6,2,0,13
+Cecil,007-004,REP Cent Committee,,REP,Brandon J. Stewart,21,4,2,0,15
+Cecil,007-004,REP Cent Committee,,REP,Caleb Villars,18,6,2,0,10
+Cecil,007-004,REP Cent Committee,,REP,Sandra D. Ward,20,7,1,0,12
+Cecil,007-004,REP Cent Committee,,REP,Travis B. Ward,16,3,1,0,12
+Cecil,008-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",22,4,5,0,13
+Cecil,008-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,2,2,0,0,0
+Cecil,008-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,209,52,25,2,130
+Cecil,008-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",119,28,16,0,75
+Cecil,008-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,3,0,1,0,2
+Cecil,008-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,11,4,1,0,6
+Cecil,008-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,1,0,0,0,1
+Cecil,008-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",3,2,0,0,1
+Cecil,008-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,7,2,0,0,5
+Cecil,008-001,Comptroller,,REP,Sonya Dunn,296,79,41,1,175
+Cecil,008-001,Attorney General,,REP,"James B. Rutledge, III",303,77,41,1,184
+Cecil,008-001,U.S. Congress,01,REP,Chris Bruneau,65,16,8,1,40
+Cecil,008-001,U.S. Congress,01,REP,Andy Harris,311,78,41,1,191
+Cecil,008-001,State Senator,35,REP,Jason C. Gallion,306,77,41,1,187
+Cecil,008-001,House of Delegates,35A,REP,Michelle Christman,124,32,16,0,76
+Cecil,008-001,House of Delegates,35A,REP,Mike Griffith,233,58,24,0,151
+Cecil,008-001,House of Delegates,35A,REP,Teresa Reilly,192,46,29,0,117
+Cecil,008-001,County Council,002,REP,Ray Conger,223,59,25,2,137
+Cecil,008-001,County Council,002,REP,Aaron K. Wright,102,24,17,0,61
+Cecil,008-001,County Council,003,REP,Al Miller,179,46,32,0,101
+Cecil,008-001,County Council,003,REP,Ken Schmid,175,48,12,2,113
+Cecil,008-001,County Council,004,REP,"Wayne L. Tome, Sr.",298,80,37,1,180
+Cecil,008-001,Judge Circuit Court,Cecil County Circuit Court 02,REP,Robert E. Sentman,287,77,36,1,173
+Cecil,008-001,State's Attorney,,REP,James A. Dellmyer,299,79,40,1,179
+Cecil,008-001,Clerk Circuit Court,,REP,Charlene M. Notarcola,299,79,39,1,180
+Cecil,008-001,Register of Wills,,REP,Amanda J. Pierce,296,76,41,1,178
+Cecil,008-001,Judge Orphans' Court,,REP,Donna Caudell,172,47,21,1,103
+Cecil,008-001,Judge Orphans' Court,,REP,Carolyn L. Crouch,184,53,24,0,107
+Cecil,008-001,Judge Orphans' Court,,REP,Jackie Gregory,238,67,32,1,138
+Cecil,008-001,Judge Orphans' Court,,REP,Robin Peck,161,42,19,1,99
+Cecil,008-001,Sheriff,,REP,"""Todd"" Creek",172,56,28,0,88
+Cecil,008-001,Sheriff,,REP,Nick Jaskiewicz,66,14,5,0,47
+Cecil,008-001,Sheriff,,REP,Bilton D. Morgan,42,10,5,1,26
+Cecil,008-001,Sheriff,,REP,Chris Sutton,92,15,10,1,66
+Cecil,008-001,REP Cent Committee,,REP,Ernest Beck,125,29,14,0,82
+Cecil,008-001,REP Cent Committee,,REP,Nathan P. Davies,111,19,11,0,81
+Cecil,008-001,REP Cent Committee,,REP,Valerie Ferrell,199,48,24,1,126
+Cecil,008-001,REP Cent Committee,,REP,Jackie Gregory,220,54,31,1,134
+Cecil,008-001,REP Cent Committee,,REP,Derek J. Howell,212,51,21,1,139
+Cecil,008-001,REP Cent Committee,,REP,Shawn M. Kennedy,213,50,26,1,136
+Cecil,008-001,REP Cent Committee,,REP,Kathie Kennedy Stubbs,186,44,25,1,116
+Cecil,008-001,REP Cent Committee,,REP,Colin Rice,157,37,13,1,106
+Cecil,008-001,REP Cent Committee,,REP,Brandon J. Stewart,206,52,24,1,129
+Cecil,008-001,REP Cent Committee,,REP,Caleb Villars,155,35,17,1,102
+Cecil,008-001,REP Cent Committee,,REP,Sandra D. Ward,179,45,25,1,108
+Cecil,008-001,REP Cent Committee,,REP,Travis B. Ward,141,29,20,0,92
+Cecil,009-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",10,1,4,0,5
+Cecil,009-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,3,0,2,0,1
+Cecil,009-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,305,74,47,1,183
+Cecil,009-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",76,20,10,1,45
+Cecil,009-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,3,0,1,0,2
+Cecil,009-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,4,1,0,0,3
+Cecil,009-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,2,1,0,0,1
+Cecil,009-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",6,1,0,0,5
+Cecil,009-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,2,0,0,0,2
+Cecil,009-001,Comptroller,,REP,Sonya Dunn,277,66,41,2,168
+Cecil,009-001,Attorney General,,REP,"James B. Rutledge, III",270,64,41,2,163
+Cecil,009-001,U.S. Congress,01,REP,Chris Bruneau,83,20,16,3,44
+Cecil,009-001,U.S. Congress,01,REP,Andy Harris,325,75,49,0,201
+Cecil,009-001,State Senator,35,REP,Jason C. Gallion,295,73,44,2,176
+Cecil,009-001,House of Delegates,35B,REP,Erica Berge,128,37,26,3,62
+Cecil,009-001,House of Delegates,35B,REP,Kevin B. Hornberger,96,14,17,0,65
+Cecil,009-001,House of Delegates,35B,REP,Derek J. Howell,194,48,25,0,121
+Cecil,009-001,County Council,002,REP,Ray Conger,207,57,33,1,116
+Cecil,009-001,County Council,002,REP,Aaron K. Wright,157,39,26,2,90
+Cecil,009-001,County Council,003,REP,Al Miller,242,55,50,2,135
+Cecil,009-001,County Council,003,REP,Ken Schmid,181,46,20,1,114
+Cecil,009-001,County Council,004,REP,"Wayne L. Tome, Sr.",276,66,43,2,165
+Cecil,009-001,Judge Circuit Court,Cecil County Circuit Court 02,REP,Robert E. Sentman,281,68,44,2,167
+Cecil,009-001,State's Attorney,,REP,James A. Dellmyer,282,65,46,2,169
+Cecil,009-001,Clerk Circuit Court,,REP,Charlene M. Notarcola,287,67,43,2,175
+Cecil,009-001,Register of Wills,,REP,Amanda J. Pierce,287,66,44,2,175
+Cecil,009-001,Judge Orphans' Court,,REP,Donna Caudell,157,43,24,2,88
+Cecil,009-001,Judge Orphans' Court,,REP,Carolyn L. Crouch,179,36,35,1,107
+Cecil,009-001,Judge Orphans' Court,,REP,Jackie Gregory,230,66,28,0,136
+Cecil,009-001,Judge Orphans' Court,,REP,Robin Peck,164,48,21,0,95
+Cecil,009-001,Sheriff,,REP,"""Todd"" Creek",220,52,36,2,130
+Cecil,009-001,Sheriff,,REP,Nick Jaskiewicz,61,8,8,1,44
+Cecil,009-001,Sheriff,,REP,Bilton D. Morgan,44,12,6,0,26
+Cecil,009-001,Sheriff,,REP,Chris Sutton,102,29,18,0,55
+Cecil,009-001,REP Cent Committee,,REP,Ernest Beck,116,25,25,1,65
+Cecil,009-001,REP Cent Committee,,REP,Nathan P. Davies,90,21,18,0,51
+Cecil,009-001,REP Cent Committee,,REP,Valerie Ferrell,167,45,21,1,100
+Cecil,009-001,REP Cent Committee,,REP,Jackie Gregory,237,63,37,1,136
+Cecil,009-001,REP Cent Committee,,REP,Derek J. Howell,257,70,35,1,151
+Cecil,009-001,REP Cent Committee,,REP,Shawn M. Kennedy,200,52,29,0,119
+Cecil,009-001,REP Cent Committee,,REP,Kathie Kennedy Stubbs,183,52,28,1,102
+Cecil,009-001,REP Cent Committee,,REP,Colin Rice,144,44,19,1,80
+Cecil,009-001,REP Cent Committee,,REP,Brandon J. Stewart,203,59,25,1,118
+Cecil,009-001,REP Cent Committee,,REP,Caleb Villars,149,40,24,0,85
+Cecil,009-001,REP Cent Committee,,REP,Sandra D. Ward,174,45,28,1,100
+Cecil,009-001,REP Cent Committee,,REP,Travis B. Ward,123,29,26,0,68
+Cecil,009-002,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",14,3,4,0,7
+Cecil,009-002,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,5,0,2,0,3
+Cecil,009-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,167,45,19,2,101
+Cecil,009-002,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",58,13,12,1,32
+Cecil,009-002,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,2,0,2,0,0
+Cecil,009-002,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,15,8,1,0,6
+Cecil,009-002,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,1,1,0,0,0
+Cecil,009-002,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",4,1,0,0,3
+Cecil,009-002,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,7,4,0,0,3
+Cecil,009-002,Comptroller,,REP,Sonya Dunn,193,57,28,1,107
+Cecil,009-002,Attorney General,,REP,"James B. Rutledge, III",195,56,29,1,109
+Cecil,009-002,U.S. Congress,01,REP,Chris Bruneau,65,21,11,0,33
+Cecil,009-002,U.S. Congress,01,REP,Andy Harris,210,53,31,3,123
+Cecil,009-002,State Senator,35,REP,Jason C. Gallion,203,58,31,2,112
+Cecil,009-002,House of Delegates,35B,REP,Erica Berge,91,31,9,0,51
+Cecil,009-002,House of Delegates,35B,REP,Kevin B. Hornberger,71,15,20,1,35
+Cecil,009-002,House of Delegates,35B,REP,Derek J. Howell,114,31,14,1,68
+Cecil,009-002,County Council,002,REP,Ray Conger,134,33,21,2,78
+Cecil,009-002,County Council,002,REP,Aaron K. Wright,127,38,19,0,70
+Cecil,009-002,County Council,003,REP,Al Miller,168,37,22,1,108
+Cecil,009-002,County Council,003,REP,Ken Schmid,104,38,19,1,46
+Cecil,009-002,County Council,004,REP,"Wayne L. Tome, Sr.",192,54,31,1,106
+Cecil,009-002,Judge Circuit Court,Cecil County Circuit Court 02,REP,Robert E. Sentman,192,56,33,1,102
+Cecil,009-002,State's Attorney,,REP,James A. Dellmyer,198,56,35,1,106
+Cecil,009-002,Clerk Circuit Court,,REP,Charlene M. Notarcola,203,57,36,1,109
+Cecil,009-002,Register of Wills,,REP,Amanda J. Pierce,198,56,35,1,106
+Cecil,009-002,Judge Orphans' Court,,REP,Donna Caudell,111,36,18,0,57
+Cecil,009-002,Judge Orphans' Court,,REP,Carolyn L. Crouch,132,44,23,1,64
+Cecil,009-002,Judge Orphans' Court,,REP,Jackie Gregory,134,39,14,3,78
+Cecil,009-002,Judge Orphans' Court,,REP,Robin Peck,103,33,17,1,52
+Cecil,009-002,Sheriff,,REP,"""Todd"" Creek",144,34,23,2,85
+Cecil,009-002,Sheriff,,REP,Nick Jaskiewicz,52,14,8,0,30
+Cecil,009-002,Sheriff,,REP,Bilton D. Morgan,34,15,2,1,16
+Cecil,009-002,Sheriff,,REP,Chris Sutton,48,14,10,0,24
+Cecil,009-002,REP Cent Committee,,REP,Ernest Beck,110,23,25,0,62
+Cecil,009-002,REP Cent Committee,,REP,Nathan P. Davies,70,21,10,0,39
+Cecil,009-002,REP Cent Committee,,REP,Valerie Ferrell,113,36,16,0,61
+Cecil,009-002,REP Cent Committee,,REP,Jackie Gregory,136,41,20,1,74
+Cecil,009-002,REP Cent Committee,,REP,Derek J. Howell,172,50,26,0,96
+Cecil,009-002,REP Cent Committee,,REP,Shawn M. Kennedy,133,40,24,0,69
+Cecil,009-002,REP Cent Committee,,REP,Kathie Kennedy Stubbs,127,34,20,0,73
+Cecil,009-002,REP Cent Committee,,REP,Colin Rice,108,34,17,1,56
+Cecil,009-002,REP Cent Committee,,REP,Brandon J. Stewart,123,37,18,0,68
+Cecil,009-002,REP Cent Committee,,REP,Caleb Villars,92,26,15,1,50
+Cecil,009-002,REP Cent Committee,,REP,Sandra D. Ward,125,37,23,0,65
+Cecil,009-002,REP Cent Committee,,REP,Travis B. Ward,86,25,17,1,43
+Cecil,001-001,Board of Education,004,NPA,Brian Hampton,205,22,61,2,120
+Cecil,001-001,Board of Education,004,NPA,Stavros Plagianakos,111,16,34,1,60
+Cecil,001-001,Board of Education,004,NPA,Sheila A. Tome,279,40,66,4,169
+Cecil,001-001,Board of Education,004,NPA,Loucretia A. Wood,45,4,16,0,25
+Cecil,002-001,Board of Education,004,NPA,Brian Hampton,115,17,48,2,48
+Cecil,002-001,Board of Education,004,NPA,Stavros Plagianakos,36,6,8,0,22
+Cecil,002-001,Board of Education,004,NPA,Sheila A. Tome,147,23,32,0,92
+Cecil,002-001,Board of Education,004,NPA,Loucretia A. Wood,18,2,7,0,9
+Cecil,002-002,Board of Education,004,NPA,Brian Hampton,139,30,44,2,63
+Cecil,002-002,Board of Education,004,NPA,Stavros Plagianakos,65,18,15,1,31
+Cecil,002-002,Board of Education,004,NPA,Sheila A. Tome,128,35,32,0,61
+Cecil,002-002,Board of Education,004,NPA,Loucretia A. Wood,23,2,8,1,12
+Cecil,003-001,Board of Education,004,NPA,Brian Hampton,173,39,55,6,73
+Cecil,003-001,Board of Education,004,NPA,Stavros Plagianakos,62,24,18,1,19
+Cecil,003-001,Board of Education,004,NPA,Sheila A. Tome,163,54,44,7,58
+Cecil,003-001,Board of Education,004,NPA,Loucretia A. Wood,58,22,15,2,19
+Cecil,003-002,Board of Education,004,NPA,Brian Hampton,179,54,55,4,66
+Cecil,003-002,Board of Education,004,NPA,Stavros Plagianakos,63,25,17,1,20
+Cecil,003-002,Board of Education,004,NPA,Sheila A. Tome,193,58,37,3,95
+Cecil,003-002,Board of Education,004,NPA,Loucretia A. Wood,55,11,21,0,23
+Cecil,003-003,Board of Education,004,NPA,Brian Hampton,223,66,70,6,81
+Cecil,003-003,Board of Education,004,NPA,Stavros Plagianakos,80,28,12,3,37
+Cecil,003-003,Board of Education,004,NPA,Sheila A. Tome,258,71,64,9,114
+Cecil,003-003,Board of Education,004,NPA,Loucretia A. Wood,77,21,28,2,26
+Cecil,003-004,Board of Education,004,NPA,Brian Hampton,108,14,23,5,66
+Cecil,003-004,Board of Education,004,NPA,Stavros Plagianakos,48,18,10,1,19
+Cecil,003-004,Board of Education,004,NPA,Sheila A. Tome,126,24,25,6,71
+Cecil,003-004,Board of Education,004,NPA,Loucretia A. Wood,17,4,5,0,8
+Cecil,003-005,Board of Education,004,NPA,Brian Hampton,21,1,5,0,15
+Cecil,003-005,Board of Education,004,NPA,Stavros Plagianakos,9,2,0,0,7
+Cecil,003-005,Board of Education,004,NPA,Sheila A. Tome,25,5,4,0,16
+Cecil,003-005,Board of Education,004,NPA,Loucretia A. Wood,5,1,1,0,3
+Cecil,004-001,Board of Education,004,NPA,Brian Hampton,215,34,80,8,93
+Cecil,004-001,Board of Education,004,NPA,Stavros Plagianakos,45,9,8,4,24
+Cecil,004-001,Board of Education,004,NPA,Sheila A. Tome,168,37,34,6,91
+Cecil,004-001,Board of Education,004,NPA,Loucretia A. Wood,29,4,11,2,12
+Cecil,004-002,Board of Education,004,NPA,Brian Hampton,94,21,30,1,42
+Cecil,004-002,Board of Education,004,NPA,Stavros Plagianakos,27,4,9,1,13
+Cecil,004-002,Board of Education,004,NPA,Sheila A. Tome,76,16,22,7,31
+Cecil,004-002,Board of Education,004,NPA,Loucretia A. Wood,31,6,10,2,13
+Cecil,004-003,Board of Education,004,NPA,Brian Hampton,98,18,34,3,43
+Cecil,004-003,Board of Education,004,NPA,Stavros Plagianakos,28,16,4,0,8
+Cecil,004-003,Board of Education,004,NPA,Sheila A. Tome,83,11,24,0,48
+Cecil,004-003,Board of Education,004,NPA,Loucretia A. Wood,13,2,4,0,7
+Cecil,005-001,Board of Education,004,NPA,Brian Hampton,49,11,23,1,14
+Cecil,005-001,Board of Education,004,NPA,Stavros Plagianakos,18,5,5,0,8
+Cecil,005-001,Board of Education,004,NPA,Sheila A. Tome,75,23,23,0,29
+Cecil,005-001,Board of Education,004,NPA,Loucretia A. Wood,11,4,3,0,4
+Cecil,005-002,Board of Education,004,NPA,Brian Hampton,150,15,46,6,83
+Cecil,005-002,Board of Education,004,NPA,Stavros Plagianakos,101,26,29,2,44
+Cecil,005-002,Board of Education,004,NPA,Sheila A. Tome,200,35,55,5,105
+Cecil,005-002,Board of Education,004,NPA,Loucretia A. Wood,62,13,18,5,26
+Cecil,005-003,Board of Education,004,NPA,Brian Hampton,296,63,105,4,124
+Cecil,005-003,Board of Education,004,NPA,Stavros Plagianakos,151,42,32,2,75
+Cecil,005-003,Board of Education,004,NPA,Sheila A. Tome,397,82,86,3,226
+Cecil,005-003,Board of Education,004,NPA,Loucretia A. Wood,57,14,21,2,20
+Cecil,005-004,Board of Education,004,NPA,Brian Hampton,204,36,72,6,90
+Cecil,005-004,Board of Education,004,NPA,Stavros Plagianakos,108,23,25,3,57
+Cecil,005-004,Board of Education,004,NPA,Sheila A. Tome,227,41,51,2,133
+Cecil,005-004,Board of Education,004,NPA,Loucretia A. Wood,56,10,10,4,32
+Cecil,005-005,Board of Education,004,NPA,Brian Hampton,193,26,53,1,113
+Cecil,005-005,Board of Education,004,NPA,Stavros Plagianakos,110,39,18,0,53
+Cecil,005-005,Board of Education,004,NPA,Sheila A. Tome,252,52,55,2,143
+Cecil,005-005,Board of Education,004,NPA,Loucretia A. Wood,60,11,20,4,25
+Cecil,005-006,Board of Education,004,NPA,Brian Hampton,73,17,20,3,33
+Cecil,005-006,Board of Education,004,NPA,Stavros Plagianakos,26,5,6,0,15
+Cecil,005-006,Board of Education,004,NPA,Sheila A. Tome,64,12,20,2,30
+Cecil,005-006,Board of Education,004,NPA,Loucretia A. Wood,9,0,3,0,6
+Cecil,006-001,Board of Education,004,NPA,Brian Hampton,227,57,51,1,118
+Cecil,006-001,Board of Education,004,NPA,Stavros Plagianakos,130,44,21,1,64
+Cecil,006-001,Board of Education,004,NPA,Sheila A. Tome,343,98,54,8,183
+Cecil,006-001,Board of Education,004,NPA,Loucretia A. Wood,39,16,6,0,17
+Cecil,006-002,Board of Education,004,NPA,Brian Hampton,167,50,44,6,67
+Cecil,006-002,Board of Education,004,NPA,Stavros Plagianakos,96,34,16,0,46
+Cecil,006-002,Board of Education,004,NPA,Sheila A. Tome,243,77,41,3,122
+Cecil,006-002,Board of Education,004,NPA,Loucretia A. Wood,26,4,5,0,17
+Cecil,006-003,Board of Education,004,NPA,Brian Hampton,47,15,21,2,9
+Cecil,006-003,Board of Education,004,NPA,Stavros Plagianakos,29,16,3,0,10
+Cecil,006-003,Board of Education,004,NPA,Sheila A. Tome,78,26,11,0,41
+Cecil,006-003,Board of Education,004,NPA,Loucretia A. Wood,13,4,8,0,1
+Cecil,006-004,Board of Education,004,NPA,Brian Hampton,34,6,15,2,11
+Cecil,006-004,Board of Education,004,NPA,Stavros Plagianakos,20,5,5,0,10
+Cecil,006-004,Board of Education,004,NPA,Sheila A. Tome,37,13,4,0,20
+Cecil,006-004,Board of Education,004,NPA,Loucretia A. Wood,0,0,0,0,0
+Cecil,007-001,Board of Education,004,NPA,Brian Hampton,190,49,55,5,81
+Cecil,007-001,Board of Education,004,NPA,Stavros Plagianakos,126,23,24,5,74
+Cecil,007-001,Board of Education,004,NPA,Sheila A. Tome,364,114,81,4,165
+Cecil,007-001,Board of Education,004,NPA,Loucretia A. Wood,30,3,15,1,11
+Cecil,007-002,Board of Education,004,NPA,Brian Hampton,222,36,69,3,114
+Cecil,007-002,Board of Education,004,NPA,Stavros Plagianakos,109,16,26,3,64
+Cecil,007-002,Board of Education,004,NPA,Sheila A. Tome,210,31,66,1,112
+Cecil,007-002,Board of Education,004,NPA,Loucretia A. Wood,37,1,17,1,18
+Cecil,007-003,Board of Education,004,NPA,Brian Hampton,19,3,9,2,5
+Cecil,007-003,Board of Education,004,NPA,Stavros Plagianakos,22,1,6,1,14
+Cecil,007-003,Board of Education,004,NPA,Sheila A. Tome,66,23,10,1,32
+Cecil,007-003,Board of Education,004,NPA,Loucretia A. Wood,1,1,0,0,0
+Cecil,007-004,Board of Education,004,NPA,Brian Hampton,24,5,6,0,13
+Cecil,007-004,Board of Education,004,NPA,Stavros Plagianakos,11,5,2,0,4
+Cecil,007-004,Board of Education,004,NPA,Sheila A. Tome,41,10,8,0,23
+Cecil,007-004,Board of Education,004,NPA,Loucretia A. Wood,2,0,0,0,2
+Cecil,008-001,Board of Education,004,NPA,Brian Hampton,104,15,37,0,52
+Cecil,008-001,Board of Education,004,NPA,Stavros Plagianakos,60,15,11,0,34
+Cecil,008-001,Board of Education,004,NPA,Sheila A. Tome,269,67,47,4,151
+Cecil,008-001,Board of Education,004,NPA,Loucretia A. Wood,21,4,5,0,12
+Cecil,009-001,Board of Education,004,NPA,Brian Hampton,132,27,35,5,65
+Cecil,009-001,Board of Education,004,NPA,Stavros Plagianakos,77,16,14,1,46
+Cecil,009-001,Board of Education,004,NPA,Sheila A. Tome,230,63,35,2,130
+Cecil,009-001,Board of Education,004,NPA,Loucretia A. Wood,24,5,7,0,12
+Cecil,009-002,Board of Education,004,NPA,Brian Hampton,100,18,28,4,50
+Cecil,009-002,Board of Education,004,NPA,Stavros Plagianakos,68,18,21,1,28
+Cecil,009-002,Board of Education,004,NPA,Sheila A. Tome,152,35,27,3,87
+Cecil,009-002,Board of Education,004,NPA,Loucretia A. Wood,24,10,4,1,9

@@ -1,0 +1,1035 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Worcester,001-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,768,69,185,36,478
+Worcester,001-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,1073,74,112,30,857
+Worcester,001-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,26,3,4,2,17
+Worcester,001-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,32,1,3,1,27
+Worcester,001-001,Governor / Lt. Governor,,,Other Write-Ins,2,0,1,0,1
+Worcester,001-001,Comptroller,,DEM,Brooke Elizabeth Lierman,833,71,186,41,535
+Worcester,001-001,Comptroller,,REP,Sonya Dunn,1039,75,114,28,822
+Worcester,001-001,Comptroller,,,Other Write-Ins,1,0,0,0,1
+Worcester,001-001,Attorney General,,DEM,Anthony G. Brown,836,71,193,39,533
+Worcester,001-001,Attorney General,,REP,"James B. Rutledge, III",1052,76,111,31,834
+Worcester,001-001,Attorney General,,,Other Write-Ins,1,0,0,0,1
+Worcester,001-001,U.S. Congress,01,DEM,Dan Schwartz,844,75,188,37,544
+Worcester,001-001,U.S. Congress,01,REP,Andy Harris,1060,73,119,27,841
+Worcester,001-001,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Worcester,001-001,U.S. Congress,01,,Other Write-Ins,1,0,0,0,1
+Worcester,001-001,State Senator,38,DEM,Lino V. Cressotti,720,68,162,32,458
+Worcester,001-001,State Senator,38,REP,Mary Beth Carozza,1165,81,136,29,919
+Worcester,001-001,State Senator,38,,Other Write-Ins,0,0,0,0,0
+Worcester,001-001,House of Delegates,38A,DEM,Shelley Johnson,803,68,188,37,510
+Worcester,001-001,House of Delegates,38A,REP,"C. L. Marshall, III",1072,80,111,23,858
+Worcester,001-001,House of Delegates,38A,,Other Write-Ins,3,1,0,0,2
+Worcester,001-001,County Commissioner,001,REP,Caryn Abbott,1254,93,151,29,981
+Worcester,001-001,County Commissioner,001,,Other Write-Ins,121,12,18,3,88
+Worcester,001-001,Judge Circuit Court,Worcester County Circuit Court 01,JUD,Kristina Watkowski,1355,106,189,38,1022
+Worcester,001-001,Judge Circuit Court,Worcester County Circuit Court 01,,Other Write-Ins,28,3,2,0,23
+Worcester,001-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,1310,98,202,39,971
+Worcester,001-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,282,26,30,10,216
+Worcester,001-001,State's Attorney,,REP,Kris Heiser,1359,97,173,33,1056
+Worcester,001-001,State's Attorney,,,Other Write-Ins,63,6,8,1,48
+Worcester,001-001,Clerk Circuit Court,,REP,Susan Richardson Braniecki,1354,98,169,31,1056
+Worcester,001-001,Clerk Circuit Court,,,Other Write-Ins,57,6,7,1,43
+Worcester,001-001,Register of Wills,,REP,Terri Delaney Westcott,1352,97,174,31,1050
+Worcester,001-001,Register of Wills,,,Other Write-Ins,57,6,7,1,43
+Worcester,001-001,Judge Orphans' Court,,DEM,Martin A. Radinsky,820,74,181,33,532
+Worcester,001-001,Judge Orphans' Court,,REP,Mary F. Burgess,989,81,127,27,754
+Worcester,001-001,Judge Orphans' Court,,REP,Cheryl K. Jacobs,885,70,120,21,674
+Worcester,001-001,Judge Orphans' Court,,REP,"John Simms, III",845,64,107,18,656
+Worcester,001-001,Judge Orphans' Court,,,Other Write-Ins,21,2,1,0,18
+Worcester,001-001,Sheriff,,REP,Matt Crisafulli,1499,112,200,37,1150
+Worcester,001-001,Sheriff,,,Other Write-Ins,40,4,6,0,30
+Worcester,001-001,Board of Education,001,NON,Caroline H. Bloxom,882,62,156,21,643
+Worcester,001-001,Board of Education,001,NON,Glen Ennis,875,74,106,33,662
+Worcester,001-001,Board of Education,001,,Other Write-Ins,4,0,0,0,4
+Worcester,001-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,195,27,60,7,101
+Worcester,001-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,430,32,27,5,366
+Worcester,001-002,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,8,0,3,0,5
+Worcester,001-002,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,9,1,0,0,8
+Worcester,001-002,Governor / Lt. Governor,,,Other Write-Ins,1,0,0,0,1
+Worcester,001-002,Comptroller,,DEM,Brooke Elizabeth Lierman,208,28,63,6,111
+Worcester,001-002,Comptroller,,REP,Sonya Dunn,422,33,27,5,357
+Worcester,001-002,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Worcester,001-002,Attorney General,,DEM,Anthony G. Brown,211,29,63,7,112
+Worcester,001-002,Attorney General,,REP,"James B. Rutledge, III",427,32,27,4,364
+Worcester,001-002,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Worcester,001-002,U.S. Congress,01,DEM,Dan Schwartz,213,28,60,6,119
+Worcester,001-002,U.S. Congress,01,REP,Andy Harris,427,33,30,5,359
+Worcester,001-002,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Worcester,001-002,U.S. Congress,01,,Other Write-Ins,2,0,0,1,1
+Worcester,001-002,State Senator,38,DEM,Lino V. Cressotti,180,23,55,7,95
+Worcester,001-002,State Senator,38,REP,Mary Beth Carozza,463,38,35,5,385
+Worcester,001-002,State Senator,38,,Other Write-Ins,0,0,0,0,0
+Worcester,001-002,House of Delegates,38A,DEM,Shelley Johnson,200,28,63,3,106
+Worcester,001-002,House of Delegates,38A,REP,"C. L. Marshall, III",440,33,27,8,372
+Worcester,001-002,House of Delegates,38A,,Other Write-Ins,2,0,0,0,2
+Worcester,001-002,County Commissioner,001,REP,Caryn Abbott,468,33,44,7,384
+Worcester,001-002,County Commissioner,001,,Other Write-Ins,22,4,3,1,14
+Worcester,001-002,Judge Circuit Court,Worcester County Circuit Court 01,JUD,Kristina Watkowski,468,41,60,8,359
+Worcester,001-002,Judge Circuit Court,Worcester County Circuit Court 01,,Other Write-Ins,5,0,1,0,4
+Worcester,001-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,459,39,61,10,349
+Worcester,001-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,78,11,4,0,63
+Worcester,001-002,State's Attorney,,REP,Kris Heiser,506,40,47,9,410
+Worcester,001-002,State's Attorney,,,Other Write-Ins,7,1,0,0,6
+Worcester,001-002,Clerk Circuit Court,,REP,Susan Richardson Braniecki,508,40,49,9,410
+Worcester,001-002,Clerk Circuit Court,,,Other Write-Ins,7,1,0,0,6
+Worcester,001-002,Register of Wills,,REP,Terri Delaney Westcott,511,41,52,10,408
+Worcester,001-002,Register of Wills,,,Other Write-Ins,5,0,0,0,5
+Worcester,001-002,Judge Orphans' Court,,DEM,Martin A. Radinsky,198,27,57,7,107
+Worcester,001-002,Judge Orphans' Court,,REP,Mary F. Burgess,389,30,36,8,315
+Worcester,001-002,Judge Orphans' Court,,REP,Cheryl K. Jacobs,344,29,32,8,275
+Worcester,001-002,Judge Orphans' Court,,REP,"John Simms, III",341,28,25,3,285
+Worcester,001-002,Judge Orphans' Court,,,Other Write-Ins,3,2,0,0,1
+Worcester,001-002,Sheriff,,REP,Matt Crisafulli,514,40,55,11,408
+Worcester,001-002,Sheriff,,,Other Write-Ins,12,3,0,0,9
+Worcester,001-002,Board of Education,001,NON,Caroline H. Bloxom,267,31,37,6,193
+Worcester,001-002,Board of Education,001,NON,Glen Ennis,316,21,36,5,254
+Worcester,001-002,Board of Education,001,,Other Write-Ins,2,1,0,0,1
+Worcester,001-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,34,3,7,5,19
+Worcester,001-003,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,109,7,6,3,93
+Worcester,001-003,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,1,0,0,0,1
+Worcester,001-003,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,0,0,0,0,0
+Worcester,001-003,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Worcester,001-003,Comptroller,,DEM,Brooke Elizabeth Lierman,37,3,6,5,23
+Worcester,001-003,Comptroller,,REP,Sonya Dunn,100,5,6,3,86
+Worcester,001-003,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Worcester,001-003,Attorney General,,DEM,Anthony G. Brown,36,3,6,4,23
+Worcester,001-003,Attorney General,,REP,"James B. Rutledge, III",103,6,6,3,88
+Worcester,001-003,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Worcester,001-003,U.S. Congress,01,DEM,Dan Schwartz,33,3,5,5,20
+Worcester,001-003,U.S. Congress,01,REP,Andy Harris,106,6,6,3,91
+Worcester,001-003,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Worcester,001-003,U.S. Congress,01,,Other Write-Ins,1,0,0,0,1
+Worcester,001-003,State Senator,38,DEM,Lino V. Cressotti,24,0,5,5,14
+Worcester,001-003,State Senator,38,REP,Mary Beth Carozza,119,9,8,3,99
+Worcester,001-003,State Senator,38,,Other Write-Ins,0,0,0,0,0
+Worcester,001-003,House of Delegates,38A,DEM,Shelley Johnson,30,3,5,5,17
+Worcester,001-003,House of Delegates,38A,REP,"C. L. Marshall, III",110,6,6,3,95
+Worcester,001-003,House of Delegates,38A,,Other Write-Ins,0,0,0,0,0
+Worcester,001-003,County Commissioner,001,REP,Caryn Abbott,114,9,6,3,96
+Worcester,001-003,County Commissioner,001,,Other Write-Ins,2,0,0,0,2
+Worcester,001-003,Judge Circuit Court,Worcester County Circuit Court 01,JUD,Kristina Watkowski,97,9,4,3,81
+Worcester,001-003,Judge Circuit Court,Worcester County Circuit Court 01,,Other Write-Ins,2,0,0,0,2
+Worcester,001-003,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,93,7,4,5,77
+Worcester,001-003,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,17,1,2,0,14
+Worcester,001-003,State's Attorney,,REP,Kris Heiser,113,9,8,4,92
+Worcester,001-003,State's Attorney,,,Other Write-Ins,1,0,0,0,1
+Worcester,001-003,Clerk Circuit Court,,REP,Susan Richardson Braniecki,115,8,8,4,95
+Worcester,001-003,Clerk Circuit Court,,,Other Write-Ins,1,0,0,0,1
+Worcester,001-003,Register of Wills,,REP,Terri Delaney Westcott,117,7,7,5,98
+Worcester,001-003,Register of Wills,,,Other Write-Ins,1,0,0,0,1
+Worcester,001-003,Judge Orphans' Court,,DEM,Martin A. Radinsky,34,3,5,5,21
+Worcester,001-003,Judge Orphans' Court,,REP,Mary F. Burgess,75,6,5,2,62
+Worcester,001-003,Judge Orphans' Court,,REP,Cheryl K. Jacobs,66,6,4,1,55
+Worcester,001-003,Judge Orphans' Court,,REP,"John Simms, III",79,5,4,2,68
+Worcester,001-003,Judge Orphans' Court,,,Other Write-Ins,0,0,0,0,0
+Worcester,001-003,Sheriff,,REP,Matt Crisafulli,117,9,7,5,96
+Worcester,001-003,Sheriff,,,Other Write-Ins,3,0,1,0,2
+Worcester,001-003,Board of Education,001,NON,Caroline H. Bloxom,59,6,1,4,48
+Worcester,001-003,Board of Education,001,NON,Glen Ennis,71,2,8,3,58
+Worcester,001-003,Board of Education,001,,Other Write-Ins,0,0,0,0,0
+Worcester,001-004,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,87,15,33,16,23
+Worcester,001-004,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,285,30,35,11,209
+Worcester,001-004,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,6,1,0,1,4
+Worcester,001-004,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,3,1,0,0,2
+Worcester,001-004,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Worcester,001-004,Comptroller,,DEM,Brooke Elizabeth Lierman,105,17,40,15,33
+Worcester,001-004,Comptroller,,REP,Sonya Dunn,267,29,29,13,196
+Worcester,001-004,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Worcester,001-004,Attorney General,,DEM,Anthony G. Brown,102,17,36,15,34
+Worcester,001-004,Attorney General,,REP,"James B. Rutledge, III",275,29,33,15,198
+Worcester,001-004,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Worcester,001-004,U.S. Congress,01,DEM,Dan Schwartz,109,17,36,16,40
+Worcester,001-004,U.S. Congress,01,REP,Andy Harris,270,30,33,12,195
+Worcester,001-004,U.S. Congress,01,UNA,Edward Shlikas,1,0,0,0,1
+Worcester,001-004,U.S. Congress,01,,Other Write-Ins,1,0,0,0,1
+Worcester,001-004,State Senator,38,DEM,Lino V. Cressotti,77,14,29,10,24
+Worcester,001-004,State Senator,38,REP,Mary Beth Carozza,299,33,39,17,210
+Worcester,001-004,State Senator,38,,Other Write-Ins,0,0,0,0,0
+Worcester,001-004,House of Delegates,38A,DEM,Shelley Johnson,88,15,31,12,30
+Worcester,001-004,House of Delegates,38A,REP,"C. L. Marshall, III",282,31,37,10,204
+Worcester,001-004,House of Delegates,38A,,Other Write-Ins,0,0,0,0,0
+Worcester,001-004,County Commissioner,001,REP,Caryn Abbott,277,29,37,17,194
+Worcester,001-004,County Commissioner,001,,Other Write-Ins,17,5,5,1,6
+Worcester,001-004,Judge Circuit Court,Worcester County Circuit Court 01,JUD,Kristina Watkowski,263,31,36,16,180
+Worcester,001-004,Judge Circuit Court,Worcester County Circuit Court 01,,Other Write-Ins,2,1,0,0,1
+Worcester,001-004,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,255,25,38,19,173
+Worcester,001-004,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,35,7,1,3,24
+Worcester,001-004,State's Attorney,,REP,Kris Heiser,293,32,35,19,207
+Worcester,001-004,State's Attorney,,,Other Write-Ins,7,2,1,1,3
+Worcester,001-004,Clerk Circuit Court,,REP,Susan Richardson Braniecki,299,30,34,21,214
+Worcester,001-004,Clerk Circuit Court,,,Other Write-Ins,2,1,0,0,1
+Worcester,001-004,Register of Wills,,REP,Terri Delaney Westcott,304,33,40,21,210
+Worcester,001-004,Register of Wills,,,Other Write-Ins,2,1,0,0,1
+Worcester,001-004,Judge Orphans' Court,,DEM,Martin A. Radinsky,99,17,34,11,37
+Worcester,001-004,Judge Orphans' Court,,REP,Mary F. Burgess,209,27,28,10,144
+Worcester,001-004,Judge Orphans' Court,,REP,Cheryl K. Jacobs,196,24,30,10,132
+Worcester,001-004,Judge Orphans' Court,,REP,"John Simms, III",214,24,29,8,153
+Worcester,001-004,Judge Orphans' Court,,,Other Write-Ins,2,0,0,0,2
+Worcester,001-004,Sheriff,,REP,Matt Crisafulli,304,36,40,22,206
+Worcester,001-004,Sheriff,,,Other Write-Ins,6,1,2,1,2
+Worcester,001-004,Board of Education,001,NON,Caroline H. Bloxom,118,12,28,9,69
+Worcester,001-004,Board of Education,001,NON,Glen Ennis,219,33,26,8,152
+Worcester,001-004,Board of Education,001,,Other Write-Ins,0,0,0,0,0
+Worcester,002-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,240,21,28,27,164
+Worcester,002-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,97,11,10,11,65
+Worcester,002-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,5,0,0,1,4
+Worcester,002-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,12,1,0,2,9
+Worcester,002-001,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Worcester,002-001,Comptroller,,DEM,Brooke Elizabeth Lierman,253,23,27,31,172
+Worcester,002-001,Comptroller,,REP,Sonya Dunn,95,10,10,9,66
+Worcester,002-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Worcester,002-001,Attorney General,,DEM,Anthony G. Brown,257,23,28,30,176
+Worcester,002-001,Attorney General,,REP,"James B. Rutledge, III",95,10,10,11,64
+Worcester,002-001,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Worcester,002-001,U.S. Congress,01,DEM,Dan Schwartz,262,22,28,31,181
+Worcester,002-001,U.S. Congress,01,REP,Andy Harris,95,11,11,10,63
+Worcester,002-001,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Worcester,002-001,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Worcester,002-001,State Senator,38,DEM,Lino V. Cressotti,239,19,25,27,168
+Worcester,002-001,State Senator,38,REP,Mary Beth Carozza,116,14,14,12,76
+Worcester,002-001,State Senator,38,,Other Write-Ins,0,0,0,0,0
+Worcester,002-001,House of Delegates,38A,DEM,Shelley Johnson,245,21,28,29,167
+Worcester,002-001,House of Delegates,38A,REP,"C. L. Marshall, III",108,12,12,10,74
+Worcester,002-001,House of Delegates,38A,,Other Write-Ins,0,0,0,0,0
+Worcester,002-001,County Commissioner,002,DEM,Roxie V. Dennis,287,26,31,14,216
+Worcester,002-001,County Commissioner,002,,Other Write-Ins,7,1,0,0,6
+Worcester,002-001,Judge Circuit Court,Worcester County Circuit Court 01,JUD,Kristina Watkowski,263,26,26,27,184
+Worcester,002-001,Judge Circuit Court,Worcester County Circuit Court 01,,Other Write-Ins,6,0,0,0,6
+Worcester,002-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,257,25,30,23,179
+Worcester,002-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,57,5,2,8,42
+Worcester,002-001,State's Attorney,,REP,Kris Heiser,218,23,21,19,155
+Worcester,002-001,State's Attorney,,,Other Write-Ins,21,1,2,3,15
+Worcester,002-001,Clerk Circuit Court,,REP,Susan Richardson Braniecki,219,26,21,20,152
+Worcester,002-001,Clerk Circuit Court,,,Other Write-Ins,19,1,2,3,13
+Worcester,002-001,Register of Wills,,REP,Terri Delaney Westcott,220,24,21,21,154
+Worcester,002-001,Register of Wills,,,Other Write-Ins,18,1,2,3,12
+Worcester,002-001,Judge Orphans' Court,,DEM,Martin A. Radinsky,252,21,29,31,171
+Worcester,002-001,Judge Orphans' Court,,REP,Mary F. Burgess,118,15,7,9,87
+Worcester,002-001,Judge Orphans' Court,,REP,Cheryl K. Jacobs,108,13,6,8,81
+Worcester,002-001,Judge Orphans' Court,,REP,"John Simms, III",77,8,8,5,56
+Worcester,002-001,Judge Orphans' Court,,,Other Write-Ins,4,0,0,0,4
+Worcester,002-001,Sheriff,,REP,Matt Crisafulli,247,26,28,25,168
+Worcester,002-001,Sheriff,,,Other Write-Ins,11,1,2,3,5
+Worcester,002-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,416,40,90,11,275
+Worcester,002-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,216,21,21,5,169
+Worcester,002-002,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,7,0,2,1,4
+Worcester,002-002,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,11,0,1,0,10
+Worcester,002-002,Governor / Lt. Governor,,,Other Write-Ins,1,1,0,0,0
+Worcester,002-002,Comptroller,,DEM,Brooke Elizabeth Lierman,436,40,92,12,292
+Worcester,002-002,Comptroller,,REP,Sonya Dunn,213,22,20,5,166
+Worcester,002-002,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Worcester,002-002,Attorney General,,DEM,Anthony G. Brown,445,40,97,13,295
+Worcester,002-002,Attorney General,,REP,"James B. Rutledge, III",206,22,17,4,163
+Worcester,002-002,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Worcester,002-002,U.S. Congress,01,DEM,Dan Schwartz,448,39,91,11,307
+Worcester,002-002,U.S. Congress,01,REP,Andy Harris,201,21,22,6,152
+Worcester,002-002,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Worcester,002-002,U.S. Congress,01,,Other Write-Ins,2,1,0,0,1
+Worcester,002-002,State Senator,38,DEM,Lino V. Cressotti,392,36,78,10,268
+Worcester,002-002,State Senator,38,REP,Mary Beth Carozza,261,26,34,7,194
+Worcester,002-002,State Senator,38,,Other Write-Ins,0,0,0,0,0
+Worcester,002-002,House of Delegates,38A,DEM,Shelley Johnson,432,38,90,12,292
+Worcester,002-002,House of Delegates,38A,REP,"C. L. Marshall, III",219,24,22,5,168
+Worcester,002-002,House of Delegates,38A,,Other Write-Ins,0,0,0,0,0
+Worcester,002-002,County Commissioner,002,DEM,Roxie V. Dennis,521,48,97,13,363
+Worcester,002-002,County Commissioner,002,,Other Write-Ins,24,2,2,0,20
+Worcester,002-002,Judge Circuit Court,Worcester County Circuit Court 01,JUD,Kristina Watkowski,458,39,82,8,329
+Worcester,002-002,Judge Circuit Court,Worcester County Circuit Court 01,,Other Write-Ins,12,1,0,0,11
+Worcester,002-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,456,43,81,12,320
+Worcester,002-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,74,8,6,0,60
+Worcester,002-002,State's Attorney,,REP,Kris Heiser,406,38,55,9,304
+Worcester,002-002,State's Attorney,,,Other Write-Ins,28,2,6,0,20
+Worcester,002-002,Clerk Circuit Court,,REP,Susan Richardson Braniecki,406,38,55,8,305
+Worcester,002-002,Clerk Circuit Court,,,Other Write-Ins,26,2,6,1,17
+Worcester,002-002,Register of Wills,,REP,Terri Delaney Westcott,409,37,53,7,312
+Worcester,002-002,Register of Wills,,,Other Write-Ins,26,2,5,1,18
+Worcester,002-002,Judge Orphans' Court,,DEM,Martin A. Radinsky,433,39,89,12,293
+Worcester,002-002,Judge Orphans' Court,,REP,Mary F. Burgess,232,26,32,4,170
+Worcester,002-002,Judge Orphans' Court,,REP,Cheryl K. Jacobs,211,22,33,2,154
+Worcester,002-002,Judge Orphans' Court,,REP,"John Simms, III",186,21,23,3,139
+Worcester,002-002,Judge Orphans' Court,,,Other Write-Ins,11,2,2,0,7
+Worcester,002-002,Sheriff,,REP,Matt Crisafulli,417,40,63,9,305
+Worcester,002-002,Sheriff,,,Other Write-Ins,28,2,5,1,20
+Worcester,002-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,66,7,16,5,38
+Worcester,002-003,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,217,30,13,3,171
+Worcester,002-003,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,3,0,0,0,3
+Worcester,002-003,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,4,1,0,0,3
+Worcester,002-003,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Worcester,002-003,Comptroller,,DEM,Brooke Elizabeth Lierman,78,12,16,5,45
+Worcester,002-003,Comptroller,,REP,Sonya Dunn,206,25,12,3,166
+Worcester,002-003,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Worcester,002-003,Attorney General,,DEM,Anthony G. Brown,77,10,16,5,46
+Worcester,002-003,Attorney General,,REP,"James B. Rutledge, III",210,28,13,3,166
+Worcester,002-003,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Worcester,002-003,U.S. Congress,01,DEM,Dan Schwartz,84,14,17,6,47
+Worcester,002-003,U.S. Congress,01,REP,Andy Harris,207,24,12,2,169
+Worcester,002-003,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Worcester,002-003,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Worcester,002-003,State Senator,38,DEM,Lino V. Cressotti,54,5,13,4,32
+Worcester,002-003,State Senator,38,REP,Mary Beth Carozza,235,33,15,4,183
+Worcester,002-003,State Senator,38,,Other Write-Ins,0,0,0,0,0
+Worcester,002-003,House of Delegates,38A,DEM,Shelley Johnson,71,9,16,5,41
+Worcester,002-003,House of Delegates,38A,REP,"C. L. Marshall, III",219,28,13,3,175
+Worcester,002-003,House of Delegates,38A,,Other Write-Ins,0,0,0,0,0
+Worcester,002-003,County Commissioner,002,DEM,Roxie V. Dennis,174,25,18,8,123
+Worcester,002-003,County Commissioner,002,,Other Write-Ins,11,2,0,0,9
+Worcester,002-003,Judge Circuit Court,Worcester County Circuit Court 01,JUD,Kristina Watkowski,188,27,16,6,139
+Worcester,002-003,Judge Circuit Court,Worcester County Circuit Court 01,,Other Write-Ins,6,1,0,0,5
+Worcester,002-003,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,194,27,18,7,142
+Worcester,002-003,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,36,5,0,0,31
+Worcester,002-003,State's Attorney,,REP,Kris Heiser,243,34,19,6,184
+Worcester,002-003,State's Attorney,,,Other Write-Ins,2,1,0,0,1
+Worcester,002-003,Clerk Circuit Court,,REP,Susan Richardson Braniecki,246,34,20,6,186
+Worcester,002-003,Clerk Circuit Court,,,Other Write-Ins,2,1,0,0,1
+Worcester,002-003,Register of Wills,,REP,Terri Delaney Westcott,241,35,20,6,180
+Worcester,002-003,Register of Wills,,,Other Write-Ins,1,0,0,0,1
+Worcester,002-003,Judge Orphans' Court,,DEM,Martin A. Radinsky,77,13,14,4,46
+Worcester,002-003,Judge Orphans' Court,,REP,Mary F. Burgess,174,23,15,2,134
+Worcester,002-003,Judge Orphans' Court,,REP,Cheryl K. Jacobs,159,25,14,3,117
+Worcester,002-003,Judge Orphans' Court,,REP,"John Simms, III",178,21,13,5,139
+Worcester,002-003,Judge Orphans' Court,,,Other Write-Ins,1,1,0,0,0
+Worcester,002-003,Sheriff,,REP,Matt Crisafulli,235,30,19,5,181
+Worcester,002-003,Sheriff,,,Other Write-Ins,2,1,0,0,1
+Worcester,002-004,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,229,42,36,17,134
+Worcester,002-004,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,84,12,5,7,60
+Worcester,002-004,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,3,1,0,0,2
+Worcester,002-004,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,10,4,0,1,5
+Worcester,002-004,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Worcester,002-004,Comptroller,,DEM,Brooke Elizabeth Lierman,240,50,34,18,138
+Worcester,002-004,Comptroller,,REP,Sonya Dunn,80,9,6,7,58
+Worcester,002-004,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Worcester,002-004,Attorney General,,DEM,Anthony G. Brown,242,49,35,17,141
+Worcester,002-004,Attorney General,,REP,"James B. Rutledge, III",83,10,5,9,59
+Worcester,002-004,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Worcester,002-004,U.S. Congress,01,DEM,Dan Schwartz,230,47,31,12,140
+Worcester,002-004,U.S. Congress,01,REP,Andy Harris,94,12,9,13,60
+Worcester,002-004,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Worcester,002-004,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Worcester,002-004,State Senator,38,DEM,Lino V. Cressotti,184,38,27,10,109
+Worcester,002-004,State Senator,38,REP,Mary Beth Carozza,136,20,13,14,89
+Worcester,002-004,State Senator,38,,Other Write-Ins,0,0,0,0,0
+Worcester,002-004,House of Delegates,38C,REP,Wayne A. Hartman,165,30,19,10,106
+Worcester,002-004,House of Delegates,38C,,Other Write-Ins,11,3,2,0,6
+Worcester,002-004,County Commissioner,002,DEM,Roxie V. Dennis,268,50,34,18,166
+Worcester,002-004,County Commissioner,002,,Other Write-Ins,7,1,2,0,4
+Worcester,002-004,Judge Circuit Court,Worcester County Circuit Court 01,JUD,Kristina Watkowski,217,36,26,15,140
+Worcester,002-004,Judge Circuit Court,Worcester County Circuit Court 01,,Other Write-Ins,5,0,0,3,2
+Worcester,002-004,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,223,43,27,17,136
+Worcester,002-004,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,44,7,2,5,30
+Worcester,002-004,State's Attorney,,REP,Kris Heiser,183,32,20,17,114
+Worcester,002-004,State's Attorney,,,Other Write-Ins,12,4,1,1,6
+Worcester,002-004,Clerk Circuit Court,,REP,Susan Richardson Braniecki,193,35,21,18,119
+Worcester,002-004,Clerk Circuit Court,,,Other Write-Ins,11,4,0,0,7
+Worcester,002-004,Register of Wills,,REP,Terri Delaney Westcott,191,37,22,17,115
+Worcester,002-004,Register of Wills,,,Other Write-Ins,9,4,0,0,5
+Worcester,002-004,Judge Orphans' Court,,DEM,Martin A. Radinsky,226,46,34,17,129
+Worcester,002-004,Judge Orphans' Court,,REP,Mary F. Burgess,84,15,11,6,52
+Worcester,002-004,Judge Orphans' Court,,REP,Cheryl K. Jacobs,88,20,14,7,47
+Worcester,002-004,Judge Orphans' Court,,REP,"John Simms, III",94,19,7,10,58
+Worcester,002-004,Judge Orphans' Court,,,Other Write-Ins,4,4,0,0,0
+Worcester,002-004,Sheriff,,REP,Matt Crisafulli,192,37,18,22,115
+Worcester,002-004,Sheriff,,,Other Write-Ins,7,2,0,0,5
+Worcester,002-005,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,559,96,74,23,366
+Worcester,002-005,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,331,79,27,9,216
+Worcester,002-005,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,21,1,5,0,15
+Worcester,002-005,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,24,3,2,0,19
+Worcester,002-005,Governor / Lt. Governor,,,Other Write-Ins,2,1,0,0,1
+Worcester,002-005,Comptroller,,DEM,Brooke Elizabeth Lierman,613,101,79,21,412
+Worcester,002-005,Comptroller,,REP,Sonya Dunn,308,78,25,10,195
+Worcester,002-005,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Worcester,002-005,Attorney General,,DEM,Anthony G. Brown,624,102,83,22,417
+Worcester,002-005,Attorney General,,REP,"James B. Rutledge, III",311,78,26,9,198
+Worcester,002-005,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Worcester,002-005,U.S. Congress,01,DEM,Dan Schwartz,622,100,80,24,418
+Worcester,002-005,U.S. Congress,01,REP,Andy Harris,325,80,34,9,202
+Worcester,002-005,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Worcester,002-005,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Worcester,002-005,State Senator,38,DEM,Lino V. Cressotti,532,87,68,19,358
+Worcester,002-005,State Senator,38,REP,Mary Beth Carozza,408,93,44,13,258
+Worcester,002-005,State Senator,38,,Other Write-Ins,0,0,0,0,0
+Worcester,002-005,House of Delegates,38A,DEM,Shelley Johnson,610,100,82,23,405
+Worcester,002-005,House of Delegates,38A,REP,"C. L. Marshall, III",319,79,27,8,205
+Worcester,002-005,House of Delegates,38A,,Other Write-Ins,1,0,0,0,1
+Worcester,002-005,County Commissioner,002,DEM,Roxie V. Dennis,749,131,90,27,501
+Worcester,002-005,County Commissioner,002,,Other Write-Ins,19,5,2,0,12
+Worcester,002-005,Judge Circuit Court,Worcester County Circuit Court 01,JUD,Kristina Watkowski,659,126,72,25,436
+Worcester,002-005,Judge Circuit Court,Worcester County Circuit Court 01,,Other Write-Ins,9,2,1,0,6
+Worcester,002-005,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,654,129,75,28,422
+Worcester,002-005,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,127,23,6,1,97
+Worcester,002-005,State's Attorney,,REP,Kris Heiser,582,117,58,18,389
+Worcester,002-005,State's Attorney,,,Other Write-Ins,38,10,5,1,22
+Worcester,002-005,Clerk Circuit Court,,REP,Susan Richardson Braniecki,602,123,61,18,400
+Worcester,002-005,Clerk Circuit Court,,,Other Write-Ins,27,6,3,0,18
+Worcester,002-005,Register of Wills,,REP,Terri Delaney Westcott,601,123,63,19,396
+Worcester,002-005,Register of Wills,,,Other Write-Ins,26,6,3,0,17
+Worcester,002-005,Judge Orphans' Court,,DEM,Martin A. Radinsky,605,101,78,21,405
+Worcester,002-005,Judge Orphans' Court,,REP,Mary F. Burgess,296,72,29,10,185
+Worcester,002-005,Judge Orphans' Court,,REP,Cheryl K. Jacobs,276,62,39,8,167
+Worcester,002-005,Judge Orphans' Court,,REP,"John Simms, III",279,80,22,6,171
+Worcester,002-005,Judge Orphans' Court,,,Other Write-Ins,8,4,0,0,4
+Worcester,002-005,Sheriff,,REP,Matt Crisafulli,600,122,62,20,396
+Worcester,002-005,Sheriff,,,Other Write-Ins,26,6,4,0,16
+Worcester,003-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,675,149,203,32,291
+Worcester,003-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,1685,401,158,31,1095
+Worcester,003-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,39,5,4,1,29
+Worcester,003-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,50,10,7,3,30
+Worcester,003-001,Governor / Lt. Governor,,,Other Write-Ins,3,1,0,0,2
+Worcester,003-001,Comptroller,,DEM,Brooke Elizabeth Lierman,788,165,214,34,375
+Worcester,003-001,Comptroller,,REP,Sonya Dunn,1616,388,147,29,1052
+Worcester,003-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Worcester,003-001,Attorney General,,DEM,Anthony G. Brown,790,168,216,35,371
+Worcester,003-001,Attorney General,,REP,"James B. Rutledge, III",1636,395,149,29,1063
+Worcester,003-001,Attorney General,,,Other Write-Ins,2,0,0,0,2
+Worcester,003-001,U.S. Congress,01,DEM,Dan Schwartz,844,179,221,40,404
+Worcester,003-001,U.S. Congress,01,REP,Andy Harris,1615,383,153,28,1051
+Worcester,003-001,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Worcester,003-001,U.S. Congress,01,,Other Write-Ins,2,2,0,0,0
+Worcester,003-001,State Senator,38,DEM,Lino V. Cressotti,633,139,169,30,295
+Worcester,003-001,State Senator,38,REP,Mary Beth Carozza,1824,424,201,37,1162
+Worcester,003-001,State Senator,38,,Other Write-Ins,1,1,0,0,0
+Worcester,003-001,House of Delegates,38C,REP,Wayne A. Hartman,1941,450,213,45,1233
+Worcester,003-001,House of Delegates,38C,,Other Write-Ins,41,14,8,1,18
+Worcester,003-001,County Commissioner,003,REP,Eric Fiori,1941,445,227,46,1223
+Worcester,003-001,County Commissioner,003,,Other Write-Ins,51,18,5,1,27
+Worcester,003-001,Judge Circuit Court,Worcester County Circuit Court 01,JUD,Kristina Watkowski,1844,436,256,50,1102
+Worcester,003-001,Judge Circuit Court,Worcester County Circuit Court 01,,Other Write-Ins,21,7,2,0,12
+Worcester,003-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,1728,412,265,43,1008
+Worcester,003-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,292,78,20,7,187
+Worcester,003-001,State's Attorney,,REP,Kris Heiser,1936,454,217,47,1218
+Worcester,003-001,State's Attorney,,,Other Write-Ins,38,13,6,1,18
+Worcester,003-001,Clerk Circuit Court,,REP,Susan Richardson Braniecki,1981,463,227,49,1242
+Worcester,003-001,Clerk Circuit Court,,,Other Write-Ins,30,9,5,1,15
+Worcester,003-001,Register of Wills,,REP,Terri Delaney Westcott,1954,458,219,47,1230
+Worcester,003-001,Register of Wills,,,Other Write-Ins,20,5,5,1,9
+Worcester,003-001,Judge Orphans' Court,,DEM,Martin A. Radinsky,838,199,219,36,384
+Worcester,003-001,Judge Orphans' Court,,REP,Mary F. Burgess,1378,337,153,24,864
+Worcester,003-001,Judge Orphans' Court,,REP,Cheryl K. Jacobs,1193,296,147,21,729
+Worcester,003-001,Judge Orphans' Court,,REP,"John Simms, III",1313,320,138,18,837
+Worcester,003-001,Judge Orphans' Court,,,Other Write-Ins,14,9,0,1,4
+Worcester,003-001,Sheriff,,REP,Matt Crisafulli,1894,443,227,43,1181
+Worcester,003-001,Sheriff,,,Other Write-Ins,27,6,5,2,14
+Worcester,003-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,411,103,110,19,179
+Worcester,003-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,845,213,78,21,533
+Worcester,003-002,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,30,6,6,1,17
+Worcester,003-002,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,30,9,7,1,13
+Worcester,003-002,Governor / Lt. Governor,,,Other Write-Ins,2,0,1,0,1
+Worcester,003-002,Comptroller,,DEM,Brooke Elizabeth Lierman,489,123,125,20,221
+Worcester,003-002,Comptroller,,REP,Sonya Dunn,809,207,75,19,508
+Worcester,003-002,Comptroller,,,Other Write-Ins,2,0,0,0,2
+Worcester,003-002,Attorney General,,DEM,Anthony G. Brown,485,119,125,23,218
+Worcester,003-002,Attorney General,,REP,"James B. Rutledge, III",831,212,78,19,522
+Worcester,003-002,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Worcester,003-002,U.S. Congress,01,DEM,Dan Schwartz,508,126,127,25,230
+Worcester,003-002,U.S. Congress,01,REP,Andy Harris,812,209,78,18,507
+Worcester,003-002,U.S. Congress,01,UNA,Edward Shlikas,2,0,0,0,2
+Worcester,003-002,U.S. Congress,01,,Other Write-Ins,1,1,0,0,0
+Worcester,003-002,State Senator,38,DEM,Lino V. Cressotti,392,98,103,19,172
+Worcester,003-002,State Senator,38,REP,Mary Beth Carozza,929,236,102,21,570
+Worcester,003-002,State Senator,38,,Other Write-Ins,3,2,0,0,1
+Worcester,003-002,House of Delegates,38C,REP,Wayne A. Hartman,1010,258,122,28,602
+Worcester,003-002,House of Delegates,38C,,Other Write-Ins,32,8,4,1,19
+Worcester,003-002,County Commissioner,003,REP,Eric Fiori,1056,275,133,28,620
+Worcester,003-002,County Commissioner,003,,Other Write-Ins,26,8,4,0,14
+Worcester,003-002,Judge Circuit Court,Worcester County Circuit Court 01,JUD,Kristina Watkowski,999,251,147,29,572
+Worcester,003-002,Judge Circuit Court,Worcester County Circuit Court 01,,Other Write-Ins,11,1,3,0,7
+Worcester,003-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,945,238,147,30,530
+Worcester,003-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,154,53,10,1,90
+Worcester,003-002,State's Attorney,,REP,Kris Heiser,1034,263,124,28,619
+Worcester,003-002,State's Attorney,,,Other Write-Ins,21,5,6,0,10
+Worcester,003-002,Clerk Circuit Court,,REP,Susan Richardson Braniecki,1075,274,143,29,629
+Worcester,003-002,Clerk Circuit Court,,,Other Write-Ins,8,1,2,0,5
+Worcester,003-002,Register of Wills,,REP,Terri Delaney Westcott,1060,271,135,30,624
+Worcester,003-002,Register of Wills,,,Other Write-Ins,8,1,2,0,5
+Worcester,003-002,Judge Orphans' Court,,DEM,Martin A. Radinsky,474,117,126,19,212
+Worcester,003-002,Judge Orphans' Court,,REP,Mary F. Burgess,784,193,92,22,477
+Worcester,003-002,Judge Orphans' Court,,REP,Cheryl K. Jacobs,688,171,91,20,406
+Worcester,003-002,Judge Orphans' Court,,REP,"John Simms, III",708,181,80,16,431
+Worcester,003-002,Judge Orphans' Court,,,Other Write-Ins,6,1,2,0,3
+Worcester,003-002,Sheriff,,REP,Matt Crisafulli,1021,272,118,28,603
+Worcester,003-002,Sheriff,,,Other Write-Ins,17,3,6,0,8
+Worcester,003-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,64,18,9,6,31
+Worcester,003-003,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,67,16,3,3,45
+Worcester,003-003,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,0,0,0,0,0
+Worcester,003-003,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,5,1,0,2,2
+Worcester,003-003,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Worcester,003-003,Comptroller,,DEM,Brooke Elizabeth Lierman,71,20,9,8,34
+Worcester,003-003,Comptroller,,REP,Sonya Dunn,61,15,1,3,42
+Worcester,003-003,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Worcester,003-003,Attorney General,,DEM,Anthony G. Brown,74,21,9,8,36
+Worcester,003-003,Attorney General,,REP,"James B. Rutledge, III",61,14,2,3,42
+Worcester,003-003,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Worcester,003-003,U.S. Congress,01,DEM,Dan Schwartz,76,22,10,8,36
+Worcester,003-003,U.S. Congress,01,REP,Andy Harris,59,13,2,3,41
+Worcester,003-003,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Worcester,003-003,U.S. Congress,01,,Other Write-Ins,1,0,0,0,1
+Worcester,003-003,State Senator,38,DEM,Lino V. Cressotti,66,18,9,6,33
+Worcester,003-003,State Senator,38,REP,Mary Beth Carozza,71,16,3,6,46
+Worcester,003-003,State Senator,38,,Other Write-Ins,1,0,0,0,1
+Worcester,003-003,House of Delegates,38A,DEM,Shelley Johnson,72,19,9,8,36
+Worcester,003-003,House of Delegates,38A,REP,"C. L. Marshall, III",60,14,2,3,41
+Worcester,003-003,House of Delegates,38A,,Other Write-Ins,0,0,0,0,0
+Worcester,003-003,County Commissioner,003,REP,Eric Fiori,96,23,7,7,59
+Worcester,003-003,County Commissioner,003,,Other Write-Ins,5,2,0,0,3
+Worcester,003-003,Judge Circuit Court,Worcester County Circuit Court 01,JUD,Kristina Watkowski,92,19,6,8,59
+Worcester,003-003,Judge Circuit Court,Worcester County Circuit Court 01,,Other Write-Ins,3,2,0,0,1
+Worcester,003-003,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,87,23,6,7,51
+Worcester,003-003,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,23,4,3,0,16
+Worcester,003-003,State's Attorney,,REP,Kris Heiser,93,22,5,8,58
+Worcester,003-003,State's Attorney,,,Other Write-Ins,5,2,0,0,3
+Worcester,003-003,Clerk Circuit Court,,REP,Susan Richardson Braniecki,96,23,5,7,61
+Worcester,003-003,Clerk Circuit Court,,,Other Write-Ins,2,2,0,0,0
+Worcester,003-003,Register of Wills,,REP,Terri Delaney Westcott,95,22,5,7,61
+Worcester,003-003,Register of Wills,,,Other Write-Ins,2,2,0,0,0
+Worcester,003-003,Judge Orphans' Court,,DEM,Martin A. Radinsky,70,19,9,6,36
+Worcester,003-003,Judge Orphans' Court,,REP,Mary F. Burgess,62,14,1,2,45
+Worcester,003-003,Judge Orphans' Court,,REP,Cheryl K. Jacobs,52,14,2,5,31
+Worcester,003-003,Judge Orphans' Court,,REP,"John Simms, III",45,9,1,2,33
+Worcester,003-003,Judge Orphans' Court,,,Other Write-Ins,0,0,0,0,0
+Worcester,003-003,Sheriff,,REP,Matt Crisafulli,95,24,7,9,55
+Worcester,003-003,Sheriff,,,Other Write-Ins,5,1,0,0,4
+Worcester,004-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,375,59,101,10,205
+Worcester,004-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,597,68,74,13,442
+Worcester,004-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,21,3,4,2,12
+Worcester,004-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,21,3,2,1,15
+Worcester,004-001,Governor / Lt. Governor,,,Other Write-Ins,1,1,0,0,0
+Worcester,004-001,Comptroller,,DEM,Brooke Elizabeth Lierman,428,70,102,15,241
+Worcester,004-001,Comptroller,,REP,Sonya Dunn,570,62,71,11,426
+Worcester,004-001,Comptroller,,,Other Write-Ins,1,0,0,0,1
+Worcester,004-001,Attorney General,,DEM,Anthony G. Brown,416,71,99,13,233
+Worcester,004-001,Attorney General,,REP,"James B. Rutledge, III",593,61,81,13,438
+Worcester,004-001,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Worcester,004-001,U.S. Congress,01,DEM,Dan Schwartz,449,71,104,15,259
+Worcester,004-001,U.S. Congress,01,REP,Andy Harris,572,63,79,11,419
+Worcester,004-001,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Worcester,004-001,U.S. Congress,01,,Other Write-Ins,2,0,1,0,1
+Worcester,004-001,State Senator,38,DEM,Lino V. Cressotti,335,59,88,12,176
+Worcester,004-001,State Senator,38,REP,Mary Beth Carozza,683,75,95,13,500
+Worcester,004-001,State Senator,38,,Other Write-Ins,1,0,0,0,1
+Worcester,004-001,House of Delegates,38A,DEM,Shelley Johnson,392,65,96,12,219
+Worcester,004-001,House of Delegates,38A,REP,"C. L. Marshall, III",618,68,84,12,454
+Worcester,004-001,House of Delegates,38A,,Other Write-Ins,0,0,0,0,0
+Worcester,004-001,County Commissioner,004,REP,Steve Green,770,92,115,17,546
+Worcester,004-001,County Commissioner,004,,Other Write-Ins,22,4,4,3,11
+Worcester,004-001,Judge Circuit Court,Worcester County Circuit Court 01,JUD,Kristina Watkowski,748,95,135,18,500
+Worcester,004-001,Judge Circuit Court,Worcester County Circuit Court 01,,Other Write-Ins,2,0,0,0,2
+Worcester,004-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,738,96,139,16,487
+Worcester,004-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,128,20,18,3,87
+Worcester,004-001,State's Attorney,,REP,Kris Heiser,773,91,120,17,545
+Worcester,004-001,State's Attorney,,,Other Write-Ins,25,5,3,2,15
+Worcester,004-001,Clerk Circuit Court,,REP,Susan Richardson Braniecki,780,93,119,16,552
+Worcester,004-001,Clerk Circuit Court,,,Other Write-Ins,18,2,5,3,8
+Worcester,004-001,Register of Wills,,REP,Terri Delaney Westcott,797,93,123,17,564
+Worcester,004-001,Register of Wills,,,Other Write-Ins,12,2,3,2,5
+Worcester,004-001,Judge Orphans' Court,,DEM,Martin A. Radinsky,413,69,102,13,229
+Worcester,004-001,Judge Orphans' Court,,REP,Mary F. Burgess,538,61,80,8,389
+Worcester,004-001,Judge Orphans' Court,,REP,Cheryl K. Jacobs,478,53,78,11,336
+Worcester,004-001,Judge Orphans' Court,,REP,"John Simms, III",479,56,75,12,336
+Worcester,004-001,Judge Orphans' Court,,,Other Write-Ins,5,2,0,0,3
+Worcester,004-001,Sheriff,,REP,Matt Crisafulli,801,96,123,17,565
+Worcester,004-001,Sheriff,,,Other Write-Ins,22,5,6,3,8
+Worcester,004-001,Board of Education,004,NON,"Frederick D. Grant, Sr.",777,100,133,17,527
+Worcester,004-001,Board of Education,004,,Other Write-Ins,13,1,2,0,10
+Worcester,004-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,570,110,121,31,308
+Worcester,004-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,776,138,69,14,555
+Worcester,004-002,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,36,4,1,0,31
+Worcester,004-002,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,19,4,3,1,11
+Worcester,004-002,Governor / Lt. Governor,,,Other Write-Ins,2,0,0,0,2
+Worcester,004-002,Comptroller,,DEM,Brooke Elizabeth Lierman,642,117,129,32,364
+Worcester,004-002,Comptroller,,REP,Sonya Dunn,740,136,60,12,532
+Worcester,004-002,Comptroller,,,Other Write-Ins,1,0,0,0,1
+Worcester,004-002,Attorney General,,DEM,Anthony G. Brown,645,122,130,33,360
+Worcester,004-002,Attorney General,,REP,"James B. Rutledge, III",750,133,65,12,540
+Worcester,004-002,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Worcester,004-002,U.S. Congress,01,DEM,Dan Schwartz,680,128,135,34,383
+Worcester,004-002,U.S. Congress,01,REP,Andy Harris,724,125,64,13,522
+Worcester,004-002,U.S. Congress,01,UNA,Edward Shlikas,2,0,0,0,2
+Worcester,004-002,U.S. Congress,01,,Other Write-Ins,3,0,0,0,3
+Worcester,004-002,State Senator,38,DEM,Lino V. Cressotti,497,96,104,25,272
+Worcester,004-002,State Senator,38,REP,Mary Beth Carozza,913,161,94,22,636
+Worcester,004-002,State Senator,38,,Other Write-Ins,0,0,0,0,0
+Worcester,004-002,House of Delegates,38A,DEM,Shelley Johnson,597,115,119,32,331
+Worcester,004-002,House of Delegates,38A,REP,"C. L. Marshall, III",794,141,75,11,567
+Worcester,004-002,House of Delegates,38A,,Other Write-Ins,0,0,0,0,0
+Worcester,004-002,County Commissioner,004,REP,Steve Green,1152,213,127,31,781
+Worcester,004-002,County Commissioner,004,,Other Write-Ins,34,12,5,0,17
+Worcester,004-002,Judge Circuit Court,Worcester County Circuit Court 01,JUD,Kristina Watkowski,1038,195,135,28,680
+Worcester,004-002,Judge Circuit Court,Worcester County Circuit Court 01,,Other Write-Ins,14,3,2,0,9
+Worcester,004-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,993,194,136,33,630
+Worcester,004-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,149,30,12,1,106
+Worcester,004-002,State's Attorney,,REP,Kris Heiser,1025,192,107,27,699
+Worcester,004-002,State's Attorney,,,Other Write-Ins,44,12,5,0,27
+Worcester,004-002,Clerk Circuit Court,,REP,Susan Richardson Braniecki,1064,202,114,27,721
+Worcester,004-002,Clerk Circuit Court,,,Other Write-Ins,34,9,5,0,20
+Worcester,004-002,Register of Wills,,REP,Terri Delaney Westcott,1036,195,107,26,708
+Worcester,004-002,Register of Wills,,,Other Write-Ins,30,10,5,0,15
+Worcester,004-002,Judge Orphans' Court,,DEM,Martin A. Radinsky,614,122,117,32,343
+Worcester,004-002,Judge Orphans' Court,,REP,Mary F. Burgess,637,128,59,14,436
+Worcester,004-002,Judge Orphans' Court,,REP,Cheryl K. Jacobs,607,131,64,14,398
+Worcester,004-002,Judge Orphans' Court,,REP,"John Simms, III",706,135,72,16,483
+Worcester,004-002,Judge Orphans' Court,,,Other Write-Ins,12,0,3,0,9
+Worcester,004-002,Sheriff,,REP,Matt Crisafulli,1037,184,107,30,716
+Worcester,004-002,Sheriff,,,Other Write-Ins,37,15,4,0,18
+Worcester,004-002,Board of Education,004,NON,"Frederick D. Grant, Sr.",961,182,117,29,633
+Worcester,004-002,Board of Education,004,,Other Write-Ins,23,4,3,0,16
+Worcester,004-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,52,5,8,6,33
+Worcester,004-003,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,176,35,16,4,121
+Worcester,004-003,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,3,0,0,0,3
+Worcester,004-003,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,9,0,2,0,7
+Worcester,004-003,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Worcester,004-003,Comptroller,,DEM,Brooke Elizabeth Lierman,60,4,11,6,39
+Worcester,004-003,Comptroller,,REP,Sonya Dunn,176,35,12,4,125
+Worcester,004-003,Comptroller,,,Other Write-Ins,1,0,1,0,0
+Worcester,004-003,Attorney General,,DEM,Anthony G. Brown,64,5,9,7,43
+Worcester,004-003,Attorney General,,REP,"James B. Rutledge, III",178,35,15,4,124
+Worcester,004-003,Attorney General,,,Other Write-Ins,1,0,1,0,0
+Worcester,004-003,U.S. Congress,01,DEM,Dan Schwartz,64,6,11,7,40
+Worcester,004-003,U.S. Congress,01,REP,Andy Harris,179,34,15,4,126
+Worcester,004-003,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Worcester,004-003,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Worcester,004-003,State Senator,38,DEM,Lino V. Cressotti,48,3,8,5,32
+Worcester,004-003,State Senator,38,REP,Mary Beth Carozza,195,37,18,5,135
+Worcester,004-003,State Senator,38,,Other Write-Ins,0,0,0,0,0
+Worcester,004-003,House of Delegates,38C,REP,Wayne A. Hartman,209,37,17,5,150
+Worcester,004-003,House of Delegates,38C,,Other Write-Ins,1,0,1,0,0
+Worcester,004-003,County Commissioner,004,REP,Steve Green,208,37,18,7,146
+Worcester,004-003,County Commissioner,004,,Other Write-Ins,4,0,1,0,3
+Worcester,004-003,Judge Circuit Court,Worcester County Circuit Court 01,JUD,Kristina Watkowski,193,33,18,6,136
+Worcester,004-003,Judge Circuit Court,Worcester County Circuit Court 01,,Other Write-Ins,1,0,0,0,1
+Worcester,004-003,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,181,28,19,9,125
+Worcester,004-003,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,31,8,4,0,19
+Worcester,004-003,State's Attorney,,REP,Kris Heiser,204,37,17,6,144
+Worcester,004-003,State's Attorney,,,Other Write-Ins,4,0,1,0,3
+Worcester,004-003,Clerk Circuit Court,,REP,Susan Richardson Braniecki,208,38,17,6,147
+Worcester,004-003,Clerk Circuit Court,,,Other Write-Ins,2,0,1,0,1
+Worcester,004-003,Register of Wills,,REP,Terri Delaney Westcott,209,39,17,7,146
+Worcester,004-003,Register of Wills,,,Other Write-Ins,2,0,1,0,1
+Worcester,004-003,Judge Orphans' Court,,DEM,Martin A. Radinsky,59,6,9,5,39
+Worcester,004-003,Judge Orphans' Court,,REP,Mary F. Burgess,155,30,14,5,106
+Worcester,004-003,Judge Orphans' Court,,REP,Cheryl K. Jacobs,133,28,15,5,85
+Worcester,004-003,Judge Orphans' Court,,REP,"John Simms, III",142,31,14,4,93
+Worcester,004-003,Judge Orphans' Court,,,Other Write-Ins,0,0,0,0,0
+Worcester,004-003,Sheriff,,REP,Matt Crisafulli,211,35,20,8,148
+Worcester,004-003,Sheriff,,,Other Write-Ins,0,0,0,0,0
+Worcester,004-003,Board of Education,004,NON,"Frederick D. Grant, Sr.",181,31,15,6,129
+Worcester,004-003,Board of Education,004,,Other Write-Ins,2,0,1,0,1
+Worcester,004-004,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,201,52,36,6,107
+Worcester,004-004,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,556,75,25,16,440
+Worcester,004-004,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,17,1,2,0,14
+Worcester,004-004,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,21,2,1,0,18
+Worcester,004-004,Governor / Lt. Governor,,,Other Write-Ins,1,0,0,0,1
+Worcester,004-004,Comptroller,,DEM,Brooke Elizabeth Lierman,234,57,39,6,132
+Worcester,004-004,Comptroller,,REP,Sonya Dunn,555,72,23,16,444
+Worcester,004-004,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Worcester,004-004,Attorney General,,DEM,Anthony G. Brown,240,59,39,6,136
+Worcester,004-004,Attorney General,,REP,"James B. Rutledge, III",555,71,24,15,445
+Worcester,004-004,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Worcester,004-004,U.S. Congress,01,DEM,Dan Schwartz,249,58,38,6,147
+Worcester,004-004,U.S. Congress,01,REP,Andy Harris,550,70,27,16,437
+Worcester,004-004,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Worcester,004-004,U.S. Congress,01,,Other Write-Ins,1,0,0,0,1
+Worcester,004-004,State Senator,38,DEM,Lino V. Cressotti,179,48,32,5,94
+Worcester,004-004,State Senator,38,REP,Mary Beth Carozza,619,81,33,15,490
+Worcester,004-004,State Senator,38,,Other Write-Ins,0,0,0,0,0
+Worcester,004-004,House of Delegates,38C,REP,Wayne A. Hartman,669,94,39,16,520
+Worcester,004-004,House of Delegates,38C,,Other Write-Ins,17,6,0,0,11
+Worcester,004-004,County Commissioner,004,REP,Steve Green,661,96,39,17,509
+Worcester,004-004,County Commissioner,004,,Other Write-Ins,22,5,0,0,17
+Worcester,004-004,Judge Circuit Court,Worcester County Circuit Court 01,JUD,Kristina Watkowski,628,93,43,18,474
+Worcester,004-004,Judge Circuit Court,Worcester County Circuit Court 01,,Other Write-Ins,11,4,0,0,7
+Worcester,004-004,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,577,89,44,14,430
+Worcester,004-004,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,116,21,4,3,88
+Worcester,004-004,State's Attorney,,REP,Kris Heiser,667,94,35,17,521
+Worcester,004-004,State's Attorney,,,Other Write-Ins,14,3,0,0,11
+Worcester,004-004,Clerk Circuit Court,,REP,Susan Richardson Braniecki,667,95,36,17,519
+Worcester,004-004,Clerk Circuit Court,,,Other Write-Ins,14,4,0,0,10
+Worcester,004-004,Register of Wills,,REP,Terri Delaney Westcott,668,94,36,16,522
+Worcester,004-004,Register of Wills,,,Other Write-Ins,9,4,0,0,5
+Worcester,004-004,Judge Orphans' Court,,DEM,Martin A. Radinsky,225,56,35,6,128
+Worcester,004-004,Judge Orphans' Court,,REP,Mary F. Burgess,492,69,22,12,389
+Worcester,004-004,Judge Orphans' Court,,REP,Cheryl K. Jacobs,417,68,19,11,319
+Worcester,004-004,Judge Orphans' Court,,REP,"John Simms, III",465,72,25,15,353
+Worcester,004-004,Judge Orphans' Court,,,Other Write-Ins,7,5,0,0,2
+Worcester,004-004,Sheriff,,REP,Matt Crisafulli,679,93,44,18,524
+Worcester,004-004,Sheriff,,,Other Write-Ins,11,3,0,0,8
+Worcester,004-004,Board of Education,004,NON,"Frederick D. Grant, Sr.",598,91,40,16,451
+Worcester,004-004,Board of Education,004,,Other Write-Ins,11,4,0,0,7
+Worcester,005-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,908,267,330,40,271
+Worcester,005-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,1187,341,158,27,661
+Worcester,005-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,28,9,6,1,12
+Worcester,005-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,42,14,9,0,19
+Worcester,005-001,Governor / Lt. Governor,,,Other Write-Ins,4,2,1,0,1
+Worcester,005-001,Comptroller,,DEM,Brooke Elizabeth Lierman,993,295,347,42,309
+Worcester,005-001,Comptroller,,REP,Sonya Dunn,1142,336,148,28,630
+Worcester,005-001,Comptroller,,,Other Write-Ins,1,0,0,0,1
+Worcester,005-001,Attorney General,,DEM,Anthony G. Brown,1003,294,354,39,316
+Worcester,005-001,Attorney General,,REP,"James B. Rutledge, III",1160,340,157,28,635
+Worcester,005-001,Attorney General,,,Other Write-Ins,1,0,0,0,1
+Worcester,005-001,U.S. Congress,01,DEM,Dan Schwartz,1056,304,366,45,341
+Worcester,005-001,U.S. Congress,01,REP,Andy Harris,1124,330,151,26,617
+Worcester,005-001,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Worcester,005-001,U.S. Congress,01,,Other Write-Ins,3,2,1,0,0
+Worcester,005-001,State Senator,38,DEM,Lino V. Cressotti,813,241,282,33,257
+Worcester,005-001,State Senator,38,REP,Mary Beth Carozza,1366,396,232,37,701
+Worcester,005-001,State Senator,38,,Other Write-Ins,0,0,0,0,0
+Worcester,005-001,House of Delegates,38C,REP,Wayne A. Hartman,1491,424,257,41,769
+Worcester,005-001,House of Delegates,38C,,Other Write-Ins,45,19,4,4,18
+Worcester,005-001,County Commissioner,005,DEM,Vicky A. Wallace,907,263,327,36,281
+Worcester,005-001,County Commissioner,005,REP,Joe Schanno,1245,370,178,32,665
+Worcester,005-001,County Commissioner,005,,Other Write-Ins,2,1,0,0,1
+Worcester,005-001,Judge Circuit Court,Worcester County Circuit Court 01,JUD,Kristina Watkowski,1527,431,326,50,720
+Worcester,005-001,Judge Circuit Court,Worcester County Circuit Court 01,,Other Write-Ins,21,6,2,3,10
+Worcester,005-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,1506,438,355,46,667
+Worcester,005-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,266,88,22,10,146
+Worcester,005-001,State's Attorney,,REP,Kris Heiser,1512,427,262,43,780
+Worcester,005-001,State's Attorney,,,Other Write-Ins,42,18,4,3,17
+Worcester,005-001,Clerk Circuit Court,,REP,Susan Richardson Braniecki,1524,435,262,44,783
+Worcester,005-001,Clerk Circuit Court,,,Other Write-Ins,28,10,3,2,13
+Worcester,005-001,Register of Wills,,REP,Terri Delaney Westcott,1528,439,266,44,779
+Worcester,005-001,Register of Wills,,,Other Write-Ins,28,11,3,2,12
+Worcester,005-001,Judge Orphans' Court,,DEM,Martin A. Radinsky,1004,287,350,43,324
+Worcester,005-001,Judge Orphans' Court,,REP,Mary F. Burgess,1118,330,180,31,577
+Worcester,005-001,Judge Orphans' Court,,REP,Cheryl K. Jacobs,1067,347,186,24,510
+Worcester,005-001,Judge Orphans' Court,,REP,"John Simms, III",971,298,141,21,511
+Worcester,005-001,Judge Orphans' Court,,,Other Write-Ins,12,4,0,0,8
+Worcester,005-001,Sheriff,,REP,Matt Crisafulli,1468,420,272,43,733
+Worcester,005-001,Sheriff,,,Other Write-Ins,32,14,2,3,13
+Worcester,005-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,751,189,210,29,323
+Worcester,005-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,1002,190,99,23,690
+Worcester,005-002,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,29,7,5,1,16
+Worcester,005-002,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,46,12,9,4,21
+Worcester,005-002,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Worcester,005-002,Comptroller,,DEM,Brooke Elizabeth Lierman,833,211,228,33,361
+Worcester,005-002,Comptroller,,REP,Sonya Dunn,977,187,92,24,674
+Worcester,005-002,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Worcester,005-002,Attorney General,,DEM,Anthony G. Brown,847,215,233,35,364
+Worcester,005-002,Attorney General,,REP,"James B. Rutledge, III",978,186,95,22,675
+Worcester,005-002,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Worcester,005-002,U.S. Congress,01,DEM,Dan Schwartz,887,228,225,35,399
+Worcester,005-002,U.S. Congress,01,REP,Andy Harris,946,171,100,22,653
+Worcester,005-002,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Worcester,005-002,U.S. Congress,01,,Other Write-Ins,2,1,1,0,0
+Worcester,005-002,State Senator,38,DEM,Lino V. Cressotti,732,191,202,33,306
+Worcester,005-002,State Senator,38,REP,Mary Beth Carozza,1100,210,125,25,740
+Worcester,005-002,State Senator,38,,Other Write-Ins,1,0,0,0,1
+Worcester,005-002,House of Delegates,38C,REP,Wayne A. Hartman,1265,251,149,35,830
+Worcester,005-002,House of Delegates,38C,,Other Write-Ins,53,19,10,2,22
+Worcester,005-002,County Commissioner,005,DEM,Vicky A. Wallace,781,201,216,36,328
+Worcester,005-002,County Commissioner,005,REP,Joe Schanno,1045,200,109,22,714
+Worcester,005-002,County Commissioner,005,,Other Write-Ins,3,0,0,0,3
+Worcester,005-002,Judge Circuit Court,Worcester County Circuit Court 01,JUD,Kristina Watkowski,1306,271,209,41,785
+Worcester,005-002,Judge Circuit Court,Worcester County Circuit Court 01,,Other Write-Ins,21,7,1,0,13
+Worcester,005-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,1281,283,225,34,739
+Worcester,005-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,224,50,20,8,146
+Worcester,005-002,State's Attorney,,REP,Kris Heiser,1284,260,155,39,830
+Worcester,005-002,State's Attorney,,,Other Write-Ins,45,15,3,2,25
+Worcester,005-002,Clerk Circuit Court,,REP,Susan Richardson Braniecki,1278,263,152,37,826
+Worcester,005-002,Clerk Circuit Court,,,Other Write-Ins,32,11,2,1,18
+Worcester,005-002,Register of Wills,,REP,Terri Delaney Westcott,1280,262,156,37,825
+Worcester,005-002,Register of Wills,,,Other Write-Ins,28,8,4,1,15
+Worcester,005-002,Judge Orphans' Court,,DEM,Martin A. Radinsky,830,212,223,34,361
+Worcester,005-002,Judge Orphans' Court,,REP,Mary F. Burgess,956,202,125,20,609
+Worcester,005-002,Judge Orphans' Court,,REP,Cheryl K. Jacobs,898,188,119,21,570
+Worcester,005-002,Judge Orphans' Court,,REP,"John Simms, III",783,161,88,20,514
+Worcester,005-002,Judge Orphans' Court,,,Other Write-Ins,9,0,2,0,7
+Worcester,005-002,Sheriff,,REP,Matt Crisafulli,1275,262,162,37,814
+Worcester,005-002,Sheriff,,,Other Write-Ins,28,7,2,1,18
+Worcester,006-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,915,247,277,38,353
+Worcester,006-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,1585,404,200,50,931
+Worcester,006-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,40,3,10,3,24
+Worcester,006-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,40,8,4,1,27
+Worcester,006-001,Governor / Lt. Governor,,,Other Write-Ins,4,1,2,0,1
+Worcester,006-001,Comptroller,,DEM,Brooke Elizabeth Lierman,1025,262,300,41,422
+Worcester,006-001,Comptroller,,REP,Sonya Dunn,1524,390,189,46,899
+Worcester,006-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Worcester,006-001,Attorney General,,DEM,Anthony G. Brown,1027,264,305,43,415
+Worcester,006-001,Attorney General,,REP,"James B. Rutledge, III",1548,396,192,46,914
+Worcester,006-001,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Worcester,006-001,U.S. Congress,01,DEM,Dan Schwartz,1076,273,316,44,443
+Worcester,006-001,U.S. Congress,01,REP,Andy Harris,1517,390,186,46,895
+Worcester,006-001,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Worcester,006-001,U.S. Congress,01,,Other Write-Ins,1,0,1,0,0
+Worcester,006-001,State Senator,38,DEM,Lino V. Cressotti,877,229,260,40,348
+Worcester,006-001,State Senator,38,REP,Mary Beth Carozza,1700,433,238,51,978
+Worcester,006-001,State Senator,38,,Other Write-Ins,3,0,1,0,2
+Worcester,006-001,House of Delegates,38C,REP,Wayne A. Hartman,1877,467,271,59,1080
+Worcester,006-001,House of Delegates,38C,,Other Write-Ins,51,15,8,2,26
+Worcester,006-001,County Commissioner,006,REP,Lou H. Taylor,1886,484,283,53,1066
+Worcester,006-001,County Commissioner,006,,Other Write-Ins,57,10,14,1,32
+Worcester,006-001,Judge Circuit Court,Worcester County Circuit Court 01,JUD,Kristina Watkowski,1814,456,305,57,996
+Worcester,006-001,Judge Circuit Court,Worcester County Circuit Court 01,,Other Write-Ins,19,4,2,0,13
+Worcester,006-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,1769,466,314,51,938
+Worcester,006-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,329,96,36,11,186
+Worcester,006-001,State's Attorney,,REP,Kris Heiser,1882,477,274,59,1072
+Worcester,006-001,State's Attorney,,,Other Write-Ins,34,9,3,1,21
+Worcester,006-001,Clerk Circuit Court,,REP,Susan Richardson Braniecki,1888,470,273,58,1087
+Worcester,006-001,Clerk Circuit Court,,,Other Write-Ins,29,8,3,0,18
+Worcester,006-001,Register of Wills,,REP,Terri Delaney Westcott,1887,476,275,58,1078
+Worcester,006-001,Register of Wills,,,Other Write-Ins,24,9,3,0,12
+Worcester,006-001,Judge Orphans' Court,,DEM,Martin A. Radinsky,1006,260,289,43,414
+Worcester,006-001,Judge Orphans' Court,,REP,Mary F. Burgess,1447,397,193,46,811
+Worcester,006-001,Judge Orphans' Court,,REP,Cheryl K. Jacobs,1402,381,212,48,761
+Worcester,006-001,Judge Orphans' Court,,REP,"John Simms, III",1202,334,160,32,676
+Worcester,006-001,Judge Orphans' Court,,,Other Write-Ins,11,5,1,0,5
+Worcester,006-001,Sheriff,,REP,Matt Crisafulli,1935,488,287,62,1098
+Worcester,006-001,Sheriff,,,Other Write-Ins,29,9,3,1,16
+Worcester,006-001,Board of Education,006,NON,Kathy Cater,937,248,193,33,463
+Worcester,006-001,Board of Education,006,NON,Jackie Cutlip,1208,310,180,27,691
+Worcester,006-001,Board of Education,006,,Other Write-Ins,8,1,1,1,5
+Worcester,006-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,81,22,23,7,29
+Worcester,006-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,219,62,12,3,142
+Worcester,006-002,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,6,1,1,0,4
+Worcester,006-002,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,3,1,1,0,1
+Worcester,006-002,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Worcester,006-002,Comptroller,,DEM,Brooke Elizabeth Lierman,97,24,28,8,37
+Worcester,006-002,Comptroller,,REP,Sonya Dunn,212,61,12,2,137
+Worcester,006-002,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Worcester,006-002,Attorney General,,DEM,Anthony G. Brown,94,25,27,6,36
+Worcester,006-002,Attorney General,,REP,"James B. Rutledge, III",215,61,13,4,137
+Worcester,006-002,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Worcester,006-002,U.S. Congress,01,DEM,Dan Schwartz,106,30,29,7,40
+Worcester,006-002,U.S. Congress,01,REP,Andy Harris,205,56,11,3,135
+Worcester,006-002,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Worcester,006-002,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Worcester,006-002,State Senator,38,DEM,Lino V. Cressotti,80,20,21,6,33
+Worcester,006-002,State Senator,38,REP,Mary Beth Carozza,230,66,16,4,144
+Worcester,006-002,State Senator,38,,Other Write-Ins,0,0,0,0,0
+Worcester,006-002,House of Delegates,38C,REP,Wayne A. Hartman,246,71,21,4,150
+Worcester,006-002,House of Delegates,38C,,Other Write-Ins,10,1,3,2,4
+Worcester,006-002,County Commissioner,006,REP,Lou H. Taylor,235,65,27,4,139
+Worcester,006-002,County Commissioner,006,,Other Write-Ins,12,3,2,2,5
+Worcester,006-002,Judge Circuit Court,Worcester County Circuit Court 01,JUD,Kristina Watkowski,224,68,25,7,124
+Worcester,006-002,Judge Circuit Court,Worcester County Circuit Court 01,,Other Write-Ins,4,1,1,0,2
+Worcester,006-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,208,69,26,7,106
+Worcester,006-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,43,5,4,1,33
+Worcester,006-002,State's Attorney,,REP,Kris Heiser,249,72,24,5,148
+Worcester,006-002,State's Attorney,,,Other Write-Ins,6,4,1,0,1
+Worcester,006-002,Clerk Circuit Court,,REP,Susan Richardson Braniecki,249,71,24,5,149
+Worcester,006-002,Clerk Circuit Court,,,Other Write-Ins,3,1,1,0,1
+Worcester,006-002,Register of Wills,,REP,Terri Delaney Westcott,246,70,23,5,148
+Worcester,006-002,Register of Wills,,,Other Write-Ins,1,0,0,0,1
+Worcester,006-002,Judge Orphans' Court,,DEM,Martin A. Radinsky,91,22,25,6,38
+Worcester,006-002,Judge Orphans' Court,,REP,Mary F. Burgess,165,50,13,4,98
+Worcester,006-002,Judge Orphans' Court,,REP,Cheryl K. Jacobs,143,42,18,3,80
+Worcester,006-002,Judge Orphans' Court,,REP,"John Simms, III",162,48,15,4,95
+Worcester,006-002,Judge Orphans' Court,,,Other Write-Ins,2,0,0,0,2
+Worcester,006-002,Sheriff,,REP,Matt Crisafulli,260,73,28,5,154
+Worcester,006-002,Sheriff,,,Other Write-Ins,2,0,0,0,2
+Worcester,006-002,Board of Education,006,NON,Kathy Cater,107,31,20,5,51
+Worcester,006-002,Board of Education,006,NON,Jackie Cutlip,153,42,8,2,101
+Worcester,006-002,Board of Education,006,,Other Write-Ins,1,0,0,0,1
+Worcester,006-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,391,103,89,20,179
+Worcester,006-003,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,829,167,51,11,600
+Worcester,006-003,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,19,1,1,3,14
+Worcester,006-003,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,22,3,1,0,18
+Worcester,006-003,Governor / Lt. Governor,,,Other Write-Ins,2,0,1,0,1
+Worcester,006-003,Comptroller,,DEM,Brooke Elizabeth Lierman,434,111,89,20,214
+Worcester,006-003,Comptroller,,REP,Sonya Dunn,803,160,54,12,577
+Worcester,006-003,Comptroller,,,Other Write-Ins,3,1,0,0,2
+Worcester,006-003,Attorney General,,DEM,Anthony G. Brown,436,109,87,23,217
+Worcester,006-003,Attorney General,,REP,"James B. Rutledge, III",818,162,59,11,586
+Worcester,006-003,Attorney General,,,Other Write-Ins,1,0,0,0,1
+Worcester,006-003,U.S. Congress,01,DEM,Dan Schwartz,465,115,91,23,236
+Worcester,006-003,U.S. Congress,01,REP,Andy Harris,801,158,55,11,577
+Worcester,006-003,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Worcester,006-003,U.S. Congress,01,,Other Write-Ins,3,2,0,0,1
+Worcester,006-003,State Senator,38,DEM,Lino V. Cressotti,355,87,76,20,172
+Worcester,006-003,State Senator,38,REP,Mary Beth Carozza,907,183,70,13,641
+Worcester,006-003,State Senator,38,,Other Write-Ins,1,1,0,0,0
+Worcester,006-003,House of Delegates,38C,REP,Wayne A. Hartman,983,201,84,18,680
+Worcester,006-003,House of Delegates,38C,,Other Write-Ins,37,15,6,0,16
+Worcester,006-003,County Commissioner,006,REP,Lou H. Taylor,971,202,94,18,657
+Worcester,006-003,County Commissioner,006,,Other Write-Ins,47,12,8,1,26
+Worcester,006-003,Judge Circuit Court,Worcester County Circuit Court 01,JUD,Kristina Watkowski,937,197,98,20,622
+Worcester,006-003,Judge Circuit Court,Worcester County Circuit Court 01,,Other Write-Ins,22,9,2,0,11
+Worcester,006-003,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,879,184,100,19,576
+Worcester,006-003,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,166,41,12,4,109
+Worcester,006-003,State's Attorney,,REP,Kris Heiser,987,200,85,17,685
+Worcester,006-003,State's Attorney,,,Other Write-Ins,26,11,3,1,11
+Worcester,006-003,Clerk Circuit Court,,REP,Susan Richardson Braniecki,1006,209,88,17,692
+Worcester,006-003,Clerk Circuit Court,,,Other Write-Ins,20,7,3,0,10
+Worcester,006-003,Register of Wills,,REP,Terri Delaney Westcott,997,210,88,16,683
+Worcester,006-003,Register of Wills,,,Other Write-Ins,16,7,2,0,7
+Worcester,006-003,Judge Orphans' Court,,DEM,Martin A. Radinsky,442,109,87,22,224
+Worcester,006-003,Judge Orphans' Court,,REP,Mary F. Burgess,720,147,53,12,508
+Worcester,006-003,Judge Orphans' Court,,REP,Cheryl K. Jacobs,607,123,53,10,421
+Worcester,006-003,Judge Orphans' Court,,REP,"John Simms, III",641,129,52,7,453
+Worcester,006-003,Judge Orphans' Court,,,Other Write-Ins,9,8,0,0,1
+Worcester,006-003,Sheriff,,REP,Matt Crisafulli,998,211,87,20,680
+Worcester,006-003,Sheriff,,,Other Write-Ins,26,8,3,0,15
+Worcester,006-003,Board of Education,006,NON,Kathy Cater,572,139,80,16,337
+Worcester,006-003,Board of Education,006,NON,Jackie Cutlip,545,100,31,13,401
+Worcester,006-003,Board of Education,006,,Other Write-Ins,5,2,0,0,3
+Worcester,007-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,1202,308,371,81,442
+Worcester,007-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,2200,541,302,80,1277
+Worcester,007-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,44,7,7,0,30
+Worcester,007-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,54,17,8,3,26
+Worcester,007-001,Governor / Lt. Governor,,,Other Write-Ins,5,1,2,0,2
+Worcester,007-001,Comptroller,,DEM,Brooke Elizabeth Lierman,1346,340,398,90,518
+Worcester,007-001,Comptroller,,REP,Sonya Dunn,2089,529,285,76,1199
+Worcester,007-001,Comptroller,,,Other Write-Ins,4,1,0,0,3
+Worcester,007-001,Attorney General,,DEM,Anthony G. Brown,1349,334,400,83,532
+Worcester,007-001,Attorney General,,REP,"James B. Rutledge, III",2139,547,293,82,1217
+Worcester,007-001,Attorney General,,,Other Write-Ins,4,1,0,0,3
+Worcester,007-001,U.S. Congress,01,DEM,Dan Schwartz,1427,354,417,86,570
+Worcester,007-001,U.S. Congress,01,REP,Andy Harris,2091,528,285,74,1204
+Worcester,007-001,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Worcester,007-001,U.S. Congress,01,,Other Write-Ins,4,0,1,0,3
+Worcester,007-001,State Senator,38,DEM,Lino V. Cressotti,1140,287,364,73,416
+Worcester,007-001,State Senator,38,REP,Mary Beth Carozza,2370,595,333,82,1360
+Worcester,007-001,State Senator,38,,Other Write-Ins,4,1,0,0,3
+Worcester,007-001,House of Delegates,38C,REP,Wayne A. Hartman,2583,650,377,94,1462
+Worcester,007-001,House of Delegates,38C,,Other Write-Ins,87,24,23,7,33
+Worcester,007-001,County Commissioner,007,REP,Joseph M. Mitrecic,2606,656,394,88,1468
+Worcester,007-001,County Commissioner,007,,Other Write-Ins,83,22,20,5,36
+Worcester,007-001,Judge Circuit Court,Worcester County Circuit Court 01,JUD,Kristina Watkowski,2398,640,425,99,1234
+Worcester,007-001,Judge Circuit Court,Worcester County Circuit Court 01,,Other Write-Ins,26,6,7,0,13
+Worcester,007-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,2341,612,453,96,1180
+Worcester,007-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,485,121,70,23,271
+Worcester,007-001,State's Attorney,,REP,Kris Heiser,2603,652,390,95,1466
+Worcester,007-001,State's Attorney,,,Other Write-Ins,73,22,19,6,26
+Worcester,007-001,Clerk Circuit Court,,REP,Susan Richardson Braniecki,2604,659,383,97,1465
+Worcester,007-001,Clerk Circuit Court,,,Other Write-Ins,64,17,17,5,25
+Worcester,007-001,Register of Wills,,REP,Terri Delaney Westcott,2578,660,382,96,1440
+Worcester,007-001,Register of Wills,,,Other Write-Ins,60,16,18,5,21
+Worcester,007-001,Judge Orphans' Court,,DEM,Martin A. Radinsky,1334,342,388,79,525
+Worcester,007-001,Judge Orphans' Court,,REP,Mary F. Burgess,2048,522,315,70,1141
+Worcester,007-001,Judge Orphans' Court,,REP,Cheryl K. Jacobs,1855,493,305,64,993
+Worcester,007-001,Judge Orphans' Court,,REP,"John Simms, III",1799,461,264,58,1016
+Worcester,007-001,Judge Orphans' Court,,,Other Write-Ins,38,4,14,0,20
+Worcester,007-001,Sheriff,,REP,Matt Crisafulli,2582,658,388,95,1441
+Worcester,007-001,Sheriff,,,Other Write-Ins,59,16,16,6,21
+Worcester,007-001,Board of Education,007,NON,Todd A. Ferrante,2435,637,425,94,1279
+Worcester,007-001,Board of Education,007,,Other Write-Ins,37,9,10,0,18
+Worcester,001-001,Ballot Question 1,,,Yes,1115,86,193,37,799
+Worcester,001-001,Ballot Question 1,,,No,627,58,67,20,482
+Worcester,001-001,Ballot Question 2,,,Yes,924,74,183,35,632
+Worcester,001-001,Ballot Question 2,,,No,802,68,74,23,637
+Worcester,001-001,Ballot Question 3,,,Yes,749,59,152,36,502
+Worcester,001-001,Ballot Question 3,,,No,1047,85,104,26,832
+Worcester,001-002,Ballot Question 1,,,Yes,353,32,68,9,244
+Worcester,001-002,Ballot Question 1,,,No,237,23,10,3,201
+Worcester,001-002,Ballot Question 2,,,Yes,273,30,54,7,182
+Worcester,001-002,Ballot Question 2,,,No,308,24,22,3,259
+Worcester,001-002,Ballot Question 3,,,Yes,203,24,54,5,120
+Worcester,001-002,Ballot Question 3,,,No,409,30,22,6,351
+Worcester,001-003,Ballot Question 1,,,Yes,66,6,10,5,45
+Worcester,001-003,Ballot Question 1,,,No,65,2,3,0,60
+Worcester,001-003,Ballot Question 2,,,Yes,49,5,6,4,34
+Worcester,001-003,Ballot Question 2,,,No,77,3,4,1,69
+Worcester,001-003,Ballot Question 3,,,Yes,33,3,2,6,22
+Worcester,001-003,Ballot Question 3,,,No,101,6,7,0,88
+Worcester,001-004,Ballot Question 1,,,Yes,208,23,49,23,113
+Worcester,001-004,Ballot Question 1,,,No,142,21,10,4,107
+Worcester,001-004,Ballot Question 2,,,Yes,145,15,31,20,79
+Worcester,001-004,Ballot Question 2,,,No,204,29,25,7,143
+Worcester,001-004,Ballot Question 3,,,Yes,86,9,35,11,31
+Worcester,001-004,Ballot Question 3,,,No,283,37,26,18,202
+Worcester,002-001,Ballot Question 1,,,Yes,261,26,27,31,177
+Worcester,002-001,Ballot Question 1,,,No,63,6,5,6,46
+Worcester,002-001,Ballot Question 2,,,Yes,211,17,26,23,145
+Worcester,002-001,Ballot Question 2,,,No,113,16,8,14,75
+Worcester,002-001,Ballot Question 3,,,Yes,206,21,23,23,139
+Worcester,002-001,Ballot Question 3,,,No,128,12,10,13,93
+Worcester,002-002,Ballot Question 1,,,Yes,452,38,94,10,310
+Worcester,002-002,Ballot Question 1,,,No,133,18,8,2,105
+Worcester,002-002,Ballot Question 2,,,Yes,386,32,83,8,263
+Worcester,002-002,Ballot Question 2,,,No,192,21,18,5,148
+Worcester,002-002,Ballot Question 3,,,Yes,375,37,71,11,256
+Worcester,002-002,Ballot Question 3,,,No,246,23,31,3,189
+Worcester,002-003,Ballot Question 1,,,Yes,162,21,18,8,115
+Worcester,002-003,Ballot Question 1,,,No,111,17,6,0,88
+Worcester,002-003,Ballot Question 2,,,Yes,140,18,18,6,98
+Worcester,002-003,Ballot Question 2,,,No,130,20,6,2,102
+Worcester,002-003,Ballot Question 3,,,Yes,81,11,13,8,49
+Worcester,002-003,Ballot Question 3,,,No,200,27,12,0,161
+Worcester,002-004,Ballot Question 1,,,Yes,222,43,31,21,127
+Worcester,002-004,Ballot Question 1,,,No,59,12,3,2,42
+Worcester,002-004,Ballot Question 2,,,Yes,197,41,31,18,107
+Worcester,002-004,Ballot Question 2,,,No,84,14,5,4,61
+Worcester,002-004,Ballot Question 3,,,Yes,198,41,23,15,119
+Worcester,002-004,Ballot Question 3,,,No,109,18,13,9,69
+Worcester,002-005,Ballot Question 1,,,Yes,631,110,81,20,420
+Worcester,002-005,Ballot Question 1,,,No,220,57,19,8,136
+Worcester,002-005,Ballot Question 2,,,Yes,539,89,69,16,365
+Worcester,002-005,Ballot Question 2,,,No,300,76,26,10,188
+Worcester,002-005,Ballot Question 3,,,Yes,517,82,66,19,350
+Worcester,002-005,Ballot Question 3,,,No,368,91,31,9,237
+Worcester,003-001,Ballot Question 1,,,Yes,1258,286,226,45,701
+Worcester,003-001,Ballot Question 1,,,No,1008,247,108,14,639
+Worcester,003-001,Ballot Question 2,,,Yes,1082,249,216,34,583
+Worcester,003-001,Ballot Question 2,,,No,1162,285,105,25,747
+Worcester,003-001,Ballot Question 3,,,Yes,724,162,175,30,357
+Worcester,003-001,Ballot Question 3,,,No,1625,385,158,32,1050
+Worcester,003-002,Ballot Question 1,,,Yes,722,181,128,33,380
+Worcester,003-002,Ballot Question 1,,,No,494,132,55,5,302
+Worcester,003-002,Ballot Question 2,,,Yes,625,155,123,27,320
+Worcester,003-002,Ballot Question 2,,,No,590,156,63,10,361
+Worcester,003-002,Ballot Question 3,,,Yes,453,119,108,19,207
+Worcester,003-002,Ballot Question 3,,,No,818,198,81,19,520
+Worcester,003-003,Ballot Question 1,,,Yes,103,26,9,9,59
+Worcester,003-003,Ballot Question 1,,,No,26,5,3,2,16
+Worcester,003-003,Ballot Question 2,,,Yes,83,23,11,6,43
+Worcester,003-003,Ballot Question 2,,,No,43,9,1,3,30
+Worcester,003-003,Ballot Question 3,,,Yes,77,23,9,5,40
+Worcester,003-003,Ballot Question 3,,,No,52,12,2,3,35
+Worcester,004-001,Ballot Question 1,,,Yes,597,76,122,20,379
+Worcester,004-001,Ballot Question 1,,,No,347,53,37,5,252
+Worcester,004-001,Ballot Question 2,,,Yes,520,66,123,14,317
+Worcester,004-001,Ballot Question 2,,,No,414,60,39,12,303
+Worcester,004-001,Ballot Question 3,,,Yes,369,50,87,12,220
+Worcester,004-001,Ballot Question 3,,,No,610,75,78,14,443
+Worcester,004-002,Ballot Question 1,,,Yes,861,161,134,34,532
+Worcester,004-002,Ballot Question 1,,,No,441,84,37,6,314
+Worcester,004-002,Ballot Question 2,,,Yes,722,137,117,31,437
+Worcester,004-002,Ballot Question 2,,,No,559,107,48,10,394
+Worcester,004-002,Ballot Question 3,,,Yes,538,110,96,25,307
+Worcester,004-002,Ballot Question 3,,,No,813,139,75,17,582
+Worcester,004-003,Ballot Question 1,,,Yes,136,27,13,8,88
+Worcester,004-003,Ballot Question 1,,,No,89,13,10,2,64
+Worcester,004-003,Ballot Question 2,,,Yes,104,17,12,7,68
+Worcester,004-003,Ballot Question 2,,,No,120,22,11,3,84
+Worcester,004-003,Ballot Question 3,,,Yes,59,8,9,4,38
+Worcester,004-003,Ballot Question 3,,,No,173,32,14,5,122
+Worcester,004-004,Ballot Question 1,,,Yes,403,72,36,15,280
+Worcester,004-004,Ballot Question 1,,,No,340,50,15,6,269
+Worcester,004-004,Ballot Question 2,,,Yes,330,57,36,9,228
+Worcester,004-004,Ballot Question 2,,,No,408,65,14,11,318
+Worcester,004-004,Ballot Question 3,,,Yes,217,42,24,7,144
+Worcester,004-004,Ballot Question 3,,,No,546,81,29,14,422
+Worcester,005-001,Ballot Question 1,,,Yes,1279,348,355,44,532
+Worcester,005-001,Ballot Question 1,,,No,743,241,114,20,368
+Worcester,005-001,Ballot Question 2,,,Yes,1081,289,332,41,419
+Worcester,005-001,Ballot Question 2,,,No,926,290,139,20,477
+Worcester,005-001,Ballot Question 3,,,Yes,900,253,296,37,314
+Worcester,005-001,Ballot Question 3,,,No,1187,356,179,28,624
+Worcester,005-002,Ballot Question 1,,,Yes,1065,243,209,37,576
+Worcester,005-002,Ballot Question 1,,,No,635,127,83,18,407
+Worcester,005-002,Ballot Question 2,,,Yes,927,230,204,32,461
+Worcester,005-002,Ballot Question 2,,,No,747,142,76,20,509
+Worcester,005-002,Ballot Question 3,,,Yes,702,174,162,29,337
+Worcester,005-002,Ballot Question 3,,,No,1047,209,120,26,692
+Worcester,006-001,Ballot Question 1,,,Yes,1451,350,314,50,737
+Worcester,006-001,Ballot Question 1,,,No,962,283,132,31,516
+Worcester,006-001,Ballot Question 2,,,Yes,1212,299,287,46,580
+Worcester,006-001,Ballot Question 2,,,No,1173,327,144,37,665
+Worcester,006-001,Ballot Question 3,,,Yes,912,240,248,34,390
+Worcester,006-001,Ballot Question 3,,,No,1562,401,190,52,919
+Worcester,006-002,Ballot Question 1,,,Yes,153,46,24,6,77
+Worcester,006-002,Ballot Question 1,,,No,133,35,12,3,83
+Worcester,006-002,Ballot Question 2,,,Yes,129,36,26,7,60
+Worcester,006-002,Ballot Question 2,,,No,155,43,10,2,100
+Worcester,006-002,Ballot Question 3,,,Yes,85,22,19,3,41
+Worcester,006-002,Ballot Question 3,,,No,210,60,17,6,127
+Worcester,006-003,Ballot Question 1,,,Yes,680,156,92,22,410
+Worcester,006-003,Ballot Question 1,,,No,493,107,41,9,336
+Worcester,006-003,Ballot Question 2,,,Yes,580,121,84,18,357
+Worcester,006-003,Ballot Question 2,,,No,581,138,46,10,387
+Worcester,006-003,Ballot Question 3,,,Yes,397,96,80,18,203
+Worcester,006-003,Ballot Question 3,,,No,822,168,57,13,584
+Worcester,007-001,Ballot Question 1,,,Yes,1933,459,445,101,928
+Worcester,007-001,Ballot Question 1,,,No,1302,367,196,45,694
+Worcester,007-001,Ballot Question 2,,,Yes,1634,422,396,88,728
+Worcester,007-001,Ballot Question 2,,,No,1560,403,229,55,873
+Worcester,007-001,Ballot Question 3,,,Yes,1230,318,348,72,492
+Worcester,007-001,Ballot Question 3,,,No,2093,526,279,80,1208

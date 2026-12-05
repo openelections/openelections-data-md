@@ -1,0 +1,581 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Kent,001-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,212,39,37,12,124
+Kent,001-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,399,41,17,6,335
+Kent,001-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,16,1,0,1,14
+Kent,001-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,6,1,0,2,3
+Kent,001-001,Governor / Lt. Governor,,,Other Write-Ins,2,1,0,0,1
+Kent,001-001,Comptroller,,DEM,Brooke Elizabeth Lierman,233,43,37,13,140
+Kent,001-001,Comptroller,,REP,Sonya Dunn,384,38,16,6,324
+Kent,001-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Kent,001-001,Attorney General,,DEM,Anthony G. Brown,244,45,38,16,145
+Kent,001-001,Attorney General,,REP,"James B. Rutledge, III",376,37,15,5,319
+Kent,001-001,Attorney General,,,Other Write-Ins,3,0,0,0,3
+Kent,001-001,U.S. Congress,01,DEM,Dan Schwartz,258,46,38,15,159
+Kent,001-001,U.S. Congress,01,REP,Andy Harris,368,37,14,4,313
+Kent,001-001,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Kent,001-001,U.S. Congress,01,,Other Write-Ins,1,0,0,0,1
+Kent,001-001,State Senator,36,DEM,Nivek Johnson,236,44,36,13,143
+Kent,001-001,State Senator,36,REP,Steve Hershey,389,39,16,7,327
+Kent,001-001,State Senator,36,,Other Write-Ins,0,0,0,0,0
+Kent,001-001,House of Delegates,36,DEM,Nevin Crouse (Caroline County),164,33,28,9,94
+Kent,001-001,House of Delegates,36,DEM,Michelle Ravert (Cecil County),169,34,33,9,93
+Kent,001-001,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),199,40,34,11,114
+Kent,001-001,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),330,38,14,4,274
+Kent,001-001,House of Delegates,36,REP,Jeff Ghrist (Caroline County),296,33,13,2,248
+Kent,001-001,House of Delegates,36,REP,Jay A. Jacobs (Kent County),431,48,18,10,355
+Kent,001-001,House of Delegates,36,,Other Write-Ins,0,0,0,0,0
+Kent,001-001,County Commissioner,,DEM,Thad L. Bench,191,33,36,9,113
+Kent,001-001,County Commissioner,,DEM,John T. Carroll,246,38,38,7,163
+Kent,001-001,County Commissioner,,DEM,Sam Shoge,227,41,36,11,139
+Kent,001-001,County Commissioner,,REP,Ron Fithian,305,34,10,9,252
+Kent,001-001,County Commissioner,,REP,Albert Nickerson,348,37,16,6,289
+Kent,001-001,County Commissioner,,REP,John F. Price,353,39,15,4,295
+Kent,001-001,County Commissioner,,,Other Write-Ins,3,0,0,0,3
+Kent,001-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,399,60,42,8,289
+Kent,001-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,107,13,3,7,84
+Kent,001-001,State's Attorney,,DEM,Bryan DiGregory,223,39,35,12,137
+Kent,001-001,State's Attorney,,REP,Matt Crouch,398,42,16,6,334
+Kent,001-001,State's Attorney,,,Other Write-Ins,0,0,0,0,0
+Kent,001-001,Clerk Circuit Court,,DEM,Sherise L. Kennard,410,66,44,15,285
+Kent,001-001,Clerk Circuit Court,,,Other Write-Ins,13,1,0,0,12
+Kent,001-001,Register of Wills,,DEM,Kristi Osborn,406,63,41,13,289
+Kent,001-001,Register of Wills,,,Other Write-Ins,12,1,0,0,11
+Kent,001-001,Judge Orphans' Court,,DEM,"Elroy G. Boyer, Jr.",280,48,35,8,189
+Kent,001-001,Judge Orphans' Court,,DEM,Allan W. Schauber,280,46,32,11,191
+Kent,001-001,Judge Orphans' Court,,REP,Joseph L. Holt,402,47,20,5,330
+Kent,001-001,Judge Orphans' Court,,,Other Write-Ins,9,1,0,0,8
+Kent,001-001,Sheriff,,REP,"Dennis W. Hickman, Jr.",491,55,27,12,397
+Kent,001-001,Sheriff,,,Other Write-Ins,11,2,4,0,5
+Kent,001-001,Board of Education,,NON,Cameron Brooks,238,40,30,6,162
+Kent,001-001,Board of Education,,NON,Zeke Falcon,212,29,27,6,150
+Kent,001-001,Board of Education,,NON,"""Trish"" McGee",401,60,42,10,289
+Kent,001-001,Board of Education,,NON,Frank B. Rhodes,55,15,0,0,40
+Kent,001-001,Board of Education,,,Other Write-Ins,8,1,1,0,6
+Kent,001-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,342,62,123,7,150
+Kent,001-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,587,71,60,10,446
+Kent,001-002,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,16,2,2,0,12
+Kent,001-002,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,12,3,2,0,7
+Kent,001-002,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Kent,001-002,Comptroller,,DEM,Brooke Elizabeth Lierman,367,67,122,8,170
+Kent,001-002,Comptroller,,REP,Sonya Dunn,565,69,57,8,431
+Kent,001-002,Comptroller,,,Other Write-Ins,1,0,1,0,0
+Kent,001-002,Attorney General,,DEM,Anthony G. Brown,375,68,128,9,170
+Kent,001-002,Attorney General,,REP,"James B. Rutledge, III",566,70,53,8,435
+Kent,001-002,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Kent,001-002,U.S. Congress,01,DEM,Dan Schwartz,410,72,130,9,199
+Kent,001-002,U.S. Congress,01,REP,Andy Harris,538,67,51,8,412
+Kent,001-002,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Kent,001-002,U.S. Congress,01,,Other Write-Ins,1,0,0,0,1
+Kent,001-002,State Senator,36,DEM,Nivek Johnson,360,66,122,9,163
+Kent,001-002,State Senator,36,REP,Steve Hershey,577,72,56,8,441
+Kent,001-002,State Senator,36,,Other Write-Ins,0,0,0,0,0
+Kent,001-002,House of Delegates,36,DEM,Nevin Crouse (Caroline County),288,55,99,7,127
+Kent,001-002,House of Delegates,36,DEM,Michelle Ravert (Cecil County),313,60,103,7,143
+Kent,001-002,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),306,56,100,7,143
+Kent,001-002,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),458,63,40,7,348
+Kent,001-002,House of Delegates,36,REP,Jeff Ghrist (Caroline County),445,60,38,6,341
+Kent,001-002,House of Delegates,36,REP,Jay A. Jacobs (Kent County),642,81,77,8,476
+Kent,001-002,House of Delegates,36,,Other Write-Ins,1,0,0,0,1
+Kent,001-002,County Commissioner,,DEM,Thad L. Bench,336,60,108,6,162
+Kent,001-002,County Commissioner,,DEM,John T. Carroll,404,70,124,9,201
+Kent,001-002,County Commissioner,,DEM,Sam Shoge,335,63,106,7,159
+Kent,001-002,County Commissioner,,REP,Ron Fithian,470,61,54,6,349
+Kent,001-002,County Commissioner,,REP,Albert Nickerson,505,61,51,6,387
+Kent,001-002,County Commissioner,,REP,John F. Price,519,64,60,7,388
+Kent,001-002,County Commissioner,,,Other Write-Ins,1,0,0,0,1
+Kent,001-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,655,96,132,8,419
+Kent,001-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,158,27,17,0,114
+Kent,001-002,State's Attorney,,DEM,Bryan DiGregory,359,69,124,8,158
+Kent,001-002,State's Attorney,,REP,Matt Crouch,583,68,55,8,452
+Kent,001-002,State's Attorney,,,Other Write-Ins,0,0,0,0,0
+Kent,001-002,Clerk Circuit Court,,DEM,Sherise L. Kennard,684,105,146,11,422
+Kent,001-002,Clerk Circuit Court,,,Other Write-Ins,21,2,0,0,19
+Kent,001-002,Register of Wills,,DEM,Kristi Osborn,695,106,149,10,430
+Kent,001-002,Register of Wills,,,Other Write-Ins,17,2,1,0,14
+Kent,001-002,Judge Orphans' Court,,DEM,"Elroy G. Boyer, Jr.",442,78,121,6,237
+Kent,001-002,Judge Orphans' Court,,DEM,Allan W. Schauber,448,84,126,5,233
+Kent,001-002,Judge Orphans' Court,,REP,Joseph L. Holt,612,84,68,6,454
+Kent,001-002,Judge Orphans' Court,,,Other Write-Ins,19,3,0,0,16
+Kent,001-002,Sheriff,,REP,"Dennis W. Hickman, Jr.",715,97,104,10,504
+Kent,001-002,Sheriff,,,Other Write-Ins,8,2,2,0,4
+Kent,001-002,Board of Education,,NON,Cameron Brooks,420,66,77,7,270
+Kent,001-002,Board of Education,,NON,Zeke Falcon,371,58,76,8,229
+Kent,001-002,Board of Education,,NON,"""Trish"" McGee",625,99,116,10,400
+Kent,001-002,Board of Education,,NON,Frank B. Rhodes,58,11,2,2,43
+Kent,001-002,Board of Education,,,Other Write-Ins,14,1,1,0,12
+Kent,002-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,286,93,82,6,105
+Kent,002-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,524,124,41,9,350
+Kent,002-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,11,3,3,0,5
+Kent,002-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,13,3,2,0,8
+Kent,002-001,Governor / Lt. Governor,,,Other Write-Ins,2,1,0,0,1
+Kent,002-001,Comptroller,,DEM,Brooke Elizabeth Lierman,333,112,90,6,125
+Kent,002-001,Comptroller,,REP,Sonya Dunn,484,108,36,10,330
+Kent,002-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Kent,002-001,Attorney General,,DEM,Anthony G. Brown,321,109,82,7,123
+Kent,002-001,Attorney General,,REP,"James B. Rutledge, III",512,115,45,9,343
+Kent,002-001,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Kent,002-001,U.S. Congress,01,DEM,Dan Schwartz,371,117,96,8,150
+Kent,002-001,U.S. Congress,01,REP,Andy Harris,465,109,33,8,315
+Kent,002-001,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Kent,002-001,U.S. Congress,01,,Other Write-Ins,1,0,0,0,1
+Kent,002-001,State Senator,36,DEM,Nivek Johnson,299,100,80,6,113
+Kent,002-001,State Senator,36,REP,Steve Hershey,530,123,44,10,353
+Kent,002-001,State Senator,36,,Other Write-Ins,0,0,0,0,0
+Kent,002-001,House of Delegates,36,DEM,Nevin Crouse (Caroline County),223,74,62,3,84
+Kent,002-001,House of Delegates,36,DEM,Michelle Ravert (Cecil County),238,81,63,4,90
+Kent,002-001,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),237,78,66,2,91
+Kent,002-001,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),439,102,34,8,295
+Kent,002-001,House of Delegates,36,REP,Jeff Ghrist (Caroline County),406,98,30,8,270
+Kent,002-001,House of Delegates,36,REP,Jay A. Jacobs (Kent County),579,137,59,11,372
+Kent,002-001,House of Delegates,36,,Other Write-Ins,1,0,0,0,1
+Kent,002-001,County Commissioner,,DEM,Thad L. Bench,298,92,78,5,123
+Kent,002-001,County Commissioner,,DEM,John T. Carroll,284,87,76,4,117
+Kent,002-001,County Commissioner,,DEM,Sam Shoge,321,104,77,6,134
+Kent,002-001,County Commissioner,,REP,Ron Fithian,415,101,38,8,268
+Kent,002-001,County Commissioner,,REP,Albert Nickerson,499,124,40,9,326
+Kent,002-001,County Commissioner,,REP,John F. Price,451,105,40,9,297
+Kent,002-001,County Commissioner,,,Other Write-Ins,2,0,0,0,2
+Kent,002-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,572,169,90,8,305
+Kent,002-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,107,26,9,2,70
+Kent,002-001,State's Attorney,,DEM,Bryan DiGregory,304,101,78,6,119
+Kent,002-001,State's Attorney,,REP,Matt Crouch,525,122,47,10,346
+Kent,002-001,State's Attorney,,,Other Write-Ins,0,0,0,0,0
+Kent,002-001,Clerk Circuit Court,,DEM,Sherise L. Kennard,599,170,102,11,316
+Kent,002-001,Clerk Circuit Court,,,Other Write-Ins,16,1,3,0,12
+Kent,002-001,Register of Wills,,DEM,Kristi Osborn,608,172,107,11,318
+Kent,002-001,Register of Wills,,,Other Write-Ins,14,1,2,0,11
+Kent,002-001,Judge Orphans' Court,,DEM,"Elroy G. Boyer, Jr.",427,124,93,11,199
+Kent,002-001,Judge Orphans' Court,,DEM,Allan W. Schauber,425,129,85,8,203
+Kent,002-001,Judge Orphans' Court,,REP,Joseph L. Holt,549,138,52,11,348
+Kent,002-001,Judge Orphans' Court,,,Other Write-Ins,7,0,2,0,5
+Kent,002-001,Sheriff,,REP,"Dennis W. Hickman, Jr.",639,162,83,10,384
+Kent,002-001,Sheriff,,,Other Write-Ins,15,5,3,0,7
+Kent,002-001,Board of Education,,NON,Cameron Brooks,316,90,53,6,167
+Kent,002-001,Board of Education,,NON,Zeke Falcon,293,93,43,6,151
+Kent,002-001,Board of Education,,NON,"""Trish"" McGee",600,168,88,9,335
+Kent,002-001,Board of Education,,NON,Frank B. Rhodes,122,37,8,1,76
+Kent,002-001,Board of Education,,,Other Write-Ins,18,0,10,0,8
+Kent,003-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,409,113,112,19,165
+Kent,003-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,545,129,46,4,366
+Kent,003-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,18,4,2,0,12
+Kent,003-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,15,3,2,1,9
+Kent,003-001,Governor / Lt. Governor,,,Other Write-Ins,2,1,0,0,1
+Kent,003-001,Comptroller,,DEM,Brooke Elizabeth Lierman,473,128,116,21,208
+Kent,003-001,Comptroller,,REP,Sonya Dunn,498,119,43,3,333
+Kent,003-001,Comptroller,,,Other Write-Ins,2,0,0,0,2
+Kent,003-001,Attorney General,,DEM,Anthony G. Brown,476,127,119,19,211
+Kent,003-001,Attorney General,,REP,"James B. Rutledge, III",498,120,41,4,333
+Kent,003-001,Attorney General,,,Other Write-Ins,1,0,0,0,1
+Kent,003-001,U.S. Congress,01,DEM,Dan Schwartz,490,135,121,22,212
+Kent,003-001,U.S. Congress,01,REP,Andy Harris,498,114,44,2,338
+Kent,003-001,U.S. Congress,01,UNA,Edward Shlikas,2,0,0,0,2
+Kent,003-001,U.S. Congress,01,,Other Write-Ins,1,0,0,0,1
+Kent,003-001,State Senator,36,DEM,Nivek Johnson,452,124,116,19,193
+Kent,003-001,State Senator,36,REP,Steve Hershey,529,127,46,5,351
+Kent,003-001,State Senator,36,,Other Write-Ins,1,0,0,0,1
+Kent,003-001,House of Delegates,36,DEM,Nevin Crouse (Caroline County),335,105,80,17,133
+Kent,003-001,House of Delegates,36,DEM,Michelle Ravert (Cecil County),343,104,84,18,137
+Kent,003-001,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),372,109,93,16,154
+Kent,003-001,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),431,103,39,3,286
+Kent,003-001,House of Delegates,36,REP,Jeff Ghrist (Caroline County),382,97,32,1,252
+Kent,003-001,House of Delegates,36,REP,Jay A. Jacobs (Kent County),640,146,71,7,416
+Kent,003-001,House of Delegates,36,,Other Write-Ins,0,0,0,0,0
+Kent,003-001,County Commissioner,,DEM,Thad L. Bench,416,123,103,16,174
+Kent,003-001,County Commissioner,,DEM,John T. Carroll,406,119,105,16,166
+Kent,003-001,County Commissioner,,DEM,Sam Shoge,474,131,113,17,213
+Kent,003-001,County Commissioner,,REP,Ron Fithian,417,103,35,3,276
+Kent,003-001,County Commissioner,,REP,Albert Nickerson,470,106,41,5,318
+Kent,003-001,County Commissioner,,REP,John F. Price,463,107,46,3,307
+Kent,003-001,County Commissioner,,,Other Write-Ins,5,1,0,0,4
+Kent,003-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,669,176,113,17,363
+Kent,003-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,155,41,12,1,101
+Kent,003-001,State's Attorney,,DEM,Bryan DiGregory,415,110,112,19,174
+Kent,003-001,State's Attorney,,REP,Matt Crouch,565,141,47,4,373
+Kent,003-001,State's Attorney,,,Other Write-Ins,0,0,0,0,0
+Kent,003-001,Clerk Circuit Court,,DEM,Sherise L. Kennard,764,194,136,22,412
+Kent,003-001,Clerk Circuit Court,,,Other Write-Ins,15,4,1,0,10
+Kent,003-001,Register of Wills,,DEM,Kristi Osborn,780,196,135,19,430
+Kent,003-001,Register of Wills,,,Other Write-Ins,7,2,1,0,4
+Kent,003-001,Judge Orphans' Court,,DEM,"Elroy G. Boyer, Jr.",542,148,109,20,265
+Kent,003-001,Judge Orphans' Court,,DEM,Allan W. Schauber,553,147,105,16,285
+Kent,003-001,Judge Orphans' Court,,REP,Joseph L. Holt,554,144,57,7,346
+Kent,003-001,Judge Orphans' Court,,,Other Write-Ins,7,2,2,0,3
+Kent,003-001,Sheriff,,REP,"Dennis W. Hickman, Jr.",730,178,97,12,443
+Kent,003-001,Sheriff,,,Other Write-Ins,19,9,4,1,5
+Kent,003-001,Board of Education,,NON,Cameron Brooks,403,122,70,15,196
+Kent,003-001,Board of Education,,NON,Zeke Falcon,336,95,66,14,161
+Kent,003-001,Board of Education,,NON,"""Trish"" McGee",745,199,118,20,408
+Kent,003-001,Board of Education,,NON,Frank B. Rhodes,133,37,9,0,87
+Kent,003-001,Board of Education,,,Other Write-Ins,16,2,5,0,9
+Kent,003-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,157,50,25,7,75
+Kent,003-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,151,16,11,2,122
+Kent,003-002,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,7,2,0,0,5
+Kent,003-002,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,7,1,1,1,4
+Kent,003-002,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Kent,003-002,Comptroller,,DEM,Brooke Elizabeth Lierman,176,50,28,8,90
+Kent,003-002,Comptroller,,REP,Sonya Dunn,134,15,9,1,109
+Kent,003-002,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Kent,003-002,Attorney General,,DEM,Anthony G. Brown,178,52,28,8,90
+Kent,003-002,Attorney General,,REP,"James B. Rutledge, III",136,14,9,1,112
+Kent,003-002,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Kent,003-002,U.S. Congress,01,DEM,Dan Schwartz,188,54,29,8,97
+Kent,003-002,U.S. Congress,01,REP,Andy Harris,131,14,9,2,106
+Kent,003-002,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Kent,003-002,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Kent,003-002,State Senator,36,DEM,Nivek Johnson,178,51,27,8,92
+Kent,003-002,State Senator,36,REP,Steve Hershey,139,15,10,1,113
+Kent,003-002,State Senator,36,,Other Write-Ins,0,0,0,0,0
+Kent,003-002,House of Delegates,36,DEM,Nevin Crouse (Caroline County),132,41,20,5,66
+Kent,003-002,House of Delegates,36,DEM,Michelle Ravert (Cecil County),140,38,20,6,76
+Kent,003-002,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),145,47,21,5,72
+Kent,003-002,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),115,14,11,3,87
+Kent,003-002,House of Delegates,36,REP,Jeff Ghrist (Caroline County),105,11,7,1,86
+Kent,003-002,House of Delegates,36,REP,Jay A. Jacobs (Kent County),179,23,17,5,134
+Kent,003-002,House of Delegates,36,,Other Write-Ins,0,0,0,0,0
+Kent,003-002,County Commissioner,,DEM,Thad L. Bench,145,42,22,7,74
+Kent,003-002,County Commissioner,,DEM,John T. Carroll,157,43,26,5,83
+Kent,003-002,County Commissioner,,DEM,Sam Shoge,161,48,23,6,84
+Kent,003-002,County Commissioner,,REP,Ron Fithian,113,18,8,2,85
+Kent,003-002,County Commissioner,,REP,Albert Nickerson,159,21,13,2,123
+Kent,003-002,County Commissioner,,REP,John F. Price,138,16,10,2,110
+Kent,003-002,County Commissioner,,,Other Write-Ins,0,0,0,0,0
+Kent,003-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,226,51,26,9,140
+Kent,003-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,49,9,3,0,37
+Kent,003-002,State's Attorney,,DEM,Bryan DiGregory,177,54,26,8,89
+Kent,003-002,State's Attorney,,REP,Matt Crouch,141,14,12,2,113
+Kent,003-002,State's Attorney,,,Other Write-Ins,0,0,0,0,0
+Kent,003-002,Clerk Circuit Court,,DEM,Sherise L. Kennard,262,61,32,9,160
+Kent,003-002,Clerk Circuit Court,,,Other Write-Ins,4,0,0,0,4
+Kent,003-002,Register of Wills,,DEM,Kristi Osborn,256,57,31,9,159
+Kent,003-002,Register of Wills,,,Other Write-Ins,4,0,0,0,4
+Kent,003-002,Judge Orphans' Court,,DEM,"Elroy G. Boyer, Jr.",204,49,25,7,123
+Kent,003-002,Judge Orphans' Court,,DEM,Allan W. Schauber,198,50,27,7,114
+Kent,003-002,Judge Orphans' Court,,REP,Joseph L. Holt,177,25,13,3,136
+Kent,003-002,Judge Orphans' Court,,,Other Write-Ins,0,0,0,0,0
+Kent,003-002,Sheriff,,REP,"Dennis W. Hickman, Jr.",242,36,23,7,176
+Kent,003-002,Sheriff,,,Other Write-Ins,4,3,0,0,1
+Kent,003-002,Board of Education,,NON,Cameron Brooks,156,40,18,4,94
+Kent,003-002,Board of Education,,NON,Zeke Falcon,131,32,15,3,81
+Kent,003-002,Board of Education,,NON,"""Trish"" McGee",236,48,25,9,154
+Kent,003-002,Board of Education,,NON,Frank B. Rhodes,18,1,2,0,15
+Kent,003-002,Board of Education,,,Other Write-Ins,2,0,1,0,1
+Kent,004-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,959,412,274,36,237
+Kent,004-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,413,148,62,14,189
+Kent,004-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,16,4,2,3,7
+Kent,004-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,19,5,1,0,13
+Kent,004-001,Governor / Lt. Governor,,,Other Write-Ins,3,0,2,0,1
+Kent,004-001,Comptroller,,DEM,Brooke Elizabeth Lierman,977,418,272,34,253
+Kent,004-001,Comptroller,,REP,Sonya Dunn,397,140,60,13,184
+Kent,004-001,Comptroller,,,Other Write-Ins,1,0,0,0,1
+Kent,004-001,Attorney General,,DEM,Anthony G. Brown,988,426,272,37,253
+Kent,004-001,Attorney General,,REP,"James B. Rutledge, III",400,134,66,13,187
+Kent,004-001,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Kent,004-001,U.S. Congress,01,DEM,Dan Schwartz,1032,441,286,38,267
+Kent,004-001,U.S. Congress,01,REP,Andy Harris,382,129,65,11,177
+Kent,004-001,U.S. Congress,01,UNA,Edward Shlikas,3,1,0,0,2
+Kent,004-001,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Kent,004-001,State Senator,36,DEM,Nivek Johnson,934,407,253,33,241
+Kent,004-001,State Senator,36,REP,Steve Hershey,455,162,82,15,196
+Kent,004-001,State Senator,36,,Other Write-Ins,0,0,0,0,0
+Kent,004-001,House of Delegates,36,DEM,Nevin Crouse (Caroline County),765,355,195,26,189
+Kent,004-001,House of Delegates,36,DEM,Michelle Ravert (Cecil County),765,345,197,27,196
+Kent,004-001,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),806,369,204,28,205
+Kent,004-001,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),372,129,67,12,164
+Kent,004-001,House of Delegates,36,REP,Jeff Ghrist (Caroline County),340,120,61,9,150
+Kent,004-001,House of Delegates,36,REP,Jay A. Jacobs (Kent County),589,207,130,18,234
+Kent,004-001,House of Delegates,36,,Other Write-Ins,1,0,0,0,1
+Kent,004-001,County Commissioner,,DEM,Thad L. Bench,898,404,246,20,228
+Kent,004-001,County Commissioner,,DEM,John T. Carroll,874,392,243,22,217
+Kent,004-001,County Commissioner,,DEM,Sam Shoge,980,427,263,34,256
+Kent,004-001,County Commissioner,,REP,Ron Fithian,359,116,62,10,171
+Kent,004-001,County Commissioner,,REP,Albert Nickerson,371,117,67,10,177
+Kent,004-001,County Commissioner,,REP,John F. Price,414,135,76,12,191
+Kent,004-001,County Commissioner,,,Other Write-Ins,4,2,0,0,2
+Kent,004-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,1003,425,249,30,299
+Kent,004-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,142,53,16,7,66
+Kent,004-001,State's Attorney,,DEM,Bryan DiGregory,936,413,262,29,232
+Kent,004-001,State's Attorney,,REP,Matt Crouch,451,156,68,16,211
+Kent,004-001,State's Attorney,,,Other Write-Ins,0,0,0,0,0
+Kent,004-001,Clerk Circuit Court,,DEM,Sherise L. Kennard,1185,500,286,36,363
+Kent,004-001,Clerk Circuit Court,,,Other Write-Ins,11,2,0,0,9
+Kent,004-001,Register of Wills,,DEM,Kristi Osborn,1175,492,283,37,363
+Kent,004-001,Register of Wills,,,Other Write-Ins,10,2,0,0,8
+Kent,004-001,Judge Orphans' Court,,DEM,"Elroy G. Boyer, Jr.",1000,433,256,25,286
+Kent,004-001,Judge Orphans' Court,,DEM,Allan W. Schauber,954,414,245,28,267
+Kent,004-001,Judge Orphans' Court,,REP,Joseph L. Holt,630,245,135,12,238
+Kent,004-001,Judge Orphans' Court,,,Other Write-Ins,19,6,1,0,12
+Kent,004-001,Sheriff,,REP,"Dennis W. Hickman, Jr.",842,339,181,27,295
+Kent,004-001,Sheriff,,,Other Write-Ins,27,10,4,0,13
+Kent,004-001,Board of Education,,NON,Cameron Brooks,648,270,164,22,192
+Kent,004-001,Board of Education,,NON,Zeke Falcon,674,287,177,17,193
+Kent,004-001,Board of Education,,NON,"""Trish"" McGee",1026,440,265,24,297
+Kent,004-001,Board of Education,,NON,Frank B. Rhodes,146,56,12,4,74
+Kent,004-001,Board of Education,,,Other Write-Ins,20,7,5,0,8
+Kent,004-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,566,261,133,16,156
+Kent,004-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,276,109,19,4,144
+Kent,004-002,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,17,4,2,1,10
+Kent,004-002,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,26,8,2,0,16
+Kent,004-002,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Kent,004-002,Comptroller,,DEM,Brooke Elizabeth Lierman,597,277,130,16,174
+Kent,004-002,Comptroller,,REP,Sonya Dunn,265,99,19,4,143
+Kent,004-002,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Kent,004-002,Attorney General,,DEM,Anthony G. Brown,604,276,131,16,181
+Kent,004-002,Attorney General,,REP,"James B. Rutledge, III",261,100,20,4,137
+Kent,004-002,Attorney General,,,Other Write-Ins,1,1,0,0,0
+Kent,004-002,U.S. Congress,01,DEM,Dan Schwartz,624,286,135,14,189
+Kent,004-002,U.S. Congress,01,REP,Andy Harris,249,95,20,4,130
+Kent,004-002,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Kent,004-002,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Kent,004-002,State Senator,36,DEM,Nivek Johnson,592,276,130,12,174
+Kent,004-002,State Senator,36,REP,Steve Hershey,276,106,22,5,143
+Kent,004-002,State Senator,36,,Other Write-Ins,1,0,0,0,1
+Kent,004-002,House of Delegates,36,DEM,Nevin Crouse (Caroline County),464,218,102,10,134
+Kent,004-002,House of Delegates,36,DEM,Michelle Ravert (Cecil County),472,226,103,8,135
+Kent,004-002,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),504,239,105,8,152
+Kent,004-002,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),233,92,15,5,121
+Kent,004-002,House of Delegates,36,REP,Jeff Ghrist (Caroline County),207,90,11,1,105
+Kent,004-002,House of Delegates,36,REP,Jay A. Jacobs (Kent County),362,139,42,7,174
+Kent,004-002,House of Delegates,36,,Other Write-Ins,0,0,0,0,0
+Kent,004-002,County Commissioner,,DEM,Thad L. Bench,537,252,119,11,155
+Kent,004-002,County Commissioner,,DEM,John T. Carroll,528,251,113,11,153
+Kent,004-002,County Commissioner,,DEM,Sam Shoge,589,269,121,12,187
+Kent,004-002,County Commissioner,,REP,Ron Fithian,230,91,19,2,118
+Kent,004-002,County Commissioner,,REP,Albert Nickerson,218,84,18,3,113
+Kent,004-002,County Commissioner,,REP,John F. Price,270,102,29,4,135
+Kent,004-002,County Commissioner,,,Other Write-Ins,0,0,0,0,0
+Kent,004-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,636,291,111,13,221
+Kent,004-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,100,38,6,1,55
+Kent,004-002,State's Attorney,,DEM,Bryan DiGregory,580,274,130,10,166
+Kent,004-002,State's Attorney,,REP,Matt Crouch,287,106,21,3,157
+Kent,004-002,State's Attorney,,,Other Write-Ins,0,0,0,0,0
+Kent,004-002,Clerk Circuit Court,,DEM,Sherise L. Kennard,739,327,132,11,269
+Kent,004-002,Clerk Circuit Court,,,Other Write-Ins,7,3,0,0,4
+Kent,004-002,Register of Wills,,DEM,Kristi Osborn,721,325,131,11,254
+Kent,004-002,Register of Wills,,,Other Write-Ins,7,3,0,0,4
+Kent,004-002,Judge Orphans' Court,,DEM,"Elroy G. Boyer, Jr.",585,271,115,7,192
+Kent,004-002,Judge Orphans' Court,,DEM,Allan W. Schauber,576,272,116,9,179
+Kent,004-002,Judge Orphans' Court,,REP,Joseph L. Holt,379,154,39,4,182
+Kent,004-002,Judge Orphans' Court,,,Other Write-Ins,11,6,1,0,4
+Kent,004-002,Sheriff,,REP,"Dennis W. Hickman, Jr.",545,232,77,8,228
+Kent,004-002,Sheriff,,,Other Write-Ins,16,8,4,0,4
+Kent,004-002,Board of Education,,NON,Cameron Brooks,406,185,78,6,137
+Kent,004-002,Board of Education,,NON,Zeke Falcon,383,185,66,6,126
+Kent,004-002,Board of Education,,NON,"""Trish"" McGee",629,281,104,11,233
+Kent,004-002,Board of Education,,NON,Frank B. Rhodes,86,37,4,1,44
+Kent,004-002,Board of Education,,,Other Write-Ins,11,9,1,0,1
+Kent,005-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,451,138,141,13,159
+Kent,005-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,747,105,57,14,571
+Kent,005-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,23,5,2,0,16
+Kent,005-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,17,1,1,0,15
+Kent,005-001,Governor / Lt. Governor,,,Other Write-Ins,2,0,0,0,2
+Kent,005-001,Comptroller,,DEM,Brooke Elizabeth Lierman,501,149,144,13,195
+Kent,005-001,Comptroller,,REP,Sonya Dunn,712,102,48,13,549
+Kent,005-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Kent,005-001,Attorney General,,DEM,Anthony G. Brown,518,150,154,14,200
+Kent,005-001,Attorney General,,REP,"James B. Rutledge, III",713,102,45,14,552
+Kent,005-001,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Kent,005-001,U.S. Congress,01,DEM,Dan Schwartz,544,159,150,12,223
+Kent,005-001,U.S. Congress,01,REP,Andy Harris,705,94,52,14,545
+Kent,005-001,U.S. Congress,01,UNA,Edward Shlikas,2,1,0,0,1
+Kent,005-001,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Kent,005-001,State Senator,36,DEM,Nivek Johnson,492,148,148,12,184
+Kent,005-001,State Senator,36,REP,Steve Hershey,746,105,50,13,578
+Kent,005-001,State Senator,36,,Other Write-Ins,0,0,0,0,0
+Kent,005-001,House of Delegates,36,DEM,Nevin Crouse (Caroline County),337,113,103,9,112
+Kent,005-001,House of Delegates,36,DEM,Michelle Ravert (Cecil County),359,120,109,9,121
+Kent,005-001,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),395,123,117,9,146
+Kent,005-001,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),597,92,44,7,454
+Kent,005-001,House of Delegates,36,REP,Jeff Ghrist (Caroline County),547,84,40,6,417
+Kent,005-001,House of Delegates,36,REP,Jay A. Jacobs (Kent County),874,142,93,17,622
+Kent,005-001,House of Delegates,36,,Other Write-Ins,1,0,0,0,1
+Kent,005-001,County Commissioner,,DEM,Thad L. Bench,431,128,120,10,173
+Kent,005-001,County Commissioner,,DEM,John T. Carroll,437,136,124,13,164
+Kent,005-001,County Commissioner,,DEM,Sam Shoge,453,143,124,11,175
+Kent,005-001,County Commissioner,,REP,Ron Fithian,761,116,76,16,553
+Kent,005-001,County Commissioner,,REP,Albert Nickerson,596,84,49,10,453
+Kent,005-001,County Commissioner,,REP,John F. Price,578,86,54,8,430
+Kent,005-001,County Commissioner,,,Other Write-Ins,3,1,0,0,2
+Kent,005-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,837,179,138,15,505
+Kent,005-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,167,23,15,4,125
+Kent,005-001,State's Attorney,,DEM,Bryan DiGregory,459,134,134,13,178
+Kent,005-001,State's Attorney,,REP,Matt Crouch,791,118,65,14,594
+Kent,005-001,State's Attorney,,,Other Write-Ins,0,0,0,0,0
+Kent,005-001,Clerk Circuit Court,,DEM,Sherise L. Kennard,900,199,165,17,519
+Kent,005-001,Clerk Circuit Court,,,Other Write-Ins,20,7,1,0,12
+Kent,005-001,Register of Wills,,DEM,Kristi Osborn,986,211,172,18,585
+Kent,005-001,Register of Wills,,,Other Write-Ins,16,6,0,0,10
+Kent,005-001,Judge Orphans' Court,,DEM,"Elroy G. Boyer, Jr.",650,167,145,16,322
+Kent,005-001,Judge Orphans' Court,,DEM,Allan W. Schauber,606,164,133,13,296
+Kent,005-001,Judge Orphans' Court,,REP,Joseph L. Holt,738,125,56,10,547
+Kent,005-001,Judge Orphans' Court,,,Other Write-Ins,13,6,1,0,6
+Kent,005-001,Sheriff,,REP,"Dennis W. Hickman, Jr.",919,164,115,13,627
+Kent,005-001,Sheriff,,,Other Write-Ins,13,2,4,2,5
+Kent,005-001,Board of Education,,NON,Cameron Brooks,485,111,96,11,267
+Kent,005-001,Board of Education,,NON,Zeke Falcon,466,104,94,10,258
+Kent,005-001,Board of Education,,NON,"""Trish"" McGee",857,178,136,14,529
+Kent,005-001,Board of Education,,NON,Frank B. Rhodes,106,26,2,1,77
+Kent,005-001,Board of Education,,,Other Write-Ins,7,2,1,1,3
+Kent,006-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,366,135,108,10,113
+Kent,006-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,460,99,39,11,311
+Kent,006-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,12,2,3,0,7
+Kent,006-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,17,7,4,0,6
+Kent,006-001,Governor / Lt. Governor,,,Other Write-Ins,2,2,0,0,0
+Kent,006-001,Comptroller,,DEM,Brooke Elizabeth Lierman,406,152,116,9,129
+Kent,006-001,Comptroller,,REP,Sonya Dunn,426,88,35,9,294
+Kent,006-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Kent,006-001,Attorney General,,DEM,Anthony G. Brown,400,148,117,9,126
+Kent,006-001,Attorney General,,REP,"James B. Rutledge, III",449,96,34,11,308
+Kent,006-001,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Kent,006-001,U.S. Congress,01,DEM,Dan Schwartz,426,149,121,10,146
+Kent,006-001,U.S. Congress,01,REP,Andy Harris,425,94,34,11,286
+Kent,006-001,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Kent,006-001,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Kent,006-001,State Senator,36,DEM,Nivek Johnson,382,143,112,9,118
+Kent,006-001,State Senator,36,REP,Steve Hershey,469,98,42,11,318
+Kent,006-001,State Senator,36,,Other Write-Ins,0,0,0,0,0
+Kent,006-001,House of Delegates,36,DEM,Nevin Crouse (Caroline County),294,117,88,5,84
+Kent,006-001,House of Delegates,36,DEM,Michelle Ravert (Cecil County),290,110,91,7,82
+Kent,006-001,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),327,128,100,7,92
+Kent,006-001,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),366,79,34,6,247
+Kent,006-001,House of Delegates,36,REP,Jeff Ghrist (Caroline County),334,72,32,5,225
+Kent,006-001,House of Delegates,36,REP,Jay A. Jacobs (Kent County),538,122,61,12,343
+Kent,006-001,House of Delegates,36,,Other Write-Ins,0,0,0,0,0
+Kent,006-001,County Commissioner,,DEM,Thad L. Bench,358,140,107,5,106
+Kent,006-001,County Commissioner,,DEM,John T. Carroll,339,130,105,6,98
+Kent,006-001,County Commissioner,,DEM,Sam Shoge,388,147,111,10,120
+Kent,006-001,County Commissioner,,REP,Ron Fithian,405,83,36,10,276
+Kent,006-001,County Commissioner,,REP,Albert Nickerson,391,80,38,8,265
+Kent,006-001,County Commissioner,,REP,John F. Price,403,103,38,9,253
+Kent,006-001,County Commissioner,,,Other Write-Ins,0,0,0,0,0
+Kent,006-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,578,180,107,15,276
+Kent,006-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,128,27,16,3,82
+Kent,006-001,State's Attorney,,DEM,Bryan DiGregory,371,140,112,10,109
+Kent,006-001,State's Attorney,,REP,Matt Crouch,477,102,40,8,327
+Kent,006-001,State's Attorney,,,Other Write-Ins,0,0,0,0,0
+Kent,006-001,Clerk Circuit Court,,DEM,Sherise L. Kennard,667,205,139,16,307
+Kent,006-001,Clerk Circuit Court,,,Other Write-Ins,14,0,0,0,14
+Kent,006-001,Register of Wills,,DEM,Kristi Osborn,679,207,139,16,317
+Kent,006-001,Register of Wills,,,Other Write-Ins,11,0,0,0,11
+Kent,006-001,Judge Orphans' Court,,DEM,"Elroy G. Boyer, Jr.",491,160,116,9,206
+Kent,006-001,Judge Orphans' Court,,DEM,Allan W. Schauber,474,162,119,10,183
+Kent,006-001,Judge Orphans' Court,,REP,Joseph L. Holt,478,123,48,10,297
+Kent,006-001,Judge Orphans' Court,,,Other Write-Ins,6,1,1,1,3
+Kent,006-001,Sheriff,,REP,"Dennis W. Hickman, Jr.",614,158,84,16,356
+Kent,006-001,Sheriff,,,Other Write-Ins,11,6,0,1,4
+Kent,006-001,Board of Education,,NON,Cameron Brooks,346,112,76,5,153
+Kent,006-001,Board of Education,,NON,Zeke Falcon,316,112,71,5,128
+Kent,006-001,Board of Education,,NON,"""Trish"" McGee",599,166,117,17,299
+Kent,006-001,Board of Education,,NON,Frank B. Rhodes,91,23,6,2,60
+Kent,006-001,Board of Education,,,Other Write-Ins,11,3,1,1,6
+Kent,007-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,410,181,101,25,103
+Kent,007-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,301,124,25,12,140
+Kent,007-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,23,6,6,1,10
+Kent,007-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,18,9,4,1,4
+Kent,007-001,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Kent,007-001,Comptroller,,DEM,Brooke Elizabeth Lierman,440,193,107,26,114
+Kent,007-001,Comptroller,,REP,Sonya Dunn,295,120,27,11,137
+Kent,007-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Kent,007-001,Attorney General,,DEM,Anthony G. Brown,444,190,111,28,115
+Kent,007-001,Attorney General,,REP,"James B. Rutledge, III",299,123,26,11,139
+Kent,007-001,Attorney General,,,Other Write-Ins,1,1,0,0,0
+Kent,007-001,U.S. Congress,01,DEM,Dan Schwartz,473,206,112,25,130
+Kent,007-001,U.S. Congress,01,REP,Andy Harris,272,115,27,9,121
+Kent,007-001,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Kent,007-001,U.S. Congress,01,,Other Write-Ins,2,0,0,1,1
+Kent,007-001,State Senator,36,DEM,Nivek Johnson,424,182,107,21,114
+Kent,007-001,State Senator,36,REP,Steve Hershey,313,136,29,10,138
+Kent,007-001,State Senator,36,,Other Write-Ins,1,0,0,0,1
+Kent,007-001,House of Delegates,36,DEM,Nevin Crouse (Caroline County),316,144,80,14,78
+Kent,007-001,House of Delegates,36,DEM,Michelle Ravert (Cecil County),324,151,80,13,80
+Kent,007-001,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),356,156,90,14,96
+Kent,007-001,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),261,117,27,10,107
+Kent,007-001,House of Delegates,36,REP,Jeff Ghrist (Caroline County),237,106,23,8,100
+Kent,007-001,House of Delegates,36,REP,Jay A. Jacobs (Kent County),394,160,57,15,162
+Kent,007-001,House of Delegates,36,,Other Write-Ins,5,1,0,0,4
+Kent,007-001,County Commissioner,,DEM,Thad L. Bench,393,182,90,18,103
+Kent,007-001,County Commissioner,,DEM,John T. Carroll,364,171,87,16,90
+Kent,007-001,County Commissioner,,DEM,Sam Shoge,424,192,103,17,112
+Kent,007-001,County Commissioner,,REP,Ron Fithian,242,108,28,6,100
+Kent,007-001,County Commissioner,,REP,Albert Nickerson,283,118,31,7,127
+Kent,007-001,County Commissioner,,REP,John F. Price,294,119,40,7,128
+Kent,007-001,County Commissioner,,,Other Write-Ins,8,1,0,1,6
+Kent,007-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,528,231,99,20,178
+Kent,007-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,99,44,7,8,40
+Kent,007-001,State's Attorney,,DEM,Bryan DiGregory,427,190,108,16,113
+Kent,007-001,State's Attorney,,REP,Matt Crouch,302,126,26,10,140
+Kent,007-001,State's Attorney,,,Other Write-Ins,1,0,0,0,1
+Kent,007-001,Clerk Circuit Court,,DEM,Sherise L. Kennard,615,265,127,24,199
+Kent,007-001,Clerk Circuit Court,,,Other Write-Ins,5,3,0,1,1
+Kent,007-001,Register of Wills,,DEM,Kristi Osborn,609,267,123,23,196
+Kent,007-001,Register of Wills,,,Other Write-Ins,2,1,0,0,1
+Kent,007-001,Judge Orphans' Court,,DEM,"Elroy G. Boyer, Jr.",473,225,97,17,134
+Kent,007-001,Judge Orphans' Court,,DEM,Allan W. Schauber,455,216,96,19,124
+Kent,007-001,Judge Orphans' Court,,REP,Joseph L. Holt,369,164,41,10,154
+Kent,007-001,Judge Orphans' Court,,,Other Write-Ins,13,7,1,0,5
+Kent,007-001,Sheriff,,REP,"Dennis W. Hickman, Jr.",489,205,72,19,193
+Kent,007-001,Sheriff,,,Other Write-Ins,16,7,3,0,6
+Kent,007-001,Board of Education,,NON,Cameron Brooks,328,153,62,11,102
+Kent,007-001,Board of Education,,NON,Zeke Falcon,314,143,60,10,101
+Kent,007-001,Board of Education,,NON,"""Trish"" McGee",564,251,106,22,185
+Kent,007-001,Board of Education,,NON,Frank B. Rhodes,100,40,8,2,50
+Kent,007-001,Board of Education,,,Other Write-Ins,11,2,5,1,3
+Kent,001-001,Ballot Question 1,,,Yes,388,60,38,15,275
+Kent,001-001,Ballot Question 1,,,No,196,19,13,3,161
+Kent,001-001,Ballot Question 2,,,Yes,322,51,37,13,221
+Kent,001-001,Ballot Question 2,,,No,263,28,12,7,216
+Kent,001-001,Ballot Question 3,,,Yes,222,42,27,10,143
+Kent,001-001,Ballot Question 3,,,No,393,39,19,9,326
+Kent,001-002,Ballot Question 1,,,Yes,568,77,144,11,336
+Kent,001-002,Ballot Question 1,,,No,311,51,26,2,232
+Kent,001-002,Ballot Question 2,,,Yes,430,70,107,7,246
+Kent,001-002,Ballot Question 2,,,No,433,57,54,5,317
+Kent,001-002,Ballot Question 3,,,Yes,333,47,102,6,178
+Kent,001-002,Ballot Question 3,,,No,589,84,67,6,432
+Kent,002-001,Ballot Question 1,,,Yes,482,140,94,8,240
+Kent,002-001,Ballot Question 1,,,No,309,76,27,4,202
+Kent,002-001,Ballot Question 2,,,Yes,404,122,76,5,201
+Kent,002-001,Ballot Question 2,,,No,379,100,37,6,236
+Kent,002-001,Ballot Question 3,,,Yes,264,88,66,5,105
+Kent,002-001,Ballot Question 3,,,No,561,140,51,9,361
+Kent,003-001,Ballot Question 1,,,Yes,570,138,110,18,304
+Kent,003-001,Ballot Question 1,,,No,337,92,34,4,207
+Kent,003-001,Ballot Question 2,,,Yes,478,115,102,17,244
+Kent,003-001,Ballot Question 2,,,No,439,120,47,6,266
+Kent,003-001,Ballot Question 3,,,Yes,369,102,94,13,160
+Kent,003-001,Ballot Question 3,,,No,593,145,58,11,379
+Kent,003-002,Ballot Question 1,,,Yes,209,50,26,10,123
+Kent,003-002,Ballot Question 1,,,No,87,10,8,0,69
+Kent,003-002,Ballot Question 2,,,Yes,169,46,21,6,96
+Kent,003-002,Ballot Question 2,,,No,129,14,13,4,98
+Kent,003-002,Ballot Question 3,,,Yes,148,41,24,6,77
+Kent,003-002,Ballot Question 3,,,No,164,22,10,4,128
+Kent,004-001,Ballot Question 1,,,Yes,969,389,250,42,288
+Kent,004-001,Ballot Question 1,,,No,321,136,60,6,119
+Kent,004-001,Ballot Question 2,,,Yes,906,380,240,36,250
+Kent,004-001,Ballot Question 2,,,No,385,149,65,11,160
+Kent,004-001,Ballot Question 3,,,Yes,767,333,210,32,192
+Kent,004-001,Ballot Question 3,,,No,580,227,96,17,240
+Kent,004-002,Ballot Question 1,,,Yes,589,258,104,14,213
+Kent,004-002,Ballot Question 1,,,No,214,100,26,2,86
+Kent,004-002,Ballot Question 2,,,Yes,560,267,99,13,181
+Kent,004-002,Ballot Question 2,,,No,247,91,32,5,119
+Kent,004-002,Ballot Question 3,,,Yes,468,210,99,15,144
+Kent,004-002,Ballot Question 3,,,No,364,155,35,3,171
+Kent,005-001,Ballot Question 1,,,Yes,707,158,146,20,383
+Kent,005-001,Ballot Question 1,,,No,433,75,40,5,313
+Kent,005-001,Ballot Question 2,,,Yes,620,138,135,17,330
+Kent,005-001,Ballot Question 2,,,No,516,92,46,6,372
+Kent,005-001,Ballot Question 3,,,Yes,462,117,131,14,200
+Kent,005-001,Ballot Question 3,,,No,751,128,56,12,555
+Kent,006-001,Ballot Question 1,,,Yes,522,163,112,12,235
+Kent,006-001,Ballot Question 1,,,No,263,68,26,6,163
+Kent,006-001,Ballot Question 2,,,Yes,440,145,104,9,182
+Kent,006-001,Ballot Question 2,,,No,353,83,35,10,225
+Kent,006-001,Ballot Question 3,,,Yes,348,126,90,8,124
+Kent,006-001,Ballot Question 3,,,No,487,116,54,12,305
+Kent,007-001,Ballot Question 1,,,Yes,470,202,90,25,153
+Kent,007-001,Ballot Question 1,,,No,213,89,35,6,83
+Kent,007-001,Ballot Question 2,,,Yes,428,189,99,19,121
+Kent,007-001,Ballot Question 2,,,No,262,102,29,10,121
+Kent,007-001,Ballot Question 3,,,Yes,347,150,74,17,106
+Kent,007-001,Ballot Question 3,,,No,367,151,52,15,149

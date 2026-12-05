@@ -1,0 +1,1040 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Somerset,001-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,176,41,29,27,79
+Somerset,001-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,182,56,18,4,104
+Somerset,001-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,4,1,0,1,2
+Somerset,001-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,9,4,0,1,4
+Somerset,001-001,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Somerset,001-001,Comptroller,,DEM,Brooke Elizabeth Lierman,200,48,36,31,85
+Somerset,001-001,Comptroller,,REP,Sonya Dunn,163,53,15,2,93
+Somerset,001-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Somerset,001-001,Attorney General,,DEM,Anthony G. Brown,203,50,34,29,90
+Somerset,001-001,Attorney General,,REP,"James B. Rutledge, III",164,51,14,4,95
+Somerset,001-001,Attorney General,,,Other Write-Ins,1,0,1,0,0
+Somerset,001-001,U.S. Congress,01,DEM,Dan Schwartz,190,52,36,9,93
+Somerset,001-001,U.S. Congress,01,REP,Andy Harris,164,51,16,3,94
+Somerset,001-001,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Somerset,001-001,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Somerset,001-001,State Senator,38,DEM,Lino V. Cressotti,158,44,30,6,78
+Somerset,001-001,State Senator,38,REP,Mary Beth Carozza,190,57,22,4,107
+Somerset,001-001,State Senator,38,,Other Write-Ins,0,0,0,0,0
+Somerset,001-001,House of Delegates,38A,DEM,Shelley Johnson,185,51,36,7,91
+Somerset,001-001,House of Delegates,38A,REP,"C. L. Marshall, III",163,49,15,3,96
+Somerset,001-001,House of Delegates,38A,,Other Write-Ins,0,0,0,0,0
+Somerset,001-001,County Commissioner,002,REP,Darryl K. Webster,223,62,24,4,133
+Somerset,001-001,County Commissioner,002,,Other Write-Ins,16,6,0,0,10
+Somerset,001-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,244,75,33,15,121
+Somerset,001-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,60,13,2,10,35
+Somerset,001-001,State's Attorney,,REP,Wess Garner,226,65,25,5,131
+Somerset,001-001,State's Attorney,,,Other Write-Ins,15,5,0,0,10
+Somerset,001-001,Clerk Circuit Court,,REP,"Charles T. Horner, Sr.",234,68,28,5,133
+Somerset,001-001,Clerk Circuit Court,,,Other Write-Ins,14,5,0,0,9
+Somerset,001-001,Register of Wills,,REP,Keith B. Ward,236,68,27,5,136
+Somerset,001-001,Register of Wills,,,Other Write-Ins,9,3,0,0,6
+Somerset,001-001,Judge Orphans' Court,,REP,Kathleen L. Crossan,175,57,18,4,96
+Somerset,001-001,Judge Orphans' Court,,REP,Libby Hall,178,53,21,5,99
+Somerset,001-001,Judge Orphans' Court,,REP,Stephen Willing,170,58,15,4,93
+Somerset,001-001,Judge Orphans' Court,,,Other Write-Ins,21,5,0,0,16
+Somerset,001-001,Sheriff,,REP,Ronald Howard,234,69,28,4,133
+Somerset,001-001,Sheriff,,,Other Write-Ins,13,3,0,0,10
+Somerset,001-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,459,128,85,12,234
+Somerset,001-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,365,120,43,4,198
+Somerset,001-002,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,14,4,2,0,8
+Somerset,001-002,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,25,6,5,0,14
+Somerset,001-002,Governor / Lt. Governor,,,Other Write-Ins,2,2,0,0,0
+Somerset,001-002,Comptroller,,DEM,Brooke Elizabeth Lierman,511,141,92,12,266
+Somerset,001-002,Comptroller,,REP,Sonya Dunn,345,115,42,2,186
+Somerset,001-002,Comptroller,,,Other Write-Ins,1,1,0,0,0
+Somerset,001-002,Attorney General,,DEM,Anthony G. Brown,505,138,92,14,261
+Somerset,001-002,Attorney General,,REP,"James B. Rutledge, III",353,118,41,2,192
+Somerset,001-002,Attorney General,,,Other Write-Ins,2,2,0,0,0
+Somerset,001-002,U.S. Congress,01,DEM,Dan Schwartz,512,137,93,14,268
+Somerset,001-002,U.S. Congress,01,REP,Andy Harris,355,123,43,2,187
+Somerset,001-002,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Somerset,001-002,U.S. Congress,01,,Other Write-Ins,1,0,0,0,1
+Somerset,001-002,State Senator,38,DEM,Lino V. Cressotti,472,128,87,13,244
+Somerset,001-002,State Senator,38,REP,Mary Beth Carozza,392,131,46,3,212
+Somerset,001-002,State Senator,38,,Other Write-Ins,0,0,0,0,0
+Somerset,001-002,House of Delegates,38A,DEM,Shelley Johnson,498,133,93,14,258
+Somerset,001-002,House of Delegates,38A,REP,"C. L. Marshall, III",368,127,43,2,196
+Somerset,001-002,House of Delegates,38A,,Other Write-Ins,0,0,0,0,0
+Somerset,001-002,County Commissioner,003,REP,Eldon S. Willing,564,178,64,9,313
+Somerset,001-002,County Commissioner,003,,Other Write-Ins,42,11,4,0,27
+Somerset,001-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,573,181,77,12,303
+Somerset,001-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,156,51,19,2,84
+Somerset,001-002,State's Attorney,,REP,Wess Garner,583,186,65,9,323
+Somerset,001-002,State's Attorney,,,Other Write-Ins,30,8,1,0,21
+Somerset,001-002,Clerk Circuit Court,,REP,"Charles T. Horner, Sr.",608,194,71,9,334
+Somerset,001-002,Clerk Circuit Court,,,Other Write-Ins,30,8,1,0,21
+Somerset,001-002,Register of Wills,,REP,Keith B. Ward,583,186,64,10,323
+Somerset,001-002,Register of Wills,,,Other Write-Ins,19,5,0,0,14
+Somerset,001-002,Judge Orphans' Court,,REP,Kathleen L. Crossan,421,153,45,7,216
+Somerset,001-002,Judge Orphans' Court,,REP,Libby Hall,447,157,52,3,235
+Somerset,001-002,Judge Orphans' Court,,REP,Stephen Willing,403,146,42,4,211
+Somerset,001-002,Judge Orphans' Court,,,Other Write-Ins,40,10,5,0,25
+Somerset,001-002,Sheriff,,REP,Ronald Howard,596,194,66,11,325
+Somerset,001-002,Sheriff,,,Other Write-Ins,27,5,1,0,21
+Somerset,001-002,Board of Education,003,NON,"James White, Jr.",429,148,60,7,214
+Somerset,001-002,Board of Education,003,NON,Samantha D. Windsor,290,82,43,4,161
+Somerset,001-002,Board of Education,003,,Other Write-Ins,13,3,1,1,8
+Somerset,001-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,226,54,35,17,120
+Somerset,001-003,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,97,27,9,2,59
+Somerset,001-003,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,9,5,0,0,4
+Somerset,001-003,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,10,1,0,2,7
+Somerset,001-003,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Somerset,001-003,Comptroller,,DEM,Brooke Elizabeth Lierman,247,61,39,16,131
+Somerset,001-003,Comptroller,,REP,Sonya Dunn,92,24,6,5,57
+Somerset,001-003,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Somerset,001-003,Attorney General,,DEM,Anthony G. Brown,251,61,38,18,134
+Somerset,001-003,Attorney General,,REP,"James B. Rutledge, III",92,27,6,3,56
+Somerset,001-003,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Somerset,001-003,U.S. Congress,01,DEM,Dan Schwartz,257,59,38,20,140
+Somerset,001-003,U.S. Congress,01,REP,Andy Harris,89,29,7,2,51
+Somerset,001-003,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Somerset,001-003,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Somerset,001-003,State Senator,38,DEM,Lino V. Cressotti,233,54,36,17,126
+Somerset,001-003,State Senator,38,REP,Mary Beth Carozza,111,34,9,4,64
+Somerset,001-003,State Senator,38,,Other Write-Ins,0,0,0,0,0
+Somerset,001-003,House of Delegates,38A,DEM,Shelley Johnson,247,56,37,19,135
+Somerset,001-003,House of Delegates,38A,REP,"C. L. Marshall, III",95,30,7,2,56
+Somerset,001-003,House of Delegates,38A,,Other Write-Ins,0,0,0,0,0
+Somerset,001-003,County Commissioner,001,DEM,"Craig N. Mathies, Sr.",281,68,42,13,158
+Somerset,001-003,County Commissioner,001,,Other Write-Ins,14,2,1,0,11
+Somerset,001-003,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,241,59,34,16,132
+Somerset,001-003,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,55,14,4,3,34
+Somerset,001-003,State's Attorney,,REP,Wess Garner,221,54,22,13,132
+Somerset,001-003,State's Attorney,,,Other Write-Ins,10,0,2,1,7
+Somerset,001-003,Clerk Circuit Court,,REP,"Charles T. Horner, Sr.",228,61,24,15,128
+Somerset,001-003,Clerk Circuit Court,,,Other Write-Ins,8,0,2,0,6
+Somerset,001-003,Register of Wills,,REP,Keith B. Ward,225,57,25,14,129
+Somerset,001-003,Register of Wills,,,Other Write-Ins,7,0,2,0,5
+Somerset,001-003,Judge Orphans' Court,,REP,Kathleen L. Crossan,160,42,19,10,89
+Somerset,001-003,Judge Orphans' Court,,REP,Libby Hall,167,47,19,10,91
+Somerset,001-003,Judge Orphans' Court,,REP,Stephen Willing,146,42,13,10,81
+Somerset,001-003,Judge Orphans' Court,,,Other Write-Ins,14,0,4,1,9
+Somerset,001-003,Sheriff,,REP,Ronald Howard,213,54,23,15,121
+Somerset,001-003,Sheriff,,,Other Write-Ins,9,2,2,0,5
+Somerset,001-003,Board of Education,001,NON,Valentina Downing,182,37,23,7,115
+Somerset,001-003,Board of Education,001,NON,Sharyn Yuloff,128,42,18,5,63
+Somerset,001-003,Board of Education,001,,Other Write-Ins,0,0,0,0,0
+Somerset,002-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,53,12,10,18,13
+Somerset,002-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,127,27,13,2,85
+Somerset,002-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,2,0,1,0,1
+Somerset,002-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,1,0,0,0,1
+Somerset,002-001,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Somerset,002-001,Comptroller,,DEM,Brooke Elizabeth Lierman,57,11,11,17,18
+Somerset,002-001,Comptroller,,REP,Sonya Dunn,120,28,11,1,80
+Somerset,002-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Somerset,002-001,Attorney General,,DEM,Anthony G. Brown,58,11,11,18,18
+Somerset,002-001,Attorney General,,REP,"James B. Rutledge, III",121,27,12,2,80
+Somerset,002-001,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Somerset,002-001,U.S. Congress,01,DEM,Dan Schwartz,45,10,11,4,20
+Somerset,002-001,U.S. Congress,01,REP,Andy Harris,126,29,13,3,81
+Somerset,002-001,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Somerset,002-001,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Somerset,002-001,State Senator,38,DEM,Lino V. Cressotti,36,10,11,2,13
+Somerset,002-001,State Senator,38,REP,Mary Beth Carozza,133,29,13,3,88
+Somerset,002-001,State Senator,38,,Other Write-Ins,0,0,0,0,0
+Somerset,002-001,House of Delegates,38A,DEM,Shelley Johnson,40,10,11,3,16
+Somerset,002-001,House of Delegates,38A,REP,"C. L. Marshall, III",129,29,13,3,84
+Somerset,002-001,House of Delegates,38A,,Other Write-Ins,0,0,0,0,0
+Somerset,002-001,County Commissioner,003,REP,Eldon S. Willing,135,32,15,3,85
+Somerset,002-001,County Commissioner,003,,Other Write-Ins,4,1,0,0,3
+Somerset,002-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,106,26,12,10,58
+Somerset,002-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,41,7,2,5,27
+Somerset,002-001,State's Attorney,,REP,Wess Garner,136,32,13,3,88
+Somerset,002-001,State's Attorney,,,Other Write-Ins,4,1,0,1,2
+Somerset,002-001,Clerk Circuit Court,,REP,"Charles T. Horner, Sr.",138,33,15,4,86
+Somerset,002-001,Clerk Circuit Court,,,Other Write-Ins,4,1,0,1,2
+Somerset,002-001,Register of Wills,,REP,Keith B. Ward,135,32,13,3,87
+Somerset,002-001,Register of Wills,,,Other Write-Ins,4,1,0,1,2
+Somerset,002-001,Judge Orphans' Court,,REP,Kathleen L. Crossan,89,27,8,1,53
+Somerset,002-001,Judge Orphans' Court,,REP,Libby Hall,101,28,9,1,63
+Somerset,002-001,Judge Orphans' Court,,REP,Stephen Willing,112,28,12,3,69
+Somerset,002-001,Judge Orphans' Court,,,Other Write-Ins,6,1,0,1,4
+Somerset,002-001,Sheriff,,REP,Ronald Howard,134,32,14,3,85
+Somerset,002-001,Sheriff,,,Other Write-Ins,6,1,0,1,4
+Somerset,002-001,Board of Education,003,NON,"James White, Jr.",59,20,7,2,30
+Somerset,002-001,Board of Education,003,NON,Samantha D. Windsor,90,17,10,2,61
+Somerset,002-001,Board of Education,003,,Other Write-Ins,0,0,0,0,0
+Somerset,003-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,178,45,43,10,80
+Somerset,003-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,428,118,40,3,267
+Somerset,003-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,7,3,0,0,4
+Somerset,003-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,16,4,0,1,11
+Somerset,003-001,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Somerset,003-001,Comptroller,,DEM,Brooke Elizabeth Lierman,192,47,46,9,90
+Somerset,003-001,Comptroller,,REP,Sonya Dunn,429,120,35,5,269
+Somerset,003-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Somerset,003-001,Attorney General,,DEM,Anthony G. Brown,190,50,45,9,86
+Somerset,003-001,Attorney General,,REP,"James B. Rutledge, III",432,121,36,4,271
+Somerset,003-001,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Somerset,003-001,U.S. Congress,01,DEM,Dan Schwartz,204,52,45,10,97
+Somerset,003-001,U.S. Congress,01,REP,Andy Harris,426,119,40,3,264
+Somerset,003-001,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Somerset,003-001,U.S. Congress,01,,Other Write-Ins,1,0,0,0,1
+Somerset,003-001,State Senator,38,DEM,Lino V. Cressotti,167,43,37,7,80
+Somerset,003-001,State Senator,38,REP,Mary Beth Carozza,458,128,47,6,277
+Somerset,003-001,State Senator,38,,Other Write-Ins,2,0,0,0,2
+Somerset,003-001,House of Delegates,38A,DEM,Shelley Johnson,184,46,39,6,93
+Somerset,003-001,House of Delegates,38A,REP,"C. L. Marshall, III",445,124,46,6,269
+Somerset,003-001,House of Delegates,38A,,Other Write-Ins,1,0,0,1,0
+Somerset,003-001,County Commissioner,004,REP,Bryant C. Owens,508,139,53,6,310
+Somerset,003-001,County Commissioner,004,,Other Write-Ins,12,4,2,0,6
+Somerset,003-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,429,119,60,8,242
+Somerset,003-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,111,24,8,4,75
+Somerset,003-001,State's Attorney,,REP,Wess Garner,513,138,54,8,313
+Somerset,003-001,State's Attorney,,,Other Write-Ins,8,3,2,0,3
+Somerset,003-001,Clerk Circuit Court,,REP,"Charles T. Horner, Sr.",523,140,57,9,317
+Somerset,003-001,Clerk Circuit Court,,,Other Write-Ins,6,2,1,0,3
+Somerset,003-001,Register of Wills,,REP,Keith B. Ward,520,140,54,8,318
+Somerset,003-001,Register of Wills,,,Other Write-Ins,8,2,2,0,4
+Somerset,003-001,Judge Orphans' Court,,REP,Kathleen L. Crossan,364,110,42,2,210
+Somerset,003-001,Judge Orphans' Court,,REP,Libby Hall,355,109,35,4,207
+Somerset,003-001,Judge Orphans' Court,,REP,Stephen Willing,413,128,40,5,240
+Somerset,003-001,Judge Orphans' Court,,,Other Write-Ins,20,5,6,0,9
+Somerset,003-001,Sheriff,,REP,Ronald Howard,513,141,56,7,309
+Somerset,003-001,Sheriff,,,Other Write-Ins,10,3,2,0,5
+Somerset,004-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,313,31,40,179,63
+Somerset,004-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,336,89,31,5,211
+Somerset,004-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,8,3,0,2,3
+Somerset,004-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,11,1,2,3,5
+Somerset,004-001,Governor / Lt. Governor,,,Other Write-Ins,1,0,0,0,1
+Somerset,004-001,Comptroller,,DEM,Brooke Elizabeth Lierman,331,34,46,181,70
+Somerset,004-001,Comptroller,,REP,Sonya Dunn,330,86,28,7,209
+Somerset,004-001,Comptroller,,,Other Write-Ins,1,0,0,1,0
+Somerset,004-001,Attorney General,,DEM,Anthony G. Brown,326,31,46,184,65
+Somerset,004-001,Attorney General,,REP,"James B. Rutledge, III",341,93,27,6,215
+Somerset,004-001,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Somerset,004-001,U.S. Congress,01,DEM,Dan Schwartz,172,35,46,21,70
+Somerset,004-001,U.S. Congress,01,REP,Andy Harris,340,90,29,4,217
+Somerset,004-001,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Somerset,004-001,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Somerset,004-001,State Senator,38,DEM,Lino V. Cressotti,136,29,40,10,57
+Somerset,004-001,State Senator,38,REP,Mary Beth Carozza,361,96,33,6,226
+Somerset,004-001,State Senator,38,,Other Write-Ins,0,0,0,0,0
+Somerset,004-001,House of Delegates,38A,DEM,Shelley Johnson,137,30,40,9,58
+Somerset,004-001,House of Delegates,38A,REP,"C. L. Marshall, III",354,94,29,5,226
+Somerset,004-001,House of Delegates,38A,,Other Write-Ins,0,0,0,0,0
+Somerset,004-001,County Commissioner,004,REP,Bryant C. Owens,368,93,37,3,235
+Somerset,004-001,County Commissioner,004,,Other Write-Ins,8,2,3,0,3
+Somerset,004-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,403,78,44,92,189
+Somerset,004-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,140,25,10,42,63
+Somerset,004-001,State's Attorney,,REP,Wess Garner,380,99,38,6,237
+Somerset,004-001,State's Attorney,,,Other Write-Ins,8,2,2,0,4
+Somerset,004-001,Clerk Circuit Court,,REP,"Charles T. Horner, Sr.",394,100,44,6,244
+Somerset,004-001,Clerk Circuit Court,,,Other Write-Ins,6,2,1,0,3
+Somerset,004-001,Register of Wills,,REP,Keith B. Ward,376,96,41,6,233
+Somerset,004-001,Register of Wills,,,Other Write-Ins,6,2,1,0,3
+Somerset,004-001,Judge Orphans' Court,,REP,Kathleen L. Crossan,281,73,28,3,177
+Somerset,004-001,Judge Orphans' Court,,REP,Libby Hall,301,88,31,5,177
+Somerset,004-001,Judge Orphans' Court,,REP,Stephen Willing,303,75,33,5,190
+Somerset,004-001,Judge Orphans' Court,,,Other Write-Ins,15,6,2,0,7
+Somerset,004-001,Sheriff,,REP,Ronald Howard,379,101,38,5,235
+Somerset,004-001,Sheriff,,,Other Write-Ins,6,2,2,0,2
+Somerset,005-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,107,35,27,5,40
+Somerset,005-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,262,71,19,3,169
+Somerset,005-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,5,2,2,0,1
+Somerset,005-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,7,5,0,0,2
+Somerset,005-001,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Somerset,005-001,Comptroller,,DEM,Brooke Elizabeth Lierman,125,43,30,5,47
+Somerset,005-001,Comptroller,,REP,Sonya Dunn,252,68,20,3,161
+Somerset,005-001,Comptroller,,,Other Write-Ins,2,1,0,0,1
+Somerset,005-001,Attorney General,,DEM,Anthony G. Brown,121,43,30,4,44
+Somerset,005-001,Attorney General,,REP,"James B. Rutledge, III",262,71,20,4,167
+Somerset,005-001,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Somerset,005-001,U.S. Congress,01,DEM,Dan Schwartz,126,43,29,5,49
+Somerset,005-001,U.S. Congress,01,REP,Andy Harris,254,71,21,3,159
+Somerset,005-001,U.S. Congress,01,UNA,Edward Shlikas,1,0,0,0,1
+Somerset,005-001,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Somerset,005-001,State Senator,38,DEM,Lino V. Cressotti,107,36,23,4,44
+Somerset,005-001,State Senator,38,REP,Mary Beth Carozza,271,75,25,4,167
+Somerset,005-001,State Senator,38,,Other Write-Ins,1,0,0,0,1
+Somerset,005-001,House of Delegates,38A,DEM,Shelley Johnson,112,41,24,4,43
+Somerset,005-001,House of Delegates,38A,REP,"C. L. Marshall, III",271,74,24,4,169
+Somerset,005-001,House of Delegates,38A,,Other Write-Ins,0,0,0,0,0
+Somerset,005-001,County Commissioner,002,REP,Darryl K. Webster,289,87,26,3,173
+Somerset,005-001,County Commissioner,002,,Other Write-Ins,15,5,4,1,5
+Somerset,005-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,256,80,35,6,135
+Somerset,005-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,71,14,4,1,52
+Somerset,005-001,State's Attorney,,REP,Wess Garner,300,89,26,4,181
+Somerset,005-001,State's Attorney,,,Other Write-Ins,10,2,3,1,4
+Somerset,005-001,Clerk Circuit Court,,REP,"Charles T. Horner, Sr.",309,89,28,4,188
+Somerset,005-001,Clerk Circuit Court,,,Other Write-Ins,8,2,3,1,2
+Somerset,005-001,Register of Wills,,REP,Keith B. Ward,301,87,26,4,184
+Somerset,005-001,Register of Wills,,,Other Write-Ins,7,1,3,1,2
+Somerset,005-001,Judge Orphans' Court,,REP,Kathleen L. Crossan,239,71,23,4,141
+Somerset,005-001,Judge Orphans' Court,,REP,Libby Hall,242,73,19,2,148
+Somerset,005-001,Judge Orphans' Court,,REP,Stephen Willing,234,75,22,2,135
+Somerset,005-001,Judge Orphans' Court,,,Other Write-Ins,22,3,9,3,7
+Somerset,005-001,Sheriff,,REP,Ronald Howard,316,92,30,4,190
+Somerset,005-001,Sheriff,,,Other Write-Ins,7,1,3,1,2
+Somerset,006-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,65,19,11,4,31
+Somerset,006-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,133,42,11,6,74
+Somerset,006-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,1,1,0,0,0
+Somerset,006-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,7,0,1,0,6
+Somerset,006-001,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Somerset,006-001,Comptroller,,DEM,Brooke Elizabeth Lierman,74,20,12,4,38
+Somerset,006-001,Comptroller,,REP,Sonya Dunn,130,39,11,6,74
+Somerset,006-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Somerset,006-001,Attorney General,,DEM,Anthony G. Brown,76,22,13,4,37
+Somerset,006-001,Attorney General,,REP,"James B. Rutledge, III",134,41,11,7,75
+Somerset,006-001,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Somerset,006-001,U.S. Congress,01,DEM,Dan Schwartz,81,23,14,4,40
+Somerset,006-001,U.S. Congress,01,REP,Andy Harris,128,40,10,7,71
+Somerset,006-001,U.S. Congress,01,UNA,Edward Shlikas,2,0,0,0,2
+Somerset,006-001,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Somerset,006-001,State Senator,38,DEM,Lino V. Cressotti,75,22,14,4,35
+Somerset,006-001,State Senator,38,REP,Mary Beth Carozza,135,41,10,7,77
+Somerset,006-001,State Senator,38,,Other Write-Ins,0,0,0,0,0
+Somerset,006-001,House of Delegates,38A,DEM,Shelley Johnson,75,22,13,4,36
+Somerset,006-001,House of Delegates,38A,REP,"C. L. Marshall, III",131,39,11,6,75
+Somerset,006-001,House of Delegates,38A,,Other Write-Ins,1,0,0,0,1
+Somerset,006-001,County Commissioner,003,REP,Eldon S. Willing,165,48,16,5,96
+Somerset,006-001,County Commissioner,003,,Other Write-Ins,7,1,2,0,4
+Somerset,006-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,140,39,16,7,78
+Somerset,006-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,41,13,3,3,22
+Somerset,006-001,State's Attorney,,REP,Wess Garner,171,50,16,8,97
+Somerset,006-001,State's Attorney,,,Other Write-Ins,4,0,2,0,2
+Somerset,006-001,Clerk Circuit Court,,REP,"Charles T. Horner, Sr.",169,48,16,8,97
+Somerset,006-001,Clerk Circuit Court,,,Other Write-Ins,6,1,3,0,2
+Somerset,006-001,Register of Wills,,REP,Keith B. Ward,168,49,15,8,96
+Somerset,006-001,Register of Wills,,,Other Write-Ins,5,0,3,0,2
+Somerset,006-001,Judge Orphans' Court,,REP,Kathleen L. Crossan,127,39,13,6,69
+Somerset,006-001,Judge Orphans' Court,,REP,Libby Hall,122,36,12,5,69
+Somerset,006-001,Judge Orphans' Court,,REP,Stephen Willing,129,40,13,4,72
+Somerset,006-001,Judge Orphans' Court,,,Other Write-Ins,13,1,9,0,3
+Somerset,006-001,Sheriff,,REP,Ronald Howard,169,49,15,9,96
+Somerset,006-001,Sheriff,,,Other Write-Ins,6,1,3,0,2
+Somerset,006-001,Board of Education,003,NON,"James White, Jr.",81,26,5,6,44
+Somerset,006-001,Board of Education,003,NON,Samantha D. Windsor,80,21,11,0,48
+Somerset,006-001,Board of Education,003,,Other Write-Ins,5,1,1,0,3
+Somerset,007-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,338,81,49,8,200
+Somerset,007-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,474,127,48,7,292
+Somerset,007-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,8,1,1,0,6
+Somerset,007-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,18,4,2,1,11
+Somerset,007-001,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Somerset,007-001,Comptroller,,DEM,Brooke Elizabeth Lierman,361,84,54,9,214
+Somerset,007-001,Comptroller,,REP,Sonya Dunn,449,124,44,6,275
+Somerset,007-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Somerset,007-001,Attorney General,,DEM,Anthony G. Brown,376,86,55,9,226
+Somerset,007-001,Attorney General,,REP,"James B. Rutledge, III",450,126,45,7,272
+Somerset,007-001,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Somerset,007-001,U.S. Congress,01,DEM,Dan Schwartz,374,86,54,9,225
+Somerset,007-001,U.S. Congress,01,REP,Andy Harris,463,126,47,7,283
+Somerset,007-001,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Somerset,007-001,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Somerset,007-001,State Senator,38,DEM,Lino V. Cressotti,312,67,48,7,190
+Somerset,007-001,State Senator,38,REP,Mary Beth Carozza,519,145,54,9,311
+Somerset,007-001,State Senator,38,,Other Write-Ins,0,0,0,0,0
+Somerset,007-001,House of Delegates,38A,DEM,Shelley Johnson,362,80,49,9,224
+Somerset,007-001,House of Delegates,38A,REP,"C. L. Marshall, III",475,134,54,7,280
+Somerset,007-001,House of Delegates,38A,,Other Write-Ins,0,0,0,0,0
+Somerset,007-001,County Commissioner,005,DEM,Randy Laird,475,107,70,9,289
+Somerset,007-001,County Commissioner,005,REP,Ricky Thomas,357,103,34,5,215
+Somerset,007-001,County Commissioner,005,,Other Write-Ins,1,0,0,0,1
+Somerset,007-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,516,132,63,13,308
+Somerset,007-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,174,46,18,3,107
+Somerset,007-001,State's Attorney,,REP,Wess Garner,607,159,59,12,377
+Somerset,007-001,State's Attorney,,,Other Write-Ins,17,2,3,1,11
+Somerset,007-001,Clerk Circuit Court,,REP,"Charles T. Horner, Sr.",627,167,65,12,383
+Somerset,007-001,Clerk Circuit Court,,,Other Write-Ins,14,1,4,1,8
+Somerset,007-001,Register of Wills,,REP,Keith B. Ward,624,165,64,13,382
+Somerset,007-001,Register of Wills,,,Other Write-Ins,14,1,3,1,9
+Somerset,007-001,Judge Orphans' Court,,REP,Kathleen L. Crossan,417,120,46,8,243
+Somerset,007-001,Judge Orphans' Court,,REP,Libby Hall,399,115,42,4,238
+Somerset,007-001,Judge Orphans' Court,,REP,Stephen Willing,496,142,47,9,298
+Somerset,007-001,Judge Orphans' Court,,,Other Write-Ins,32,2,9,0,21
+Somerset,007-001,Sheriff,,REP,Ronald Howard,613,160,63,12,378
+Somerset,007-001,Sheriff,,,Other Write-Ins,20,2,4,1,13
+Somerset,007-001,Board of Education,005,NON,Vanessa F. Jones,318,73,34,5,206
+Somerset,007-001,Board of Education,005,NON,Ron Purnell,426,116,52,9,249
+Somerset,007-001,Board of Education,005,,Other Write-Ins,5,0,2,0,3
+Somerset,008-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,174,44,47,2,81
+Somerset,008-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,592,189,54,15,334
+Somerset,008-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,8,2,1,0,5
+Somerset,008-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,6,1,1,0,4
+Somerset,008-001,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Somerset,008-001,Comptroller,,DEM,Brooke Elizabeth Lierman,195,51,47,2,95
+Somerset,008-001,Comptroller,,REP,Sonya Dunn,572,183,54,14,321
+Somerset,008-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Somerset,008-001,Attorney General,,DEM,Anthony G. Brown,183,48,47,2,86
+Somerset,008-001,Attorney General,,REP,"James B. Rutledge, III",581,185,53,15,328
+Somerset,008-001,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Somerset,008-001,U.S. Congress,01,DEM,Dan Schwartz,200,53,46,2,99
+Somerset,008-001,U.S. Congress,01,REP,Andy Harris,576,181,56,15,324
+Somerset,008-001,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Somerset,008-001,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Somerset,008-001,State Senator,38,DEM,Lino V. Cressotti,145,37,37,2,69
+Somerset,008-001,State Senator,38,REP,Mary Beth Carozza,635,199,65,15,356
+Somerset,008-001,State Senator,38,,Other Write-Ins,1,1,0,0,0
+Somerset,008-001,House of Delegates,38A,DEM,Shelley Johnson,173,44,41,2,86
+Somerset,008-001,House of Delegates,38A,REP,"C. L. Marshall, III",604,193,59,15,337
+Somerset,008-001,House of Delegates,38A,,Other Write-Ins,0,0,0,0,0
+Somerset,008-001,County Commissioner,004,REP,Bryant C. Owens,665,200,67,14,384
+Somerset,008-001,County Commissioner,004,,Other Write-Ins,12,2,2,0,8
+Somerset,008-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,535,163,71,14,287
+Somerset,008-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,134,42,8,2,82
+Somerset,008-001,State's Attorney,,REP,Wess Garner,664,203,67,14,380
+Somerset,008-001,State's Attorney,,,Other Write-Ins,10,1,2,1,6
+Somerset,008-001,Clerk Circuit Court,,REP,"Charles T. Horner, Sr.",683,210,72,15,386
+Somerset,008-001,Clerk Circuit Court,,,Other Write-Ins,9,2,2,0,5
+Somerset,008-001,Register of Wills,,REP,Keith B. Ward,690,212,72,15,391
+Somerset,008-001,Register of Wills,,,Other Write-Ins,7,1,2,0,4
+Somerset,008-001,Judge Orphans' Court,,REP,Kathleen L. Crossan,485,169,46,7,263
+Somerset,008-001,Judge Orphans' Court,,REP,Libby Hall,486,162,47,7,270
+Somerset,008-001,Judge Orphans' Court,,REP,Stephen Willing,587,188,59,14,326
+Somerset,008-001,Judge Orphans' Court,,,Other Write-Ins,12,1,3,0,8
+Somerset,008-001,Sheriff,,REP,Ronald Howard,662,203,74,14,371
+Somerset,008-001,Sheriff,,,Other Write-Ins,11,3,1,0,7
+Somerset,008-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,39,13,8,0,18
+Somerset,008-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,193,58,13,5,117
+Somerset,008-002,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,2,0,0,0,2
+Somerset,008-002,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,2,0,1,0,1
+Somerset,008-002,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Somerset,008-002,Comptroller,,DEM,Brooke Elizabeth Lierman,44,12,10,0,22
+Somerset,008-002,Comptroller,,REP,Sonya Dunn,183,55,12,5,111
+Somerset,008-002,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Somerset,008-002,Attorney General,,DEM,Anthony G. Brown,45,13,10,0,22
+Somerset,008-002,Attorney General,,REP,"James B. Rutledge, III",187,58,10,5,114
+Somerset,008-002,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Somerset,008-002,U.S. Congress,01,DEM,Dan Schwartz,44,15,9,0,20
+Somerset,008-002,U.S. Congress,01,REP,Andy Harris,193,56,13,5,119
+Somerset,008-002,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Somerset,008-002,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Somerset,008-002,State Senator,38,DEM,Lino V. Cressotti,37,12,7,0,18
+Somerset,008-002,State Senator,38,REP,Mary Beth Carozza,198,60,14,5,119
+Somerset,008-002,State Senator,38,,Other Write-Ins,0,0,0,0,0
+Somerset,008-002,House of Delegates,38A,DEM,Shelley Johnson,45,14,10,0,21
+Somerset,008-002,House of Delegates,38A,REP,"C. L. Marshall, III",191,58,11,5,117
+Somerset,008-002,House of Delegates,38A,,Other Write-Ins,0,0,0,0,0
+Somerset,008-002,County Commissioner,005,DEM,Randy Laird,88,25,14,1,48
+Somerset,008-002,County Commissioner,005,REP,Ricky Thomas,148,46,8,4,90
+Somerset,008-002,County Commissioner,005,,Other Write-Ins,0,0,0,0,0
+Somerset,008-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,165,48,17,3,97
+Somerset,008-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,42,13,2,1,26
+Somerset,008-002,State's Attorney,,REP,Wess Garner,204,62,14,5,123
+Somerset,008-002,State's Attorney,,,Other Write-Ins,3,0,1,0,2
+Somerset,008-002,Clerk Circuit Court,,REP,"Charles T. Horner, Sr.",210,64,15,5,126
+Somerset,008-002,Clerk Circuit Court,,,Other Write-Ins,2,0,1,0,1
+Somerset,008-002,Register of Wills,,REP,Keith B. Ward,206,61,16,5,124
+Somerset,008-002,Register of Wills,,,Other Write-Ins,2,0,1,0,1
+Somerset,008-002,Judge Orphans' Court,,REP,Kathleen L. Crossan,134,42,8,4,80
+Somerset,008-002,Judge Orphans' Court,,REP,Libby Hall,128,41,7,5,75
+Somerset,008-002,Judge Orphans' Court,,REP,Stephen Willing,184,55,16,4,109
+Somerset,008-002,Judge Orphans' Court,,,Other Write-Ins,1,0,0,0,1
+Somerset,008-002,Sheriff,,REP,Ronald Howard,206,63,14,5,124
+Somerset,008-002,Sheriff,,,Other Write-Ins,2,0,0,0,2
+Somerset,008-002,Board of Education,005,NON,Vanessa F. Jones,73,19,5,1,48
+Somerset,008-002,Board of Education,005,NON,Ron Purnell,139,49,11,3,76
+Somerset,008-002,Board of Education,005,,Other Write-Ins,1,0,0,0,1
+Somerset,009-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,47,9,8,9,21
+Somerset,009-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,121,17,14,1,89
+Somerset,009-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,2,0,0,0,2
+Somerset,009-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,2,0,1,0,1
+Somerset,009-001,Governor / Lt. Governor,,,Other Write-Ins,1,1,0,0,0
+Somerset,009-001,Comptroller,,DEM,Brooke Elizabeth Lierman,52,9,9,9,25
+Somerset,009-001,Comptroller,,REP,Sonya Dunn,119,17,14,1,87
+Somerset,009-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Somerset,009-001,Attorney General,,DEM,Anthony G. Brown,52,8,9,9,26
+Somerset,009-001,Attorney General,,REP,"James B. Rutledge, III",119,19,14,1,85
+Somerset,009-001,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Somerset,009-001,U.S. Congress,01,DEM,Dan Schwartz,60,13,10,9,28
+Somerset,009-001,U.S. Congress,01,REP,Andy Harris,110,13,13,1,83
+Somerset,009-001,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Somerset,009-001,U.S. Congress,01,,Other Write-Ins,1,0,0,0,1
+Somerset,009-001,State Senator,38,DEM,Lino V. Cressotti,45,9,8,7,21
+Somerset,009-001,State Senator,38,REP,Mary Beth Carozza,128,18,15,3,92
+Somerset,009-001,State Senator,38,,Other Write-Ins,0,0,0,0,0
+Somerset,009-001,House of Delegates,38A,DEM,Shelley Johnson,51,9,8,9,25
+Somerset,009-001,House of Delegates,38A,REP,"C. L. Marshall, III",121,18,15,1,87
+Somerset,009-001,House of Delegates,38A,,Other Write-Ins,0,0,0,0,0
+Somerset,009-001,County Commissioner,003,REP,Eldon S. Willing,140,19,16,9,96
+Somerset,009-001,County Commissioner,003,,Other Write-Ins,6,1,1,0,4
+Somerset,009-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,116,17,15,10,74
+Somerset,009-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,34,7,1,0,26
+Somerset,009-001,State's Attorney,,REP,Wess Garner,140,21,16,9,94
+Somerset,009-001,State's Attorney,,,Other Write-Ins,5,1,1,0,3
+Somerset,009-001,Clerk Circuit Court,,REP,"Charles T. Horner, Sr.",140,21,16,9,94
+Somerset,009-001,Clerk Circuit Court,,,Other Write-Ins,4,1,1,0,2
+Somerset,009-001,Register of Wills,,REP,Keith B. Ward,140,21,15,9,95
+Somerset,009-001,Register of Wills,,,Other Write-Ins,3,1,0,0,2
+Somerset,009-001,Judge Orphans' Court,,REP,Kathleen L. Crossan,107,17,9,9,72
+Somerset,009-001,Judge Orphans' Court,,REP,Libby Hall,110,17,9,9,75
+Somerset,009-001,Judge Orphans' Court,,REP,Stephen Willing,122,17,15,9,81
+Somerset,009-001,Judge Orphans' Court,,,Other Write-Ins,9,1,0,0,8
+Somerset,009-001,Sheriff,,REP,Ronald Howard,133,21,15,9,88
+Somerset,009-001,Sheriff,,,Other Write-Ins,6,0,1,0,5
+Somerset,009-001,Board of Education,003,NON,"James White, Jr.",57,11,9,4,33
+Somerset,009-001,Board of Education,003,NON,Samantha D. Windsor,99,14,9,6,70
+Somerset,009-001,Board of Education,003,,Other Write-Ins,0,0,0,0,0
+Somerset,010-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,24,2,3,7,12
+Somerset,010-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,38,1,6,1,30
+Somerset,010-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,0,0,0,0,0
+Somerset,010-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,1,0,0,0,1
+Somerset,010-001,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Somerset,010-001,Comptroller,,DEM,Brooke Elizabeth Lierman,32,2,3,7,20
+Somerset,010-001,Comptroller,,REP,Sonya Dunn,31,1,5,1,24
+Somerset,010-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Somerset,010-001,Attorney General,,DEM,Anthony G. Brown,31,2,3,7,19
+Somerset,010-001,Attorney General,,REP,"James B. Rutledge, III",34,1,6,1,26
+Somerset,010-001,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Somerset,010-001,U.S. Congress,01,DEM,Dan Schwartz,30,2,3,6,19
+Somerset,010-001,U.S. Congress,01,REP,Andy Harris,37,1,6,2,28
+Somerset,010-001,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Somerset,010-001,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Somerset,010-001,State Senator,38,DEM,Lino V. Cressotti,16,2,2,5,7
+Somerset,010-001,State Senator,38,REP,Mary Beth Carozza,50,1,7,3,39
+Somerset,010-001,State Senator,38,,Other Write-Ins,0,0,0,0,0
+Somerset,010-001,House of Delegates,38A,DEM,Shelley Johnson,22,2,3,5,12
+Somerset,010-001,House of Delegates,38A,REP,"C. L. Marshall, III",41,1,5,3,32
+Somerset,010-001,House of Delegates,38A,,Other Write-Ins,0,0,0,0,0
+Somerset,010-001,County Commissioner,005,DEM,Randy Laird,45,2,5,7,31
+Somerset,010-001,County Commissioner,005,REP,Ricky Thomas,20,1,4,1,14
+Somerset,010-001,County Commissioner,005,,Other Write-Ins,0,0,0,0,0
+Somerset,010-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,49,3,7,8,31
+Somerset,010-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,10,0,0,0,10
+Somerset,010-001,State's Attorney,,REP,Wess Garner,48,1,7,5,35
+Somerset,010-001,State's Attorney,,,Other Write-Ins,3,0,1,0,2
+Somerset,010-001,Clerk Circuit Court,,REP,"Charles T. Horner, Sr.",53,1,9,5,38
+Somerset,010-001,Clerk Circuit Court,,,Other Write-Ins,3,0,0,0,3
+Somerset,010-001,Register of Wills,,REP,Keith B. Ward,56,1,9,6,40
+Somerset,010-001,Register of Wills,,,Other Write-Ins,2,0,0,0,2
+Somerset,010-001,Judge Orphans' Court,,REP,Kathleen L. Crossan,30,1,4,2,23
+Somerset,010-001,Judge Orphans' Court,,REP,Libby Hall,32,1,5,2,24
+Somerset,010-001,Judge Orphans' Court,,REP,Stephen Willing,49,1,8,5,35
+Somerset,010-001,Judge Orphans' Court,,,Other Write-Ins,3,0,0,0,3
+Somerset,010-001,Sheriff,,REP,Ronald Howard,51,1,9,5,36
+Somerset,010-001,Sheriff,,,Other Write-Ins,3,0,0,0,3
+Somerset,010-001,Board of Education,005,NON,Vanessa F. Jones,22,2,1,2,17
+Somerset,010-001,Board of Education,005,NON,Ron Purnell,31,0,4,4,23
+Somerset,010-001,Board of Education,005,,Other Write-Ins,0,0,0,0,0
+Somerset,010-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,2,1,0,0,1
+Somerset,010-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,18,4,2,4,8
+Somerset,010-002,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,0,0,0,0,0
+Somerset,010-002,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,0,0,0,0,0
+Somerset,010-002,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Somerset,010-002,Comptroller,,DEM,Brooke Elizabeth Lierman,2,1,0,0,1
+Somerset,010-002,Comptroller,,REP,Sonya Dunn,18,4,2,4,8
+Somerset,010-002,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Somerset,010-002,Attorney General,,DEM,Anthony G. Brown,2,1,0,0,1
+Somerset,010-002,Attorney General,,REP,"James B. Rutledge, III",18,4,2,4,8
+Somerset,010-002,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Somerset,010-002,U.S. Congress,01,DEM,Dan Schwartz,2,1,0,0,1
+Somerset,010-002,U.S. Congress,01,REP,Andy Harris,18,4,2,4,8
+Somerset,010-002,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Somerset,010-002,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Somerset,010-002,State Senator,38,DEM,Lino V. Cressotti,2,1,0,0,1
+Somerset,010-002,State Senator,38,REP,Mary Beth Carozza,18,4,2,4,8
+Somerset,010-002,State Senator,38,,Other Write-Ins,0,0,0,0,0
+Somerset,010-002,House of Delegates,38A,DEM,Shelley Johnson,2,1,0,0,1
+Somerset,010-002,House of Delegates,38A,REP,"C. L. Marshall, III",18,4,2,4,8
+Somerset,010-002,House of Delegates,38A,,Other Write-Ins,0,0,0,0,0
+Somerset,010-002,County Commissioner,005,DEM,Randy Laird,3,2,0,0,1
+Somerset,010-002,County Commissioner,005,REP,Ricky Thomas,17,3,2,4,8
+Somerset,010-002,County Commissioner,005,,Other Write-Ins,0,0,0,0,0
+Somerset,010-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,15,2,2,4,7
+Somerset,010-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,1,0,0,0,1
+Somerset,010-002,State's Attorney,,REP,Wess Garner,18,4,2,4,8
+Somerset,010-002,State's Attorney,,,Other Write-Ins,0,0,0,0,0
+Somerset,010-002,Clerk Circuit Court,,REP,"Charles T. Horner, Sr.",18,4,2,4,8
+Somerset,010-002,Clerk Circuit Court,,,Other Write-Ins,0,0,0,0,0
+Somerset,010-002,Register of Wills,,REP,Keith B. Ward,18,4,2,4,8
+Somerset,010-002,Register of Wills,,,Other Write-Ins,0,0,0,0,0
+Somerset,010-002,Judge Orphans' Court,,REP,Kathleen L. Crossan,12,3,2,0,7
+Somerset,010-002,Judge Orphans' Court,,REP,Libby Hall,11,3,1,0,7
+Somerset,010-002,Judge Orphans' Court,,REP,Stephen Willing,17,4,1,4,8
+Somerset,010-002,Judge Orphans' Court,,,Other Write-Ins,0,0,0,0,0
+Somerset,010-002,Sheriff,,REP,Ronald Howard,18,4,2,4,8
+Somerset,010-002,Sheriff,,,Other Write-Ins,0,0,0,0,0
+Somerset,010-002,Board of Education,005,NON,Vanessa F. Jones,2,1,0,1,0
+Somerset,010-002,Board of Education,005,NON,Ron Purnell,14,2,2,3,7
+Somerset,010-002,Board of Education,005,,Other Write-Ins,0,0,0,0,0
+Somerset,011-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,14,1,6,5,2
+Somerset,011-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,59,7,2,1,49
+Somerset,011-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,2,0,0,0,2
+Somerset,011-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,3,1,0,0,2
+Somerset,011-001,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Somerset,011-001,Comptroller,,DEM,Brooke Elizabeth Lierman,18,1,6,5,6
+Somerset,011-001,Comptroller,,REP,Sonya Dunn,59,8,2,1,48
+Somerset,011-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Somerset,011-001,Attorney General,,DEM,Anthony G. Brown,17,1,6,5,5
+Somerset,011-001,Attorney General,,REP,"James B. Rutledge, III",59,8,2,1,48
+Somerset,011-001,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Somerset,011-001,U.S. Congress,01,DEM,Dan Schwartz,16,1,6,5,4
+Somerset,011-001,U.S. Congress,01,REP,Andy Harris,58,8,1,1,48
+Somerset,011-001,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Somerset,011-001,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Somerset,011-001,State Senator,38,DEM,Lino V. Cressotti,12,1,5,5,1
+Somerset,011-001,State Senator,38,REP,Mary Beth Carozza,64,8,3,0,53
+Somerset,011-001,State Senator,38,,Other Write-Ins,0,0,0,0,0
+Somerset,011-001,House of Delegates,38A,DEM,Shelley Johnson,15,1,6,5,3
+Somerset,011-001,House of Delegates,38A,REP,"C. L. Marshall, III",62,8,2,1,51
+Somerset,011-001,House of Delegates,38A,,Other Write-Ins,0,0,0,0,0
+Somerset,011-001,County Commissioner,003,REP,Eldon S. Willing,66,9,5,2,50
+Somerset,011-001,County Commissioner,003,,Other Write-Ins,2,0,1,0,1
+Somerset,011-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,51,7,6,3,35
+Somerset,011-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,18,0,2,3,13
+Somerset,011-001,State's Attorney,,REP,Wess Garner,62,7,5,1,49
+Somerset,011-001,State's Attorney,,,Other Write-Ins,1,0,1,0,0
+Somerset,011-001,Clerk Circuit Court,,REP,"Charles T. Horner, Sr.",69,8,5,3,53
+Somerset,011-001,Clerk Circuit Court,,,Other Write-Ins,1,0,1,0,0
+Somerset,011-001,Register of Wills,,REP,Keith B. Ward,65,8,5,3,49
+Somerset,011-001,Register of Wills,,,Other Write-Ins,1,0,1,0,0
+Somerset,011-001,Judge Orphans' Court,,REP,Kathleen L. Crossan,53,7,5,1,40
+Somerset,011-001,Judge Orphans' Court,,REP,Libby Hall,53,6,5,2,40
+Somerset,011-001,Judge Orphans' Court,,REP,Stephen Willing,58,8,4,1,45
+Somerset,011-001,Judge Orphans' Court,,,Other Write-Ins,1,0,1,0,0
+Somerset,011-001,Sheriff,,REP,Ronald Howard,67,8,5,2,52
+Somerset,011-001,Sheriff,,,Other Write-Ins,1,0,1,0,0
+Somerset,011-001,Board of Education,003,NON,"James White, Jr.",22,3,4,3,12
+Somerset,011-001,Board of Education,003,NON,Samantha D. Windsor,50,5,3,2,40
+Somerset,011-001,Board of Education,003,,Other Write-Ins,0,0,0,0,0
+Somerset,012-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,65,15,21,3,26
+Somerset,012-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,238,68,15,7,148
+Somerset,012-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,3,0,0,0,3
+Somerset,012-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,6,0,2,0,4
+Somerset,012-001,Governor / Lt. Governor,,,Other Write-Ins,1,1,0,0,0
+Somerset,012-001,Comptroller,,DEM,Brooke Elizabeth Lierman,76,15,26,3,32
+Somerset,012-001,Comptroller,,REP,Sonya Dunn,222,67,11,7,137
+Somerset,012-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Somerset,012-001,Attorney General,,DEM,Anthony G. Brown,75,15,26,2,32
+Somerset,012-001,Attorney General,,REP,"James B. Rutledge, III",226,68,11,7,140
+Somerset,012-001,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Somerset,012-001,U.S. Congress,01,DEM,Dan Schwartz,80,16,21,3,40
+Somerset,012-001,U.S. Congress,01,REP,Andy Harris,230,66,18,7,139
+Somerset,012-001,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Somerset,012-001,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Somerset,012-001,State Senator,38,DEM,Lino V. Cressotti,53,11,20,2,20
+Somerset,012-001,State Senator,38,REP,Mary Beth Carozza,258,73,19,8,158
+Somerset,012-001,State Senator,38,,Other Write-Ins,0,0,0,0,0
+Somerset,012-001,House of Delegates,38A,DEM,Shelley Johnson,74,15,23,2,34
+Somerset,012-001,House of Delegates,38A,REP,"C. L. Marshall, III",236,69,16,7,144
+Somerset,012-001,House of Delegates,38A,,Other Write-Ins,0,0,0,0,0
+Somerset,012-001,County Commissioner,005,DEM,Randy Laird,145,43,30,2,70
+Somerset,012-001,County Commissioner,005,REP,Ricky Thomas,166,41,9,5,111
+Somerset,012-001,County Commissioner,005,,Other Write-Ins,0,0,0,0,0
+Somerset,012-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,209,61,29,5,114
+Somerset,012-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,61,12,3,4,42
+Somerset,012-001,State's Attorney,,REP,Wess Garner,265,76,23,10,156
+Somerset,012-001,State's Attorney,,,Other Write-Ins,4,1,1,0,2
+Somerset,012-001,Clerk Circuit Court,,REP,"Charles T. Horner, Sr.",279,75,28,10,166
+Somerset,012-001,Clerk Circuit Court,,,Other Write-Ins,1,0,0,0,1
+Somerset,012-001,Register of Wills,,REP,Keith B. Ward,276,76,26,9,165
+Somerset,012-001,Register of Wills,,,Other Write-Ins,1,1,0,0,0
+Somerset,012-001,Judge Orphans' Court,,REP,Kathleen L. Crossan,187,53,14,9,111
+Somerset,012-001,Judge Orphans' Court,,REP,Libby Hall,191,61,16,7,107
+Somerset,012-001,Judge Orphans' Court,,REP,Stephen Willing,220,64,19,6,131
+Somerset,012-001,Judge Orphans' Court,,,Other Write-Ins,0,0,0,0,0
+Somerset,012-001,Sheriff,,REP,Ronald Howard,269,73,27,9,160
+Somerset,012-001,Sheriff,,,Other Write-Ins,6,2,0,1,3
+Somerset,012-001,Board of Education,005,NON,Vanessa F. Jones,83,19,17,3,44
+Somerset,012-001,Board of Education,005,NON,Ron Purnell,197,58,18,3,118
+Somerset,012-001,Board of Education,005,,Other Write-Ins,0,0,0,0,0
+Somerset,013-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,18,5,3,2,8
+Somerset,013-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,75,28,2,2,43
+Somerset,013-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,0,0,0,0,0
+Somerset,013-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,0,0,0,0,0
+Somerset,013-001,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Somerset,013-001,Comptroller,,DEM,Brooke Elizabeth Lierman,21,5,4,2,10
+Somerset,013-001,Comptroller,,REP,Sonya Dunn,71,28,1,2,40
+Somerset,013-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Somerset,013-001,Attorney General,,DEM,Anthony G. Brown,21,5,4,2,10
+Somerset,013-001,Attorney General,,REP,"James B. Rutledge, III",72,28,1,2,41
+Somerset,013-001,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Somerset,013-001,U.S. Congress,01,DEM,Dan Schwartz,22,5,4,2,11
+Somerset,013-001,U.S. Congress,01,REP,Andy Harris,71,27,1,2,41
+Somerset,013-001,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Somerset,013-001,U.S. Congress,01,,Other Write-Ins,1,1,0,0,0
+Somerset,013-001,State Senator,38,DEM,Lino V. Cressotti,16,3,3,2,8
+Somerset,013-001,State Senator,38,REP,Mary Beth Carozza,76,29,2,2,43
+Somerset,013-001,State Senator,38,,Other Write-Ins,1,1,0,0,0
+Somerset,013-001,House of Delegates,38A,DEM,Shelley Johnson,16,5,3,2,6
+Somerset,013-001,House of Delegates,38A,REP,"C. L. Marshall, III",78,28,2,2,46
+Somerset,013-001,House of Delegates,38A,,Other Write-Ins,0,0,0,0,0
+Somerset,013-001,County Commissioner,003,REP,Eldon S. Willing,78,30,2,1,45
+Somerset,013-001,County Commissioner,003,,Other Write-Ins,1,0,0,0,1
+Somerset,013-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,64,24,2,1,37
+Somerset,013-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,14,3,0,1,10
+Somerset,013-001,State's Attorney,,REP,Wess Garner,81,30,2,2,47
+Somerset,013-001,State's Attorney,,,Other Write-Ins,2,0,0,0,2
+Somerset,013-001,Clerk Circuit Court,,REP,"Charles T. Horner, Sr.",80,30,3,2,45
+Somerset,013-001,Clerk Circuit Court,,,Other Write-Ins,2,0,0,0,2
+Somerset,013-001,Register of Wills,,REP,Keith B. Ward,79,30,2,2,45
+Somerset,013-001,Register of Wills,,,Other Write-Ins,2,0,0,0,2
+Somerset,013-001,Judge Orphans' Court,,REP,Kathleen L. Crossan,50,20,1,2,27
+Somerset,013-001,Judge Orphans' Court,,REP,Libby Hall,58,22,1,2,33
+Somerset,013-001,Judge Orphans' Court,,REP,Stephen Willing,66,27,2,2,35
+Somerset,013-001,Judge Orphans' Court,,,Other Write-Ins,2,0,0,0,2
+Somerset,013-001,Sheriff,,REP,Ronald Howard,77,29,2,2,44
+Somerset,013-001,Sheriff,,,Other Write-Ins,2,0,0,0,2
+Somerset,013-001,Board of Education,003,NON,"James White, Jr.",35,10,3,1,21
+Somerset,013-001,Board of Education,003,NON,Samantha D. Windsor,39,15,0,1,23
+Somerset,013-001,Board of Education,003,,Other Write-Ins,0,0,0,0,0
+Somerset,013-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,68,22,6,4,36
+Somerset,013-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,118,36,8,3,71
+Somerset,013-002,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,1,1,0,0,0
+Somerset,013-002,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,7,2,2,1,2
+Somerset,013-002,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Somerset,013-002,Comptroller,,DEM,Brooke Elizabeth Lierman,76,24,7,5,40
+Somerset,013-002,Comptroller,,REP,Sonya Dunn,114,35,10,3,66
+Somerset,013-002,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Somerset,013-002,Attorney General,,DEM,Anthony G. Brown,78,25,8,5,40
+Somerset,013-002,Attorney General,,REP,"James B. Rutledge, III",114,34,9,3,68
+Somerset,013-002,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Somerset,013-002,U.S. Congress,01,DEM,Dan Schwartz,73,24,7,5,37
+Somerset,013-002,U.S. Congress,01,REP,Andy Harris,118,35,9,3,71
+Somerset,013-002,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Somerset,013-002,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Somerset,013-002,State Senator,38,DEM,Lino V. Cressotti,64,24,7,5,28
+Somerset,013-002,State Senator,38,REP,Mary Beth Carozza,131,37,10,3,81
+Somerset,013-002,State Senator,38,,Other Write-Ins,0,0,0,0,0
+Somerset,013-002,House of Delegates,38A,DEM,Shelley Johnson,74,23,8,5,38
+Somerset,013-002,House of Delegates,38A,REP,"C. L. Marshall, III",118,35,9,3,71
+Somerset,013-002,House of Delegates,38A,,Other Write-Ins,0,0,0,0,0
+Somerset,013-002,County Commissioner,001,DEM,"Craig N. Mathies, Sr.",131,38,13,8,72
+Somerset,013-002,County Commissioner,001,,Other Write-Ins,10,3,0,0,7
+Somerset,013-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,125,38,13,6,68
+Somerset,013-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,37,11,1,1,24
+Somerset,013-002,State's Attorney,,REP,Wess Garner,151,43,12,6,90
+Somerset,013-002,State's Attorney,,,Other Write-Ins,3,2,0,0,1
+Somerset,013-002,Clerk Circuit Court,,REP,"Charles T. Horner, Sr.",151,43,9,7,92
+Somerset,013-002,Clerk Circuit Court,,,Other Write-Ins,2,2,0,0,0
+Somerset,013-002,Register of Wills,,REP,Keith B. Ward,151,43,10,7,91
+Somerset,013-002,Register of Wills,,,Other Write-Ins,2,2,0,0,0
+Somerset,013-002,Judge Orphans' Court,,REP,Kathleen L. Crossan,109,31,11,4,63
+Somerset,013-002,Judge Orphans' Court,,REP,Libby Hall,111,31,9,5,66
+Somerset,013-002,Judge Orphans' Court,,REP,Stephen Willing,114,37,8,2,67
+Somerset,013-002,Judge Orphans' Court,,,Other Write-Ins,3,3,0,0,0
+Somerset,013-002,Sheriff,,REP,Ronald Howard,163,48,12,7,96
+Somerset,013-002,Sheriff,,,Other Write-Ins,1,1,0,0,0
+Somerset,013-002,Board of Education,001,NON,Valentina Downing,102,28,12,4,58
+Somerset,013-002,Board of Education,001,NON,Sharyn Yuloff,66,22,2,2,40
+Somerset,013-002,Board of Education,001,,Other Write-Ins,3,1,0,1,1
+Somerset,013-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,41,16,10,1,14
+Somerset,013-003,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,61,18,4,4,35
+Somerset,013-003,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,0,0,0,0,0
+Somerset,013-003,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,3,0,2,1,0
+Somerset,013-003,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Somerset,013-003,Comptroller,,DEM,Brooke Elizabeth Lierman,44,15,11,2,16
+Somerset,013-003,Comptroller,,REP,Sonya Dunn,63,19,5,5,34
+Somerset,013-003,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Somerset,013-003,Attorney General,,DEM,Anthony G. Brown,42,13,12,2,15
+Somerset,013-003,Attorney General,,REP,"James B. Rutledge, III",62,19,4,5,34
+Somerset,013-003,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Somerset,013-003,U.S. Congress,01,DEM,Dan Schwartz,44,15,12,2,15
+Somerset,013-003,U.S. Congress,01,REP,Andy Harris,63,19,3,6,35
+Somerset,013-003,U.S. Congress,01,UNA,Edward Shlikas,1,0,1,0,0
+Somerset,013-003,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Somerset,013-003,State Senator,38,DEM,Lino V. Cressotti,42,14,11,2,15
+Somerset,013-003,State Senator,38,REP,Mary Beth Carozza,65,19,5,6,35
+Somerset,013-003,State Senator,38,,Other Write-Ins,0,0,0,0,0
+Somerset,013-003,House of Delegates,38A,DEM,Shelley Johnson,44,15,11,1,17
+Somerset,013-003,House of Delegates,38A,REP,"C. L. Marshall, III",63,19,5,6,33
+Somerset,013-003,House of Delegates,38A,,Other Write-Ins,0,0,0,0,0
+Somerset,013-003,County Commissioner,004,REP,Bryant C. Owens,70,20,9,4,37
+Somerset,013-003,County Commissioner,004,,Other Write-Ins,3,2,1,0,0
+Somerset,013-003,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,73,25,9,4,35
+Somerset,013-003,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,20,3,4,1,12
+Somerset,013-003,State's Attorney,,REP,Wess Garner,78,21,10,7,40
+Somerset,013-003,State's Attorney,,,Other Write-Ins,3,2,1,0,0
+Somerset,013-003,Clerk Circuit Court,,REP,"Charles T. Horner, Sr.",77,21,11,7,38
+Somerset,013-003,Clerk Circuit Court,,,Other Write-Ins,2,2,0,0,0
+Somerset,013-003,Register of Wills,,REP,Keith B. Ward,71,20,9,5,37
+Somerset,013-003,Register of Wills,,,Other Write-Ins,2,2,0,0,0
+Somerset,013-003,Judge Orphans' Court,,REP,Kathleen L. Crossan,61,17,7,5,32
+Somerset,013-003,Judge Orphans' Court,,REP,Libby Hall,57,14,8,4,31
+Somerset,013-003,Judge Orphans' Court,,REP,Stephen Willing,61,18,5,6,32
+Somerset,013-003,Judge Orphans' Court,,,Other Write-Ins,3,2,1,0,0
+Somerset,013-003,Sheriff,,REP,Ronald Howard,76,21,10,7,38
+Somerset,013-003,Sheriff,,,Other Write-Ins,2,2,0,0,0
+Somerset,014-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,42,7,9,4,22
+Somerset,014-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,135,12,11,2,110
+Somerset,014-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,3,0,0,1,2
+Somerset,014-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,7,0,0,1,6
+Somerset,014-001,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Somerset,014-001,Comptroller,,DEM,Brooke Elizabeth Lierman,48,7,11,4,26
+Somerset,014-001,Comptroller,,REP,Sonya Dunn,135,12,10,3,110
+Somerset,014-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Somerset,014-001,Attorney General,,DEM,Anthony G. Brown,47,7,11,4,25
+Somerset,014-001,Attorney General,,REP,"James B. Rutledge, III",136,12,10,3,111
+Somerset,014-001,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Somerset,014-001,U.S. Congress,01,DEM,Dan Schwartz,48,7,11,4,26
+Somerset,014-001,U.S. Congress,01,REP,Andy Harris,135,11,9,3,112
+Somerset,014-001,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Somerset,014-001,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Somerset,014-001,State Senator,38,DEM,Lino V. Cressotti,36,6,6,4,20
+Somerset,014-001,State Senator,38,REP,Mary Beth Carozza,151,13,15,3,120
+Somerset,014-001,State Senator,38,,Other Write-Ins,0,0,0,0,0
+Somerset,014-001,House of Delegates,38A,DEM,Shelley Johnson,44,7,9,3,25
+Somerset,014-001,House of Delegates,38A,REP,"C. L. Marshall, III",140,12,12,3,113
+Somerset,014-001,House of Delegates,38A,,Other Write-Ins,0,0,0,0,0
+Somerset,014-001,County Commissioner,003,REP,Eldon S. Willing,153,13,15,3,122
+Somerset,014-001,County Commissioner,003,,Other Write-Ins,5,1,1,1,2
+Somerset,014-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,126,12,17,6,91
+Somerset,014-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,39,4,1,0,34
+Somerset,014-001,State's Attorney,,REP,Wess Garner,158,13,15,4,126
+Somerset,014-001,State's Attorney,,,Other Write-Ins,2,1,0,1,0
+Somerset,014-001,Clerk Circuit Court,,REP,"Charles T. Horner, Sr.",159,14,15,4,126
+Somerset,014-001,Clerk Circuit Court,,,Other Write-Ins,2,0,0,1,1
+Somerset,014-001,Register of Wills,,REP,Keith B. Ward,155,14,14,3,124
+Somerset,014-001,Register of Wills,,,Other Write-Ins,2,0,0,1,1
+Somerset,014-001,Judge Orphans' Court,,REP,Kathleen L. Crossan,106,10,8,2,86
+Somerset,014-001,Judge Orphans' Court,,REP,Libby Hall,112,10,7,3,92
+Somerset,014-001,Judge Orphans' Court,,REP,Stephen Willing,130,12,14,3,101
+Somerset,014-001,Judge Orphans' Court,,,Other Write-Ins,2,0,0,1,1
+Somerset,014-001,Sheriff,,REP,Ronald Howard,157,13,16,4,124
+Somerset,014-001,Sheriff,,,Other Write-Ins,2,1,0,1,0
+Somerset,014-001,Board of Education,003,NON,"James White, Jr.",74,8,11,0,55
+Somerset,014-001,Board of Education,003,NON,Samantha D. Windsor,88,10,5,4,69
+Somerset,014-001,Board of Education,003,,Other Write-Ins,2,0,0,0,2
+Somerset,015-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,186,42,32,8,104
+Somerset,015-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,162,54,8,5,95
+Somerset,015-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,1,0,0,0,1
+Somerset,015-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,13,2,2,1,8
+Somerset,015-001,Governor / Lt. Governor,,,Other Write-Ins,1,0,0,0,1
+Somerset,015-001,Comptroller,,DEM,Brooke Elizabeth Lierman,197,44,30,9,114
+Somerset,015-001,Comptroller,,REP,Sonya Dunn,157,51,8,6,92
+Somerset,015-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Somerset,015-001,Attorney General,,DEM,Anthony G. Brown,207,47,33,12,115
+Somerset,015-001,Attorney General,,REP,"James B. Rutledge, III",158,52,8,5,93
+Somerset,015-001,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Somerset,015-001,U.S. Congress,01,DEM,Dan Schwartz,202,44,30,11,117
+Somerset,015-001,U.S. Congress,01,REP,Andy Harris,161,55,10,6,90
+Somerset,015-001,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Somerset,015-001,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Somerset,015-001,State Senator,38,DEM,Lino V. Cressotti,191,43,29,9,110
+Somerset,015-001,State Senator,38,REP,Mary Beth Carozza,172,55,11,8,98
+Somerset,015-001,State Senator,38,,Other Write-Ins,0,0,0,0,0
+Somerset,015-001,House of Delegates,38A,DEM,Shelley Johnson,204,44,31,12,117
+Somerset,015-001,House of Delegates,38A,REP,"C. L. Marshall, III",157,53,9,4,91
+Somerset,015-001,House of Delegates,38A,,Other Write-Ins,0,0,0,0,0
+Somerset,015-001,County Commissioner,002,REP,Darryl K. Webster,223,70,18,8,127
+Somerset,015-001,County Commissioner,002,,Other Write-Ins,19,4,2,0,13
+Somerset,015-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,247,68,25,9,145
+Somerset,015-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,70,17,8,7,38
+Somerset,015-001,State's Attorney,,REP,Wess Garner,238,72,16,10,140
+Somerset,015-001,State's Attorney,,,Other Write-Ins,15,2,3,0,10
+Somerset,015-001,Clerk Circuit Court,,REP,"Charles T. Horner, Sr.",242,73,19,9,141
+Somerset,015-001,Clerk Circuit Court,,,Other Write-Ins,16,3,2,0,11
+Somerset,015-001,Register of Wills,,REP,Keith B. Ward,239,71,20,8,140
+Somerset,015-001,Register of Wills,,,Other Write-Ins,15,3,2,0,10
+Somerset,015-001,Judge Orphans' Court,,REP,Kathleen L. Crossan,164,50,15,7,92
+Somerset,015-001,Judge Orphans' Court,,REP,Libby Hall,174,56,10,7,101
+Somerset,015-001,Judge Orphans' Court,,REP,Stephen Willing,158,49,6,6,97
+Somerset,015-001,Judge Orphans' Court,,,Other Write-Ins,22,7,4,0,11
+Somerset,015-001,Sheriff,,REP,Ronald Howard,238,72,20,8,138
+Somerset,015-001,Sheriff,,,Other Write-Ins,15,3,2,0,10
+Somerset,015-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,316,74,36,21,185
+Somerset,015-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,113,18,11,0,84
+Somerset,015-002,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,6,0,0,1,5
+Somerset,015-002,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,18,3,0,0,15
+Somerset,015-002,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Somerset,015-002,Comptroller,,DEM,Brooke Elizabeth Lierman,329,76,37,21,195
+Somerset,015-002,Comptroller,,REP,Sonya Dunn,119,18,10,1,90
+Somerset,015-002,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Somerset,015-002,Attorney General,,DEM,Anthony G. Brown,340,77,38,22,203
+Somerset,015-002,Attorney General,,REP,"James B. Rutledge, III",111,17,9,0,85
+Somerset,015-002,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Somerset,015-002,U.S. Congress,01,DEM,Dan Schwartz,323,78,35,19,191
+Somerset,015-002,U.S. Congress,01,REP,Andy Harris,123,17,12,1,93
+Somerset,015-002,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Somerset,015-002,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Somerset,015-002,State Senator,38,DEM,Lino V. Cressotti,317,76,35,19,187
+Somerset,015-002,State Senator,38,REP,Mary Beth Carozza,130,19,13,1,97
+Somerset,015-002,State Senator,38,,Other Write-Ins,0,0,0,0,0
+Somerset,015-002,House of Delegates,38A,DEM,Shelley Johnson,330,75,36,19,200
+Somerset,015-002,House of Delegates,38A,REP,"C. L. Marshall, III",117,19,10,1,87
+Somerset,015-002,House of Delegates,38A,,Other Write-Ins,0,0,0,0,0
+Somerset,015-002,County Commissioner,001,DEM,"Craig N. Mathies, Sr.",386,88,41,15,242
+Somerset,015-002,County Commissioner,001,,Other Write-Ins,9,1,0,0,8
+Somerset,015-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,326,68,36,11,211
+Somerset,015-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,89,19,5,7,58
+Somerset,015-002,State's Attorney,,REP,Wess Garner,283,56,28,9,190
+Somerset,015-002,State's Attorney,,,Other Write-Ins,22,4,2,2,14
+Somerset,015-002,Clerk Circuit Court,,REP,"Charles T. Horner, Sr.",294,66,25,10,193
+Somerset,015-002,Clerk Circuit Court,,,Other Write-Ins,21,4,2,2,13
+Somerset,015-002,Register of Wills,,REP,Keith B. Ward,278,60,25,8,185
+Somerset,015-002,Register of Wills,,,Other Write-Ins,19,4,2,2,11
+Somerset,015-002,Judge Orphans' Court,,REP,Kathleen L. Crossan,209,40,17,7,145
+Somerset,015-002,Judge Orphans' Court,,REP,Libby Hall,209,51,20,6,132
+Somerset,015-002,Judge Orphans' Court,,REP,Stephen Willing,186,42,12,6,126
+Somerset,015-002,Judge Orphans' Court,,,Other Write-Ins,42,13,6,6,17
+Somerset,015-002,Sheriff,,REP,Ronald Howard,291,60,27,11,193
+Somerset,015-002,Sheriff,,,Other Write-Ins,22,5,3,3,11
+Somerset,015-002,Board of Education,001,NON,Valentina Downing,241,57,26,5,153
+Somerset,015-002,Board of Education,001,NON,Sharyn Yuloff,156,32,15,5,104
+Somerset,015-002,Board of Education,001,,Other Write-Ins,5,0,1,0,4
+Somerset,015-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,28,15,1,2,10
+Somerset,015-003,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,24,6,0,2,16
+Somerset,015-003,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,1,0,0,0,1
+Somerset,015-003,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,6,1,0,0,5
+Somerset,015-003,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Somerset,015-003,Comptroller,,DEM,Brooke Elizabeth Lierman,33,15,1,2,15
+Somerset,015-003,Comptroller,,REP,Sonya Dunn,23,5,0,1,17
+Somerset,015-003,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Somerset,015-003,Attorney General,,DEM,Anthony G. Brown,34,15,1,2,16
+Somerset,015-003,Attorney General,,REP,"James B. Rutledge, III",24,5,0,2,17
+Somerset,015-003,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Somerset,015-003,U.S. Congress,01,DEM,Dan Schwartz,36,15,1,3,17
+Somerset,015-003,U.S. Congress,01,REP,Andy Harris,23,6,0,1,16
+Somerset,015-003,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Somerset,015-003,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Somerset,015-003,State Senator,38,DEM,Lino V. Cressotti,31,15,1,2,13
+Somerset,015-003,State Senator,38,REP,Mary Beth Carozza,27,6,0,2,19
+Somerset,015-003,State Senator,38,,Other Write-Ins,0,0,0,0,0
+Somerset,015-003,House of Delegates,38A,DEM,Shelley Johnson,35,16,1,2,16
+Somerset,015-003,House of Delegates,38A,REP,"C. L. Marshall, III",25,6,0,2,17
+Somerset,015-003,House of Delegates,38A,,Other Write-Ins,0,0,0,0,0
+Somerset,015-003,County Commissioner,004,REP,Bryant C. Owens,40,11,1,3,25
+Somerset,015-003,County Commissioner,004,,Other Write-Ins,2,1,0,0,1
+Somerset,015-003,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,38,12,1,2,23
+Somerset,015-003,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,10,3,0,1,6
+Somerset,015-003,State's Attorney,,REP,Wess Garner,45,11,1,3,30
+Somerset,015-003,State's Attorney,,,Other Write-Ins,1,0,0,0,1
+Somerset,015-003,Clerk Circuit Court,,REP,"Charles T. Horner, Sr.",48,15,1,3,29
+Somerset,015-003,Clerk Circuit Court,,,Other Write-Ins,2,1,0,0,1
+Somerset,015-003,Register of Wills,,REP,Keith B. Ward,49,15,1,3,30
+Somerset,015-003,Register of Wills,,,Other Write-Ins,0,0,0,0,0
+Somerset,015-003,Judge Orphans' Court,,REP,Kathleen L. Crossan,33,11,1,2,19
+Somerset,015-003,Judge Orphans' Court,,REP,Libby Hall,34,6,1,2,25
+Somerset,015-003,Judge Orphans' Court,,REP,Stephen Willing,27,8,1,1,17
+Somerset,015-003,Judge Orphans' Court,,,Other Write-Ins,0,0,0,0,0
+Somerset,015-003,Sheriff,,REP,Ronald Howard,46,13,1,3,29
+Somerset,015-003,Sheriff,,,Other Write-Ins,0,0,0,0,0
+Somerset,001-001,Ballot Question 1,,,Yes,234,60,33,28,113
+Somerset,001-001,Ballot Question 1,,,No,110,37,8,5,60
+Somerset,001-001,Ballot Question 2,,,Yes,198,53,27,31,87
+Somerset,001-001,Ballot Question 2,,,No,137,44,10,2,81
+Somerset,001-001,Ballot Question 3,,,Yes,150,39,29,24,58
+Somerset,001-001,Ballot Question 3,,,No,201,57,17,7,120
+Somerset,001-002,Ballot Question 1,,,Yes,589,165,95,9,320
+Somerset,001-002,Ballot Question 1,,,No,218,80,33,4,101
+Somerset,001-002,Ballot Question 2,,,Yes,451,129,83,11,228
+Somerset,001-002,Ballot Question 2,,,No,347,117,39,5,186
+Somerset,001-002,Ballot Question 3,,,Yes,418,118,79,14,207
+Somerset,001-002,Ballot Question 3,,,No,409,135,45,2,227
+Somerset,001-003,Ballot Question 1,,,Yes,231,59,27,16,129
+Somerset,001-003,Ballot Question 1,,,No,69,17,8,2,42
+Somerset,001-003,Ballot Question 2,,,Yes,208,55,25,14,114
+Somerset,001-003,Ballot Question 2,,,No,93,21,7,5,60
+Somerset,001-003,Ballot Question 3,,,Yes,194,48,26,16,104
+Somerset,001-003,Ballot Question 3,,,No,120,34,7,3,76
+Somerset,002-001,Ballot Question 1,,,Yes,111,27,16,14,54
+Somerset,002-001,Ballot Question 1,,,No,61,9,6,4,42
+Somerset,002-001,Ballot Question 2,,,Yes,91,26,14,12,39
+Somerset,002-001,Ballot Question 2,,,No,82,12,8,6,56
+Somerset,002-001,Ballot Question 3,,,Yes,72,19,13,14,26
+Somerset,002-001,Ballot Question 3,,,No,104,19,9,4,72
+Somerset,003-001,Ballot Question 1,,,Yes,326,81,53,7,185
+Somerset,003-001,Ballot Question 1,,,No,262,79,24,3,156
+Somerset,003-001,Ballot Question 2,,,Yes,267,67,43,9,148
+Somerset,003-001,Ballot Question 2,,,No,320,91,34,2,193
+Somerset,003-001,Ballot Question 3,,,Yes,214,56,41,6,111
+Somerset,003-001,Ballot Question 3,,,No,394,108,37,8,241
+Somerset,004-001,Ballot Question 1,,,Yes,398,59,49,161,129
+Somerset,004-001,Ballot Question 1,,,No,234,58,16,19,141
+Somerset,004-001,Ballot Question 2,,,Yes,302,45,39,126,92
+Somerset,004-001,Ballot Question 2,,,No,327,71,24,52,180
+Somerset,004-001,Ballot Question 3,,,Yes,275,32,43,139,61
+Somerset,004-001,Ballot Question 3,,,No,370,88,24,41,217
+Somerset,005-001,Ballot Question 1,,,Yes,203,70,36,4,93
+Somerset,005-001,Ballot Question 1,,,No,159,37,13,4,105
+Somerset,005-001,Ballot Question 2,,,Yes,171,59,31,5,76
+Somerset,005-001,Ballot Question 2,,,No,183,45,16,3,119
+Somerset,005-001,Ballot Question 3,,,Yes,128,46,29,3,50
+Somerset,005-001,Ballot Question 3,,,No,247,66,19,5,157
+Somerset,006-001,Ballot Question 1,,,Yes,101,26,11,5,59
+Somerset,006-001,Ballot Question 1,,,No,90,27,8,5,50
+Somerset,006-001,Ballot Question 2,,,Yes,85,20,13,6,46
+Somerset,006-001,Ballot Question 2,,,No,105,34,8,5,58
+Somerset,006-001,Ballot Question 3,,,Yes,70,19,9,4,38
+Somerset,006-001,Ballot Question 3,,,No,122,34,12,7,69
+Somerset,007-001,Ballot Question 1,,,Yes,463,114,47,11,291
+Somerset,007-001,Ballot Question 1,,,No,263,78,41,4,140
+Somerset,007-001,Ballot Question 2,,,Yes,403,93,54,13,243
+Somerset,007-001,Ballot Question 2,,,No,324,96,37,2,189
+Somerset,007-001,Ballot Question 3,,,Yes,333,76,49,7,201
+Somerset,007-001,Ballot Question 3,,,No,430,118,40,8,264
+Somerset,008-001,Ballot Question 1,,,Yes,410,111,60,8,231
+Somerset,008-001,Ballot Question 1,,,No,306,112,24,7,163
+Somerset,008-001,Ballot Question 2,,,Yes,316,91,46,6,173
+Somerset,008-001,Ballot Question 2,,,No,395,127,37,9,222
+Somerset,008-001,Ballot Question 3,,,Yes,208,60,38,3,107
+Somerset,008-001,Ballot Question 3,,,No,536,167,48,13,308
+Somerset,008-002,Ballot Question 1,,,Yes,117,36,12,3,66
+Somerset,008-002,Ballot Question 1,,,No,100,28,8,1,63
+Somerset,008-002,Ballot Question 2,,,Yes,88,28,8,3,49
+Somerset,008-002,Ballot Question 2,,,No,127,36,10,1,80
+Somerset,008-002,Ballot Question 3,,,Yes,56,19,5,2,30
+Somerset,008-002,Ballot Question 3,,,No,170,48,14,3,105
+Somerset,009-001,Ballot Question 1,,,Yes,93,13,12,10,58
+Somerset,009-001,Ballot Question 1,,,No,65,12,6,0,47
+Somerset,009-001,Ballot Question 2,,,Yes,82,15,9,9,49
+Somerset,009-001,Ballot Question 2,,,No,76,10,8,1,57
+Somerset,009-001,Ballot Question 3,,,Yes,62,10,9,9,34
+Somerset,009-001,Ballot Question 3,,,No,103,15,9,1,78
+Somerset,010-001,Ballot Question 1,,,Yes,36,2,5,4,25
+Somerset,010-001,Ballot Question 1,,,No,19,0,2,2,15
+Somerset,010-001,Ballot Question 2,,,Yes,31,2,3,4,22
+Somerset,010-001,Ballot Question 2,,,No,23,0,2,2,19
+Somerset,010-001,Ballot Question 3,,,Yes,31,2,4,4,21
+Somerset,010-001,Ballot Question 3,,,No,26,0,2,1,23
+Somerset,010-002,Ballot Question 1,,,Yes,10,3,1,3,3
+Somerset,010-002,Ballot Question 1,,,No,6,0,0,0,6
+Somerset,010-002,Ballot Question 2,,,Yes,11,4,1,4,2
+Somerset,010-002,Ballot Question 2,,,No,7,1,0,0,6
+Somerset,010-002,Ballot Question 3,,,Yes,3,1,0,0,2
+Somerset,010-002,Ballot Question 3,,,No,13,2,2,2,7
+Somerset,011-001,Ballot Question 1,,,Yes,34,6,3,3,22
+Somerset,011-001,Ballot Question 1,,,No,38,3,3,2,30
+Somerset,011-001,Ballot Question 2,,,Yes,29,5,3,3,18
+Somerset,011-001,Ballot Question 2,,,No,42,4,3,2,33
+Somerset,011-001,Ballot Question 3,,,Yes,19,4,5,3,7
+Somerset,011-001,Ballot Question 3,,,No,54,5,1,2,46
+Somerset,012-001,Ballot Question 1,,,Yes,163,41,27,9,86
+Somerset,012-001,Ballot Question 1,,,No,109,30,5,1,73
+Somerset,012-001,Ballot Question 2,,,Yes,131,28,24,6,73
+Somerset,012-001,Ballot Question 2,,,No,141,44,8,3,86
+Somerset,012-001,Ballot Question 3,,,Yes,90,20,26,2,42
+Somerset,012-001,Ballot Question 3,,,No,202,59,10,7,126
+Somerset,013-001,Ballot Question 1,,,Yes,37,9,4,1,23
+Somerset,013-001,Ballot Question 1,,,No,49,20,1,2,26
+Somerset,013-001,Ballot Question 2,,,Yes,30,7,5,1,17
+Somerset,013-001,Ballot Question 2,,,No,56,23,0,2,31
+Somerset,013-001,Ballot Question 3,,,Yes,25,6,5,2,12
+Somerset,013-001,Ballot Question 3,,,No,65,25,0,2,38
+Somerset,013-002,Ballot Question 1,,,Yes,100,30,11,4,55
+Somerset,013-002,Ballot Question 1,,,No,79,26,4,1,48
+Somerset,013-002,Ballot Question 2,,,Yes,88,31,7,4,46
+Somerset,013-002,Ballot Question 2,,,No,92,25,7,2,58
+Somerset,013-002,Ballot Question 3,,,Yes,68,16,5,5,42
+Somerset,013-002,Ballot Question 3,,,No,117,40,9,1,67
+Somerset,013-003,Ballot Question 1,,,Yes,57,22,12,4,19
+Somerset,013-003,Ballot Question 1,,,No,41,10,4,1,26
+Somerset,013-003,Ballot Question 2,,,Yes,46,19,9,3,15
+Somerset,013-003,Ballot Question 2,,,No,48,13,5,1,29
+Somerset,013-003,Ballot Question 3,,,Yes,36,15,10,2,9
+Somerset,013-003,Ballot Question 3,,,No,66,18,6,5,37
+Somerset,014-001,Ballot Question 1,,,Yes,88,8,8,3,69
+Somerset,014-001,Ballot Question 1,,,No,84,10,10,2,62
+Somerset,014-001,Ballot Question 2,,,Yes,76,9,10,3,54
+Somerset,014-001,Ballot Question 2,,,No,92,9,8,2,73
+Somerset,014-001,Ballot Question 3,,,Yes,45,2,6,3,34
+Somerset,014-001,Ballot Question 3,,,No,133,15,13,2,103
+Somerset,015-001,Ballot Question 1,,,Yes,218,56,32,8,122
+Somerset,015-001,Ballot Question 1,,,No,107,31,6,2,68
+Somerset,015-001,Ballot Question 2,,,Yes,175,41,26,5,103
+Somerset,015-001,Ballot Question 2,,,No,147,47,10,5,85
+Somerset,015-001,Ballot Question 3,,,Yes,164,35,27,7,95
+Somerset,015-001,Ballot Question 3,,,No,177,56,11,7,103
+Somerset,015-002,Ballot Question 1,,,Yes,316,70,30,16,200
+Somerset,015-002,Ballot Question 1,,,No,97,17,17,2,61
+Somerset,015-002,Ballot Question 2,,,Yes,302,65,32,13,192
+Somerset,015-002,Ballot Question 2,,,No,113,21,13,5,74
+Somerset,015-002,Ballot Question 3,,,Yes,287,62,31,15,179
+Somerset,015-002,Ballot Question 3,,,No,142,27,14,4,97
+Somerset,015-003,Ballot Question 1,,,Yes,36,11,1,4,20
+Somerset,015-003,Ballot Question 1,,,No,13,4,0,0,9
+Somerset,015-003,Ballot Question 2,,,Yes,34,11,1,2,20
+Somerset,015-003,Ballot Question 2,,,No,15,3,0,2,10
+Somerset,015-003,Ballot Question 3,,,Yes,32,15,0,1,16
+Somerset,015-003,Ballot Question 3,,,No,24,4,1,3,16

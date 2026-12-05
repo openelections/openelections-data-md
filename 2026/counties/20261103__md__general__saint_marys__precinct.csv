@@ -1,0 +1,1864 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Saint Mary's,001-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,589,176,161,58,194
+Saint Mary's,001-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,707,220,64,14,409
+Saint Mary's,001-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,39,5,8,5,21
+Saint Mary's,001-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,37,8,3,11,15
+Saint Mary's,001-001,Governor / Lt. Governor,,,Other Write-Ins,5,1,3,0,1
+Saint Mary's,001-001,Comptroller,,DEM,Brooke Elizabeth Lierman,635,187,166,61,221
+Saint Mary's,001-001,Comptroller,,REP,Sonya Dunn,697,217,66,16,398
+Saint Mary's,001-001,Comptroller,,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,001-001,Attorney General,,DEM,Anthony G. Brown,647,185,165,65,232
+Saint Mary's,001-001,Attorney General,,REP,"James B. Rutledge, III",706,221,71,15,399
+Saint Mary's,001-001,Attorney General,,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,001-001,U.S. Congress,05,DEM,Adrian Boafo,594,181,160,31,222
+Saint Mary's,001-001,U.S. Congress,05,REP,Chris Chaffee,710,221,69,16,404
+Saint Mary's,001-001,U.S. Congress,05,OTH,Mildred Marie Hall,2,0,1,1,0
+Saint Mary's,001-001,U.S. Congress,05,,Other Write-Ins,5,1,3,0,1
+Saint Mary's,001-001,State Senator,29,DEM,Chuck Borges,591,175,154,31,231
+Saint Mary's,001-001,State Senator,29,REP,Jack Bailey,728,232,81,12,403
+Saint Mary's,001-001,State Senator,29,,Other Write-Ins,3,2,0,0,1
+Saint Mary's,001-001,House of Delegates,29B,DEM,Adrianne M. Mathis,595,188,151,27,229
+Saint Mary's,001-001,House of Delegates,29B,REP,BJ Hall,721,220,81,13,407
+Saint Mary's,001-001,House of Delegates,29B,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,001-001,Pres County Commission,,DEM,AnnMarie Abell,621,187,170,27,237
+Saint Mary's,001-001,Pres County Commission,,REP,Roy H. Alvey,690,224,61,14,391
+Saint Mary's,001-001,Pres County Commission,,,Other Write-Ins,2,0,0,0,2
+Saint Mary's,001-001,County Commissioner,001,DEM,Sheila Milburn,561,166,153,25,217
+Saint Mary's,001-001,County Commissioner,001,REP,Eric Scott Colvin,757,242,84,16,415
+Saint Mary's,001-001,County Commissioner,001,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,001-001,County Commissioner,002,DEM,Brandon Russell,628,193,168,27,240
+Saint Mary's,001-001,County Commissioner,002,REP,Tom Phelan,681,217,66,14,384
+Saint Mary's,001-001,County Commissioner,002,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,001-001,County Commissioner,003,DEM,Joshua Kyte,528,159,153,24,192
+Saint Mary's,001-001,County Commissioner,003,REP,John O'Connor,547,168,49,9,321
+Saint Mary's,001-001,County Commissioner,003,UNA,"Mike Alderson, Jr.",228,79,32,8,109
+Saint Mary's,001-001,County Commissioner,003,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,001-001,County Commissioner,004,DEM,Ryan B. Daniels,630,201,166,28,235
+Saint Mary's,001-001,County Commissioner,004,REP,Scott R. Ostrow,674,203,68,13,390
+Saint Mary's,001-001,County Commissioner,004,REP,Darryl Randall,3,2,0,0,1
+Saint Mary's,001-001,County Commissioner,004,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,001-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,JUD,Kevin R. Hill,914,295,154,27,438
+Saint Mary's,001-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,,Other Write-Ins,6,3,0,1,2
+Saint Mary's,001-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,932,301,157,50,424
+Saint Mary's,001-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,149,40,17,9,83
+Saint Mary's,001-001,Treasurer,,REP,Christy Kelly,940,305,130,26,479
+Saint Mary's,001-001,Treasurer,,,Other Write-Ins,42,10,3,3,26
+Saint Mary's,001-001,State's Attorney,,REP,Jaymi Sterling,991,323,150,24,494
+Saint Mary's,001-001,State's Attorney,,,Other Write-Ins,19,3,1,3,12
+Saint Mary's,001-001,Clerk Circuit Court,,REP,Debbie Mills Burch,957,306,135,26,490
+Saint Mary's,001-001,Clerk Circuit Court,,,Other Write-Ins,16,4,2,2,8
+Saint Mary's,001-001,Register of Wills,,REP,Phyllis A. Superior,942,304,128,26,484
+Saint Mary's,001-001,Register of Wills,,,Other Write-Ins,17,3,3,2,9
+Saint Mary's,001-001,Judge Orphans' Court,,DEM,Curtis J. King,594,185,154,25,230
+Saint Mary's,001-001,Judge Orphans' Court,,REP,"Albert ""Allie"" Babcock",616,207,73,12,324
+Saint Mary's,001-001,Judge Orphans' Court,,REP,Bill Mattingly,691,245,69,7,370
+Saint Mary's,001-001,Judge Orphans' Court,,REP,Michael R. White,555,192,67,8,288
+Saint Mary's,001-001,Judge Orphans' Court,,,Other Write-Ins,6,3,0,0,3
+Saint Mary's,001-001,Sheriff,,DEM,Carl Sturgis,464,127,132,24,181
+Saint Mary's,001-001,Sheriff,,REP,Steve A. Hall,847,279,101,17,450
+Saint Mary's,001-001,Sheriff,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,001-001,Board of Education,001,NON,Dorothy Andrews,403,130,51,16,206
+Saint Mary's,001-001,Board of Education,001,NON,Liz Cooper,606,189,132,19,266
+Saint Mary's,001-001,Board of Education,001,,Other Write-Ins,4,2,0,0,2
+Saint Mary's,001-001,Board of Education,003,NON,Kim D. Summers,848,272,142,27,407
+Saint Mary's,001-001,Board of Education,003,,Other Write-Ins,10,2,2,1,5
+Saint Mary's,001-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,337,99,108,6,124
+Saint Mary's,001-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,553,77,62,3,411
+Saint Mary's,001-002,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,23,5,7,0,11
+Saint Mary's,001-002,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,30,4,6,1,19
+Saint Mary's,001-002,Governor / Lt. Governor,,,Other Write-Ins,2,0,0,0,2
+Saint Mary's,001-002,Comptroller,,DEM,Brooke Elizabeth Lierman,381,99,121,6,155
+Saint Mary's,001-002,Comptroller,,REP,Sonya Dunn,536,77,56,5,398
+Saint Mary's,001-002,Comptroller,,,Other Write-Ins,2,0,1,0,1
+Saint Mary's,001-002,Attorney General,,DEM,Anthony G. Brown,397,105,124,8,160
+Saint Mary's,001-002,Attorney General,,REP,"James B. Rutledge, III",543,77,57,3,406
+Saint Mary's,001-002,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,001-002,U.S. Congress,05,DEM,Adrian Boafo,370,101,117,4,148
+Saint Mary's,001-002,U.S. Congress,05,REP,Chris Chaffee,560,79,60,5,416
+Saint Mary's,001-002,U.S. Congress,05,OTH,Mildred Marie Hall,0,0,0,0,0
+Saint Mary's,001-002,U.S. Congress,05,,Other Write-Ins,2,1,1,0,0
+Saint Mary's,001-002,State Senator,29,DEM,Chuck Borges,372,106,116,5,145
+Saint Mary's,001-002,State Senator,29,REP,Jack Bailey,570,78,65,4,423
+Saint Mary's,001-002,State Senator,29,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,001-002,House of Delegates,29B,DEM,Adrianne M. Mathis,400,106,122,6,166
+Saint Mary's,001-002,House of Delegates,29B,REP,BJ Hall,539,78,58,4,399
+Saint Mary's,001-002,House of Delegates,29B,,Other Write-Ins,1,0,1,0,0
+Saint Mary's,001-002,Pres County Commission,,DEM,AnnMarie Abell,387,100,123,4,160
+Saint Mary's,001-002,Pres County Commission,,REP,Roy H. Alvey,549,82,55,4,408
+Saint Mary's,001-002,Pres County Commission,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,001-002,County Commissioner,001,DEM,Sheila Milburn,325,87,104,5,129
+Saint Mary's,001-002,County Commissioner,001,REP,Eric Scott Colvin,612,96,73,4,439
+Saint Mary's,001-002,County Commissioner,001,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,001-002,County Commissioner,002,DEM,Brandon Russell,393,103,115,4,171
+Saint Mary's,001-002,County Commissioner,002,REP,Tom Phelan,536,78,64,4,390
+Saint Mary's,001-002,County Commissioner,002,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,001-002,County Commissioner,003,DEM,Joshua Kyte,333,90,99,5,139
+Saint Mary's,001-002,County Commissioner,003,REP,John O'Connor,417,60,44,2,311
+Saint Mary's,001-002,County Commissioner,003,UNA,"Mike Alderson, Jr.",183,31,35,1,116
+Saint Mary's,001-002,County Commissioner,003,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,001-002,County Commissioner,004,DEM,Ryan B. Daniels,404,102,118,5,179
+Saint Mary's,001-002,County Commissioner,004,REP,Scott R. Ostrow,527,78,60,3,386
+Saint Mary's,001-002,County Commissioner,004,REP,Darryl Randall,5,0,2,0,3
+Saint Mary's,001-002,County Commissioner,004,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,001-002,Judge Circuit Court,Saint Mary's County Circuit Court 07,JUD,Kevin R. Hill,703,126,127,6,444
+Saint Mary's,001-002,Judge Circuit Court,Saint Mary's County Circuit Court 07,,Other Write-Ins,5,2,0,0,3
+Saint Mary's,001-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,654,125,122,4,403
+Saint Mary's,001-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,120,23,14,2,81
+Saint Mary's,001-002,Treasurer,,REP,Christy Kelly,701,126,102,5,468
+Saint Mary's,001-002,Treasurer,,,Other Write-Ins,39,10,5,0,24
+Saint Mary's,001-002,State's Attorney,,REP,Jaymi Sterling,758,133,118,5,502
+Saint Mary's,001-002,State's Attorney,,,Other Write-Ins,17,6,5,0,6
+Saint Mary's,001-002,Clerk Circuit Court,,REP,Debbie Mills Burch,702,119,100,5,478
+Saint Mary's,001-002,Clerk Circuit Court,,,Other Write-Ins,10,6,2,0,2
+Saint Mary's,001-002,Register of Wills,,REP,Phyllis A. Superior,696,121,102,5,468
+Saint Mary's,001-002,Register of Wills,,,Other Write-Ins,12,6,2,0,4
+Saint Mary's,001-002,Judge Orphans' Court,,DEM,Curtis J. King,372,104,108,5,155
+Saint Mary's,001-002,Judge Orphans' Court,,REP,"Albert ""Allie"" Babcock",485,76,67,3,339
+Saint Mary's,001-002,Judge Orphans' Court,,REP,Bill Mattingly,544,82,79,3,380
+Saint Mary's,001-002,Judge Orphans' Court,,REP,Michael R. White,412,66,53,2,291
+Saint Mary's,001-002,Judge Orphans' Court,,,Other Write-Ins,8,3,3,0,2
+Saint Mary's,001-002,Sheriff,,DEM,Carl Sturgis,279,76,87,3,113
+Saint Mary's,001-002,Sheriff,,REP,Steve A. Hall,653,103,92,6,452
+Saint Mary's,001-002,Sheriff,,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,001-002,Board of Education,001,NON,Dorothy Andrews,298,43,59,2,194
+Saint Mary's,001-002,Board of Education,001,NON,Liz Cooper,437,93,77,4,263
+Saint Mary's,001-002,Board of Education,001,,Other Write-Ins,7,3,1,0,3
+Saint Mary's,001-002,Board of Education,003,NON,Kim D. Summers,641,116,110,4,411
+Saint Mary's,001-002,Board of Education,003,,Other Write-Ins,10,5,2,0,3
+Saint Mary's,002-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,1201,337,372,28,464
+Saint Mary's,002-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,1933,537,217,20,1159
+Saint Mary's,002-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,69,10,20,2,37
+Saint Mary's,002-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,73,21,19,3,30
+Saint Mary's,002-001,Governor / Lt. Governor,,,Other Write-Ins,9,1,2,0,6
+Saint Mary's,002-001,Comptroller,,DEM,Brooke Elizabeth Lierman,1343,366,403,30,544
+Saint Mary's,002-001,Comptroller,,REP,Sonya Dunn,1864,529,214,22,1099
+Saint Mary's,002-001,Comptroller,,,Other Write-Ins,3,0,1,0,2
+Saint Mary's,002-001,Attorney General,,DEM,Anthony G. Brown,1369,363,416,30,560
+Saint Mary's,002-001,Attorney General,,REP,"James B. Rutledge, III",1901,542,219,20,1120
+Saint Mary's,002-001,Attorney General,,,Other Write-Ins,6,1,1,0,4
+Saint Mary's,002-001,U.S. Congress,05,DEM,Adrian Boafo,1334,354,406,30,544
+Saint Mary's,002-001,U.S. Congress,05,REP,Chris Chaffee,1912,546,220,19,1127
+Saint Mary's,002-001,U.S. Congress,05,OTH,Mildred Marie Hall,0,0,0,0,0
+Saint Mary's,002-001,U.S. Congress,05,,Other Write-Ins,18,4,5,0,9
+Saint Mary's,002-001,State Senator,29,DEM,Chuck Borges,1290,344,397,31,518
+Saint Mary's,002-001,State Senator,29,REP,Jack Bailey,1985,561,236,19,1169
+Saint Mary's,002-001,State Senator,29,,Other Write-Ins,7,1,0,0,6
+Saint Mary's,002-001,House of Delegates,29C,DEM,Shaara Watts,1197,334,369,26,468
+Saint Mary's,002-001,House of Delegates,29C,REP,Todd B. Morgan,2075,575,263,21,1216
+Saint Mary's,002-001,House of Delegates,29C,,Other Write-Ins,8,1,2,0,5
+Saint Mary's,002-001,Pres County Commission,,DEM,AnnMarie Abell,1312,361,399,29,523
+Saint Mary's,002-001,Pres County Commission,,REP,Roy H. Alvey,1964,547,233,19,1165
+Saint Mary's,002-001,Pres County Commission,,,Other Write-Ins,5,1,0,0,4
+Saint Mary's,002-001,County Commissioner,001,DEM,Sheila Milburn,1181,321,366,29,465
+Saint Mary's,002-001,County Commissioner,001,REP,Eric Scott Colvin,2090,584,264,19,1223
+Saint Mary's,002-001,County Commissioner,001,,Other Write-Ins,3,0,0,0,3
+Saint Mary's,002-001,County Commissioner,002,DEM,Brandon Russell,1398,372,415,29,582
+Saint Mary's,002-001,County Commissioner,002,REP,Tom Phelan,1861,532,215,21,1093
+Saint Mary's,002-001,County Commissioner,002,,Other Write-Ins,4,1,0,0,3
+Saint Mary's,002-001,County Commissioner,003,DEM,Joshua Kyte,1188,324,360,24,480
+Saint Mary's,002-001,County Commissioner,003,REP,John O'Connor,1547,436,180,19,912
+Saint Mary's,002-001,County Commissioner,003,UNA,"Mike Alderson, Jr.",509,142,87,7,273
+Saint Mary's,002-001,County Commissioner,003,,Other Write-Ins,6,2,0,0,4
+Saint Mary's,002-001,County Commissioner,004,DEM,Ryan B. Daniels,1397,380,411,31,575
+Saint Mary's,002-001,County Commissioner,004,REP,Scott R. Ostrow,1841,518,215,18,1090
+Saint Mary's,002-001,County Commissioner,004,REP,Darryl Randall,7,3,0,0,4
+Saint Mary's,002-001,County Commissioner,004,,Other Write-Ins,5,1,1,0,3
+Saint Mary's,002-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,JUD,Kevin R. Hill,2437,710,436,35,1256
+Saint Mary's,002-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,,Other Write-Ins,28,8,7,1,12
+Saint Mary's,002-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,2272,650,435,28,1159
+Saint Mary's,002-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,413,132,48,6,227
+Saint Mary's,002-001,Treasurer,,REP,Christy Kelly,2500,727,365,29,1379
+Saint Mary's,002-001,Treasurer,,,Other Write-Ins,72,19,21,1,31
+Saint Mary's,002-001,State's Attorney,,REP,Jaymi Sterling,2598,748,400,30,1420
+Saint Mary's,002-001,State's Attorney,,,Other Write-Ins,71,16,24,2,29
+Saint Mary's,002-001,Clerk Circuit Court,,REP,Debbie Mills Burch,2488,725,362,29,1372
+Saint Mary's,002-001,Clerk Circuit Court,,,Other Write-Ins,58,16,19,1,22
+Saint Mary's,002-001,Register of Wills,,REP,Phyllis A. Superior,2462,720,362,28,1352
+Saint Mary's,002-001,Register of Wills,,,Other Write-Ins,55,15,16,1,23
+Saint Mary's,002-001,Judge Orphans' Court,,DEM,Curtis J. King,1271,361,377,26,507
+Saint Mary's,002-001,Judge Orphans' Court,,REP,"Albert ""Allie"" Babcock",1569,509,223,17,820
+Saint Mary's,002-001,Judge Orphans' Court,,REP,Bill Mattingly,1807,556,256,15,980
+Saint Mary's,002-001,Judge Orphans' Court,,REP,Michael R. White,1423,464,206,15,738
+Saint Mary's,002-001,Judge Orphans' Court,,,Other Write-Ins,40,14,11,1,14
+Saint Mary's,002-001,Sheriff,,DEM,Carl Sturgis,1002,265,306,23,408
+Saint Mary's,002-001,Sheriff,,REP,Steve A. Hall,2239,636,313,23,1267
+Saint Mary's,002-001,Sheriff,,,Other Write-Ins,2,0,0,0,2
+Saint Mary's,002-001,Board of Education,001,NON,Dorothy Andrews,1116,335,187,11,583
+Saint Mary's,002-001,Board of Education,001,NON,Liz Cooper,1564,424,312,26,802
+Saint Mary's,002-001,Board of Education,001,,Other Write-Ins,12,1,1,0,10
+Saint Mary's,002-001,Board of Education,003,NON,Kim D. Summers,2267,640,382,27,1218
+Saint Mary's,002-001,Board of Education,003,,Other Write-Ins,31,7,8,1,15
+Saint Mary's,003-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,973,288,263,39,383
+Saint Mary's,003-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,850,235,107,21,487
+Saint Mary's,003-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,49,11,14,3,21
+Saint Mary's,003-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,50,22,10,2,16
+Saint Mary's,003-001,Governor / Lt. Governor,,,Other Write-Ins,2,1,0,0,1
+Saint Mary's,003-001,Comptroller,,DEM,Brooke Elizabeth Lierman,1040,308,279,41,412
+Saint Mary's,003-001,Comptroller,,REP,Sonya Dunn,847,236,110,25,476
+Saint Mary's,003-001,Comptroller,,,Other Write-Ins,2,0,1,0,1
+Saint Mary's,003-001,Attorney General,,DEM,Anthony G. Brown,1058,315,287,40,416
+Saint Mary's,003-001,Attorney General,,REP,"James B. Rutledge, III",852,238,111,23,480
+Saint Mary's,003-001,Attorney General,,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,003-001,U.S. Congress,05,DEM,Adrian Boafo,1050,309,292,42,407
+Saint Mary's,003-001,U.S. Congress,05,REP,Chris Chaffee,843,241,101,23,478
+Saint Mary's,003-001,U.S. Congress,05,OTH,Mildred Marie Hall,1,0,0,0,1
+Saint Mary's,003-001,U.S. Congress,05,,Other Write-Ins,12,2,2,0,8
+Saint Mary's,003-001,State Senator,29,DEM,Chuck Borges,1026,311,275,39,401
+Saint Mary's,003-001,State Senator,29,REP,Jack Bailey,892,244,124,26,498
+Saint Mary's,003-001,State Senator,29,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,003-001,House of Delegates,29A,DEM,Jennifer Lynn Clancy,1062,318,289,40,415
+Saint Mary's,003-001,House of Delegates,29A,REP,Matt Morgan,861,235,114,23,489
+Saint Mary's,003-001,House of Delegates,29A,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,003-001,Pres County Commission,,DEM,AnnMarie Abell,1037,318,270,40,409
+Saint Mary's,003-001,Pres County Commission,,REP,Roy H. Alvey,876,237,128,26,485
+Saint Mary's,003-001,Pres County Commission,,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,003-001,County Commissioner,001,DEM,Sheila Milburn,948,293,255,38,362
+Saint Mary's,003-001,County Commissioner,001,REP,Eric Scott Colvin,967,261,142,28,536
+Saint Mary's,003-001,County Commissioner,001,,Other Write-Ins,1,0,1,0,0
+Saint Mary's,003-001,County Commissioner,002,DEM,Brandon Russell,1082,326,278,41,437
+Saint Mary's,003-001,County Commissioner,002,REP,Tom Phelan,833,228,120,24,461
+Saint Mary's,003-001,County Commissioner,002,,Other Write-Ins,2,0,0,0,2
+Saint Mary's,003-001,County Commissioner,003,DEM,Joshua Kyte,958,296,263,37,362
+Saint Mary's,003-001,County Commissioner,003,REP,John O'Connor,666,179,88,19,380
+Saint Mary's,003-001,County Commissioner,003,UNA,"Mike Alderson, Jr.",279,78,44,10,147
+Saint Mary's,003-001,County Commissioner,003,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,003-001,County Commissioner,004,DEM,Ryan B. Daniels,1085,327,278,41,439
+Saint Mary's,003-001,County Commissioner,004,REP,Scott R. Ostrow,825,226,118,25,456
+Saint Mary's,003-001,County Commissioner,004,REP,Darryl Randall,0,0,0,0,0
+Saint Mary's,003-001,County Commissioner,004,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,003-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,JUD,Kevin R. Hill,1479,425,289,44,721
+Saint Mary's,003-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,,Other Write-Ins,17,7,3,0,7
+Saint Mary's,003-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,1357,388,273,40,656
+Saint Mary's,003-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,223,86,23,5,109
+Saint Mary's,003-001,Treasurer,,REP,Christy Kelly,1343,371,210,37,725
+Saint Mary's,003-001,Treasurer,,,Other Write-Ins,48,21,8,1,18
+Saint Mary's,003-001,State's Attorney,,REP,Jaymi Sterling,1418,391,234,39,754
+Saint Mary's,003-001,State's Attorney,,,Other Write-Ins,50,16,10,2,22
+Saint Mary's,003-001,Clerk Circuit Court,,REP,Debbie Mills Burch,1347,373,214,40,720
+Saint Mary's,003-001,Clerk Circuit Court,,,Other Write-Ins,41,15,7,1,18
+Saint Mary's,003-001,Register of Wills,,REP,Phyllis A. Superior,1341,370,209,38,724
+Saint Mary's,003-001,Register of Wills,,,Other Write-Ins,38,15,7,1,15
+Saint Mary's,003-001,Judge Orphans' Court,,DEM,Curtis J. King,1019,318,262,36,403
+Saint Mary's,003-001,Judge Orphans' Court,,REP,"Albert ""Allie"" Babcock",804,238,115,15,436
+Saint Mary's,003-001,Judge Orphans' Court,,REP,Bill Mattingly,907,248,143,20,496
+Saint Mary's,003-001,Judge Orphans' Court,,REP,Michael R. White,737,212,107,13,405
+Saint Mary's,003-001,Judge Orphans' Court,,,Other Write-Ins,17,2,3,1,11
+Saint Mary's,003-001,Sheriff,,DEM,Carl Sturgis,809,245,222,32,310
+Saint Mary's,003-001,Sheriff,,REP,Steve A. Hall,1091,299,170,33,589
+Saint Mary's,003-001,Sheriff,,,Other Write-Ins,1,1,0,0,0
+Saint Mary's,003-001,Board of Education,001,NON,Dorothy Andrews,640,186,97,19,338
+Saint Mary's,003-001,Board of Education,001,NON,Liz Cooper,935,275,213,26,421
+Saint Mary's,003-001,Board of Education,001,,Other Write-Ins,12,1,1,2,8
+Saint Mary's,003-001,Board of Education,003,NON,Kim D. Summers,1370,377,261,38,694
+Saint Mary's,003-001,Board of Education,003,,Other Write-Ins,12,4,0,3,5
+Saint Mary's,003-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,1044,338,301,28,377
+Saint Mary's,003-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,1478,457,148,28,845
+Saint Mary's,003-002,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,60,18,11,2,29
+Saint Mary's,003-002,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,58,15,12,0,31
+Saint Mary's,003-002,Governor / Lt. Governor,,,Other Write-Ins,4,2,1,0,1
+Saint Mary's,003-002,Comptroller,,DEM,Brooke Elizabeth Lierman,1147,371,307,31,438
+Saint Mary's,003-002,Comptroller,,REP,Sonya Dunn,1430,446,148,26,810
+Saint Mary's,003-002,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,003-002,Attorney General,,DEM,Anthony G. Brown,1177,375,327,30,445
+Saint Mary's,003-002,Attorney General,,REP,"James B. Rutledge, III",1457,455,147,30,825
+Saint Mary's,003-002,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,003-002,U.S. Congress,05,DEM,Adrian Boafo,1112,357,303,30,422
+Saint Mary's,003-002,U.S. Congress,05,REP,Chris Chaffee,1498,464,160,30,844
+Saint Mary's,003-002,U.S. Congress,05,OTH,Mildred Marie Hall,1,0,1,0,0
+Saint Mary's,003-002,U.S. Congress,05,,Other Write-Ins,17,5,9,0,3
+Saint Mary's,003-002,State Senator,29,DEM,Chuck Borges,1049,336,286,26,401
+Saint Mary's,003-002,State Senator,29,REP,Jack Bailey,1598,498,188,33,879
+Saint Mary's,003-002,State Senator,29,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,003-002,House of Delegates,29A,DEM,Jennifer Lynn Clancy,1102,359,291,26,426
+Saint Mary's,003-002,House of Delegates,29A,REP,Matt Morgan,1541,473,183,28,857
+Saint Mary's,003-002,House of Delegates,29A,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,003-002,Pres County Commission,,DEM,AnnMarie Abell,1165,368,316,31,450
+Saint Mary's,003-002,Pres County Commission,,REP,Roy H. Alvey,1474,470,162,28,814
+Saint Mary's,003-002,Pres County Commission,,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,003-002,County Commissioner,001,DEM,Sheila Milburn,1036,328,286,26,396
+Saint Mary's,003-002,County Commissioner,001,REP,Eric Scott Colvin,1594,503,184,33,874
+Saint Mary's,003-002,County Commissioner,001,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,003-002,County Commissioner,002,DEM,Brandon Russell,1221,384,319,32,486
+Saint Mary's,003-002,County Commissioner,002,REP,Tom Phelan,1415,448,156,27,784
+Saint Mary's,003-002,County Commissioner,002,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,003-002,County Commissioner,003,DEM,Joshua Kyte,1019,330,266,28,395
+Saint Mary's,003-002,County Commissioner,003,REP,John O'Connor,1150,342,120,22,666
+Saint Mary's,003-002,County Commissioner,003,UNA,"Mike Alderson, Jr.",448,154,83,9,202
+Saint Mary's,003-002,County Commissioner,003,,Other Write-Ins,3,3,0,0,0
+Saint Mary's,003-002,County Commissioner,004,DEM,Ryan B. Daniels,1217,380,314,31,492
+Saint Mary's,003-002,County Commissioner,004,REP,Scott R. Ostrow,1394,444,153,28,769
+Saint Mary's,003-002,County Commissioner,004,REP,Darryl Randall,2,0,0,0,2
+Saint Mary's,003-002,County Commissioner,004,,Other Write-Ins,2,1,0,0,1
+Saint Mary's,003-002,Judge Circuit Court,Saint Mary's County Circuit Court 07,JUD,Kevin R. Hill,2021,634,353,48,986
+Saint Mary's,003-002,Judge Circuit Court,Saint Mary's County Circuit Court 07,,Other Write-Ins,38,10,3,1,24
+Saint Mary's,003-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,1838,598,322,37,881
+Saint Mary's,003-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,356,114,45,11,186
+Saint Mary's,003-002,Treasurer,,REP,Christy Kelly,2030,649,303,44,1034
+Saint Mary's,003-002,Treasurer,,,Other Write-Ins,47,10,10,4,23
+Saint Mary's,003-002,State's Attorney,,REP,Jaymi Sterling,2096,678,317,49,1052
+Saint Mary's,003-002,State's Attorney,,,Other Write-Ins,60,10,11,2,37
+Saint Mary's,003-002,Clerk Circuit Court,,REP,Debbie Mills Burch,2023,644,296,46,1037
+Saint Mary's,003-002,Clerk Circuit Court,,,Other Write-Ins,39,9,9,2,19
+Saint Mary's,003-002,Register of Wills,,REP,Phyllis A. Superior,1989,637,290,43,1019
+Saint Mary's,003-002,Register of Wills,,,Other Write-Ins,40,6,10,2,22
+Saint Mary's,003-002,Judge Orphans' Court,,DEM,Curtis J. King,1132,364,296,28,444
+Saint Mary's,003-002,Judge Orphans' Court,,REP,"Albert ""Allie"" Babcock",1275,445,179,21,630
+Saint Mary's,003-002,Judge Orphans' Court,,REP,Bill Mattingly,1535,511,221,25,778
+Saint Mary's,003-002,Judge Orphans' Court,,REP,Michael R. White,1190,417,164,21,588
+Saint Mary's,003-002,Judge Orphans' Court,,,Other Write-Ins,16,9,2,0,5
+Saint Mary's,003-002,Sheriff,,DEM,Carl Sturgis,851,275,227,22,327
+Saint Mary's,003-002,Sheriff,,REP,Steve A. Hall,1761,555,234,36,936
+Saint Mary's,003-002,Sheriff,,,Other Write-Ins,4,0,2,0,2
+Saint Mary's,003-002,Board of Education,001,NON,Dorothy Andrews,896,297,137,19,443
+Saint Mary's,003-002,Board of Education,001,NON,Liz Cooper,1177,370,215,32,560
+Saint Mary's,003-002,Board of Education,001,,Other Write-Ins,20,4,2,0,14
+Saint Mary's,003-002,Board of Education,003,NON,Kim D. Summers,1902,618,307,46,931
+Saint Mary's,003-002,Board of Education,003,,Other Write-Ins,21,3,6,0,12
+Saint Mary's,003-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,406,115,124,17,150
+Saint Mary's,003-003,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,756,237,74,12,433
+Saint Mary's,003-003,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,22,5,9,1,7
+Saint Mary's,003-003,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,28,6,1,4,17
+Saint Mary's,003-003,Governor / Lt. Governor,,,Other Write-Ins,6,0,1,0,5
+Saint Mary's,003-003,Comptroller,,DEM,Brooke Elizabeth Lierman,439,126,123,19,171
+Saint Mary's,003-003,Comptroller,,REP,Sonya Dunn,753,233,77,13,430
+Saint Mary's,003-003,Comptroller,,,Other Write-Ins,1,1,0,0,0
+Saint Mary's,003-003,Attorney General,,DEM,Anthony G. Brown,446,125,131,21,169
+Saint Mary's,003-003,Attorney General,,REP,"James B. Rutledge, III",763,234,78,13,438
+Saint Mary's,003-003,Attorney General,,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,003-003,U.S. Congress,05,DEM,Adrian Boafo,450,125,131,20,174
+Saint Mary's,003-003,U.S. Congress,05,REP,Chris Chaffee,757,235,77,13,432
+Saint Mary's,003-003,U.S. Congress,05,OTH,Mildred Marie Hall,0,0,0,0,0
+Saint Mary's,003-003,U.S. Congress,05,,Other Write-Ins,6,1,3,0,2
+Saint Mary's,003-003,State Senator,29,DEM,Chuck Borges,432,118,124,19,171
+Saint Mary's,003-003,State Senator,29,REP,Jack Bailey,787,243,86,15,443
+Saint Mary's,003-003,State Senator,29,,Other Write-Ins,1,1,0,0,0
+Saint Mary's,003-003,House of Delegates,29C,DEM,Shaara Watts,393,114,107,16,156
+Saint Mary's,003-003,House of Delegates,29C,REP,Todd B. Morgan,808,245,97,15,451
+Saint Mary's,003-003,House of Delegates,29C,,Other Write-Ins,4,2,1,0,1
+Saint Mary's,003-003,Pres County Commission,,DEM,AnnMarie Abell,460,128,124,21,187
+Saint Mary's,003-003,Pres County Commission,,REP,Roy H. Alvey,754,234,83,13,424
+Saint Mary's,003-003,Pres County Commission,,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,003-003,County Commissioner,001,DEM,Sheila Milburn,400,112,111,20,157
+Saint Mary's,003-003,County Commissioner,001,REP,Eric Scott Colvin,806,250,95,14,447
+Saint Mary's,003-003,County Commissioner,001,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,003-003,County Commissioner,002,DEM,Brandon Russell,465,130,129,21,185
+Saint Mary's,003-003,County Commissioner,002,REP,Tom Phelan,741,231,77,13,420
+Saint Mary's,003-003,County Commissioner,002,,Other Write-Ins,2,0,1,0,1
+Saint Mary's,003-003,County Commissioner,003,DEM,Joshua Kyte,393,111,109,15,158
+Saint Mary's,003-003,County Commissioner,003,REP,John O'Connor,575,172,60,13,330
+Saint Mary's,003-003,County Commissioner,003,UNA,"Mike Alderson, Jr.",234,76,35,4,119
+Saint Mary's,003-003,County Commissioner,003,,Other Write-Ins,2,0,2,0,0
+Saint Mary's,003-003,County Commissioner,004,DEM,Ryan B. Daniels,500,138,129,17,216
+Saint Mary's,003-003,County Commissioner,004,REP,Scott R. Ostrow,696,219,74,13,390
+Saint Mary's,003-003,County Commissioner,004,REP,Darryl Randall,2,0,2,0,0
+Saint Mary's,003-003,County Commissioner,004,,Other Write-Ins,1,0,1,0,0
+Saint Mary's,003-003,Judge Circuit Court,Saint Mary's County Circuit Court 07,JUD,Kevin R. Hill,927,275,138,21,493
+Saint Mary's,003-003,Judge Circuit Court,Saint Mary's County Circuit Court 07,,Other Write-Ins,10,5,0,0,5
+Saint Mary's,003-003,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,861,256,139,14,452
+Saint Mary's,003-003,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,145,46,13,7,79
+Saint Mary's,003-003,Treasurer,,REP,Christy Kelly,973,297,124,19,533
+Saint Mary's,003-003,Treasurer,,,Other Write-Ins,23,9,3,0,11
+Saint Mary's,003-003,State's Attorney,,REP,Jaymi Sterling,1009,310,142,22,535
+Saint Mary's,003-003,State's Attorney,,,Other Write-Ins,27,10,3,0,14
+Saint Mary's,003-003,Clerk Circuit Court,,REP,Debbie Mills Burch,973,299,120,18,536
+Saint Mary's,003-003,Clerk Circuit Court,,,Other Write-Ins,19,6,4,0,9
+Saint Mary's,003-003,Register of Wills,,REP,Phyllis A. Superior,974,303,121,18,532
+Saint Mary's,003-003,Register of Wills,,,Other Write-Ins,16,5,2,0,9
+Saint Mary's,003-003,Judge Orphans' Court,,DEM,Curtis J. King,433,131,120,20,162
+Saint Mary's,003-003,Judge Orphans' Court,,REP,"Albert ""Allie"" Babcock",650,216,72,14,348
+Saint Mary's,003-003,Judge Orphans' Court,,REP,Bill Mattingly,763,240,95,12,416
+Saint Mary's,003-003,Judge Orphans' Court,,REP,Michael R. White,631,211,73,8,339
+Saint Mary's,003-003,Judge Orphans' Court,,,Other Write-Ins,7,1,1,0,5
+Saint Mary's,003-003,Sheriff,,DEM,Carl Sturgis,331,87,93,18,133
+Saint Mary's,003-003,Sheriff,,REP,Steve A. Hall,871,274,108,16,473
+Saint Mary's,003-003,Sheriff,,,Other Write-Ins,3,0,0,0,3
+Saint Mary's,003-003,Board of Education,001,NON,Dorothy Andrews,408,145,39,11,213
+Saint Mary's,003-003,Board of Education,001,NON,Liz Cooper,566,156,108,11,291
+Saint Mary's,003-003,Board of Education,001,,Other Write-Ins,12,2,1,0,9
+Saint Mary's,003-003,Board of Education,003,NON,Kim D. Summers,880,267,121,17,475
+Saint Mary's,003-003,Board of Education,003,,Other Write-Ins,9,3,1,0,5
+Saint Mary's,003-004,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,744,270,213,20,241
+Saint Mary's,003-004,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,933,331,91,25,486
+Saint Mary's,003-004,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,35,11,4,1,19
+Saint Mary's,003-004,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,38,12,8,1,17
+Saint Mary's,003-004,Governor / Lt. Governor,,,Other Write-Ins,3,1,2,0,0
+Saint Mary's,003-004,Comptroller,,DEM,Brooke Elizabeth Lierman,800,289,218,20,273
+Saint Mary's,003-004,Comptroller,,REP,Sonya Dunn,924,325,99,24,476
+Saint Mary's,003-004,Comptroller,,,Other Write-Ins,2,2,0,0,0
+Saint Mary's,003-004,Attorney General,,DEM,Anthony G. Brown,812,288,223,23,278
+Saint Mary's,003-004,Attorney General,,REP,"James B. Rutledge, III",931,335,95,23,478
+Saint Mary's,003-004,Attorney General,,,Other Write-Ins,1,1,0,0,0
+Saint Mary's,003-004,U.S. Congress,05,DEM,Adrian Boafo,806,289,224,23,270
+Saint Mary's,003-004,U.S. Congress,05,REP,Chris Chaffee,934,334,93,25,482
+Saint Mary's,003-004,U.S. Congress,05,OTH,Mildred Marie Hall,0,0,0,0,0
+Saint Mary's,003-004,U.S. Congress,05,,Other Write-Ins,5,1,2,0,2
+Saint Mary's,003-004,State Senator,29,DEM,Chuck Borges,811,283,214,26,288
+Saint Mary's,003-004,State Senator,29,REP,Jack Bailey,949,347,105,22,475
+Saint Mary's,003-004,State Senator,29,,Other Write-Ins,1,0,1,0,0
+Saint Mary's,003-004,House of Delegates,29C,DEM,Shaara Watts,736,266,189,21,260
+Saint Mary's,003-004,House of Delegates,29C,REP,Todd B. Morgan,1012,362,129,22,499
+Saint Mary's,003-004,House of Delegates,29C,,Other Write-Ins,1,0,1,0,0
+Saint Mary's,003-004,Pres County Commission,,DEM,AnnMarie Abell,816,291,218,23,284
+Saint Mary's,003-004,Pres County Commission,,REP,Roy H. Alvey,926,334,100,24,468
+Saint Mary's,003-004,Pres County Commission,,,Other Write-Ins,1,1,0,0,0
+Saint Mary's,003-004,County Commissioner,001,DEM,Sheila Milburn,705,258,177,23,247
+Saint Mary's,003-004,County Commissioner,001,REP,Eric Scott Colvin,1032,365,139,24,504
+Saint Mary's,003-004,County Commissioner,001,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,003-004,County Commissioner,002,DEM,Brandon Russell,844,297,221,28,298
+Saint Mary's,003-004,County Commissioner,002,REP,Tom Phelan,904,329,96,20,459
+Saint Mary's,003-004,County Commissioner,002,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,003-004,County Commissioner,003,DEM,Joshua Kyte,742,275,203,23,241
+Saint Mary's,003-004,County Commissioner,003,REP,John O'Connor,740,262,70,18,390
+Saint Mary's,003-004,County Commissioner,003,UNA,"Mike Alderson, Jr.",250,83,41,5,121
+Saint Mary's,003-004,County Commissioner,003,,Other Write-Ins,1,1,0,0,0
+Saint Mary's,003-004,County Commissioner,004,DEM,Ryan B. Daniels,842,299,217,22,304
+Saint Mary's,003-004,County Commissioner,004,REP,Scott R. Ostrow,886,321,97,25,443
+Saint Mary's,003-004,County Commissioner,004,REP,Darryl Randall,4,3,0,0,1
+Saint Mary's,003-004,County Commissioner,004,,Other Write-Ins,2,1,0,0,1
+Saint Mary's,003-004,Judge Circuit Court,Saint Mary's County Circuit Court 07,JUD,Kevin R. Hill,1351,476,231,32,612
+Saint Mary's,003-004,Judge Circuit Court,Saint Mary's County Circuit Court 07,,Other Write-Ins,14,4,3,0,7
+Saint Mary's,003-004,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,1236,441,228,31,536
+Saint Mary's,003-004,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,231,85,29,4,113
+Saint Mary's,003-004,Treasurer,,REP,Christy Kelly,1319,469,202,38,610
+Saint Mary's,003-004,Treasurer,,,Other Write-Ins,43,14,3,1,25
+Saint Mary's,003-004,State's Attorney,,REP,Jaymi Sterling,1382,496,215,37,634
+Saint Mary's,003-004,State's Attorney,,,Other Write-Ins,35,12,2,1,20
+Saint Mary's,003-004,Clerk Circuit Court,,REP,Debbie Mills Burch,1322,470,204,36,612
+Saint Mary's,003-004,Clerk Circuit Court,,,Other Write-Ins,28,9,1,0,18
+Saint Mary's,003-004,Register of Wills,,REP,Phyllis A. Superior,1318,469,200,35,614
+Saint Mary's,003-004,Register of Wills,,,Other Write-Ins,24,6,1,1,16
+Saint Mary's,003-004,Judge Orphans' Court,,DEM,Curtis J. King,788,295,197,20,276
+Saint Mary's,003-004,Judge Orphans' Court,,REP,"Albert ""Allie"" Babcock",813,293,111,17,392
+Saint Mary's,003-004,Judge Orphans' Court,,REP,Bill Mattingly,934,348,123,19,444
+Saint Mary's,003-004,Judge Orphans' Court,,REP,Michael R. White,760,283,106,18,353
+Saint Mary's,003-004,Judge Orphans' Court,,,Other Write-Ins,17,7,5,0,5
+Saint Mary's,003-004,Sheriff,,DEM,Carl Sturgis,631,229,151,21,230
+Saint Mary's,003-004,Sheriff,,REP,Steve A. Hall,1098,387,162,25,524
+Saint Mary's,003-004,Sheriff,,,Other Write-Ins,4,1,0,1,2
+Saint Mary's,003-004,Board of Education,001,NON,Dorothy Andrews,677,243,110,18,306
+Saint Mary's,003-004,Board of Education,001,NON,Liz Cooper,781,271,158,16,336
+Saint Mary's,003-004,Board of Education,001,,Other Write-Ins,9,2,2,0,5
+Saint Mary's,003-004,Board of Education,003,NON,Kim D. Summers,1282,446,219,27,590
+Saint Mary's,003-004,Board of Education,003,,Other Write-Ins,16,6,4,0,6
+Saint Mary's,003-005,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,342,121,74,17,130
+Saint Mary's,003-005,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,250,69,28,15,138
+Saint Mary's,003-005,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,15,5,2,3,5
+Saint Mary's,003-005,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,13,3,4,1,5
+Saint Mary's,003-005,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,003-005,Comptroller,,DEM,Brooke Elizabeth Lierman,362,126,80,22,134
+Saint Mary's,003-005,Comptroller,,REP,Sonya Dunn,243,68,23,15,137
+Saint Mary's,003-005,Comptroller,,,Other Write-Ins,2,0,2,0,0
+Saint Mary's,003-005,Attorney General,,DEM,Anthony G. Brown,378,131,80,22,145
+Saint Mary's,003-005,Attorney General,,REP,"James B. Rutledge, III",238,69,26,15,128
+Saint Mary's,003-005,Attorney General,,,Other Write-Ins,1,0,1,0,0
+Saint Mary's,003-005,U.S. Congress,05,DEM,Adrian Boafo,374,127,80,22,145
+Saint Mary's,003-005,U.S. Congress,05,REP,Chris Chaffee,238,71,25,15,127
+Saint Mary's,003-005,U.S. Congress,05,OTH,Mildred Marie Hall,0,0,0,0,0
+Saint Mary's,003-005,U.S. Congress,05,,Other Write-Ins,6,1,4,0,1
+Saint Mary's,003-005,State Senator,29,DEM,Chuck Borges,374,131,79,21,143
+Saint Mary's,003-005,State Senator,29,REP,Jack Bailey,246,69,28,15,134
+Saint Mary's,003-005,State Senator,29,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,003-005,House of Delegates,29B,DEM,Adrianne M. Mathis,361,129,81,13,138
+Saint Mary's,003-005,House of Delegates,29B,REP,BJ Hall,237,70,24,8,135
+Saint Mary's,003-005,House of Delegates,29B,,Other Write-Ins,1,0,1,0,0
+Saint Mary's,003-005,Pres County Commission,,DEM,AnnMarie Abell,374,130,79,21,144
+Saint Mary's,003-005,Pres County Commission,,REP,Roy H. Alvey,240,69,26,15,130
+Saint Mary's,003-005,Pres County Commission,,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,003-005,County Commissioner,001,DEM,Sheila Milburn,332,120,71,19,122
+Saint Mary's,003-005,County Commissioner,001,REP,Eric Scott Colvin,278,77,33,16,152
+Saint Mary's,003-005,County Commissioner,001,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,003-005,County Commissioner,002,DEM,Brandon Russell,374,129,79,22,144
+Saint Mary's,003-005,County Commissioner,002,REP,Tom Phelan,242,70,27,14,131
+Saint Mary's,003-005,County Commissioner,002,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,003-005,County Commissioner,003,DEM,Joshua Kyte,325,115,69,20,121
+Saint Mary's,003-005,County Commissioner,003,REP,John O'Connor,207,59,21,12,115
+Saint Mary's,003-005,County Commissioner,003,UNA,"Mike Alderson, Jr.",81,25,14,3,39
+Saint Mary's,003-005,County Commissioner,003,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,003-005,County Commissioner,004,DEM,Ryan B. Daniels,379,132,81,23,143
+Saint Mary's,003-005,County Commissioner,004,REP,Scott R. Ostrow,234,67,24,13,130
+Saint Mary's,003-005,County Commissioner,004,REP,Darryl Randall,0,0,0,0,0
+Saint Mary's,003-005,County Commissioner,004,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,003-005,Judge Circuit Court,Saint Mary's County Circuit Court 07,JUD,Kevin R. Hill,451,140,77,24,210
+Saint Mary's,003-005,Judge Circuit Court,Saint Mary's County Circuit Court 07,,Other Write-Ins,5,1,1,0,3
+Saint Mary's,003-005,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,412,135,70,24,183
+Saint Mary's,003-005,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,88,28,16,6,38
+Saint Mary's,003-005,Treasurer,,REP,Christy Kelly,413,115,65,24,209
+Saint Mary's,003-005,Treasurer,,,Other Write-Ins,23,7,4,2,10
+Saint Mary's,003-005,State's Attorney,,REP,Jaymi Sterling,438,136,66,23,213
+Saint Mary's,003-005,State's Attorney,,,Other Write-Ins,20,6,3,1,10
+Saint Mary's,003-005,Clerk Circuit Court,,REP,Debbie Mills Burch,410,119,60,23,208
+Saint Mary's,003-005,Clerk Circuit Court,,,Other Write-Ins,16,5,4,1,6
+Saint Mary's,003-005,Register of Wills,,REP,Phyllis A. Superior,399,118,58,22,201
+Saint Mary's,003-005,Register of Wills,,,Other Write-Ins,18,6,4,1,7
+Saint Mary's,003-005,Judge Orphans' Court,,DEM,Curtis J. King,355,129,76,21,129
+Saint Mary's,003-005,Judge Orphans' Court,,REP,"Albert ""Allie"" Babcock",223,70,31,8,114
+Saint Mary's,003-005,Judge Orphans' Court,,REP,Bill Mattingly,251,80,31,8,132
+Saint Mary's,003-005,Judge Orphans' Court,,REP,Michael R. White,203,67,21,8,107
+Saint Mary's,003-005,Judge Orphans' Court,,,Other Write-Ins,7,3,1,0,3
+Saint Mary's,003-005,Sheriff,,DEM,Carl Sturgis,307,101,66,22,118
+Saint Mary's,003-005,Sheriff,,REP,Steve A. Hall,305,97,41,14,153
+Saint Mary's,003-005,Sheriff,,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,003-005,Board of Education,001,NON,Dorothy Andrews,213,83,35,7,88
+Saint Mary's,003-005,Board of Education,001,NON,Liz Cooper,273,78,52,19,124
+Saint Mary's,003-005,Board of Education,001,,Other Write-Ins,7,1,1,0,5
+Saint Mary's,003-005,Board of Education,003,NON,Kim D. Summers,425,144,66,19,196
+Saint Mary's,003-005,Board of Education,003,,Other Write-Ins,12,1,3,2,6
+Saint Mary's,003-006,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,12,1,2,0,9
+Saint Mary's,003-006,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,20,4,1,0,15
+Saint Mary's,003-006,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,1,0,1,0,0
+Saint Mary's,003-006,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,0,0,0,0,0
+Saint Mary's,003-006,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,003-006,Comptroller,,DEM,Brooke Elizabeth Lierman,15,1,2,0,12
+Saint Mary's,003-006,Comptroller,,REP,Sonya Dunn,17,4,2,0,11
+Saint Mary's,003-006,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,003-006,Attorney General,,DEM,Anthony G. Brown,14,1,3,0,10
+Saint Mary's,003-006,Attorney General,,REP,"James B. Rutledge, III",19,4,1,0,14
+Saint Mary's,003-006,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,003-006,U.S. Congress,05,DEM,Adrian Boafo,16,1,3,0,12
+Saint Mary's,003-006,U.S. Congress,05,REP,Chris Chaffee,16,4,1,0,11
+Saint Mary's,003-006,U.S. Congress,05,OTH,Mildred Marie Hall,0,0,0,0,0
+Saint Mary's,003-006,U.S. Congress,05,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,003-006,State Senator,29,DEM,Chuck Borges,15,2,2,0,11
+Saint Mary's,003-006,State Senator,29,REP,Jack Bailey,18,3,2,0,13
+Saint Mary's,003-006,State Senator,29,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,003-006,House of Delegates,29A,DEM,Jennifer Lynn Clancy,16,2,3,0,11
+Saint Mary's,003-006,House of Delegates,29A,REP,Matt Morgan,16,3,1,0,12
+Saint Mary's,003-006,House of Delegates,29A,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,003-006,Pres County Commission,,DEM,AnnMarie Abell,16,2,3,0,11
+Saint Mary's,003-006,Pres County Commission,,REP,Roy H. Alvey,17,3,1,0,13
+Saint Mary's,003-006,Pres County Commission,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,003-006,County Commissioner,001,DEM,Sheila Milburn,14,2,1,0,11
+Saint Mary's,003-006,County Commissioner,001,REP,Eric Scott Colvin,17,3,2,0,12
+Saint Mary's,003-006,County Commissioner,001,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,003-006,County Commissioner,002,DEM,Brandon Russell,15,1,2,0,12
+Saint Mary's,003-006,County Commissioner,002,REP,Tom Phelan,18,4,2,0,12
+Saint Mary's,003-006,County Commissioner,002,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,003-006,County Commissioner,003,DEM,Joshua Kyte,14,1,2,0,11
+Saint Mary's,003-006,County Commissioner,003,REP,John O'Connor,13,2,2,0,9
+Saint Mary's,003-006,County Commissioner,003,UNA,"Mike Alderson, Jr.",5,2,0,0,3
+Saint Mary's,003-006,County Commissioner,003,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,003-006,County Commissioner,004,DEM,Ryan B. Daniels,18,2,3,0,13
+Saint Mary's,003-006,County Commissioner,004,REP,Scott R. Ostrow,15,3,1,0,11
+Saint Mary's,003-006,County Commissioner,004,REP,Darryl Randall,0,0,0,0,0
+Saint Mary's,003-006,County Commissioner,004,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,003-006,Judge Circuit Court,Saint Mary's County Circuit Court 07,JUD,Kevin R. Hill,26,4,2,0,20
+Saint Mary's,003-006,Judge Circuit Court,Saint Mary's County Circuit Court 07,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,003-006,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,20,4,2,0,14
+Saint Mary's,003-006,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,8,1,0,0,7
+Saint Mary's,003-006,Treasurer,,REP,Christy Kelly,27,5,2,0,20
+Saint Mary's,003-006,Treasurer,,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,003-006,State's Attorney,,REP,Jaymi Sterling,28,4,2,0,22
+Saint Mary's,003-006,State's Attorney,,,Other Write-Ins,1,1,0,0,0
+Saint Mary's,003-006,Clerk Circuit Court,,REP,Debbie Mills Burch,28,5,2,0,21
+Saint Mary's,003-006,Clerk Circuit Court,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,003-006,Register of Wills,,REP,Phyllis A. Superior,28,5,2,0,21
+Saint Mary's,003-006,Register of Wills,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,003-006,Judge Orphans' Court,,DEM,Curtis J. King,16,2,3,0,11
+Saint Mary's,003-006,Judge Orphans' Court,,REP,"Albert ""Allie"" Babcock",17,3,2,0,12
+Saint Mary's,003-006,Judge Orphans' Court,,REP,Bill Mattingly,18,4,1,0,13
+Saint Mary's,003-006,Judge Orphans' Court,,REP,Michael R. White,17,4,2,0,11
+Saint Mary's,003-006,Judge Orphans' Court,,,Other Write-Ins,2,0,0,0,2
+Saint Mary's,003-006,Sheriff,,DEM,Carl Sturgis,11,1,2,0,8
+Saint Mary's,003-006,Sheriff,,REP,Steve A. Hall,22,4,2,0,16
+Saint Mary's,003-006,Sheriff,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,003-006,Board of Education,001,NON,Dorothy Andrews,11,2,2,0,7
+Saint Mary's,003-006,Board of Education,001,NON,Liz Cooper,15,2,1,0,12
+Saint Mary's,003-006,Board of Education,001,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,003-006,Board of Education,003,NON,Kim D. Summers,26,5,2,0,19
+Saint Mary's,003-006,Board of Education,003,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,004-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,1057,364,311,25,357
+Saint Mary's,004-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,2768,1053,196,27,1492
+Saint Mary's,004-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,68,20,8,1,39
+Saint Mary's,004-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,85,40,5,1,39
+Saint Mary's,004-001,Governor / Lt. Governor,,,Other Write-Ins,5,2,1,0,2
+Saint Mary's,004-001,Comptroller,,DEM,Brooke Elizabeth Lierman,1234,434,331,28,441
+Saint Mary's,004-001,Comptroller,,REP,Sonya Dunn,2612,1012,176,27,1397
+Saint Mary's,004-001,Comptroller,,,Other Write-Ins,2,0,0,0,2
+Saint Mary's,004-001,Attorney General,,DEM,Anthony G. Brown,1242,431,341,28,442
+Saint Mary's,004-001,Attorney General,,REP,"James B. Rutledge, III",2686,1040,177,27,1442
+Saint Mary's,004-001,Attorney General,,,Other Write-Ins,8,1,2,0,5
+Saint Mary's,004-001,U.S. Congress,05,DEM,Adrian Boafo,1203,420,324,29,430
+Saint Mary's,004-001,U.S. Congress,05,REP,Chris Chaffee,2733,1053,185,26,1469
+Saint Mary's,004-001,U.S. Congress,05,OTH,Mildred Marie Hall,1,0,1,0,0
+Saint Mary's,004-001,U.S. Congress,05,,Other Write-Ins,12,5,5,0,2
+Saint Mary's,004-001,State Senator,29,DEM,Chuck Borges,1138,402,296,26,414
+Saint Mary's,004-001,State Senator,29,REP,Jack Bailey,2836,1085,223,28,1500
+Saint Mary's,004-001,State Senator,29,,Other Write-Ins,3,1,1,0,1
+Saint Mary's,004-001,House of Delegates,29A,DEM,Jennifer Lynn Clancy,1210,429,308,26,447
+Saint Mary's,004-001,House of Delegates,29A,REP,Matt Morgan,2776,1063,211,25,1477
+Saint Mary's,004-001,House of Delegates,29A,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,004-001,Pres County Commission,,DEM,AnnMarie Abell,1223,431,318,29,445
+Saint Mary's,004-001,Pres County Commission,,REP,Roy H. Alvey,2735,1058,196,26,1455
+Saint Mary's,004-001,Pres County Commission,,,Other Write-Ins,3,0,2,0,1
+Saint Mary's,004-001,County Commissioner,001,DEM,Sheila Milburn,1155,401,313,29,412
+Saint Mary's,004-001,County Commissioner,001,REP,Eric Scott Colvin,2782,1072,201,25,1484
+Saint Mary's,004-001,County Commissioner,001,,Other Write-Ins,2,1,1,0,0
+Saint Mary's,004-001,County Commissioner,002,DEM,Brandon Russell,1294,447,335,30,482
+Saint Mary's,004-001,County Commissioner,002,REP,Tom Phelan,2640,1023,179,26,1412
+Saint Mary's,004-001,County Commissioner,002,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,004-001,County Commissioner,003,DEM,Joshua Kyte,1103,386,304,24,389
+Saint Mary's,004-001,County Commissioner,003,REP,John O'Connor,2205,836,151,23,1195
+Saint Mary's,004-001,County Commissioner,003,UNA,"Mike Alderson, Jr.",645,253,65,8,319
+Saint Mary's,004-001,County Commissioner,003,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,004-001,County Commissioner,004,DEM,Ryan B. Daniels,1268,441,325,28,474
+Saint Mary's,004-001,County Commissioner,004,REP,Scott R. Ostrow,2635,1023,185,26,1401
+Saint Mary's,004-001,County Commissioner,004,REP,Darryl Randall,10,6,1,0,3
+Saint Mary's,004-001,County Commissioner,004,,Other Write-Ins,5,0,2,0,3
+Saint Mary's,004-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,JUD,Kevin R. Hill,3001,1139,382,43,1437
+Saint Mary's,004-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,,Other Write-Ins,45,13,5,2,25
+Saint Mary's,004-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,2715,1034,361,40,1280
+Saint Mary's,004-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,574,220,54,8,292
+Saint Mary's,004-001,Treasurer,,REP,Christy Kelly,3270,1254,329,43,1644
+Saint Mary's,004-001,Treasurer,,,Other Write-Ins,55,20,10,0,25
+Saint Mary's,004-001,State's Attorney,,REP,Jaymi Sterling,3295,1254,335,40,1666
+Saint Mary's,004-001,State's Attorney,,,Other Write-Ins,64,21,8,1,34
+Saint Mary's,004-001,Clerk Circuit Court,,REP,Debbie Mills Burch,3286,1265,320,39,1662
+Saint Mary's,004-001,Clerk Circuit Court,,,Other Write-Ins,49,18,9,1,21
+Saint Mary's,004-001,Register of Wills,,REP,Phyllis A. Superior,3251,1251,323,39,1638
+Saint Mary's,004-001,Register of Wills,,,Other Write-Ins,38,13,8,1,16
+Saint Mary's,004-001,Judge Orphans' Court,,DEM,Curtis J. King,1209,434,315,27,433
+Saint Mary's,004-001,Judge Orphans' Court,,REP,"Albert ""Allie"" Babcock",1932,838,186,17,891
+Saint Mary's,004-001,Judge Orphans' Court,,REP,Bill Mattingly,2519,1027,234,15,1243
+Saint Mary's,004-001,Judge Orphans' Court,,REP,Michael R. White,1837,805,165,15,852
+Saint Mary's,004-001,Judge Orphans' Court,,,Other Write-Ins,17,3,7,0,7
+Saint Mary's,004-001,Sheriff,,DEM,Carl Sturgis,993,345,271,25,352
+Saint Mary's,004-001,Sheriff,,REP,Steve A. Hall,2948,1134,237,29,1548
+Saint Mary's,004-001,Sheriff,,,Other Write-Ins,2,1,0,0,1
+Saint Mary's,004-001,Board of Education,001,NON,Dorothy Andrews,1407,565,157,19,666
+Saint Mary's,004-001,Board of Education,001,NON,Liz Cooper,1580,566,203,27,784
+Saint Mary's,004-001,Board of Education,001,,Other Write-Ins,28,7,2,0,19
+Saint Mary's,004-001,Board of Education,003,NON,Kim D. Summers,2928,1110,321,41,1456
+Saint Mary's,004-001,Board of Education,003,,Other Write-Ins,35,9,7,1,18
+Saint Mary's,005-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,1295,433,369,63,430
+Saint Mary's,005-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,3176,1222,238,72,1644
+Saint Mary's,005-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,72,18,17,6,31
+Saint Mary's,005-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,112,42,18,3,49
+Saint Mary's,005-001,Governor / Lt. Governor,,,Other Write-Ins,4,1,0,0,3
+Saint Mary's,005-001,Comptroller,,DEM,Brooke Elizabeth Lierman,1467,481,398,68,520
+Saint Mary's,005-001,Comptroller,,REP,Sonya Dunn,3087,1219,227,66,1575
+Saint Mary's,005-001,Comptroller,,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,005-001,Attorney General,,DEM,Anthony G. Brown,1518,500,401,71,546
+Saint Mary's,005-001,Attorney General,,REP,"James B. Rutledge, III",3113,1222,238,68,1585
+Saint Mary's,005-001,Attorney General,,,Other Write-Ins,3,0,0,0,3
+Saint Mary's,005-001,U.S. Congress,05,DEM,Adrian Boafo,1448,468,392,69,519
+Saint Mary's,005-001,U.S. Congress,05,REP,Chris Chaffee,3164,1240,244,69,1611
+Saint Mary's,005-001,U.S. Congress,05,OTH,Mildred Marie Hall,0,0,0,0,0
+Saint Mary's,005-001,U.S. Congress,05,,Other Write-Ins,10,5,2,0,3
+Saint Mary's,005-001,State Senator,29,DEM,Chuck Borges,1405,470,362,69,504
+Saint Mary's,005-001,State Senator,29,REP,Jack Bailey,3237,1257,274,73,1633
+Saint Mary's,005-001,State Senator,29,,Other Write-Ins,5,1,0,1,3
+Saint Mary's,005-001,House of Delegates,29A,DEM,Jennifer Lynn Clancy,1436,470,376,67,523
+Saint Mary's,005-001,House of Delegates,29A,REP,Matt Morgan,3209,1252,264,72,1621
+Saint Mary's,005-001,House of Delegates,29A,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,005-001,Pres County Commission,,DEM,AnnMarie Abell,1491,504,389,68,530
+Saint Mary's,005-001,Pres County Commission,,REP,Roy H. Alvey,3129,1213,247,71,1598
+Saint Mary's,005-001,Pres County Commission,,,Other Write-Ins,5,1,0,0,4
+Saint Mary's,005-001,County Commissioner,001,DEM,Sheila Milburn,1428,478,380,68,502
+Saint Mary's,005-001,County Commissioner,001,REP,Eric Scott Colvin,3176,1235,255,69,1617
+Saint Mary's,005-001,County Commissioner,001,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,005-001,County Commissioner,002,DEM,Brandon Russell,1556,533,388,67,568
+Saint Mary's,005-001,County Commissioner,002,REP,Tom Phelan,3040,1180,245,68,1547
+Saint Mary's,005-001,County Commissioner,002,,Other Write-Ins,2,1,1,0,0
+Saint Mary's,005-001,County Commissioner,003,DEM,Joshua Kyte,1309,445,333,61,470
+Saint Mary's,005-001,County Commissioner,003,REP,John O'Connor,2599,992,202,63,1342
+Saint Mary's,005-001,County Commissioner,003,UNA,"Mike Alderson, Jr.",705,282,98,15,310
+Saint Mary's,005-001,County Commissioner,003,,Other Write-Ins,2,1,0,0,1
+Saint Mary's,005-001,County Commissioner,004,DEM,Ryan B. Daniels,1518,518,383,65,552
+Saint Mary's,005-001,County Commissioner,004,REP,Scott R. Ostrow,3055,1183,248,66,1558
+Saint Mary's,005-001,County Commissioner,004,REP,Darryl Randall,2,1,0,0,1
+Saint Mary's,005-001,County Commissioner,004,,Other Write-Ins,2,1,0,0,1
+Saint Mary's,005-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,JUD,Kevin R. Hill,3462,1321,470,82,1589
+Saint Mary's,005-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,,Other Write-Ins,48,10,3,2,33
+Saint Mary's,005-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,3097,1188,448,82,1379
+Saint Mary's,005-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,678,252,53,18,355
+Saint Mary's,005-001,Treasurer,,REP,Christy Kelly,3752,1449,406,84,1813
+Saint Mary's,005-001,Treasurer,,,Other Write-Ins,77,25,15,3,34
+Saint Mary's,005-001,State's Attorney,,REP,Jaymi Sterling,3796,1474,409,90,1823
+Saint Mary's,005-001,State's Attorney,,,Other Write-Ins,72,21,12,5,34
+Saint Mary's,005-001,Clerk Circuit Court,,REP,Debbie Mills Burch,3753,1453,409,85,1806
+Saint Mary's,005-001,Clerk Circuit Court,,,Other Write-Ins,58,18,11,4,25
+Saint Mary's,005-001,Register of Wills,,REP,Phyllis A. Superior,3705,1435,397,84,1789
+Saint Mary's,005-001,Register of Wills,,,Other Write-Ins,60,17,13,4,26
+Saint Mary's,005-001,Judge Orphans' Court,,DEM,Curtis J. King,1450,489,379,63,519
+Saint Mary's,005-001,Judge Orphans' Court,,REP,"Albert ""Allie"" Babcock",2267,969,237,41,1020
+Saint Mary's,005-001,Judge Orphans' Court,,REP,Bill Mattingly,2795,1170,278,55,1292
+Saint Mary's,005-001,Judge Orphans' Court,,REP,Michael R. White,2187,946,222,38,981
+Saint Mary's,005-001,Judge Orphans' Court,,,Other Write-Ins,21,11,4,0,6
+Saint Mary's,005-001,Sheriff,,DEM,Carl Sturgis,1267,428,317,64,458
+Saint Mary's,005-001,Sheriff,,REP,Steve A. Hall,3301,1271,307,72,1651
+Saint Mary's,005-001,Sheriff,,,Other Write-Ins,7,1,1,0,5
+Saint Mary's,005-001,Board of Education,001,NON,Dorothy Andrews,1696,683,212,41,760
+Saint Mary's,005-001,Board of Education,001,NON,Liz Cooper,1689,616,235,35,803
+Saint Mary's,005-001,Board of Education,001,,Other Write-Ins,46,10,4,4,28
+Saint Mary's,005-001,Board of Education,003,NON,Kim D. Summers,3308,1265,412,69,1562
+Saint Mary's,005-001,Board of Education,003,,Other Write-Ins,45,13,5,6,21
+Saint Mary's,006-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,697,304,177,24,192
+Saint Mary's,006-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,1579,690,99,39,751
+Saint Mary's,006-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,48,17,8,4,19
+Saint Mary's,006-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,66,31,7,2,26
+Saint Mary's,006-001,Governor / Lt. Governor,,,Other Write-Ins,5,4,0,0,1
+Saint Mary's,006-001,Comptroller,,DEM,Brooke Elizabeth Lierman,805,354,190,25,236
+Saint Mary's,006-001,Comptroller,,REP,Sonya Dunn,1541,674,93,38,736
+Saint Mary's,006-001,Comptroller,,,Other Write-Ins,4,2,0,0,2
+Saint Mary's,006-001,Attorney General,,DEM,Anthony G. Brown,824,355,195,29,245
+Saint Mary's,006-001,Attorney General,,REP,"James B. Rutledge, III",1561,684,97,39,741
+Saint Mary's,006-001,Attorney General,,,Other Write-Ins,4,3,0,0,1
+Saint Mary's,006-001,U.S. Congress,05,DEM,Adrian Boafo,787,345,183,29,230
+Saint Mary's,006-001,U.S. Congress,05,REP,Chris Chaffee,1575,692,101,37,745
+Saint Mary's,006-001,U.S. Congress,05,OTH,Mildred Marie Hall,0,0,0,0,0
+Saint Mary's,006-001,U.S. Congress,05,,Other Write-Ins,13,6,3,0,4
+Saint Mary's,006-001,State Senator,29,DEM,Chuck Borges,791,347,192,28,224
+Saint Mary's,006-001,State Senator,29,REP,Jack Bailey,1600,702,100,39,759
+Saint Mary's,006-001,State Senator,29,,Other Write-Ins,2,0,0,0,2
+Saint Mary's,006-001,House of Delegates,29A,DEM,Jennifer Lynn Clancy,792,348,190,13,241
+Saint Mary's,006-001,House of Delegates,29A,REP,Matt Morgan,1564,692,107,24,741
+Saint Mary's,006-001,House of Delegates,29A,,Other Write-Ins,2,2,0,0,0
+Saint Mary's,006-001,Pres County Commission,,DEM,AnnMarie Abell,818,363,187,28,240
+Saint Mary's,006-001,Pres County Commission,,REP,Roy H. Alvey,1567,683,106,37,741
+Saint Mary's,006-001,Pres County Commission,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,006-001,County Commissioner,001,DEM,Sheila Milburn,739,327,174,27,211
+Saint Mary's,006-001,County Commissioner,001,REP,Eric Scott Colvin,1638,718,114,39,767
+Saint Mary's,006-001,County Commissioner,001,,Other Write-Ins,2,0,0,0,2
+Saint Mary's,006-001,County Commissioner,002,DEM,Brandon Russell,879,373,194,29,283
+Saint Mary's,006-001,County Commissioner,002,REP,Tom Phelan,1491,666,95,37,693
+Saint Mary's,006-001,County Commissioner,002,,Other Write-Ins,1,1,0,0,0
+Saint Mary's,006-001,County Commissioner,003,DEM,Joshua Kyte,713,312,170,24,207
+Saint Mary's,006-001,County Commissioner,003,REP,John O'Connor,1287,569,89,33,596
+Saint Mary's,006-001,County Commissioner,003,UNA,"Mike Alderson, Jr.",371,158,31,8,174
+Saint Mary's,006-001,County Commissioner,003,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,006-001,County Commissioner,004,DEM,Ryan B. Daniels,868,370,190,31,277
+Saint Mary's,006-001,County Commissioner,004,REP,Scott R. Ostrow,1494,664,97,34,699
+Saint Mary's,006-001,County Commissioner,004,REP,Darryl Randall,9,5,1,0,3
+Saint Mary's,006-001,County Commissioner,004,,Other Write-Ins,1,0,1,0,0
+Saint Mary's,006-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,JUD,Kevin R. Hill,1838,816,206,54,762
+Saint Mary's,006-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,,Other Write-Ins,28,12,2,0,14
+Saint Mary's,006-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,1706,760,207,41,698
+Saint Mary's,006-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,320,133,20,13,154
+Saint Mary's,006-001,Treasurer,,REP,Christy Kelly,1948,872,168,49,859
+Saint Mary's,006-001,Treasurer,,,Other Write-Ins,44,26,5,2,11
+Saint Mary's,006-001,State's Attorney,,REP,Jaymi Sterling,1981,899,190,48,844
+Saint Mary's,006-001,State's Attorney,,,Other Write-Ins,42,17,3,4,18
+Saint Mary's,006-001,Clerk Circuit Court,,REP,Debbie Mills Burch,1959,879,173,48,859
+Saint Mary's,006-001,Clerk Circuit Court,,,Other Write-Ins,26,10,3,3,10
+Saint Mary's,006-001,Register of Wills,,REP,Phyllis A. Superior,1936,872,169,47,848
+Saint Mary's,006-001,Register of Wills,,,Other Write-Ins,29,13,3,2,11
+Saint Mary's,006-001,Judge Orphans' Court,,DEM,Curtis J. King,804,353,185,26,240
+Saint Mary's,006-001,Judge Orphans' Court,,REP,"Albert ""Allie"" Babcock",1265,593,97,25,550
+Saint Mary's,006-001,Judge Orphans' Court,,REP,Bill Mattingly,1465,675,119,27,644
+Saint Mary's,006-001,Judge Orphans' Court,,REP,Michael R. White,1151,557,102,17,475
+Saint Mary's,006-001,Judge Orphans' Court,,,Other Write-Ins,19,11,0,0,8
+Saint Mary's,006-001,Sheriff,,DEM,Carl Sturgis,635,272,145,25,193
+Saint Mary's,006-001,Sheriff,,REP,Steve A. Hall,1734,764,140,42,788
+Saint Mary's,006-001,Sheriff,,,Other Write-Ins,3,1,0,0,2
+Saint Mary's,006-001,Board of Education,001,NON,Dorothy Andrews,915,409,88,24,394
+Saint Mary's,006-001,Board of Education,001,NON,Liz Cooper,996,425,132,24,415
+Saint Mary's,006-001,Board of Education,001,,Other Write-Ins,14,6,0,2,6
+Saint Mary's,006-001,Board of Education,003,NON,Kim D. Summers,1756,767,184,46,759
+Saint Mary's,006-001,Board of Education,003,,Other Write-Ins,25,12,0,1,12
+Saint Mary's,006-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,278,93,78,4,103
+Saint Mary's,006-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,753,257,47,13,436
+Saint Mary's,006-002,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,17,4,3,1,9
+Saint Mary's,006-002,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,25,7,3,1,14
+Saint Mary's,006-002,Governor / Lt. Governor,,,Other Write-Ins,3,0,0,0,3
+Saint Mary's,006-002,Comptroller,,DEM,Brooke Elizabeth Lierman,335,108,89,7,131
+Saint Mary's,006-002,Comptroller,,REP,Sonya Dunn,719,244,43,11,421
+Saint Mary's,006-002,Comptroller,,,Other Write-Ins,2,0,0,0,2
+Saint Mary's,006-002,Attorney General,,DEM,Anthony G. Brown,323,107,88,6,122
+Saint Mary's,006-002,Attorney General,,REP,"James B. Rutledge, III",744,253,43,14,434
+Saint Mary's,006-002,Attorney General,,,Other Write-Ins,2,0,0,0,2
+Saint Mary's,006-002,U.S. Congress,05,DEM,Adrian Boafo,317,102,85,6,124
+Saint Mary's,006-002,U.S. Congress,05,REP,Chris Chaffee,745,259,47,12,427
+Saint Mary's,006-002,U.S. Congress,05,OTH,Mildred Marie Hall,2,0,0,0,2
+Saint Mary's,006-002,U.S. Congress,05,,Other Write-Ins,3,1,1,0,1
+Saint Mary's,006-002,State Senator,29,DEM,Chuck Borges,306,97,82,6,121
+Saint Mary's,006-002,State Senator,29,REP,Jack Bailey,765,263,52,11,439
+Saint Mary's,006-002,State Senator,29,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,006-002,House of Delegates,29A,DEM,Jennifer Lynn Clancy,313,95,86,6,126
+Saint Mary's,006-002,House of Delegates,29A,REP,Matt Morgan,752,263,47,10,432
+Saint Mary's,006-002,House of Delegates,29A,,Other Write-Ins,3,2,0,0,1
+Saint Mary's,006-002,Pres County Commission,,DEM,AnnMarie Abell,316,102,88,6,120
+Saint Mary's,006-002,Pres County Commission,,REP,Roy H. Alvey,754,262,43,12,437
+Saint Mary's,006-002,Pres County Commission,,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,006-002,County Commissioner,001,DEM,Sheila Milburn,302,97,79,6,120
+Saint Mary's,006-002,County Commissioner,001,REP,Eric Scott Colvin,758,264,50,11,433
+Saint Mary's,006-002,County Commissioner,001,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,006-002,County Commissioner,002,DEM,Brandon Russell,342,110,89,7,136
+Saint Mary's,006-002,County Commissioner,002,REP,Tom Phelan,727,254,39,11,423
+Saint Mary's,006-002,County Commissioner,002,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,006-002,County Commissioner,003,DEM,Joshua Kyte,300,95,81,5,119
+Saint Mary's,006-002,County Commissioner,003,REP,John O'Connor,613,217,37,13,346
+Saint Mary's,006-002,County Commissioner,003,UNA,"Mike Alderson, Jr.",155,47,13,1,94
+Saint Mary's,006-002,County Commissioner,003,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,006-002,County Commissioner,004,DEM,Ryan B. Daniels,337,106,88,7,136
+Saint Mary's,006-002,County Commissioner,004,REP,Scott R. Ostrow,723,256,39,10,418
+Saint Mary's,006-002,County Commissioner,004,REP,Darryl Randall,0,0,0,0,0
+Saint Mary's,006-002,County Commissioner,004,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,006-002,Judge Circuit Court,Saint Mary's County Circuit Court 07,JUD,Kevin R. Hill,831,287,103,13,428
+Saint Mary's,006-002,Judge Circuit Court,Saint Mary's County Circuit Court 07,,Other Write-Ins,16,3,1,0,12
+Saint Mary's,006-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,709,256,86,8,359
+Saint Mary's,006-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,173,54,13,7,99
+Saint Mary's,006-002,Treasurer,,REP,Christy Kelly,880,299,82,12,487
+Saint Mary's,006-002,Treasurer,,,Other Write-Ins,15,7,1,0,7
+Saint Mary's,006-002,State's Attorney,,REP,Jaymi Sterling,901,298,87,11,505
+Saint Mary's,006-002,State's Attorney,,,Other Write-Ins,17,8,3,1,5
+Saint Mary's,006-002,Clerk Circuit Court,,REP,Debbie Mills Burch,883,304,78,13,488
+Saint Mary's,006-002,Clerk Circuit Court,,,Other Write-Ins,16,7,2,0,7
+Saint Mary's,006-002,Register of Wills,,REP,Phyllis A. Superior,871,298,81,11,481
+Saint Mary's,006-002,Register of Wills,,,Other Write-Ins,14,7,2,0,5
+Saint Mary's,006-002,Judge Orphans' Court,,DEM,Curtis J. King,323,106,85,5,127
+Saint Mary's,006-002,Judge Orphans' Court,,REP,"Albert ""Allie"" Babcock",538,199,42,5,292
+Saint Mary's,006-002,Judge Orphans' Court,,REP,Bill Mattingly,687,244,57,9,377
+Saint Mary's,006-002,Judge Orphans' Court,,REP,Michael R. White,511,188,38,5,280
+Saint Mary's,006-002,Judge Orphans' Court,,,Other Write-Ins,6,2,0,0,4
+Saint Mary's,006-002,Sheriff,,DEM,Carl Sturgis,266,87,64,5,110
+Saint Mary's,006-002,Sheriff,,REP,Steve A. Hall,797,274,68,12,443
+Saint Mary's,006-002,Sheriff,,,Other Write-Ins,2,1,0,0,1
+Saint Mary's,006-002,Board of Education,001,NON,Dorothy Andrews,411,160,35,5,211
+Saint Mary's,006-002,Board of Education,001,NON,Liz Cooper,402,128,63,7,204
+Saint Mary's,006-002,Board of Education,001,,Other Write-Ins,8,2,0,0,6
+Saint Mary's,006-002,Board of Education,003,NON,Kim D. Summers,791,272,90,9,420
+Saint Mary's,006-002,Board of Education,003,,Other Write-Ins,11,2,1,0,8
+Saint Mary's,006-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,424,162,124,11,127
+Saint Mary's,006-003,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,970,354,91,14,511
+Saint Mary's,006-003,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,29,12,5,0,12
+Saint Mary's,006-003,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,31,7,8,1,15
+Saint Mary's,006-003,Governor / Lt. Governor,,,Other Write-Ins,2,0,1,0,1
+Saint Mary's,006-003,Comptroller,,DEM,Brooke Elizabeth Lierman,478,185,132,10,151
+Saint Mary's,006-003,Comptroller,,REP,Sonya Dunn,953,343,91,14,505
+Saint Mary's,006-003,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,006-003,Attorney General,,DEM,Anthony G. Brown,474,182,135,11,146
+Saint Mary's,006-003,Attorney General,,REP,"James B. Rutledge, III",971,350,95,15,511
+Saint Mary's,006-003,Attorney General,,,Other Write-Ins,1,1,0,0,0
+Saint Mary's,006-003,U.S. Congress,05,DEM,Adrian Boafo,457,172,133,11,141
+Saint Mary's,006-003,U.S. Congress,05,REP,Chris Chaffee,982,355,95,13,519
+Saint Mary's,006-003,U.S. Congress,05,OTH,Mildred Marie Hall,1,1,0,0,0
+Saint Mary's,006-003,U.S. Congress,05,,Other Write-Ins,6,4,2,0,0
+Saint Mary's,006-003,State Senator,29,DEM,Chuck Borges,452,174,127,10,141
+Saint Mary's,006-003,State Senator,29,REP,Jack Bailey,1001,361,99,15,526
+Saint Mary's,006-003,State Senator,29,,Other Write-Ins,1,0,1,0,0
+Saint Mary's,006-003,House of Delegates,29C,DEM,Shaara Watts,428,168,120,10,130
+Saint Mary's,006-003,House of Delegates,29C,REP,Todd B. Morgan,1017,362,108,15,532
+Saint Mary's,006-003,House of Delegates,29C,,Other Write-Ins,5,2,0,0,3
+Saint Mary's,006-003,Pres County Commission,,DEM,AnnMarie Abell,470,180,124,10,156
+Saint Mary's,006-003,Pres County Commission,,REP,Roy H. Alvey,985,356,104,16,509
+Saint Mary's,006-003,Pres County Commission,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,006-003,County Commissioner,001,DEM,Sheila Milburn,432,164,117,12,139
+Saint Mary's,006-003,County Commissioner,001,REP,Eric Scott Colvin,1025,370,113,14,528
+Saint Mary's,006-003,County Commissioner,001,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,006-003,County Commissioner,002,DEM,Brandon Russell,502,186,125,12,179
+Saint Mary's,006-003,County Commissioner,002,REP,Tom Phelan,955,349,105,13,488
+Saint Mary's,006-003,County Commissioner,002,,Other Write-Ins,1,1,0,0,0
+Saint Mary's,006-003,County Commissioner,003,DEM,Joshua Kyte,418,161,114,8,135
+Saint Mary's,006-003,County Commissioner,003,REP,John O'Connor,786,285,80,12,409
+Saint Mary's,006-003,County Commissioner,003,UNA,"Mike Alderson, Jr.",244,86,33,5,120
+Saint Mary's,006-003,County Commissioner,003,,Other Write-Ins,2,2,0,0,0
+Saint Mary's,006-003,County Commissioner,004,DEM,Ryan B. Daniels,497,190,127,11,169
+Saint Mary's,006-003,County Commissioner,004,REP,Scott R. Ostrow,941,338,98,14,491
+Saint Mary's,006-003,County Commissioner,004,REP,Darryl Randall,6,1,3,0,2
+Saint Mary's,006-003,County Commissioner,004,,Other Write-Ins,2,0,0,0,2
+Saint Mary's,006-003,Judge Circuit Court,Saint Mary's County Circuit Court 07,JUD,Kevin R. Hill,1095,412,169,13,501
+Saint Mary's,006-003,Judge Circuit Court,Saint Mary's County Circuit Court 07,,Other Write-Ins,18,6,2,0,10
+Saint Mary's,006-003,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,1031,395,164,12,460
+Saint Mary's,006-003,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,183,59,12,5,107
+Saint Mary's,006-003,Treasurer,,REP,Christy Kelly,1191,437,146,20,588
+Saint Mary's,006-003,Treasurer,,,Other Write-Ins,20,7,5,0,8
+Saint Mary's,006-003,State's Attorney,,REP,Jaymi Sterling,1239,451,155,19,614
+Saint Mary's,006-003,State's Attorney,,,Other Write-Ins,15,4,6,0,5
+Saint Mary's,006-003,Clerk Circuit Court,,REP,Debbie Mills Burch,1197,433,146,20,598
+Saint Mary's,006-003,Clerk Circuit Court,,,Other Write-Ins,13,6,4,1,2
+Saint Mary's,006-003,Register of Wills,,REP,Phyllis A. Superior,1192,432,147,20,593
+Saint Mary's,006-003,Register of Wills,,,Other Write-Ins,11,5,3,1,2
+Saint Mary's,006-003,Judge Orphans' Court,,DEM,Curtis J. King,475,184,129,11,151
+Saint Mary's,006-003,Judge Orphans' Court,,REP,"Albert ""Allie"" Babcock",785,298,97,8,382
+Saint Mary's,006-003,Judge Orphans' Court,,REP,Bill Mattingly,929,358,100,8,463
+Saint Mary's,006-003,Judge Orphans' Court,,REP,Michael R. White,763,294,100,5,364
+Saint Mary's,006-003,Judge Orphans' Court,,,Other Write-Ins,4,0,0,0,4
+Saint Mary's,006-003,Sheriff,,DEM,Carl Sturgis,349,122,99,10,118
+Saint Mary's,006-003,Sheriff,,REP,Steve A. Hall,1096,409,124,15,548
+Saint Mary's,006-003,Sheriff,,,Other Write-Ins,2,0,0,0,2
+Saint Mary's,006-003,Board of Education,001,NON,Dorothy Andrews,496,195,76,7,218
+Saint Mary's,006-003,Board of Education,001,NON,Liz Cooper,637,223,100,8,306
+Saint Mary's,006-003,Board of Education,001,,Other Write-Ins,9,3,0,0,6
+Saint Mary's,006-003,Board of Education,003,NON,Kim D. Summers,1048,389,148,15,496
+Saint Mary's,006-003,Board of Education,003,,Other Write-Ins,13,3,2,0,8
+Saint Mary's,006-004,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,210,81,50,6,73
+Saint Mary's,006-004,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,329,113,27,1,188
+Saint Mary's,006-004,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,14,8,1,0,5
+Saint Mary's,006-004,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,6,2,3,0,1
+Saint Mary's,006-004,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,006-004,Comptroller,,DEM,Brooke Elizabeth Lierman,226,90,51,5,80
+Saint Mary's,006-004,Comptroller,,REP,Sonya Dunn,315,112,25,2,176
+Saint Mary's,006-004,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,006-004,Attorney General,,DEM,Anthony G. Brown,227,88,54,5,80
+Saint Mary's,006-004,Attorney General,,REP,"James B. Rutledge, III",321,113,24,2,182
+Saint Mary's,006-004,Attorney General,,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,006-004,U.S. Congress,05,DEM,Adrian Boafo,230,90,51,6,83
+Saint Mary's,006-004,U.S. Congress,05,REP,Chris Chaffee,317,113,24,1,179
+Saint Mary's,006-004,U.S. Congress,05,OTH,Mildred Marie Hall,0,0,0,0,0
+Saint Mary's,006-004,U.S. Congress,05,,Other Write-Ins,3,0,0,0,3
+Saint Mary's,006-004,State Senator,29,DEM,Chuck Borges,215,84,51,6,74
+Saint Mary's,006-004,State Senator,29,REP,Jack Bailey,340,119,28,1,192
+Saint Mary's,006-004,State Senator,29,,Other Write-Ins,2,0,0,0,2
+Saint Mary's,006-004,House of Delegates,29C,DEM,Shaara Watts,213,84,49,7,73
+Saint Mary's,006-004,House of Delegates,29C,REP,Todd B. Morgan,338,118,29,0,191
+Saint Mary's,006-004,House of Delegates,29C,,Other Write-Ins,2,0,0,0,2
+Saint Mary's,006-004,Pres County Commission,,DEM,AnnMarie Abell,228,88,48,6,86
+Saint Mary's,006-004,Pres County Commission,,REP,Roy H. Alvey,323,116,29,1,177
+Saint Mary's,006-004,Pres County Commission,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,006-004,County Commissioner,001,DEM,Sheila Milburn,209,78,46,6,79
+Saint Mary's,006-004,County Commissioner,001,REP,Eric Scott Colvin,335,122,27,1,185
+Saint Mary's,006-004,County Commissioner,001,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,006-004,County Commissioner,002,DEM,Brandon Russell,238,91,53,6,88
+Saint Mary's,006-004,County Commissioner,002,REP,Tom Phelan,309,111,23,0,175
+Saint Mary's,006-004,County Commissioner,002,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,006-004,County Commissioner,003,DEM,Joshua Kyte,199,75,47,4,73
+Saint Mary's,006-004,County Commissioner,003,REP,John O'Connor,253,91,16,1,145
+Saint Mary's,006-004,County Commissioner,003,UNA,"Mike Alderson, Jr.",89,35,9,1,44
+Saint Mary's,006-004,County Commissioner,003,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,006-004,County Commissioner,004,DEM,Ryan B. Daniels,237,98,49,7,83
+Saint Mary's,006-004,County Commissioner,004,REP,Scott R. Ostrow,308,103,25,0,180
+Saint Mary's,006-004,County Commissioner,004,REP,Darryl Randall,1,0,0,0,1
+Saint Mary's,006-004,County Commissioner,004,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,006-004,Judge Circuit Court,Saint Mary's County Circuit Court 07,JUD,Kevin R. Hill,427,166,45,5,211
+Saint Mary's,006-004,Judge Circuit Court,Saint Mary's County Circuit Court 07,,Other Write-Ins,10,4,1,0,5
+Saint Mary's,006-004,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,383,153,45,4,181
+Saint Mary's,006-004,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,78,24,7,0,47
+Saint Mary's,006-004,Treasurer,,REP,Christy Kelly,434,165,42,3,224
+Saint Mary's,006-004,Treasurer,,,Other Write-Ins,11,5,0,0,6
+Saint Mary's,006-004,State's Attorney,,REP,Jaymi Sterling,456,175,48,3,230
+Saint Mary's,006-004,State's Attorney,,,Other Write-Ins,14,4,1,1,8
+Saint Mary's,006-004,Clerk Circuit Court,,REP,Debbie Mills Burch,439,171,40,3,225
+Saint Mary's,006-004,Clerk Circuit Court,,,Other Write-Ins,9,3,1,0,5
+Saint Mary's,006-004,Register of Wills,,REP,Phyllis A. Superior,430,171,37,3,219
+Saint Mary's,006-004,Register of Wills,,,Other Write-Ins,10,3,1,0,6
+Saint Mary's,006-004,Judge Orphans' Court,,DEM,Curtis J. King,227,88,47,6,86
+Saint Mary's,006-004,Judge Orphans' Court,,REP,"Albert ""Allie"" Babcock",276,107,24,1,144
+Saint Mary's,006-004,Judge Orphans' Court,,REP,Bill Mattingly,319,132,32,0,155
+Saint Mary's,006-004,Judge Orphans' Court,,REP,Michael R. White,258,98,23,0,137
+Saint Mary's,006-004,Judge Orphans' Court,,,Other Write-Ins,4,2,1,0,1
+Saint Mary's,006-004,Sheriff,,DEM,Carl Sturgis,184,64,46,6,68
+Saint Mary's,006-004,Sheriff,,REP,Steve A. Hall,367,139,31,1,196
+Saint Mary's,006-004,Sheriff,,,Other Write-Ins,1,1,0,0,0
+Saint Mary's,006-004,Board of Education,001,NON,Dorothy Andrews,205,94,18,3,90
+Saint Mary's,006-004,Board of Education,001,NON,Liz Cooper,243,76,33,2,132
+Saint Mary's,006-004,Board of Education,001,,Other Write-Ins,9,3,1,0,5
+Saint Mary's,006-004,Board of Education,003,NON,Kim D. Summers,396,153,39,3,201
+Saint Mary's,006-004,Board of Education,003,,Other Write-Ins,7,2,1,0,4
+Saint Mary's,007-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,372,104,93,9,166
+Saint Mary's,007-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,957,214,86,13,644
+Saint Mary's,007-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,16,2,4,0,10
+Saint Mary's,007-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,28,5,5,0,18
+Saint Mary's,007-001,Governor / Lt. Governor,,,Other Write-Ins,1,1,0,0,0
+Saint Mary's,007-001,Comptroller,,DEM,Brooke Elizabeth Lierman,436,115,110,10,201
+Saint Mary's,007-001,Comptroller,,REP,Sonya Dunn,906,202,75,12,617
+Saint Mary's,007-001,Comptroller,,,Other Write-Ins,1,1,0,0,0
+Saint Mary's,007-001,Attorney General,,DEM,Anthony G. Brown,447,122,107,9,209
+Saint Mary's,007-001,Attorney General,,REP,"James B. Rutledge, III",925,208,77,12,628
+Saint Mary's,007-001,Attorney General,,,Other Write-Ins,1,1,0,0,0
+Saint Mary's,007-001,U.S. Congress,05,DEM,Adrian Boafo,430,121,104,9,196
+Saint Mary's,007-001,U.S. Congress,05,REP,Chris Chaffee,933,205,82,12,634
+Saint Mary's,007-001,U.S. Congress,05,OTH,Mildred Marie Hall,0,0,0,0,0
+Saint Mary's,007-001,U.S. Congress,05,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,007-001,State Senator,29,DEM,Chuck Borges,386,109,87,9,181
+Saint Mary's,007-001,State Senator,29,REP,Jack Bailey,995,221,102,12,660
+Saint Mary's,007-001,State Senator,29,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,007-001,House of Delegates,29A,DEM,Jennifer Lynn Clancy,393,109,93,9,182
+Saint Mary's,007-001,House of Delegates,29A,REP,Matt Morgan,990,220,98,11,661
+Saint Mary's,007-001,House of Delegates,29A,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,007-001,Pres County Commission,,DEM,AnnMarie Abell,440,121,101,9,209
+Saint Mary's,007-001,Pres County Commission,,REP,Roy H. Alvey,943,210,91,12,630
+Saint Mary's,007-001,Pres County Commission,,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,007-001,County Commissioner,001,DEM,Sheila Milburn,401,112,94,9,186
+Saint Mary's,007-001,County Commissioner,001,REP,Eric Scott Colvin,970,219,95,12,644
+Saint Mary's,007-001,County Commissioner,001,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,007-001,County Commissioner,002,DEM,Brandon Russell,498,132,116,9,241
+Saint Mary's,007-001,County Commissioner,002,REP,Tom Phelan,873,198,70,13,592
+Saint Mary's,007-001,County Commissioner,002,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,007-001,County Commissioner,003,DEM,Joshua Kyte,372,103,80,8,181
+Saint Mary's,007-001,County Commissioner,003,REP,John O'Connor,563,118,51,11,383
+Saint Mary's,007-001,County Commissioner,003,UNA,"Mike Alderson, Jr.",438,110,60,1,267
+Saint Mary's,007-001,County Commissioner,003,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,007-001,County Commissioner,004,DEM,Ryan B. Daniels,455,130,99,9,217
+Saint Mary's,007-001,County Commissioner,004,REP,Scott R. Ostrow,903,200,86,13,604
+Saint Mary's,007-001,County Commissioner,004,REP,Darryl Randall,1,0,0,0,1
+Saint Mary's,007-001,County Commissioner,004,,Other Write-Ins,3,0,0,0,3
+Saint Mary's,007-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,JUD,Kevin R. Hill,1071,262,140,13,656
+Saint Mary's,007-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,,Other Write-Ins,17,7,2,1,7
+Saint Mary's,007-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,942,233,129,13,567
+Saint Mary's,007-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,181,41,15,4,121
+Saint Mary's,007-001,Treasurer,,REP,Christy Kelly,1119,258,117,15,729
+Saint Mary's,007-001,Treasurer,,,Other Write-Ins,23,7,4,2,10
+Saint Mary's,007-001,State's Attorney,,REP,Jaymi Sterling,1138,268,124,15,731
+Saint Mary's,007-001,State's Attorney,,,Other Write-Ins,21,7,3,3,8
+Saint Mary's,007-001,Clerk Circuit Court,,REP,Debbie Mills Burch,1118,256,114,12,736
+Saint Mary's,007-001,Clerk Circuit Court,,,Other Write-Ins,16,4,3,2,7
+Saint Mary's,007-001,Register of Wills,,REP,Phyllis A. Superior,1089,254,109,13,713
+Saint Mary's,007-001,Register of Wills,,,Other Write-Ins,15,3,3,2,7
+Saint Mary's,007-001,Judge Orphans' Court,,DEM,Curtis J. King,428,127,98,8,195
+Saint Mary's,007-001,Judge Orphans' Court,,REP,"Albert ""Allie"" Babcock",705,173,70,5,457
+Saint Mary's,007-001,Judge Orphans' Court,,REP,Bill Mattingly,928,217,100,13,598
+Saint Mary's,007-001,Judge Orphans' Court,,REP,Michael R. White,667,175,64,3,425
+Saint Mary's,007-001,Judge Orphans' Court,,,Other Write-Ins,18,4,6,0,8
+Saint Mary's,007-001,Sheriff,,DEM,Carl Sturgis,329,101,71,6,151
+Saint Mary's,007-001,Sheriff,,REP,Steve A. Hall,1023,223,108,15,677
+Saint Mary's,007-001,Sheriff,,,Other Write-Ins,5,1,0,0,4
+Saint Mary's,007-001,Board of Education,001,NON,Dorothy Andrews,519,129,55,7,328
+Saint Mary's,007-001,Board of Education,001,NON,Liz Cooper,546,134,75,9,328
+Saint Mary's,007-001,Board of Education,001,,Other Write-Ins,10,2,0,1,7
+Saint Mary's,007-001,Board of Education,003,NON,Kim D. Summers,1049,257,127,17,648
+Saint Mary's,007-001,Board of Education,003,,Other Write-Ins,10,2,0,1,7
+Saint Mary's,008-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,1778,630,361,105,682
+Saint Mary's,008-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,775,285,72,19,399
+Saint Mary's,008-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,71,19,13,9,30
+Saint Mary's,008-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,90,27,11,4,48
+Saint Mary's,008-001,Governor / Lt. Governor,,,Other Write-Ins,5,1,1,0,3
+Saint Mary's,008-001,Comptroller,,DEM,Brooke Elizabeth Lierman,1920,668,375,116,761
+Saint Mary's,008-001,Comptroller,,REP,Sonya Dunn,771,287,83,18,383
+Saint Mary's,008-001,Comptroller,,,Other Write-Ins,2,1,0,0,1
+Saint Mary's,008-001,Attorney General,,DEM,Anthony G. Brown,1976,682,390,119,785
+Saint Mary's,008-001,Attorney General,,REP,"James B. Rutledge, III",744,281,76,16,371
+Saint Mary's,008-001,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-001,U.S. Congress,05,DEM,Adrian Boafo,1921,661,377,109,774
+Saint Mary's,008-001,U.S. Congress,05,REP,Chris Chaffee,773,291,84,18,380
+Saint Mary's,008-001,U.S. Congress,05,OTH,Mildred Marie Hall,4,1,0,0,3
+Saint Mary's,008-001,U.S. Congress,05,,Other Write-Ins,9,4,5,0,0
+Saint Mary's,008-001,State Senator,29,DEM,Chuck Borges,1912,660,376,106,770
+Saint Mary's,008-001,State Senator,29,REP,Jack Bailey,785,298,89,17,381
+Saint Mary's,008-001,State Senator,29,,Other Write-Ins,2,1,0,0,1
+Saint Mary's,008-001,House of Delegates,29B,DEM,Adrianne M. Mathis,1850,653,374,94,729
+Saint Mary's,008-001,House of Delegates,29B,REP,BJ Hall,853,313,89,23,428
+Saint Mary's,008-001,House of Delegates,29B,,Other Write-Ins,2,1,0,0,1
+Saint Mary's,008-001,Pres County Commission,,DEM,AnnMarie Abell,1913,669,378,103,763
+Saint Mary's,008-001,Pres County Commission,,REP,Roy H. Alvey,777,290,85,17,385
+Saint Mary's,008-001,Pres County Commission,,,Other Write-Ins,1,1,0,0,0
+Saint Mary's,008-001,County Commissioner,001,DEM,Sheila Milburn,1881,651,362,103,765
+Saint Mary's,008-001,County Commissioner,001,REP,Eric Scott Colvin,821,311,101,19,390
+Saint Mary's,008-001,County Commissioner,001,,Other Write-Ins,2,2,0,0,0
+Saint Mary's,008-001,County Commissioner,002,DEM,Brandon Russell,1950,678,384,105,783
+Saint Mary's,008-001,County Commissioner,002,REP,Tom Phelan,745,282,82,17,364
+Saint Mary's,008-001,County Commissioner,002,,Other Write-Ins,2,2,0,0,0
+Saint Mary's,008-001,County Commissioner,003,DEM,Joshua Kyte,1794,626,351,97,720
+Saint Mary's,008-001,County Commissioner,003,REP,John O'Connor,656,251,69,15,321
+Saint Mary's,008-001,County Commissioner,003,UNA,"Mike Alderson, Jr.",236,84,42,7,103
+Saint Mary's,008-001,County Commissioner,003,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-001,County Commissioner,004,DEM,Ryan B. Daniels,1920,662,379,104,775
+Saint Mary's,008-001,County Commissioner,004,REP,Scott R. Ostrow,770,297,84,16,373
+Saint Mary's,008-001,County Commissioner,004,REP,Darryl Randall,3,0,0,0,3
+Saint Mary's,008-001,County Commissioner,004,,Other Write-Ins,1,1,0,0,0
+Saint Mary's,008-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,JUD,Kevin R. Hill,2004,726,341,63,874
+Saint Mary's,008-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,,Other Write-Ins,32,13,5,1,13
+Saint Mary's,008-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,1834,686,336,57,755
+Saint Mary's,008-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,424,145,45,24,210
+Saint Mary's,008-001,Treasurer,,REP,Christy Kelly,1596,578,237,42,739
+Saint Mary's,008-001,Treasurer,,,Other Write-Ins,120,46,19,6,49
+Saint Mary's,008-001,State's Attorney,,REP,Jaymi Sterling,1652,603,250,45,754
+Saint Mary's,008-001,State's Attorney,,,Other Write-Ins,127,42,18,4,63
+Saint Mary's,008-001,Clerk Circuit Court,,REP,Debbie Mills Burch,1592,575,230,39,748
+Saint Mary's,008-001,Clerk Circuit Court,,,Other Write-Ins,109,38,17,5,49
+Saint Mary's,008-001,Register of Wills,,REP,Phyllis A. Superior,1574,575,227,41,731
+Saint Mary's,008-001,Register of Wills,,,Other Write-Ins,111,34,18,5,54
+Saint Mary's,008-001,Judge Orphans' Court,,DEM,Curtis J. King,1873,660,367,93,753
+Saint Mary's,008-001,Judge Orphans' Court,,REP,"Albert ""Allie"" Babcock",725,298,101,14,312
+Saint Mary's,008-001,Judge Orphans' Court,,REP,Bill Mattingly,862,352,114,15,381
+Saint Mary's,008-001,Judge Orphans' Court,,REP,Michael R. White,717,302,91,15,309
+Saint Mary's,008-001,Judge Orphans' Court,,,Other Write-Ins,53,27,2,2,22
+Saint Mary's,008-001,Sheriff,,DEM,Carl Sturgis,1698,591,317,92,698
+Saint Mary's,008-001,Sheriff,,REP,Steve A. Hall,973,368,139,25,441
+Saint Mary's,008-001,Sheriff,,,Other Write-Ins,2,2,0,0,0
+Saint Mary's,008-001,Board of Education,001,NON,Dorothy Andrews,957,371,128,32,426
+Saint Mary's,008-001,Board of Education,001,NON,Liz Cooper,1190,397,239,46,508
+Saint Mary's,008-001,Board of Education,001,,Other Write-Ins,25,13,4,0,8
+Saint Mary's,008-001,Board of Education,003,NON,Kim D. Summers,1850,669,307,57,817
+Saint Mary's,008-001,Board of Education,003,,Other Write-Ins,38,15,5,2,16
+Saint Mary's,008-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,567,178,143,13,233
+Saint Mary's,008-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,591,204,72,8,307
+Saint Mary's,008-002,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,35,9,1,2,23
+Saint Mary's,008-002,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,28,5,3,0,20
+Saint Mary's,008-002,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-002,Comptroller,,DEM,Brooke Elizabeth Lierman,606,190,143,11,262
+Saint Mary's,008-002,Comptroller,,REP,Sonya Dunn,594,206,72,10,306
+Saint Mary's,008-002,Comptroller,,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,008-002,Attorney General,,DEM,Anthony G. Brown,614,189,148,13,264
+Saint Mary's,008-002,Attorney General,,REP,"James B. Rutledge, III",602,211,70,8,313
+Saint Mary's,008-002,Attorney General,,,Other Write-Ins,2,0,1,0,1
+Saint Mary's,008-002,U.S. Congress,05,DEM,Adrian Boafo,604,180,151,15,258
+Saint Mary's,008-002,U.S. Congress,05,REP,Chris Chaffee,604,212,68,8,316
+Saint Mary's,008-002,U.S. Congress,05,OTH,Mildred Marie Hall,0,0,0,0,0
+Saint Mary's,008-002,U.S. Congress,05,,Other Write-Ins,7,0,2,0,5
+Saint Mary's,008-002,State Senator,29,DEM,Chuck Borges,600,183,141,13,263
+Saint Mary's,008-002,State Senator,29,REP,Jack Bailey,615,211,79,10,315
+Saint Mary's,008-002,State Senator,29,,Other Write-Ins,3,0,0,0,3
+Saint Mary's,008-002,House of Delegates,29C,DEM,Shaara Watts,557,168,134,12,243
+Saint Mary's,008-002,House of Delegates,29C,REP,Todd B. Morgan,658,228,86,9,335
+Saint Mary's,008-002,House of Delegates,29C,,Other Write-Ins,6,2,2,0,2
+Saint Mary's,008-002,Pres County Commission,,DEM,AnnMarie Abell,610,184,143,11,272
+Saint Mary's,008-002,Pres County Commission,,REP,Roy H. Alvey,605,212,78,11,304
+Saint Mary's,008-002,Pres County Commission,,,Other Write-Ins,3,0,0,0,3
+Saint Mary's,008-002,County Commissioner,001,DEM,Sheila Milburn,582,184,139,13,246
+Saint Mary's,008-002,County Commissioner,001,REP,Eric Scott Colvin,637,213,81,9,334
+Saint Mary's,008-002,County Commissioner,001,,Other Write-Ins,1,1,0,0,0
+Saint Mary's,008-002,County Commissioner,002,DEM,Brandon Russell,639,195,149,11,284
+Saint Mary's,008-002,County Commissioner,002,REP,Tom Phelan,578,204,71,10,293
+Saint Mary's,008-002,County Commissioner,002,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-002,County Commissioner,003,DEM,Joshua Kyte,555,167,137,9,242
+Saint Mary's,008-002,County Commissioner,003,REP,John O'Connor,516,185,64,9,258
+Saint Mary's,008-002,County Commissioner,003,UNA,"Mike Alderson, Jr.",141,43,18,4,76
+Saint Mary's,008-002,County Commissioner,003,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-002,County Commissioner,004,DEM,Ryan B. Daniels,632,192,150,11,279
+Saint Mary's,008-002,County Commissioner,004,REP,Scott R. Ostrow,581,202,72,9,298
+Saint Mary's,008-002,County Commissioner,004,REP,Darryl Randall,2,2,0,0,0
+Saint Mary's,008-002,County Commissioner,004,,Other Write-Ins,2,0,0,0,2
+Saint Mary's,008-002,Judge Circuit Court,Saint Mary's County Circuit Court 07,JUD,Kevin R. Hill,921,304,157,17,443
+Saint Mary's,008-002,Judge Circuit Court,Saint Mary's County Circuit Court 07,,Other Write-Ins,15,2,2,0,11
+Saint Mary's,008-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,870,281,165,14,410
+Saint Mary's,008-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,168,60,15,2,91
+Saint Mary's,008-002,Treasurer,,REP,Christy Kelly,875,285,126,16,448
+Saint Mary's,008-002,Treasurer,,,Other Write-Ins,31,9,5,1,16
+Saint Mary's,008-002,State's Attorney,,REP,Jaymi Sterling,912,300,134,15,463
+Saint Mary's,008-002,State's Attorney,,,Other Write-Ins,29,8,7,1,13
+Saint Mary's,008-002,Clerk Circuit Court,,REP,Debbie Mills Burch,875,285,127,15,448
+Saint Mary's,008-002,Clerk Circuit Court,,,Other Write-Ins,25,6,6,1,12
+Saint Mary's,008-002,Register of Wills,,REP,Phyllis A. Superior,879,284,129,15,451
+Saint Mary's,008-002,Register of Wills,,,Other Write-Ins,26,5,5,1,15
+Saint Mary's,008-002,Judge Orphans' Court,,DEM,Curtis J. King,609,187,151,12,259
+Saint Mary's,008-002,Judge Orphans' Court,,REP,"Albert ""Allie"" Babcock",574,203,69,10,292
+Saint Mary's,008-002,Judge Orphans' Court,,REP,Bill Mattingly,593,219,71,9,294
+Saint Mary's,008-002,Judge Orphans' Court,,REP,Michael R. White,506,184,64,8,250
+Saint Mary's,008-002,Judge Orphans' Court,,,Other Write-Ins,13,2,2,0,9
+Saint Mary's,008-002,Sheriff,,DEM,Carl Sturgis,524,159,123,11,231
+Saint Mary's,008-002,Sheriff,,REP,Steve A. Hall,684,238,99,10,337
+Saint Mary's,008-002,Sheriff,,,Other Write-Ins,2,0,0,0,2
+Saint Mary's,008-002,Board of Education,001,NON,Dorothy Andrews,412,152,57,4,199
+Saint Mary's,008-002,Board of Education,001,NON,Liz Cooper,555,171,108,10,266
+Saint Mary's,008-002,Board of Education,001,,Other Write-Ins,7,3,0,0,4
+Saint Mary's,008-002,Board of Education,003,NON,Kim D. Summers,838,276,139,13,410
+Saint Mary's,008-002,Board of Education,003,,Other Write-Ins,11,3,1,0,7
+Saint Mary's,008-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,1173,405,198,49,521
+Saint Mary's,008-003,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,664,225,50,11,378
+Saint Mary's,008-003,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,55,11,10,6,28
+Saint Mary's,008-003,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,80,20,9,4,47
+Saint Mary's,008-003,Governor / Lt. Governor,,,Other Write-Ins,1,0,1,0,0
+Saint Mary's,008-003,Comptroller,,DEM,Brooke Elizabeth Lierman,1265,423,211,57,574
+Saint Mary's,008-003,Comptroller,,REP,Sonya Dunn,669,225,52,12,380
+Saint Mary's,008-003,Comptroller,,,Other Write-Ins,3,0,1,0,2
+Saint Mary's,008-003,Attorney General,,DEM,Anthony G. Brown,1303,434,217,59,593
+Saint Mary's,008-003,Attorney General,,REP,"James B. Rutledge, III",671,225,52,14,380
+Saint Mary's,008-003,Attorney General,,,Other Write-Ins,1,0,1,0,0
+Saint Mary's,008-003,U.S. Congress,05,DEM,Adrian Boafo,1276,430,209,56,581
+Saint Mary's,008-003,U.S. Congress,05,REP,Chris Chaffee,672,225,56,16,375
+Saint Mary's,008-003,U.S. Congress,05,OTH,Mildred Marie Hall,0,0,0,0,0
+Saint Mary's,008-003,U.S. Congress,05,,Other Write-Ins,5,2,2,0,1
+Saint Mary's,008-003,State Senator,29,DEM,Chuck Borges,1282,424,212,57,589
+Saint Mary's,008-003,State Senator,29,REP,Jack Bailey,679,232,56,15,376
+Saint Mary's,008-003,State Senator,29,,Other Write-Ins,2,1,1,0,0
+Saint Mary's,008-003,House of Delegates,29B,DEM,Adrianne M. Mathis,1262,421,214,55,572
+Saint Mary's,008-003,House of Delegates,29B,REP,BJ Hall,706,238,55,15,398
+Saint Mary's,008-003,House of Delegates,29B,,Other Write-Ins,2,0,1,0,1
+Saint Mary's,008-003,Pres County Commission,,DEM,AnnMarie Abell,1292,434,212,60,586
+Saint Mary's,008-003,Pres County Commission,,REP,Roy H. Alvey,670,224,57,10,379
+Saint Mary's,008-003,Pres County Commission,,,Other Write-Ins,1,0,1,0,0
+Saint Mary's,008-003,County Commissioner,001,DEM,Sheila Milburn,1259,427,208,58,566
+Saint Mary's,008-003,County Commissioner,001,REP,Eric Scott Colvin,702,231,60,13,398
+Saint Mary's,008-003,County Commissioner,001,,Other Write-Ins,2,0,1,0,1
+Saint Mary's,008-003,County Commissioner,002,DEM,Brandon Russell,1319,443,214,59,603
+Saint Mary's,008-003,County Commissioner,002,REP,Tom Phelan,635,209,56,13,357
+Saint Mary's,008-003,County Commissioner,002,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-003,County Commissioner,003,DEM,Joshua Kyte,1197,410,206,52,529
+Saint Mary's,008-003,County Commissioner,003,REP,John O'Connor,565,189,46,11,319
+Saint Mary's,008-003,County Commissioner,003,UNA,"Mike Alderson, Jr.",190,51,16,9,114
+Saint Mary's,008-003,County Commissioner,003,,Other Write-Ins,3,1,1,0,1
+Saint Mary's,008-003,County Commissioner,004,DEM,Ryan B. Daniels,1286,424,213,55,594
+Saint Mary's,008-003,County Commissioner,004,REP,Scott R. Ostrow,664,226,57,16,365
+Saint Mary's,008-003,County Commissioner,004,REP,Darryl Randall,4,3,0,0,1
+Saint Mary's,008-003,County Commissioner,004,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,008-003,Judge Circuit Court,Saint Mary's County Circuit Court 07,JUD,Kevin R. Hill,1463,486,183,57,737
+Saint Mary's,008-003,Judge Circuit Court,Saint Mary's County Circuit Court 07,,Other Write-Ins,35,18,3,0,14
+Saint Mary's,008-003,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,1316,444,175,50,647
+Saint Mary's,008-003,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,330,116,33,7,174
+Saint Mary's,008-003,Treasurer,,REP,Christy Kelly,1251,418,127,48,658
+Saint Mary's,008-003,Treasurer,,,Other Write-Ins,83,32,8,4,39
+Saint Mary's,008-003,State's Attorney,,REP,Jaymi Sterling,1288,437,137,45,669
+Saint Mary's,008-003,State's Attorney,,,Other Write-Ins,80,31,7,4,38
+Saint Mary's,008-003,Clerk Circuit Court,,REP,Debbie Mills Burch,1255,428,127,46,654
+Saint Mary's,008-003,Clerk Circuit Court,,,Other Write-Ins,66,25,7,3,31
+Saint Mary's,008-003,Register of Wills,,REP,Phyllis A. Superior,1249,423,124,47,655
+Saint Mary's,008-003,Register of Wills,,,Other Write-Ins,64,25,7,2,30
+Saint Mary's,008-003,Judge Orphans' Court,,DEM,Curtis J. King,1263,428,198,54,583
+Saint Mary's,008-003,Judge Orphans' Court,,REP,"Albert ""Allie"" Babcock",634,238,49,17,330
+Saint Mary's,008-003,Judge Orphans' Court,,REP,Bill Mattingly,708,272,60,12,364
+Saint Mary's,008-003,Judge Orphans' Court,,REP,Michael R. White,607,241,49,13,304
+Saint Mary's,008-003,Judge Orphans' Court,,,Other Write-Ins,35,18,3,1,13
+Saint Mary's,008-003,Sheriff,,DEM,Carl Sturgis,1105,371,179,54,501
+Saint Mary's,008-003,Sheriff,,REP,Steve A. Hall,833,279,81,17,456
+Saint Mary's,008-003,Sheriff,,,Other Write-Ins,3,1,1,0,1
+Saint Mary's,008-003,Board of Education,001,NON,Dorothy Andrews,695,236,75,25,359
+Saint Mary's,008-003,Board of Education,001,NON,Liz Cooper,872,285,133,35,419
+Saint Mary's,008-003,Board of Education,001,,Other Write-Ins,18,5,1,0,12
+Saint Mary's,008-003,Board of Education,003,NON,Kim D. Summers,1377,461,167,50,699
+Saint Mary's,008-003,Board of Education,003,,Other Write-Ins,25,10,0,2,13
+Saint Mary's,008-004,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,1001,355,208,34,404
+Saint Mary's,008-004,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,594,168,67,8,351
+Saint Mary's,008-004,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,44,13,6,6,19
+Saint Mary's,008-004,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,56,19,3,3,31
+Saint Mary's,008-004,Governor / Lt. Governor,,,Other Write-Ins,3,0,1,0,2
+Saint Mary's,008-004,Comptroller,,DEM,Brooke Elizabeth Lierman,1074,381,220,37,436
+Saint Mary's,008-004,Comptroller,,REP,Sonya Dunn,598,171,60,11,356
+Saint Mary's,008-004,Comptroller,,,Other Write-Ins,1,1,0,0,0
+Saint Mary's,008-004,Attorney General,,DEM,Anthony G. Brown,1091,383,216,41,451
+Saint Mary's,008-004,Attorney General,,REP,"James B. Rutledge, III",598,169,67,10,352
+Saint Mary's,008-004,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-004,U.S. Congress,05,DEM,Adrian Boafo,1083,379,218,38,448
+Saint Mary's,008-004,U.S. Congress,05,REP,Chris Chaffee,602,173,63,11,355
+Saint Mary's,008-004,U.S. Congress,05,OTH,Mildred Marie Hall,2,1,1,0,0
+Saint Mary's,008-004,U.S. Congress,05,,Other Write-Ins,4,3,1,0,0
+Saint Mary's,008-004,State Senator,29,DEM,Chuck Borges,1063,378,217,37,431
+Saint Mary's,008-004,State Senator,29,REP,Jack Bailey,630,177,69,12,372
+Saint Mary's,008-004,State Senator,29,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-004,House of Delegates,29B,DEM,Adrianne M. Mathis,1049,369,217,36,427
+Saint Mary's,008-004,House of Delegates,29B,REP,BJ Hall,652,189,67,14,382
+Saint Mary's,008-004,House of Delegates,29B,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-004,Pres County Commission,,DEM,AnnMarie Abell,1072,380,215,37,440
+Saint Mary's,008-004,Pres County Commission,,REP,Roy H. Alvey,609,174,67,12,356
+Saint Mary's,008-004,Pres County Commission,,,Other Write-Ins,2,0,0,0,2
+Saint Mary's,008-004,County Commissioner,001,DEM,Sheila Milburn,1046,368,204,38,436
+Saint Mary's,008-004,County Commissioner,001,REP,Eric Scott Colvin,646,188,80,12,366
+Saint Mary's,008-004,County Commissioner,001,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-004,County Commissioner,002,DEM,Brandon Russell,1093,389,216,37,451
+Saint Mary's,008-004,County Commissioner,002,REP,Tom Phelan,594,168,68,11,347
+Saint Mary's,008-004,County Commissioner,002,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-004,County Commissioner,003,DEM,Joshua Kyte,995,355,202,34,404
+Saint Mary's,008-004,County Commissioner,003,REP,John O'Connor,513,147,59,6,301
+Saint Mary's,008-004,County Commissioner,003,UNA,"Mike Alderson, Jr.",176,50,23,7,96
+Saint Mary's,008-004,County Commissioner,003,,Other Write-Ins,2,1,0,0,1
+Saint Mary's,008-004,County Commissioner,004,DEM,Ryan B. Daniels,1076,376,208,36,456
+Saint Mary's,008-004,County Commissioner,004,REP,Scott R. Ostrow,614,178,74,13,349
+Saint Mary's,008-004,County Commissioner,004,REP,Darryl Randall,0,0,0,0,0
+Saint Mary's,008-004,County Commissioner,004,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-004,Judge Circuit Court,Saint Mary's County Circuit Court 07,JUD,Kevin R. Hill,1254,431,181,33,609
+Saint Mary's,008-004,Judge Circuit Court,Saint Mary's County Circuit Court 07,,Other Write-Ins,35,11,4,3,17
+Saint Mary's,008-004,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,1171,410,189,27,545
+Saint Mary's,008-004,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,244,76,22,12,134
+Saint Mary's,008-004,Treasurer,,REP,Christy Kelly,1072,351,135,22,564
+Saint Mary's,008-004,Treasurer,,,Other Write-Ins,85,32,14,3,36
+Saint Mary's,008-004,State's Attorney,,REP,Jaymi Sterling,1118,372,141,25,580
+Saint Mary's,008-004,State's Attorney,,,Other Write-Ins,70,25,13,3,29
+Saint Mary's,008-004,Clerk Circuit Court,,REP,Debbie Mills Burch,1067,353,130,21,563
+Saint Mary's,008-004,Clerk Circuit Court,,,Other Write-Ins,70,26,15,3,26
+Saint Mary's,008-004,Register of Wills,,REP,Phyllis A. Superior,1063,350,130,21,562
+Saint Mary's,008-004,Register of Wills,,,Other Write-Ins,74,26,17,3,28
+Saint Mary's,008-004,Judge Orphans' Court,,DEM,Curtis J. King,1054,373,208,33,440
+Saint Mary's,008-004,Judge Orphans' Court,,REP,"Albert ""Allie"" Babcock",570,194,73,7,296
+Saint Mary's,008-004,Judge Orphans' Court,,REP,Bill Mattingly,654,218,88,9,339
+Saint Mary's,008-004,Judge Orphans' Court,,REP,Michael R. White,557,190,70,5,292
+Saint Mary's,008-004,Judge Orphans' Court,,,Other Write-Ins,59,26,16,0,17
+Saint Mary's,008-004,Sheriff,,DEM,Carl Sturgis,911,322,170,33,386
+Saint Mary's,008-004,Sheriff,,REP,Steve A. Hall,750,226,100,12,412
+Saint Mary's,008-004,Sheriff,,,Other Write-Ins,2,0,0,0,2
+Saint Mary's,008-004,Board of Education,001,NON,Dorothy Andrews,600,210,81,12,297
+Saint Mary's,008-004,Board of Education,001,NON,Liz Cooper,758,252,135,21,350
+Saint Mary's,008-004,Board of Education,001,,Other Write-Ins,23,8,4,1,10
+Saint Mary's,008-004,Board of Education,003,NON,Kim D. Summers,1174,399,169,31,575
+Saint Mary's,008-004,Board of Education,003,,Other Write-Ins,33,11,7,3,12
+Saint Mary's,008-005,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,938,327,257,18,336
+Saint Mary's,008-005,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,829,276,102,7,444
+Saint Mary's,008-005,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,46,14,11,2,19
+Saint Mary's,008-005,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,35,14,5,1,15
+Saint Mary's,008-005,Governor / Lt. Governor,,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,008-005,Comptroller,,DEM,Brooke Elizabeth Lierman,1013,354,274,22,363
+Saint Mary's,008-005,Comptroller,,REP,Sonya Dunn,796,271,93,6,426
+Saint Mary's,008-005,Comptroller,,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,008-005,Attorney General,,DEM,Anthony G. Brown,1024,353,284,21,366
+Saint Mary's,008-005,Attorney General,,REP,"James B. Rutledge, III",814,278,92,7,437
+Saint Mary's,008-005,Attorney General,,,Other Write-Ins,2,0,0,0,2
+Saint Mary's,008-005,U.S. Congress,05,DEM,Adrian Boafo,1015,345,271,21,378
+Saint Mary's,008-005,U.S. Congress,05,REP,Chris Chaffee,802,280,98,7,417
+Saint Mary's,008-005,U.S. Congress,05,OTH,Mildred Marie Hall,0,0,0,0,0
+Saint Mary's,008-005,U.S. Congress,05,,Other Write-Ins,15,4,5,0,6
+Saint Mary's,008-005,State Senator,29,DEM,Chuck Borges,1002,341,272,21,368
+Saint Mary's,008-005,State Senator,29,REP,Jack Bailey,844,292,102,7,443
+Saint Mary's,008-005,State Senator,29,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,008-005,House of Delegates,29B,DEM,Adrianne M. Mathis,1000,340,272,20,368
+Saint Mary's,008-005,House of Delegates,29B,REP,BJ Hall,838,289,103,7,439
+Saint Mary's,008-005,House of Delegates,29B,,Other Write-Ins,4,2,0,0,2
+Saint Mary's,008-005,Pres County Commission,,DEM,AnnMarie Abell,1016,340,277,21,378
+Saint Mary's,008-005,Pres County Commission,,REP,Roy H. Alvey,818,291,99,7,421
+Saint Mary's,008-005,Pres County Commission,,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,008-005,County Commissioner,001,DEM,Sheila Milburn,937,318,260,22,337
+Saint Mary's,008-005,County Commissioner,001,REP,Eric Scott Colvin,897,313,114,6,464
+Saint Mary's,008-005,County Commissioner,001,,Other Write-Ins,2,0,1,0,1
+Saint Mary's,008-005,County Commissioner,002,DEM,Brandon Russell,1022,355,275,21,371
+Saint Mary's,008-005,County Commissioner,002,REP,Tom Phelan,804,274,100,7,423
+Saint Mary's,008-005,County Commissioner,002,,Other Write-Ins,3,0,0,0,3
+Saint Mary's,008-005,County Commissioner,003,DEM,Joshua Kyte,921,318,260,18,325
+Saint Mary's,008-005,County Commissioner,003,REP,John O'Connor,685,238,80,7,360
+Saint Mary's,008-005,County Commissioner,003,UNA,"Mike Alderson, Jr.",218,76,32,3,107
+Saint Mary's,008-005,County Commissioner,003,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-005,County Commissioner,004,DEM,Ryan B. Daniels,1034,355,280,19,380
+Saint Mary's,008-005,County Commissioner,004,REP,Scott R. Ostrow,789,273,94,8,414
+Saint Mary's,008-005,County Commissioner,004,REP,Darryl Randall,0,0,0,0,0
+Saint Mary's,008-005,County Commissioner,004,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,008-005,Judge Circuit Court,Saint Mary's County Circuit Court 07,JUD,Kevin R. Hill,1355,465,283,21,586
+Saint Mary's,008-005,Judge Circuit Court,Saint Mary's County Circuit Court 07,,Other Write-Ins,23,9,4,1,9
+Saint Mary's,008-005,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,1287,460,280,16,531
+Saint Mary's,008-005,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,216,74,26,5,111
+Saint Mary's,008-005,Treasurer,,REP,Christy Kelly,1301,443,237,18,603
+Saint Mary's,008-005,Treasurer,,,Other Write-Ins,46,20,12,2,12
+Saint Mary's,008-005,State's Attorney,,REP,Jaymi Sterling,1353,467,240,18,628
+Saint Mary's,008-005,State's Attorney,,,Other Write-Ins,46,18,10,2,16
+Saint Mary's,008-005,Clerk Circuit Court,,REP,Debbie Mills Burch,1295,449,227,19,600
+Saint Mary's,008-005,Clerk Circuit Court,,,Other Write-Ins,43,18,11,2,12
+Saint Mary's,008-005,Register of Wills,,REP,Phyllis A. Superior,1277,439,227,18,593
+Saint Mary's,008-005,Register of Wills,,,Other Write-Ins,42,17,10,2,13
+Saint Mary's,008-005,Judge Orphans' Court,,DEM,Curtis J. King,1015,348,269,22,376
+Saint Mary's,008-005,Judge Orphans' Court,,REP,"Albert ""Allie"" Babcock",736,274,113,7,342
+Saint Mary's,008-005,Judge Orphans' Court,,REP,Bill Mattingly,831,307,130,5,389
+Saint Mary's,008-005,Judge Orphans' Court,,REP,Michael R. White,710,268,105,6,331
+Saint Mary's,008-005,Judge Orphans' Court,,,Other Write-Ins,22,14,3,2,3
+Saint Mary's,008-005,Sheriff,,DEM,Carl Sturgis,808,280,203,20,305
+Saint Mary's,008-005,Sheriff,,REP,Steve A. Hall,1018,340,168,8,502
+Saint Mary's,008-005,Sheriff,,,Other Write-Ins,3,0,1,0,2
+Saint Mary's,008-005,Board of Education,001,NON,Dorothy Andrews,603,223,103,13,264
+Saint Mary's,008-005,Board of Education,001,NON,Liz Cooper,877,292,204,9,372
+Saint Mary's,008-005,Board of Education,001,,Other Write-Ins,11,5,3,0,3
+Saint Mary's,008-005,Board of Education,003,NON,Kim D. Summers,1302,460,253,21,568
+Saint Mary's,008-005,Board of Education,003,,Other Write-Ins,22,8,6,0,8
+Saint Mary's,008-006,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,431,146,99,21,165
+Saint Mary's,008-006,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,463,125,42,9,287
+Saint Mary's,008-006,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,16,8,1,0,7
+Saint Mary's,008-006,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,27,9,4,1,13
+Saint Mary's,008-006,Governor / Lt. Governor,,,Other Write-Ins,4,1,0,0,3
+Saint Mary's,008-006,Comptroller,,DEM,Brooke Elizabeth Lierman,463,156,106,21,180
+Saint Mary's,008-006,Comptroller,,REP,Sonya Dunn,464,127,36,8,293
+Saint Mary's,008-006,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-006,Attorney General,,DEM,Anthony G. Brown,479,160,112,23,184
+Saint Mary's,008-006,Attorney General,,REP,"James B. Rutledge, III",466,127,37,8,294
+Saint Mary's,008-006,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-006,U.S. Congress,05,DEM,Adrian Boafo,476,157,113,23,183
+Saint Mary's,008-006,U.S. Congress,05,REP,Chris Chaffee,464,129,36,8,291
+Saint Mary's,008-006,U.S. Congress,05,OTH,Mildred Marie Hall,1,1,0,0,0
+Saint Mary's,008-006,U.S. Congress,05,,Other Write-Ins,6,3,0,0,3
+Saint Mary's,008-006,State Senator,29,DEM,Chuck Borges,461,150,109,22,180
+Saint Mary's,008-006,State Senator,29,REP,Jack Bailey,489,140,41,9,299
+Saint Mary's,008-006,State Senator,29,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-006,House of Delegates,29C,DEM,Shaara Watts,413,141,95,15,162
+Saint Mary's,008-006,House of Delegates,29C,REP,Todd B. Morgan,517,144,52,7,314
+Saint Mary's,008-006,House of Delegates,29C,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,008-006,Pres County Commission,,DEM,AnnMarie Abell,478,155,110,20,193
+Saint Mary's,008-006,Pres County Commission,,REP,Roy H. Alvey,466,132,39,8,287
+Saint Mary's,008-006,Pres County Commission,,,Other Write-Ins,2,0,1,0,1
+Saint Mary's,008-006,County Commissioner,001,DEM,Sheila Milburn,439,147,107,19,166
+Saint Mary's,008-006,County Commissioner,001,REP,Eric Scott Colvin,499,139,39,9,312
+Saint Mary's,008-006,County Commissioner,001,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,008-006,County Commissioner,002,DEM,Brandon Russell,473,160,106,21,186
+Saint Mary's,008-006,County Commissioner,002,REP,Tom Phelan,466,126,41,8,291
+Saint Mary's,008-006,County Commissioner,002,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-006,County Commissioner,003,DEM,Joshua Kyte,421,139,103,19,160
+Saint Mary's,008-006,County Commissioner,003,REP,John O'Connor,379,94,32,9,244
+Saint Mary's,008-006,County Commissioner,003,UNA,"Mike Alderson, Jr.",136,51,10,1,74
+Saint Mary's,008-006,County Commissioner,003,,Other Write-Ins,1,0,1,0,0
+Saint Mary's,008-006,County Commissioner,004,DEM,Ryan B. Daniels,479,154,112,21,192
+Saint Mary's,008-006,County Commissioner,004,REP,Scott R. Ostrow,464,133,35,8,288
+Saint Mary's,008-006,County Commissioner,004,REP,Darryl Randall,2,1,1,0,0
+Saint Mary's,008-006,County Commissioner,004,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-006,Judge Circuit Court,Saint Mary's County Circuit Court 07,JUD,Kevin R. Hill,702,223,101,14,364
+Saint Mary's,008-006,Judge Circuit Court,Saint Mary's County Circuit Court 07,,Other Write-Ins,19,11,1,2,5
+Saint Mary's,008-006,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,677,206,102,18,351
+Saint Mary's,008-006,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,107,43,5,5,54
+Saint Mary's,008-006,Treasurer,,REP,Christy Kelly,707,210,93,13,391
+Saint Mary's,008-006,Treasurer,,,Other Write-Ins,19,10,3,2,4
+Saint Mary's,008-006,State's Attorney,,REP,Jaymi Sterling,711,210,88,11,402
+Saint Mary's,008-006,State's Attorney,,,Other Write-Ins,20,9,1,4,6
+Saint Mary's,008-006,Clerk Circuit Court,,REP,Debbie Mills Burch,695,208,90,13,384
+Saint Mary's,008-006,Clerk Circuit Court,,,Other Write-Ins,19,8,3,3,5
+Saint Mary's,008-006,Register of Wills,,REP,Phyllis A. Superior,692,208,90,13,381
+Saint Mary's,008-006,Register of Wills,,,Other Write-Ins,18,8,2,3,5
+Saint Mary's,008-006,Judge Orphans' Court,,DEM,Curtis J. King,465,158,107,18,182
+Saint Mary's,008-006,Judge Orphans' Court,,REP,"Albert ""Allie"" Babcock",443,130,39,7,267
+Saint Mary's,008-006,Judge Orphans' Court,,REP,Bill Mattingly,502,158,47,6,291
+Saint Mary's,008-006,Judge Orphans' Court,,REP,Michael R. White,436,132,36,5,263
+Saint Mary's,008-006,Judge Orphans' Court,,,Other Write-Ins,12,9,0,0,3
+Saint Mary's,008-006,Sheriff,,DEM,Carl Sturgis,356,115,81,18,142
+Saint Mary's,008-006,Sheriff,,REP,Steve A. Hall,580,171,63,10,336
+Saint Mary's,008-006,Sheriff,,,Other Write-Ins,2,2,0,0,0
+Saint Mary's,008-006,Board of Education,001,NON,Dorothy Andrews,322,98,35,5,184
+Saint Mary's,008-006,Board of Education,001,NON,Liz Cooper,441,152,79,15,195
+Saint Mary's,008-006,Board of Education,001,,Other Write-Ins,8,3,0,0,5
+Saint Mary's,008-006,Board of Education,003,NON,Kim D. Summers,650,211,84,13,342
+Saint Mary's,008-006,Board of Education,003,,Other Write-Ins,13,5,2,2,4
+Saint Mary's,008-007,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,910,363,151,37,359
+Saint Mary's,008-007,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,396,116,32,13,235
+Saint Mary's,008-007,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,32,10,3,2,17
+Saint Mary's,008-007,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,39,9,9,2,19
+Saint Mary's,008-007,Governor / Lt. Governor,,,Other Write-Ins,1,1,0,0,0
+Saint Mary's,008-007,Comptroller,,DEM,Brooke Elizabeth Lierman,960,372,154,43,391
+Saint Mary's,008-007,Comptroller,,REP,Sonya Dunn,392,116,40,12,224
+Saint Mary's,008-007,Comptroller,,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,008-007,Attorney General,,DEM,Anthony G. Brown,984,378,159,44,403
+Saint Mary's,008-007,Attorney General,,REP,"James B. Rutledge, III",395,119,36,12,228
+Saint Mary's,008-007,Attorney General,,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,008-007,U.S. Congress,05,DEM,Adrian Boafo,963,373,158,41,391
+Saint Mary's,008-007,U.S. Congress,05,REP,Chris Chaffee,400,120,37,13,230
+Saint Mary's,008-007,U.S. Congress,05,OTH,Mildred Marie Hall,1,0,0,0,1
+Saint Mary's,008-007,U.S. Congress,05,,Other Write-Ins,3,1,0,0,2
+Saint Mary's,008-007,State Senator,29,DEM,Chuck Borges,970,376,164,42,388
+Saint Mary's,008-007,State Senator,29,REP,Jack Bailey,405,120,33,12,240
+Saint Mary's,008-007,State Senator,29,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,008-007,House of Delegates,29B,DEM,Adrianne M. Mathis,925,360,153,37,375
+Saint Mary's,008-007,House of Delegates,29B,REP,BJ Hall,449,138,40,12,259
+Saint Mary's,008-007,House of Delegates,29B,,Other Write-Ins,2,1,0,0,1
+Saint Mary's,008-007,Pres County Commission,,DEM,AnnMarie Abell,966,373,158,41,394
+Saint Mary's,008-007,Pres County Commission,,REP,Roy H. Alvey,403,122,36,12,233
+Saint Mary's,008-007,Pres County Commission,,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,008-007,County Commissioner,001,DEM,Sheila Milburn,936,363,150,41,382
+Saint Mary's,008-007,County Commissioner,001,REP,Eric Scott Colvin,433,132,42,14,245
+Saint Mary's,008-007,County Commissioner,001,,Other Write-Ins,1,1,0,0,0
+Saint Mary's,008-007,County Commissioner,002,DEM,Brandon Russell,986,380,161,42,403
+Saint Mary's,008-007,County Commissioner,002,REP,Tom Phelan,381,115,34,11,221
+Saint Mary's,008-007,County Commissioner,002,,Other Write-Ins,1,1,0,0,0
+Saint Mary's,008-007,County Commissioner,003,DEM,Joshua Kyte,897,353,150,36,358
+Saint Mary's,008-007,County Commissioner,003,REP,John O'Connor,358,107,33,13,205
+Saint Mary's,008-007,County Commissioner,003,UNA,"Mike Alderson, Jr.",109,31,11,4,63
+Saint Mary's,008-007,County Commissioner,003,,Other Write-Ins,1,1,0,0,0
+Saint Mary's,008-007,County Commissioner,004,DEM,Ryan B. Daniels,962,375,157,42,388
+Saint Mary's,008-007,County Commissioner,004,REP,Scott R. Ostrow,404,119,38,12,235
+Saint Mary's,008-007,County Commissioner,004,REP,Darryl Randall,1,0,0,0,1
+Saint Mary's,008-007,County Commissioner,004,,Other Write-Ins,2,1,0,0,1
+Saint Mary's,008-007,Judge Circuit Court,Saint Mary's County Circuit Court 07,JUD,Kevin R. Hill,1017,359,143,36,479
+Saint Mary's,008-007,Judge Circuit Court,Saint Mary's County Circuit Court 07,,Other Write-Ins,20,4,1,2,13
+Saint Mary's,008-007,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,948,346,134,28,440
+Saint Mary's,008-007,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,218,82,20,13,103
+Saint Mary's,008-007,Treasurer,,REP,Christy Kelly,849,291,96,23,439
+Saint Mary's,008-007,Treasurer,,,Other Write-Ins,75,32,12,3,28
+Saint Mary's,008-007,State's Attorney,,REP,Jaymi Sterling,870,302,99,20,449
+Saint Mary's,008-007,State's Attorney,,,Other Write-Ins,76,27,13,2,34
+Saint Mary's,008-007,Clerk Circuit Court,,REP,Debbie Mills Burch,838,288,87,23,440
+Saint Mary's,008-007,Clerk Circuit Court,,,Other Write-Ins,71,28,13,3,27
+Saint Mary's,008-007,Register of Wills,,REP,Phyllis A. Superior,828,283,84,22,439
+Saint Mary's,008-007,Register of Wills,,,Other Write-Ins,69,26,15,4,24
+Saint Mary's,008-007,Judge Orphans' Court,,DEM,Curtis J. King,965,376,152,40,397
+Saint Mary's,008-007,Judge Orphans' Court,,REP,"Albert ""Allie"" Babcock",415,145,49,6,215
+Saint Mary's,008-007,Judge Orphans' Court,,REP,Bill Mattingly,477,171,49,8,249
+Saint Mary's,008-007,Judge Orphans' Court,,REP,Michael R. White,396,141,44,11,200
+Saint Mary's,008-007,Judge Orphans' Court,,,Other Write-Ins,33,20,3,0,10
+Saint Mary's,008-007,Sheriff,,DEM,Carl Sturgis,838,340,135,38,325
+Saint Mary's,008-007,Sheriff,,REP,Steve A. Hall,517,154,51,15,297
+Saint Mary's,008-007,Sheriff,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-007,Board of Education,001,NON,Dorothy Andrews,504,185,65,12,242
+Saint Mary's,008-007,Board of Education,001,NON,Liz Cooper,602,223,88,27,264
+Saint Mary's,008-007,Board of Education,001,,Other Write-Ins,17,5,2,1,9
+Saint Mary's,008-007,Board of Education,003,NON,Kim D. Summers,963,346,128,29,460
+Saint Mary's,008-007,Board of Education,003,,Other Write-Ins,22,6,4,2,10
+Saint Mary's,008-008,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,489,185,98,12,194
+Saint Mary's,008-008,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,370,119,34,3,214
+Saint Mary's,008-008,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,27,5,6,0,16
+Saint Mary's,008-008,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,22,10,3,1,8
+Saint Mary's,008-008,Governor / Lt. Governor,,,Other Write-Ins,2,0,0,0,2
+Saint Mary's,008-008,Comptroller,,DEM,Brooke Elizabeth Lierman,527,191,107,12,217
+Saint Mary's,008-008,Comptroller,,REP,Sonya Dunn,365,124,33,3,205
+Saint Mary's,008-008,Comptroller,,,Other Write-Ins,2,1,0,0,1
+Saint Mary's,008-008,Attorney General,,DEM,Anthony G. Brown,536,200,102,13,221
+Saint Mary's,008-008,Attorney General,,REP,"James B. Rutledge, III",367,119,39,3,206
+Saint Mary's,008-008,Attorney General,,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,008-008,U.S. Congress,05,DEM,Adrian Boafo,535,198,105,13,219
+Saint Mary's,008-008,U.S. Congress,05,REP,Chris Chaffee,363,118,34,3,208
+Saint Mary's,008-008,U.S. Congress,05,OTH,Mildred Marie Hall,0,0,0,0,0
+Saint Mary's,008-008,U.S. Congress,05,,Other Write-Ins,7,2,2,0,3
+Saint Mary's,008-008,State Senator,29,DEM,Chuck Borges,532,201,104,13,214
+Saint Mary's,008-008,State Senator,29,REP,Jack Bailey,377,120,37,3,217
+Saint Mary's,008-008,State Senator,29,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,008-008,House of Delegates,29B,DEM,Adrianne M. Mathis,528,198,103,13,214
+Saint Mary's,008-008,House of Delegates,29B,REP,BJ Hall,381,122,38,4,217
+Saint Mary's,008-008,House of Delegates,29B,,Other Write-Ins,2,1,0,0,1
+Saint Mary's,008-008,Pres County Commission,,DEM,AnnMarie Abell,532,200,105,12,215
+Saint Mary's,008-008,Pres County Commission,,REP,Roy H. Alvey,365,117,36,3,209
+Saint Mary's,008-008,Pres County Commission,,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,008-008,County Commissioner,001,DEM,Sheila Milburn,504,187,99,13,205
+Saint Mary's,008-008,County Commissioner,001,REP,Eric Scott Colvin,400,131,42,3,224
+Saint Mary's,008-008,County Commissioner,001,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,008-008,County Commissioner,002,DEM,Brandon Russell,539,202,100,12,225
+Saint Mary's,008-008,County Commissioner,002,REP,Tom Phelan,358,114,41,3,200
+Saint Mary's,008-008,County Commissioner,002,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,008-008,County Commissioner,003,DEM,Joshua Kyte,495,183,99,11,202
+Saint Mary's,008-008,County Commissioner,003,REP,John O'Connor,296,99,29,3,165
+Saint Mary's,008-008,County Commissioner,003,UNA,"Mike Alderson, Jr.",108,36,12,1,59
+Saint Mary's,008-008,County Commissioner,003,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,008-008,County Commissioner,004,DEM,Ryan B. Daniels,551,201,101,12,237
+Saint Mary's,008-008,County Commissioner,004,REP,Scott R. Ostrow,346,116,40,3,187
+Saint Mary's,008-008,County Commissioner,004,REP,Darryl Randall,4,2,0,0,2
+Saint Mary's,008-008,County Commissioner,004,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,008-008,Judge Circuit Court,Saint Mary's County Circuit Court 07,JUD,Kevin R. Hill,649,226,98,10,315
+Saint Mary's,008-008,Judge Circuit Court,Saint Mary's County Circuit Court 07,,Other Write-Ins,11,4,0,0,7
+Saint Mary's,008-008,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,626,232,96,7,291
+Saint Mary's,008-008,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,121,37,14,3,67
+Saint Mary's,008-008,Treasurer,,REP,Christy Kelly,585,208,69,8,300
+Saint Mary's,008-008,Treasurer,,,Other Write-Ins,25,12,3,0,10
+Saint Mary's,008-008,State's Attorney,,REP,Jaymi Sterling,613,212,78,8,315
+Saint Mary's,008-008,State's Attorney,,,Other Write-Ins,25,13,4,1,7
+Saint Mary's,008-008,Clerk Circuit Court,,REP,Debbie Mills Burch,590,207,70,8,305
+Saint Mary's,008-008,Clerk Circuit Court,,,Other Write-Ins,19,11,1,1,6
+Saint Mary's,008-008,Register of Wills,,REP,Phyllis A. Superior,582,204,71,8,299
+Saint Mary's,008-008,Register of Wills,,,Other Write-Ins,18,10,2,1,5
+Saint Mary's,008-008,Judge Orphans' Court,,DEM,Curtis J. King,520,190,101,12,217
+Saint Mary's,008-008,Judge Orphans' Court,,REP,"Albert ""Allie"" Babcock",338,128,42,0,168
+Saint Mary's,008-008,Judge Orphans' Court,,REP,Bill Mattingly,378,146,38,2,192
+Saint Mary's,008-008,Judge Orphans' Court,,REP,Michael R. White,311,116,30,1,164
+Saint Mary's,008-008,Judge Orphans' Court,,,Other Write-Ins,16,7,0,2,7
+Saint Mary's,008-008,Sheriff,,DEM,Carl Sturgis,462,164,87,13,198
+Saint Mary's,008-008,Sheriff,,REP,Steve A. Hall,420,146,51,3,220
+Saint Mary's,008-008,Sheriff,,,Other Write-Ins,3,0,0,0,3
+Saint Mary's,008-008,Board of Education,001,NON,Dorothy Andrews,309,92,49,4,164
+Saint Mary's,008-008,Board of Education,001,NON,Liz Cooper,397,148,54,6,189
+Saint Mary's,008-008,Board of Education,001,,Other Write-Ins,4,2,0,0,2
+Saint Mary's,008-008,Board of Education,003,NON,Kim D. Summers,598,210,84,8,296
+Saint Mary's,008-008,Board of Education,003,,Other Write-Ins,9,6,0,0,3
+Saint Mary's,008-009,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,86,30,26,3,27
+Saint Mary's,008-009,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,164,55,8,2,99
+Saint Mary's,008-009,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,4,1,1,0,2
+Saint Mary's,008-009,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,13,6,3,1,3
+Saint Mary's,008-009,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-009,Comptroller,,DEM,Brooke Elizabeth Lierman,104,40,28,4,32
+Saint Mary's,008-009,Comptroller,,REP,Sonya Dunn,157,51,10,2,94
+Saint Mary's,008-009,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-009,Attorney General,,DEM,Anthony G. Brown,100,37,29,3,31
+Saint Mary's,008-009,Attorney General,,REP,"James B. Rutledge, III",165,56,9,3,97
+Saint Mary's,008-009,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-009,U.S. Congress,05,DEM,Adrian Boafo,102,37,29,4,32
+Saint Mary's,008-009,U.S. Congress,05,REP,Chris Chaffee,159,54,9,2,94
+Saint Mary's,008-009,U.S. Congress,05,OTH,Mildred Marie Hall,0,0,0,0,0
+Saint Mary's,008-009,U.S. Congress,05,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,008-009,State Senator,29,DEM,Chuck Borges,102,35,29,3,35
+Saint Mary's,008-009,State Senator,29,REP,Jack Bailey,163,56,9,3,95
+Saint Mary's,008-009,State Senator,29,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-009,House of Delegates,29C,DEM,Shaara Watts,97,35,28,3,31
+Saint Mary's,008-009,House of Delegates,29C,REP,Todd B. Morgan,166,57,10,2,97
+Saint Mary's,008-009,House of Delegates,29C,,Other Write-Ins,1,0,0,0,1
+Saint Mary's,008-009,Pres County Commission,,DEM,AnnMarie Abell,103,37,27,4,35
+Saint Mary's,008-009,Pres County Commission,,REP,Roy H. Alvey,160,54,11,2,93
+Saint Mary's,008-009,Pres County Commission,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-009,County Commissioner,001,DEM,Sheila Milburn,97,36,29,3,29
+Saint Mary's,008-009,County Commissioner,001,REP,Eric Scott Colvin,167,55,9,3,100
+Saint Mary's,008-009,County Commissioner,001,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-009,County Commissioner,002,DEM,Brandon Russell,110,38,29,5,38
+Saint Mary's,008-009,County Commissioner,002,REP,Tom Phelan,155,55,9,1,90
+Saint Mary's,008-009,County Commissioner,002,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-009,County Commissioner,003,DEM,Joshua Kyte,98,32,29,3,34
+Saint Mary's,008-009,County Commissioner,003,REP,John O'Connor,129,42,7,1,79
+Saint Mary's,008-009,County Commissioner,003,UNA,"Mike Alderson, Jr.",38,18,2,2,16
+Saint Mary's,008-009,County Commissioner,003,,Other Write-Ins,1,1,0,0,0
+Saint Mary's,008-009,County Commissioner,004,DEM,Ryan B. Daniels,118,43,29,3,43
+Saint Mary's,008-009,County Commissioner,004,REP,Scott R. Ostrow,145,49,9,3,84
+Saint Mary's,008-009,County Commissioner,004,REP,Darryl Randall,0,0,0,0,0
+Saint Mary's,008-009,County Commissioner,004,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-009,Judge Circuit Court,Saint Mary's County Circuit Court 07,JUD,Kevin R. Hill,189,69,29,3,88
+Saint Mary's,008-009,Judge Circuit Court,Saint Mary's County Circuit Court 07,,Other Write-Ins,2,0,0,0,2
+Saint Mary's,008-009,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,186,69,26,3,88
+Saint Mary's,008-009,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,28,11,1,1,15
+Saint Mary's,008-009,Treasurer,,REP,Christy Kelly,202,73,17,3,109
+Saint Mary's,008-009,Treasurer,,,Other Write-Ins,4,1,2,0,1
+Saint Mary's,008-009,State's Attorney,,REP,Jaymi Sterling,212,73,18,4,117
+Saint Mary's,008-009,State's Attorney,,,Other Write-Ins,3,2,1,0,0
+Saint Mary's,008-009,Clerk Circuit Court,,REP,Debbie Mills Burch,205,73,17,3,112
+Saint Mary's,008-009,Clerk Circuit Court,,,Other Write-Ins,4,2,2,0,0
+Saint Mary's,008-009,Register of Wills,,REP,Phyllis A. Superior,200,72,17,3,108
+Saint Mary's,008-009,Register of Wills,,,Other Write-Ins,4,1,2,0,1
+Saint Mary's,008-009,Judge Orphans' Court,,DEM,Curtis J. King,104,37,29,5,33
+Saint Mary's,008-009,Judge Orphans' Court,,REP,"Albert ""Allie"" Babcock",128,52,8,2,66
+Saint Mary's,008-009,Judge Orphans' Court,,REP,Bill Mattingly,149,56,9,3,81
+Saint Mary's,008-009,Judge Orphans' Court,,REP,Michael R. White,126,51,9,1,65
+Saint Mary's,008-009,Judge Orphans' Court,,,Other Write-Ins,3,0,3,0,0
+Saint Mary's,008-009,Sheriff,,DEM,Carl Sturgis,83,29,25,3,26
+Saint Mary's,008-009,Sheriff,,REP,Steve A. Hall,180,63,13,3,101
+Saint Mary's,008-009,Sheriff,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-009,Board of Education,001,NON,Dorothy Andrews,99,34,9,1,55
+Saint Mary's,008-009,Board of Education,001,NON,Liz Cooper,114,38,25,4,47
+Saint Mary's,008-009,Board of Education,001,,Other Write-Ins,1,1,0,0,0
+Saint Mary's,008-009,Board of Education,003,NON,Kim D. Summers,183,62,27,3,91
+Saint Mary's,008-009,Board of Education,003,,Other Write-Ins,1,1,0,0,0
+Saint Mary's,008-010,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,3,2,0,0,1
+Saint Mary's,008-010,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,2,2,0,0,0
+Saint Mary's,008-010,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,0,0,0,0,0
+Saint Mary's,008-010,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,1,1,0,0,0
+Saint Mary's,008-010,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-010,Comptroller,,DEM,Brooke Elizabeth Lierman,3,2,0,0,1
+Saint Mary's,008-010,Comptroller,,REP,Sonya Dunn,3,3,0,0,0
+Saint Mary's,008-010,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-010,Attorney General,,DEM,Anthony G. Brown,3,2,0,0,1
+Saint Mary's,008-010,Attorney General,,REP,"James B. Rutledge, III",3,3,0,0,0
+Saint Mary's,008-010,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-010,U.S. Congress,05,DEM,Adrian Boafo,3,2,0,0,1
+Saint Mary's,008-010,U.S. Congress,05,REP,Chris Chaffee,3,3,0,0,0
+Saint Mary's,008-010,U.S. Congress,05,OTH,Mildred Marie Hall,0,0,0,0,0
+Saint Mary's,008-010,U.S. Congress,05,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-010,State Senator,29,DEM,Chuck Borges,3,2,0,0,1
+Saint Mary's,008-010,State Senator,29,REP,Jack Bailey,3,3,0,0,0
+Saint Mary's,008-010,State Senator,29,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-010,House of Delegates,29B,DEM,Adrianne M. Mathis,3,2,0,0,1
+Saint Mary's,008-010,House of Delegates,29B,REP,BJ Hall,3,3,0,0,0
+Saint Mary's,008-010,House of Delegates,29B,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-010,Pres County Commission,,DEM,AnnMarie Abell,3,2,0,0,1
+Saint Mary's,008-010,Pres County Commission,,REP,Roy H. Alvey,3,3,0,0,0
+Saint Mary's,008-010,Pres County Commission,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-010,County Commissioner,001,DEM,Sheila Milburn,3,2,0,0,1
+Saint Mary's,008-010,County Commissioner,001,REP,Eric Scott Colvin,3,3,0,0,0
+Saint Mary's,008-010,County Commissioner,001,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-010,County Commissioner,002,DEM,Brandon Russell,3,2,0,0,1
+Saint Mary's,008-010,County Commissioner,002,REP,Tom Phelan,3,3,0,0,0
+Saint Mary's,008-010,County Commissioner,002,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-010,County Commissioner,003,DEM,Joshua Kyte,3,2,0,0,1
+Saint Mary's,008-010,County Commissioner,003,REP,John O'Connor,2,2,0,0,0
+Saint Mary's,008-010,County Commissioner,003,UNA,"Mike Alderson, Jr.",1,1,0,0,0
+Saint Mary's,008-010,County Commissioner,003,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-010,County Commissioner,004,DEM,Ryan B. Daniels,3,2,0,0,1
+Saint Mary's,008-010,County Commissioner,004,REP,Scott R. Ostrow,3,3,0,0,0
+Saint Mary's,008-010,County Commissioner,004,REP,Darryl Randall,0,0,0,0,0
+Saint Mary's,008-010,County Commissioner,004,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-010,Judge Circuit Court,Saint Mary's County Circuit Court 07,JUD,Kevin R. Hill,4,4,0,0,0
+Saint Mary's,008-010,Judge Circuit Court,Saint Mary's County Circuit Court 07,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-010,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,1,1,0,0,0
+Saint Mary's,008-010,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,4,3,0,0,1
+Saint Mary's,008-010,Treasurer,,REP,Christy Kelly,3,3,0,0,0
+Saint Mary's,008-010,Treasurer,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-010,State's Attorney,,REP,Jaymi Sterling,4,4,0,0,0
+Saint Mary's,008-010,State's Attorney,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-010,Clerk Circuit Court,,REP,Debbie Mills Burch,4,4,0,0,0
+Saint Mary's,008-010,Clerk Circuit Court,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-010,Register of Wills,,REP,Phyllis A. Superior,4,4,0,0,0
+Saint Mary's,008-010,Register of Wills,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-010,Judge Orphans' Court,,DEM,Curtis J. King,2,1,0,0,1
+Saint Mary's,008-010,Judge Orphans' Court,,REP,"Albert ""Allie"" Babcock",3,3,0,0,0
+Saint Mary's,008-010,Judge Orphans' Court,,REP,Bill Mattingly,2,2,0,0,0
+Saint Mary's,008-010,Judge Orphans' Court,,REP,Michael R. White,3,3,0,0,0
+Saint Mary's,008-010,Judge Orphans' Court,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-010,Sheriff,,DEM,Carl Sturgis,3,2,0,0,1
+Saint Mary's,008-010,Sheriff,,REP,Steve A. Hall,3,3,0,0,0
+Saint Mary's,008-010,Sheriff,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-010,Board of Education,001,NON,Dorothy Andrews,4,3,0,0,1
+Saint Mary's,008-010,Board of Education,001,NON,Liz Cooper,2,2,0,0,0
+Saint Mary's,008-010,Board of Education,001,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,008-010,Board of Education,003,NON,Kim D. Summers,5,4,0,0,1
+Saint Mary's,008-010,Board of Education,003,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,009-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,55,13,25,1,16
+Saint Mary's,009-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,63,6,7,2,48
+Saint Mary's,009-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,3,0,0,0,3
+Saint Mary's,009-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,4,0,2,0,2
+Saint Mary's,009-001,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,009-001,Comptroller,,DEM,Brooke Elizabeth Lierman,61,13,25,1,22
+Saint Mary's,009-001,Comptroller,,REP,Sonya Dunn,60,6,7,2,45
+Saint Mary's,009-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,009-001,Attorney General,,DEM,Anthony G. Brown,64,13,27,1,23
+Saint Mary's,009-001,Attorney General,,REP,"James B. Rutledge, III",61,6,7,2,46
+Saint Mary's,009-001,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,009-001,U.S. Congress,05,DEM,Adrian Boafo,59,13,25,1,20
+Saint Mary's,009-001,U.S. Congress,05,REP,Chris Chaffee,63,6,8,2,47
+Saint Mary's,009-001,U.S. Congress,05,OTH,Mildred Marie Hall,1,0,1,0,0
+Saint Mary's,009-001,U.S. Congress,05,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,009-001,State Senator,29,DEM,Chuck Borges,62,13,25,1,23
+Saint Mary's,009-001,State Senator,29,REP,Jack Bailey,62,6,8,2,46
+Saint Mary's,009-001,State Senator,29,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,009-001,House of Delegates,29C,DEM,Shaara Watts,60,13,27,1,19
+Saint Mary's,009-001,House of Delegates,29C,REP,Todd B. Morgan,66,6,7,2,51
+Saint Mary's,009-001,House of Delegates,29C,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,009-001,Pres County Commission,,DEM,AnnMarie Abell,58,13,25,1,19
+Saint Mary's,009-001,Pres County Commission,,REP,Roy H. Alvey,66,6,8,2,50
+Saint Mary's,009-001,Pres County Commission,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,009-001,County Commissioner,001,DEM,Sheila Milburn,59,13,26,1,19
+Saint Mary's,009-001,County Commissioner,001,REP,Eric Scott Colvin,63,6,7,2,48
+Saint Mary's,009-001,County Commissioner,001,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,009-001,County Commissioner,002,DEM,Brandon Russell,65,13,26,1,25
+Saint Mary's,009-001,County Commissioner,002,REP,Tom Phelan,59,6,7,2,44
+Saint Mary's,009-001,County Commissioner,002,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,009-001,County Commissioner,003,DEM,Joshua Kyte,61,13,24,1,23
+Saint Mary's,009-001,County Commissioner,003,REP,John O'Connor,55,6,7,2,40
+Saint Mary's,009-001,County Commissioner,003,UNA,"Mike Alderson, Jr.",8,0,2,0,6
+Saint Mary's,009-001,County Commissioner,003,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,009-001,County Commissioner,004,DEM,Ryan B. Daniels,63,13,24,1,25
+Saint Mary's,009-001,County Commissioner,004,REP,Scott R. Ostrow,59,6,7,2,44
+Saint Mary's,009-001,County Commissioner,004,REP,Darryl Randall,1,0,1,0,0
+Saint Mary's,009-001,County Commissioner,004,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,009-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,JUD,Kevin R. Hill,87,13,20,2,52
+Saint Mary's,009-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,,Other Write-Ins,3,1,2,0,0
+Saint Mary's,009-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,76,10,19,1,46
+Saint Mary's,009-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,21,5,5,1,10
+Saint Mary's,009-001,Treasurer,,REP,Christy Kelly,82,9,15,3,55
+Saint Mary's,009-001,Treasurer,,,Other Write-Ins,8,6,1,0,1
+Saint Mary's,009-001,State's Attorney,,REP,Jaymi Sterling,78,7,13,2,56
+Saint Mary's,009-001,State's Attorney,,,Other Write-Ins,7,6,0,1,0
+Saint Mary's,009-001,Clerk Circuit Court,,REP,Debbie Mills Burch,76,8,12,2,54
+Saint Mary's,009-001,Clerk Circuit Court,,,Other Write-Ins,7,5,1,1,0
+Saint Mary's,009-001,Register of Wills,,REP,Phyllis A. Superior,76,10,12,2,52
+Saint Mary's,009-001,Register of Wills,,,Other Write-Ins,7,5,1,1,0
+Saint Mary's,009-001,Judge Orphans' Court,,DEM,Curtis J. King,56,12,23,1,20
+Saint Mary's,009-001,Judge Orphans' Court,,REP,"Albert ""Allie"" Babcock",41,5,5,1,30
+Saint Mary's,009-001,Judge Orphans' Court,,REP,Bill Mattingly,54,6,9,2,37
+Saint Mary's,009-001,Judge Orphans' Court,,REP,Michael R. White,46,5,7,1,33
+Saint Mary's,009-001,Judge Orphans' Court,,,Other Write-Ins,6,5,1,0,0
+Saint Mary's,009-001,Sheriff,,DEM,Carl Sturgis,55,11,24,1,19
+Saint Mary's,009-001,Sheriff,,REP,Steve A. Hall,68,8,9,2,49
+Saint Mary's,009-001,Sheriff,,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,009-001,Board of Education,001,NON,Dorothy Andrews,24,2,6,1,15
+Saint Mary's,009-001,Board of Education,001,NON,Liz Cooper,64,12,16,1,35
+Saint Mary's,009-001,Board of Education,001,,Other Write-Ins,2,0,0,0,2
+Saint Mary's,009-001,Board of Education,003,NON,Kim D. Summers,72,10,16,2,44
+Saint Mary's,009-001,Board of Education,003,,Other Write-Ins,0,0,0,0,0
+Saint Mary's,001-001,Ballot Question 1,,,Yes,889,249,171,72,397
+Saint Mary's,001-001,Ballot Question 1,,,No,434,151,49,9,225
+Saint Mary's,001-001,Ballot Question 2,,,Yes,736,227,143,56,310
+Saint Mary's,001-001,Ballot Question 2,,,No,567,172,74,22,299
+Saint Mary's,001-001,Ballot Question 3,,,Yes,557,159,120,54,224
+Saint Mary's,001-001,Ballot Question 3,,,No,761,246,95,19,401
+Saint Mary's,001-002,Ballot Question 1,,,Yes,555,119,130,8,298
+Saint Mary's,001-002,Ballot Question 1,,,No,337,56,35,2,244
+Saint Mary's,001-002,Ballot Question 2,,,Yes,471,114,115,7,235
+Saint Mary's,001-002,Ballot Question 2,,,No,410,63,50,3,294
+Saint Mary's,001-002,Ballot Question 3,,,Yes,353,93,102,7,151
+Saint Mary's,001-002,Ballot Question 3,,,No,555,87,65,3,400
+Saint Mary's,002-001,Ballot Question 1,,,Yes,1973,520,462,29,962
+Saint Mary's,002-001,Ballot Question 1,,,No,1185,355,149,17,664
+Saint Mary's,002-001,Ballot Question 2,,,Yes,1570,421,390,22,737
+Saint Mary's,002-001,Ballot Question 2,,,No,1551,452,208,23,868
+Saint Mary's,002-001,Ballot Question 3,,,Yes,1231,327,357,20,527
+Saint Mary's,002-001,Ballot Question 3,,,No,1948,560,241,27,1120
+Saint Mary's,003-001,Ballot Question 1,,,Yes,1242,361,283,48,550
+Saint Mary's,003-001,Ballot Question 1,,,No,590,165,79,15,331
+Saint Mary's,003-001,Ballot Question 2,,,Yes,1024,299,244,33,448
+Saint Mary's,003-001,Ballot Question 2,,,No,789,223,110,29,427
+Saint Mary's,003-001,Ballot Question 3,,,Yes,884,278,203,32,371
+Saint Mary's,003-001,Ballot Question 3,,,No,927,257,135,26,509
+Saint Mary's,003-002,Ballot Question 1,,,Yes,1595,491,345,40,719
+Saint Mary's,003-002,Ballot Question 1,,,No,934,311,95,19,509
+Saint Mary's,003-002,Ballot Question 2,,,Yes,1305,407,292,34,572
+Saint Mary's,003-002,Ballot Question 2,,,No,1189,391,136,23,639
+Saint Mary's,003-002,Ballot Question 3,,,Yes,1078,334,263,33,448
+Saint Mary's,003-002,Ballot Question 3,,,No,1472,480,167,25,800
+Saint Mary's,003-003,Ballot Question 1,,,Yes,638,176,142,22,298
+Saint Mary's,003-003,Ballot Question 1,,,No,539,174,56,7,302
+Saint Mary's,003-003,Ballot Question 2,,,Yes,525,150,131,16,228
+Saint Mary's,003-003,Ballot Question 2,,,No,634,195,67,12,360
+Saint Mary's,003-003,Ballot Question 3,,,Yes,386,109,103,18,156
+Saint Mary's,003-003,Ballot Question 3,,,No,792,238,92,13,449
+Saint Mary's,003-004,Ballot Question 1,,,Yes,1108,391,219,32,466
+Saint Mary's,003-004,Ballot Question 1,,,No,601,226,80,15,280
+Saint Mary's,003-004,Ballot Question 2,,,Yes,881,312,204,29,336
+Saint Mary's,003-004,Ballot Question 2,,,No,808,299,93,18,398
+Saint Mary's,003-004,Ballot Question 3,,,Yes,705,263,178,21,243
+Saint Mary's,003-004,Ballot Question 3,,,No,997,343,117,25,512
+Saint Mary's,003-005,Ballot Question 1,,,Yes,444,140,86,30,188
+Saint Mary's,003-005,Ballot Question 1,,,No,159,52,19,5,83
+Saint Mary's,003-005,Ballot Question 2,,,Yes,355,112,76,21,146
+Saint Mary's,003-005,Ballot Question 2,,,No,241,76,30,14,121
+Saint Mary's,003-005,Ballot Question 3,,,Yes,334,109,70,23,132
+Saint Mary's,003-005,Ballot Question 3,,,No,269,84,34,12,139
+Saint Mary's,003-006,Ballot Question 1,,,Yes,18,4,4,0,10
+Saint Mary's,003-006,Ballot Question 1,,,No,12,1,0,0,11
+Saint Mary's,003-006,Ballot Question 2,,,Yes,13,1,4,0,8
+Saint Mary's,003-006,Ballot Question 2,,,No,17,4,0,0,13
+Saint Mary's,003-006,Ballot Question 3,,,Yes,12,0,4,0,8
+Saint Mary's,003-006,Ballot Question 3,,,No,20,5,0,0,15
+Saint Mary's,004-001,Ballot Question 1,,,Yes,2125,734,350,35,1006
+Saint Mary's,004-001,Ballot Question 1,,,No,1644,670,121,19,834
+Saint Mary's,004-001,Ballot Question 2,,,Yes,1644,597,298,29,720
+Saint Mary's,004-001,Ballot Question 2,,,No,2088,795,171,25,1097
+Saint Mary's,004-001,Ballot Question 3,,,Yes,1254,445,271,26,512
+Saint Mary's,004-001,Ballot Question 3,,,No,2560,993,189,25,1353
+Saint Mary's,005-001,Ballot Question 1,,,Yes,2464,821,452,93,1098
+Saint Mary's,005-001,Ballot Question 1,,,No,1947,835,128,41,943
+Saint Mary's,005-001,Ballot Question 2,,,Yes,1926,660,396,72,798
+Saint Mary's,005-001,Ballot Question 2,,,No,2435,982,184,56,1213
+Saint Mary's,005-001,Ballot Question 3,,,Yes,1482,491,338,65,588
+Saint Mary's,005-001,Ballot Question 3,,,No,2952,1184,215,68,1485
+Saint Mary's,006-001,Ballot Question 1,,,Yes,1312,547,217,46,502
+Saint Mary's,006-001,Ballot Question 1,,,No,970,447,50,22,451
+Saint Mary's,006-001,Ballot Question 2,,,Yes,1085,460,198,33,394
+Saint Mary's,006-001,Ballot Question 2,,,No,1174,522,67,33,552
+Saint Mary's,006-001,Ballot Question 3,,,Yes,779,333,158,31,257
+Saint Mary's,006-001,Ballot Question 3,,,No,1530,675,109,34,712
+Saint Mary's,006-002,Ballot Question 1,,,Yes,559,168,97,14,280
+Saint Mary's,006-002,Ballot Question 1,,,No,460,174,20,5,261
+Saint Mary's,006-002,Ballot Question 2,,,Yes,452,152,76,15,209
+Saint Mary's,006-002,Ballot Question 2,,,No,559,189,42,4,324
+Saint Mary's,006-002,Ballot Question 3,,,Yes,330,116,70,8,136
+Saint Mary's,006-002,Ballot Question 3,,,No,697,229,51,10,407
+Saint Mary's,006-003,Ballot Question 1,,,Yes,812,282,161,13,356
+Saint Mary's,006-003,Ballot Question 1,,,No,591,237,54,10,290
+Saint Mary's,006-003,Ballot Question 2,,,Yes,652,241,141,12,258
+Saint Mary's,006-003,Ballot Question 2,,,No,745,273,75,12,385
+Saint Mary's,006-003,Ballot Question 3,,,Yes,441,160,110,10,161
+Saint Mary's,006-003,Ballot Question 3,,,No,968,361,105,15,487
+Saint Mary's,006-004,Ballot Question 1,,,Yes,329,120,50,4,155
+Saint Mary's,006-004,Ballot Question 1,,,No,205,77,22,2,104
+Saint Mary's,006-004,Ballot Question 2,,,Yes,272,111,33,3,125
+Saint Mary's,006-004,Ballot Question 2,,,No,260,86,35,3,136
+Saint Mary's,006-004,Ballot Question 3,,,Yes,206,83,43,4,76
+Saint Mary's,006-004,Ballot Question 3,,,No,328,114,27,2,185
+Saint Mary's,007-001,Ballot Question 1,,,Yes,681,151,111,15,404
+Saint Mary's,007-001,Ballot Question 1,,,No,608,155,55,4,394
+Saint Mary's,007-001,Ballot Question 2,,,Yes,572,128,107,11,326
+Saint Mary's,007-001,Ballot Question 2,,,No,713,176,60,7,470
+Saint Mary's,007-001,Ballot Question 3,,,Yes,452,112,96,9,235
+Saint Mary's,007-001,Ballot Question 3,,,No,859,207,64,10,578
+Saint Mary's,008-001,Ballot Question 1,,,Yes,2064,735,374,103,852
+Saint Mary's,008-001,Ballot Question 1,,,No,539,200,72,16,251
+Saint Mary's,008-001,Ballot Question 2,,,Yes,1739,634,317,82,706
+Saint Mary's,008-001,Ballot Question 2,,,No,836,294,124,36,382
+Saint Mary's,008-001,Ballot Question 3,,,Yes,1642,585,296,85,676
+Saint Mary's,008-001,Ballot Question 3,,,No,940,349,134,31,426
+Saint Mary's,008-002,Ballot Question 1,,,Yes,810,245,163,19,383
+Saint Mary's,008-002,Ballot Question 1,,,No,383,144,47,3,189
+Saint Mary's,008-002,Ballot Question 2,,,Yes,665,207,149,14,295
+Saint Mary's,008-002,Ballot Question 2,,,No,513,176,59,8,270
+Saint Mary's,008-002,Ballot Question 3,,,Yes,537,173,116,13,235
+Saint Mary's,008-002,Ballot Question 3,,,No,627,211,77,9,330
+Saint Mary's,008-003,Ballot Question 1,,,Yes,1472,473,213,57,729
+Saint Mary's,008-003,Ballot Question 1,,,No,446,174,47,13,212
+Saint Mary's,008-003,Ballot Question 2,,,Yes,1218,402,203,48,565
+Saint Mary's,008-003,Ballot Question 2,,,No,672,230,50,21,371
+Saint Mary's,008-003,Ballot Question 3,,,Yes,1121,371,177,47,526
+Saint Mary's,008-003,Ballot Question 3,,,No,768,269,70,21,408
+Saint Mary's,008-004,Ballot Question 1,,,Yes,1257,422,210,44,581
+Saint Mary's,008-004,Ballot Question 1,,,No,396,121,65,7,203
+Saint Mary's,008-004,Ballot Question 2,,,Yes,1029,357,192,31,449
+Saint Mary's,008-004,Ballot Question 2,,,No,611,183,80,18,330
+Saint Mary's,008-004,Ballot Question 3,,,Yes,969,324,181,36,428
+Saint Mary's,008-004,Ballot Question 3,,,No,683,220,88,15,360
+Saint Mary's,008-005,Ballot Question 1,,,Yes,1311,437,290,24,560
+Saint Mary's,008-005,Ballot Question 1,,,No,484,175,68,3,238
+Saint Mary's,008-005,Ballot Question 2,,,Yes,1064,361,262,19,422
+Saint Mary's,008-005,Ballot Question 2,,,No,711,243,100,7,361
+Saint Mary's,008-005,Ballot Question 3,,,Yes,924,314,243,20,347
+Saint Mary's,008-005,Ballot Question 3,,,No,854,294,110,8,442
+Saint Mary's,008-006,Ballot Question 1,,,Yes,582,175,110,21,276
+Saint Mary's,008-006,Ballot Question 1,,,No,330,101,31,8,190
+Saint Mary's,008-006,Ballot Question 2,,,Yes,494,162,95,14,223
+Saint Mary's,008-006,Ballot Question 2,,,No,409,114,43,14,238
+Saint Mary's,008-006,Ballot Question 3,,,Yes,409,128,86,22,173
+Saint Mary's,008-006,Ballot Question 3,,,No,512,151,56,7,298
+Saint Mary's,008-007,Ballot Question 1,,,Yes,1034,381,150,40,463
+Saint Mary's,008-007,Ballot Question 1,,,No,288,102,25,10,151
+Saint Mary's,008-007,Ballot Question 2,,,Yes,870,317,130,32,391
+Saint Mary's,008-007,Ballot Question 2,,,No,449,166,44,17,222
+Saint Mary's,008-007,Ballot Question 3,,,Yes,846,327,121,30,368
+Saint Mary's,008-007,Ballot Question 3,,,No,475,154,53,20,248
+Saint Mary's,008-008,Ballot Question 1,,,Yes,618,212,101,14,291
+Saint Mary's,008-008,Ballot Question 1,,,No,251,92,28,3,128
+Saint Mary's,008-008,Ballot Question 2,,,Yes,519,182,95,11,231
+Saint Mary's,008-008,Ballot Question 2,,,No,350,124,31,6,189
+Saint Mary's,008-008,Ballot Question 3,,,Yes,436,168,74,9,185
+Saint Mary's,008-008,Ballot Question 3,,,No,425,135,46,6,238
+Saint Mary's,008-009,Ballot Question 1,,,Yes,161,55,31,2,73
+Saint Mary's,008-009,Ballot Question 1,,,No,94,33,7,4,50
+Saint Mary's,008-009,Ballot Question 2,,,Yes,118,37,29,1,51
+Saint Mary's,008-009,Ballot Question 2,,,No,134,50,9,5,70
+Saint Mary's,008-009,Ballot Question 3,,,Yes,88,33,24,2,29
+Saint Mary's,008-009,Ballot Question 3,,,No,166,56,10,4,96
+Saint Mary's,008-010,Ballot Question 1,,,Yes,4,3,0,0,1
+Saint Mary's,008-010,Ballot Question 1,,,No,2,2,0,0,0
+Saint Mary's,008-010,Ballot Question 2,,,Yes,3,2,0,0,1
+Saint Mary's,008-010,Ballot Question 2,,,No,3,3,0,0,0
+Saint Mary's,008-010,Ballot Question 3,,,Yes,3,2,0,0,1
+Saint Mary's,008-010,Ballot Question 3,,,No,3,3,0,0,0
+Saint Mary's,009-001,Ballot Question 1,,,Yes,74,15,23,3,33
+Saint Mary's,009-001,Ballot Question 1,,,No,43,3,8,0,32
+Saint Mary's,009-001,Ballot Question 2,,,Yes,65,12,21,2,30
+Saint Mary's,009-001,Ballot Question 2,,,No,50,6,10,1,33
+Saint Mary's,009-001,Ballot Question 3,,,Yes,46,10,16,2,18
+Saint Mary's,009-001,Ballot Question 3,,,No,67,8,11,1,47

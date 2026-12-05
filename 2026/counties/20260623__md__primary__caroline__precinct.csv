@@ -1,0 +1,447 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Caroline,001-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,20,6,3,1,10
+Caroline,001-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,29,5,14,4,6
+Caroline,001-001,Comptroller,,DEM,Brooke Elizabeth Lierman,45,10,15,5,15
+Caroline,001-001,Attorney General,,DEM,Anthony G. Brown,47,11,15,5,16
+Caroline,001-001,U.S. Congress,01,DEM,Victor Allen Guidice,2,0,2,0,0
+Caroline,001-001,U.S. Congress,01,DEM,Dan Schwartz,22,2,7,2,11
+Caroline,001-001,U.S. Congress,01,DEM,George Walish,4,2,1,0,1
+Caroline,001-001,U.S. Congress,01,DEM,Randi White,14,5,4,2,3
+Caroline,001-001,State Senator,36,DEM,Nivek Johnson,23,6,10,1,6
+Caroline,001-001,State Senator,36,DEM,John Queen,20,4,4,3,9
+Caroline,001-001,House of Delegates,36,DEM,Nevin Crouse (Caroline County),44,10,15,4,15
+Caroline,001-001,House of Delegates,36,DEM,Michelle Ravert (Cecil County),36,8,11,3,14
+Caroline,001-001,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),35,7,11,3,14
+Caroline,001-001,County Commissioner,,DEM,Savannah Winston,44,11,15,3,15
+Caroline,001-001,DEM Cent Committee,,DEM,Krista A. Carter,37,7,14,3,13
+Caroline,001-001,DEM Cent Committee,,DEM,Corinna Jeanne Crenshaw,39,9,12,3,15
+Caroline,001-001,DEM Cent Committee,,DEM,Alan Mickelson,38,8,13,4,13
+Caroline,002-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,48,12,15,1,20
+Caroline,002-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,126,36,48,4,38
+Caroline,002-001,Comptroller,,DEM,Brooke Elizabeth Lierman,156,45,59,4,48
+Caroline,002-001,Attorney General,,DEM,Anthony G. Brown,156,46,59,4,47
+Caroline,002-001,U.S. Congress,01,DEM,Victor Allen Guidice,10,3,3,1,3
+Caroline,002-001,U.S. Congress,01,DEM,Dan Schwartz,76,26,25,2,23
+Caroline,002-001,U.S. Congress,01,DEM,George Walish,14,3,5,0,6
+Caroline,002-001,U.S. Congress,01,DEM,Randi White,60,13,26,1,20
+Caroline,002-001,State Senator,36,DEM,Nivek Johnson,80,23,28,4,25
+Caroline,002-001,State Senator,36,DEM,John Queen,68,16,28,0,24
+Caroline,002-001,House of Delegates,36,DEM,Nevin Crouse (Caroline County),153,42,59,4,48
+Caroline,002-001,House of Delegates,36,DEM,Michelle Ravert (Cecil County),138,40,52,3,43
+Caroline,002-001,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),135,38,52,3,42
+Caroline,002-001,County Commissioner,,DEM,Savannah Winston,154,45,55,4,50
+Caroline,002-001,DEM Cent Committee,,DEM,Krista A. Carter,135,37,52,4,42
+Caroline,002-001,DEM Cent Committee,,DEM,Corinna Jeanne Crenshaw,130,40,50,4,36
+Caroline,002-001,DEM Cent Committee,,DEM,Alan Mickelson,121,39,48,3,31
+Caroline,003-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,67,20,16,3,28
+Caroline,003-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,317,104,107,6,100
+Caroline,003-001,Comptroller,,DEM,Brooke Elizabeth Lierman,341,113,108,8,112
+Caroline,003-001,Attorney General,,DEM,Anthony G. Brown,349,117,110,8,114
+Caroline,003-001,U.S. Congress,01,DEM,Victor Allen Guidice,34,12,13,1,8
+Caroline,003-001,U.S. Congress,01,DEM,Dan Schwartz,177,60,58,1,58
+Caroline,003-001,U.S. Congress,01,DEM,George Walish,30,9,10,1,10
+Caroline,003-001,U.S. Congress,01,DEM,Randi White,101,31,34,2,34
+Caroline,003-001,State Senator,37,DEM,Edmund J. Barrett,75,21,24,1,29
+Caroline,003-001,State Senator,37,DEM,Katie G. Clendaniel,286,98,93,6,89
+Caroline,003-001,House of Delegates,37B,DEM,Marco Antonio Garcia,260,84,81,6,89
+Caroline,003-001,House of Delegates,37B,DEM,Michele W. Johnson,302,106,86,8,102
+Caroline,003-001,County Commissioner,,DEM,Savannah Winston,348,116,107,8,117
+Caroline,003-001,DEM Cent Committee,,DEM,Krista A. Carter,305,103,93,6,103
+Caroline,003-001,DEM Cent Committee,,DEM,Corinna Jeanne Crenshaw,304,101,96,4,103
+Caroline,003-001,DEM Cent Committee,,DEM,Alan Mickelson,263,90,81,4,88
+Caroline,004-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,34,4,12,0,18
+Caroline,004-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,140,28,44,5,63
+Caroline,004-001,Comptroller,,DEM,Brooke Elizabeth Lierman,156,25,52,5,74
+Caroline,004-001,Attorney General,,DEM,Anthony G. Brown,159,29,51,5,74
+Caroline,004-001,U.S. Congress,01,DEM,Victor Allen Guidice,22,2,5,0,15
+Caroline,004-001,U.S. Congress,01,DEM,Dan Schwartz,66,13,21,5,27
+Caroline,004-001,U.S. Congress,01,DEM,George Walish,12,3,4,0,5
+Caroline,004-001,U.S. Congress,01,DEM,Randi White,58,11,21,0,26
+Caroline,004-001,State Senator,37,DEM,Edmund J. Barrett,41,13,6,2,20
+Caroline,004-001,State Senator,37,DEM,Katie G. Clendaniel,121,17,44,3,57
+Caroline,004-001,House of Delegates,37B,DEM,Marco Antonio Garcia,118,21,37,4,56
+Caroline,004-001,House of Delegates,37B,DEM,Michele W. Johnson,133,23,39,5,66
+Caroline,004-001,County Commissioner,,DEM,Savannah Winston,162,28,54,5,75
+Caroline,004-001,DEM Cent Committee,,DEM,Krista A. Carter,135,22,42,5,66
+Caroline,004-001,DEM Cent Committee,,DEM,Corinna Jeanne Crenshaw,128,25,38,5,60
+Caroline,004-001,DEM Cent Committee,,DEM,Alan Mickelson,124,21,39,5,59
+Caroline,005-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,22,1,8,1,12
+Caroline,005-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,123,16,51,5,51
+Caroline,005-001,Comptroller,,DEM,Brooke Elizabeth Lierman,135,17,58,6,54
+Caroline,005-001,Attorney General,,DEM,Anthony G. Brown,135,16,57,6,56
+Caroline,005-001,U.S. Congress,01,DEM,Victor Allen Guidice,18,4,7,0,7
+Caroline,005-001,U.S. Congress,01,DEM,Dan Schwartz,47,8,17,4,18
+Caroline,005-001,U.S. Congress,01,DEM,George Walish,9,0,3,0,6
+Caroline,005-001,U.S. Congress,01,DEM,Randi White,61,5,30,1,25
+Caroline,005-001,State Senator,37,DEM,Edmund J. Barrett,36,9,11,1,15
+Caroline,005-001,State Senator,37,DEM,Katie G. Clendaniel,101,8,46,5,42
+Caroline,005-001,House of Delegates,37B,DEM,Marco Antonio Garcia,105,14,42,4,45
+Caroline,005-001,House of Delegates,37B,DEM,Michele W. Johnson,121,17,52,5,47
+Caroline,005-001,County Commissioner,,DEM,Savannah Winston,136,17,57,5,57
+Caroline,005-001,DEM Cent Committee,,DEM,Krista A. Carter,111,15,47,4,45
+Caroline,005-001,DEM Cent Committee,,DEM,Corinna Jeanne Crenshaw,113,14,49,3,47
+Caroline,005-001,DEM Cent Committee,,DEM,Alan Mickelson,97,14,42,3,38
+Caroline,006-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,14,2,7,2,3
+Caroline,006-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,93,16,35,3,39
+Caroline,006-001,Comptroller,,DEM,Brooke Elizabeth Lierman,98,17,37,4,40
+Caroline,006-001,Attorney General,,DEM,Anthony G. Brown,98,16,38,4,40
+Caroline,006-001,U.S. Congress,01,DEM,Victor Allen Guidice,4,1,2,0,1
+Caroline,006-001,U.S. Congress,01,DEM,Dan Schwartz,50,9,21,3,17
+Caroline,006-001,U.S. Congress,01,DEM,George Walish,10,3,2,1,4
+Caroline,006-001,U.S. Congress,01,DEM,Randi White,39,5,13,1,20
+Caroline,006-001,State Senator,37,DEM,Edmund J. Barrett,27,6,13,1,7
+Caroline,006-001,State Senator,37,DEM,Katie G. Clendaniel,75,10,25,4,36
+Caroline,006-001,House of Delegates,37B,DEM,Marco Antonio Garcia,77,13,34,3,27
+Caroline,006-001,House of Delegates,37B,DEM,Michele W. Johnson,89,13,34,4,38
+Caroline,006-001,County Commissioner,,DEM,Savannah Winston,99,15,38,4,42
+Caroline,006-001,DEM Cent Committee,,DEM,Krista A. Carter,85,15,30,4,36
+Caroline,006-001,DEM Cent Committee,,DEM,Corinna Jeanne Crenshaw,93,16,34,5,38
+Caroline,006-001,DEM Cent Committee,,DEM,Alan Mickelson,78,14,31,4,29
+Caroline,007-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,37,4,13,2,18
+Caroline,007-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,105,31,31,3,40
+Caroline,007-001,Comptroller,,DEM,Brooke Elizabeth Lierman,128,33,41,3,51
+Caroline,007-001,Attorney General,,DEM,Anthony G. Brown,132,34,41,4,53
+Caroline,007-001,U.S. Congress,01,DEM,Victor Allen Guidice,12,2,5,0,5
+Caroline,007-001,U.S. Congress,01,DEM,Dan Schwartz,64,15,20,1,28
+Caroline,007-001,U.S. Congress,01,DEM,George Walish,8,1,2,0,5
+Caroline,007-001,U.S. Congress,01,DEM,Randi White,43,14,16,0,13
+Caroline,007-001,State Senator,36,DEM,Nivek Johnson,75,20,25,1,29
+Caroline,007-001,State Senator,36,DEM,John Queen,50,13,17,0,20
+Caroline,007-001,House of Delegates,36,DEM,Nevin Crouse (Caroline County),126,33,42,3,48
+Caroline,007-001,House of Delegates,36,DEM,Michelle Ravert (Cecil County),112,32,34,3,43
+Caroline,007-001,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),108,28,33,3,44
+Caroline,007-001,County Commissioner,,DEM,Savannah Winston,125,33,38,5,49
+Caroline,007-001,DEM Cent Committee,,DEM,Krista A. Carter,102,30,32,1,39
+Caroline,007-001,DEM Cent Committee,,DEM,Corinna Jeanne Crenshaw,107,31,32,1,43
+Caroline,007-001,DEM Cent Committee,,DEM,Alan Mickelson,89,26,27,1,35
+Caroline,008-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,16,3,2,2,9
+Caroline,008-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,60,24,15,6,15
+Caroline,008-001,Comptroller,,DEM,Brooke Elizabeth Lierman,68,22,17,7,22
+Caroline,008-001,Attorney General,,DEM,Anthony G. Brown,71,24,17,7,23
+Caroline,008-001,U.S. Congress,01,DEM,Victor Allen Guidice,10,4,1,1,4
+Caroline,008-001,U.S. Congress,01,DEM,Dan Schwartz,34,12,8,6,8
+Caroline,008-001,U.S. Congress,01,DEM,George Walish,5,3,0,0,2
+Caroline,008-001,U.S. Congress,01,DEM,Randi White,19,4,7,0,8
+Caroline,008-001,State Senator,37,DEM,Edmund J. Barrett,25,6,5,2,12
+Caroline,008-001,State Senator,37,DEM,Katie G. Clendaniel,42,14,10,6,12
+Caroline,008-001,House of Delegates,37B,DEM,Marco Antonio Garcia,51,13,14,5,19
+Caroline,008-001,House of Delegates,37B,DEM,Michele W. Johnson,56,15,14,6,21
+Caroline,008-001,County Commissioner,,DEM,Savannah Winston,68,23,16,6,23
+Caroline,008-001,DEM Cent Committee,,DEM,Krista A. Carter,60,18,15,6,21
+Caroline,008-001,DEM Cent Committee,,DEM,Corinna Jeanne Crenshaw,55,16,13,6,20
+Caroline,008-001,DEM Cent Committee,,DEM,Alan Mickelson,54,16,12,6,20
+Caroline,001-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",13,2,4,0,7
+Caroline,001-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,5,0,1,0,4
+Caroline,001-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,93,21,4,3,65
+Caroline,001-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",45,10,1,2,32
+Caroline,001-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,4,1,0,0,3
+Caroline,001-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,4,0,0,0,4
+Caroline,001-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,1,0,0,0,1
+Caroline,001-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",5,3,0,1,1
+Caroline,001-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,1,0,0,0,1
+Caroline,001-001,Comptroller,,REP,Sonya Dunn,127,27,7,6,87
+Caroline,001-001,Attorney General,,REP,"James B. Rutledge, III",126,27,7,6,86
+Caroline,001-001,U.S. Congress,01,REP,Chris Bruneau,29,5,0,1,23
+Caroline,001-001,U.S. Congress,01,REP,Andy Harris,138,32,9,5,92
+Caroline,001-001,State Senator,36,REP,Steve Hershey,138,29,8,6,95
+Caroline,001-001,House of Delegates,36,REP,Jeff Ghrist (Caroline County),142,28,8,5,101
+Caroline,001-001,House of Delegates,36,REP,Jay A. Jacobs (Kent County),133,30,7,6,90
+Caroline,001-001,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),132,29,7,6,90
+Caroline,001-001,County Commissioner,,REP,J. Travis Breeding,109,23,5,2,79
+Caroline,001-001,County Commissioner,,REP,Linda Friday,64,14,6,3,41
+Caroline,001-001,County Commissioner,,REP,Michael A. Mann,103,20,1,2,80
+Caroline,001-001,County Commissioner,,REP,Larry C. Porter,112,27,4,3,78
+Caroline,001-001,State's Attorney,,REP,Joel J. Todd,120,26,7,5,82
+Caroline,001-001,Clerk Circuit Court,,REP,Peggy A. Gallagher,65,11,3,2,49
+Caroline,001-001,Clerk Circuit Court,,REP,Margie S. Hannawald,25,10,1,2,12
+Caroline,001-001,Clerk Circuit Court,,REP,Stephanie B. Ramsey,82,18,6,2,56
+Caroline,001-001,Register of Wills,,REP,Matthew R. Andrew,3,0,0,0,3
+Caroline,001-001,Register of Wills,,REP,Frank Bartz,86,17,5,2,62
+Caroline,001-001,Register of Wills,,REP,Rob Blakely,2,0,1,0,1
+Caroline,001-001,Register of Wills,,REP,Beth Trice Carmean,14,2,2,0,10
+Caroline,001-001,Register of Wills,,REP,Linda Dunn,50,15,1,4,30
+Caroline,001-001,Register of Wills,,REP,Zachary Eldredge,3,1,0,0,2
+Caroline,001-001,Register of Wills,,REP,Wade Scott,9,3,1,0,5
+Caroline,001-001,Judge Orphans' Court,,REP,Ellery Adams,90,17,6,3,64
+Caroline,001-001,Judge Orphans' Court,,REP,Jeff Porter,131,29,6,5,91
+Caroline,001-001,Judge Orphans' Court,,REP,Hugh Smith,95,20,3,4,68
+Caroline,001-001,Sheriff,,REP,Donnie Baker,133,29,8,6,90
+Caroline,001-001,REP Cent Committee,,REP,Wendy Jensen Adams,103,22,4,4,73
+Caroline,001-001,REP Cent Committee,,REP,Julie Quick,100,21,4,5,70
+Caroline,001-001,REP Cent Committee,,REP,Donald W. Reynolds,101,22,4,5,70
+Caroline,001-001,REP Cent Committee,,REP,Hugh Smith,102,22,3,5,72
+Caroline,002-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",16,3,3,0,10
+Caroline,002-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,14,1,1,1,11
+Caroline,002-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,284,70,27,3,184
+Caroline,002-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",133,34,16,0,83
+Caroline,002-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,5,1,0,0,4
+Caroline,002-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,27,8,2,1,16
+Caroline,002-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,3,0,2,1,0
+Caroline,002-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",14,2,1,1,10
+Caroline,002-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,7,2,0,0,5
+Caroline,002-001,Comptroller,,REP,Sonya Dunn,389,91,41,6,251
+Caroline,002-001,Attorney General,,REP,"James B. Rutledge, III",380,89,39,6,246
+Caroline,002-001,U.S. Congress,01,REP,Chris Bruneau,86,20,14,3,49
+Caroline,002-001,U.S. Congress,01,REP,Andy Harris,419,100,37,4,278
+Caroline,002-001,State Senator,36,REP,Steve Hershey,394,89,39,6,260
+Caroline,002-001,House of Delegates,36,REP,Jeff Ghrist (Caroline County),416,95,39,6,276
+Caroline,002-001,House of Delegates,36,REP,Jay A. Jacobs (Kent County),381,91,39,5,246
+Caroline,002-001,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),382,93,38,5,246
+Caroline,002-001,County Commissioner,,REP,J. Travis Breeding,370,92,35,5,238
+Caroline,002-001,County Commissioner,,REP,Linda Friday,193,49,17,5,122
+Caroline,002-001,County Commissioner,,REP,Michael A. Mann,301,79,30,3,189
+Caroline,002-001,County Commissioner,,REP,Larry C. Porter,317,72,31,6,208
+Caroline,002-001,State's Attorney,,REP,Joel J. Todd,379,90,40,5,244
+Caroline,002-001,Clerk Circuit Court,,REP,Peggy A. Gallagher,255,63,29,3,160
+Caroline,002-001,Clerk Circuit Court,,REP,Margie S. Hannawald,137,38,10,1,88
+Caroline,002-001,Clerk Circuit Court,,REP,Stephanie B. Ramsey,106,21,12,3,70
+Caroline,002-001,Register of Wills,,REP,Matthew R. Andrew,8,0,5,0,3
+Caroline,002-001,Register of Wills,,REP,Frank Bartz,169,35,16,1,117
+Caroline,002-001,Register of Wills,,REP,Rob Blakely,17,2,2,1,12
+Caroline,002-001,Register of Wills,,REP,Beth Trice Carmean,46,6,2,2,36
+Caroline,002-001,Register of Wills,,REP,Linda Dunn,184,62,16,3,103
+Caroline,002-001,Register of Wills,,REP,Zachary Eldredge,6,0,1,0,5
+Caroline,002-001,Register of Wills,,REP,Wade Scott,63,13,8,0,42
+Caroline,002-001,Judge Orphans' Court,,REP,Ellery Adams,304,81,30,3,190
+Caroline,002-001,Judge Orphans' Court,,REP,Jeff Porter,402,94,37,5,266
+Caroline,002-001,Judge Orphans' Court,,REP,Hugh Smith,290,72,28,4,186
+Caroline,002-001,Sheriff,,REP,Donnie Baker,416,101,44,6,265
+Caroline,002-001,REP Cent Committee,,REP,Wendy Jensen Adams,351,83,36,6,226
+Caroline,002-001,REP Cent Committee,,REP,Julie Quick,327,74,37,6,210
+Caroline,002-001,REP Cent Committee,,REP,Donald W. Reynolds,330,77,34,6,213
+Caroline,002-001,REP Cent Committee,,REP,Hugh Smith,320,75,34,6,205
+Caroline,003-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",18,10,0,1,7
+Caroline,003-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,5,2,2,0,1
+Caroline,003-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,368,152,19,4,193
+Caroline,003-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",198,90,28,0,80
+Caroline,003-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,6,3,2,0,1
+Caroline,003-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,27,12,1,0,14
+Caroline,003-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,4,3,0,0,1
+Caroline,003-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",7,2,4,0,1
+Caroline,003-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,13,4,2,1,6
+Caroline,003-001,Comptroller,,REP,Sonya Dunn,473,199,43,6,225
+Caroline,003-001,Attorney General,,REP,"James B. Rutledge, III",468,197,41,6,224
+Caroline,003-001,U.S. Congress,01,REP,Chris Bruneau,105,42,15,1,47
+Caroline,003-001,U.S. Congress,01,REP,Andy Harris,548,237,49,7,255
+Caroline,003-001,State Senator,37,REP,Johnny Mautz,543,231,49,7,256
+Caroline,003-001,House of Delegates,37B,REP,Chris Adams,458,198,40,6,214
+Caroline,003-001,House of Delegates,37B,REP,Tom Hutchinson,478,204,42,6,226
+Caroline,003-001,County Commissioner,,REP,J. Travis Breeding,538,230,48,7,253
+Caroline,003-001,County Commissioner,,REP,Linda Friday,264,106,33,6,119
+Caroline,003-001,County Commissioner,,REP,Michael A. Mann,433,196,35,6,196
+Caroline,003-001,County Commissioner,,REP,Larry C. Porter,440,183,45,4,208
+Caroline,003-001,State's Attorney,,REP,Joel J. Todd,483,205,45,7,226
+Caroline,003-001,Clerk Circuit Court,,REP,Peggy A. Gallagher,272,99,25,5,143
+Caroline,003-001,Clerk Circuit Court,,REP,Margie S. Hannawald,286,136,31,4,115
+Caroline,003-001,Clerk Circuit Court,,REP,Stephanie B. Ramsey,97,48,11,0,38
+Caroline,003-001,Register of Wills,,REP,Matthew R. Andrew,22,8,2,0,12
+Caroline,003-001,Register of Wills,,REP,Frank Bartz,162,73,14,0,75
+Caroline,003-001,Register of Wills,,REP,Rob Blakely,32,8,2,2,20
+Caroline,003-001,Register of Wills,,REP,Beth Trice Carmean,46,15,7,2,22
+Caroline,003-001,Register of Wills,,REP,Linda Dunn,259,118,27,3,111
+Caroline,003-001,Register of Wills,,REP,Zachary Eldredge,7,1,1,0,5
+Caroline,003-001,Register of Wills,,REP,Wade Scott,104,53,8,2,41
+Caroline,003-001,Judge Orphans' Court,,REP,Ellery Adams,419,183,39,7,190
+Caroline,003-001,Judge Orphans' Court,,REP,Jeff Porter,495,211,45,6,233
+Caroline,003-001,Judge Orphans' Court,,REP,Hugh Smith,413,186,39,7,181
+Caroline,003-001,Sheriff,,REP,Donnie Baker,531,228,52,6,245
+Caroline,003-001,REP Cent Committee,,REP,Wendy Jensen Adams,433,196,35,7,195
+Caroline,003-001,REP Cent Committee,,REP,Julie Quick,418,189,35,7,187
+Caroline,003-001,REP Cent Committee,,REP,Donald W. Reynolds,407,182,33,7,185
+Caroline,003-001,REP Cent Committee,,REP,Hugh Smith,417,190,36,7,184
+Caroline,004-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",17,3,6,0,8
+Caroline,004-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,4,1,2,0,1
+Caroline,004-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,169,28,11,4,126
+Caroline,004-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",124,20,11,4,89
+Caroline,004-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,3,1,0,1,1
+Caroline,004-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,12,1,2,0,9
+Caroline,004-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,2,0,0,0,2
+Caroline,004-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",2,0,0,0,2
+Caroline,004-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,11,2,3,1,5
+Caroline,004-001,Comptroller,,REP,Sonya Dunn,280,47,24,8,201
+Caroline,004-001,Attorney General,,REP,"James B. Rutledge, III",279,46,26,8,199
+Caroline,004-001,U.S. Congress,01,REP,Chris Bruneau,44,11,8,3,22
+Caroline,004-001,U.S. Congress,01,REP,Andy Harris,305,46,28,6,225
+Caroline,004-001,State Senator,37,REP,Johnny Mautz,316,53,29,8,226
+Caroline,004-001,House of Delegates,37B,REP,Chris Adams,263,45,21,6,191
+Caroline,004-001,House of Delegates,37B,REP,Tom Hutchinson,275,47,25,5,198
+Caroline,004-001,County Commissioner,,REP,J. Travis Breeding,278,44,31,4,199
+Caroline,004-001,County Commissioner,,REP,Linda Friday,138,25,11,4,98
+Caroline,004-001,County Commissioner,,REP,Michael A. Mann,176,32,14,5,125
+Caroline,004-001,County Commissioner,,REP,Larry C. Porter,244,41,28,6,169
+Caroline,004-001,State's Attorney,,REP,Joel J. Todd,284,51,22,7,204
+Caroline,004-001,Clerk Circuit Court,,REP,Peggy A. Gallagher,198,32,19,3,144
+Caroline,004-001,Clerk Circuit Court,,REP,Margie S. Hannawald,77,16,8,1,52
+Caroline,004-001,Clerk Circuit Court,,REP,Stephanie B. Ramsey,50,7,4,5,34
+Caroline,004-001,Register of Wills,,REP,Matthew R. Andrew,31,3,3,1,24
+Caroline,004-001,Register of Wills,,REP,Frank Bartz,55,14,3,1,37
+Caroline,004-001,Register of Wills,,REP,Rob Blakely,2,1,0,0,1
+Caroline,004-001,Register of Wills,,REP,Beth Trice Carmean,85,7,11,1,66
+Caroline,004-001,Register of Wills,,REP,Linda Dunn,83,17,6,1,59
+Caroline,004-001,Register of Wills,,REP,Zachary Eldredge,4,0,0,0,4
+Caroline,004-001,Register of Wills,,REP,Wade Scott,59,14,4,4,37
+Caroline,004-001,Judge Orphans' Court,,REP,Ellery Adams,244,41,15,6,182
+Caroline,004-001,Judge Orphans' Court,,REP,Jeff Porter,276,48,24,7,197
+Caroline,004-001,Judge Orphans' Court,,REP,Hugh Smith,229,39,18,6,166
+Caroline,004-001,Sheriff,,REP,Donnie Baker,282,48,26,6,202
+Caroline,004-001,REP Cent Committee,,REP,Wendy Jensen Adams,251,41,16,6,188
+Caroline,004-001,REP Cent Committee,,REP,Julie Quick,234,38,18,7,171
+Caroline,004-001,REP Cent Committee,,REP,Donald W. Reynolds,245,38,22,6,179
+Caroline,004-001,REP Cent Committee,,REP,Hugh Smith,237,39,19,5,174
+Caroline,005-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",7,1,2,1,3
+Caroline,005-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,0,0,0,0,0
+Caroline,005-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,131,22,17,5,87
+Caroline,005-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",57,4,10,1,42
+Caroline,005-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,3,0,2,0,1
+Caroline,005-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,11,1,2,0,8
+Caroline,005-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,2,0,0,0,2
+Caroline,005-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",6,0,2,0,4
+Caroline,005-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,10,1,3,0,6
+Caroline,005-001,Comptroller,,REP,Sonya Dunn,200,27,31,6,136
+Caroline,005-001,Attorney General,,REP,"James B. Rutledge, III",197,27,30,6,134
+Caroline,005-001,U.S. Congress,01,REP,Chris Bruneau,26,2,6,0,18
+Caroline,005-001,U.S. Congress,01,REP,Andy Harris,206,28,34,7,137
+Caroline,005-001,State Senator,37,REP,Johnny Mautz,217,29,35,7,146
+Caroline,005-001,House of Delegates,37B,REP,Chris Adams,194,26,30,6,132
+Caroline,005-001,House of Delegates,37B,REP,Tom Hutchinson,190,26,32,6,126
+Caroline,005-001,County Commissioner,,REP,J. Travis Breeding,189,26,32,4,127
+Caroline,005-001,County Commissioner,,REP,Linda Friday,105,17,17,3,68
+Caroline,005-001,County Commissioner,,REP,Michael A. Mann,117,14,21,5,77
+Caroline,005-001,County Commissioner,,REP,Larry C. Porter,168,20,32,5,111
+Caroline,005-001,State's Attorney,,REP,Joel J. Todd,199,28,33,6,132
+Caroline,005-001,Clerk Circuit Court,,REP,Peggy A. Gallagher,148,22,22,4,100
+Caroline,005-001,Clerk Circuit Court,,REP,Margie S. Hannawald,34,5,4,2,23
+Caroline,005-001,Clerk Circuit Court,,REP,Stephanie B. Ramsey,43,3,12,0,28
+Caroline,005-001,Register of Wills,,REP,Matthew R. Andrew,12,0,2,0,10
+Caroline,005-001,Register of Wills,,REP,Frank Bartz,39,3,11,0,25
+Caroline,005-001,Register of Wills,,REP,Rob Blakely,5,0,2,0,3
+Caroline,005-001,Register of Wills,,REP,Beth Trice Carmean,28,3,5,1,19
+Caroline,005-001,Register of Wills,,REP,Linda Dunn,63,9,12,1,41
+Caroline,005-001,Register of Wills,,REP,Zachary Eldredge,4,0,0,2,2
+Caroline,005-001,Register of Wills,,REP,Wade Scott,75,15,9,2,49
+Caroline,005-001,Judge Orphans' Court,,REP,Ellery Adams,167,23,30,4,110
+Caroline,005-001,Judge Orphans' Court,,REP,Jeff Porter,199,28,33,6,132
+Caroline,005-001,Judge Orphans' Court,,REP,Hugh Smith,170,23,30,5,112
+Caroline,005-001,Sheriff,,REP,Donnie Baker,204,27,34,6,137
+Caroline,005-001,REP Cent Committee,,REP,Wendy Jensen Adams,164,23,27,5,109
+Caroline,005-001,REP Cent Committee,,REP,Julie Quick,160,20,26,5,109
+Caroline,005-001,REP Cent Committee,,REP,Donald W. Reynolds,157,20,27,5,105
+Caroline,005-001,REP Cent Committee,,REP,Hugh Smith,168,23,30,5,110
+Caroline,006-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",7,0,2,1,4
+Caroline,006-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,1,0,1,0,0
+Caroline,006-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,146,58,8,3,77
+Caroline,006-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",80,38,5,1,36
+Caroline,006-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Caroline,006-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,8,5,0,0,3
+Caroline,006-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,1,0,0,0,1
+Caroline,006-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",0,0,0,0,0
+Caroline,006-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,5,3,0,0,2
+Caroline,006-001,Comptroller,,REP,Sonya Dunn,173,75,13,4,81
+Caroline,006-001,Attorney General,,REP,"James B. Rutledge, III",173,76,12,4,81
+Caroline,006-001,U.S. Congress,01,REP,Chris Bruneau,35,16,5,1,13
+Caroline,006-001,U.S. Congress,01,REP,Andy Harris,219,91,14,5,109
+Caroline,006-001,State Senator,37,REP,Johnny Mautz,210,94,15,5,96
+Caroline,006-001,House of Delegates,37B,REP,Chris Adams,166,72,11,4,79
+Caroline,006-001,House of Delegates,37B,REP,Tom Hutchinson,181,80,12,3,86
+Caroline,006-001,County Commissioner,,REP,J. Travis Breeding,188,82,12,3,91
+Caroline,006-001,County Commissioner,,REP,Linda Friday,117,49,11,3,54
+Caroline,006-001,County Commissioner,,REP,Michael A. Mann,155,65,10,3,77
+Caroline,006-001,County Commissioner,,REP,Larry C. Porter,160,67,12,4,77
+Caroline,006-001,State's Attorney,,REP,Joel J. Todd,182,81,11,3,87
+Caroline,006-001,Clerk Circuit Court,,REP,Peggy A. Gallagher,115,51,12,3,49
+Caroline,006-001,Clerk Circuit Court,,REP,Margie S. Hannawald,92,37,4,2,49
+Caroline,006-001,Clerk Circuit Court,,REP,Stephanie B. Ramsey,41,18,3,0,20
+Caroline,006-001,Register of Wills,,REP,Matthew R. Andrew,11,3,2,2,4
+Caroline,006-001,Register of Wills,,REP,Frank Bartz,65,33,6,2,24
+Caroline,006-001,Register of Wills,,REP,Rob Blakely,11,3,1,0,7
+Caroline,006-001,Register of Wills,,REP,Beth Trice Carmean,32,13,0,0,19
+Caroline,006-001,Register of Wills,,REP,Linda Dunn,95,46,11,0,38
+Caroline,006-001,Register of Wills,,REP,Zachary Eldredge,3,1,0,0,2
+Caroline,006-001,Register of Wills,,REP,Wade Scott,24,7,0,0,17
+Caroline,006-001,Judge Orphans' Court,,REP,Ellery Adams,156,73,11,3,69
+Caroline,006-001,Judge Orphans' Court,,REP,Jeff Porter,176,79,14,4,79
+Caroline,006-001,Judge Orphans' Court,,REP,Hugh Smith,148,72,10,2,64
+Caroline,006-001,Sheriff,,REP,Donnie Baker,199,86,15,4,94
+Caroline,006-001,REP Cent Committee,,REP,Wendy Jensen Adams,157,68,12,3,74
+Caroline,006-001,REP Cent Committee,,REP,Julie Quick,155,74,8,3,70
+Caroline,006-001,REP Cent Committee,,REP,Donald W. Reynolds,156,71,13,3,69
+Caroline,006-001,REP Cent Committee,,REP,Hugh Smith,155,76,10,2,67
+Caroline,007-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",14,6,1,0,7
+Caroline,007-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,3,0,0,0,3
+Caroline,007-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,195,48,10,4,133
+Caroline,007-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",82,21,6,1,54
+Caroline,007-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,2,0,1,0,1
+Caroline,007-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,6,4,0,0,2
+Caroline,007-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,3,0,0,0,3
+Caroline,007-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",5,2,0,0,3
+Caroline,007-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,4,1,2,0,1
+Caroline,007-001,Comptroller,,REP,Sonya Dunn,237,59,18,2,158
+Caroline,007-001,Attorney General,,REP,"James B. Rutledge, III",236,58,19,2,157
+Caroline,007-001,U.S. Congress,01,REP,Chris Bruneau,43,12,4,0,27
+Caroline,007-001,U.S. Congress,01,REP,Andy Harris,274,70,18,6,180
+Caroline,007-001,State Senator,36,REP,Steve Hershey,260,65,19,3,173
+Caroline,007-001,House of Delegates,36,REP,Jeff Ghrist (Caroline County),270,66,18,4,182
+Caroline,007-001,House of Delegates,36,REP,Jay A. Jacobs (Kent County),239,58,17,1,163
+Caroline,007-001,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),241,60,15,1,165
+Caroline,007-001,County Commissioner,,REP,J. Travis Breeding,221,59,14,4,144
+Caroline,007-001,County Commissioner,,REP,Linda Friday,127,32,10,1,84
+Caroline,007-001,County Commissioner,,REP,Michael A. Mann,191,50,13,4,124
+Caroline,007-001,County Commissioner,,REP,Larry C. Porter,187,48,12,4,123
+Caroline,007-001,State's Attorney,,REP,Joel J. Todd,240,62,16,1,161
+Caroline,007-001,Clerk Circuit Court,,REP,Peggy A. Gallagher,152,45,10,2,95
+Caroline,007-001,Clerk Circuit Court,,REP,Margie S. Hannawald,105,27,5,4,69
+Caroline,007-001,Clerk Circuit Court,,REP,Stephanie B. Ramsey,44,12,2,0,30
+Caroline,007-001,Register of Wills,,REP,Matthew R. Andrew,15,3,0,0,12
+Caroline,007-001,Register of Wills,,REP,Frank Bartz,103,28,10,1,64
+Caroline,007-001,Register of Wills,,REP,Rob Blakely,9,4,0,0,5
+Caroline,007-001,Register of Wills,,REP,Beth Trice Carmean,30,8,4,2,16
+Caroline,007-001,Register of Wills,,REP,Linda Dunn,96,31,1,1,63
+Caroline,007-001,Register of Wills,,REP,Zachary Eldredge,6,1,0,0,5
+Caroline,007-001,Register of Wills,,REP,Wade Scott,34,7,5,0,22
+Caroline,007-001,Judge Orphans' Court,,REP,Ellery Adams,186,47,13,3,123
+Caroline,007-001,Judge Orphans' Court,,REP,Jeff Porter,232,57,16,3,156
+Caroline,007-001,Judge Orphans' Court,,REP,Hugh Smith,176,39,12,3,122
+Caroline,007-001,Sheriff,,REP,Donnie Baker,251,65,16,3,167
+Caroline,007-001,REP Cent Committee,,REP,Wendy Jensen Adams,215,53,16,2,144
+Caroline,007-001,REP Cent Committee,,REP,Julie Quick,184,46,10,1,127
+Caroline,007-001,REP Cent Committee,,REP,Donald W. Reynolds,200,49,15,3,133
+Caroline,007-001,REP Cent Committee,,REP,Hugh Smith,186,43,12,2,129
+Caroline,008-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",10,2,1,1,6
+Caroline,008-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,0,0,0,0,0
+Caroline,008-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,108,35,3,1,69
+Caroline,008-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",83,22,4,3,54
+Caroline,008-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Caroline,008-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,8,5,2,0,1
+Caroline,008-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,1,1,0,0,0
+Caroline,008-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",6,2,1,0,3
+Caroline,008-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,10,2,0,1,7
+Caroline,008-001,Comptroller,,REP,Sonya Dunn,169,49,6,5,109
+Caroline,008-001,Attorney General,,REP,"James B. Rutledge, III",169,49,6,5,109
+Caroline,008-001,U.S. Congress,01,REP,Chris Bruneau,37,9,6,1,21
+Caroline,008-001,U.S. Congress,01,REP,Andy Harris,196,63,8,6,119
+Caroline,008-001,State Senator,37,REP,Johnny Mautz,191,55,7,6,123
+Caroline,008-001,House of Delegates,37B,REP,Chris Adams,158,45,7,4,102
+Caroline,008-001,House of Delegates,37B,REP,Tom Hutchinson,167,49,8,4,106
+Caroline,008-001,County Commissioner,,REP,J. Travis Breeding,201,62,10,5,124
+Caroline,008-001,County Commissioner,,REP,Linda Friday,88,31,7,1,49
+Caroline,008-001,County Commissioner,,REP,Michael A. Mann,130,47,7,3,73
+Caroline,008-001,County Commissioner,,REP,Larry C. Porter,145,40,9,4,92
+Caroline,008-001,State's Attorney,,REP,Joel J. Todd,171,50,7,5,109
+Caroline,008-001,Clerk Circuit Court,,REP,Peggy A. Gallagher,121,35,4,4,78
+Caroline,008-001,Clerk Circuit Court,,REP,Margie S. Hannawald,78,30,6,2,40
+Caroline,008-001,Clerk Circuit Court,,REP,Stephanie B. Ramsey,25,6,0,1,18
+Caroline,008-001,Register of Wills,,REP,Matthew R. Andrew,5,2,0,0,3
+Caroline,008-001,Register of Wills,,REP,Frank Bartz,43,17,2,2,22
+Caroline,008-001,Register of Wills,,REP,Rob Blakely,5,2,2,0,1
+Caroline,008-001,Register of Wills,,REP,Beth Trice Carmean,37,7,4,3,23
+Caroline,008-001,Register of Wills,,REP,Linda Dunn,95,34,4,1,56
+Caroline,008-001,Register of Wills,,REP,Zachary Eldredge,5,1,0,1,3
+Caroline,008-001,Register of Wills,,REP,Wade Scott,39,8,0,0,31
+Caroline,008-001,Judge Orphans' Court,,REP,Ellery Adams,140,45,6,3,86
+Caroline,008-001,Judge Orphans' Court,,REP,Jeff Porter,158,51,10,3,94
+Caroline,008-001,Judge Orphans' Court,,REP,Hugh Smith,134,41,8,3,82
+Caroline,008-001,Sheriff,,REP,Donnie Baker,180,54,6,6,114
+Caroline,008-001,REP Cent Committee,,REP,Wendy Jensen Adams,151,46,6,4,95
+Caroline,008-001,REP Cent Committee,,REP,Julie Quick,129,38,6,4,81
+Caroline,008-001,REP Cent Committee,,REP,Donald W. Reynolds,137,40,7,2,88
+Caroline,008-001,REP Cent Committee,,REP,Hugh Smith,143,42,8,3,90

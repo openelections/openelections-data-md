@@ -1,0 +1,817 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Talbot,001-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,47,13,16,2,16
+Talbot,001-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,744,217,334,17,176
+Talbot,001-001,Comptroller,,DEM,Brooke Elizabeth Lierman,713,212,308,19,174
+Talbot,001-001,Attorney General,,DEM,Anthony G. Brown,715,213,310,19,173
+Talbot,001-001,U.S. Congress,01,DEM,Victor Allen Guidice,23,9,6,0,8
+Talbot,001-001,U.S. Congress,01,DEM,Dan Schwartz,537,165,239,15,118
+Talbot,001-001,U.S. Congress,01,DEM,George Walish,34,5,15,1,13
+Talbot,001-001,U.S. Congress,01,DEM,Randi White,156,40,68,3,45
+Talbot,001-001,State Senator,37,DEM,Edmund J. Barrett,173,47,81,3,42
+Talbot,001-001,State Senator,37,DEM,Katie G. Clendaniel,565,169,242,15,139
+Talbot,001-001,House of Delegates,37B,DEM,Marco Antonio Garcia,566,168,243,15,140
+Talbot,001-001,House of Delegates,37B,DEM,Michele W. Johnson,643,196,274,14,159
+Talbot,001-001,County Council,,DEM,Christopher Armstrong,542,165,237,14,126
+Talbot,001-001,County Council,,DEM,Michael Bibb,531,161,234,14,122
+Talbot,001-001,County Council,,DEM,Marvin Foster,562,173,245,15,129
+Talbot,001-001,County Council,,DEM,Pete Lesher,656,198,288,17,153
+Talbot,001-001,County Council,,DEM,Brian R. Naranjo,548,168,240,14,126
+Talbot,001-001,Judge Circuit Court,Talbot County Circuit Court 02,DEM,Philip T. Cronan,658,199,271,17,171
+Talbot,001-001,Register of Wills,,DEM,"Patricia ""Patti"" E. Campen",681,206,283,18,174
+Talbot,001-001,Judge Orphans' Court,,DEM,Philip Carey Foster,668,201,285,18,164
+Talbot,001-001,DEM Cent Committee,,DEM,Sandy Boyd,556,170,230,12,144
+Talbot,001-001,DEM Cent Committee,,DEM,Justin K. Butler,485,147,214,10,114
+Talbot,001-001,DEM Cent Committee,,DEM,Michele W. Dappert,566,169,244,15,138
+Talbot,001-001,DEM Cent Committee,,DEM,Phillip C. Jackson,512,160,214,11,127
+Talbot,001-001,DEM Cent Committee,,DEM,Tara Leeson,541,167,229,14,131
+Talbot,001-001,DEM Cent Committee,,DEM,Ridgely Ochs,492,147,224,10,111
+Talbot,001-001,DEM Cent Committee,,DEM,Linda Redmond,531,163,230,14,124
+Talbot,001-001,DEM Cent Committee,,DEM,Rudy A. Reyes-Delcid,467,140,201,12,114
+Talbot,001-001,DEM Cent Committee,,DEM,Lance A. Simon,454,142,196,11,105
+Talbot,001-001,DEM Cent Committee,,DEM,Edward K. Trever,467,146,200,11,110
+Talbot,001-002,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,85,15,41,1,28
+Talbot,001-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,637,199,251,18,169
+Talbot,001-002,Comptroller,,DEM,Brooke Elizabeth Lierman,651,200,259,15,177
+Talbot,001-002,Attorney General,,DEM,Anthony G. Brown,659,200,264,16,179
+Talbot,001-002,U.S. Congress,01,DEM,Victor Allen Guidice,36,9,21,2,4
+Talbot,001-002,U.S. Congress,01,DEM,Dan Schwartz,470,154,171,11,134
+Talbot,001-002,U.S. Congress,01,DEM,George Walish,25,8,8,1,8
+Talbot,001-002,U.S. Congress,01,DEM,Randi White,145,36,63,3,43
+Talbot,001-002,State Senator,37,DEM,Edmund J. Barrett,194,61,84,6,43
+Talbot,001-002,State Senator,37,DEM,Katie G. Clendaniel,488,142,186,13,147
+Talbot,001-002,House of Delegates,37B,DEM,Marco Antonio Garcia,517,165,189,15,148
+Talbot,001-002,House of Delegates,37B,DEM,Michele W. Johnson,586,177,223,16,170
+Talbot,001-002,County Council,,DEM,Christopher Armstrong,509,163,197,15,134
+Talbot,001-002,County Council,,DEM,Michael Bibb,492,157,188,12,135
+Talbot,001-002,County Council,,DEM,Marvin Foster,522,172,195,12,143
+Talbot,001-002,County Council,,DEM,Pete Lesher,608,187,244,13,164
+Talbot,001-002,County Council,,DEM,Brian R. Naranjo,519,164,195,14,146
+Talbot,001-002,Judge Circuit Court,Talbot County Circuit Court 02,DEM,Philip T. Cronan,605,187,232,16,170
+Talbot,001-002,Register of Wills,,DEM,"Patricia ""Patti"" E. Campen",624,195,241,16,172
+Talbot,001-002,Judge Orphans' Court,,DEM,Philip Carey Foster,618,190,241,16,171
+Talbot,001-002,DEM Cent Committee,,DEM,Sandy Boyd,522,170,196,14,142
+Talbot,001-002,DEM Cent Committee,,DEM,Justin K. Butler,446,151,159,12,124
+Talbot,001-002,DEM Cent Committee,,DEM,Michele W. Dappert,536,169,206,14,147
+Talbot,001-002,DEM Cent Committee,,DEM,Phillip C. Jackson,448,145,162,11,130
+Talbot,001-002,DEM Cent Committee,,DEM,Tara Leeson,513,165,190,14,144
+Talbot,001-002,DEM Cent Committee,,DEM,Ridgely Ochs,457,147,167,12,131
+Talbot,001-002,DEM Cent Committee,,DEM,Linda Redmond,506,162,186,14,144
+Talbot,001-002,DEM Cent Committee,,DEM,Rudy A. Reyes-Delcid,414,131,154,13,116
+Talbot,001-002,DEM Cent Committee,,DEM,Lance A. Simon,418,130,156,11,121
+Talbot,001-002,DEM Cent Committee,,DEM,Edward K. Trever,437,133,171,12,121
+Talbot,001-003,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,46,16,8,2,20
+Talbot,001-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,264,78,83,9,94
+Talbot,001-003,Comptroller,,DEM,Brooke Elizabeth Lierman,273,83,78,8,104
+Talbot,001-003,Attorney General,,DEM,Anthony G. Brown,284,87,82,9,106
+Talbot,001-003,U.S. Congress,01,DEM,Victor Allen Guidice,21,4,7,1,9
+Talbot,001-003,U.S. Congress,01,DEM,Dan Schwartz,176,59,50,5,62
+Talbot,001-003,U.S. Congress,01,DEM,George Walish,14,8,3,2,1
+Talbot,001-003,U.S. Congress,01,DEM,Randi White,86,21,28,3,34
+Talbot,001-003,State Senator,37,DEM,Edmund J. Barrett,71,23,22,2,24
+Talbot,001-003,State Senator,37,DEM,Katie G. Clendaniel,228,69,65,8,86
+Talbot,001-003,House of Delegates,37B,DEM,Marco Antonio Garcia,226,73,66,7,80
+Talbot,001-003,House of Delegates,37B,DEM,Michele W. Johnson,250,78,71,9,92
+Talbot,001-003,County Council,,DEM,Christopher Armstrong,225,75,59,7,84
+Talbot,001-003,County Council,,DEM,Michael Bibb,216,69,58,7,82
+Talbot,001-003,County Council,,DEM,Marvin Foster,226,70,58,7,91
+Talbot,001-003,County Council,,DEM,Pete Lesher,242,75,63,8,96
+Talbot,001-003,County Council,,DEM,Brian R. Naranjo,210,67,53,8,82
+Talbot,001-003,Judge Circuit Court,Talbot County Circuit Court 02,DEM,Philip T. Cronan,266,86,75,8,97
+Talbot,001-003,Register of Wills,,DEM,"Patricia ""Patti"" E. Campen",274,87,78,8,101
+Talbot,001-003,Judge Orphans' Court,,DEM,Philip Carey Foster,266,80,74,9,103
+Talbot,001-003,DEM Cent Committee,,DEM,Sandy Boyd,215,65,63,5,82
+Talbot,001-003,DEM Cent Committee,,DEM,Justin K. Butler,179,61,47,5,66
+Talbot,001-003,DEM Cent Committee,,DEM,Michele W. Dappert,223,66,65,7,85
+Talbot,001-003,DEM Cent Committee,,DEM,Phillip C. Jackson,181,61,48,5,67
+Talbot,001-003,DEM Cent Committee,,DEM,Tara Leeson,215,68,60,6,81
+Talbot,001-003,DEM Cent Committee,,DEM,Ridgely Ochs,176,53,57,4,62
+Talbot,001-003,DEM Cent Committee,,DEM,Linda Redmond,212,61,64,9,78
+Talbot,001-003,DEM Cent Committee,,DEM,Rudy A. Reyes-Delcid,166,53,45,5,63
+Talbot,001-003,DEM Cent Committee,,DEM,Lance A. Simon,164,51,44,5,64
+Talbot,001-003,DEM Cent Committee,,DEM,Edward K. Trever,166,55,44,5,62
+Talbot,001-005,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,31,5,10,1,15
+Talbot,001-005,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,236,60,114,8,54
+Talbot,001-005,Comptroller,,DEM,Brooke Elizabeth Lierman,236,61,104,8,63
+Talbot,001-005,Attorney General,,DEM,Anthony G. Brown,238,62,106,8,62
+Talbot,001-005,U.S. Congress,01,DEM,Victor Allen Guidice,15,3,11,0,1
+Talbot,001-005,U.S. Congress,01,DEM,Dan Schwartz,148,43,61,6,38
+Talbot,001-005,U.S. Congress,01,DEM,George Walish,18,5,7,0,6
+Talbot,001-005,U.S. Congress,01,DEM,Randi White,57,11,25,1,20
+Talbot,001-005,State Senator,37,DEM,Edmund J. Barrett,57,10,31,2,14
+Talbot,001-005,State Senator,37,DEM,Katie G. Clendaniel,193,53,83,6,51
+Talbot,001-005,House of Delegates,37B,DEM,Marco Antonio Garcia,187,50,81,5,51
+Talbot,001-005,House of Delegates,37B,DEM,Michele W. Johnson,212,60,94,5,53
+Talbot,001-005,County Council,,DEM,Christopher Armstrong,182,48,83,4,47
+Talbot,001-005,County Council,,DEM,Michael Bibb,178,48,79,4,47
+Talbot,001-005,County Council,,DEM,Marvin Foster,189,52,84,4,49
+Talbot,001-005,County Council,,DEM,Pete Lesher,217,60,95,7,55
+Talbot,001-005,County Council,,DEM,Brian R. Naranjo,183,48,83,4,48
+Talbot,001-005,Judge Circuit Court,Talbot County Circuit Court 02,DEM,Philip T. Cronan,224,60,97,6,61
+Talbot,001-005,Register of Wills,,DEM,"Patricia ""Patti"" E. Campen",227,61,97,7,62
+Talbot,001-005,Judge Orphans' Court,,DEM,Philip Carey Foster,216,58,94,5,59
+Talbot,001-005,DEM Cent Committee,,DEM,Sandy Boyd,188,48,89,3,48
+Talbot,001-005,DEM Cent Committee,,DEM,Justin K. Butler,161,37,77,4,43
+Talbot,001-005,DEM Cent Committee,,DEM,Michele W. Dappert,184,44,86,4,50
+Talbot,001-005,DEM Cent Committee,,DEM,Phillip C. Jackson,159,41,76,5,37
+Talbot,001-005,DEM Cent Committee,,DEM,Tara Leeson,180,47,86,3,44
+Talbot,001-005,DEM Cent Committee,,DEM,Ridgely Ochs,166,44,80,3,39
+Talbot,001-005,DEM Cent Committee,,DEM,Linda Redmond,173,41,82,4,46
+Talbot,001-005,DEM Cent Committee,,DEM,Rudy A. Reyes-Delcid,152,41,73,3,35
+Talbot,001-005,DEM Cent Committee,,DEM,Lance A. Simon,151,40,75,3,33
+Talbot,001-005,DEM Cent Committee,,DEM,Edward K. Trever,148,38,72,3,35
+Talbot,002-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,28,3,16,1,8
+Talbot,002-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,370,58,176,12,124
+Talbot,002-001,Comptroller,,DEM,Brooke Elizabeth Lierman,354,54,165,11,124
+Talbot,002-001,Attorney General,,DEM,Anthony G. Brown,347,52,165,10,120
+Talbot,002-001,U.S. Congress,01,DEM,Victor Allen Guidice,13,2,7,1,3
+Talbot,002-001,U.S. Congress,01,DEM,Dan Schwartz,275,41,129,10,95
+Talbot,002-001,U.S. Congress,01,DEM,George Walish,26,3,14,1,8
+Talbot,002-001,U.S. Congress,01,DEM,Randi White,60,13,22,1,24
+Talbot,002-001,State Senator,37,DEM,Edmund J. Barrett,95,18,44,4,29
+Talbot,002-001,State Senator,37,DEM,Katie G. Clendaniel,269,37,123,9,100
+Talbot,002-001,House of Delegates,37B,DEM,Marco Antonio Garcia,287,46,128,10,103
+Talbot,002-001,House of Delegates,37B,DEM,Michele W. Johnson,316,52,139,10,115
+Talbot,002-001,County Council,,DEM,Christopher Armstrong,270,39,130,8,93
+Talbot,002-001,County Council,,DEM,Michael Bibb,265,43,126,8,88
+Talbot,002-001,County Council,,DEM,Marvin Foster,279,44,131,9,95
+Talbot,002-001,County Council,,DEM,Pete Lesher,340,56,163,10,111
+Talbot,002-001,County Council,,DEM,Brian R. Naranjo,277,43,131,10,93
+Talbot,002-001,Judge Circuit Court,Talbot County Circuit Court 02,DEM,Philip T. Cronan,330,53,153,10,114
+Talbot,002-001,Register of Wills,,DEM,"Patricia ""Patti"" E. Campen",338,54,155,10,119
+Talbot,002-001,Judge Orphans' Court,,DEM,Philip Carey Foster,327,54,151,9,113
+Talbot,002-001,DEM Cent Committee,,DEM,Sandy Boyd,286,46,132,11,97
+Talbot,002-001,DEM Cent Committee,,DEM,Justin K. Butler,231,37,115,7,72
+Talbot,002-001,DEM Cent Committee,,DEM,Michele W. Dappert,279,45,131,11,92
+Talbot,002-001,DEM Cent Committee,,DEM,Phillip C. Jackson,233,38,113,5,77
+Talbot,002-001,DEM Cent Committee,,DEM,Tara Leeson,267,44,122,9,92
+Talbot,002-001,DEM Cent Committee,,DEM,Ridgely Ochs,249,42,114,8,85
+Talbot,002-001,DEM Cent Committee,,DEM,Linda Redmond,266,44,126,8,88
+Talbot,002-001,DEM Cent Committee,,DEM,Rudy A. Reyes-Delcid,216,33,107,5,71
+Talbot,002-001,DEM Cent Committee,,DEM,Lance A. Simon,213,32,109,6,66
+Talbot,002-001,DEM Cent Committee,,DEM,Edward K. Trever,218,31,114,5,68
+Talbot,002-002,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,8,0,4,0,4
+Talbot,002-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,76,16,26,6,28
+Talbot,002-002,Comptroller,,DEM,Brooke Elizabeth Lierman,78,17,25,5,31
+Talbot,002-002,Attorney General,,DEM,Anthony G. Brown,78,17,25,5,31
+Talbot,002-002,U.S. Congress,01,DEM,Victor Allen Guidice,4,1,1,1,1
+Talbot,002-002,U.S. Congress,01,DEM,Dan Schwartz,74,15,25,5,29
+Talbot,002-002,U.S. Congress,01,DEM,George Walish,3,0,3,0,0
+Talbot,002-002,U.S. Congress,01,DEM,Randi White,6,1,2,0,3
+Talbot,002-002,State Senator,37,DEM,Edmund J. Barrett,28,4,11,2,11
+Talbot,002-002,State Senator,37,DEM,Katie G. Clendaniel,58,13,20,3,22
+Talbot,002-002,House of Delegates,37B,DEM,Marco Antonio Garcia,65,17,21,5,22
+Talbot,002-002,House of Delegates,37B,DEM,Michele W. Johnson,73,16,23,5,29
+Talbot,002-002,County Council,,DEM,Christopher Armstrong,66,17,18,5,26
+Talbot,002-002,County Council,,DEM,Michael Bibb,60,16,17,5,22
+Talbot,002-002,County Council,,DEM,Marvin Foster,64,17,17,5,25
+Talbot,002-002,County Council,,DEM,Pete Lesher,77,17,23,6,31
+Talbot,002-002,County Council,,DEM,Brian R. Naranjo,65,16,19,5,25
+Talbot,002-002,Judge Circuit Court,Talbot County Circuit Court 02,DEM,Philip T. Cronan,74,17,22,5,30
+Talbot,002-002,Register of Wills,,DEM,"Patricia ""Patti"" E. Campen",76,17,23,5,31
+Talbot,002-002,Judge Orphans' Court,,DEM,Philip Carey Foster,76,17,24,5,30
+Talbot,002-002,DEM Cent Committee,,DEM,Sandy Boyd,61,15,21,3,22
+Talbot,002-002,DEM Cent Committee,,DEM,Justin K. Butler,57,15,17,4,21
+Talbot,002-002,DEM Cent Committee,,DEM,Michele W. Dappert,54,14,17,3,20
+Talbot,002-002,DEM Cent Committee,,DEM,Phillip C. Jackson,53,16,16,3,18
+Talbot,002-002,DEM Cent Committee,,DEM,Tara Leeson,58,15,18,4,21
+Talbot,002-002,DEM Cent Committee,,DEM,Ridgely Ochs,57,15,18,4,20
+Talbot,002-002,DEM Cent Committee,,DEM,Linda Redmond,60,16,19,3,22
+Talbot,002-002,DEM Cent Committee,,DEM,Rudy A. Reyes-Delcid,52,14,15,3,20
+Talbot,002-002,DEM Cent Committee,,DEM,Lance A. Simon,52,13,17,3,19
+Talbot,002-002,DEM Cent Committee,,DEM,Edward K. Trever,57,15,18,4,20
+Talbot,002-003,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,11,2,2,0,7
+Talbot,002-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,126,25,50,6,45
+Talbot,002-003,Comptroller,,DEM,Brooke Elizabeth Lierman,127,27,46,5,49
+Talbot,002-003,Attorney General,,DEM,Anthony G. Brown,128,27,46,6,49
+Talbot,002-003,U.S. Congress,01,DEM,Victor Allen Guidice,5,1,1,1,2
+Talbot,002-003,U.S. Congress,01,DEM,Dan Schwartz,114,22,41,4,47
+Talbot,002-003,U.S. Congress,01,DEM,George Walish,4,2,1,1,0
+Talbot,002-003,U.S. Congress,01,DEM,Randi White,10,2,6,0,2
+Talbot,002-003,State Senator,37,DEM,Edmund J. Barrett,36,6,14,1,15
+Talbot,002-003,State Senator,37,DEM,Katie G. Clendaniel,94,20,34,3,37
+Talbot,002-003,House of Delegates,37B,DEM,Marco Antonio Garcia,101,22,37,2,40
+Talbot,002-003,House of Delegates,37B,DEM,Michele W. Johnson,110,25,40,3,42
+Talbot,002-003,County Council,,DEM,Christopher Armstrong,96,22,36,3,35
+Talbot,002-003,County Council,,DEM,Michael Bibb,94,18,38,3,35
+Talbot,002-003,County Council,,DEM,Marvin Foster,99,22,37,3,37
+Talbot,002-003,County Council,,DEM,Pete Lesher,113,24,44,4,41
+Talbot,002-003,County Council,,DEM,Brian R. Naranjo,96,19,35,3,39
+Talbot,002-003,Judge Circuit Court,Talbot County Circuit Court 02,DEM,Philip T. Cronan,118,26,42,4,46
+Talbot,002-003,Register of Wills,,DEM,"Patricia ""Patti"" E. Campen",119,26,42,3,48
+Talbot,002-003,Judge Orphans' Court,,DEM,Philip Carey Foster,116,25,42,3,46
+Talbot,002-003,DEM Cent Committee,,DEM,Sandy Boyd,91,20,34,4,33
+Talbot,002-003,DEM Cent Committee,,DEM,Justin K. Butler,82,18,32,3,29
+Talbot,002-003,DEM Cent Committee,,DEM,Michele W. Dappert,96,21,36,4,35
+Talbot,002-003,DEM Cent Committee,,DEM,Phillip C. Jackson,81,16,34,3,28
+Talbot,002-003,DEM Cent Committee,,DEM,Tara Leeson,93,22,35,4,32
+Talbot,002-003,DEM Cent Committee,,DEM,Ridgely Ochs,84,19,35,4,26
+Talbot,002-003,DEM Cent Committee,,DEM,Linda Redmond,87,18,34,4,31
+Talbot,002-003,DEM Cent Committee,,DEM,Rudy A. Reyes-Delcid,70,15,30,3,22
+Talbot,002-003,DEM Cent Committee,,DEM,Lance A. Simon,81,16,32,3,30
+Talbot,002-003,DEM Cent Committee,,DEM,Edward K. Trever,77,16,33,3,25
+Talbot,003-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,18,6,5,0,7
+Talbot,003-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,210,35,72,7,96
+Talbot,003-001,Comptroller,,DEM,Brooke Elizabeth Lierman,209,39,71,7,92
+Talbot,003-001,Attorney General,,DEM,Anthony G. Brown,208,36,72,7,93
+Talbot,003-001,U.S. Congress,01,DEM,Victor Allen Guidice,20,2,7,1,10
+Talbot,003-001,U.S. Congress,01,DEM,Dan Schwartz,106,23,48,2,33
+Talbot,003-001,U.S. Congress,01,DEM,George Walish,12,2,3,0,7
+Talbot,003-001,U.S. Congress,01,DEM,Randi White,80,13,18,3,46
+Talbot,003-001,State Senator,37,DEM,Edmund J. Barrett,43,8,21,1,13
+Talbot,003-001,State Senator,37,DEM,Katie G. Clendaniel,175,31,55,5,84
+Talbot,003-001,House of Delegates,37B,DEM,Marco Antonio Garcia,165,26,53,6,80
+Talbot,003-001,House of Delegates,37B,DEM,Michele W. Johnson,183,35,60,4,84
+Talbot,003-001,County Council,,DEM,Christopher Armstrong,179,33,59,5,82
+Talbot,003-001,County Council,,DEM,Michael Bibb,162,31,55,4,72
+Talbot,003-001,County Council,,DEM,Marvin Foster,179,34,60,7,78
+Talbot,003-001,County Council,,DEM,Pete Lesher,186,38,64,5,79
+Talbot,003-001,County Council,,DEM,Brian R. Naranjo,162,31,56,4,71
+Talbot,003-001,Judge Circuit Court,Talbot County Circuit Court 02,DEM,Philip T. Cronan,193,33,64,6,90
+Talbot,003-001,Register of Wills,,DEM,"Patricia ""Patti"" E. Campen",207,39,69,6,93
+Talbot,003-001,Judge Orphans' Court,,DEM,Philip Carey Foster,204,37,68,6,93
+Talbot,003-001,DEM Cent Committee,,DEM,Sandy Boyd,157,28,52,6,71
+Talbot,003-001,DEM Cent Committee,,DEM,Justin K. Butler,134,24,46,4,60
+Talbot,003-001,DEM Cent Committee,,DEM,Michele W. Dappert,163,30,55,6,72
+Talbot,003-001,DEM Cent Committee,,DEM,Phillip C. Jackson,143,25,50,4,64
+Talbot,003-001,DEM Cent Committee,,DEM,Tara Leeson,171,32,59,6,74
+Talbot,003-001,DEM Cent Committee,,DEM,Ridgely Ochs,131,22,46,5,58
+Talbot,003-001,DEM Cent Committee,,DEM,Linda Redmond,157,29,52,6,70
+Talbot,003-001,DEM Cent Committee,,DEM,Rudy A. Reyes-Delcid,130,23,45,4,58
+Talbot,003-001,DEM Cent Committee,,DEM,Lance A. Simon,125,20,41,4,60
+Talbot,003-001,DEM Cent Committee,,DEM,Edward K. Trever,131,26,43,5,57
+Talbot,003-003,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,10,1,3,0,6
+Talbot,003-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,152,24,64,8,56
+Talbot,003-003,Comptroller,,DEM,Brooke Elizabeth Lierman,141,24,57,5,55
+Talbot,003-003,Attorney General,,DEM,Anthony G. Brown,138,23,56,6,53
+Talbot,003-003,U.S. Congress,01,DEM,Victor Allen Guidice,5,2,2,0,1
+Talbot,003-003,U.S. Congress,01,DEM,Dan Schwartz,125,21,48,7,49
+Talbot,003-003,U.S. Congress,01,DEM,George Walish,5,0,3,0,2
+Talbot,003-003,U.S. Congress,01,DEM,Randi White,19,0,10,0,9
+Talbot,003-003,State Senator,37,DEM,Edmund J. Barrett,35,5,13,2,15
+Talbot,003-003,State Senator,37,DEM,Katie G. Clendaniel,112,19,44,5,44
+Talbot,003-003,House of Delegates,37B,DEM,Marco Antonio Garcia,115,20,41,4,50
+Talbot,003-003,House of Delegates,37B,DEM,Michele W. Johnson,128,23,49,6,50
+Talbot,003-003,County Council,,DEM,Christopher Armstrong,107,21,40,4,42
+Talbot,003-003,County Council,,DEM,Michael Bibb,107,21,39,4,43
+Talbot,003-003,County Council,,DEM,Marvin Foster,111,21,39,4,47
+Talbot,003-003,County Council,,DEM,Pete Lesher,134,23,50,5,56
+Talbot,003-003,County Council,,DEM,Brian R. Naranjo,112,20,40,4,48
+Talbot,003-003,Judge Circuit Court,Talbot County Circuit Court 02,DEM,Philip T. Cronan,127,22,49,4,52
+Talbot,003-003,Register of Wills,,DEM,"Patricia ""Patti"" E. Campen",132,22,50,4,56
+Talbot,003-003,Judge Orphans' Court,,DEM,Philip Carey Foster,129,22,49,4,54
+Talbot,003-003,DEM Cent Committee,,DEM,Sandy Boyd,103,21,39,4,39
+Talbot,003-003,DEM Cent Committee,,DEM,Justin K. Butler,88,17,31,4,36
+Talbot,003-003,DEM Cent Committee,,DEM,Michele W. Dappert,113,22,42,6,43
+Talbot,003-003,DEM Cent Committee,,DEM,Phillip C. Jackson,95,19,28,6,42
+Talbot,003-003,DEM Cent Committee,,DEM,Tara Leeson,103,19,39,4,41
+Talbot,003-003,DEM Cent Committee,,DEM,Ridgely Ochs,97,20,37,4,36
+Talbot,003-003,DEM Cent Committee,,DEM,Linda Redmond,103,21,39,4,39
+Talbot,003-003,DEM Cent Committee,,DEM,Rudy A. Reyes-Delcid,81,16,28,4,33
+Talbot,003-003,DEM Cent Committee,,DEM,Lance A. Simon,84,18,27,4,35
+Talbot,003-003,DEM Cent Committee,,DEM,Edward K. Trever,82,18,27,4,33
+Talbot,004-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,48,7,22,1,18
+Talbot,004-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,157,40,66,5,46
+Talbot,004-001,Comptroller,,DEM,Brooke Elizabeth Lierman,186,39,81,6,60
+Talbot,004-001,Attorney General,,DEM,Anthony G. Brown,186,41,83,6,56
+Talbot,004-001,U.S. Congress,01,DEM,Victor Allen Guidice,11,2,6,0,3
+Talbot,004-001,U.S. Congress,01,DEM,Dan Schwartz,107,29,40,3,35
+Talbot,004-001,U.S. Congress,01,DEM,George Walish,18,2,11,0,5
+Talbot,004-001,U.S. Congress,01,DEM,Randi White,45,11,20,3,11
+Talbot,004-001,State Senator,37,DEM,Edmund J. Barrett,47,15,18,2,12
+Talbot,004-001,State Senator,37,DEM,Katie G. Clendaniel,148,31,65,4,48
+Talbot,004-001,House of Delegates,37B,DEM,Marco Antonio Garcia,151,38,60,6,47
+Talbot,004-001,House of Delegates,37B,DEM,Michele W. Johnson,161,35,66,6,54
+Talbot,004-001,County Council,,DEM,Christopher Armstrong,145,35,57,6,47
+Talbot,004-001,County Council,,DEM,Michael Bibb,133,35,49,6,43
+Talbot,004-001,County Council,,DEM,Marvin Foster,147,39,53,6,49
+Talbot,004-001,County Council,,DEM,Pete Lesher,159,38,64,6,51
+Talbot,004-001,County Council,,DEM,Brian R. Naranjo,139,37,50,6,46
+Talbot,004-001,Judge Circuit Court,Talbot County Circuit Court 02,DEM,Philip T. Cronan,171,39,72,6,54
+Talbot,004-001,Register of Wills,,DEM,"Patricia ""Patti"" E. Campen",185,41,79,6,59
+Talbot,004-001,Judge Orphans' Court,,DEM,Philip Carey Foster,172,40,74,6,52
+Talbot,004-001,DEM Cent Committee,,DEM,Sandy Boyd,149,36,56,6,51
+Talbot,004-001,DEM Cent Committee,,DEM,Justin K. Butler,117,30,41,5,41
+Talbot,004-001,DEM Cent Committee,,DEM,Michele W. Dappert,132,35,43,6,48
+Talbot,004-001,DEM Cent Committee,,DEM,Phillip C. Jackson,134,32,50,6,46
+Talbot,004-001,DEM Cent Committee,,DEM,Tara Leeson,136,33,47,5,51
+Talbot,004-001,DEM Cent Committee,,DEM,Ridgely Ochs,123,31,45,5,42
+Talbot,004-001,DEM Cent Committee,,DEM,Linda Redmond,138,33,52,5,48
+Talbot,004-001,DEM Cent Committee,,DEM,Rudy A. Reyes-Delcid,112,29,40,5,38
+Talbot,004-001,DEM Cent Committee,,DEM,Lance A. Simon,107,28,38,5,36
+Talbot,004-001,DEM Cent Committee,,DEM,Edward K. Trever,120,33,43,6,38
+Talbot,005-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,13,1,5,0,7
+Talbot,005-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,118,27,29,7,55
+Talbot,005-001,Comptroller,,DEM,Brooke Elizabeth Lierman,112,27,23,7,55
+Talbot,005-001,Attorney General,,DEM,Anthony G. Brown,110,28,22,7,53
+Talbot,005-001,U.S. Congress,01,DEM,Victor Allen Guidice,4,1,1,0,2
+Talbot,005-001,U.S. Congress,01,DEM,Dan Schwartz,93,24,18,6,45
+Talbot,005-001,U.S. Congress,01,DEM,George Walish,5,0,2,0,3
+Talbot,005-001,U.S. Congress,01,DEM,Randi White,20,2,7,1,10
+Talbot,005-001,State Senator,37,DEM,Edmund J. Barrett,30,2,12,2,14
+Talbot,005-001,State Senator,37,DEM,Katie G. Clendaniel,91,24,17,5,45
+Talbot,005-001,House of Delegates,37B,DEM,Marco Antonio Garcia,93,24,19,5,45
+Talbot,005-001,House of Delegates,37B,DEM,Michele W. Johnson,102,25,21,6,50
+Talbot,005-001,County Council,,DEM,Christopher Armstrong,87,20,18,6,43
+Talbot,005-001,County Council,,DEM,Michael Bibb,86,22,16,5,43
+Talbot,005-001,County Council,,DEM,Marvin Foster,86,20,17,6,43
+Talbot,005-001,County Council,,DEM,Pete Lesher,103,26,24,6,47
+Talbot,005-001,County Council,,DEM,Brian R. Naranjo,87,23,17,6,41
+Talbot,005-001,Judge Circuit Court,Talbot County Circuit Court 02,DEM,Philip T. Cronan,99,21,20,6,52
+Talbot,005-001,Register of Wills,,DEM,"Patricia ""Patti"" E. Campen",103,22,23,6,52
+Talbot,005-001,Judge Orphans' Court,,DEM,Philip Carey Foster,101,23,21,6,51
+Talbot,005-001,DEM Cent Committee,,DEM,Sandy Boyd,89,21,19,6,43
+Talbot,005-001,DEM Cent Committee,,DEM,Justin K. Butler,81,19,17,5,40
+Talbot,005-001,DEM Cent Committee,,DEM,Michele W. Dappert,90,22,17,6,45
+Talbot,005-001,DEM Cent Committee,,DEM,Phillip C. Jackson,82,19,14,5,44
+Talbot,005-001,DEM Cent Committee,,DEM,Tara Leeson,88,20,18,6,44
+Talbot,005-001,DEM Cent Committee,,DEM,Ridgely Ochs,82,23,16,5,38
+Talbot,005-001,DEM Cent Committee,,DEM,Linda Redmond,87,21,18,6,42
+Talbot,005-001,DEM Cent Committee,,DEM,Rudy A. Reyes-Delcid,73,16,15,5,37
+Talbot,005-001,DEM Cent Committee,,DEM,Lance A. Simon,73,17,17,6,33
+Talbot,005-001,DEM Cent Committee,,DEM,Edward K. Trever,71,15,16,5,35
+Talbot,005-002,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,15,2,3,1,9
+Talbot,005-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,78,8,34,4,32
+Talbot,005-002,Comptroller,,DEM,Brooke Elizabeth Lierman,85,10,37,3,35
+Talbot,005-002,Attorney General,,DEM,Anthony G. Brown,83,9,35,3,36
+Talbot,005-002,U.S. Congress,01,DEM,Victor Allen Guidice,2,0,1,0,1
+Talbot,005-002,U.S. Congress,01,DEM,Dan Schwartz,72,9,28,3,32
+Talbot,005-002,U.S. Congress,01,DEM,George Walish,5,1,4,0,0
+Talbot,005-002,U.S. Congress,01,DEM,Randi White,7,0,4,1,2
+Talbot,005-002,State Senator,37,DEM,Edmund J. Barrett,30,3,13,1,13
+Talbot,005-002,State Senator,37,DEM,Katie G. Clendaniel,57,7,24,1,25
+Talbot,005-002,House of Delegates,37B,DEM,Marco Antonio Garcia,64,6,29,2,27
+Talbot,005-002,House of Delegates,37B,DEM,Michele W. Johnson,72,7,29,3,33
+Talbot,005-002,County Council,,DEM,Christopher Armstrong,64,7,25,3,29
+Talbot,005-002,County Council,,DEM,Michael Bibb,59,7,23,3,26
+Talbot,005-002,County Council,,DEM,Marvin Foster,62,8,23,3,28
+Talbot,005-002,County Council,,DEM,Pete Lesher,73,9,29,3,32
+Talbot,005-002,County Council,,DEM,Brian R. Naranjo,62,7,23,3,29
+Talbot,005-002,Judge Circuit Court,Talbot County Circuit Court 02,DEM,Philip T. Cronan,77,8,32,3,34
+Talbot,005-002,Register of Wills,,DEM,"Patricia ""Patti"" E. Campen",81,9,33,3,36
+Talbot,005-002,Judge Orphans' Court,,DEM,Philip Carey Foster,78,8,32,3,35
+Talbot,005-002,DEM Cent Committee,,DEM,Sandy Boyd,60,6,23,1,30
+Talbot,005-002,DEM Cent Committee,,DEM,Justin K. Butler,50,6,20,0,24
+Talbot,005-002,DEM Cent Committee,,DEM,Michele W. Dappert,61,6,27,1,27
+Talbot,005-002,DEM Cent Committee,,DEM,Phillip C. Jackson,51,6,21,0,24
+Talbot,005-002,DEM Cent Committee,,DEM,Tara Leeson,58,6,22,1,29
+Talbot,005-002,DEM Cent Committee,,DEM,Ridgely Ochs,58,6,25,1,26
+Talbot,005-002,DEM Cent Committee,,DEM,Linda Redmond,58,6,20,1,31
+Talbot,005-002,DEM Cent Committee,,DEM,Rudy A. Reyes-Delcid,51,6,22,0,23
+Talbot,005-002,DEM Cent Committee,,DEM,Lance A. Simon,50,6,20,1,23
+Talbot,005-002,DEM Cent Committee,,DEM,Edward K. Trever,49,6,20,1,22
+Talbot,001-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",28,14,11,0,3
+Talbot,001-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,12,4,6,0,2
+Talbot,001-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,172,69,34,4,65
+Talbot,001-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",320,127,57,3,133
+Talbot,001-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,4,2,1,0,1
+Talbot,001-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,16,9,4,1,2
+Talbot,001-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,3,2,0,0,1
+Talbot,001-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",7,4,2,0,1
+Talbot,001-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,8,2,5,0,1
+Talbot,001-001,Comptroller,,REP,Sonya Dunn,452,195,101,4,152
+Talbot,001-001,Attorney General,,REP,"James B. Rutledge, III",453,195,97,4,157
+Talbot,001-001,U.S. Congress,01,REP,Chris Bruneau,133,49,42,0,42
+Talbot,001-001,U.S. Congress,01,REP,Andy Harris,461,204,83,7,167
+Talbot,001-001,State Senator,37,REP,Johnny Mautz,548,235,115,4,194
+Talbot,001-001,House of Delegates,37B,REP,Chris Adams,483,210,104,4,165
+Talbot,001-001,House of Delegates,37B,REP,Tom Hutchinson,472,201,99,4,168
+Talbot,001-001,County Council,,REP,"Chuck F. Callahan, III",495,211,100,5,179
+Talbot,001-001,County Council,,REP,Frank Gunsallus,425,182,88,5,150
+Talbot,001-001,County Council,,REP,Christian MacKendrick,396,170,73,4,149
+Talbot,001-001,County Council,,REP,Lynn L. Mielke,246,98,74,2,72
+Talbot,001-001,County Council,,REP,Dave Stepp,466,212,87,4,163
+Talbot,001-001,County Council,,REP,Wade Strickland,433,196,79,5,153
+Talbot,001-001,Judge Circuit Court,Talbot County Circuit Court 02,REP,Philip T. Cronan,474,207,103,4,160
+Talbot,001-001,State's Attorney,,REP,Joseph Coale,484,209,102,4,169
+Talbot,001-001,Clerk Circuit Court,,REP,Kathi Dulin Duvall,505,218,108,4,175
+Talbot,001-001,Judge Orphans' Court,,REP,Michelle Ewing,450,198,95,4,153
+Talbot,001-001,Judge Orphans' Court,,REP,Elizabeth A. Ferguson,417,179,92,4,142
+Talbot,001-001,Judge Orphans' Court,,REP,Carol van Erven,414,186,87,3,138
+Talbot,001-001,Sheriff,,REP,Joe Gamble,553,236,113,4,200
+Talbot,001-001,REP Cent Committee,,REP,Jason S. Bell,391,175,83,3,130
+Talbot,001-001,REP Cent Committee,,REP,Alissa M. Bramble,394,175,83,3,133
+Talbot,001-001,REP Cent Committee,,REP,Paul A. Duggan,385,173,81,3,128
+Talbot,001-001,REP Cent Committee,,REP,Gary Judy,379,171,83,3,122
+Talbot,001-001,REP Cent Committee,,REP,Mary Eileen Russell,379,170,84,3,122
+Talbot,001-001,REP Cent Committee,,REP,Larry E. Schuyler,379,168,82,3,126
+Talbot,001-001,REP Cent Committee,,REP,Danae E. Stark,363,165,78,3,117
+Talbot,001-001,REP Cent Committee,,REP,Shari S. Wilcoxon,397,174,83,2,138
+Talbot,001-001,REP Cent Committee,,REP,Greg Yablonski,363,159,81,3,120
+Talbot,001-002,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",26,6,9,2,9
+Talbot,001-002,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,9,5,2,0,2
+Talbot,001-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,174,67,29,4,74
+Talbot,001-002,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",262,134,30,1,97
+Talbot,001-002,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,4,1,1,0,2
+Talbot,001-002,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,19,11,4,0,4
+Talbot,001-002,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,3,1,2,0,0
+Talbot,001-002,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",8,0,2,0,6
+Talbot,001-002,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,4,1,1,0,2
+Talbot,001-002,Comptroller,,REP,Sonya Dunn,406,184,62,6,154
+Talbot,001-002,Attorney General,,REP,"James B. Rutledge, III",404,180,64,6,154
+Talbot,001-002,U.S. Congress,01,REP,Chris Bruneau,98,25,37,3,33
+Talbot,001-002,U.S. Congress,01,REP,Andy Harris,422,205,46,4,167
+Talbot,001-002,State Senator,37,REP,Johnny Mautz,475,215,67,6,187
+Talbot,001-002,House of Delegates,37B,REP,Chris Adams,413,189,57,6,161
+Talbot,001-002,House of Delegates,37B,REP,Tom Hutchinson,426,192,63,5,166
+Talbot,001-002,County Council,,REP,"Chuck F. Callahan, III",432,206,63,5,158
+Talbot,001-002,County Council,,REP,Frank Gunsallus,408,195,51,6,156
+Talbot,001-002,County Council,,REP,Christian MacKendrick,375,168,53,7,147
+Talbot,001-002,County Council,,REP,Lynn L. Mielke,191,75,43,4,69
+Talbot,001-002,County Council,,REP,Dave Stepp,433,206,56,5,166
+Talbot,001-002,County Council,,REP,Wade Strickland,415,196,61,3,155
+Talbot,001-002,Judge Circuit Court,Talbot County Circuit Court 02,REP,Philip T. Cronan,418,186,63,6,163
+Talbot,001-002,State's Attorney,,REP,Joseph Coale,413,183,63,6,161
+Talbot,001-002,Clerk Circuit Court,,REP,Kathi Dulin Duvall,435,194,66,6,169
+Talbot,001-002,Judge Orphans' Court,,REP,Michelle Ewing,394,177,60,6,151
+Talbot,001-002,Judge Orphans' Court,,REP,Elizabeth A. Ferguson,362,164,55,6,137
+Talbot,001-002,Judge Orphans' Court,,REP,Carol van Erven,365,163,52,6,144
+Talbot,001-002,Sheriff,,REP,Joe Gamble,474,212,69,5,188
+Talbot,001-002,REP Cent Committee,,REP,Jason S. Bell,356,160,55,3,138
+Talbot,001-002,REP Cent Committee,,REP,Alissa M. Bramble,361,160,50,4,147
+Talbot,001-002,REP Cent Committee,,REP,Paul A. Duggan,341,156,48,4,133
+Talbot,001-002,REP Cent Committee,,REP,Gary Judy,338,155,48,2,133
+Talbot,001-002,REP Cent Committee,,REP,Mary Eileen Russell,339,153,46,3,137
+Talbot,001-002,REP Cent Committee,,REP,Larry E. Schuyler,350,159,50,4,137
+Talbot,001-002,REP Cent Committee,,REP,Danae E. Stark,318,145,46,4,123
+Talbot,001-002,REP Cent Committee,,REP,Shari S. Wilcoxon,340,151,48,4,137
+Talbot,001-002,REP Cent Committee,,REP,Greg Yablonski,326,149,49,3,125
+Talbot,001-003,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",8,2,2,1,3
+Talbot,001-003,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,8,4,0,0,4
+Talbot,001-003,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,79,38,2,4,35
+Talbot,001-003,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",126,51,13,2,60
+Talbot,001-003,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,2,2,0,0,0
+Talbot,001-003,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,9,2,1,0,6
+Talbot,001-003,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,1,0,0,0,1
+Talbot,001-003,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",3,0,2,0,1
+Talbot,001-003,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,2,0,2,0,0
+Talbot,001-003,Comptroller,,REP,Sonya Dunn,180,78,14,4,84
+Talbot,001-003,Attorney General,,REP,"James B. Rutledge, III",183,79,14,4,86
+Talbot,001-003,U.S. Congress,01,REP,Chris Bruneau,46,17,8,1,20
+Talbot,001-003,U.S. Congress,01,REP,Andy Harris,196,84,15,6,91
+Talbot,001-003,State Senator,37,REP,Johnny Mautz,216,90,18,6,102
+Talbot,001-003,House of Delegates,37B,REP,Chris Adams,184,80,13,5,86
+Talbot,001-003,House of Delegates,37B,REP,Tom Hutchinson,189,84,11,6,88
+Talbot,001-003,County Council,,REP,"Chuck F. Callahan, III",193,84,14,5,90
+Talbot,001-003,County Council,,REP,Frank Gunsallus,171,69,16,4,82
+Talbot,001-003,County Council,,REP,Christian MacKendrick,159,65,9,5,80
+Talbot,001-003,County Council,,REP,Lynn L. Mielke,105,49,11,3,42
+Talbot,001-003,County Council,,REP,Dave Stepp,189,79,13,6,91
+Talbot,001-003,County Council,,REP,Wade Strickland,190,79,13,5,93
+Talbot,001-003,Judge Circuit Court,Talbot County Circuit Court 02,REP,Philip T. Cronan,185,83,14,4,84
+Talbot,001-003,State's Attorney,,REP,Joseph Coale,187,81,14,5,87
+Talbot,001-003,Clerk Circuit Court,,REP,Kathi Dulin Duvall,197,84,17,5,91
+Talbot,001-003,Judge Orphans' Court,,REP,Michelle Ewing,178,76,13,5,84
+Talbot,001-003,Judge Orphans' Court,,REP,Elizabeth A. Ferguson,153,69,10,5,69
+Talbot,001-003,Judge Orphans' Court,,REP,Carol van Erven,149,67,11,5,66
+Talbot,001-003,Sheriff,,REP,Joe Gamble,207,86,16,5,100
+Talbot,001-003,REP Cent Committee,,REP,Jason S. Bell,152,66,11,6,69
+Talbot,001-003,REP Cent Committee,,REP,Alissa M. Bramble,146,67,9,5,65
+Talbot,001-003,REP Cent Committee,,REP,Paul A. Duggan,146,65,13,4,64
+Talbot,001-003,REP Cent Committee,,REP,Gary Judy,144,65,11,4,64
+Talbot,001-003,REP Cent Committee,,REP,Mary Eileen Russell,148,70,10,5,63
+Talbot,001-003,REP Cent Committee,,REP,Larry E. Schuyler,151,69,10,5,67
+Talbot,001-003,REP Cent Committee,,REP,Danae E. Stark,133,62,10,4,57
+Talbot,001-003,REP Cent Committee,,REP,Shari S. Wilcoxon,144,64,12,4,64
+Talbot,001-003,REP Cent Committee,,REP,Greg Yablonski,139,65,9,4,61
+Talbot,001-005,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",8,2,3,1,2
+Talbot,001-005,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,3,2,0,0,1
+Talbot,001-005,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,126,51,17,1,57
+Talbot,001-005,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",222,95,35,6,86
+Talbot,001-005,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,3,2,1,0,0
+Talbot,001-005,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,14,8,4,0,2
+Talbot,001-005,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,4,1,3,0,0
+Talbot,001-005,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",6,1,3,0,2
+Talbot,001-005,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,4,0,2,0,2
+Talbot,001-005,Comptroller,,REP,Sonya Dunn,299,130,56,8,105
+Talbot,001-005,Attorney General,,REP,"James B. Rutledge, III",303,131,56,8,108
+Talbot,001-005,U.S. Congress,01,REP,Chris Bruneau,60,22,11,5,22
+Talbot,001-005,U.S. Congress,01,REP,Andy Harris,328,142,58,4,124
+Talbot,001-005,State Senator,37,REP,Johnny Mautz,351,152,59,8,132
+Talbot,001-005,House of Delegates,37B,REP,Chris Adams,304,130,54,8,112
+Talbot,001-005,House of Delegates,37B,REP,Tom Hutchinson,319,142,57,8,112
+Talbot,001-005,County Council,,REP,"Chuck F. Callahan, III",324,137,48,7,132
+Talbot,001-005,County Council,,REP,Frank Gunsallus,285,114,51,7,113
+Talbot,001-005,County Council,,REP,Christian MacKendrick,279,119,45,4,111
+Talbot,001-005,County Council,,REP,Lynn L. Mielke,145,61,33,3,48
+Talbot,001-005,County Council,,REP,Dave Stepp,315,138,49,6,122
+Talbot,001-005,County Council,,REP,Wade Strickland,308,130,52,5,121
+Talbot,001-005,Judge Circuit Court,Talbot County Circuit Court 02,REP,Philip T. Cronan,312,143,54,7,108
+Talbot,001-005,State's Attorney,,REP,Joseph Coale,314,139,57,7,111
+Talbot,001-005,Clerk Circuit Court,,REP,Kathi Dulin Duvall,327,141,59,7,120
+Talbot,001-005,Judge Orphans' Court,,REP,Michelle Ewing,284,127,54,7,96
+Talbot,001-005,Judge Orphans' Court,,REP,Elizabeth A. Ferguson,275,122,51,6,96
+Talbot,001-005,Judge Orphans' Court,,REP,Carol van Erven,267,121,51,7,88
+Talbot,001-005,Sheriff,,REP,Joe Gamble,354,153,61,8,132
+Talbot,001-005,REP Cent Committee,,REP,Jason S. Bell,257,110,49,5,93
+Talbot,001-005,REP Cent Committee,,REP,Alissa M. Bramble,273,113,51,5,104
+Talbot,001-005,REP Cent Committee,,REP,Paul A. Duggan,239,105,48,5,81
+Talbot,001-005,REP Cent Committee,,REP,Gary Judy,248,106,48,5,89
+Talbot,001-005,REP Cent Committee,,REP,Mary Eileen Russell,245,105,48,5,87
+Talbot,001-005,REP Cent Committee,,REP,Larry E. Schuyler,250,107,47,7,89
+Talbot,001-005,REP Cent Committee,,REP,Danae E. Stark,240,101,49,6,84
+Talbot,001-005,REP Cent Committee,,REP,Shari S. Wilcoxon,254,109,52,5,88
+Talbot,001-005,REP Cent Committee,,REP,Greg Yablonski,237,104,49,5,79
+Talbot,002-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",6,0,3,0,3
+Talbot,002-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,0,0,0,0,0
+Talbot,002-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,50,9,7,2,32
+Talbot,002-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",102,20,23,2,57
+Talbot,002-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,1,0,1,0,0
+Talbot,002-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,10,4,5,0,1
+Talbot,002-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,3,0,2,1,0
+Talbot,002-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",2,0,0,0,2
+Talbot,002-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,3,2,0,0,1
+Talbot,002-001,Comptroller,,REP,Sonya Dunn,144,29,33,5,77
+Talbot,002-001,Attorney General,,REP,"James B. Rutledge, III",144,30,33,5,76
+Talbot,002-001,U.S. Congress,01,REP,Chris Bruneau,49,6,18,3,22
+Talbot,002-001,U.S. Congress,01,REP,Andy Harris,139,32,27,4,76
+Talbot,002-001,State Senator,37,REP,Johnny Mautz,177,36,43,7,91
+Talbot,002-001,House of Delegates,37B,REP,Chris Adams,143,29,36,5,73
+Talbot,002-001,House of Delegates,37B,REP,Tom Hutchinson,145,29,32,4,80
+Talbot,002-001,County Council,,REP,"Chuck F. Callahan, III",146,30,30,4,82
+Talbot,002-001,County Council,,REP,Frank Gunsallus,139,29,29,2,79
+Talbot,002-001,County Council,,REP,Christian MacKendrick,125,28,25,3,69
+Talbot,002-001,County Council,,REP,Lynn L. Mielke,80,16,23,3,38
+Talbot,002-001,County Council,,REP,Dave Stepp,130,29,24,3,74
+Talbot,002-001,County Council,,REP,Wade Strickland,136,32,27,2,75
+Talbot,002-001,Judge Circuit Court,Talbot County Circuit Court 02,REP,Philip T. Cronan,146,31,31,4,80
+Talbot,002-001,State's Attorney,,REP,Joseph Coale,148,31,34,4,79
+Talbot,002-001,Clerk Circuit Court,,REP,Kathi Dulin Duvall,152,32,35,5,80
+Talbot,002-001,Judge Orphans' Court,,REP,Michelle Ewing,135,30,31,3,71
+Talbot,002-001,Judge Orphans' Court,,REP,Elizabeth A. Ferguson,129,28,32,4,65
+Talbot,002-001,Judge Orphans' Court,,REP,Carol van Erven,125,29,28,4,64
+Talbot,002-001,Sheriff,,REP,Joe Gamble,171,33,41,6,91
+Talbot,002-001,REP Cent Committee,,REP,Jason S. Bell,119,25,25,5,64
+Talbot,002-001,REP Cent Committee,,REP,Alissa M. Bramble,122,26,28,4,64
+Talbot,002-001,REP Cent Committee,,REP,Paul A. Duggan,113,26,24,3,60
+Talbot,002-001,REP Cent Committee,,REP,Gary Judy,114,27,25,4,58
+Talbot,002-001,REP Cent Committee,,REP,Mary Eileen Russell,111,26,24,3,58
+Talbot,002-001,REP Cent Committee,,REP,Larry E. Schuyler,112,27,24,3,58
+Talbot,002-001,REP Cent Committee,,REP,Danae E. Stark,108,26,23,3,56
+Talbot,002-001,REP Cent Committee,,REP,Shari S. Wilcoxon,118,25,28,4,61
+Talbot,002-001,REP Cent Committee,,REP,Greg Yablonski,107,24,23,3,57
+Talbot,002-002,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",3,1,1,1,0
+Talbot,002-002,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,2,0,1,1,0
+Talbot,002-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,15,5,3,0,7
+Talbot,002-002,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",38,19,4,2,13
+Talbot,002-002,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Talbot,002-002,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,1,0,0,0,1
+Talbot,002-002,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,1,0,0,0,1
+Talbot,002-002,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",3,0,2,1,0
+Talbot,002-002,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,1,1,0,0,0
+Talbot,002-002,Comptroller,,REP,Sonya Dunn,51,22,4,5,20
+Talbot,002-002,Attorney General,,REP,"James B. Rutledge, III",51,22,4,5,20
+Talbot,002-002,U.S. Congress,01,REP,Chris Bruneau,19,4,7,2,6
+Talbot,002-002,U.S. Congress,01,REP,Andy Harris,44,22,3,3,16
+Talbot,002-002,State Senator,37,REP,Johnny Mautz,58,23,9,5,21
+Talbot,002-002,House of Delegates,37B,REP,Chris Adams,47,19,5,4,19
+Talbot,002-002,House of Delegates,37B,REP,Tom Hutchinson,49,22,6,2,19
+Talbot,002-002,County Council,,REP,"Chuck F. Callahan, III",53,20,8,5,20
+Talbot,002-002,County Council,,REP,Frank Gunsallus,48,19,6,3,20
+Talbot,002-002,County Council,,REP,Christian MacKendrick,29,14,2,1,12
+Talbot,002-002,County Council,,REP,Lynn L. Mielke,39,18,8,4,9
+Talbot,002-002,County Council,,REP,Dave Stepp,46,19,6,4,17
+Talbot,002-002,County Council,,REP,Wade Strickland,36,17,2,3,14
+Talbot,002-002,Judge Circuit Court,Talbot County Circuit Court 02,REP,Philip T. Cronan,51,23,5,5,18
+Talbot,002-002,State's Attorney,,REP,Joseph Coale,51,23,4,5,19
+Talbot,002-002,Clerk Circuit Court,,REP,Kathi Dulin Duvall,52,23,5,5,19
+Talbot,002-002,Judge Orphans' Court,,REP,Michelle Ewing,51,22,5,5,19
+Talbot,002-002,Judge Orphans' Court,,REP,Elizabeth A. Ferguson,50,22,5,5,18
+Talbot,002-002,Judge Orphans' Court,,REP,Carol van Erven,49,22,5,5,17
+Talbot,002-002,Sheriff,,REP,Joe Gamble,56,23,8,4,21
+Talbot,002-002,REP Cent Committee,,REP,Jason S. Bell,41,20,4,2,15
+Talbot,002-002,REP Cent Committee,,REP,Alissa M. Bramble,43,21,5,3,14
+Talbot,002-002,REP Cent Committee,,REP,Paul A. Duggan,39,20,3,3,13
+Talbot,002-002,REP Cent Committee,,REP,Gary Judy,36,19,3,2,12
+Talbot,002-002,REP Cent Committee,,REP,Mary Eileen Russell,38,20,3,2,13
+Talbot,002-002,REP Cent Committee,,REP,Larry E. Schuyler,42,20,4,3,15
+Talbot,002-002,REP Cent Committee,,REP,Danae E. Stark,39,20,4,2,13
+Talbot,002-002,REP Cent Committee,,REP,Shari S. Wilcoxon,39,20,3,2,14
+Talbot,002-002,REP Cent Committee,,REP,Greg Yablonski,41,21,3,3,14
+Talbot,002-003,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",6,0,3,0,3
+Talbot,002-003,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,0,0,0,0,0
+Talbot,002-003,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,38,8,7,0,23
+Talbot,002-003,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",119,24,22,5,68
+Talbot,002-003,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,1,0,1,0,0
+Talbot,002-003,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,4,1,0,0,3
+Talbot,002-003,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,1,0,0,0,1
+Talbot,002-003,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",2,1,1,0,0
+Talbot,002-003,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,0,0,0,0,0
+Talbot,002-003,Comptroller,,REP,Sonya Dunn,124,28,22,3,71
+Talbot,002-003,Attorney General,,REP,"James B. Rutledge, III",125,28,22,3,72
+Talbot,002-003,U.S. Congress,01,REP,Chris Bruneau,36,2,13,3,18
+Talbot,002-003,U.S. Congress,01,REP,Andy Harris,136,34,23,2,77
+Talbot,002-003,State Senator,37,REP,Johnny Mautz,159,31,31,4,93
+Talbot,002-003,House of Delegates,37B,REP,Chris Adams,124,27,24,3,70
+Talbot,002-003,House of Delegates,37B,REP,Tom Hutchinson,133,28,24,3,78
+Talbot,002-003,County Council,,REP,"Chuck F. Callahan, III",142,30,27,3,82
+Talbot,002-003,County Council,,REP,Frank Gunsallus,119,30,22,3,64
+Talbot,002-003,County Council,,REP,Christian MacKendrick,108,25,18,2,63
+Talbot,002-003,County Council,,REP,Lynn L. Mielke,80,14,25,2,39
+Talbot,002-003,County Council,,REP,Dave Stepp,118,30,20,2,66
+Talbot,002-003,County Council,,REP,Wade Strickland,134,32,24,3,75
+Talbot,002-003,Judge Circuit Court,Talbot County Circuit Court 02,REP,Philip T. Cronan,128,28,26,4,70
+Talbot,002-003,State's Attorney,,REP,Joseph Coale,123,27,23,3,70
+Talbot,002-003,Clerk Circuit Court,,REP,Kathi Dulin Duvall,134,28,26,3,77
+Talbot,002-003,Judge Orphans' Court,,REP,Michelle Ewing,122,27,21,3,71
+Talbot,002-003,Judge Orphans' Court,,REP,Elizabeth A. Ferguson,114,25,20,3,66
+Talbot,002-003,Judge Orphans' Court,,REP,Carol van Erven,116,24,20,3,69
+Talbot,002-003,Sheriff,,REP,Joe Gamble,149,33,29,4,83
+Talbot,002-003,REP Cent Committee,,REP,Jason S. Bell,100,26,17,2,55
+Talbot,002-003,REP Cent Committee,,REP,Alissa M. Bramble,107,26,19,3,59
+Talbot,002-003,REP Cent Committee,,REP,Paul A. Duggan,100,25,16,2,57
+Talbot,002-003,REP Cent Committee,,REP,Gary Judy,104,28,16,2,58
+Talbot,002-003,REP Cent Committee,,REP,Mary Eileen Russell,102,27,18,2,55
+Talbot,002-003,REP Cent Committee,,REP,Larry E. Schuyler,100,26,16,2,56
+Talbot,002-003,REP Cent Committee,,REP,Danae E. Stark,96,25,17,2,52
+Talbot,002-003,REP Cent Committee,,REP,Shari S. Wilcoxon,104,26,17,3,58
+Talbot,002-003,REP Cent Committee,,REP,Greg Yablonski,95,25,16,3,51
+Talbot,003-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",8,2,4,0,2
+Talbot,003-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,6,2,2,0,2
+Talbot,003-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,119,27,16,2,74
+Talbot,003-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",139,41,14,1,83
+Talbot,003-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,5,0,2,0,3
+Talbot,003-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,18,7,3,0,8
+Talbot,003-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,3,1,1,0,1
+Talbot,003-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",4,2,1,0,1
+Talbot,003-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,3,2,0,0,1
+Talbot,003-001,Comptroller,,REP,Sonya Dunn,255,74,31,4,146
+Talbot,003-001,Attorney General,,REP,"James B. Rutledge, III",255,74,32,4,145
+Talbot,003-001,U.S. Congress,01,REP,Chris Bruneau,47,9,13,1,24
+Talbot,003-001,U.S. Congress,01,REP,Andy Harris,264,76,33,3,152
+Talbot,003-001,State Senator,37,REP,Johnny Mautz,296,83,40,5,168
+Talbot,003-001,House of Delegates,37B,REP,Chris Adams,238,72,33,4,129
+Talbot,003-001,House of Delegates,37B,REP,Tom Hutchinson,259,73,36,3,147
+Talbot,003-001,County Council,,REP,"Chuck F. Callahan, III",267,74,36,3,154
+Talbot,003-001,County Council,,REP,Frank Gunsallus,253,73,31,3,146
+Talbot,003-001,County Council,,REP,Christian MacKendrick,212,68,22,2,120
+Talbot,003-001,County Council,,REP,Lynn L. Mielke,113,26,28,2,57
+Talbot,003-001,County Council,,REP,Dave Stepp,228,69,24,1,134
+Talbot,003-001,County Council,,REP,Wade Strickland,247,73,28,2,144
+Talbot,003-001,Judge Circuit Court,Talbot County Circuit Court 02,REP,Philip T. Cronan,265,76,35,4,150
+Talbot,003-001,State's Attorney,,REP,Joseph Coale,256,76,31,4,145
+Talbot,003-001,Clerk Circuit Court,,REP,Kathi Dulin Duvall,280,79,38,5,158
+Talbot,003-001,Judge Orphans' Court,,REP,Michelle Ewing,228,67,29,4,128
+Talbot,003-001,Judge Orphans' Court,,REP,Elizabeth A. Ferguson,229,69,29,3,128
+Talbot,003-001,Judge Orphans' Court,,REP,Carol van Erven,217,70,28,3,116
+Talbot,003-001,Sheriff,,REP,Joe Gamble,295,80,40,5,170
+Talbot,003-001,REP Cent Committee,,REP,Jason S. Bell,233,66,31,3,133
+Talbot,003-001,REP Cent Committee,,REP,Alissa M. Bramble,226,61,32,4,129
+Talbot,003-001,REP Cent Committee,,REP,Paul A. Duggan,207,61,27,2,117
+Talbot,003-001,REP Cent Committee,,REP,Gary Judy,208,61,28,2,117
+Talbot,003-001,REP Cent Committee,,REP,Mary Eileen Russell,201,56,30,3,112
+Talbot,003-001,REP Cent Committee,,REP,Larry E. Schuyler,211,59,29,3,120
+Talbot,003-001,REP Cent Committee,,REP,Danae E. Stark,196,59,28,2,107
+Talbot,003-001,REP Cent Committee,,REP,Shari S. Wilcoxon,212,65,28,3,116
+Talbot,003-001,REP Cent Committee,,REP,Greg Yablonski,198,58,28,3,109
+Talbot,003-003,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",8,1,0,1,6
+Talbot,003-003,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,2,0,1,0,1
+Talbot,003-003,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,42,8,1,3,30
+Talbot,003-003,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",75,12,5,3,55
+Talbot,003-003,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,2,1,0,0,1
+Talbot,003-003,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,6,1,4,0,1
+Talbot,003-003,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,0,0,0,0,0
+Talbot,003-003,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",4,1,0,0,3
+Talbot,003-003,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,1,0,0,0,1
+Talbot,003-003,Comptroller,,REP,Sonya Dunn,110,22,10,9,69
+Talbot,003-003,Attorney General,,REP,"James B. Rutledge, III",111,21,10,9,71
+Talbot,003-003,U.S. Congress,01,REP,Chris Bruneau,45,8,6,5,26
+Talbot,003-003,U.S. Congress,01,REP,Andy Harris,108,18,5,5,80
+Talbot,003-003,State Senator,37,REP,Johnny Mautz,134,24,11,9,90
+Talbot,003-003,House of Delegates,37B,REP,Chris Adams,105,21,8,7,69
+Talbot,003-003,House of Delegates,37B,REP,Tom Hutchinson,117,21,9,9,78
+Talbot,003-003,County Council,,REP,"Chuck F. Callahan, III",125,21,10,9,85
+Talbot,003-003,County Council,,REP,Frank Gunsallus,109,19,8,7,75
+Talbot,003-003,County Council,,REP,Christian MacKendrick,85,14,4,7,60
+Talbot,003-003,County Council,,REP,Lynn L. Mielke,72,12,7,4,49
+Talbot,003-003,County Council,,REP,Dave Stepp,112,20,6,8,78
+Talbot,003-003,County Council,,REP,Wade Strickland,105,19,5,9,72
+Talbot,003-003,Judge Circuit Court,Talbot County Circuit Court 02,REP,Philip T. Cronan,118,22,9,9,78
+Talbot,003-003,State's Attorney,,REP,Joseph Coale,114,22,9,8,75
+Talbot,003-003,Clerk Circuit Court,,REP,Kathi Dulin Duvall,120,22,10,9,79
+Talbot,003-003,Judge Orphans' Court,,REP,Michelle Ewing,104,18,8,8,70
+Talbot,003-003,Judge Orphans' Court,,REP,Elizabeth A. Ferguson,99,19,8,8,64
+Talbot,003-003,Judge Orphans' Court,,REP,Carol van Erven,108,20,8,9,71
+Talbot,003-003,Sheriff,,REP,Joe Gamble,131,24,10,8,89
+Talbot,003-003,REP Cent Committee,,REP,Jason S. Bell,94,17,6,6,65
+Talbot,003-003,REP Cent Committee,,REP,Alissa M. Bramble,97,19,6,6,66
+Talbot,003-003,REP Cent Committee,,REP,Paul A. Duggan,92,16,5,5,66
+Talbot,003-003,REP Cent Committee,,REP,Gary Judy,88,16,5,6,61
+Talbot,003-003,REP Cent Committee,,REP,Mary Eileen Russell,96,18,5,6,67
+Talbot,003-003,REP Cent Committee,,REP,Larry E. Schuyler,90,16,5,5,64
+Talbot,003-003,REP Cent Committee,,REP,Danae E. Stark,88,17,5,5,61
+Talbot,003-003,REP Cent Committee,,REP,Shari S. Wilcoxon,97,19,5,7,66
+Talbot,003-003,REP Cent Committee,,REP,Greg Yablonski,88,18,6,5,59
+Talbot,004-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",11,3,4,0,4
+Talbot,004-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,4,3,1,0,0
+Talbot,004-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,175,40,16,2,117
+Talbot,004-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",251,62,23,3,163
+Talbot,004-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,2,1,0,0,1
+Talbot,004-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,15,8,3,0,4
+Talbot,004-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,4,1,1,0,2
+Talbot,004-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",3,1,1,0,1
+Talbot,004-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,6,1,4,0,1
+Talbot,004-001,Comptroller,,REP,Sonya Dunn,379,104,39,5,231
+Talbot,004-001,Attorney General,,REP,"James B. Rutledge, III",376,101,39,5,231
+Talbot,004-001,U.S. Congress,01,REP,Chris Bruneau,75,19,16,1,39
+Talbot,004-001,U.S. Congress,01,REP,Andy Harris,394,101,40,6,247
+Talbot,004-001,State Senator,37,REP,Johnny Mautz,429,115,47,5,262
+Talbot,004-001,House of Delegates,37B,REP,Chris Adams,369,106,36,5,222
+Talbot,004-001,House of Delegates,37B,REP,Tom Hutchinson,391,103,37,5,246
+Talbot,004-001,County Council,,REP,"Chuck F. Callahan, III",424,113,46,4,261
+Talbot,004-001,County Council,,REP,Frank Gunsallus,377,97,42,5,233
+Talbot,004-001,County Council,,REP,Christian MacKendrick,308,93,30,3,182
+Talbot,004-001,County Council,,REP,Lynn L. Mielke,210,50,34,0,126
+Talbot,004-001,County Council,,REP,Dave Stepp,379,104,44,3,228
+Talbot,004-001,County Council,,REP,Wade Strickland,385,98,43,5,239
+Talbot,004-001,Judge Circuit Court,Talbot County Circuit Court 02,REP,Philip T. Cronan,385,104,39,5,237
+Talbot,004-001,State's Attorney,,REP,Joseph Coale,386,105,40,5,236
+Talbot,004-001,Clerk Circuit Court,,REP,Kathi Dulin Duvall,409,111,42,5,251
+Talbot,004-001,Judge Orphans' Court,,REP,Michelle Ewing,379,104,37,5,233
+Talbot,004-001,Judge Orphans' Court,,REP,Elizabeth A. Ferguson,335,92,33,5,205
+Talbot,004-001,Judge Orphans' Court,,REP,Carol van Erven,332,90,33,5,204
+Talbot,004-001,Sheriff,,REP,Joe Gamble,431,109,46,6,270
+Talbot,004-001,REP Cent Committee,,REP,Jason S. Bell,330,90,33,4,203
+Talbot,004-001,REP Cent Committee,,REP,Alissa M. Bramble,333,94,33,4,202
+Talbot,004-001,REP Cent Committee,,REP,Paul A. Duggan,301,87,31,3,180
+Talbot,004-001,REP Cent Committee,,REP,Gary Judy,306,87,33,3,183
+Talbot,004-001,REP Cent Committee,,REP,Mary Eileen Russell,303,88,30,3,182
+Talbot,004-001,REP Cent Committee,,REP,Larry E. Schuyler,324,89,34,4,197
+Talbot,004-001,REP Cent Committee,,REP,Danae E. Stark,296,83,29,4,180
+Talbot,004-001,REP Cent Committee,,REP,Shari S. Wilcoxon,320,91,29,3,197
+Talbot,004-001,REP Cent Committee,,REP,Greg Yablonski,289,83,31,3,172
+Talbot,005-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",3,2,0,0,1
+Talbot,005-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,0,0,0,0,0
+Talbot,005-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,26,4,4,2,16
+Talbot,005-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",48,11,3,4,30
+Talbot,005-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Talbot,005-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,4,2,0,0,2
+Talbot,005-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,1,1,0,0,0
+Talbot,005-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",1,0,0,0,1
+Talbot,005-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,0,0,0,0,0
+Talbot,005-001,Comptroller,,REP,Sonya Dunn,65,18,4,4,39
+Talbot,005-001,Attorney General,,REP,"James B. Rutledge, III",64,18,4,4,38
+Talbot,005-001,U.S. Congress,01,REP,Chris Bruneau,10,6,0,0,4
+Talbot,005-001,U.S. Congress,01,REP,Andy Harris,71,16,7,4,44
+Talbot,005-001,State Senator,37,REP,Johnny Mautz,73,20,6,4,43
+Talbot,005-001,House of Delegates,37B,REP,Chris Adams,58,17,4,3,34
+Talbot,005-001,House of Delegates,37B,REP,Tom Hutchinson,65,19,3,4,39
+Talbot,005-001,County Council,,REP,"Chuck F. Callahan, III",64,15,4,5,40
+Talbot,005-001,County Council,,REP,Frank Gunsallus,59,15,4,3,37
+Talbot,005-001,County Council,,REP,Christian MacKendrick,54,13,4,5,32
+Talbot,005-001,County Council,,REP,Lynn L. Mielke,34,10,2,4,18
+Talbot,005-001,County Council,,REP,Dave Stepp,58,16,3,4,35
+Talbot,005-001,County Council,,REP,Wade Strickland,62,17,2,4,39
+Talbot,005-001,Judge Circuit Court,Talbot County Circuit Court 02,REP,Philip T. Cronan,64,16,4,4,40
+Talbot,005-001,State's Attorney,,REP,Joseph Coale,63,16,4,4,39
+Talbot,005-001,Clerk Circuit Court,,REP,Kathi Dulin Duvall,67,20,4,4,39
+Talbot,005-001,Judge Orphans' Court,,REP,Michelle Ewing,62,17,3,3,39
+Talbot,005-001,Judge Orphans' Court,,REP,Elizabeth A. Ferguson,55,15,4,4,32
+Talbot,005-001,Judge Orphans' Court,,REP,Carol van Erven,51,14,3,3,31
+Talbot,005-001,Sheriff,,REP,Joe Gamble,71,19,6,4,42
+Talbot,005-001,REP Cent Committee,,REP,Jason S. Bell,54,15,4,4,31
+Talbot,005-001,REP Cent Committee,,REP,Alissa M. Bramble,56,18,2,4,32
+Talbot,005-001,REP Cent Committee,,REP,Paul A. Duggan,52,15,3,3,31
+Talbot,005-001,REP Cent Committee,,REP,Gary Judy,52,15,3,3,31
+Talbot,005-001,REP Cent Committee,,REP,Mary Eileen Russell,54,16,4,3,31
+Talbot,005-001,REP Cent Committee,,REP,Larry E. Schuyler,54,16,3,3,32
+Talbot,005-001,REP Cent Committee,,REP,Danae E. Stark,49,14,2,3,30
+Talbot,005-001,REP Cent Committee,,REP,Shari S. Wilcoxon,48,14,2,3,29
+Talbot,005-001,REP Cent Committee,,REP,Greg Yablonski,52,15,4,4,29
+Talbot,005-002,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",3,1,1,0,1
+Talbot,005-002,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,3,2,0,0,1
+Talbot,005-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,36,7,1,0,28
+Talbot,005-002,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",53,2,4,4,43
+Talbot,005-002,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Talbot,005-002,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,2,0,1,1,0
+Talbot,005-002,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,0,0,0,0,0
+Talbot,005-002,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",0,0,0,0,0
+Talbot,005-002,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,2,0,1,1,0
+Talbot,005-002,Comptroller,,REP,Sonya Dunn,71,10,7,4,50
+Talbot,005-002,Attorney General,,REP,"James B. Rutledge, III",72,10,6,4,52
+Talbot,005-002,U.S. Congress,01,REP,Chris Bruneau,14,1,2,3,8
+Talbot,005-002,U.S. Congress,01,REP,Andy Harris,87,11,8,3,65
+Talbot,005-002,State Senator,37,REP,Johnny Mautz,89,12,7,6,64
+Talbot,005-002,House of Delegates,37B,REP,Chris Adams,69,9,4,3,53
+Talbot,005-002,House of Delegates,37B,REP,Tom Hutchinson,73,9,5,4,55
+Talbot,005-002,County Council,,REP,"Chuck F. Callahan, III",76,8,7,3,58
+Talbot,005-002,County Council,,REP,Frank Gunsallus,77,10,5,3,59
+Talbot,005-002,County Council,,REP,Christian MacKendrick,63,9,3,2,49
+Talbot,005-002,County Council,,REP,Lynn L. Mielke,37,6,5,2,24
+Talbot,005-002,County Council,,REP,Dave Stepp,72,10,6,3,53
+Talbot,005-002,County Council,,REP,Wade Strickland,76,10,6,2,58
+Talbot,005-002,Judge Circuit Court,Talbot County Circuit Court 02,REP,Philip T. Cronan,68,9,5,4,50
+Talbot,005-002,State's Attorney,,REP,Joseph Coale,67,9,5,3,50
+Talbot,005-002,Clerk Circuit Court,,REP,Kathi Dulin Duvall,71,9,6,4,52
+Talbot,005-002,Judge Orphans' Court,,REP,Michelle Ewing,67,9,6,4,48
+Talbot,005-002,Judge Orphans' Court,,REP,Elizabeth A. Ferguson,65,9,5,3,48
+Talbot,005-002,Judge Orphans' Court,,REP,Carol van Erven,64,10,5,3,46
+Talbot,005-002,Sheriff,,REP,Joe Gamble,80,10,8,5,57
+Talbot,005-002,REP Cent Committee,,REP,Jason S. Bell,63,6,7,2,48
+Talbot,005-002,REP Cent Committee,,REP,Alissa M. Bramble,61,6,7,2,46
+Talbot,005-002,REP Cent Committee,,REP,Paul A. Duggan,53,6,5,2,40
+Talbot,005-002,REP Cent Committee,,REP,Gary Judy,54,5,5,2,42
+Talbot,005-002,REP Cent Committee,,REP,Mary Eileen Russell,51,5,5,2,39
+Talbot,005-002,REP Cent Committee,,REP,Larry E. Schuyler,54,5,6,2,41
+Talbot,005-002,REP Cent Committee,,REP,Danae E. Stark,51,5,5,1,40
+Talbot,005-002,REP Cent Committee,,REP,Shari S. Wilcoxon,53,5,5,1,42
+Talbot,005-002,REP Cent Committee,,REP,Greg Yablonski,54,5,5,2,42

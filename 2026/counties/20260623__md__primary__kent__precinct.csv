@@ -1,0 +1,571 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Kent,001-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,16,4,3,1,8
+Kent,001-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,65,15,18,4,28
+Kent,001-001,Comptroller,,DEM,Brooke Elizabeth Lierman,66,19,16,3,28
+Kent,001-001,Attorney General,,DEM,Anthony G. Brown,67,17,16,3,31
+Kent,001-001,U.S. Congress,01,DEM,Victor Allen Guidice,5,0,1,0,4
+Kent,001-001,U.S. Congress,01,DEM,Dan Schwartz,30,10,3,1,16
+Kent,001-001,U.S. Congress,01,DEM,George Walish,9,1,5,0,3
+Kent,001-001,U.S. Congress,01,DEM,Randi White,25,8,6,3,8
+Kent,001-001,State Senator,36,DEM,Nivek Johnson,56,16,10,3,27
+Kent,001-001,State Senator,36,DEM,John Queen,24,3,9,2,10
+Kent,001-001,House of Delegates,36,DEM,Nevin Crouse (Caroline County),62,18,13,3,28
+Kent,001-001,House of Delegates,36,DEM,Michelle Ravert (Cecil County),57,16,13,3,25
+Kent,001-001,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),58,17,13,3,25
+Kent,001-001,County Commissioner,,DEM,Thad L. Bench,39,9,7,0,23
+Kent,001-001,County Commissioner,,DEM,John T. Carroll,54,14,11,3,26
+Kent,001-001,County Commissioner,,DEM,David Foster,31,9,9,0,13
+Kent,001-001,County Commissioner,,DEM,Sam Shoge,49,13,13,4,19
+Kent,001-001,State's Attorney,,DEM,Bryan DiGregory,65,18,15,3,29
+Kent,001-001,Clerk Circuit Court,,DEM,Sherise L. Kennard,70,19,16,3,32
+Kent,001-001,Register of Wills,,DEM,Kristi Osborn,67,18,15,3,31
+Kent,001-001,Judge Orphans' Court,,DEM,"Elroy G. Boyer, Jr.",52,13,14,3,22
+Kent,001-001,Judge Orphans' Court,,DEM,Allan W. Schauber,53,15,13,3,22
+Kent,001-001,DEM Cent Committee,,DEM,Amanda C. Fry,58,17,15,0,26
+Kent,001-001,DEM Cent Committee,,DEM,Edward Gallo,41,11,11,1,18
+Kent,001-001,DEM Cent Committee,,DEM,Erik T. Gulbrandsen,49,9,16,1,23
+Kent,001-001,DEM Cent Committee,,DEM,Piers Heriz-Smith,56,17,9,3,27
+Kent,001-001,DEM Cent Committee,,DEM,Ashley A. Jensen,47,14,12,0,21
+Kent,001-001,DEM Cent Committee,,DEM,Regina C. Oliver,46,15,9,0,22
+Kent,001-001,DEM Cent Committee,,DEM,Melvin S. Rapelyea,42,11,12,0,19
+Kent,001-001,DEM Cent Committee,,DEM,Pamela L. White,52,14,14,0,24
+Kent,001-002,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,28,6,10,1,11
+Kent,001-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,127,14,68,4,41
+Kent,001-002,Comptroller,,DEM,Brooke Elizabeth Lierman,131,12,69,5,45
+Kent,001-002,Attorney General,,DEM,Anthony G. Brown,133,12,70,5,46
+Kent,001-002,U.S. Congress,01,DEM,Victor Allen Guidice,11,1,5,0,5
+Kent,001-002,U.S. Congress,01,DEM,Dan Schwartz,81,13,37,2,29
+Kent,001-002,U.S. Congress,01,DEM,George Walish,10,2,5,0,3
+Kent,001-002,U.S. Congress,01,DEM,Randi White,39,2,24,2,11
+Kent,001-002,State Senator,36,DEM,Nivek Johnson,72,10,35,2,25
+Kent,001-002,State Senator,36,DEM,John Queen,64,8,31,2,23
+Kent,001-002,House of Delegates,36,DEM,Nevin Crouse (Caroline County),111,11,54,4,42
+Kent,001-002,House of Delegates,36,DEM,Michelle Ravert (Cecil County),107,11,51,4,41
+Kent,001-002,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),99,11,47,4,37
+Kent,001-002,County Commissioner,,DEM,Thad L. Bench,78,13,35,4,26
+Kent,001-002,County Commissioner,,DEM,John T. Carroll,118,17,53,5,43
+Kent,001-002,County Commissioner,,DEM,David Foster,63,11,29,2,21
+Kent,001-002,County Commissioner,,DEM,Sam Shoge,78,11,33,3,31
+Kent,001-002,State's Attorney,,DEM,Bryan DiGregory,123,12,63,5,43
+Kent,001-002,Clerk Circuit Court,,DEM,Sherise L. Kennard,124,12,62,5,45
+Kent,001-002,Register of Wills,,DEM,Kristi Osborn,125,12,64,5,44
+Kent,001-002,Judge Orphans' Court,,DEM,"Elroy G. Boyer, Jr.",112,11,53,4,44
+Kent,001-002,Judge Orphans' Court,,DEM,Allan W. Schauber,116,10,61,4,41
+Kent,001-002,DEM Cent Committee,,DEM,Amanda C. Fry,110,14,55,3,38
+Kent,001-002,DEM Cent Committee,,DEM,Edward Gallo,91,12,49,3,27
+Kent,001-002,DEM Cent Committee,,DEM,Erik T. Gulbrandsen,94,12,47,4,31
+Kent,001-002,DEM Cent Committee,,DEM,Piers Heriz-Smith,84,12,39,4,29
+Kent,001-002,DEM Cent Committee,,DEM,Ashley A. Jensen,97,12,48,3,34
+Kent,001-002,DEM Cent Committee,,DEM,Regina C. Oliver,99,13,50,3,33
+Kent,001-002,DEM Cent Committee,,DEM,Melvin S. Rapelyea,86,12,43,3,28
+Kent,001-002,DEM Cent Committee,,DEM,Pamela L. White,103,13,52,3,35
+Kent,002-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,25,5,6,0,14
+Kent,002-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,117,28,45,6,38
+Kent,002-001,Comptroller,,DEM,Brooke Elizabeth Lierman,122,25,44,6,47
+Kent,002-001,Attorney General,,DEM,Anthony G. Brown,126,27,45,6,48
+Kent,002-001,U.S. Congress,01,DEM,Victor Allen Guidice,5,0,1,1,3
+Kent,002-001,U.S. Congress,01,DEM,Dan Schwartz,82,22,25,4,31
+Kent,002-001,U.S. Congress,01,DEM,George Walish,14,1,10,0,3
+Kent,002-001,U.S. Congress,01,DEM,Randi White,32,7,10,1,14
+Kent,002-001,State Senator,36,DEM,Nivek Johnson,79,20,25,2,32
+Kent,002-001,State Senator,36,DEM,John Queen,53,11,19,4,19
+Kent,002-001,House of Delegates,36,DEM,Nevin Crouse (Caroline County),99,23,31,5,40
+Kent,002-001,House of Delegates,36,DEM,Michelle Ravert (Cecil County),90,22,29,4,35
+Kent,002-001,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),89,23,28,4,34
+Kent,002-001,County Commissioner,,DEM,Thad L. Bench,81,20,25,4,32
+Kent,002-001,County Commissioner,,DEM,John T. Carroll,89,18,33,3,35
+Kent,002-001,County Commissioner,,DEM,David Foster,50,12,16,2,20
+Kent,002-001,County Commissioner,,DEM,Sam Shoge,100,27,29,4,40
+Kent,002-001,State's Attorney,,DEM,Bryan DiGregory,120,26,40,6,48
+Kent,002-001,Clerk Circuit Court,,DEM,Sherise L. Kennard,123,27,40,6,50
+Kent,002-001,Register of Wills,,DEM,Kristi Osborn,121,27,40,6,48
+Kent,002-001,Judge Orphans' Court,,DEM,"Elroy G. Boyer, Jr.",106,22,38,6,40
+Kent,002-001,Judge Orphans' Court,,DEM,Allan W. Schauber,105,24,37,5,39
+Kent,002-001,DEM Cent Committee,,DEM,Amanda C. Fry,114,26,38,6,44
+Kent,002-001,DEM Cent Committee,,DEM,Edward Gallo,70,15,26,4,25
+Kent,002-001,DEM Cent Committee,,DEM,Erik T. Gulbrandsen,95,26,32,6,31
+Kent,002-001,DEM Cent Committee,,DEM,Piers Heriz-Smith,79,19,28,4,28
+Kent,002-001,DEM Cent Committee,,DEM,Ashley A. Jensen,82,16,29,4,33
+Kent,002-001,DEM Cent Committee,,DEM,Regina C. Oliver,84,19,31,4,30
+Kent,002-001,DEM Cent Committee,,DEM,Melvin S. Rapelyea,90,24,30,6,30
+Kent,002-001,DEM Cent Committee,,DEM,Pamela L. White,92,19,32,5,36
+Kent,003-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,46,2,14,2,28
+Kent,003-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,152,33,59,6,54
+Kent,003-001,Comptroller,,DEM,Brooke Elizabeth Lierman,169,32,58,7,72
+Kent,003-001,Attorney General,,DEM,Anthony G. Brown,166,31,60,7,68
+Kent,003-001,U.S. Congress,01,DEM,Victor Allen Guidice,14,1,10,1,2
+Kent,003-001,U.S. Congress,01,DEM,Dan Schwartz,102,23,30,4,45
+Kent,003-001,U.S. Congress,01,DEM,George Walish,12,1,4,0,7
+Kent,003-001,U.S. Congress,01,DEM,Randi White,48,8,20,2,18
+Kent,003-001,State Senator,36,DEM,Nivek Johnson,119,21,42,5,51
+Kent,003-001,State Senator,36,DEM,John Queen,74,14,30,3,27
+Kent,003-001,House of Delegates,36,DEM,Nevin Crouse (Caroline County),145,31,48,7,59
+Kent,003-001,House of Delegates,36,DEM,Michelle Ravert (Cecil County),142,29,47,7,59
+Kent,003-001,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),144,28,50,7,59
+Kent,003-001,County Commissioner,,DEM,Thad L. Bench,112,23,34,2,53
+Kent,003-001,County Commissioner,,DEM,John T. Carroll,115,19,35,5,56
+Kent,003-001,County Commissioner,,DEM,David Foster,83,16,29,4,34
+Kent,003-001,County Commissioner,,DEM,Sam Shoge,157,27,59,9,62
+Kent,003-001,State's Attorney,,DEM,Bryan DiGregory,156,29,56,7,64
+Kent,003-001,Clerk Circuit Court,,DEM,Sherise L. Kennard,173,33,61,7,72
+Kent,003-001,Register of Wills,,DEM,Kristi Osborn,169,31,59,7,72
+Kent,003-001,Judge Orphans' Court,,DEM,"Elroy G. Boyer, Jr.",157,27,57,8,65
+Kent,003-001,Judge Orphans' Court,,DEM,Allan W. Schauber,144,26,44,7,67
+Kent,003-001,DEM Cent Committee,,DEM,Amanda C. Fry,143,24,54,4,61
+Kent,003-001,DEM Cent Committee,,DEM,Edward Gallo,91,14,40,5,32
+Kent,003-001,DEM Cent Committee,,DEM,Erik T. Gulbrandsen,124,23,50,5,46
+Kent,003-001,DEM Cent Committee,,DEM,Piers Heriz-Smith,108,19,45,4,40
+Kent,003-001,DEM Cent Committee,,DEM,Ashley A. Jensen,121,22,49,4,46
+Kent,003-001,DEM Cent Committee,,DEM,Regina C. Oliver,119,21,46,5,47
+Kent,003-001,DEM Cent Committee,,DEM,Melvin S. Rapelyea,120,20,48,5,47
+Kent,003-001,DEM Cent Committee,,DEM,Pamela L. White,132,27,50,5,50
+Kent,003-002,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,14,3,1,0,10
+Kent,003-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,69,15,13,4,37
+Kent,003-002,Comptroller,,DEM,Brooke Elizabeth Lierman,73,14,12,5,42
+Kent,003-002,Attorney General,,DEM,Anthony G. Brown,79,15,13,5,46
+Kent,003-002,U.S. Congress,01,DEM,Victor Allen Guidice,8,2,5,0,1
+Kent,003-002,U.S. Congress,01,DEM,Dan Schwartz,36,5,5,3,23
+Kent,003-002,U.S. Congress,01,DEM,George Walish,4,3,0,0,1
+Kent,003-002,U.S. Congress,01,DEM,Randi White,29,7,3,2,17
+Kent,003-002,State Senator,36,DEM,Nivek Johnson,50,12,8,4,26
+Kent,003-002,State Senator,36,DEM,John Queen,34,6,6,1,21
+Kent,003-002,House of Delegates,36,DEM,Nevin Crouse (Caroline County),69,14,10,5,40
+Kent,003-002,House of Delegates,36,DEM,Michelle Ravert (Cecil County),70,15,11,5,39
+Kent,003-002,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),68,14,11,5,38
+Kent,003-002,County Commissioner,,DEM,Thad L. Bench,56,11,9,2,34
+Kent,003-002,County Commissioner,,DEM,John T. Carroll,63,13,9,4,37
+Kent,003-002,County Commissioner,,DEM,David Foster,35,8,6,3,18
+Kent,003-002,County Commissioner,,DEM,Sam Shoge,56,13,8,4,31
+Kent,003-002,State's Attorney,,DEM,Bryan DiGregory,72,15,11,5,41
+Kent,003-002,Clerk Circuit Court,,DEM,Sherise L. Kennard,76,15,11,5,45
+Kent,003-002,Register of Wills,,DEM,Kristi Osborn,73,14,11,5,43
+Kent,003-002,Judge Orphans' Court,,DEM,"Elroy G. Boyer, Jr.",74,15,13,5,41
+Kent,003-002,Judge Orphans' Court,,DEM,Allan W. Schauber,69,14,10,4,41
+Kent,003-002,DEM Cent Committee,,DEM,Amanda C. Fry,68,16,12,3,37
+Kent,003-002,DEM Cent Committee,,DEM,Edward Gallo,54,13,8,2,31
+Kent,003-002,DEM Cent Committee,,DEM,Erik T. Gulbrandsen,56,13,10,3,30
+Kent,003-002,DEM Cent Committee,,DEM,Piers Heriz-Smith,57,12,9,2,34
+Kent,003-002,DEM Cent Committee,,DEM,Ashley A. Jensen,62,14,12,3,33
+Kent,003-002,DEM Cent Committee,,DEM,Regina C. Oliver,55,15,11,3,26
+Kent,003-002,DEM Cent Committee,,DEM,Melvin S. Rapelyea,67,14,11,3,39
+Kent,003-002,DEM Cent Committee,,DEM,Pamela L. White,65,12,10,5,38
+Kent,004-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,49,23,14,1,11
+Kent,004-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,483,122,174,13,174
+Kent,004-001,Comptroller,,DEM,Brooke Elizabeth Lierman,451,119,155,10,167
+Kent,004-001,Attorney General,,DEM,Anthony G. Brown,463,122,162,11,168
+Kent,004-001,U.S. Congress,01,DEM,Victor Allen Guidice,15,5,6,0,4
+Kent,004-001,U.S. Congress,01,DEM,Dan Schwartz,324,96,101,8,119
+Kent,004-001,U.S. Congress,01,DEM,George Walish,24,7,10,1,6
+Kent,004-001,U.S. Congress,01,DEM,Randi White,115,27,42,3,43
+Kent,004-001,State Senator,36,DEM,Nivek Johnson,311,94,106,7,104
+Kent,004-001,State Senator,36,DEM,John Queen,185,51,56,7,71
+Kent,004-001,House of Delegates,36,DEM,Nevin Crouse (Caroline County),354,100,111,9,134
+Kent,004-001,House of Delegates,36,DEM,Michelle Ravert (Cecil County),353,102,110,9,132
+Kent,004-001,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),355,99,117,9,130
+Kent,004-001,County Commissioner,,DEM,Thad L. Bench,289,81,87,6,115
+Kent,004-001,County Commissioner,,DEM,John T. Carroll,326,99,95,10,122
+Kent,004-001,County Commissioner,,DEM,David Foster,248,61,100,6,81
+Kent,004-001,County Commissioner,,DEM,Sam Shoge,424,120,138,13,153
+Kent,004-001,State's Attorney,,DEM,Bryan DiGregory,437,121,148,10,158
+Kent,004-001,Clerk Circuit Court,,DEM,Sherise L. Kennard,450,126,153,10,161
+Kent,004-001,Register of Wills,,DEM,Kristi Osborn,425,116,143,9,157
+Kent,004-001,Judge Orphans' Court,,DEM,"Elroy G. Boyer, Jr.",379,103,133,8,135
+Kent,004-001,Judge Orphans' Court,,DEM,Allan W. Schauber,362,98,126,9,129
+Kent,004-001,DEM Cent Committee,,DEM,Amanda C. Fry,385,113,125,9,138
+Kent,004-001,DEM Cent Committee,,DEM,Edward Gallo,289,82,100,10,97
+Kent,004-001,DEM Cent Committee,,DEM,Erik T. Gulbrandsen,343,92,125,8,118
+Kent,004-001,DEM Cent Committee,,DEM,Piers Heriz-Smith,330,87,111,8,124
+Kent,004-001,DEM Cent Committee,,DEM,Ashley A. Jensen,340,96,113,9,122
+Kent,004-001,DEM Cent Committee,,DEM,Regina C. Oliver,336,90,112,8,126
+Kent,004-001,DEM Cent Committee,,DEM,Melvin S. Rapelyea,334,92,119,7,116
+Kent,004-001,DEM Cent Committee,,DEM,Pamela L. White,369,105,122,7,135
+Kent,004-002,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,36,9,11,3,13
+Kent,004-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,271,84,78,7,102
+Kent,004-002,Comptroller,,DEM,Brooke Elizabeth Lierman,262,79,75,7,101
+Kent,004-002,Attorney General,,DEM,Anthony G. Brown,274,85,79,7,103
+Kent,004-002,U.S. Congress,01,DEM,Victor Allen Guidice,11,5,4,0,2
+Kent,004-002,U.S. Congress,01,DEM,Dan Schwartz,162,51,44,4,63
+Kent,004-002,U.S. Congress,01,DEM,George Walish,11,4,5,0,2
+Kent,004-002,U.S. Congress,01,DEM,Randi White,86,24,23,5,34
+Kent,004-002,State Senator,36,DEM,Nivek Johnson,174,48,50,4,72
+Kent,004-002,State Senator,36,DEM,John Queen,124,43,32,6,43
+Kent,004-002,House of Delegates,36,DEM,Nevin Crouse (Caroline County),219,71,54,6,88
+Kent,004-002,House of Delegates,36,DEM,Michelle Ravert (Cecil County),218,70,54,6,88
+Kent,004-002,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),217,70,52,6,89
+Kent,004-002,County Commissioner,,DEM,Thad L. Bench,181,53,53,4,71
+Kent,004-002,County Commissioner,,DEM,John T. Carroll,174,52,44,6,72
+Kent,004-002,County Commissioner,,DEM,David Foster,134,35,44,3,52
+Kent,004-002,County Commissioner,,DEM,Sam Shoge,246,79,61,8,98
+Kent,004-002,State's Attorney,,DEM,Bryan DiGregory,253,78,68,7,100
+Kent,004-002,Clerk Circuit Court,,DEM,Sherise L. Kennard,264,81,72,8,103
+Kent,004-002,Register of Wills,,DEM,Kristi Osborn,250,77,67,7,99
+Kent,004-002,Judge Orphans' Court,,DEM,"Elroy G. Boyer, Jr.",230,73,64,7,86
+Kent,004-002,Judge Orphans' Court,,DEM,Allan W. Schauber,215,65,55,7,88
+Kent,004-002,DEM Cent Committee,,DEM,Amanda C. Fry,219,63,61,8,87
+Kent,004-002,DEM Cent Committee,,DEM,Edward Gallo,156,41,47,6,62
+Kent,004-002,DEM Cent Committee,,DEM,Erik T. Gulbrandsen,177,54,49,7,67
+Kent,004-002,DEM Cent Committee,,DEM,Piers Heriz-Smith,175,52,50,5,68
+Kent,004-002,DEM Cent Committee,,DEM,Ashley A. Jensen,183,51,52,7,73
+Kent,004-002,DEM Cent Committee,,DEM,Regina C. Oliver,175,50,49,6,70
+Kent,004-002,DEM Cent Committee,,DEM,Melvin S. Rapelyea,185,56,48,6,75
+Kent,004-002,DEM Cent Committee,,DEM,Pamela L. White,210,63,60,9,78
+Kent,005-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,48,4,17,0,27
+Kent,005-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,189,46,69,4,70
+Kent,005-001,Comptroller,,DEM,Brooke Elizabeth Lierman,192,42,70,3,77
+Kent,005-001,Attorney General,,DEM,Anthony G. Brown,191,42,69,3,77
+Kent,005-001,U.S. Congress,01,DEM,Victor Allen Guidice,10,1,5,0,4
+Kent,005-001,U.S. Congress,01,DEM,Dan Schwartz,137,26,45,2,64
+Kent,005-001,U.S. Congress,01,DEM,George Walish,7,0,4,0,3
+Kent,005-001,U.S. Congress,01,DEM,Randi White,55,19,20,2,14
+Kent,005-001,State Senator,36,DEM,Nivek Johnson,132,34,42,0,56
+Kent,005-001,State Senator,36,DEM,John Queen,74,15,25,3,31
+Kent,005-001,House of Delegates,36,DEM,Nevin Crouse (Caroline County),167,37,56,3,71
+Kent,005-001,House of Delegates,36,DEM,Michelle Ravert (Cecil County),167,35,56,3,73
+Kent,005-001,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),164,36,55,3,70
+Kent,005-001,County Commissioner,,DEM,Thad L. Bench,125,31,34,1,59
+Kent,005-001,County Commissioner,,DEM,John T. Carroll,155,38,49,2,66
+Kent,005-001,County Commissioner,,DEM,David Foster,79,13,26,0,40
+Kent,005-001,County Commissioner,,DEM,Sam Shoge,159,34,54,3,68
+Kent,005-001,State's Attorney,,DEM,Bryan DiGregory,184,46,59,2,77
+Kent,005-001,Clerk Circuit Court,,DEM,Sherise L. Kennard,198,46,69,3,80
+Kent,005-001,Register of Wills,,DEM,Kristi Osborn,200,44,69,3,84
+Kent,005-001,Judge Orphans' Court,,DEM,"Elroy G. Boyer, Jr.",179,39,58,3,79
+Kent,005-001,Judge Orphans' Court,,DEM,Allan W. Schauber,162,38,50,2,72
+Kent,005-001,DEM Cent Committee,,DEM,Amanda C. Fry,161,38,56,2,65
+Kent,005-001,DEM Cent Committee,,DEM,Edward Gallo,126,28,43,3,52
+Kent,005-001,DEM Cent Committee,,DEM,Erik T. Gulbrandsen,135,31,47,1,56
+Kent,005-001,DEM Cent Committee,,DEM,Piers Heriz-Smith,123,29,43,1,50
+Kent,005-001,DEM Cent Committee,,DEM,Ashley A. Jensen,148,36,50,2,60
+Kent,005-001,DEM Cent Committee,,DEM,Regina C. Oliver,147,34,51,2,60
+Kent,005-001,DEM Cent Committee,,DEM,Melvin S. Rapelyea,121,28,42,1,50
+Kent,005-001,DEM Cent Committee,,DEM,Pamela L. White,144,38,47,3,56
+Kent,006-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,28,4,5,1,18
+Kent,006-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,151,37,59,4,51
+Kent,006-001,Comptroller,,DEM,Brooke Elizabeth Lierman,156,35,60,5,56
+Kent,006-001,Attorney General,,DEM,Anthony G. Brown,154,32,62,4,56
+Kent,006-001,U.S. Congress,01,DEM,Victor Allen Guidice,12,3,5,1,3
+Kent,006-001,U.S. Congress,01,DEM,Dan Schwartz,85,24,31,1,29
+Kent,006-001,U.S. Congress,01,DEM,George Walish,18,1,9,1,7
+Kent,006-001,U.S. Congress,01,DEM,Randi White,44,7,11,1,25
+Kent,006-001,State Senator,36,DEM,Nivek Johnson,101,29,30,3,39
+Kent,006-001,State Senator,36,DEM,John Queen,67,12,28,2,25
+Kent,006-001,House of Delegates,36,DEM,Nevin Crouse (Caroline County),139,31,50,4,54
+Kent,006-001,House of Delegates,36,DEM,Michelle Ravert (Cecil County),136,31,48,4,53
+Kent,006-001,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),129,29,44,4,52
+Kent,006-001,County Commissioner,,DEM,Thad L. Bench,107,30,34,2,41
+Kent,006-001,County Commissioner,,DEM,John T. Carroll,115,30,38,3,44
+Kent,006-001,County Commissioner,,DEM,David Foster,80,15,41,1,23
+Kent,006-001,County Commissioner,,DEM,Sam Shoge,121,28,45,2,46
+Kent,006-001,State's Attorney,,DEM,Bryan DiGregory,149,34,57,4,54
+Kent,006-001,Clerk Circuit Court,,DEM,Sherise L. Kennard,156,35,60,4,57
+Kent,006-001,Register of Wills,,DEM,Kristi Osborn,152,34,59,4,55
+Kent,006-001,Judge Orphans' Court,,DEM,"Elroy G. Boyer, Jr.",137,32,53,3,49
+Kent,006-001,Judge Orphans' Court,,DEM,Allan W. Schauber,139,31,52,4,52
+Kent,006-001,DEM Cent Committee,,DEM,Amanda C. Fry,132,32,48,3,49
+Kent,006-001,DEM Cent Committee,,DEM,Edward Gallo,101,20,43,2,36
+Kent,006-001,DEM Cent Committee,,DEM,Erik T. Gulbrandsen,120,25,45,1,49
+Kent,006-001,DEM Cent Committee,,DEM,Piers Heriz-Smith,109,25,40,2,42
+Kent,006-001,DEM Cent Committee,,DEM,Ashley A. Jensen,115,25,42,3,45
+Kent,006-001,DEM Cent Committee,,DEM,Regina C. Oliver,112,27,42,2,41
+Kent,006-001,DEM Cent Committee,,DEM,Melvin S. Rapelyea,106,23,46,1,36
+Kent,006-001,DEM Cent Committee,,DEM,Pamela L. White,121,29,46,3,43
+Kent,007-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,27,5,9,1,12
+Kent,007-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,204,61,73,4,66
+Kent,007-001,Comptroller,,DEM,Brooke Elizabeth Lierman,211,64,77,6,64
+Kent,007-001,Attorney General,,DEM,Anthony G. Brown,210,64,75,6,65
+Kent,007-001,U.S. Congress,01,DEM,Victor Allen Guidice,7,2,5,0,0
+Kent,007-001,U.S. Congress,01,DEM,Dan Schwartz,135,40,46,5,44
+Kent,007-001,U.S. Congress,01,DEM,George Walish,8,0,4,0,4
+Kent,007-001,U.S. Congress,01,DEM,Randi White,62,20,16,0,26
+Kent,007-001,State Senator,36,DEM,Nivek Johnson,128,38,51,2,37
+Kent,007-001,State Senator,36,DEM,John Queen,96,24,27,4,41
+Kent,007-001,House of Delegates,36,DEM,Nevin Crouse (Caroline County),172,53,55,4,60
+Kent,007-001,House of Delegates,36,DEM,Michelle Ravert (Cecil County),169,52,54,4,59
+Kent,007-001,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),170,51,56,5,58
+Kent,007-001,County Commissioner,,DEM,Thad L. Bench,147,45,52,4,46
+Kent,007-001,County Commissioner,,DEM,John T. Carroll,156,47,59,4,46
+Kent,007-001,County Commissioner,,DEM,David Foster,102,25,36,1,40
+Kent,007-001,County Commissioner,,DEM,Sam Shoge,200,60,72,4,64
+Kent,007-001,State's Attorney,,DEM,Bryan DiGregory,208,63,76,5,64
+Kent,007-001,Clerk Circuit Court,,DEM,Sherise L. Kennard,215,65,76,6,68
+Kent,007-001,Register of Wills,,DEM,Kristi Osborn,210,64,73,6,67
+Kent,007-001,Judge Orphans' Court,,DEM,"Elroy G. Boyer, Jr.",176,53,65,5,53
+Kent,007-001,Judge Orphans' Court,,DEM,Allan W. Schauber,180,56,62,3,59
+Kent,007-001,DEM Cent Committee,,DEM,Amanda C. Fry,178,57,61,4,56
+Kent,007-001,DEM Cent Committee,,DEM,Edward Gallo,120,39,42,3,36
+Kent,007-001,DEM Cent Committee,,DEM,Erik T. Gulbrandsen,160,50,55,4,51
+Kent,007-001,DEM Cent Committee,,DEM,Piers Heriz-Smith,138,39,51,2,46
+Kent,007-001,DEM Cent Committee,,DEM,Ashley A. Jensen,157,48,54,3,52
+Kent,007-001,DEM Cent Committee,,DEM,Regina C. Oliver,151,46,49,3,53
+Kent,007-001,DEM Cent Committee,,DEM,Melvin S. Rapelyea,152,44,55,3,50
+Kent,007-001,DEM Cent Committee,,DEM,Pamela L. White,160,47,57,3,53
+Kent,001-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",8,0,2,0,6
+Kent,001-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,0,0,0,0,0
+Kent,001-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,48,3,5,0,40
+Kent,001-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",56,8,3,1,44
+Kent,001-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Kent,001-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,0,0,0,0,0
+Kent,001-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,0,0,0,0,0
+Kent,001-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",5,0,1,0,4
+Kent,001-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,0,0,0,0,0
+Kent,001-001,Comptroller,,REP,Sonya Dunn,95,12,10,0,73
+Kent,001-001,Attorney General,,REP,"James B. Rutledge, III",95,12,10,0,73
+Kent,001-001,U.S. Congress,01,REP,Chris Bruneau,14,4,3,0,7
+Kent,001-001,U.S. Congress,01,REP,Andy Harris,102,8,7,1,86
+Kent,001-001,State Senator,36,REP,Steve Hershey,101,12,10,1,78
+Kent,001-001,House of Delegates,36,REP,Jeff Ghrist (Caroline County),91,12,8,1,70
+Kent,001-001,House of Delegates,36,REP,Jay A. Jacobs (Kent County),97,12,10,0,75
+Kent,001-001,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),90,12,8,0,70
+Kent,001-001,County Commissioner,,REP,Ron Fithian,83,8,8,0,67
+Kent,001-001,County Commissioner,,REP,Albert Nickerson,87,10,9,1,67
+Kent,001-001,County Commissioner,,REP,John F. Price,84,6,7,0,71
+Kent,001-001,State's Attorney,,REP,Matt Crouch,95,12,10,0,73
+Kent,001-001,Judge Orphans' Court,,REP,Joseph L. Holt,89,12,10,0,67
+Kent,001-001,Sheriff,,REP,"Dennis W. Hickman, Jr.",106,12,10,1,83
+Kent,001-001,REP Cent Committee,,REP,Benjamin F. Ray,82,8,9,0,65
+Kent,001-001,REP Cent Committee,,REP,Mariam Azra Satchell,80,8,8,0,64
+Kent,001-001,REP Cent Committee,,REP,Dawn P. Sutton,89,10,9,0,70
+Kent,001-001,REP Cent Committee,,REP,Leonard A. Thompson,85,8,8,0,69
+Kent,001-002,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",15,1,6,0,8
+Kent,001-002,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,3,0,1,0,2
+Kent,001-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,62,7,7,1,47
+Kent,001-002,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",48,1,10,0,37
+Kent,001-002,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,1,0,0,0,1
+Kent,001-002,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,3,0,1,0,2
+Kent,001-002,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,2,0,2,0,0
+Kent,001-002,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",4,0,1,0,3
+Kent,001-002,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,3,0,1,0,2
+Kent,001-002,Comptroller,,REP,Sonya Dunn,108,9,18,1,80
+Kent,001-002,Attorney General,,REP,"James B. Rutledge, III",106,9,18,1,78
+Kent,001-002,U.S. Congress,01,REP,Chris Bruneau,34,2,12,1,19
+Kent,001-002,U.S. Congress,01,REP,Andy Harris,106,7,16,1,82
+Kent,001-002,State Senator,36,REP,Steve Hershey,118,9,20,1,88
+Kent,001-002,House of Delegates,36,REP,Jeff Ghrist (Caroline County),102,9,16,1,76
+Kent,001-002,House of Delegates,36,REP,Jay A. Jacobs (Kent County),123,9,22,1,91
+Kent,001-002,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),101,9,16,1,75
+Kent,001-002,County Commissioner,,REP,Ron Fithian,103,8,18,1,76
+Kent,001-002,County Commissioner,,REP,Albert Nickerson,109,9,19,1,80
+Kent,001-002,County Commissioner,,REP,John F. Price,108,8,21,1,78
+Kent,001-002,State's Attorney,,REP,Matt Crouch,112,9,18,1,84
+Kent,001-002,Judge Orphans' Court,,REP,Joseph L. Holt,105,9,18,1,77
+Kent,001-002,Sheriff,,REP,"Dennis W. Hickman, Jr.",121,9,21,1,90
+Kent,001-002,REP Cent Committee,,REP,Benjamin F. Ray,96,7,17,1,71
+Kent,001-002,REP Cent Committee,,REP,Mariam Azra Satchell,88,5,14,1,68
+Kent,001-002,REP Cent Committee,,REP,Dawn P. Sutton,107,9,18,1,79
+Kent,001-002,REP Cent Committee,,REP,Leonard A. Thompson,91,7,13,0,71
+Kent,002-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",8,1,3,0,4
+Kent,002-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,2,1,1,0,0
+Kent,002-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,51,9,5,0,37
+Kent,002-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",83,12,7,0,64
+Kent,002-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,1,0,0,0,1
+Kent,002-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,18,6,0,0,12
+Kent,002-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,1,0,1,0,0
+Kent,002-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",2,0,0,0,2
+Kent,002-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,4,0,0,0,4
+Kent,002-001,Comptroller,,REP,Sonya Dunn,136,24,12,0,100
+Kent,002-001,Attorney General,,REP,"James B. Rutledge, III",134,23,13,0,98
+Kent,002-001,U.S. Congress,01,REP,Chris Bruneau,30,4,3,0,23
+Kent,002-001,U.S. Congress,01,REP,Andy Harris,148,25,17,1,105
+Kent,002-001,State Senator,36,REP,Steve Hershey,153,26,18,1,108
+Kent,002-001,House of Delegates,36,REP,Jeff Ghrist (Caroline County),127,26,10,0,91
+Kent,002-001,House of Delegates,36,REP,Jay A. Jacobs (Kent County),158,26,17,1,114
+Kent,002-001,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),132,26,10,1,95
+Kent,002-001,County Commissioner,,REP,Ron Fithian,130,26,11,1,92
+Kent,002-001,County Commissioner,,REP,Albert Nickerson,147,25,16,1,105
+Kent,002-001,County Commissioner,,REP,John F. Price,133,23,15,1,94
+Kent,002-001,State's Attorney,,REP,Matt Crouch,146,26,12,1,107
+Kent,002-001,Judge Orphans' Court,,REP,Joseph L. Holt,141,24,15,0,102
+Kent,002-001,Sheriff,,REP,"Dennis W. Hickman, Jr.",156,25,18,1,112
+Kent,002-001,REP Cent Committee,,REP,Benjamin F. Ray,111,22,9,0,80
+Kent,002-001,REP Cent Committee,,REP,Mariam Azra Satchell,105,22,9,0,74
+Kent,002-001,REP Cent Committee,,REP,Dawn P. Sutton,132,25,14,0,93
+Kent,002-001,REP Cent Committee,,REP,Leonard A. Thompson,114,23,10,0,81
+Kent,003-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",16,2,5,0,9
+Kent,003-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,1,0,0,0,1
+Kent,003-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,48,7,2,2,37
+Kent,003-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",56,9,15,3,29
+Kent,003-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,2,2,0,0,0
+Kent,003-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,17,4,4,1,8
+Kent,003-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,0,0,0,0,0
+Kent,003-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",2,1,1,0,0
+Kent,003-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,5,1,0,0,4
+Kent,003-001,Comptroller,,REP,Sonya Dunn,116,23,18,4,71
+Kent,003-001,Attorney General,,REP,"James B. Rutledge, III",115,22,18,4,71
+Kent,003-001,U.S. Congress,01,REP,Chris Bruneau,35,5,10,1,19
+Kent,003-001,U.S. Congress,01,REP,Andy Harris,117,22,19,5,71
+Kent,003-001,State Senator,36,REP,Steve Hershey,119,23,17,4,75
+Kent,003-001,House of Delegates,36,REP,Jeff Ghrist (Caroline County),113,23,16,4,70
+Kent,003-001,House of Delegates,36,REP,Jay A. Jacobs (Kent County),131,24,22,5,80
+Kent,003-001,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),112,22,16,4,70
+Kent,003-001,County Commissioner,,REP,Ron Fithian,113,22,19,6,66
+Kent,003-001,County Commissioner,,REP,Albert Nickerson,116,22,20,6,68
+Kent,003-001,County Commissioner,,REP,John F. Price,120,24,21,5,70
+Kent,003-001,State's Attorney,,REP,Matt Crouch,125,26,18,6,75
+Kent,003-001,Judge Orphans' Court,,REP,Joseph L. Holt,117,24,18,4,71
+Kent,003-001,Sheriff,,REP,"Dennis W. Hickman, Jr.",132,25,19,7,81
+Kent,003-001,REP Cent Committee,,REP,Benjamin F. Ray,99,20,16,3,60
+Kent,003-001,REP Cent Committee,,REP,Mariam Azra Satchell,100,20,17,3,60
+Kent,003-001,REP Cent Committee,,REP,Dawn P. Sutton,116,21,19,3,73
+Kent,003-001,REP Cent Committee,,REP,Leonard A. Thompson,99,21,16,2,60
+Kent,003-002,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",2,0,0,0,2
+Kent,003-002,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,0,0,0,0,0
+Kent,003-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,16,3,2,0,11
+Kent,003-002,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",20,0,2,0,18
+Kent,003-002,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Kent,003-002,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,3,0,0,0,3
+Kent,003-002,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,0,0,0,0,0
+Kent,003-002,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",2,0,0,0,2
+Kent,003-002,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,0,0,0,0,0
+Kent,003-002,Comptroller,,REP,Sonya Dunn,34,1,3,0,30
+Kent,003-002,Attorney General,,REP,"James B. Rutledge, III",36,1,3,0,32
+Kent,003-002,U.S. Congress,01,REP,Chris Bruneau,8,1,0,0,7
+Kent,003-002,U.S. Congress,01,REP,Andy Harris,35,2,4,0,29
+Kent,003-002,State Senator,36,REP,Steve Hershey,36,1,3,0,32
+Kent,003-002,House of Delegates,36,REP,Jeff Ghrist (Caroline County),36,1,3,0,32
+Kent,003-002,House of Delegates,36,REP,Jay A. Jacobs (Kent County),37,2,3,0,32
+Kent,003-002,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),35,1,3,0,31
+Kent,003-002,County Commissioner,,REP,Ron Fithian,30,2,2,0,26
+Kent,003-002,County Commissioner,,REP,Albert Nickerson,39,2,3,0,34
+Kent,003-002,County Commissioner,,REP,John F. Price,31,2,2,0,27
+Kent,003-002,State's Attorney,,REP,Matt Crouch,36,1,3,0,32
+Kent,003-002,Judge Orphans' Court,,REP,Joseph L. Holt,35,1,3,0,31
+Kent,003-002,Sheriff,,REP,"Dennis W. Hickman, Jr.",38,1,3,0,34
+Kent,003-002,REP Cent Committee,,REP,Benjamin F. Ray,28,2,2,0,24
+Kent,003-002,REP Cent Committee,,REP,Mariam Azra Satchell,27,1,2,0,24
+Kent,003-002,REP Cent Committee,,REP,Dawn P. Sutton,32,1,3,0,28
+Kent,003-002,REP Cent Committee,,REP,Leonard A. Thompson,29,1,2,0,26
+Kent,004-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",18,4,5,0,9
+Kent,004-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,3,2,1,0,0
+Kent,004-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,56,19,11,0,26
+Kent,004-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",68,15,19,0,34
+Kent,004-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,2,1,0,0,1
+Kent,004-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,21,10,4,1,6
+Kent,004-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,1,1,0,0,0
+Kent,004-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",3,0,0,0,3
+Kent,004-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,4,0,3,0,1
+Kent,004-001,Comptroller,,REP,Sonya Dunn,146,47,37,0,62
+Kent,004-001,Attorney General,,REP,"James B. Rutledge, III",144,47,34,0,63
+Kent,004-001,U.S. Congress,01,REP,Chris Bruneau,48,18,14,1,15
+Kent,004-001,U.S. Congress,01,REP,Andy Harris,125,36,29,0,60
+Kent,004-001,State Senator,36,REP,Steve Hershey,158,51,38,0,69
+Kent,004-001,House of Delegates,36,REP,Jeff Ghrist (Caroline County),132,47,28,0,57
+Kent,004-001,House of Delegates,36,REP,Jay A. Jacobs (Kent County),161,49,43,0,69
+Kent,004-001,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),137,46,29,0,62
+Kent,004-001,County Commissioner,,REP,Ron Fithian,120,35,31,1,53
+Kent,004-001,County Commissioner,,REP,Albert Nickerson,128,40,36,0,52
+Kent,004-001,County Commissioner,,REP,John F. Price,118,38,34,0,46
+Kent,004-001,State's Attorney,,REP,Matt Crouch,151,50,37,1,63
+Kent,004-001,Judge Orphans' Court,,REP,Joseph L. Holt,151,50,37,0,64
+Kent,004-001,Sheriff,,REP,"Dennis W. Hickman, Jr.",163,52,44,0,67
+Kent,004-001,REP Cent Committee,,REP,Benjamin F. Ray,125,39,31,0,55
+Kent,004-001,REP Cent Committee,,REP,Mariam Azra Satchell,127,42,31,1,53
+Kent,004-001,REP Cent Committee,,REP,Dawn P. Sutton,142,43,36,1,62
+Kent,004-001,REP Cent Committee,,REP,Leonard A. Thompson,124,40,30,0,54
+Kent,004-002,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",5,0,1,1,3
+Kent,004-002,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,0,0,0,0,0
+Kent,004-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,30,10,1,1,18
+Kent,004-002,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",27,10,3,1,13
+Kent,004-002,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,2,2,0,0,0
+Kent,004-002,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,13,6,0,0,7
+Kent,004-002,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,0,0,0,0,0
+Kent,004-002,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",2,0,2,0,0
+Kent,004-002,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,2,2,0,0,0
+Kent,004-002,Comptroller,,REP,Sonya Dunn,64,24,4,3,33
+Kent,004-002,Attorney General,,REP,"James B. Rutledge, III",61,23,4,2,32
+Kent,004-002,U.S. Congress,01,REP,Chris Bruneau,21,5,6,1,9
+Kent,004-002,U.S. Congress,01,REP,Andy Harris,62,24,3,2,33
+Kent,004-002,State Senator,36,REP,Steve Hershey,70,24,4,3,39
+Kent,004-002,House of Delegates,36,REP,Jeff Ghrist (Caroline County),62,21,3,3,35
+Kent,004-002,House of Delegates,36,REP,Jay A. Jacobs (Kent County),70,23,5,3,39
+Kent,004-002,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),62,22,1,3,36
+Kent,004-002,County Commissioner,,REP,Ron Fithian,62,20,6,3,33
+Kent,004-002,County Commissioner,,REP,Albert Nickerson,62,20,7,1,34
+Kent,004-002,County Commissioner,,REP,John F. Price,59,19,6,3,31
+Kent,004-002,State's Attorney,,REP,Matt Crouch,68,25,5,2,36
+Kent,004-002,Judge Orphans' Court,,REP,Joseph L. Holt,65,22,5,2,36
+Kent,004-002,Sheriff,,REP,"Dennis W. Hickman, Jr.",73,26,6,3,38
+Kent,004-002,REP Cent Committee,,REP,Benjamin F. Ray,47,18,2,1,26
+Kent,004-002,REP Cent Committee,,REP,Mariam Azra Satchell,53,19,5,1,28
+Kent,004-002,REP Cent Committee,,REP,Dawn P. Sutton,60,22,3,3,32
+Kent,004-002,REP Cent Committee,,REP,Leonard A. Thompson,51,19,3,2,27
+Kent,005-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",22,1,7,0,14
+Kent,005-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,8,2,1,2,3
+Kent,005-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,74,5,9,0,60
+Kent,005-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",111,7,8,3,93
+Kent,005-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,2,1,0,0,1
+Kent,005-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,31,4,1,1,25
+Kent,005-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,5,0,1,0,4
+Kent,005-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",8,0,0,0,8
+Kent,005-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,2,0,0,0,2
+Kent,005-001,Comptroller,,REP,Sonya Dunn,219,17,25,5,172
+Kent,005-001,Attorney General,,REP,"James B. Rutledge, III",217,15,24,5,173
+Kent,005-001,U.S. Congress,01,REP,Chris Bruneau,50,3,9,2,36
+Kent,005-001,U.S. Congress,01,REP,Andy Harris,221,18,20,5,178
+Kent,005-001,State Senator,36,REP,Steve Hershey,237,16,25,5,191
+Kent,005-001,House of Delegates,36,REP,Jeff Ghrist (Caroline County),221,14,23,6,178
+Kent,005-001,House of Delegates,36,REP,Jay A. Jacobs (Kent County),247,16,28,7,196
+Kent,005-001,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),211,16,20,6,169
+Kent,005-001,County Commissioner,,REP,Ron Fithian,242,20,22,7,193
+Kent,005-001,County Commissioner,,REP,Albert Nickerson,187,18,23,7,139
+Kent,005-001,County Commissioner,,REP,John F. Price,179,16,26,6,131
+Kent,005-001,State's Attorney,,REP,Matt Crouch,252,18,27,6,201
+Kent,005-001,Judge Orphans' Court,,REP,Joseph L. Holt,230,19,27,6,178
+Kent,005-001,Sheriff,,REP,"Dennis W. Hickman, Jr.",254,20,28,7,199
+Kent,005-001,REP Cent Committee,,REP,Benjamin F. Ray,173,12,18,5,138
+Kent,005-001,REP Cent Committee,,REP,Mariam Azra Satchell,168,12,19,5,132
+Kent,005-001,REP Cent Committee,,REP,Dawn P. Sutton,221,18,24,7,172
+Kent,005-001,REP Cent Committee,,REP,Leonard A. Thompson,169,14,19,5,131
+Kent,006-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",8,1,3,0,4
+Kent,006-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,1,0,1,0,0
+Kent,006-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,43,11,4,1,27
+Kent,006-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",67,14,8,3,42
+Kent,006-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,0,0,0,0,0
+Kent,006-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,5,2,1,0,2
+Kent,006-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,1,1,0,0,0
+Kent,006-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",2,1,0,0,1
+Kent,006-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,5,1,1,1,2
+Kent,006-001,Comptroller,,REP,Sonya Dunn,100,21,19,3,57
+Kent,006-001,Attorney General,,REP,"James B. Rutledge, III",107,21,20,4,62
+Kent,006-001,U.S. Congress,01,REP,Chris Bruneau,25,5,5,1,14
+Kent,006-001,U.S. Congress,01,REP,Andy Harris,108,24,17,4,63
+Kent,006-001,State Senator,36,REP,Steve Hershey,116,26,20,5,65
+Kent,006-001,House of Delegates,36,REP,Jeff Ghrist (Caroline County),103,20,18,4,61
+Kent,006-001,House of Delegates,36,REP,Jay A. Jacobs (Kent County),124,27,24,5,68
+Kent,006-001,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),106,23,17,5,61
+Kent,006-001,County Commissioner,,REP,Ron Fithian,108,23,19,4,62
+Kent,006-001,County Commissioner,,REP,Albert Nickerson,92,23,17,3,49
+Kent,006-001,County Commissioner,,REP,John F. Price,99,27,18,3,51
+Kent,006-001,State's Attorney,,REP,Matt Crouch,112,22,21,5,64
+Kent,006-001,Judge Orphans' Court,,REP,Joseph L. Holt,103,21,22,3,57
+Kent,006-001,Sheriff,,REP,"Dennis W. Hickman, Jr.",120,25,22,5,68
+Kent,006-001,REP Cent Committee,,REP,Benjamin F. Ray,86,18,15,4,49
+Kent,006-001,REP Cent Committee,,REP,Mariam Azra Satchell,83,18,14,3,48
+Kent,006-001,REP Cent Committee,,REP,Dawn P. Sutton,109,22,18,4,65
+Kent,006-001,REP Cent Committee,,REP,Leonard A. Thompson,81,18,14,3,46
+Kent,007-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",8,2,2,0,4
+Kent,007-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,1,1,0,0,0
+Kent,007-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,28,11,5,1,11
+Kent,007-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",42,13,5,2,22
+Kent,007-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,2,0,2,0,0
+Kent,007-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,16,6,2,1,7
+Kent,007-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,1,1,0,0,0
+Kent,007-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",3,1,1,1,0
+Kent,007-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,4,1,2,0,1
+Kent,007-001,Comptroller,,REP,Sonya Dunn,85,30,17,3,35
+Kent,007-001,Attorney General,,REP,"James B. Rutledge, III",88,29,18,3,38
+Kent,007-001,U.S. Congress,01,REP,Chris Bruneau,29,12,6,1,10
+Kent,007-001,U.S. Congress,01,REP,Andy Harris,81,25,14,3,39
+Kent,007-001,State Senator,36,REP,Steve Hershey,91,32,19,3,37
+Kent,007-001,House of Delegates,36,REP,Jeff Ghrist (Caroline County),83,32,16,3,32
+Kent,007-001,House of Delegates,36,REP,Jay A. Jacobs (Kent County),97,33,19,4,41
+Kent,007-001,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),81,32,17,2,30
+Kent,007-001,County Commissioner,,REP,Ron Fithian,84,32,18,3,31
+Kent,007-001,County Commissioner,,REP,Albert Nickerson,89,33,18,3,35
+Kent,007-001,County Commissioner,,REP,John F. Price,99,34,19,4,42
+Kent,007-001,State's Attorney,,REP,Matt Crouch,86,31,17,3,35
+Kent,007-001,Judge Orphans' Court,,REP,Joseph L. Holt,89,31,18,2,38
+Kent,007-001,Sheriff,,REP,"Dennis W. Hickman, Jr.",102,34,20,4,44
+Kent,007-001,REP Cent Committee,,REP,Benjamin F. Ray,74,30,14,2,28
+Kent,007-001,REP Cent Committee,,REP,Mariam Azra Satchell,73,27,15,2,29
+Kent,007-001,REP Cent Committee,,REP,Dawn P. Sutton,80,29,14,2,35
+Kent,007-001,REP Cent Committee,,REP,Leonard A. Thompson,74,29,14,2,29

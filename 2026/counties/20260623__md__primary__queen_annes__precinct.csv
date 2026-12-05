@@ -1,0 +1,826 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Queen Anne's,001-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,20,2,5,2,11
+Queen Anne's,001-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,56,3,16,6,31
+Queen Anne's,001-001,Comptroller,,DEM,Brooke Elizabeth Lierman,58,5,14,7,32
+Queen Anne's,001-001,Attorney General,,DEM,Anthony G. Brown,60,4,15,6,35
+Queen Anne's,001-001,U.S. Congress,01,DEM,Victor Allen Guidice,8,0,3,0,5
+Queen Anne's,001-001,U.S. Congress,01,DEM,Dan Schwartz,43,5,11,5,22
+Queen Anne's,001-001,U.S. Congress,01,DEM,George Walish,1,0,0,0,1
+Queen Anne's,001-001,U.S. Congress,01,DEM,Randi White,13,0,1,2,10
+Queen Anne's,001-001,State Senator,36,DEM,Nivek Johnson,30,2,7,5,16
+Queen Anne's,001-001,State Senator,36,DEM,John Queen,37,3,9,3,22
+Queen Anne's,001-001,House of Delegates,36,DEM,Nevin Crouse (Caroline County),45,4,9,5,27
+Queen Anne's,001-001,House of Delegates,36,DEM,Michelle Ravert (Cecil County),48,5,9,5,29
+Queen Anne's,001-001,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),56,4,12,6,34
+Queen Anne's,001-001,County Commissioner At Large,,DEM,Liz Filter,53,3,14,5,31
+Queen Anne's,001-001,County Commissioner,002,DEM,Andrea Alduino,51,5,9,5,32
+Queen Anne's,001-001,Judge Orphans' Court,,DEM,Don McKeough,43,5,8,5,25
+Queen Anne's,001-001,Judge Orphans' Court,,DEM,Barry A. Schwartz,48,4,11,3,30
+Queen Anne's,001-001,Judge Orphans' Court,,DEM,Jeff H. Starling,44,4,11,5,24
+Queen Anne's,001-001,DEM Cent Committee,,DEM,Frank William Alduino,28,3,3,4,18
+Queen Anne's,001-001,DEM Cent Committee,,DEM,Deborah A. Collins-Krueger,42,3,6,6,27
+Queen Anne's,001-001,DEM Cent Committee,,DEM,Christina Hynson Esters,31,3,5,3,20
+Queen Anne's,001-001,DEM Cent Committee,,DEM,Joshua Cardell Freeman,41,3,8,7,23
+Queen Anne's,001-001,DEM Cent Committee,,DEM,Peter Hobby,28,3,5,3,17
+Queen Anne's,001-001,DEM Cent Committee,,DEM,Sonseeahray S. Kelly,31,3,6,4,18
+Queen Anne's,001-001,DEM Cent Committee,,DEM,Lynn Mason,40,4,7,4,25
+Queen Anne's,001-001,DEM Cent Committee,,DEM,Michael Morgan,28,2,4,3,19
+Queen Anne's,001-001,DEM Cent Committee,,DEM,Barry A. Schwartz,32,3,4,3,22
+Queen Anne's,001-001,DEM Cent Committee,,DEM,Crystal Woodward,44,5,10,5,24
+Queen Anne's,002-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,54,6,25,2,21
+Queen Anne's,002-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,206,38,83,6,79
+Queen Anne's,002-001,Comptroller,,DEM,Brooke Elizabeth Lierman,226,38,93,8,87
+Queen Anne's,002-001,Attorney General,,DEM,Anthony G. Brown,227,39,93,8,87
+Queen Anne's,002-001,U.S. Congress,01,DEM,Victor Allen Guidice,19,3,8,1,7
+Queen Anne's,002-001,U.S. Congress,01,DEM,Dan Schwartz,144,25,61,3,55
+Queen Anne's,002-001,U.S. Congress,01,DEM,George Walish,16,1,4,3,8
+Queen Anne's,002-001,U.S. Congress,01,DEM,Randi White,58,10,27,1,20
+Queen Anne's,002-001,State Senator,36,DEM,Nivek Johnson,150,25,58,4,63
+Queen Anne's,002-001,State Senator,36,DEM,John Queen,90,17,37,4,32
+Queen Anne's,002-001,House of Delegates,36,DEM,Nevin Crouse (Caroline County),191,37,71,8,75
+Queen Anne's,002-001,House of Delegates,36,DEM,Michelle Ravert (Cecil County),193,37,70,8,78
+Queen Anne's,002-001,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),222,36,88,8,90
+Queen Anne's,002-001,County Commissioner At Large,,DEM,Liz Filter,211,36,82,8,85
+Queen Anne's,002-001,County Commissioner,002,DEM,Andrea Alduino,203,36,76,8,83
+Queen Anne's,002-001,Judge Orphans' Court,,DEM,Don McKeough,183,28,76,5,74
+Queen Anne's,002-001,Judge Orphans' Court,,DEM,Barry A. Schwartz,191,32,73,7,79
+Queen Anne's,002-001,Judge Orphans' Court,,DEM,Jeff H. Starling,182,30,72,4,76
+Queen Anne's,002-001,DEM Cent Committee,,DEM,Frank William Alduino,143,30,49,2,62
+Queen Anne's,002-001,DEM Cent Committee,,DEM,Deborah A. Collins-Krueger,162,28,59,6,69
+Queen Anne's,002-001,DEM Cent Committee,,DEM,Christina Hynson Esters,164,31,57,5,71
+Queen Anne's,002-001,DEM Cent Committee,,DEM,Joshua Cardell Freeman,135,27,45,4,59
+Queen Anne's,002-001,DEM Cent Committee,,DEM,Peter Hobby,127,25,44,4,54
+Queen Anne's,002-001,DEM Cent Committee,,DEM,Sonseeahray S. Kelly,149,28,55,3,63
+Queen Anne's,002-001,DEM Cent Committee,,DEM,Lynn Mason,158,28,61,4,65
+Queen Anne's,002-001,DEM Cent Committee,,DEM,Michael Morgan,129,23,47,3,56
+Queen Anne's,002-001,DEM Cent Committee,,DEM,Barry A. Schwartz,131,27,45,3,56
+Queen Anne's,002-001,DEM Cent Committee,,DEM,Crystal Woodward,173,30,64,6,73
+Queen Anne's,003-002,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,96,26,28,1,41
+Queen Anne's,003-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,469,151,185,9,124
+Queen Anne's,003-002,Comptroller,,DEM,Brooke Elizabeth Lierman,471,159,170,7,135
+Queen Anne's,003-002,Attorney General,,DEM,Anthony G. Brown,489,161,175,8,145
+Queen Anne's,003-002,U.S. Congress,01,DEM,Victor Allen Guidice,32,13,12,0,7
+Queen Anne's,003-002,U.S. Congress,01,DEM,Dan Schwartz,303,103,108,4,88
+Queen Anne's,003-002,U.S. Congress,01,DEM,George Walish,25,10,9,0,6
+Queen Anne's,003-002,U.S. Congress,01,DEM,Randi White,149,42,49,6,52
+Queen Anne's,003-002,State Senator,36,DEM,Nivek Johnson,281,102,87,5,87
+Queen Anne's,003-002,State Senator,36,DEM,John Queen,236,73,92,5,66
+Queen Anne's,003-002,House of Delegates,36,DEM,Nevin Crouse (Caroline County),423,148,145,7,123
+Queen Anne's,003-002,House of Delegates,36,DEM,Michelle Ravert (Cecil County),418,151,144,8,115
+Queen Anne's,003-002,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),460,158,162,9,131
+Queen Anne's,003-002,County Commissioner At Large,,DEM,Liz Filter,437,150,157,8,122
+Queen Anne's,003-002,County Commissioner,002,DEM,Andrea Alduino,451,153,161,9,128
+Queen Anne's,003-002,Judge Orphans' Court,,DEM,Don McKeough,347,119,127,7,94
+Queen Anne's,003-002,Judge Orphans' Court,,DEM,Barry A. Schwartz,374,130,132,7,105
+Queen Anne's,003-002,Judge Orphans' Court,,DEM,Jeff H. Starling,344,119,126,7,92
+Queen Anne's,003-002,DEM Cent Committee,,DEM,Frank William Alduino,315,109,113,5,88
+Queen Anne's,003-002,DEM Cent Committee,,DEM,Deborah A. Collins-Krueger,355,123,134,4,94
+Queen Anne's,003-002,DEM Cent Committee,,DEM,Christina Hynson Esters,357,119,133,5,100
+Queen Anne's,003-002,DEM Cent Committee,,DEM,Joshua Cardell Freeman,310,107,113,6,84
+Queen Anne's,003-002,DEM Cent Committee,,DEM,Peter Hobby,276,92,106,5,73
+Queen Anne's,003-002,DEM Cent Committee,,DEM,Sonseeahray S. Kelly,350,123,123,5,99
+Queen Anne's,003-002,DEM Cent Committee,,DEM,Lynn Mason,359,123,134,6,96
+Queen Anne's,003-002,DEM Cent Committee,,DEM,Michael Morgan,286,96,108,5,77
+Queen Anne's,003-002,DEM Cent Committee,,DEM,Barry A. Schwartz,312,107,118,4,83
+Queen Anne's,003-002,DEM Cent Committee,,DEM,Crystal Woodward,389,137,137,4,111
+Queen Anne's,004-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,49,9,14,0,26
+Queen Anne's,004-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,165,44,44,8,69
+Queen Anne's,004-001,Comptroller,,DEM,Brooke Elizabeth Lierman,183,48,45,6,84
+Queen Anne's,004-001,Attorney General,,DEM,Anthony G. Brown,184,49,44,7,84
+Queen Anne's,004-001,U.S. Congress,01,DEM,Victor Allen Guidice,23,3,9,0,11
+Queen Anne's,004-001,U.S. Congress,01,DEM,Dan Schwartz,112,29,22,5,56
+Queen Anne's,004-001,U.S. Congress,01,DEM,George Walish,16,5,7,1,3
+Queen Anne's,004-001,U.S. Congress,01,DEM,Randi White,48,13,13,0,22
+Queen Anne's,004-001,State Senator,36,DEM,Nivek Johnson,102,27,25,2,48
+Queen Anne's,004-001,State Senator,36,DEM,John Queen,83,24,23,3,33
+Queen Anne's,004-001,House of Delegates,36,DEM,Nevin Crouse (Caroline County),168,46,38,6,78
+Queen Anne's,004-001,House of Delegates,36,DEM,Michelle Ravert (Cecil County),167,46,38,5,78
+Queen Anne's,004-001,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),183,49,43,7,84
+Queen Anne's,004-001,County Commissioner At Large,,DEM,Liz Filter,179,48,42,6,83
+Queen Anne's,004-001,County Commissioner,002,DEM,Andrea Alduino,177,48,41,7,81
+Queen Anne's,004-001,Judge Orphans' Court,,DEM,Don McKeough,145,41,34,4,66
+Queen Anne's,004-001,Judge Orphans' Court,,DEM,Barry A. Schwartz,152,43,37,5,67
+Queen Anne's,004-001,Judge Orphans' Court,,DEM,Jeff H. Starling,148,41,37,5,65
+Queen Anne's,004-001,DEM Cent Committee,,DEM,Frank William Alduino,120,38,32,2,48
+Queen Anne's,004-001,DEM Cent Committee,,DEM,Deborah A. Collins-Krueger,137,43,31,4,59
+Queen Anne's,004-001,DEM Cent Committee,,DEM,Christina Hynson Esters,142,43,36,3,60
+Queen Anne's,004-001,DEM Cent Committee,,DEM,Joshua Cardell Freeman,132,36,35,3,58
+Queen Anne's,004-001,DEM Cent Committee,,DEM,Peter Hobby,114,37,30,2,45
+Queen Anne's,004-001,DEM Cent Committee,,DEM,Sonseeahray S. Kelly,136,40,31,3,62
+Queen Anne's,004-001,DEM Cent Committee,,DEM,Lynn Mason,133,40,33,4,56
+Queen Anne's,004-001,DEM Cent Committee,,DEM,Michael Morgan,118,34,30,3,51
+Queen Anne's,004-001,DEM Cent Committee,,DEM,Barry A. Schwartz,129,35,34,2,58
+Queen Anne's,004-001,DEM Cent Committee,,DEM,Crystal Woodward,148,41,40,5,62
+Queen Anne's,004-002,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,114,24,40,1,49
+Queen Anne's,004-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,595,155,248,16,176
+Queen Anne's,004-002,Comptroller,,DEM,Brooke Elizabeth Lierman,625,165,248,16,196
+Queen Anne's,004-002,Attorney General,,DEM,Anthony G. Brown,631,167,254,16,194
+Queen Anne's,004-002,U.S. Congress,01,DEM,Victor Allen Guidice,47,7,29,1,10
+Queen Anne's,004-002,U.S. Congress,01,DEM,Dan Schwartz,400,108,153,7,132
+Queen Anne's,004-002,U.S. Congress,01,DEM,George Walish,34,7,16,1,10
+Queen Anne's,004-002,U.S. Congress,01,DEM,Randi White,190,53,69,5,63
+Queen Anne's,004-002,State Senator,36,DEM,Nivek Johnson,353,90,139,8,116
+Queen Anne's,004-002,State Senator,36,DEM,John Queen,277,81,105,5,86
+Queen Anne's,004-002,House of Delegates,36,DEM,Nevin Crouse (Caroline County),566,165,202,15,184
+Queen Anne's,004-002,House of Delegates,36,DEM,Michelle Ravert (Cecil County),556,162,201,14,179
+Queen Anne's,004-002,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),611,167,236,15,193
+Queen Anne's,004-002,County Commissioner At Large,,DEM,Liz Filter,600,165,231,15,189
+Queen Anne's,004-002,County Commissioner,002,DEM,Andrea Alduino,583,164,218,14,187
+Queen Anne's,004-002,Judge Orphans' Court,,DEM,Don McKeough,507,142,190,13,162
+Queen Anne's,004-002,Judge Orphans' Court,,DEM,Barry A. Schwartz,545,158,205,14,168
+Queen Anne's,004-002,Judge Orphans' Court,,DEM,Jeff H. Starling,512,142,197,12,161
+Queen Anne's,004-002,DEM Cent Committee,,DEM,Frank William Alduino,410,131,140,8,131
+Queen Anne's,004-002,DEM Cent Committee,,DEM,Deborah A. Collins-Krueger,492,139,184,10,159
+Queen Anne's,004-002,DEM Cent Committee,,DEM,Christina Hynson Esters,502,146,188,9,159
+Queen Anne's,004-002,DEM Cent Committee,,DEM,Joshua Cardell Freeman,428,131,153,8,136
+Queen Anne's,004-002,DEM Cent Committee,,DEM,Peter Hobby,417,126,152,9,130
+Queen Anne's,004-002,DEM Cent Committee,,DEM,Sonseeahray S. Kelly,459,130,162,10,157
+Queen Anne's,004-002,DEM Cent Committee,,DEM,Lynn Mason,496,143,186,9,158
+Queen Anne's,004-002,DEM Cent Committee,,DEM,Michael Morgan,419,124,152,7,136
+Queen Anne's,004-002,DEM Cent Committee,,DEM,Barry A. Schwartz,444,132,158,9,145
+Queen Anne's,004-002,DEM Cent Committee,,DEM,Crystal Woodward,524,147,200,11,166
+Queen Anne's,004-003,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,38,7,17,0,14
+Queen Anne's,004-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,297,61,130,12,94
+Queen Anne's,004-003,Comptroller,,DEM,Brooke Elizabeth Lierman,290,63,123,11,93
+Queen Anne's,004-003,Attorney General,,DEM,Anthony G. Brown,286,62,124,10,90
+Queen Anne's,004-003,U.S. Congress,01,DEM,Victor Allen Guidice,11,2,5,1,3
+Queen Anne's,004-003,U.S. Congress,01,DEM,Dan Schwartz,189,46,75,8,60
+Queen Anne's,004-003,U.S. Congress,01,DEM,George Walish,16,3,5,0,8
+Queen Anne's,004-003,U.S. Congress,01,DEM,Randi White,90,15,43,1,31
+Queen Anne's,004-003,State Senator,36,DEM,Nivek Johnson,170,37,77,5,51
+Queen Anne's,004-003,State Senator,36,DEM,John Queen,117,23,47,4,43
+Queen Anne's,004-003,House of Delegates,36,DEM,Nevin Crouse (Caroline County),249,56,101,9,83
+Queen Anne's,004-003,House of Delegates,36,DEM,Michelle Ravert (Cecil County),249,56,97,8,88
+Queen Anne's,004-003,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),278,61,117,9,91
+Queen Anne's,004-003,County Commissioner At Large,,DEM,Liz Filter,267,60,111,8,88
+Queen Anne's,004-003,County Commissioner,002,DEM,Andrea Alduino,267,60,111,8,88
+Queen Anne's,004-003,Judge Orphans' Court,,DEM,Don McKeough,220,51,96,6,67
+Queen Anne's,004-003,Judge Orphans' Court,,DEM,Barry A. Schwartz,241,54,105,7,75
+Queen Anne's,004-003,Judge Orphans' Court,,DEM,Jeff H. Starling,219,49,97,6,67
+Queen Anne's,004-003,DEM Cent Committee,,DEM,Frank William Alduino,184,42,78,6,58
+Queen Anne's,004-003,DEM Cent Committee,,DEM,Deborah A. Collins-Krueger,219,51,87,6,75
+Queen Anne's,004-003,DEM Cent Committee,,DEM,Christina Hynson Esters,222,54,87,8,73
+Queen Anne's,004-003,DEM Cent Committee,,DEM,Joshua Cardell Freeman,175,45,73,6,51
+Queen Anne's,004-003,DEM Cent Committee,,DEM,Peter Hobby,175,41,73,6,55
+Queen Anne's,004-003,DEM Cent Committee,,DEM,Sonseeahray S. Kelly,206,48,84,7,67
+Queen Anne's,004-003,DEM Cent Committee,,DEM,Lynn Mason,222,51,93,6,72
+Queen Anne's,004-003,DEM Cent Committee,,DEM,Michael Morgan,179,46,70,7,56
+Queen Anne's,004-003,DEM Cent Committee,,DEM,Barry A. Schwartz,191,37,84,6,64
+Queen Anne's,004-003,DEM Cent Committee,,DEM,Crystal Woodward,240,55,98,9,78
+Queen Anne's,004-006,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,29,4,7,1,17
+Queen Anne's,004-006,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,176,40,54,6,76
+Queen Anne's,004-006,Comptroller,,DEM,Brooke Elizabeth Lierman,185,42,55,6,82
+Queen Anne's,004-006,Attorney General,,DEM,Anthony G. Brown,187,42,57,6,82
+Queen Anne's,004-006,U.S. Congress,01,DEM,Victor Allen Guidice,13,5,3,0,5
+Queen Anne's,004-006,U.S. Congress,01,DEM,Dan Schwartz,115,27,33,3,52
+Queen Anne's,004-006,U.S. Congress,01,DEM,George Walish,16,2,6,2,6
+Queen Anne's,004-006,U.S. Congress,01,DEM,Randi White,46,8,12,2,24
+Queen Anne's,004-006,State Senator,36,DEM,Nivek Johnson,95,24,27,2,42
+Queen Anne's,004-006,State Senator,36,DEM,John Queen,93,20,25,5,43
+Queen Anne's,004-006,House of Delegates,36,DEM,Nevin Crouse (Caroline County),168,43,46,6,73
+Queen Anne's,004-006,House of Delegates,36,DEM,Michelle Ravert (Cecil County),165,42,43,6,74
+Queen Anne's,004-006,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),182,43,55,6,78
+Queen Anne's,004-006,County Commissioner At Large,,DEM,Liz Filter,177,43,51,6,77
+Queen Anne's,004-006,County Commissioner,002,DEM,Andrea Alduino,174,43,50,5,76
+Queen Anne's,004-006,Judge Orphans' Court,,DEM,Don McKeough,149,36,41,5,67
+Queen Anne's,004-006,Judge Orphans' Court,,DEM,Barry A. Schwartz,157,40,42,6,69
+Queen Anne's,004-006,Judge Orphans' Court,,DEM,Jeff H. Starling,146,38,37,7,64
+Queen Anne's,004-006,DEM Cent Committee,,DEM,Frank William Alduino,129,34,37,6,52
+Queen Anne's,004-006,DEM Cent Committee,,DEM,Deborah A. Collins-Krueger,157,40,46,2,69
+Queen Anne's,004-006,DEM Cent Committee,,DEM,Christina Hynson Esters,143,37,43,3,60
+Queen Anne's,004-006,DEM Cent Committee,,DEM,Joshua Cardell Freeman,130,33,37,2,58
+Queen Anne's,004-006,DEM Cent Committee,,DEM,Peter Hobby,127,31,38,3,55
+Queen Anne's,004-006,DEM Cent Committee,,DEM,Sonseeahray S. Kelly,134,37,37,2,58
+Queen Anne's,004-006,DEM Cent Committee,,DEM,Lynn Mason,151,38,43,3,67
+Queen Anne's,004-006,DEM Cent Committee,,DEM,Michael Morgan,126,32,39,4,51
+Queen Anne's,004-006,DEM Cent Committee,,DEM,Barry A. Schwartz,128,34,40,2,52
+Queen Anne's,004-006,DEM Cent Committee,,DEM,Crystal Woodward,155,37,46,3,69
+Queen Anne's,005-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,40,12,14,1,13
+Queen Anne's,005-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,109,18,57,10,24
+Queen Anne's,005-001,Comptroller,,DEM,Brooke Elizabeth Lierman,126,25,56,10,35
+Queen Anne's,005-001,Attorney General,,DEM,Anthony G. Brown,131,26,59,10,36
+Queen Anne's,005-001,U.S. Congress,01,DEM,Victor Allen Guidice,10,3,4,0,3
+Queen Anne's,005-001,U.S. Congress,01,DEM,Dan Schwartz,81,17,38,5,21
+Queen Anne's,005-001,U.S. Congress,01,DEM,George Walish,10,2,4,1,3
+Queen Anne's,005-001,U.S. Congress,01,DEM,Randi White,33,6,15,3,9
+Queen Anne's,005-001,State Senator,36,DEM,Nivek Johnson,64,14,24,7,19
+Queen Anne's,005-001,State Senator,36,DEM,John Queen,65,13,33,3,16
+Queen Anne's,005-001,House of Delegates,36,DEM,Nevin Crouse (Caroline County),106,22,42,9,33
+Queen Anne's,005-001,House of Delegates,36,DEM,Michelle Ravert (Cecil County),103,21,41,9,32
+Queen Anne's,005-001,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),119,23,50,10,36
+Queen Anne's,005-001,County Commissioner At Large,,DEM,Liz Filter,111,22,45,9,35
+Queen Anne's,005-001,County Commissioner,002,DEM,Andrea Alduino,109,23,44,9,33
+Queen Anne's,005-001,Judge Orphans' Court,,DEM,Don McKeough,99,18,40,10,31
+Queen Anne's,005-001,Judge Orphans' Court,,DEM,Barry A. Schwartz,105,22,41,10,32
+Queen Anne's,005-001,Judge Orphans' Court,,DEM,Jeff H. Starling,102,20,41,9,32
+Queen Anne's,005-001,DEM Cent Committee,,DEM,Frank William Alduino,80,15,37,8,20
+Queen Anne's,005-001,DEM Cent Committee,,DEM,Deborah A. Collins-Krueger,90,19,37,8,26
+Queen Anne's,005-001,DEM Cent Committee,,DEM,Christina Hynson Esters,86,18,34,10,24
+Queen Anne's,005-001,DEM Cent Committee,,DEM,Joshua Cardell Freeman,69,14,29,7,19
+Queen Anne's,005-001,DEM Cent Committee,,DEM,Peter Hobby,73,16,32,6,19
+Queen Anne's,005-001,DEM Cent Committee,,DEM,Sonseeahray S. Kelly,83,19,32,10,22
+Queen Anne's,005-001,DEM Cent Committee,,DEM,Lynn Mason,91,21,36,10,24
+Queen Anne's,005-001,DEM Cent Committee,,DEM,Michael Morgan,78,17,31,8,22
+Queen Anne's,005-001,DEM Cent Committee,,DEM,Barry A. Schwartz,76,20,29,7,20
+Queen Anne's,005-001,DEM Cent Committee,,DEM,Crystal Woodward,102,23,42,9,28
+Queen Anne's,005-002,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,56,9,22,2,23
+Queen Anne's,005-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,351,87,136,10,118
+Queen Anne's,005-002,Comptroller,,DEM,Brooke Elizabeth Lierman,346,87,125,11,123
+Queen Anne's,005-002,Attorney General,,DEM,Anthony G. Brown,370,92,137,11,130
+Queen Anne's,005-002,U.S. Congress,01,DEM,Victor Allen Guidice,23,5,12,0,6
+Queen Anne's,005-002,U.S. Congress,01,DEM,Dan Schwartz,222,64,75,7,76
+Queen Anne's,005-002,U.S. Congress,01,DEM,George Walish,30,7,13,2,8
+Queen Anne's,005-002,U.S. Congress,01,DEM,Randi White,98,17,38,1,42
+Queen Anne's,005-002,State Senator,36,DEM,Nivek Johnson,204,56,67,7,74
+Queen Anne's,005-002,State Senator,36,DEM,John Queen,157,35,61,5,56
+Queen Anne's,005-002,House of Delegates,36,DEM,Nevin Crouse (Caroline County),299,81,95,11,112
+Queen Anne's,005-002,House of Delegates,36,DEM,Michelle Ravert (Cecil County),293,81,92,11,109
+Queen Anne's,005-002,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),335,89,114,11,121
+Queen Anne's,005-002,County Commissioner At Large,,DEM,Liz Filter,323,84,110,11,118
+Queen Anne's,005-002,County Commissioner,002,DEM,Andrea Alduino,313,84,103,11,115
+Queen Anne's,005-002,Judge Orphans' Court,,DEM,Don McKeough,269,70,94,10,95
+Queen Anne's,005-002,Judge Orphans' Court,,DEM,Barry A. Schwartz,293,83,98,10,102
+Queen Anne's,005-002,Judge Orphans' Court,,DEM,Jeff H. Starling,260,68,91,9,92
+Queen Anne's,005-002,DEM Cent Committee,,DEM,Frank William Alduino,220,69,72,8,71
+Queen Anne's,005-002,DEM Cent Committee,,DEM,Deborah A. Collins-Krueger,256,75,83,10,88
+Queen Anne's,005-002,DEM Cent Committee,,DEM,Christina Hynson Esters,268,77,88,9,94
+Queen Anne's,005-002,DEM Cent Committee,,DEM,Joshua Cardell Freeman,220,60,76,8,76
+Queen Anne's,005-002,DEM Cent Committee,,DEM,Peter Hobby,209,59,75,7,68
+Queen Anne's,005-002,DEM Cent Committee,,DEM,Sonseeahray S. Kelly,271,72,91,8,100
+Queen Anne's,005-002,DEM Cent Committee,,DEM,Lynn Mason,270,76,88,9,97
+Queen Anne's,005-002,DEM Cent Committee,,DEM,Michael Morgan,216,61,75,8,72
+Queen Anne's,005-002,DEM Cent Committee,,DEM,Barry A. Schwartz,225,67,76,8,74
+Queen Anne's,005-002,DEM Cent Committee,,DEM,Crystal Woodward,281,78,91,11,101
+Queen Anne's,006-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,21,4,4,1,12
+Queen Anne's,006-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,64,23,16,6,19
+Queen Anne's,006-001,Comptroller,,DEM,Brooke Elizabeth Lierman,75,25,17,6,27
+Queen Anne's,006-001,Attorney General,,DEM,Anthony G. Brown,76,25,18,6,27
+Queen Anne's,006-001,U.S. Congress,01,DEM,Victor Allen Guidice,2,1,1,0,0
+Queen Anne's,006-001,U.S. Congress,01,DEM,Dan Schwartz,39,16,8,3,12
+Queen Anne's,006-001,U.S. Congress,01,DEM,George Walish,6,1,1,0,4
+Queen Anne's,006-001,U.S. Congress,01,DEM,Randi White,29,8,8,1,12
+Queen Anne's,006-001,State Senator,36,DEM,Nivek Johnson,49,16,16,3,14
+Queen Anne's,006-001,State Senator,36,DEM,John Queen,28,10,3,1,14
+Queen Anne's,006-001,House of Delegates,36,DEM,Nevin Crouse (Caroline County),64,21,14,4,25
+Queen Anne's,006-001,House of Delegates,36,DEM,Michelle Ravert (Cecil County),60,20,14,3,23
+Queen Anne's,006-001,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),73,23,17,6,27
+Queen Anne's,006-001,County Commissioner At Large,,DEM,Liz Filter,71,25,16,5,25
+Queen Anne's,006-001,County Commissioner,002,DEM,Andrea Alduino,66,24,15,4,23
+Queen Anne's,006-001,Judge Orphans' Court,,DEM,Don McKeough,62,21,16,4,21
+Queen Anne's,006-001,Judge Orphans' Court,,DEM,Barry A. Schwartz,63,22,15,4,22
+Queen Anne's,006-001,Judge Orphans' Court,,DEM,Jeff H. Starling,59,20,13,4,22
+Queen Anne's,006-001,DEM Cent Committee,,DEM,Frank William Alduino,47,21,11,3,12
+Queen Anne's,006-001,DEM Cent Committee,,DEM,Deborah A. Collins-Krueger,54,21,12,3,18
+Queen Anne's,006-001,DEM Cent Committee,,DEM,Christina Hynson Esters,58,20,16,3,19
+Queen Anne's,006-001,DEM Cent Committee,,DEM,Joshua Cardell Freeman,44,15,12,2,15
+Queen Anne's,006-001,DEM Cent Committee,,DEM,Peter Hobby,46,18,9,4,15
+Queen Anne's,006-001,DEM Cent Committee,,DEM,Sonseeahray S. Kelly,53,19,15,2,17
+Queen Anne's,006-001,DEM Cent Committee,,DEM,Lynn Mason,58,22,13,4,19
+Queen Anne's,006-001,DEM Cent Committee,,DEM,Michael Morgan,45,15,13,2,15
+Queen Anne's,006-001,DEM Cent Committee,,DEM,Barry A. Schwartz,48,19,9,4,16
+Queen Anne's,006-001,DEM Cent Committee,,DEM,Crystal Woodward,61,22,13,6,20
+Queen Anne's,007-001,Governor / Lt. Governor,,DEM,Eric S. Felber and LaTrece Hawkins Lytes,35,2,15,1,17
+Queen Anne's,007-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,133,14,49,8,62
+Queen Anne's,007-001,Comptroller,,DEM,Brooke Elizabeth Lierman,138,14,57,5,62
+Queen Anne's,007-001,Attorney General,,DEM,Anthony G. Brown,148,15,59,5,69
+Queen Anne's,007-001,U.S. Congress,01,DEM,Victor Allen Guidice,7,0,2,0,5
+Queen Anne's,007-001,U.S. Congress,01,DEM,Dan Schwartz,68,11,26,1,30
+Queen Anne's,007-001,U.S. Congress,01,DEM,George Walish,9,1,2,0,6
+Queen Anne's,007-001,U.S. Congress,01,DEM,Randi White,73,4,26,7,36
+Queen Anne's,007-001,State Senator,36,DEM,Nivek Johnson,109,14,33,7,55
+Queen Anne's,007-001,State Senator,36,DEM,John Queen,56,2,29,1,24
+Queen Anne's,007-001,House of Delegates,36,DEM,Nevin Crouse (Caroline County),129,13,50,5,61
+Queen Anne's,007-001,House of Delegates,36,DEM,Michelle Ravert (Cecil County),129,13,52,5,59
+Queen Anne's,007-001,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),142,15,57,5,65
+Queen Anne's,007-001,County Commissioner At Large,,DEM,Liz Filter,133,14,52,5,62
+Queen Anne's,007-001,County Commissioner,002,DEM,Andrea Alduino,131,15,49,5,62
+Queen Anne's,007-001,Judge Orphans' Court,,DEM,Don McKeough,111,13,46,5,47
+Queen Anne's,007-001,Judge Orphans' Court,,DEM,Barry A. Schwartz,119,13,47,5,54
+Queen Anne's,007-001,Judge Orphans' Court,,DEM,Jeff H. Starling,115,13,46,6,50
+Queen Anne's,007-001,DEM Cent Committee,,DEM,Frank William Alduino,82,9,36,2,35
+Queen Anne's,007-001,DEM Cent Committee,,DEM,Deborah A. Collins-Krueger,104,12,41,5,46
+Queen Anne's,007-001,DEM Cent Committee,,DEM,Christina Hynson Esters,114,10,47,6,51
+Queen Anne's,007-001,DEM Cent Committee,,DEM,Joshua Cardell Freeman,103,14,46,3,40
+Queen Anne's,007-001,DEM Cent Committee,,DEM,Peter Hobby,76,10,34,2,30
+Queen Anne's,007-001,DEM Cent Committee,,DEM,Sonseeahray S. Kelly,112,12,47,5,48
+Queen Anne's,007-001,DEM Cent Committee,,DEM,Lynn Mason,105,10,48,5,42
+Queen Anne's,007-001,DEM Cent Committee,,DEM,Michael Morgan,85,10,35,2,38
+Queen Anne's,007-001,DEM Cent Committee,,DEM,Barry A. Schwartz,85,9,38,2,36
+Queen Anne's,007-001,DEM Cent Committee,,DEM,Crystal Woodward,115,13,48,6,48
+Queen Anne's,001-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",20,1,2,5,12
+Queen Anne's,001-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,0,0,0,0,0
+Queen Anne's,001-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,68,9,4,2,53
+Queen Anne's,001-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",57,10,5,0,42
+Queen Anne's,001-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,3,0,0,2,1
+Queen Anne's,001-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,4,0,0,0,4
+Queen Anne's,001-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,0,0,0,0,0
+Queen Anne's,001-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",2,0,0,1,1
+Queen Anne's,001-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,2,0,0,0,2
+Queen Anne's,001-001,Comptroller,,REP,Sonya Dunn,118,17,7,6,88
+Queen Anne's,001-001,Attorney General,,REP,"James B. Rutledge, III",116,18,7,5,86
+Queen Anne's,001-001,U.S. Congress,01,REP,Chris Bruneau,24,2,1,4,17
+Queen Anne's,001-001,U.S. Congress,01,REP,Andy Harris,131,18,11,6,96
+Queen Anne's,001-001,State Senator,36,REP,Steve Hershey,122,17,9,5,91
+Queen Anne's,001-001,House of Delegates,36,REP,Jeff Ghrist (Caroline County),112,18,5,3,86
+Queen Anne's,001-001,House of Delegates,36,REP,Jay A. Jacobs (Kent County),117,19,6,3,89
+Queen Anne's,001-001,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),118,17,8,6,87
+Queen Anne's,001-001,County Commissioner At Large,,REP,Rick Bowers,10,0,1,1,8
+Queen Anne's,001-001,County Commissioner At Large,,REP,Jim Moran,88,15,10,1,62
+Queen Anne's,001-001,County Commissioner At Large,,REP,Tracy Ann Smith,51,4,1,5,41
+Queen Anne's,001-001,County Commissioner,001,REP,Jack Wilson,122,19,7,6,90
+Queen Anne's,001-001,County Commissioner,002,REP,Mat Drayer,17,0,0,2,15
+Queen Anne's,001-001,County Commissioner,002,REP,Patrick McLaughlin,42,9,0,2,31
+Queen Anne's,001-001,County Commissioner,002,REP,Stephen Wilson,78,8,12,3,55
+Queen Anne's,001-001,County Commissioner,003,REP,Robert Buckey,41,2,2,2,35
+Queen Anne's,001-001,County Commissioner,003,REP,Barry Donadio,60,3,8,4,45
+Queen Anne's,001-001,County Commissioner,003,REP,Phil L. Dumenil,39,11,1,1,26
+Queen Anne's,001-001,County Commissioner,004,REP,Chris Corchiarino,109,17,5,4,83
+Queen Anne's,001-001,State's Attorney,,REP,Lance G. Richardson,122,18,8,5,91
+Queen Anne's,001-001,Clerk Circuit Court,,REP,Katherine Beane Hager,121,18,8,5,90
+Queen Anne's,001-001,Register of Wills,,REP,Laura Nan Cook,120,19,8,5,88
+Queen Anne's,001-001,Judge Orphans' Court,,REP,Kimberly Jean Cascia,86,12,5,6,63
+Queen Anne's,001-001,Judge Orphans' Court,,REP,"John T. McQueeney, Jr.",99,16,11,2,70
+Queen Anne's,001-001,Judge Orphans' Court,,REP,Laurie J. Plemons,55,8,6,3,38
+Queen Anne's,001-001,Judge Orphans' Court,,REP,Roger Twigg,44,8,1,1,34
+Queen Anne's,001-001,Sheriff,,REP,Gary Hofmann,127,19,8,7,93
+Queen Anne's,001-001,REP Cent Committee,,REP,Helen Bennett,85,11,7,4,63
+Queen Anne's,001-001,REP Cent Committee,,REP,David Coffelt,85,13,7,3,62
+Queen Anne's,001-001,REP Cent Committee,,REP,Jennifer Fitzmaurice,79,13,7,4,55
+Queen Anne's,001-001,REP Cent Committee,,REP,Sharon T. Nuzback,76,14,7,3,52
+Queen Anne's,001-001,REP Cent Committee,,REP,Tracy Ann Smith,94,13,7,3,71
+Queen Anne's,001-001,REP Cent Committee,,REP,Shawyn Watson,78,13,7,3,55
+Queen Anne's,001-001,REP Cent Committee,,REP,"James A. Williams, Jr.",89,15,7,3,64
+Queen Anne's,002-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",34,5,14,0,15
+Queen Anne's,002-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,12,2,3,0,7
+Queen Anne's,002-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,115,18,11,4,82
+Queen Anne's,002-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",160,37,20,2,101
+Queen Anne's,002-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,1,0,0,0,1
+Queen Anne's,002-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,13,5,0,0,8
+Queen Anne's,002-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,4,1,0,0,3
+Queen Anne's,002-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",3,0,2,0,1
+Queen Anne's,002-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,11,3,1,0,7
+Queen Anne's,002-001,Comptroller,,REP,Sonya Dunn,269,54,42,6,167
+Queen Anne's,002-001,Attorney General,,REP,"James B. Rutledge, III",270,52,42,6,170
+Queen Anne's,002-001,U.S. Congress,01,REP,Chris Bruneau,83,23,16,0,44
+Queen Anne's,002-001,U.S. Congress,01,REP,Andy Harris,270,46,37,6,181
+Queen Anne's,002-001,State Senator,36,REP,Steve Hershey,296,59,45,6,186
+Queen Anne's,002-001,House of Delegates,36,REP,Jeff Ghrist (Caroline County),278,57,40,6,175
+Queen Anne's,002-001,House of Delegates,36,REP,Jay A. Jacobs (Kent County),283,58,42,6,177
+Queen Anne's,002-001,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),289,57,43,6,183
+Queen Anne's,002-001,County Commissioner At Large,,REP,Rick Bowers,22,4,6,1,11
+Queen Anne's,002-001,County Commissioner At Large,,REP,Jim Moran,216,43,28,2,143
+Queen Anne's,002-001,County Commissioner At Large,,REP,Tracy Ann Smith,98,21,14,2,61
+Queen Anne's,002-001,County Commissioner,001,REP,Jack Wilson,278,57,42,6,173
+Queen Anne's,002-001,County Commissioner,002,REP,Mat Drayer,36,6,4,0,26
+Queen Anne's,002-001,County Commissioner,002,REP,Patrick McLaughlin,135,22,11,3,99
+Queen Anne's,002-001,County Commissioner,002,REP,Stephen Wilson,147,34,30,3,80
+Queen Anne's,002-001,County Commissioner,003,REP,Robert Buckey,99,23,10,2,64
+Queen Anne's,002-001,County Commissioner,003,REP,Barry Donadio,94,19,13,4,58
+Queen Anne's,002-001,County Commissioner,003,REP,Phil L. Dumenil,127,24,21,0,82
+Queen Anne's,002-001,County Commissioner,004,REP,Chris Corchiarino,266,53,39,6,168
+Queen Anne's,002-001,State's Attorney,,REP,Lance G. Richardson,287,59,45,6,177
+Queen Anne's,002-001,Clerk Circuit Court,,REP,Katherine Beane Hager,281,56,43,6,176
+Queen Anne's,002-001,Register of Wills,,REP,Laura Nan Cook,280,58,43,6,173
+Queen Anne's,002-001,Judge Orphans' Court,,REP,Kimberly Jean Cascia,191,49,25,2,115
+Queen Anne's,002-001,Judge Orphans' Court,,REP,"John T. McQueeney, Jr.",198,42,30,1,125
+Queen Anne's,002-001,Judge Orphans' Court,,REP,Laurie J. Plemons,134,26,16,1,91
+Queen Anne's,002-001,Judge Orphans' Court,,REP,Roger Twigg,130,31,22,2,75
+Queen Anne's,002-001,Sheriff,,REP,Gary Hofmann,289,60,42,6,181
+Queen Anne's,002-001,REP Cent Committee,,REP,Helen Bennett,212,39,35,3,135
+Queen Anne's,002-001,REP Cent Committee,,REP,David Coffelt,195,35,30,4,126
+Queen Anne's,002-001,REP Cent Committee,,REP,Jennifer Fitzmaurice,200,40,30,2,128
+Queen Anne's,002-001,REP Cent Committee,,REP,Sharon T. Nuzback,192,36,28,2,126
+Queen Anne's,002-001,REP Cent Committee,,REP,Tracy Ann Smith,228,42,34,3,149
+Queen Anne's,002-001,REP Cent Committee,,REP,Shawyn Watson,190,37,27,3,123
+Queen Anne's,002-001,REP Cent Committee,,REP,"James A. Williams, Jr.",209,40,31,4,134
+Queen Anne's,003-002,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",55,15,16,1,23
+Queen Anne's,003-002,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,25,5,5,0,15
+Queen Anne's,003-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,342,142,39,4,157
+Queen Anne's,003-002,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",349,128,34,3,184
+Queen Anne's,003-002,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,8,2,3,0,3
+Queen Anne's,003-002,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,39,8,8,0,23
+Queen Anne's,003-002,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,5,2,1,0,2
+Queen Anne's,003-002,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",12,3,4,0,5
+Queen Anne's,003-002,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,12,4,6,0,2
+Queen Anne's,003-002,Comptroller,,REP,Sonya Dunn,634,239,96,4,295
+Queen Anne's,003-002,Attorney General,,REP,"James B. Rutledge, III",638,242,97,5,294
+Queen Anne's,003-002,U.S. Congress,01,REP,Chris Bruneau,156,49,33,1,73
+Queen Anne's,003-002,U.S. Congress,01,REP,Andy Harris,700,267,91,7,335
+Queen Anne's,003-002,State Senator,36,REP,Steve Hershey,707,274,101,5,327
+Queen Anne's,003-002,House of Delegates,36,REP,Jeff Ghrist (Caroline County),648,254,87,4,303
+Queen Anne's,003-002,House of Delegates,36,REP,Jay A. Jacobs (Kent County),647,251,87,4,305
+Queen Anne's,003-002,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),691,255,102,7,327
+Queen Anne's,003-002,County Commissioner At Large,,REP,Rick Bowers,72,19,17,1,35
+Queen Anne's,003-002,County Commissioner At Large,,REP,Jim Moran,516,209,67,7,233
+Queen Anne's,003-002,County Commissioner At Large,,REP,Tracy Ann Smith,255,81,30,0,144
+Queen Anne's,003-002,County Commissioner,001,REP,Jack Wilson,675,257,99,5,314
+Queen Anne's,003-002,County Commissioner,002,REP,Mat Drayer,78,26,13,1,38
+Queen Anne's,003-002,County Commissioner,002,REP,Patrick McLaughlin,350,126,46,2,176
+Queen Anne's,003-002,County Commissioner,002,REP,Stephen Wilson,362,143,55,4,160
+Queen Anne's,003-002,County Commissioner,003,REP,Robert Buckey,183,51,32,1,99
+Queen Anne's,003-002,County Commissioner,003,REP,Barry Donadio,246,99,34,3,110
+Queen Anne's,003-002,County Commissioner,003,REP,Phil L. Dumenil,377,145,45,4,183
+Queen Anne's,003-002,County Commissioner,004,REP,Chris Corchiarino,646,249,91,5,301
+Queen Anne's,003-002,State's Attorney,,REP,Lance G. Richardson,702,268,103,5,326
+Queen Anne's,003-002,Clerk Circuit Court,,REP,Katherine Beane Hager,681,261,99,5,316
+Queen Anne's,003-002,Register of Wills,,REP,Laura Nan Cook,682,260,104,5,313
+Queen Anne's,003-002,Judge Orphans' Court,,REP,Kimberly Jean Cascia,510,197,74,4,235
+Queen Anne's,003-002,Judge Orphans' Court,,REP,"John T. McQueeney, Jr.",473,194,54,4,221
+Queen Anne's,003-002,Judge Orphans' Court,,REP,Laurie J. Plemons,322,126,34,4,158
+Queen Anne's,003-002,Judge Orphans' Court,,REP,Roger Twigg,296,111,38,5,142
+Queen Anne's,003-002,Sheriff,,REP,Gary Hofmann,729,275,111,7,336
+Queen Anne's,003-002,REP Cent Committee,,REP,Helen Bennett,527,204,83,4,236
+Queen Anne's,003-002,REP Cent Committee,,REP,David Coffelt,492,186,75,5,226
+Queen Anne's,003-002,REP Cent Committee,,REP,Jennifer Fitzmaurice,500,195,74,4,227
+Queen Anne's,003-002,REP Cent Committee,,REP,Sharon T. Nuzback,490,192,74,4,220
+Queen Anne's,003-002,REP Cent Committee,,REP,Tracy Ann Smith,578,227,81,5,265
+Queen Anne's,003-002,REP Cent Committee,,REP,Shawyn Watson,465,182,72,4,207
+Queen Anne's,003-002,REP Cent Committee,,REP,"James A. Williams, Jr.",503,198,74,5,226
+Queen Anne's,004-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",19,4,2,1,12
+Queen Anne's,004-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,6,3,1,0,2
+Queen Anne's,004-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,128,34,3,3,88
+Queen Anne's,004-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",100,34,7,5,54
+Queen Anne's,004-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,1,1,0,0,0
+Queen Anne's,004-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,12,0,3,1,8
+Queen Anne's,004-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,3,2,0,0,1
+Queen Anne's,004-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",1,0,0,0,1
+Queen Anne's,004-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,7,1,2,0,4
+Queen Anne's,004-001,Comptroller,,REP,Sonya Dunn,201,60,15,8,118
+Queen Anne's,004-001,Attorney General,,REP,"James B. Rutledge, III",209,64,16,8,121
+Queen Anne's,004-001,U.S. Congress,01,REP,Chris Bruneau,47,11,8,0,28
+Queen Anne's,004-001,U.S. Congress,01,REP,Andy Harris,238,70,13,10,145
+Queen Anne's,004-001,State Senator,36,REP,Steve Hershey,233,69,16,10,138
+Queen Anne's,004-001,House of Delegates,36,REP,Jeff Ghrist (Caroline County),211,62,15,9,125
+Queen Anne's,004-001,House of Delegates,36,REP,Jay A. Jacobs (Kent County),206,62,15,8,121
+Queen Anne's,004-001,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),216,69,16,7,124
+Queen Anne's,004-001,County Commissioner At Large,,REP,Rick Bowers,30,7,4,2,17
+Queen Anne's,004-001,County Commissioner At Large,,REP,Jim Moran,119,36,9,3,71
+Queen Anne's,004-001,County Commissioner At Large,,REP,Tracy Ann Smith,125,37,7,4,77
+Queen Anne's,004-001,County Commissioner,001,REP,Jack Wilson,200,63,15,9,113
+Queen Anne's,004-001,County Commissioner,002,REP,Mat Drayer,30,11,0,0,19
+Queen Anne's,004-001,County Commissioner,002,REP,Patrick McLaughlin,138,33,11,4,90
+Queen Anne's,004-001,County Commissioner,002,REP,Stephen Wilson,94,32,10,5,47
+Queen Anne's,004-001,County Commissioner,003,REP,Robert Buckey,65,10,5,2,48
+Queen Anne's,004-001,County Commissioner,003,REP,Barry Donadio,142,46,8,4,84
+Queen Anne's,004-001,County Commissioner,003,REP,Phil L. Dumenil,64,22,7,3,32
+Queen Anne's,004-001,County Commissioner,004,REP,Chris Corchiarino,209,68,16,9,116
+Queen Anne's,004-001,State's Attorney,,REP,Lance G. Richardson,220,67,17,9,127
+Queen Anne's,004-001,Clerk Circuit Court,,REP,Katherine Beane Hager,205,64,16,9,116
+Queen Anne's,004-001,Register of Wills,,REP,Laura Nan Cook,210,65,17,9,119
+Queen Anne's,004-001,Judge Orphans' Court,,REP,Kimberly Jean Cascia,189,56,13,5,115
+Queen Anne's,004-001,Judge Orphans' Court,,REP,"John T. McQueeney, Jr.",150,51,11,6,82
+Queen Anne's,004-001,Judge Orphans' Court,,REP,Laurie J. Plemons,84,23,7,4,50
+Queen Anne's,004-001,Judge Orphans' Court,,REP,Roger Twigg,90,33,4,4,49
+Queen Anne's,004-001,Sheriff,,REP,Gary Hofmann,231,71,17,8,135
+Queen Anne's,004-001,REP Cent Committee,,REP,Helen Bennett,172,53,9,7,103
+Queen Anne's,004-001,REP Cent Committee,,REP,David Coffelt,168,51,13,7,97
+Queen Anne's,004-001,REP Cent Committee,,REP,Jennifer Fitzmaurice,156,47,11,5,93
+Queen Anne's,004-001,REP Cent Committee,,REP,Sharon T. Nuzback,153,43,11,6,93
+Queen Anne's,004-001,REP Cent Committee,,REP,Tracy Ann Smith,195,61,13,7,114
+Queen Anne's,004-001,REP Cent Committee,,REP,Shawyn Watson,148,44,10,5,89
+Queen Anne's,004-001,REP Cent Committee,,REP,"James A. Williams, Jr.",155,45,10,7,93
+Queen Anne's,004-002,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",44,17,10,2,15
+Queen Anne's,004-002,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,20,9,6,1,4
+Queen Anne's,004-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,302,105,42,8,147
+Queen Anne's,004-002,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",304,111,52,6,135
+Queen Anne's,004-002,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,3,2,0,0,1
+Queen Anne's,004-002,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,23,4,10,1,8
+Queen Anne's,004-002,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,13,3,2,0,8
+Queen Anne's,004-002,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",9,3,2,3,1
+Queen Anne's,004-002,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,12,3,3,1,5
+Queen Anne's,004-002,Comptroller,,REP,Sonya Dunn,535,194,98,16,227
+Queen Anne's,004-002,Attorney General,,REP,"James B. Rutledge, III",528,186,98,16,228
+Queen Anne's,004-002,U.S. Congress,01,REP,Chris Bruneau,160,47,43,5,65
+Queen Anne's,004-002,U.S. Congress,01,REP,Andy Harris,573,210,90,15,258
+Queen Anne's,004-002,State Senator,36,REP,Steve Hershey,573,211,102,16,244
+Queen Anne's,004-002,House of Delegates,36,REP,Jeff Ghrist (Caroline County),527,200,96,17,214
+Queen Anne's,004-002,House of Delegates,36,REP,Jay A. Jacobs (Kent County),522,199,97,17,209
+Queen Anne's,004-002,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),577,215,107,17,238
+Queen Anne's,004-002,County Commissioner At Large,,REP,Rick Bowers,78,22,22,2,32
+Queen Anne's,004-002,County Commissioner At Large,,REP,Jim Moran,396,145,69,12,170
+Queen Anne's,004-002,County Commissioner At Large,,REP,Tracy Ann Smith,233,86,28,8,111
+Queen Anne's,004-002,County Commissioner,001,REP,Jack Wilson,539,205,101,15,218
+Queen Anne's,004-002,County Commissioner,002,REP,Mat Drayer,89,29,23,5,32
+Queen Anne's,004-002,County Commissioner,002,REP,Patrick McLaughlin,319,113,55,10,141
+Queen Anne's,004-002,County Commissioner,002,REP,Stephen Wilson,240,96,35,7,102
+Queen Anne's,004-002,County Commissioner,003,REP,Robert Buckey,158,57,20,9,72
+Queen Anne's,004-002,County Commissioner,003,REP,Barry Donadio,334,105,60,8,161
+Queen Anne's,004-002,County Commissioner,003,REP,Phil L. Dumenil,214,88,41,6,79
+Queen Anne's,004-002,County Commissioner,004,REP,Chris Corchiarino,521,196,102,15,208
+Queen Anne's,004-002,State's Attorney,,REP,Lance G. Richardson,550,204,102,15,229
+Queen Anne's,004-002,Clerk Circuit Court,,REP,Katherine Beane Hager,533,203,100,16,214
+Queen Anne's,004-002,Register of Wills,,REP,Laura Nan Cook,544,206,101,15,222
+Queen Anne's,004-002,Judge Orphans' Court,,REP,Kimberly Jean Cascia,434,147,73,11,203
+Queen Anne's,004-002,Judge Orphans' Court,,REP,"John T. McQueeney, Jr.",395,138,60,13,184
+Queen Anne's,004-002,Judge Orphans' Court,,REP,Laurie J. Plemons,299,114,49,12,124
+Queen Anne's,004-002,Judge Orphans' Court,,REP,Roger Twigg,230,92,40,9,89
+Queen Anne's,004-002,Sheriff,,REP,Gary Hofmann,596,212,108,17,259
+Queen Anne's,004-002,REP Cent Committee,,REP,Helen Bennett,481,182,87,14,198
+Queen Anne's,004-002,REP Cent Committee,,REP,David Coffelt,406,154,78,10,164
+Queen Anne's,004-002,REP Cent Committee,,REP,Jennifer Fitzmaurice,411,154,81,13,163
+Queen Anne's,004-002,REP Cent Committee,,REP,Sharon T. Nuzback,418,158,83,13,164
+Queen Anne's,004-002,REP Cent Committee,,REP,Tracy Ann Smith,496,183,84,16,213
+Queen Anne's,004-002,REP Cent Committee,,REP,Shawyn Watson,397,155,75,10,157
+Queen Anne's,004-002,REP Cent Committee,,REP,"James A. Williams, Jr.",427,163,85,12,167
+Queen Anne's,004-003,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",25,4,5,1,15
+Queen Anne's,004-003,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,18,6,6,0,6
+Queen Anne's,004-003,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,200,70,33,3,94
+Queen Anne's,004-003,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",245,72,41,4,128
+Queen Anne's,004-003,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,5,2,2,1,0
+Queen Anne's,004-003,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,27,8,10,0,9
+Queen Anne's,004-003,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,5,2,1,0,2
+Queen Anne's,004-003,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",2,0,1,0,1
+Queen Anne's,004-003,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,9,1,2,0,6
+Queen Anne's,004-003,Comptroller,,REP,Sonya Dunn,412,135,73,6,198
+Queen Anne's,004-003,Attorney General,,REP,"James B. Rutledge, III",410,134,73,6,197
+Queen Anne's,004-003,U.S. Congress,01,REP,Chris Bruneau,115,34,25,1,55
+Queen Anne's,004-003,U.S. Congress,01,REP,Andy Harris,417,131,77,8,201
+Queen Anne's,004-003,State Senator,36,REP,Steve Hershey,433,137,77,7,212
+Queen Anne's,004-003,House of Delegates,36,REP,Jeff Ghrist (Caroline County),396,127,65,6,198
+Queen Anne's,004-003,House of Delegates,36,REP,Jay A. Jacobs (Kent County),387,126,61,8,192
+Queen Anne's,004-003,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),435,139,76,8,212
+Queen Anne's,004-003,County Commissioner At Large,,REP,Rick Bowers,49,9,14,2,24
+Queen Anne's,004-003,County Commissioner At Large,,REP,Jim Moran,284,98,52,2,132
+Queen Anne's,004-003,County Commissioner At Large,,REP,Tracy Ann Smith,181,54,29,4,94
+Queen Anne's,004-003,County Commissioner,001,REP,Jack Wilson,393,128,72,7,186
+Queen Anne's,004-003,County Commissioner,002,REP,Mat Drayer,71,19,9,2,41
+Queen Anne's,004-003,County Commissioner,002,REP,Patrick McLaughlin,206,65,39,4,98
+Queen Anne's,004-003,County Commissioner,002,REP,Stephen Wilson,193,61,36,1,95
+Queen Anne's,004-003,County Commissioner,003,REP,Robert Buckey,160,26,25,5,104
+Queen Anne's,004-003,County Commissioner,003,REP,Barry Donadio,206,87,40,1,78
+Queen Anne's,004-003,County Commissioner,003,REP,Phil L. Dumenil,135,38,25,2,70
+Queen Anne's,004-003,County Commissioner,004,REP,Chris Corchiarino,395,128,72,7,188
+Queen Anne's,004-003,State's Attorney,,REP,Lance G. Richardson,419,133,77,7,202
+Queen Anne's,004-003,Clerk Circuit Court,,REP,Katherine Beane Hager,407,132,76,8,191
+Queen Anne's,004-003,Register of Wills,,REP,Laura Nan Cook,412,133,74,7,198
+Queen Anne's,004-003,Judge Orphans' Court,,REP,Kimberly Jean Cascia,363,117,73,5,168
+Queen Anne's,004-003,Judge Orphans' Court,,REP,"John T. McQueeney, Jr.",269,88,42,5,134
+Queen Anne's,004-003,Judge Orphans' Court,,REP,Laurie J. Plemons,221,76,44,1,100
+Queen Anne's,004-003,Judge Orphans' Court,,REP,Roger Twigg,166,56,28,2,80
+Queen Anne's,004-003,Sheriff,,REP,Gary Hofmann,442,137,80,8,217
+Queen Anne's,004-003,REP Cent Committee,,REP,Helen Bennett,332,111,62,3,156
+Queen Anne's,004-003,REP Cent Committee,,REP,David Coffelt,293,108,49,4,132
+Queen Anne's,004-003,REP Cent Committee,,REP,Jennifer Fitzmaurice,283,102,50,3,128
+Queen Anne's,004-003,REP Cent Committee,,REP,Sharon T. Nuzback,282,99,54,2,127
+Queen Anne's,004-003,REP Cent Committee,,REP,Tracy Ann Smith,338,118,52,5,163
+Queen Anne's,004-003,REP Cent Committee,,REP,Shawyn Watson,271,96,46,3,126
+Queen Anne's,004-003,REP Cent Committee,,REP,"James A. Williams, Jr.",286,101,47,3,135
+Queen Anne's,004-006,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",15,6,0,1,8
+Queen Anne's,004-006,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,7,1,2,0,4
+Queen Anne's,004-006,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,158,32,19,4,103
+Queen Anne's,004-006,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",138,31,18,4,85
+Queen Anne's,004-006,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,3,1,1,0,1
+Queen Anne's,004-006,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,10,3,3,0,4
+Queen Anne's,004-006,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,1,0,1,0,0
+Queen Anne's,004-006,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",4,0,1,0,3
+Queen Anne's,004-006,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,8,2,2,0,4
+Queen Anne's,004-006,Comptroller,,REP,Sonya Dunn,249,59,29,6,155
+Queen Anne's,004-006,Attorney General,,REP,"James B. Rutledge, III",244,58,28,6,152
+Queen Anne's,004-006,U.S. Congress,01,REP,Chris Bruneau,69,14,19,1,35
+Queen Anne's,004-006,U.S. Congress,01,REP,Andy Harris,275,62,32,8,173
+Queen Anne's,004-006,State Senator,36,REP,Steve Hershey,264,62,34,7,161
+Queen Anne's,004-006,House of Delegates,36,REP,Jeff Ghrist (Caroline County),239,57,28,5,149
+Queen Anne's,004-006,House of Delegates,36,REP,Jay A. Jacobs (Kent County),238,56,29,5,148
+Queen Anne's,004-006,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),261,59,34,6,162
+Queen Anne's,004-006,County Commissioner At Large,,REP,Rick Bowers,45,4,7,0,34
+Queen Anne's,004-006,County Commissioner At Large,,REP,Jim Moran,165,38,20,4,103
+Queen Anne's,004-006,County Commissioner At Large,,REP,Tracy Ann Smith,118,30,18,5,65
+Queen Anne's,004-006,County Commissioner,001,REP,Jack Wilson,243,54,31,4,154
+Queen Anne's,004-006,County Commissioner,002,REP,Mat Drayer,40,11,6,0,23
+Queen Anne's,004-006,County Commissioner,002,REP,Patrick McLaughlin,151,28,21,3,99
+Queen Anne's,004-006,County Commissioner,002,REP,Stephen Wilson,125,32,14,4,75
+Queen Anne's,004-006,County Commissioner,003,REP,Robert Buckey,100,26,11,1,62
+Queen Anne's,004-006,County Commissioner,003,REP,Barry Donadio,149,37,16,2,94
+Queen Anne's,004-006,County Commissioner,003,REP,Phil L. Dumenil,78,10,16,5,47
+Queen Anne's,004-006,County Commissioner,004,REP,Chris Corchiarino,245,56,27,6,156
+Queen Anne's,004-006,State's Attorney,,REP,Lance G. Richardson,248,55,33,7,153
+Queen Anne's,004-006,Clerk Circuit Court,,REP,Katherine Beane Hager,238,52,29,6,151
+Queen Anne's,004-006,Register of Wills,,REP,Laura Nan Cook,240,54,30,6,150
+Queen Anne's,004-006,Judge Orphans' Court,,REP,Kimberly Jean Cascia,202,50,32,3,117
+Queen Anne's,004-006,Judge Orphans' Court,,REP,"John T. McQueeney, Jr.",180,40,17,4,119
+Queen Anne's,004-006,Judge Orphans' Court,,REP,Laurie J. Plemons,131,28,18,1,84
+Queen Anne's,004-006,Judge Orphans' Court,,REP,Roger Twigg,99,22,17,0,60
+Queen Anne's,004-006,Sheriff,,REP,Gary Hofmann,278,64,36,10,168
+Queen Anne's,004-006,REP Cent Committee,,REP,Helen Bennett,202,46,27,3,126
+Queen Anne's,004-006,REP Cent Committee,,REP,David Coffelt,181,42,21,2,116
+Queen Anne's,004-006,REP Cent Committee,,REP,Jennifer Fitzmaurice,180,44,22,2,112
+Queen Anne's,004-006,REP Cent Committee,,REP,Sharon T. Nuzback,178,45,20,2,111
+Queen Anne's,004-006,REP Cent Committee,,REP,Tracy Ann Smith,214,53,23,4,134
+Queen Anne's,004-006,REP Cent Committee,,REP,Shawyn Watson,170,42,23,2,103
+Queen Anne's,004-006,REP Cent Committee,,REP,"James A. Williams, Jr.",190,46,19,3,122
+Queen Anne's,005-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",13,6,2,2,3
+Queen Anne's,005-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,7,1,2,1,3
+Queen Anne's,005-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,75,27,12,0,36
+Queen Anne's,005-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",108,45,13,2,48
+Queen Anne's,005-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,1,0,0,0,1
+Queen Anne's,005-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,6,2,1,0,3
+Queen Anne's,005-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,1,0,0,1,0
+Queen Anne's,005-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",1,1,0,0,0
+Queen Anne's,005-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,2,2,0,0,0
+Queen Anne's,005-001,Comptroller,,REP,Sonya Dunn,165,68,22,2,73
+Queen Anne's,005-001,Attorney General,,REP,"James B. Rutledge, III",165,67,24,2,72
+Queen Anne's,005-001,U.S. Congress,01,REP,Chris Bruneau,51,23,12,3,13
+Queen Anne's,005-001,U.S. Congress,01,REP,Andy Harris,168,61,21,3,83
+Queen Anne's,005-001,State Senator,36,REP,Steve Hershey,181,72,24,2,83
+Queen Anne's,005-001,House of Delegates,36,REP,Jeff Ghrist (Caroline County),168,70,20,2,76
+Queen Anne's,005-001,House of Delegates,36,REP,Jay A. Jacobs (Kent County),168,72,19,2,75
+Queen Anne's,005-001,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),187,76,26,3,82
+Queen Anne's,005-001,County Commissioner At Large,,REP,Rick Bowers,17,5,2,0,10
+Queen Anne's,005-001,County Commissioner At Large,,REP,Jim Moran,121,50,17,3,51
+Queen Anne's,005-001,County Commissioner At Large,,REP,Tracy Ann Smith,81,31,12,2,36
+Queen Anne's,005-001,County Commissioner,001,REP,Jack Wilson,167,69,23,2,73
+Queen Anne's,005-001,County Commissioner,002,REP,Mat Drayer,21,11,1,0,9
+Queen Anne's,005-001,County Commissioner,002,REP,Patrick McLaughlin,93,39,14,2,38
+Queen Anne's,005-001,County Commissioner,002,REP,Stephen Wilson,85,33,12,4,36
+Queen Anne's,005-001,County Commissioner,003,REP,Robert Buckey,63,21,10,1,31
+Queen Anne's,005-001,County Commissioner,003,REP,Barry Donadio,66,31,6,1,28
+Queen Anne's,005-001,County Commissioner,003,REP,Phil L. Dumenil,79,34,10,3,32
+Queen Anne's,005-001,County Commissioner,004,REP,Chris Corchiarino,169,70,21,3,75
+Queen Anne's,005-001,State's Attorney,,REP,Lance G. Richardson,178,69,24,4,81
+Queen Anne's,005-001,Clerk Circuit Court,,REP,Katherine Beane Hager,170,67,24,2,77
+Queen Anne's,005-001,Register of Wills,,REP,Laura Nan Cook,172,68,24,4,76
+Queen Anne's,005-001,Judge Orphans' Court,,REP,Kimberly Jean Cascia,137,52,20,3,62
+Queen Anne's,005-001,Judge Orphans' Court,,REP,"John T. McQueeney, Jr.",121,51,15,4,51
+Queen Anne's,005-001,Judge Orphans' Court,,REP,Laurie J. Plemons,89,43,6,4,36
+Queen Anne's,005-001,Judge Orphans' Court,,REP,Roger Twigg,68,30,6,2,30
+Queen Anne's,005-001,Sheriff,,REP,Gary Hofmann,186,73,26,4,83
+Queen Anne's,005-001,REP Cent Committee,,REP,Helen Bennett,126,54,19,2,51
+Queen Anne's,005-001,REP Cent Committee,,REP,David Coffelt,119,53,19,3,44
+Queen Anne's,005-001,REP Cent Committee,,REP,Jennifer Fitzmaurice,112,54,14,2,42
+Queen Anne's,005-001,REP Cent Committee,,REP,Sharon T. Nuzback,110,54,16,1,39
+Queen Anne's,005-001,REP Cent Committee,,REP,Tracy Ann Smith,143,60,19,2,62
+Queen Anne's,005-001,REP Cent Committee,,REP,Shawyn Watson,106,54,15,1,36
+Queen Anne's,005-001,REP Cent Committee,,REP,"James A. Williams, Jr.",118,56,17,2,43
+Queen Anne's,005-002,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",29,8,0,3,18
+Queen Anne's,005-002,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,10,1,3,0,6
+Queen Anne's,005-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,198,51,19,2,126
+Queen Anne's,005-002,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",238,87,31,6,114
+Queen Anne's,005-002,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,1,0,1,0,0
+Queen Anne's,005-002,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,21,8,2,0,11
+Queen Anne's,005-002,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,7,3,1,0,3
+Queen Anne's,005-002,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",3,1,0,0,2
+Queen Anne's,005-002,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,6,1,2,0,3
+Queen Anne's,005-002,Comptroller,,REP,Sonya Dunn,398,132,41,8,217
+Queen Anne's,005-002,Attorney General,,REP,"James B. Rutledge, III",399,134,40,8,217
+Queen Anne's,005-002,U.S. Congress,01,REP,Chris Bruneau,121,32,20,3,66
+Queen Anne's,005-002,U.S. Congress,01,REP,Andy Harris,397,130,43,8,216
+Queen Anne's,005-002,State Senator,36,REP,Steve Hershey,449,150,46,10,243
+Queen Anne's,005-002,House of Delegates,36,REP,Jeff Ghrist (Caroline County),403,137,39,9,218
+Queen Anne's,005-002,House of Delegates,36,REP,Jay A. Jacobs (Kent County),403,138,38,9,218
+Queen Anne's,005-002,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),440,145,47,10,238
+Queen Anne's,005-002,County Commissioner At Large,,REP,Rick Bowers,31,6,7,1,17
+Queen Anne's,005-002,County Commissioner At Large,,REP,Jim Moran,323,112,34,7,170
+Queen Anne's,005-002,County Commissioner At Large,,REP,Tracy Ann Smith,145,38,15,1,91
+Queen Anne's,005-002,County Commissioner,001,REP,Jack Wilson,418,143,43,9,223
+Queen Anne's,005-002,County Commissioner,002,REP,Mat Drayer,46,12,10,2,22
+Queen Anne's,005-002,County Commissioner,002,REP,Patrick McLaughlin,237,72,26,3,136
+Queen Anne's,005-002,County Commissioner,002,REP,Stephen Wilson,178,62,14,5,97
+Queen Anne's,005-002,County Commissioner,003,REP,Robert Buckey,93,22,7,3,61
+Queen Anne's,005-002,County Commissioner,003,REP,Barry Donadio,186,74,25,2,85
+Queen Anne's,005-002,County Commissioner,003,REP,Phil L. Dumenil,223,63,25,6,129
+Queen Anne's,005-002,County Commissioner,004,REP,Chris Corchiarino,404,136,39,10,219
+Queen Anne's,005-002,State's Attorney,,REP,Lance G. Richardson,414,141,41,8,224
+Queen Anne's,005-002,Clerk Circuit Court,,REP,Katherine Beane Hager,402,138,40,8,216
+Queen Anne's,005-002,Register of Wills,,REP,Laura Nan Cook,401,136,41,9,215
+Queen Anne's,005-002,Judge Orphans' Court,,REP,Kimberly Jean Cascia,291,90,35,5,161
+Queen Anne's,005-002,Judge Orphans' Court,,REP,"John T. McQueeney, Jr.",276,99,28,6,143
+Queen Anne's,005-002,Judge Orphans' Court,,REP,Laurie J. Plemons,213,73,18,4,118
+Queen Anne's,005-002,Judge Orphans' Court,,REP,Roger Twigg,153,48,18,3,84
+Queen Anne's,005-002,Sheriff,,REP,Gary Hofmann,449,145,53,10,241
+Queen Anne's,005-002,REP Cent Committee,,REP,Helen Bennett,317,108,35,7,167
+Queen Anne's,005-002,REP Cent Committee,,REP,David Coffelt,298,102,32,7,157
+Queen Anne's,005-002,REP Cent Committee,,REP,Jennifer Fitzmaurice,298,106,34,7,151
+Queen Anne's,005-002,REP Cent Committee,,REP,Sharon T. Nuzback,285,100,33,8,144
+Queen Anne's,005-002,REP Cent Committee,,REP,Tracy Ann Smith,344,115,35,8,186
+Queen Anne's,005-002,REP Cent Committee,,REP,Shawyn Watson,282,98,32,7,145
+Queen Anne's,005-002,REP Cent Committee,,REP,"James A. Williams, Jr.",298,103,34,7,154
+Queen Anne's,006-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",29,6,4,3,16
+Queen Anne's,006-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,3,1,0,0,2
+Queen Anne's,006-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,88,34,8,3,43
+Queen Anne's,006-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",108,44,9,3,52
+Queen Anne's,006-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,3,1,1,0,1
+Queen Anne's,006-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,15,1,2,0,12
+Queen Anne's,006-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,2,0,0,1,1
+Queen Anne's,006-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",5,1,2,0,2
+Queen Anne's,006-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,2,1,0,0,1
+Queen Anne's,006-001,Comptroller,,REP,Sonya Dunn,203,72,20,8,103
+Queen Anne's,006-001,Attorney General,,REP,"James B. Rutledge, III",206,73,20,8,105
+Queen Anne's,006-001,U.S. Congress,01,REP,Chris Bruneau,51,20,3,5,23
+Queen Anne's,006-001,U.S. Congress,01,REP,Andy Harris,208,70,26,5,107
+Queen Anne's,006-001,State Senator,36,REP,Steve Hershey,218,78,23,7,110
+Queen Anne's,006-001,House of Delegates,36,REP,Jeff Ghrist (Caroline County),206,73,20,6,107
+Queen Anne's,006-001,House of Delegates,36,REP,Jay A. Jacobs (Kent County),203,72,21,5,105
+Queen Anne's,006-001,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),217,77,25,8,107
+Queen Anne's,006-001,County Commissioner At Large,,REP,Rick Bowers,22,6,5,0,11
+Queen Anne's,006-001,County Commissioner At Large,,REP,Jim Moran,138,63,14,3,58
+Queen Anne's,006-001,County Commissioner At Large,,REP,Tracy Ann Smith,88,22,6,6,54
+Queen Anne's,006-001,County Commissioner,001,REP,Jack Wilson,216,77,25,5,109
+Queen Anne's,006-001,County Commissioner,002,REP,Mat Drayer,38,12,5,2,19
+Queen Anne's,006-001,County Commissioner,002,REP,Patrick McLaughlin,114,39,10,3,62
+Queen Anne's,006-001,County Commissioner,002,REP,Stephen Wilson,87,35,8,2,42
+Queen Anne's,006-001,County Commissioner,003,REP,Robert Buckey,65,19,4,2,40
+Queen Anne's,006-001,County Commissioner,003,REP,Barry Donadio,73,29,10,3,31
+Queen Anne's,006-001,County Commissioner,003,REP,Phil L. Dumenil,103,39,12,1,51
+Queen Anne's,006-001,County Commissioner,004,REP,Chris Corchiarino,202,72,23,5,102
+Queen Anne's,006-001,State's Attorney,,REP,Lance G. Richardson,214,74,25,8,107
+Queen Anne's,006-001,Clerk Circuit Court,,REP,Katherine Beane Hager,214,73,26,8,107
+Queen Anne's,006-001,Register of Wills,,REP,Laura Nan Cook,214,74,26,8,106
+Queen Anne's,006-001,Judge Orphans' Court,,REP,Kimberly Jean Cascia,142,58,13,7,64
+Queen Anne's,006-001,Judge Orphans' Court,,REP,"John T. McQueeney, Jr.",142,55,15,5,67
+Queen Anne's,006-001,Judge Orphans' Court,,REP,Laurie J. Plemons,118,47,10,6,55
+Queen Anne's,006-001,Judge Orphans' Court,,REP,Roger Twigg,98,30,11,3,54
+Queen Anne's,006-001,Sheriff,,REP,Gary Hofmann,222,76,26,6,114
+Queen Anne's,006-001,REP Cent Committee,,REP,Helen Bennett,142,47,18,6,71
+Queen Anne's,006-001,REP Cent Committee,,REP,David Coffelt,137,45,18,4,70
+Queen Anne's,006-001,REP Cent Committee,,REP,Jennifer Fitzmaurice,141,50,18,4,69
+Queen Anne's,006-001,REP Cent Committee,,REP,Sharon T. Nuzback,130,45,16,5,64
+Queen Anne's,006-001,REP Cent Committee,,REP,Tracy Ann Smith,158,52,17,6,83
+Queen Anne's,006-001,REP Cent Committee,,REP,Shawyn Watson,135,46,16,6,67
+Queen Anne's,006-001,REP Cent Committee,,REP,"James A. Williams, Jr.",150,50,19,6,75
+Queen Anne's,007-001,Governor / Lt. Governor,,REP,"Carl A. Brunner, Jr. and Kevin L. Rhodes, Sr.",14,3,3,1,7
+Queen Anne's,007-001,Governor / Lt. Governor,,REP,L. D. Burkindine and Jeremy M. Shifflett,2,1,0,0,1
+Queen Anne's,007-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,62,10,8,1,43
+Queen Anne's,007-001,Governor / Lt. Governor,,REP,"Ed Hale and Tyrone Keys, Jr.",87,18,10,4,55
+Queen Anne's,007-001,Governor / Lt. Governor,,REP,Douglas Larcomb and Martina D. Duncan,2,1,0,0,1
+Queen Anne's,007-001,Governor / Lt. Governor,,REP,John A. Myrick and Brenda J. Thiam,6,4,1,0,1
+Queen Anne's,007-001,Governor / Lt. Governor,,REP,Michael Oakes and Ronald W. Abend,0,0,0,0,0
+Queen Anne's,007-001,Governor / Lt. Governor,,REP,"Nancy Jane Taylor and Rachel Hannah ""Mohawk"" Swift",1,0,0,0,1
+Queen Anne's,007-001,Governor / Lt. Governor,,REP,Shannon Wright and Reba A. Hawkins,2,1,0,0,1
+Queen Anne's,007-001,Comptroller,,REP,Sonya Dunn,135,32,17,6,80
+Queen Anne's,007-001,Attorney General,,REP,"James B. Rutledge, III",136,33,17,6,80
+Queen Anne's,007-001,U.S. Congress,01,REP,Chris Bruneau,28,5,6,1,16
+Queen Anne's,007-001,U.S. Congress,01,REP,Andy Harris,150,34,17,5,94
+Queen Anne's,007-001,State Senator,36,REP,Steve Hershey,144,35,15,6,88
+Queen Anne's,007-001,House of Delegates,36,REP,Jeff Ghrist (Caroline County),133,35,13,5,80
+Queen Anne's,007-001,House of Delegates,36,REP,Jay A. Jacobs (Kent County),137,34,12,5,86
+Queen Anne's,007-001,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),143,36,16,6,85
+Queen Anne's,007-001,County Commissioner At Large,,REP,Rick Bowers,18,3,2,3,10
+Queen Anne's,007-001,County Commissioner At Large,,REP,Jim Moran,95,27,13,2,53
+Queen Anne's,007-001,County Commissioner At Large,,REP,Tracy Ann Smith,56,9,7,0,40
+Queen Anne's,007-001,County Commissioner,001,REP,Jack Wilson,140,35,14,6,85
+Queen Anne's,007-001,County Commissioner,002,REP,Mat Drayer,21,4,6,1,10
+Queen Anne's,007-001,County Commissioner,002,REP,Patrick McLaughlin,65,15,10,4,36
+Queen Anne's,007-001,County Commissioner,002,REP,Stephen Wilson,72,19,3,0,50
+Queen Anne's,007-001,County Commissioner,003,REP,Robert Buckey,64,13,8,4,39
+Queen Anne's,007-001,County Commissioner,003,REP,Barry Donadio,33,6,5,1,21
+Queen Anne's,007-001,County Commissioner,003,REP,Phil L. Dumenil,60,18,3,1,38
+Queen Anne's,007-001,County Commissioner,004,REP,Chris Corchiarino,129,31,12,6,80
+Queen Anne's,007-001,State's Attorney,,REP,Lance G. Richardson,140,33,17,6,84
+Queen Anne's,007-001,Clerk Circuit Court,,REP,Katherine Beane Hager,140,33,17,6,84
+Queen Anne's,007-001,Register of Wills,,REP,Laura Nan Cook,137,32,16,6,83
+Queen Anne's,007-001,Judge Orphans' Court,,REP,Kimberly Jean Cascia,101,24,14,4,59
+Queen Anne's,007-001,Judge Orphans' Court,,REP,"John T. McQueeney, Jr.",89,24,11,3,51
+Queen Anne's,007-001,Judge Orphans' Court,,REP,Laurie J. Plemons,80,19,10,3,48
+Queen Anne's,007-001,Judge Orphans' Court,,REP,Roger Twigg,61,13,7,1,40
+Queen Anne's,007-001,Sheriff,,REP,Gary Hofmann,144,34,16,6,88
+Queen Anne's,007-001,REP Cent Committee,,REP,Helen Bennett,106,23,14,4,65
+Queen Anne's,007-001,REP Cent Committee,,REP,David Coffelt,104,24,14,5,61
+Queen Anne's,007-001,REP Cent Committee,,REP,Jennifer Fitzmaurice,103,22,14,5,62
+Queen Anne's,007-001,REP Cent Committee,,REP,Sharon T. Nuzback,97,22,14,4,57
+Queen Anne's,007-001,REP Cent Committee,,REP,Tracy Ann Smith,120,27,14,5,74
+Queen Anne's,007-001,REP Cent Committee,,REP,Shawyn Watson,93,21,13,3,56
+Queen Anne's,007-001,REP Cent Committee,,REP,"James A. Williams, Jr.",104,24,14,5,61
+Queen Anne's,001-001,Board of Ed at Large,,NPA,Shelly Frank,45,3,10,4,28
+Queen Anne's,001-001,Board of Ed at Large,,NPA,Linda Kohler,49,5,6,2,36
+Queen Anne's,001-001,Board of Ed at Large,,NPA,John C. Lasken,31,2,4,2,23
+Queen Anne's,001-001,Board of Ed at Large,,NPA,"Mark Wade, Jr.",76,11,9,9,47
+Queen Anne's,002-001,Board of Ed at Large,,NPA,Shelly Frank,116,14,37,4,61
+Queen Anne's,002-001,Board of Ed at Large,,NPA,Linda Kohler,174,32,62,9,71
+Queen Anne's,002-001,Board of Ed at Large,,NPA,John C. Lasken,49,4,15,1,29
+Queen Anne's,002-001,Board of Ed at Large,,NPA,"Mark Wade, Jr.",196,42,29,4,121
+Queen Anne's,003-002,Board of Ed at Large,,NPA,Shelly Frank,284,99,89,9,87
+Queen Anne's,003-002,Board of Ed at Large,,NPA,Linda Kohler,322,103,80,5,134
+Queen Anne's,003-002,Board of Ed at Large,,NPA,John C. Lasken,122,39,25,2,56
+Queen Anne's,003-002,Board of Ed at Large,,NPA,"Mark Wade, Jr.",459,173,78,8,200
+Queen Anne's,004-001,Board of Ed at Large,,NPA,Shelly Frank,112,31,22,5,54
+Queen Anne's,004-001,Board of Ed at Large,,NPA,Linda Kohler,137,38,26,6,67
+Queen Anne's,004-001,Board of Ed at Large,,NPA,John C. Lasken,47,13,3,3,28
+Queen Anne's,004-001,Board of Ed at Large,,NPA,"Mark Wade, Jr.",119,31,19,5,64
+Queen Anne's,004-002,Board of Ed at Large,,NPA,Shelly Frank,355,103,136,12,104
+Queen Anne's,004-002,Board of Ed at Large,,NPA,Linda Kohler,505,148,164,14,179
+Queen Anne's,004-002,Board of Ed at Large,,NPA,John C. Lasken,148,42,42,5,59
+Queen Anne's,004-002,Board of Ed at Large,,NPA,"Mark Wade, Jr.",227,76,39,16,96
+Queen Anne's,004-003,Board of Ed at Large,,NPA,Shelly Frank,217,65,75,7,70
+Queen Anne's,004-003,Board of Ed at Large,,NPA,Linda Kohler,271,64,89,12,106
+Queen Anne's,004-003,Board of Ed at Large,,NPA,John C. Lasken,75,29,14,2,30
+Queen Anne's,004-003,Board of Ed at Large,,NPA,"Mark Wade, Jr.",171,48,24,3,96
+Queen Anne's,004-006,Board of Ed at Large,,NPA,Shelly Frank,135,32,36,6,61
+Queen Anne's,004-006,Board of Ed at Large,,NPA,Linda Kohler,163,30,37,6,90
+Queen Anne's,004-006,Board of Ed at Large,,NPA,John C. Lasken,35,8,11,1,15
+Queen Anne's,004-006,Board of Ed at Large,,NPA,"Mark Wade, Jr.",131,28,18,3,82
+Queen Anne's,005-001,Board of Ed at Large,,NPA,Shelly Frank,59,17,21,6,15
+Queen Anne's,005-001,Board of Ed at Large,,NPA,Linda Kohler,138,44,31,8,55
+Queen Anne's,005-001,Board of Ed at Large,,NPA,John C. Lasken,33,12,11,2,8
+Queen Anne's,005-001,Board of Ed at Large,,NPA,"Mark Wade, Jr.",88,27,20,2,39
+Queen Anne's,005-002,Board of Ed at Large,,NPA,Shelly Frank,231,62,71,11,87
+Queen Anne's,005-002,Board of Ed at Large,,NPA,Linda Kohler,272,80,58,10,124
+Queen Anne's,005-002,Board of Ed at Large,,NPA,John C. Lasken,99,37,16,5,41
+Queen Anne's,005-002,Board of Ed at Large,,NPA,"Mark Wade, Jr.",162,42,27,0,93
+Queen Anne's,006-001,Board of Ed at Large,,NPA,Shelly Frank,56,18,7,3,28
+Queen Anne's,006-001,Board of Ed at Large,,NPA,Linda Kohler,89,34,8,8,39
+Queen Anne's,006-001,Board of Ed at Large,,NPA,John C. Lasken,31,5,7,2,17
+Queen Anne's,006-001,Board of Ed at Large,,NPA,"Mark Wade, Jr.",120,44,11,5,60
+Queen Anne's,007-001,Board of Ed at Large,,NPA,Shelly Frank,78,10,23,4,41
+Queen Anne's,007-001,Board of Ed at Large,,NPA,Linda Kohler,85,12,26,4,43
+Queen Anne's,007-001,Board of Ed at Large,,NPA,John C. Lasken,28,5,7,4,12
+Queen Anne's,007-001,Board of Ed at Large,,NPA,"Mark Wade, Jr.",106,19,20,5,62

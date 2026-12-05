@@ -1,0 +1,715 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Talbot,001-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,1856,826,593,55,382
+Talbot,001-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,1266,614,184,29,439
+Talbot,001-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,36,14,8,0,14
+Talbot,001-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,31,14,6,1,10
+Talbot,001-001,Governor / Lt. Governor,,,Other Write-Ins,16,10,2,0,4
+Talbot,001-001,Comptroller,,DEM,Brooke Elizabeth Lierman,1886,828,596,59,403
+Talbot,001-001,Comptroller,,REP,Sonya Dunn,1267,628,186,28,425
+Talbot,001-001,Comptroller,,,Other Write-Ins,2,2,0,0,0
+Talbot,001-001,Attorney General,,DEM,Anthony G. Brown,1919,839,604,63,413
+Talbot,001-001,Attorney General,,REP,"James B. Rutledge, III",1296,637,199,29,431
+Talbot,001-001,Attorney General,,,Other Write-Ins,1,1,0,0,0
+Talbot,001-001,U.S. Congress,01,DEM,Dan Schwartz,2038,888,636,58,456
+Talbot,001-001,U.S. Congress,01,REP,Andy Harris,1190,605,173,26,386
+Talbot,001-001,U.S. Congress,01,UNA,Edward Shlikas,1,0,0,0,1
+Talbot,001-001,U.S. Congress,01,,Other Write-Ins,4,1,1,0,2
+Talbot,001-001,State Senator,37,DEM,Katie G. Clendaniel,1697,744,543,55,355
+Talbot,001-001,State Senator,37,REP,Johnny Mautz,1533,747,263,26,497
+Talbot,001-001,State Senator,37,,Other Write-Ins,0,0,0,0,0
+Talbot,001-001,House of Delegates,37B,DEM,Edmund J. Barrett,1676,743,548,47,338
+Talbot,001-001,House of Delegates,37B,DEM,Michele W. Johnson,1739,772,561,44,362
+Talbot,001-001,House of Delegates,37B,REP,Chris Adams,1271,638,194,22,417
+Talbot,001-001,House of Delegates,37B,REP,Tom Hutchinson,1326,665,205,23,433
+Talbot,001-001,House of Delegates,37B,,Other Write-Ins,1,0,0,0,1
+Talbot,001-001,County Council,,DEM,Michael Bibb,1626,712,539,41,334
+Talbot,001-001,County Council,,DEM,Susan E. Delean-Botkin,1764,771,577,47,369
+Talbot,001-001,County Council,,DEM,Marvin Foster,1644,733,536,40,335
+Talbot,001-001,County Council,,DEM,Pete Lesher,1968,886,612,46,424
+Talbot,001-001,County Council,,DEM,Brian R. Naranjo,1683,759,550,35,339
+Talbot,001-001,County Council,,REP,"Chuck F. Callahan, III",1355,672,215,26,442
+Talbot,001-001,County Council,,REP,Frank Gunsallus,1161,574,176,20,391
+Talbot,001-001,County Council,,REP,Christian MacKendrick,1157,579,179,20,379
+Talbot,001-001,County Council,,REP,Dave Stepp,1254,634,183,21,416
+Talbot,001-001,County Council,,REP,Wade Strickland,1181,601,175,19,386
+Talbot,001-001,County Council,,,Other Write-Ins,19,11,4,2,2
+Talbot,001-001,Judge Circuit Court,Talbot County Circuit Court 02,JUD,Philip T. Cronan,2469,1175,592,56,646
+Talbot,001-001,Judge Circuit Court,Talbot County Circuit Court 02,,Other Write-Ins,17,7,1,0,9
+Talbot,001-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,2331,1085,600,59,587
+Talbot,001-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,289,153,29,9,98
+Talbot,001-001,State's Attorney,,REP,Joseph Coale,2021,980,398,42,601
+Talbot,001-001,State's Attorney,,,Other Write-Ins,87,39,22,2,24
+Talbot,001-001,Clerk Circuit Court,,REP,Kathi Dulin Duvall,2103,1025,417,44,617
+Talbot,001-001,Clerk Circuit Court,,,Other Write-Ins,67,28,17,3,19
+Talbot,001-001,Register of Wills,,DEM,"Patricia ""Patti"" E. Campen",2505,1168,670,63,604
+Talbot,001-001,Register of Wills,,,Other Write-Ins,23,11,0,1,11
+Talbot,001-001,Judge Orphans' Court,,DEM,Philip Carey Foster,1671,744,509,48,370
+Talbot,001-001,Judge Orphans' Court,,REP,Michelle Ewing,1450,728,243,30,449
+Talbot,001-001,Judge Orphans' Court,,REP,Elizabeth A. Ferguson,1439,720,244,25,450
+Talbot,001-001,Judge Orphans' Court,,REP,Carol van Erven,1421,725,233,24,439
+Talbot,001-001,Judge Orphans' Court,,,Other Write-Ins,43,16,10,1,16
+Talbot,001-001,Sheriff,,REP,Joe Gamble,2148,1034,450,46,618
+Talbot,001-001,Sheriff,,,Other Write-Ins,90,45,18,1,26
+Talbot,001-001,Board of Education,001,NON,Xavier A. Rahim,179,82,24,12,61
+Talbot,001-001,Board of Education,001,,Other Write-Ins,4,2,0,1,1
+Talbot,001-001,Board of Education,003,NON,Amy R. Dodson,558,260,165,11,122
+Talbot,001-001,Board of Education,003,NON,Anne F. Rosen,383,203,68,3,109
+Talbot,001-001,Board of Education,003,,Other Write-Ins,7,1,2,1,3
+Talbot,001-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,1856,752,528,46,530
+Talbot,001-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,1411,651,182,25,553
+Talbot,001-002,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,65,19,16,1,29
+Talbot,001-002,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,38,15,3,0,20
+Talbot,001-002,Governor / Lt. Governor,,,Other Write-Ins,4,0,2,0,2
+Talbot,001-002,Comptroller,,DEM,Brooke Elizabeth Lierman,1961,796,537,45,583
+Talbot,001-002,Comptroller,,REP,Sonya Dunn,1348,621,177,22,528
+Talbot,001-002,Comptroller,,,Other Write-Ins,1,0,1,0,0
+Talbot,001-002,Attorney General,,DEM,Anthony G. Brown,1991,794,559,47,591
+Talbot,001-002,Attorney General,,REP,"James B. Rutledge, III",1362,633,173,24,532
+Talbot,001-002,Attorney General,,,Other Write-Ins,1,0,0,0,1
+Talbot,001-002,U.S. Congress,01,DEM,Dan Schwartz,2093,841,573,48,631
+Talbot,001-002,U.S. Congress,01,REP,Andy Harris,1296,603,172,23,498
+Talbot,001-002,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Talbot,001-002,U.S. Congress,01,,Other Write-Ins,2,1,0,0,1
+Talbot,001-002,State Senator,37,DEM,Katie G. Clendaniel,1793,731,492,45,525
+Talbot,001-002,State Senator,37,REP,Johnny Mautz,1591,712,247,27,605
+Talbot,001-002,State Senator,37,,Other Write-Ins,1,0,1,0,0
+Talbot,001-002,House of Delegates,37B,DEM,Edmund J. Barrett,1705,694,492,40,479
+Talbot,001-002,House of Delegates,37B,DEM,Michele W. Johnson,1840,749,529,40,522
+Talbot,001-002,House of Delegates,37B,REP,Chris Adams,1322,620,184,22,496
+Talbot,001-002,House of Delegates,37B,REP,Tom Hutchinson,1405,651,199,24,531
+Talbot,001-002,House of Delegates,37B,,Other Write-Ins,1,1,0,0,0
+Talbot,001-002,County Council,,DEM,Michael Bibb,1723,713,491,40,479
+Talbot,001-002,County Council,,DEM,Susan E. Delean-Botkin,1831,740,520,41,530
+Talbot,001-002,County Council,,DEM,Marvin Foster,1760,731,488,36,505
+Talbot,001-002,County Council,,DEM,Pete Lesher,1948,812,536,42,558
+Talbot,001-002,County Council,,DEM,Brian R. Naranjo,1738,710,501,42,485
+Talbot,001-002,County Council,,REP,"Chuck F. Callahan, III",1390,637,202,26,525
+Talbot,001-002,County Council,,REP,Frank Gunsallus,1280,588,174,24,494
+Talbot,001-002,County Council,,REP,Christian MacKendrick,1213,574,170,20,449
+Talbot,001-002,County Council,,REP,Dave Stepp,1329,626,187,21,495
+Talbot,001-002,County Council,,REP,Wade Strickland,1280,608,178,23,471
+Talbot,001-002,County Council,,,Other Write-Ins,12,9,1,0,2
+Talbot,001-002,Judge Circuit Court,Talbot County Circuit Court 02,JUD,Philip T. Cronan,2558,1104,529,47,878
+Talbot,001-002,Judge Circuit Court,Talbot County Circuit Court 02,,Other Write-Ins,24,9,4,0,11
+Talbot,001-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,2372,1048,515,47,762
+Talbot,001-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,348,133,50,6,159
+Talbot,001-002,State's Attorney,,REP,Joseph Coale,2189,972,370,40,807
+Talbot,001-002,State's Attorney,,,Other Write-Ins,80,35,17,4,24
+Talbot,001-002,Clerk Circuit Court,,REP,Kathi Dulin Duvall,2288,1013,393,41,841
+Talbot,001-002,Clerk Circuit Court,,,Other Write-Ins,54,27,8,4,15
+Talbot,001-002,Register of Wills,,DEM,"Patricia ""Patti"" E. Campen",2585,1089,591,51,854
+Talbot,001-002,Register of Wills,,,Other Write-Ins,36,9,4,2,21
+Talbot,001-002,Judge Orphans' Court,,DEM,Philip Carey Foster,1765,714,454,43,554
+Talbot,001-002,Judge Orphans' Court,,REP,Michelle Ewing,1531,730,253,26,522
+Talbot,001-002,Judge Orphans' Court,,REP,Elizabeth A. Ferguson,1537,720,256,24,537
+Talbot,001-002,Judge Orphans' Court,,REP,Carol van Erven,1525,720,246,28,531
+Talbot,001-002,Judge Orphans' Court,,,Other Write-Ins,29,16,3,2,8
+Talbot,001-002,Sheriff,,REP,Joe Gamble,2303,1010,417,47,829
+Talbot,001-002,Sheriff,,,Other Write-Ins,78,39,17,2,20
+Talbot,001-002,Board of Education,001,NON,Xavier A. Rahim,229,85,44,4,96
+Talbot,001-002,Board of Education,001,,Other Write-Ins,5,3,0,0,2
+Talbot,001-002,Board of Education,003,NON,Amy R. Dodson,878,361,212,13,292
+Talbot,001-002,Board of Education,003,NON,Anne F. Rosen,563,268,78,3,214
+Talbot,001-002,Board of Education,003,,Other Write-Ins,11,4,1,0,6
+Talbot,001-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,918,396,169,15,338
+Talbot,001-003,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,669,286,49,6,328
+Talbot,001-003,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,22,8,2,0,12
+Talbot,001-003,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,27,14,0,1,12
+Talbot,001-003,Governor / Lt. Governor,,,Other Write-Ins,8,5,2,0,1
+Talbot,001-003,Comptroller,,DEM,Brooke Elizabeth Lierman,988,423,177,16,372
+Talbot,001-003,Comptroller,,REP,Sonya Dunn,628,270,42,6,310
+Talbot,001-003,Comptroller,,,Other Write-Ins,3,1,1,0,1
+Talbot,001-003,Attorney General,,DEM,Anthony G. Brown,992,423,177,16,376
+Talbot,001-003,Attorney General,,REP,"James B. Rutledge, III",643,280,46,7,310
+Talbot,001-003,Attorney General,,,Other Write-Ins,2,0,0,0,2
+Talbot,001-003,U.S. Congress,01,DEM,Dan Schwartz,1038,443,187,17,391
+Talbot,001-003,U.S. Congress,01,REP,Andy Harris,615,271,38,5,301
+Talbot,001-003,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Talbot,001-003,U.S. Congress,01,,Other Write-Ins,3,1,0,0,2
+Talbot,001-003,State Senator,37,DEM,Katie G. Clendaniel,885,377,163,15,330
+Talbot,001-003,State Senator,37,REP,Johnny Mautz,765,333,59,7,366
+Talbot,001-003,State Senator,37,,Other Write-Ins,1,0,0,0,1
+Talbot,001-003,House of Delegates,37B,DEM,Edmund J. Barrett,829,355,162,10,302
+Talbot,001-003,House of Delegates,37B,DEM,Michele W. Johnson,914,385,165,15,349
+Talbot,001-003,House of Delegates,37B,REP,Chris Adams,625,278,50,6,291
+Talbot,001-003,House of Delegates,37B,REP,Tom Hutchinson,642,287,46,8,301
+Talbot,001-003,House of Delegates,37B,,Other Write-Ins,1,0,0,0,1
+Talbot,001-003,County Council,,DEM,Michael Bibb,817,349,159,13,296
+Talbot,001-003,County Council,,DEM,Susan E. Delean-Botkin,886,374,165,15,332
+Talbot,001-003,County Council,,DEM,Marvin Foster,873,364,158,12,339
+Talbot,001-003,County Council,,DEM,Pete Lesher,930,412,175,12,331
+Talbot,001-003,County Council,,DEM,Brian R. Naranjo,831,348,158,12,313
+Talbot,001-003,County Council,,REP,"Chuck F. Callahan, III",664,294,56,7,307
+Talbot,001-003,County Council,,REP,Frank Gunsallus,586,248,40,8,290
+Talbot,001-003,County Council,,REP,Christian MacKendrick,554,240,39,7,268
+Talbot,001-003,County Council,,REP,Dave Stepp,614,272,45,6,291
+Talbot,001-003,County Council,,REP,Wade Strickland,611,273,43,7,288
+Talbot,001-003,County Council,,,Other Write-Ins,5,4,0,0,1
+Talbot,001-003,Judge Circuit Court,Talbot County Circuit Court 02,JUD,Philip T. Cronan,1278,544,167,17,550
+Talbot,001-003,Judge Circuit Court,Talbot County Circuit Court 02,,Other Write-Ins,12,4,1,0,7
+Talbot,001-003,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,1136,506,162,14,454
+Talbot,001-003,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,200,82,15,3,100
+Talbot,001-003,State's Attorney,,REP,Joseph Coale,1043,461,98,10,474
+Talbot,001-003,State's Attorney,,,Other Write-Ins,49,12,11,0,26
+Talbot,001-003,Clerk Circuit Court,,REP,Kathi Dulin Duvall,1101,481,109,10,501
+Talbot,001-003,Clerk Circuit Court,,,Other Write-Ins,31,8,7,0,16
+Talbot,001-003,Register of Wills,,DEM,"Patricia ""Patti"" E. Campen",1275,560,189,17,509
+Talbot,001-003,Register of Wills,,,Other Write-Ins,21,7,0,0,14
+Talbot,001-003,Judge Orphans' Court,,DEM,Philip Carey Foster,876,376,147,12,341
+Talbot,001-003,Judge Orphans' Court,,REP,Michelle Ewing,722,322,55,10,335
+Talbot,001-003,Judge Orphans' Court,,REP,Elizabeth A. Ferguson,683,303,58,7,315
+Talbot,001-003,Judge Orphans' Court,,REP,Carol van Erven,639,292,50,9,288
+Talbot,001-003,Judge Orphans' Court,,,Other Write-Ins,10,2,0,0,8
+Talbot,001-003,Sheriff,,REP,Joe Gamble,1121,484,117,11,509
+Talbot,001-003,Sheriff,,,Other Write-Ins,40,11,9,0,20
+Talbot,001-003,Board of Education,001,NON,Xavier A. Rahim,493,214,64,6,209
+Talbot,001-003,Board of Education,001,,Other Write-Ins,18,7,0,0,11
+Talbot,001-005,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,767,326,210,26,205
+Talbot,001-005,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,1135,502,128,14,491
+Talbot,001-005,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,20,5,4,1,10
+Talbot,001-005,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,29,7,4,1,17
+Talbot,001-005,Governor / Lt. Governor,,,Other Write-Ins,2,0,2,0,0
+Talbot,001-005,Comptroller,,DEM,Brooke Elizabeth Lierman,807,346,221,30,210
+Talbot,001-005,Comptroller,,REP,Sonya Dunn,1102,477,127,11,487
+Talbot,001-005,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Talbot,001-005,Attorney General,,DEM,Anthony G. Brown,828,348,233,29,218
+Talbot,001-005,Attorney General,,REP,"James B. Rutledge, III",1108,485,126,12,485
+Talbot,001-005,Attorney General,,,Other Write-Ins,2,0,0,0,2
+Talbot,001-005,U.S. Congress,01,DEM,Dan Schwartz,904,372,241,30,261
+Talbot,001-005,U.S. Congress,01,REP,Andy Harris,1060,471,123,13,453
+Talbot,001-005,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Talbot,001-005,U.S. Congress,01,,Other Write-Ins,5,2,0,0,3
+Talbot,001-005,State Senator,37,DEM,Katie G. Clendaniel,705,294,201,26,184
+Talbot,001-005,State Senator,37,REP,Johnny Mautz,1261,550,156,16,539
+Talbot,001-005,State Senator,37,,Other Write-Ins,1,0,0,0,1
+Talbot,001-005,House of Delegates,37B,DEM,Edmund J. Barrett,693,294,199,19,181
+Talbot,001-005,House of Delegates,37B,DEM,Michele W. Johnson,749,318,213,24,194
+Talbot,001-005,House of Delegates,37B,REP,Chris Adams,1071,484,119,12,456
+Talbot,001-005,House of Delegates,37B,REP,Tom Hutchinson,1121,505,134,12,470
+Talbot,001-005,House of Delegates,37B,,Other Write-Ins,0,0,0,0,0
+Talbot,001-005,County Council,,DEM,Michael Bibb,687,289,189,20,189
+Talbot,001-005,County Council,,DEM,Susan E. Delean-Botkin,768,332,208,27,201
+Talbot,001-005,County Council,,DEM,Marvin Foster,722,309,203,19,191
+Talbot,001-005,County Council,,DEM,Pete Lesher,825,366,217,20,222
+Talbot,001-005,County Council,,DEM,Brian R. Naranjo,682,294,189,18,181
+Talbot,001-005,County Council,,REP,"Chuck F. Callahan, III",1103,496,135,12,460
+Talbot,001-005,County Council,,REP,Frank Gunsallus,1021,438,124,9,450
+Talbot,001-005,County Council,,REP,Christian MacKendrick,975,439,121,7,408
+Talbot,001-005,County Council,,REP,Dave Stepp,1071,482,127,9,453
+Talbot,001-005,County Council,,REP,Wade Strickland,1037,462,126,9,440
+Talbot,001-005,County Council,,,Other Write-Ins,7,2,0,0,5
+Talbot,001-005,Judge Circuit Court,Talbot County Circuit Court 02,JUD,Philip T. Cronan,1517,660,258,35,564
+Talbot,001-005,Judge Circuit Court,Talbot County Circuit Court 02,,Other Write-Ins,22,9,1,0,12
+Talbot,001-005,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,1353,600,239,28,486
+Talbot,001-005,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,212,86,36,4,86
+Talbot,001-005,State's Attorney,,REP,Joseph Coale,1475,655,211,20,589
+Talbot,001-005,State's Attorney,,,Other Write-Ins,33,16,5,0,12
+Talbot,001-005,Clerk Circuit Court,,REP,Kathi Dulin Duvall,1521,670,229,23,599
+Talbot,001-005,Clerk Circuit Court,,,Other Write-Ins,23,13,3,0,7
+Talbot,001-005,Register of Wills,,DEM,"Patricia ""Patti"" E. Campen",1362,593,275,34,460
+Talbot,001-005,Register of Wills,,,Other Write-Ins,31,12,2,0,17
+Talbot,001-005,Judge Orphans' Court,,DEM,Philip Carey Foster,732,297,193,32,210
+Talbot,001-005,Judge Orphans' Court,,REP,Michelle Ewing,1147,532,158,10,447
+Talbot,001-005,Judge Orphans' Court,,REP,Elizabeth A. Ferguson,1102,513,154,8,427
+Talbot,001-005,Judge Orphans' Court,,REP,Carol van Erven,1095,508,146,7,434
+Talbot,001-005,Judge Orphans' Court,,,Other Write-Ins,14,4,0,0,10
+Talbot,001-005,Sheriff,,REP,Joe Gamble,1519,663,240,25,591
+Talbot,001-005,Sheriff,,,Other Write-Ins,29,16,5,0,8
+Talbot,001-005,Board of Education,004,NON,Mike Butler,273,114,29,3,127
+Talbot,001-005,Board of Education,004,NON,Emily L. Jackson,140,68,22,6,44
+Talbot,001-005,Board of Education,004,,Other Write-Ins,2,0,0,0,2
+Talbot,002-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,882,267,304,22,289
+Talbot,002-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,604,164,83,11,346
+Talbot,002-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,23,5,7,2,9
+Talbot,002-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,24,5,7,1,11
+Talbot,002-001,Governor / Lt. Governor,,,Other Write-Ins,1,0,0,1,0
+Talbot,002-001,Comptroller,,DEM,Brooke Elizabeth Lierman,885,265,302,24,294
+Talbot,002-001,Comptroller,,REP,Sonya Dunn,625,172,87,12,354
+Talbot,002-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Talbot,002-001,Attorney General,,DEM,Anthony G. Brown,907,267,310,25,305
+Talbot,002-001,Attorney General,,REP,"James B. Rutledge, III",616,172,90,12,342
+Talbot,002-001,Attorney General,,,Other Write-Ins,1,0,1,0,0
+Talbot,002-001,U.S. Congress,01,DEM,Dan Schwartz,965,274,325,25,341
+Talbot,002-001,U.S. Congress,01,REP,Andy Harris,571,165,78,12,316
+Talbot,002-001,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Talbot,002-001,U.S. Congress,01,,Other Write-Ins,1,0,0,0,1
+Talbot,002-001,State Senator,37,DEM,Katie G. Clendaniel,755,224,270,20,241
+Talbot,002-001,State Senator,37,REP,Johnny Mautz,792,218,135,19,420
+Talbot,002-001,State Senator,37,,Other Write-Ins,0,0,0,0,0
+Talbot,002-001,House of Delegates,37B,DEM,Edmund J. Barrett,801,245,280,21,255
+Talbot,002-001,House of Delegates,37B,DEM,Michele W. Johnson,840,252,297,23,268
+Talbot,002-001,House of Delegates,37B,REP,Chris Adams,600,168,87,10,335
+Talbot,002-001,House of Delegates,37B,REP,Tom Hutchinson,633,177,95,12,349
+Talbot,002-001,House of Delegates,37B,,Other Write-Ins,1,0,0,0,1
+Talbot,002-001,County Council,,DEM,Michael Bibb,781,226,262,20,273
+Talbot,002-001,County Council,,DEM,Susan E. Delean-Botkin,860,256,294,23,287
+Talbot,002-001,County Council,,DEM,Marvin Foster,782,236,276,20,250
+Talbot,002-001,County Council,,DEM,Pete Lesher,917,268,306,22,321
+Talbot,002-001,County Council,,DEM,Brian R. Naranjo,824,252,282,19,271
+Talbot,002-001,County Council,,REP,"Chuck F. Callahan, III",620,177,100,13,330
+Talbot,002-001,County Council,,REP,Frank Gunsallus,579,165,82,13,319
+Talbot,002-001,County Council,,REP,Christian MacKendrick,552,161,80,11,300
+Talbot,002-001,County Council,,REP,Dave Stepp,581,171,85,8,317
+Talbot,002-001,County Council,,REP,Wade Strickland,565,168,84,10,303
+Talbot,002-001,County Council,,,Other Write-Ins,6,0,2,0,4
+Talbot,002-001,Judge Circuit Court,Talbot County Circuit Court 02,JUD,Philip T. Cronan,1167,321,297,28,521
+Talbot,002-001,Judge Circuit Court,Talbot County Circuit Court 02,,Other Write-Ins,12,3,3,1,5
+Talbot,002-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,1113,319,290,29,475
+Talbot,002-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,140,50,17,3,70
+Talbot,002-001,State's Attorney,,REP,Joseph Coale,967,277,189,24,477
+Talbot,002-001,State's Attorney,,,Other Write-Ins,31,11,6,2,12
+Talbot,002-001,Clerk Circuit Court,,REP,Kathi Dulin Duvall,999,285,200,24,490
+Talbot,002-001,Clerk Circuit Court,,,Other Write-Ins,25,9,3,2,11
+Talbot,002-001,Register of Wills,,DEM,"Patricia ""Patti"" E. Campen",1161,334,330,28,469
+Talbot,002-001,Register of Wills,,,Other Write-Ins,13,2,5,0,6
+Talbot,002-001,Judge Orphans' Court,,DEM,Philip Carey Foster,829,245,285,23,276
+Talbot,002-001,Judge Orphans' Court,,REP,Michelle Ewing,678,206,118,15,339
+Talbot,002-001,Judge Orphans' Court,,REP,Elizabeth A. Ferguson,707,205,127,14,361
+Talbot,002-001,Judge Orphans' Court,,REP,Carol van Erven,674,202,112,13,347
+Talbot,002-001,Judge Orphans' Court,,,Other Write-Ins,17,7,5,0,5
+Talbot,002-001,Sheriff,,REP,Joe Gamble,1024,287,206,26,505
+Talbot,002-001,Sheriff,,,Other Write-Ins,32,14,7,1,10
+Talbot,002-001,Board of Education,007,NON,Lisa Hayes,521,163,90,8,260
+Talbot,002-001,Board of Education,007,NON,Kate Taylor Logan,619,174,173,15,257
+Talbot,002-001,Board of Education,007,,Other Write-Ins,8,4,2,0,2
+Talbot,002-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,181,64,73,6,38
+Talbot,002-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,217,70,23,4,120
+Talbot,002-002,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,9,2,3,0,4
+Talbot,002-002,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,8,3,1,0,4
+Talbot,002-002,Governor / Lt. Governor,,,Other Write-Ins,3,1,1,0,1
+Talbot,002-002,Comptroller,,DEM,Brooke Elizabeth Lierman,189,70,73,6,40
+Talbot,002-002,Comptroller,,REP,Sonya Dunn,216,66,26,3,121
+Talbot,002-002,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Talbot,002-002,Attorney General,,DEM,Anthony G. Brown,190,69,74,6,41
+Talbot,002-002,Attorney General,,REP,"James B. Rutledge, III",223,69,29,3,122
+Talbot,002-002,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Talbot,002-002,U.S. Congress,01,DEM,Dan Schwartz,212,73,78,6,55
+Talbot,002-002,U.S. Congress,01,REP,Andy Harris,209,67,25,4,113
+Talbot,002-002,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Talbot,002-002,U.S. Congress,01,,Other Write-Ins,1,0,1,0,0
+Talbot,002-002,State Senator,37,DEM,Katie G. Clendaniel,146,57,56,5,28
+Talbot,002-002,State Senator,37,REP,Johnny Mautz,277,83,49,5,140
+Talbot,002-002,State Senator,37,,Other Write-Ins,0,0,0,0,0
+Talbot,002-002,House of Delegates,37B,DEM,Edmund J. Barrett,173,66,66,6,35
+Talbot,002-002,House of Delegates,37B,DEM,Michele W. Johnson,171,62,68,6,35
+Talbot,002-002,House of Delegates,37B,REP,Chris Adams,209,68,27,4,110
+Talbot,002-002,House of Delegates,37B,REP,Tom Hutchinson,237,72,34,4,127
+Talbot,002-002,House of Delegates,37B,,Other Write-Ins,1,0,1,0,0
+Talbot,002-002,County Council,,DEM,Michael Bibb,167,63,62,6,36
+Talbot,002-002,County Council,,DEM,Susan E. Delean-Botkin,177,65,70,6,36
+Talbot,002-002,County Council,,DEM,Marvin Foster,167,63,65,6,33
+Talbot,002-002,County Council,,DEM,Pete Lesher,200,71,78,6,45
+Talbot,002-002,County Council,,DEM,Brian R. Naranjo,172,61,66,6,39
+Talbot,002-002,County Council,,REP,"Chuck F. Callahan, III",230,72,33,3,122
+Talbot,002-002,County Council,,REP,Frank Gunsallus,217,69,31,3,114
+Talbot,002-002,County Council,,REP,Christian MacKendrick,199,62,25,4,108
+Talbot,002-002,County Council,,REP,Dave Stepp,209,68,26,4,111
+Talbot,002-002,County Council,,REP,Wade Strickland,207,66,29,4,108
+Talbot,002-002,County Council,,,Other Write-Ins,1,0,0,0,1
+Talbot,002-002,Judge Circuit Court,Talbot County Circuit Court 02,JUD,Philip T. Cronan,319,109,62,7,141
+Talbot,002-002,Judge Circuit Court,Talbot County Circuit Court 02,,Other Write-Ins,3,1,0,0,2
+Talbot,002-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,303,105,71,7,120
+Talbot,002-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,39,12,4,0,23
+Talbot,002-002,State's Attorney,,REP,Joseph Coale,288,95,49,4,140
+Talbot,002-002,State's Attorney,,,Other Write-Ins,2,2,0,0,0
+Talbot,002-002,Clerk Circuit Court,,REP,Kathi Dulin Duvall,308,102,56,5,145
+Talbot,002-002,Clerk Circuit Court,,,Other Write-Ins,1,1,0,0,0
+Talbot,002-002,Register of Wills,,DEM,"Patricia ""Patti"" E. Campen",297,100,82,7,108
+Talbot,002-002,Register of Wills,,,Other Write-Ins,5,1,0,0,4
+Talbot,002-002,Judge Orphans' Court,,DEM,Philip Carey Foster,166,67,59,6,34
+Talbot,002-002,Judge Orphans' Court,,REP,Michelle Ewing,234,77,33,4,120
+Talbot,002-002,Judge Orphans' Court,,REP,Elizabeth A. Ferguson,228,77,37,4,110
+Talbot,002-002,Judge Orphans' Court,,REP,Carol van Erven,226,74,40,3,109
+Talbot,002-002,Judge Orphans' Court,,,Other Write-Ins,1,0,0,0,1
+Talbot,002-002,Sheriff,,REP,Joe Gamble,315,100,58,5,152
+Talbot,002-002,Sheriff,,,Other Write-Ins,3,1,1,0,1
+Talbot,002-002,Board of Education,007,NON,Lisa Hayes,177,58,25,2,92
+Talbot,002-002,Board of Education,007,NON,Kate Taylor Logan,155,51,44,4,56
+Talbot,002-002,Board of Education,007,,Other Write-Ins,1,0,0,0,1
+Talbot,002-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,336,102,97,16,121
+Talbot,002-003,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,428,114,64,6,244
+Talbot,002-003,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,9,2,0,0,7
+Talbot,002-003,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,11,3,3,0,5
+Talbot,002-003,Governor / Lt. Governor,,,Other Write-Ins,2,2,0,0,0
+Talbot,002-003,Comptroller,,DEM,Brooke Elizabeth Lierman,360,109,101,17,133
+Talbot,002-003,Comptroller,,REP,Sonya Dunn,417,111,63,6,237
+Talbot,002-003,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Talbot,002-003,Attorney General,,DEM,Anthony G. Brown,355,105,99,17,134
+Talbot,002-003,Attorney General,,REP,"James B. Rutledge, III",426,117,65,5,239
+Talbot,002-003,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Talbot,002-003,U.S. Congress,01,DEM,Dan Schwartz,396,111,108,18,159
+Talbot,002-003,U.S. Congress,01,REP,Andy Harris,391,110,59,5,217
+Talbot,002-003,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Talbot,002-003,U.S. Congress,01,,Other Write-Ins,1,1,0,0,0
+Talbot,002-003,State Senator,37,DEM,Katie G. Clendaniel,270,84,80,17,89
+Talbot,002-003,State Senator,37,REP,Johnny Mautz,522,140,86,6,290
+Talbot,002-003,State Senator,37,,Other Write-Ins,0,0,0,0,0
+Talbot,002-003,House of Delegates,37B,DEM,Edmund J. Barrett,312,91,89,17,115
+Talbot,002-003,House of Delegates,37B,DEM,Michele W. Johnson,325,97,92,17,119
+Talbot,002-003,House of Delegates,37B,REP,Chris Adams,406,118,62,5,221
+Talbot,002-003,House of Delegates,37B,REP,Tom Hutchinson,439,122,72,6,239
+Talbot,002-003,House of Delegates,37B,,Other Write-Ins,1,0,1,0,0
+Talbot,002-003,County Council,,DEM,Michael Bibb,309,94,90,17,108
+Talbot,002-003,County Council,,DEM,Susan E. Delean-Botkin,338,104,98,17,119
+Talbot,002-003,County Council,,DEM,Marvin Foster,316,96,95,17,108
+Talbot,002-003,County Council,,DEM,Pete Lesher,377,109,112,17,139
+Talbot,002-003,County Council,,DEM,Brian R. Naranjo,317,95,98,17,107
+Talbot,002-003,County Council,,REP,"Chuck F. Callahan, III",424,115,65,5,239
+Talbot,002-003,County Council,,REP,Frank Gunsallus,384,109,56,6,213
+Talbot,002-003,County Council,,REP,Christian MacKendrick,386,110,56,5,215
+Talbot,002-003,County Council,,REP,Dave Stepp,398,114,60,5,219
+Talbot,002-003,County Council,,REP,Wade Strickland,396,113,56,6,221
+Talbot,002-003,County Council,,,Other Write-Ins,1,1,0,0,0
+Talbot,002-003,Judge Circuit Court,Talbot County Circuit Court 02,JUD,Philip T. Cronan,594,173,129,15,277
+Talbot,002-003,Judge Circuit Court,Talbot County Circuit Court 02,,Other Write-Ins,6,0,2,0,4
+Talbot,002-003,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,548,158,123,14,253
+Talbot,002-003,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,79,24,8,1,46
+Talbot,002-003,State's Attorney,,REP,Joseph Coale,577,162,102,12,301
+Talbot,002-003,State's Attorney,,,Other Write-Ins,15,5,2,0,8
+Talbot,002-003,Clerk Circuit Court,,REP,Kathi Dulin Duvall,601,167,108,12,314
+Talbot,002-003,Clerk Circuit Court,,,Other Write-Ins,10,4,1,0,5
+Talbot,002-003,Register of Wills,,DEM,"Patricia ""Patti"" E. Campen",558,163,132,19,244
+Talbot,002-003,Register of Wills,,,Other Write-Ins,10,3,2,0,5
+Talbot,002-003,Judge Orphans' Court,,DEM,Philip Carey Foster,327,96,83,17,131
+Talbot,002-003,Judge Orphans' Court,,REP,Michelle Ewing,437,124,73,7,233
+Talbot,002-003,Judge Orphans' Court,,REP,Elizabeth A. Ferguson,419,122,71,10,216
+Talbot,002-003,Judge Orphans' Court,,REP,Carol van Erven,405,114,66,7,218
+Talbot,002-003,Judge Orphans' Court,,,Other Write-Ins,7,5,0,0,2
+Talbot,002-003,Sheriff,,REP,Joe Gamble,592,168,110,12,302
+Talbot,002-003,Sheriff,,,Other Write-Ins,11,5,0,0,6
+Talbot,003-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,669,214,156,15,284
+Talbot,003-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,929,266,69,9,585
+Talbot,003-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,32,7,2,1,22
+Talbot,003-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,23,6,1,0,16
+Talbot,003-001,Governor / Lt. Governor,,,Other Write-Ins,3,1,1,0,1
+Talbot,003-001,Comptroller,,DEM,Brooke Elizabeth Lierman,710,231,155,15,309
+Talbot,003-001,Comptroller,,REP,Sonya Dunn,909,258,69,8,574
+Talbot,003-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Talbot,003-001,Attorney General,,DEM,Anthony G. Brown,736,232,163,17,324
+Talbot,003-001,Attorney General,,REP,"James B. Rutledge, III",911,260,69,7,575
+Talbot,003-001,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Talbot,003-001,U.S. Congress,01,DEM,Dan Schwartz,791,239,172,17,363
+Talbot,003-001,U.S. Congress,01,REP,Andy Harris,857,251,59,8,539
+Talbot,003-001,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Talbot,003-001,U.S. Congress,01,,Other Write-Ins,2,0,0,0,2
+Talbot,003-001,State Senator,37,DEM,Katie G. Clendaniel,673,215,146,15,297
+Talbot,003-001,State Senator,37,REP,Johnny Mautz,981,280,84,10,607
+Talbot,003-001,State Senator,37,,Other Write-Ins,0,0,0,0,0
+Talbot,003-001,House of Delegates,37B,DEM,Edmund J. Barrett,623,198,139,15,271
+Talbot,003-001,House of Delegates,37B,DEM,Michele W. Johnson,650,209,141,13,287
+Talbot,003-001,House of Delegates,37B,REP,Chris Adams,854,247,76,8,523
+Talbot,003-001,House of Delegates,37B,REP,Tom Hutchinson,909,259,80,7,563
+Talbot,003-001,House of Delegates,37B,,Other Write-Ins,2,1,1,0,0
+Talbot,003-001,County Council,,DEM,Michael Bibb,586,184,132,12,258
+Talbot,003-001,County Council,,DEM,Susan E. Delean-Botkin,676,214,147,15,300
+Talbot,003-001,County Council,,DEM,Marvin Foster,635,199,140,13,283
+Talbot,003-001,County Council,,DEM,Pete Lesher,704,217,161,15,311
+Talbot,003-001,County Council,,DEM,Brian R. Naranjo,606,191,137,11,267
+Talbot,003-001,County Council,,REP,"Chuck F. Callahan, III",872,248,77,7,540
+Talbot,003-001,County Council,,REP,Frank Gunsallus,854,245,71,9,529
+Talbot,003-001,County Council,,REP,Christian MacKendrick,769,228,59,5,477
+Talbot,003-001,County Council,,REP,Dave Stepp,828,249,63,7,509
+Talbot,003-001,County Council,,REP,Wade Strickland,873,257,72,6,538
+Talbot,003-001,County Council,,,Other Write-Ins,5,0,3,0,2
+Talbot,003-001,Judge Circuit Court,Talbot County Circuit Court 02,JUD,Philip T. Cronan,1314,391,172,20,731
+Talbot,003-001,Judge Circuit Court,Talbot County Circuit Court 02,,Other Write-Ins,15,4,2,2,7
+Talbot,003-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,1197,359,159,19,660
+Talbot,003-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,185,53,21,1,110
+Talbot,003-001,State's Attorney,,REP,Joseph Coale,1220,353,126,16,725
+Talbot,003-001,State's Attorney,,,Other Write-Ins,41,15,5,0,21
+Talbot,003-001,Clerk Circuit Court,,REP,Kathi Dulin Duvall,1258,364,138,16,740
+Talbot,003-001,Clerk Circuit Court,,,Other Write-Ins,33,11,5,0,17
+Talbot,003-001,Register of Wills,,DEM,"Patricia ""Patti"" E. Campen",1219,355,185,22,657
+Talbot,003-001,Register of Wills,,,Other Write-Ins,40,9,2,0,29
+Talbot,003-001,Judge Orphans' Court,,DEM,Philip Carey Foster,665,206,138,17,304
+Talbot,003-001,Judge Orphans' Court,,REP,Michelle Ewing,880,269,75,5,531
+Talbot,003-001,Judge Orphans' Court,,REP,Elizabeth A. Ferguson,935,266,95,5,569
+Talbot,003-001,Judge Orphans' Court,,REP,Carol van Erven,842,257,76,5,504
+Talbot,003-001,Judge Orphans' Court,,,Other Write-Ins,25,8,2,0,15
+Talbot,003-001,Sheriff,,REP,Joe Gamble,1249,367,138,15,729
+Talbot,003-001,Sheriff,,,Other Write-Ins,39,13,6,0,20
+Talbot,003-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,421,121,136,15,149
+Talbot,003-003,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,335,104,27,8,196
+Talbot,003-003,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,10,0,1,0,9
+Talbot,003-003,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,11,1,5,0,5
+Talbot,003-003,Governor / Lt. Governor,,,Other Write-Ins,2,2,0,0,0
+Talbot,003-003,Comptroller,,DEM,Brooke Elizabeth Lierman,432,124,137,15,156
+Talbot,003-003,Comptroller,,REP,Sonya Dunn,326,100,26,8,192
+Talbot,003-003,Comptroller,,,Other Write-Ins,1,0,0,0,1
+Talbot,003-003,Attorney General,,DEM,Anthony G. Brown,427,121,138,14,154
+Talbot,003-003,Attorney General,,REP,"James B. Rutledge, III",342,102,33,8,199
+Talbot,003-003,Attorney General,,,Other Write-Ins,1,1,0,0,0
+Talbot,003-003,U.S. Congress,01,DEM,Dan Schwartz,489,135,149,18,187
+Talbot,003-003,U.S. Congress,01,REP,Andy Harris,287,94,23,5,165
+Talbot,003-003,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Talbot,003-003,U.S. Congress,01,,Other Write-Ins,2,0,0,0,2
+Talbot,003-003,State Senator,37,DEM,Katie G. Clendaniel,368,98,125,12,133
+Talbot,003-003,State Senator,37,REP,Johnny Mautz,414,132,46,11,225
+Talbot,003-003,State Senator,37,,Other Write-Ins,0,0,0,0,0
+Talbot,003-003,House of Delegates,37B,DEM,Edmund J. Barrett,378,106,132,12,128
+Talbot,003-003,House of Delegates,37B,DEM,Michele W. Johnson,394,112,132,11,139
+Talbot,003-003,House of Delegates,37B,REP,Chris Adams,339,109,31,6,193
+Talbot,003-003,House of Delegates,37B,REP,Tom Hutchinson,357,108,34,8,207
+Talbot,003-003,House of Delegates,37B,,Other Write-Ins,0,0,0,0,0
+Talbot,003-003,County Council,,DEM,Michael Bibb,361,108,118,13,122
+Talbot,003-003,County Council,,DEM,Susan E. Delean-Botkin,387,99,125,14,149
+Talbot,003-003,County Council,,DEM,Marvin Foster,364,103,117,14,130
+Talbot,003-003,County Council,,DEM,Pete Lesher,471,137,139,15,180
+Talbot,003-003,County Council,,DEM,Brian R. Naranjo,382,113,119,13,137
+Talbot,003-003,County Council,,REP,"Chuck F. Callahan, III",362,112,41,6,203
+Talbot,003-003,County Council,,REP,Frank Gunsallus,310,93,35,5,177
+Talbot,003-003,County Council,,REP,Christian MacKendrick,289,91,28,5,165
+Talbot,003-003,County Council,,REP,Dave Stepp,320,102,31,7,180
+Talbot,003-003,County Council,,REP,Wade Strickland,308,98,28,6,176
+Talbot,003-003,County Council,,,Other Write-Ins,9,1,2,1,5
+Talbot,003-003,Judge Circuit Court,Talbot County Circuit Court 02,JUD,Philip T. Cronan,616,180,123,18,295
+Talbot,003-003,Judge Circuit Court,Talbot County Circuit Court 02,,Other Write-Ins,2,0,0,0,2
+Talbot,003-003,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,581,173,131,17,260
+Talbot,003-003,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,70,21,6,2,41
+Talbot,003-003,State's Attorney,,REP,Joseph Coale,515,155,77,12,271
+Talbot,003-003,State's Attorney,,,Other Write-Ins,23,8,7,0,8
+Talbot,003-003,Clerk Circuit Court,,REP,Kathi Dulin Duvall,548,167,86,13,282
+Talbot,003-003,Clerk Circuit Court,,,Other Write-Ins,14,4,4,0,6
+Talbot,003-003,Register of Wills,,DEM,"Patricia ""Patti"" E. Campen",609,175,141,17,276
+Talbot,003-003,Register of Wills,,,Other Write-Ins,7,4,0,0,3
+Talbot,003-003,Judge Orphans' Court,,DEM,Philip Carey Foster,386,99,119,13,155
+Talbot,003-003,Judge Orphans' Court,,REP,Michelle Ewing,358,107,42,4,205
+Talbot,003-003,Judge Orphans' Court,,REP,Elizabeth A. Ferguson,352,114,38,7,193
+Talbot,003-003,Judge Orphans' Court,,REP,Carol van Erven,381,126,50,6,199
+Talbot,003-003,Judge Orphans' Court,,,Other Write-Ins,3,0,0,0,3
+Talbot,003-003,Sheriff,,REP,Joe Gamble,569,176,101,15,277
+Talbot,003-003,Sheriff,,,Other Write-Ins,16,4,8,0,4
+Talbot,004-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,566,185,136,20,225
+Talbot,004-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,1529,454,128,12,935
+Talbot,004-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,28,7,8,0,13
+Talbot,004-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,23,5,3,0,15
+Talbot,004-001,Governor / Lt. Governor,,,Other Write-Ins,4,1,1,0,2
+Talbot,004-001,Comptroller,,DEM,Brooke Elizabeth Lierman,657,207,155,23,272
+Talbot,004-001,Comptroller,,REP,Sonya Dunn,1450,435,113,9,893
+Talbot,004-001,Comptroller,,,Other Write-Ins,2,0,0,0,2
+Talbot,004-001,Attorney General,,DEM,Anthony G. Brown,662,202,166,22,272
+Talbot,004-001,Attorney General,,REP,"James B. Rutledge, III",1449,440,110,8,891
+Talbot,004-001,Attorney General,,,Other Write-Ins,2,1,0,0,1
+Talbot,004-001,U.S. Congress,01,DEM,Dan Schwartz,746,223,166,22,335
+Talbot,004-001,U.S. Congress,01,REP,Andy Harris,1392,426,116,9,841
+Talbot,004-001,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Talbot,004-001,U.S. Congress,01,,Other Write-Ins,3,1,0,0,2
+Talbot,004-001,State Senator,37,DEM,Katie G. Clendaniel,568,176,136,19,237
+Talbot,004-001,State Senator,37,REP,Johnny Mautz,1578,474,140,12,952
+Talbot,004-001,State Senator,37,,Other Write-Ins,0,0,0,0,0
+Talbot,004-001,House of Delegates,37B,DEM,Edmund J. Barrett,544,172,137,21,214
+Talbot,004-001,House of Delegates,37B,DEM,Michele W. Johnson,600,183,144,23,250
+Talbot,004-001,House of Delegates,37B,REP,Chris Adams,1359,421,119,8,811
+Talbot,004-001,House of Delegates,37B,REP,Tom Hutchinson,1462,448,129,8,877
+Talbot,004-001,House of Delegates,37B,,Other Write-Ins,0,0,0,0,0
+Talbot,004-001,County Council,,DEM,Michael Bibb,544,171,130,20,223
+Talbot,004-001,County Council,,DEM,Susan E. Delean-Botkin,616,190,147,20,259
+Talbot,004-001,County Council,,DEM,Marvin Foster,594,192,139,21,242
+Talbot,004-001,County Council,,DEM,Pete Lesher,692,214,162,20,296
+Talbot,004-001,County Council,,DEM,Brian R. Naranjo,531,165,132,17,217
+Talbot,004-001,County Council,,REP,"Chuck F. Callahan, III",1414,440,127,9,838
+Talbot,004-001,County Council,,REP,Frank Gunsallus,1322,404,112,8,798
+Talbot,004-001,County Council,,REP,Christian MacKendrick,1251,388,99,7,757
+Talbot,004-001,County Council,,REP,Dave Stepp,1355,409,112,8,826
+Talbot,004-001,County Council,,REP,Wade Strickland,1345,419,110,9,807
+Talbot,004-001,County Council,,,Other Write-Ins,3,1,0,0,2
+Talbot,004-001,Judge Circuit Court,Talbot County Circuit Court 02,JUD,Philip T. Cronan,1665,516,211,23,915
+Talbot,004-001,Judge Circuit Court,Talbot County Circuit Court 02,,Other Write-Ins,19,3,3,0,13
+Talbot,004-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,1499,459,194,22,824
+Talbot,004-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,249,83,27,2,137
+Talbot,004-001,State's Attorney,,REP,Joseph Coale,1758,548,169,18,1023
+Talbot,004-001,State's Attorney,,,Other Write-Ins,33,11,4,2,16
+Talbot,004-001,Clerk Circuit Court,,REP,Kathi Dulin Duvall,1818,566,184,18,1050
+Talbot,004-001,Clerk Circuit Court,,,Other Write-Ins,18,5,2,1,10
+Talbot,004-001,Register of Wills,,DEM,"Patricia ""Patti"" E. Campen",1408,428,213,19,748
+Talbot,004-001,Register of Wills,,,Other Write-Ins,47,15,3,0,29
+Talbot,004-001,Judge Orphans' Court,,DEM,Philip Carey Foster,629,186,132,18,293
+Talbot,004-001,Judge Orphans' Court,,REP,Michelle Ewing,1428,450,129,11,838
+Talbot,004-001,Judge Orphans' Court,,REP,Elizabeth A. Ferguson,1339,430,122,13,774
+Talbot,004-001,Judge Orphans' Court,,REP,Carol van Erven,1245,409,114,10,712
+Talbot,004-001,Judge Orphans' Court,,,Other Write-Ins,15,9,0,1,5
+Talbot,004-001,Sheriff,,REP,Joe Gamble,1844,565,189,21,1069
+Talbot,004-001,Sheriff,,,Other Write-Ins,29,9,6,3,11
+Talbot,004-001,Board of Education,004,NON,Mike Butler,1352,438,122,7,785
+Talbot,004-001,Board of Education,004,NON,Emily L. Jackson,615,169,120,12,314
+Talbot,004-001,Board of Education,004,,Other Write-Ins,6,2,0,0,4
+Talbot,005-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,260,80,57,11,112
+Talbot,005-001,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,237,47,18,2,170
+Talbot,005-001,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,7,2,0,0,5
+Talbot,005-001,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,10,4,0,0,6
+Talbot,005-001,Governor / Lt. Governor,,,Other Write-Ins,2,1,0,0,1
+Talbot,005-001,Comptroller,,DEM,Brooke Elizabeth Lierman,271,86,58,10,117
+Talbot,005-001,Comptroller,,REP,Sonya Dunn,235,45,18,2,170
+Talbot,005-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Talbot,005-001,Attorney General,,DEM,Anthony G. Brown,274,85,58,10,121
+Talbot,005-001,Attorney General,,REP,"James B. Rutledge, III",239,47,18,2,172
+Talbot,005-001,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Talbot,005-001,U.S. Congress,01,DEM,Dan Schwartz,298,89,61,11,137
+Talbot,005-001,U.S. Congress,01,REP,Andy Harris,219,46,16,2,155
+Talbot,005-001,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Talbot,005-001,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Talbot,005-001,State Senator,37,DEM,Katie G. Clendaniel,233,76,54,11,92
+Talbot,005-001,State Senator,37,REP,Johnny Mautz,290,59,23,2,206
+Talbot,005-001,State Senator,37,,Other Write-Ins,0,0,0,0,0
+Talbot,005-001,House of Delegates,37B,DEM,Edmund J. Barrett,253,83,59,11,100
+Talbot,005-001,House of Delegates,37B,DEM,Michele W. Johnson,256,83,51,11,111
+Talbot,005-001,House of Delegates,37B,REP,Chris Adams,226,47,15,0,164
+Talbot,005-001,House of Delegates,37B,REP,Tom Hutchinson,243,48,19,2,174
+Talbot,005-001,House of Delegates,37B,,Other Write-Ins,0,0,0,0,0
+Talbot,005-001,County Council,,DEM,Michael Bibb,242,79,53,10,100
+Talbot,005-001,County Council,,DEM,Susan E. Delean-Botkin,255,80,56,9,110
+Talbot,005-001,County Council,,DEM,Marvin Foster,239,79,49,9,102
+Talbot,005-001,County Council,,DEM,Pete Lesher,279,86,60,9,124
+Talbot,005-001,County Council,,DEM,Brian R. Naranjo,244,77,57,8,102
+Talbot,005-001,County Council,,REP,"Chuck F. Callahan, III",239,51,12,2,174
+Talbot,005-001,County Council,,REP,Frank Gunsallus,213,45,15,1,152
+Talbot,005-001,County Council,,REP,Christian MacKendrick,207,43,17,1,146
+Talbot,005-001,County Council,,REP,Dave Stepp,223,49,16,1,157
+Talbot,005-001,County Council,,REP,Wade Strickland,215,47,14,1,153
+Talbot,005-001,County Council,,,Other Write-Ins,4,3,0,0,1
+Talbot,005-001,Judge Circuit Court,Talbot County Circuit Court 02,JUD,Philip T. Cronan,399,110,53,7,229
+Talbot,005-001,Judge Circuit Court,Talbot County Circuit Court 02,,Other Write-Ins,1,0,1,0,0
+Talbot,005-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,388,102,51,9,226
+Talbot,005-001,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,44,10,6,0,28
+Talbot,005-001,State's Attorney,,REP,Joseph Coale,334,73,34,3,224
+Talbot,005-001,State's Attorney,,,Other Write-Ins,5,3,0,0,2
+Talbot,005-001,Clerk Circuit Court,,REP,Kathi Dulin Duvall,357,83,36,3,235
+Talbot,005-001,Clerk Circuit Court,,,Other Write-Ins,3,1,0,0,2
+Talbot,005-001,Register of Wills,,DEM,"Patricia ""Patti"" E. Campen",386,112,64,11,199
+Talbot,005-001,Register of Wills,,,Other Write-Ins,4,0,0,0,4
+Talbot,005-001,Judge Orphans' Court,,DEM,Philip Carey Foster,258,83,56,9,110
+Talbot,005-001,Judge Orphans' Court,,REP,Michelle Ewing,243,56,20,3,164
+Talbot,005-001,Judge Orphans' Court,,REP,Elizabeth A. Ferguson,261,59,22,5,175
+Talbot,005-001,Judge Orphans' Court,,REP,Carol van Erven,237,50,18,3,166
+Talbot,005-001,Judge Orphans' Court,,,Other Write-Ins,0,0,0,0,0
+Talbot,005-001,Sheriff,,REP,Joe Gamble,365,87,40,5,233
+Talbot,005-001,Sheriff,,,Other Write-Ins,5,2,0,0,3
+Talbot,005-001,Board of Education,007,NON,Lisa Hayes,249,57,24,6,162
+Talbot,005-001,Board of Education,007,NON,Kate Taylor Logan,179,54,33,0,92
+Talbot,005-001,Board of Education,007,,Other Write-Ins,0,0,0,0,0
+Talbot,005-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,196,41,64,6,85
+Talbot,005-002,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,346,35,24,2,285
+Talbot,005-002,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,5,1,0,0,4
+Talbot,005-002,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,3,0,1,1,1
+Talbot,005-002,Governor / Lt. Governor,,,Other Write-Ins,2,0,0,0,2
+Talbot,005-002,Comptroller,,DEM,Brooke Elizabeth Lierman,220,47,69,6,98
+Talbot,005-002,Comptroller,,REP,Sonya Dunn,323,30,21,3,269
+Talbot,005-002,Comptroller,,,Other Write-Ins,1,0,0,0,1
+Talbot,005-002,Attorney General,,DEM,Anthony G. Brown,213,45,68,6,94
+Talbot,005-002,Attorney General,,REP,"James B. Rutledge, III",335,32,21,3,279
+Talbot,005-002,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Talbot,005-002,U.S. Congress,01,DEM,Dan Schwartz,233,47,76,6,104
+Talbot,005-002,U.S. Congress,01,REP,Andy Harris,321,30,17,3,271
+Talbot,005-002,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Talbot,005-002,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Talbot,005-002,State Senator,37,DEM,Katie G. Clendaniel,165,36,57,6,66
+Talbot,005-002,State Senator,37,REP,Johnny Mautz,391,41,35,3,312
+Talbot,005-002,State Senator,37,,Other Write-Ins,0,0,0,0,0
+Talbot,005-002,House of Delegates,37B,DEM,Edmund J. Barrett,183,40,58,6,79
+Talbot,005-002,House of Delegates,37B,DEM,Michele W. Johnson,196,41,61,6,88
+Talbot,005-002,House of Delegates,37B,REP,Chris Adams,330,33,29,3,265
+Talbot,005-002,House of Delegates,37B,REP,Tom Hutchinson,332,32,28,2,270
+Talbot,005-002,House of Delegates,37B,,Other Write-Ins,0,0,0,0,0
+Talbot,005-002,County Council,,DEM,Michael Bibb,189,41,62,5,81
+Talbot,005-002,County Council,,DEM,Susan E. Delean-Botkin,200,43,67,6,84
+Talbot,005-002,County Council,,DEM,Marvin Foster,187,43,60,6,78
+Talbot,005-002,County Council,,DEM,Pete Lesher,215,45,66,6,98
+Talbot,005-002,County Council,,DEM,Brian R. Naranjo,199,42,67,6,84
+Talbot,005-002,County Council,,REP,"Chuck F. Callahan, III",317,30,26,2,259
+Talbot,005-002,County Council,,REP,Frank Gunsallus,305,28,23,3,251
+Talbot,005-002,County Council,,REP,Christian MacKendrick,284,29,18,2,235
+Talbot,005-002,County Council,,REP,Dave Stepp,295,32,19,2,242
+Talbot,005-002,County Council,,REP,Wade Strickland,315,32,24,2,257
+Talbot,005-002,County Council,,,Other Write-Ins,0,0,0,0,0
+Talbot,005-002,Judge Circuit Court,Talbot County Circuit Court 02,JUD,Philip T. Cronan,396,49,64,7,276
+Talbot,005-002,Judge Circuit Court,Talbot County Circuit Court 02,,Other Write-Ins,7,2,1,0,4
+Talbot,005-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,375,55,61,5,254
+Talbot,005-002,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,70,7,3,3,57
+Talbot,005-002,State's Attorney,,REP,Joseph Coale,412,48,44,5,315
+Talbot,005-002,State's Attorney,,,Other Write-Ins,12,4,2,0,6
+Talbot,005-002,Clerk Circuit Court,,REP,Kathi Dulin Duvall,413,51,45,4,313
+Talbot,005-002,Clerk Circuit Court,,,Other Write-Ins,10,4,2,0,4
+Talbot,005-002,Register of Wills,,DEM,"Patricia ""Patti"" E. Campen",358,57,73,7,221
+Talbot,005-002,Register of Wills,,,Other Write-Ins,11,1,0,0,10
+Talbot,005-002,Judge Orphans' Court,,DEM,Philip Carey Foster,202,44,60,5,93
+Talbot,005-002,Judge Orphans' Court,,REP,Michelle Ewing,322,36,27,2,257
+Talbot,005-002,Judge Orphans' Court,,REP,Elizabeth A. Ferguson,307,35,29,2,241
+Talbot,005-002,Judge Orphans' Court,,REP,Carol van Erven,295,33,25,2,235
+Talbot,005-002,Judge Orphans' Court,,,Other Write-Ins,10,4,4,0,2
+Talbot,005-002,Sheriff,,REP,Joe Gamble,438,47,60,6,325
+Talbot,005-002,Sheriff,,,Other Write-Ins,9,4,1,0,4
+Talbot,005-002,Board of Education,007,NON,Lisa Hayes,312,29,28,4,251
+Talbot,005-002,Board of Education,007,NON,Kate Taylor Logan,134,30,34,1,69
+Talbot,005-002,Board of Education,007,,Other Write-Ins,2,0,1,0,1
+Talbot,001-001,Ballot Question 1,,,Yes,1900,840,545,54,461
+Talbot,001-001,Ballot Question 1,,,No,1071,554,166,22,329
+Talbot,001-001,Ballot Question 2,,,Yes,1766,776,540,50,400
+Talbot,001-001,Ballot Question 2,,,No,1203,604,181,26,392
+Talbot,001-001,Ballot Question 3,,,Yes,1489,646,470,47,326
+Talbot,001-001,Ballot Question 3,,,No,1615,807,274,33,501
+Talbot,001-002,Ballot Question 1,,,Yes,2084,825,519,42,698
+Talbot,001-002,Ballot Question 1,,,No,1034,509,154,24,347
+Talbot,001-002,Ballot Question 2,,,Yes,1859,749,486,39,585
+Talbot,001-002,Ballot Question 2,,,No,1244,576,172,29,467
+Talbot,001-002,Ballot Question 3,,,Yes,1561,633,418,35,475
+Talbot,001-002,Ballot Question 3,,,No,1699,770,256,34,639
+Talbot,001-003,Ballot Question 1,,,Yes,1048,451,144,12,441
+Talbot,001-003,Ballot Question 1,,,No,470,215,57,5,193
+Talbot,001-003,Ballot Question 2,,,Yes,932,399,156,12,365
+Talbot,001-003,Ballot Question 2,,,No,591,266,49,8,268
+Talbot,001-003,Ballot Question 3,,,Yes,787,350,132,9,296
+Talbot,001-003,Ballot Question 3,,,No,822,347,82,10,383
+Talbot,001-005,Ballot Question 1,,,Yes,1045,429,235,26,355
+Talbot,001-005,Ballot Question 1,,,No,771,363,89,6,313
+Talbot,001-005,Ballot Question 2,,,Yes,914,393,201,27,293
+Talbot,001-005,Ballot Question 2,,,No,916,405,126,8,377
+Talbot,001-005,Ballot Question 3,,,Yes,688,286,190,24,188
+Talbot,001-005,Ballot Question 3,,,No,1233,547,145,13,528
+Talbot,002-001,Ballot Question 1,,,Yes,922,255,283,27,357
+Talbot,002-001,Ballot Question 1,,,No,499,150,90,11,248
+Talbot,002-001,Ballot Question 2,,,Yes,862,241,265,26,330
+Talbot,002-001,Ballot Question 2,,,No,548,166,97,8,277
+Talbot,002-001,Ballot Question 3,,,Yes,715,209,240,25,241
+Talbot,002-001,Ballot Question 3,,,No,780,220,138,12,410
+Talbot,002-002,Ballot Question 1,,,Yes,214,69,58,4,83
+Talbot,002-002,Ballot Question 1,,,No,174,61,36,3,74
+Talbot,002-002,Ballot Question 2,,,Yes,211,71,66,6,68
+Talbot,002-002,Ballot Question 2,,,No,186,62,30,3,91
+Talbot,002-002,Ballot Question 3,,,Yes,152,59,54,4,35
+Talbot,002-002,Ballot Question 3,,,No,258,77,45,5,131
+Talbot,002-003,Ballot Question 1,,,Yes,417,126,103,17,171
+Talbot,002-003,Ballot Question 1,,,No,305,84,43,3,175
+Talbot,002-003,Ballot Question 2,,,Yes,388,109,101,16,162
+Talbot,002-003,Ballot Question 2,,,No,339,101,51,4,183
+Talbot,002-003,Ballot Question 3,,,Yes,276,79,75,17,105
+Talbot,002-003,Ballot Question 3,,,No,491,141,79,5,266
+Talbot,003-001,Ballot Question 1,,,Yes,964,281,162,17,504
+Talbot,003-001,Ballot Question 1,,,No,559,180,39,2,338
+Talbot,003-001,Ballot Question 2,,,Yes,851,245,149,15,442
+Talbot,003-001,Ballot Question 2,,,No,692,217,63,4,408
+Talbot,003-001,Ballot Question 3,,,Yes,583,188,113,10,272
+Talbot,003-001,Ballot Question 3,,,No,1042,300,101,11,630
+Talbot,003-003,Ballot Question 1,,,Yes,448,125,115,15,193
+Talbot,003-003,Ballot Question 1,,,No,267,87,31,7,142
+Talbot,003-003,Ballot Question 2,,,Yes,416,119,109,13,175
+Talbot,003-003,Ballot Question 2,,,No,302,94,43,8,157
+Talbot,003-003,Ballot Question 3,,,Yes,344,88,105,11,140
+Talbot,003-003,Ballot Question 3,,,No,416,136,54,11,215
+Talbot,004-001,Ballot Question 1,,,Yes,1074,294,183,20,577
+Talbot,004-001,Ballot Question 1,,,No,899,322,65,8,504
+Talbot,004-001,Ballot Question 2,,,Yes,841,236,149,18,438
+Talbot,004-001,Ballot Question 2,,,No,1153,378,107,13,655
+Talbot,004-001,Ballot Question 3,,,Yes,556,179,108,16,253
+Talbot,004-001,Ballot Question 3,,,No,1549,460,153,16,920
+Talbot,005-001,Ballot Question 1,,,Yes,321,80,60,8,173
+Talbot,005-001,Ballot Question 1,,,No,152,43,9,2,98
+Talbot,005-001,Ballot Question 2,,,Yes,276,79,44,8,145
+Talbot,005-001,Ballot Question 2,,,No,209,46,27,4,132
+Talbot,005-001,Ballot Question 3,,,Yes,228,63,49,8,108
+Talbot,005-001,Ballot Question 3,,,No,283,69,23,4,187
+Talbot,005-002,Ballot Question 1,,,Yes,284,40,68,5,171
+Talbot,005-002,Ballot Question 1,,,No,222,32,19,2,169
+Talbot,005-002,Ballot Question 2,,,Yes,254,39,68,6,141
+Talbot,005-002,Ballot Question 2,,,No,263,35,20,3,205
+Talbot,005-002,Ballot Question 3,,,Yes,188,31,60,5,92
+Talbot,005-002,Ballot Question 3,,,No,355,44,29,4,278
