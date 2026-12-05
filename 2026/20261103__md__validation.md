@@ -11,6 +11,9 @@ Maryland State Board of Elections 2026 general election data files
 - `GG26_{01..24}CountyResults.csv` → `20261103__md__general__county.csv`
 - `GG26_{01..24}QuestionResults.csv` → ballot questions in `20261103__md__general__county.csv`
 - `GG26_{01..24}PrecinctsResults.csv` → `20261103__md__general__<county>__precinct.csv`
+      (in `counties/`) and the single statewide file
+      `20261103__md__general__precinct.csv` (an exact concatenation of the
+      per-county precinct files)
 - `GG26_{01..24}QuestionbyPrecinctsResults.csv` → ballot questions in the same per-county precinct files
 
 The statewide `*_BreakDown` (by legislative / congressional district) and

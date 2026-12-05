@@ -11,7 +11,9 @@ Maryland State Board of Elections 2026 primary election data files
 - `GP26_{01..24}<Democratic|Republican|Non-Partisan>Results.csv`
       → `20260623__md__primary__county.csv`
 - `GP26_{01..24}Precincts<Democratic|Republican|NonPartisan>.csv`
-      → `counties/20260623__md__primary__<county>__precinct.csv`
+      → `counties/20260623__md__primary__<county>__precinct.csv` and the
+        single statewide file `20260623__md__primary__precinct.csv` (an exact
+        concatenation of the per-county precinct files)
 
 The statewide `*_BreakDown` (by legislative / congressional district) and
 councilmanic / commissioner cross-tab files were not converted.  Non-partisan
