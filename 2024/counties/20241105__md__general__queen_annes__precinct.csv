@@ -1,0 +1,705 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Queen Anne's,001-001,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,298,65,69,45,119
+Queen Anne's,001-001,President - Vice Pres,,REP,Donald J. Trump and JD Vance,1076,269,61,84,662
+Queen Anne's,001-001,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,7,2,0,1,4
+Queen Anne's,001-001,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,3,1,0,0,2
+Queen Anne's,001-001,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",10,1,1,0,8
+Queen Anne's,001-001,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,1,0,0,0,1
+Queen Anne's,001-001,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,,Other Write-Ins,1,0,0,0,1
+Queen Anne's,001-001,U.S. Senator,,DEM,Angela Alsobrooks,229,47,58,32,92
+Queen Anne's,001-001,U.S. Senator,,REP,Larry Hogan,1082,268,72,90,652
+Queen Anne's,001-001,U.S. Senator,,LIB,Mike Scott,66,9,1,5,51
+Queen Anne's,001-001,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Queen Anne's,001-001,U.S. Senator,,UNA,Billy Bridges,1,1,0,0,0
+Queen Anne's,001-001,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Queen Anne's,001-001,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Queen Anne's,001-001,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Queen Anne's,001-001,U.S. Senator,,,Other Write-Ins,2,2,0,0,0
+Queen Anne's,001-001,U.S. Congress,01,DEM,"Blane H. Miller, III",268,50,60,37,121
+Queen Anne's,001-001,U.S. Congress,01,REP,Andy Harris,1016,263,63,69,621
+Queen Anne's,001-001,U.S. Congress,01,LIB,Joshua W. O'Brien,41,9,1,5,26
+Queen Anne's,001-001,U.S. Congress,01,,Other Write-Ins,1,1,0,0,0
+Queen Anne's,001-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,855,208,75,63,509
+Queen Anne's,001-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,251,62,12,24,153
+Queen Anne's,001-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,848,210,70,61,507
+Queen Anne's,001-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,251,61,14,28,148
+Queen Anne's,001-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,835,208,73,60,494
+Queen Anne's,001-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,253,61,11,26,155
+Queen Anne's,001-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,829,212,68,32,517
+Queen Anne's,001-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,220,54,15,17,134
+Queen Anne's,001-001,Board of Education,002,NON,Mathew Drayer,459,120,33,14,292
+Queen Anne's,001-001,Board of Education,002,NON,"Richard ""Dick"" Smith",499,129,42,13,315
+Queen Anne's,001-001,Board of Education,002,,Other Write-Ins,19,7,3,2,7
+Queen Anne's,001-001,Board of Education,003,NON,Carrie Sutherland,872,224,59,24,565
+Queen Anne's,001-001,Board of Education,003,,Other Write-Ins,21,6,3,1,11
+Queen Anne's,001-001,Board of Education,004,NON,Kendra L. Eichler,856,219,57,23,557
+Queen Anne's,001-001,Board of Education,004,,Other Write-Ins,25,8,3,1,13
+Queen Anne's,002-001,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,910,228,298,26,358
+Queen Anne's,002-001,President - Vice Pres,,REP,Donald J. Trump and JD Vance,1709,589,171,27,922
+Queen Anne's,002-001,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,13,6,0,0,7
+Queen Anne's,002-001,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,15,5,1,0,9
+Queen Anne's,002-001,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",21,7,2,0,12
+Queen Anne's,002-001,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,UNA,Peter Sonski,2,0,0,0,2
+Queen Anne's,002-001,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,,Other Write-Ins,11,3,4,0,4
+Queen Anne's,002-001,U.S. Senator,,DEM,Angela Alsobrooks,694,195,218,20,261
+Queen Anne's,002-001,U.S. Senator,,REP,Larry Hogan,1878,600,245,31,1002
+Queen Anne's,002-001,U.S. Senator,,LIB,Mike Scott,89,38,7,1,43
+Queen Anne's,002-001,U.S. Senator,,OTC,Patrick J. Burke,1,0,0,0,1
+Queen Anne's,002-001,U.S. Senator,,UNA,Billy Bridges,1,1,0,0,0
+Queen Anne's,002-001,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Queen Anne's,002-001,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Queen Anne's,002-001,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Queen Anne's,002-001,U.S. Senator,,,Other Write-Ins,6,3,0,0,3
+Queen Anne's,002-001,U.S. Congress,01,DEM,"Blane H. Miller, III",834,213,277,25,319
+Queen Anne's,002-001,U.S. Congress,01,REP,Andy Harris,1701,582,175,25,919
+Queen Anne's,002-001,U.S. Congress,01,LIB,Joshua W. O'Brien,75,24,3,1,47
+Queen Anne's,002-001,U.S. Congress,01,,Other Write-Ins,2,0,1,0,1
+Queen Anne's,002-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,1754,563,309,37,845
+Queen Anne's,002-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,406,137,36,7,226
+Queen Anne's,002-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,1715,552,300,34,829
+Queen Anne's,002-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,424,138,42,8,236
+Queen Anne's,002-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,1703,545,302,35,821
+Queen Anne's,002-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,426,140,37,8,241
+Queen Anne's,002-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,1738,557,300,33,848
+Queen Anne's,002-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,386,129,36,8,213
+Queen Anne's,002-001,Board of Education,002,NON,Mathew Drayer,1044,315,155,22,552
+Queen Anne's,002-001,Board of Education,002,NON,"Richard ""Dick"" Smith",950,351,131,17,451
+Queen Anne's,002-001,Board of Education,002,,Other Write-Ins,20,4,3,1,12
+Queen Anne's,002-001,Board of Education,003,NON,Carrie Sutherland,1809,591,267,32,919
+Queen Anne's,002-001,Board of Education,003,,Other Write-Ins,33,7,3,2,21
+Queen Anne's,002-001,Board of Education,004,NON,Kendra L. Eichler,1802,596,254,32,920
+Queen Anne's,002-001,Board of Education,004,,Other Write-Ins,27,8,2,1,16
+Queen Anne's,003-002,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,1997,789,580,41,587
+Queen Anne's,003-002,President - Vice Pres,,REP,Donald J. Trump and JD Vance,3514,1807,325,55,1327
+Queen Anne's,003-002,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,26,7,4,0,15
+Queen Anne's,003-002,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,18,11,1,1,5
+Queen Anne's,003-002,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",73,27,10,0,36
+Queen Anne's,003-002,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,1,0,0,0,1
+Queen Anne's,003-002,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,2,1,0,0,1
+Queen Anne's,003-002,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,1,1,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,,Other Write-Ins,34,9,7,0,18
+Queen Anne's,003-002,U.S. Senator,,DEM,Angela Alsobrooks,1483,602,450,30,401
+Queen Anne's,003-002,U.S. Senator,,REP,Larry Hogan,3956,1953,460,63,1480
+Queen Anne's,003-002,U.S. Senator,,LIB,Mike Scott,174,78,12,2,82
+Queen Anne's,003-002,U.S. Senator,,OTC,Patrick J. Burke,1,0,0,0,1
+Queen Anne's,003-002,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Queen Anne's,003-002,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Queen Anne's,003-002,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Queen Anne's,003-002,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Queen Anne's,003-002,U.S. Senator,,,Other Write-Ins,15,9,0,0,6
+Queen Anne's,003-002,U.S. Congress,01,DEM,"Blane H. Miller, III",1795,713,533,37,512
+Queen Anne's,003-002,U.S. Congress,01,REP,Andy Harris,3592,1851,359,53,1329
+Queen Anne's,003-002,U.S. Congress,01,LIB,Joshua W. O'Brien,151,60,13,4,74
+Queen Anne's,003-002,U.S. Congress,01,,Other Write-Ins,6,1,1,0,4
+Queen Anne's,003-002,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,3687,1730,618,58,1281
+Queen Anne's,003-002,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,868,442,64,13,349
+Queen Anne's,003-002,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,3598,1706,576,62,1254
+Queen Anne's,003-002,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,864,418,82,15,349
+Queen Anne's,003-002,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,3564,1699,574,62,1229
+Queen Anne's,003-002,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,896,436,81,14,365
+Queen Anne's,003-002,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,3655,1751,573,64,1267
+Queen Anne's,003-002,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,821,397,79,15,330
+Queen Anne's,003-002,Board of Education,002,NON,Mathew Drayer,2217,958,308,42,909
+Queen Anne's,003-002,Board of Education,002,NON,"Richard ""Dick"" Smith",1976,1045,267,30,634
+Queen Anne's,003-002,Board of Education,002,,Other Write-Ins,56,28,8,0,20
+Queen Anne's,003-002,Board of Education,003,NON,Carrie Sutherland,3674,1745,482,62,1385
+Queen Anne's,003-002,Board of Education,003,,Other Write-Ins,91,40,7,1,43
+Queen Anne's,003-002,Board of Education,004,NON,Kendra L. Eichler,3662,1729,481,62,1390
+Queen Anne's,003-002,Board of Education,004,,Other Write-Ins,85,36,7,1,41
+Queen Anne's,004-001,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,830,327,211,16,276
+Queen Anne's,004-001,President - Vice Pres,,REP,Donald J. Trump and JD Vance,1418,706,95,18,599
+Queen Anne's,004-001,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,19,6,2,0,11
+Queen Anne's,004-001,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,11,4,0,0,7
+Queen Anne's,004-001,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",35,8,4,0,23
+Queen Anne's,004-001,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,1,0,0,0,1
+Queen Anne's,004-001,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,,Other Write-Ins,14,4,6,0,4
+Queen Anne's,004-001,U.S. Senator,,DEM,Angela Alsobrooks,568,225,150,9,184
+Queen Anne's,004-001,U.S. Senator,,REP,Larry Hogan,1674,792,169,24,689
+Queen Anne's,004-001,U.S. Senator,,LIB,Mike Scott,79,34,3,0,42
+Queen Anne's,004-001,U.S. Senator,,OTC,Patrick J. Burke,1,0,0,0,1
+Queen Anne's,004-001,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Queen Anne's,004-001,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Queen Anne's,004-001,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Queen Anne's,004-001,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Queen Anne's,004-001,U.S. Senator,,,Other Write-Ins,6,0,2,0,4
+Queen Anne's,004-001,U.S. Congress,01,DEM,"Blane H. Miller, III",744,296,197,15,236
+Queen Anne's,004-001,U.S. Congress,01,REP,Andy Harris,1447,705,106,19,617
+Queen Anne's,004-001,U.S. Congress,01,LIB,Joshua W. O'Brien,79,30,5,0,44
+Queen Anne's,004-001,U.S. Congress,01,,Other Write-Ins,3,1,1,0,1
+Queen Anne's,004-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,1511,689,204,19,599
+Queen Anne's,004-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,352,167,24,5,156
+Queen Anne's,004-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,1446,651,197,21,577
+Queen Anne's,004-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,394,191,27,4,172
+Queen Anne's,004-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,1453,655,202,22,574
+Queen Anne's,004-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,388,189,22,4,173
+Queen Anne's,004-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,1472,678,192,19,583
+Queen Anne's,004-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,365,165,26,7,167
+Queen Anne's,004-001,Board of Education,002,NON,Mathew Drayer,1022,459,121,13,429
+Queen Anne's,004-001,Board of Education,002,NON,"Richard ""Dick"" Smith",701,333,81,6,281
+Queen Anne's,004-001,Board of Education,002,,Other Write-Ins,28,12,4,0,12
+Queen Anne's,004-001,Board of Education,003,NON,Carrie Sutherland,1555,697,187,18,653
+Queen Anne's,004-001,Board of Education,003,,Other Write-Ins,42,20,4,0,18
+Queen Anne's,004-001,Board of Education,004,NON,Kendra L. Eichler,1539,695,180,18,646
+Queen Anne's,004-001,Board of Education,004,,Other Write-Ins,42,19,6,0,17
+Queen Anne's,004-002,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,2165,956,721,59,429
+Queen Anne's,004-002,President - Vice Pres,,REP,Donald J. Trump and JD Vance,3131,1689,363,111,968
+Queen Anne's,004-002,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,29,14,3,2,10
+Queen Anne's,004-002,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,37,17,7,2,11
+Queen Anne's,004-002,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",50,23,7,2,18
+Queen Anne's,004-002,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,1,0,1,0,0
+Queen Anne's,004-002,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,UNA,Richard Mayers,1,1,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,UNA,Michael Yost,1,0,0,0,1
+Queen Anne's,004-002,President - Vice Pres,,,Other Write-Ins,39,15,11,3,10
+Queen Anne's,004-002,U.S. Senator,,DEM,Angela Alsobrooks,1584,709,553,49,273
+Queen Anne's,004-002,U.S. Senator,,REP,Larry Hogan,3700,1915,547,125,1113
+Queen Anne's,004-002,U.S. Senator,,LIB,Mike Scott,137,69,8,2,58
+Queen Anne's,004-002,U.S. Senator,,OTC,Patrick J. Burke,2,0,0,1,1
+Queen Anne's,004-002,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Queen Anne's,004-002,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Queen Anne's,004-002,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Queen Anne's,004-002,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Queen Anne's,004-002,U.S. Senator,,,Other Write-Ins,18,14,1,0,3
+Queen Anne's,004-002,U.S. Congress,01,DEM,"Blane H. Miller, III",1963,879,650,53,381
+Queen Anne's,004-002,U.S. Congress,01,REP,Andy Harris,3179,1716,401,113,949
+Queen Anne's,004-002,U.S. Congress,01,LIB,Joshua W. O'Brien,166,70,21,4,71
+Queen Anne's,004-002,U.S. Congress,01,,Other Write-Ins,11,2,4,2,3
+Queen Anne's,004-002,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,3533,1791,727,98,917
+Queen Anne's,004-002,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,779,427,88,23,241
+Queen Anne's,004-002,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,3444,1756,683,106,899
+Queen Anne's,004-002,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,806,439,102,26,239
+Queen Anne's,004-002,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,3472,1766,710,102,894
+Queen Anne's,004-002,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,762,418,80,26,238
+Queen Anne's,004-002,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,3446,1762,680,102,902
+Queen Anne's,004-002,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,773,430,90,27,226
+Queen Anne's,004-002,Board of Education,002,NON,Mathew Drayer,2335,1218,383,77,657
+Queen Anne's,004-002,Board of Education,002,NON,"Richard ""Dick"" Smith",1403,752,248,32,371
+Queen Anne's,004-002,Board of Education,002,,Other Write-Ins,62,27,9,4,22
+Queen Anne's,004-002,Board of Education,003,NON,Carrie Sutherland,3528,1812,607,112,997
+Queen Anne's,004-002,Board of Education,003,,Other Write-Ins,78,35,13,2,28
+Queen Anne's,004-002,Board of Education,004,NON,Kendra L. Eichler,3507,1793,601,112,1001
+Queen Anne's,004-002,Board of Education,004,,Other Write-Ins,72,36,7,2,27
+Queen Anne's,004-003,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,1338,466,472,25,375
+Queen Anne's,004-003,President - Vice Pres,,REP,Donald J. Trump and JD Vance,2312,1156,279,44,833
+Queen Anne's,004-003,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,19,5,2,1,11
+Queen Anne's,004-003,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,19,8,2,2,7
+Queen Anne's,004-003,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",26,12,3,0,11
+Queen Anne's,004-003,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",1,0,0,0,1
+Queen Anne's,004-003,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,,Other Write-Ins,27,7,9,0,11
+Queen Anne's,004-003,U.S. Senator,,DEM,Angela Alsobrooks,926,331,354,19,222
+Queen Anne's,004-003,U.S. Senator,,REP,Larry Hogan,2695,1266,408,52,969
+Queen Anne's,004-003,U.S. Senator,,LIB,Mike Scott,112,51,14,1,46
+Queen Anne's,004-003,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Queen Anne's,004-003,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Queen Anne's,004-003,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Queen Anne's,004-003,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Queen Anne's,004-003,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Queen Anne's,004-003,U.S. Senator,,,Other Write-Ins,9,6,2,0,1
+Queen Anne's,004-003,U.S. Congress,01,DEM,"Blane H. Miller, III",1195,425,435,25,310
+Queen Anne's,004-003,U.S. Congress,01,REP,Andy Harris,2328,1140,305,42,841
+Queen Anne's,004-003,U.S. Congress,01,LIB,Joshua W. O'Brien,126,59,8,3,56
+Queen Anne's,004-003,U.S. Congress,01,,Other Write-Ins,12,6,3,0,3
+Queen Anne's,004-003,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,2378,1066,475,42,795
+Queen Anne's,004-003,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,563,270,68,9,216
+Queen Anne's,004-003,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,2364,1058,452,42,812
+Queen Anne's,004-003,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,556,271,74,11,200
+Queen Anne's,004-003,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,2357,1051,462,42,802
+Queen Anne's,004-003,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,558,276,66,11,205
+Queen Anne's,004-003,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,2363,1061,457,38,807
+Queen Anne's,004-003,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,542,252,71,14,205
+Queen Anne's,004-003,Board of Education,002,NON,Mathew Drayer,1726,713,286,35,692
+Queen Anne's,004-003,Board of Education,002,NON,"Richard ""Dick"" Smith",916,456,150,19,291
+Queen Anne's,004-003,Board of Education,002,,Other Write-Ins,55,33,6,0,16
+Queen Anne's,004-003,Board of Education,003,NON,Carrie Sutherland,2435,1100,407,52,876
+Queen Anne's,004-003,Board of Education,003,,Other Write-Ins,72,34,11,0,27
+Queen Anne's,004-003,Board of Education,004,NON,Kendra L. Eichler,2485,1106,423,52,904
+Queen Anne's,004-003,Board of Education,004,,Other Write-Ins,68,32,9,0,27
+Queen Anne's,004-006,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,767,280,227,19,241
+Queen Anne's,004-006,President - Vice Pres,,REP,Donald J. Trump and JD Vance,1430,612,131,19,668
+Queen Anne's,004-006,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,15,2,1,0,12
+Queen Anne's,004-006,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,6,2,1,0,3
+Queen Anne's,004-006,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",30,9,5,2,14
+Queen Anne's,004-006,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,,Other Write-Ins,18,4,4,1,9
+Queen Anne's,004-006,U.S. Senator,,DEM,Angela Alsobrooks,534,214,159,11,150
+Queen Anne's,004-006,U.S. Senator,,REP,Larry Hogan,1616,652,202,29,733
+Queen Anne's,004-006,U.S. Senator,,LIB,Mike Scott,98,36,6,0,56
+Queen Anne's,004-006,U.S. Senator,,OTC,Patrick J. Burke,1,1,0,0,0
+Queen Anne's,004-006,U.S. Senator,,UNA,Billy Bridges,1,1,0,0,0
+Queen Anne's,004-006,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Queen Anne's,004-006,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Queen Anne's,004-006,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Queen Anne's,004-006,U.S. Senator,,,Other Write-Ins,1,0,0,0,1
+Queen Anne's,004-006,U.S. Congress,01,DEM,"Blane H. Miller, III",693,255,200,12,226
+Queen Anne's,004-006,U.S. Congress,01,REP,Andy Harris,1451,623,149,25,654
+Queen Anne's,004-006,U.S. Congress,01,LIB,Joshua W. O'Brien,70,21,9,0,40
+Queen Anne's,004-006,U.S. Congress,01,,Other Write-Ins,2,0,2,0,0
+Queen Anne's,004-006,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,1444,580,224,28,612
+Queen Anne's,004-006,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,365,158,39,3,165
+Queen Anne's,004-006,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,1435,578,210,28,619
+Queen Anne's,004-006,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,370,157,48,3,162
+Queen Anne's,004-006,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,1426,576,218,29,603
+Queen Anne's,004-006,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,376,156,45,2,173
+Queen Anne's,004-006,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,1411,566,210,27,608
+Queen Anne's,004-006,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,384,163,47,3,171
+Queen Anne's,004-006,Board of Education,002,NON,Mathew Drayer,995,405,144,17,429
+Queen Anne's,004-006,Board of Education,002,NON,"Richard ""Dick"" Smith",610,241,80,8,281
+Queen Anne's,004-006,Board of Education,002,,Other Write-Ins,32,13,4,0,15
+Queen Anne's,004-006,Board of Education,003,NON,Carrie Sutherland,1503,591,212,28,672
+Queen Anne's,004-006,Board of Education,003,,Other Write-Ins,36,13,5,0,18
+Queen Anne's,004-006,Board of Education,004,NON,Kendra L. Eichler,1505,592,209,27,677
+Queen Anne's,004-006,Board of Education,004,,Other Write-Ins,38,14,5,0,19
+Queen Anne's,005-001,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,563,184,221,23,135
+Queen Anne's,005-001,President - Vice Pres,,REP,Donald J. Trump and JD Vance,958,474,93,20,371
+Queen Anne's,005-001,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,7,3,0,0,4
+Queen Anne's,005-001,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,8,4,1,0,3
+Queen Anne's,005-001,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",9,3,0,0,6
+Queen Anne's,005-001,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,,Other Write-Ins,13,6,3,0,4
+Queen Anne's,005-001,U.S. Senator,,DEM,Angela Alsobrooks,418,144,161,19,94
+Queen Anne's,005-001,U.S. Senator,,REP,Larry Hogan,1078,504,144,22,408
+Queen Anne's,005-001,U.S. Senator,,LIB,Mike Scott,45,20,9,2,14
+Queen Anne's,005-001,U.S. Senator,,OTC,Patrick J. Burke,2,2,0,0,0
+Queen Anne's,005-001,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Queen Anne's,005-001,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Queen Anne's,005-001,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Queen Anne's,005-001,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Queen Anne's,005-001,U.S. Senator,,,Other Write-Ins,1,1,0,0,0
+Queen Anne's,005-001,U.S. Congress,01,DEM,"Blane H. Miller, III",520,168,197,24,131
+Queen Anne's,005-001,U.S. Congress,01,REP,Andy Harris,947,475,101,17,354
+Queen Anne's,005-001,U.S. Congress,01,LIB,Joshua W. O'Brien,51,21,8,2,20
+Queen Anne's,005-001,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Queen Anne's,005-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,1018,441,218,30,329
+Queen Anne's,005-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,206,109,14,2,81
+Queen Anne's,005-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,995,439,206,29,321
+Queen Anne's,005-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,227,110,27,3,87
+Queen Anne's,005-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,999,437,214,28,320
+Queen Anne's,005-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,217,111,21,2,83
+Queen Anne's,005-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,1020,451,212,27,330
+Queen Anne's,005-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,204,105,23,3,73
+Queen Anne's,005-001,Board of Education,002,NON,Mathew Drayer,593,260,125,18,190
+Queen Anne's,005-001,Board of Education,002,NON,"Richard ""Dick"" Smith",528,246,83,12,187
+Queen Anne's,005-001,Board of Education,002,,Other Write-Ins,21,8,5,0,8
+Queen Anne's,005-001,Board of Education,003,NON,Carrie Sutherland,1017,455,176,28,358
+Queen Anne's,005-001,Board of Education,003,,Other Write-Ins,20,9,3,0,8
+Queen Anne's,005-001,Board of Education,004,NON,Kendra L. Eichler,1015,454,177,28,356
+Queen Anne's,005-001,Board of Education,004,,Other Write-Ins,21,9,3,0,9
+Queen Anne's,005-002,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,1548,543,481,39,485
+Queen Anne's,005-002,President - Vice Pres,,REP,Donald J. Trump and JD Vance,2431,1223,245,55,908
+Queen Anne's,005-002,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,27,8,4,2,13
+Queen Anne's,005-002,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,27,6,5,0,16
+Queen Anne's,005-002,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",40,17,2,0,21
+Queen Anne's,005-002,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,1,0,0,0,1
+Queen Anne's,005-002,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,,Other Write-Ins,28,7,8,0,13
+Queen Anne's,005-002,U.S. Senator,,DEM,Angela Alsobrooks,1129,409,342,28,350
+Queen Anne's,005-002,U.S. Senator,,REP,Larry Hogan,2798,1327,379,64,1028
+Queen Anne's,005-002,U.S. Senator,,LIB,Mike Scott,130,45,16,4,65
+Queen Anne's,005-002,U.S. Senator,,OTC,Patrick J. Burke,2,2,0,0,0
+Queen Anne's,005-002,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Queen Anne's,005-002,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Queen Anne's,005-002,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Queen Anne's,005-002,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Queen Anne's,005-002,U.S. Senator,,,Other Write-Ins,11,2,2,0,7
+Queen Anne's,005-002,U.S. Congress,01,DEM,"Blane H. Miller, III",1369,498,428,39,404
+Queen Anne's,005-002,U.S. Congress,01,REP,Andy Harris,2464,1213,269,53,929
+Queen Anne's,005-002,U.S. Congress,01,LIB,Joshua W. O'Brien,136,46,21,2,67
+Queen Anne's,005-002,U.S. Congress,01,,Other Write-Ins,8,1,1,0,6
+Queen Anne's,005-002,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,2640,1173,454,55,958
+Queen Anne's,005-002,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,624,287,76,10,251
+Queen Anne's,005-002,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,2576,1175,434,47,920
+Queen Anne's,005-002,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,648,269,84,19,276
+Queen Anne's,005-002,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,2576,1165,437,46,928
+Queen Anne's,005-002,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,630,272,78,18,262
+Queen Anne's,005-002,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,2555,1140,432,46,937
+Queen Anne's,005-002,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,630,284,76,18,252
+Queen Anne's,005-002,Board of Education,002,NON,Mathew Drayer,1822,819,269,40,694
+Queen Anne's,005-002,Board of Education,002,NON,"Richard ""Dick"" Smith",1109,501,166,23,419
+Queen Anne's,005-002,Board of Education,002,,Other Write-Ins,32,13,4,0,15
+Queen Anne's,005-002,Board of Education,003,NON,Carrie Sutherland,2815,1266,415,56,1078
+Queen Anne's,005-002,Board of Education,003,,Other Write-Ins,54,17,5,2,30
+Queen Anne's,005-002,Board of Education,004,NON,Kendra L. Eichler,2687,1200,396,56,1035
+Queen Anne's,005-002,Board of Education,004,,Other Write-Ins,50,19,5,1,25
+Queen Anne's,006-001,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,326,143,82,14,87
+Queen Anne's,006-001,President - Vice Pres,,REP,Donald J. Trump and JD Vance,1210,594,86,30,500
+Queen Anne's,006-001,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,2,1,0,0,1
+Queen Anne's,006-001,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,6,2,0,0,4
+Queen Anne's,006-001,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",22,4,4,1,13
+Queen Anne's,006-001,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,REP,Sethatina Newman,1,0,0,0,1
+Queen Anne's,006-001,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,1,0,0,0,1
+Queen Anne's,006-001,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,,Other Write-Ins,5,4,1,0,0
+Queen Anne's,006-001,U.S. Senator,,DEM,Angela Alsobrooks,229,112,59,10,48
+Queen Anne's,006-001,U.S. Senator,,REP,Larry Hogan,1277,608,112,35,522
+Queen Anne's,006-001,U.S. Senator,,LIB,Mike Scott,58,24,2,0,32
+Queen Anne's,006-001,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Queen Anne's,006-001,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Queen Anne's,006-001,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Queen Anne's,006-001,U.S. Senator,,UNA,Christy Renee Helmondollar,1,0,0,0,1
+Queen Anne's,006-001,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Queen Anne's,006-001,U.S. Senator,,,Other Write-Ins,5,3,0,0,2
+Queen Anne's,006-001,U.S. Congress,01,DEM,"Blane H. Miller, III",289,129,74,10,76
+Queen Anne's,006-001,U.S. Congress,01,REP,Andy Harris,1222,598,93,32,499
+Queen Anne's,006-001,U.S. Congress,01,LIB,Joshua W. O'Brien,36,14,1,2,19
+Queen Anne's,006-001,U.S. Congress,01,,Other Write-Ins,2,1,0,0,1
+Queen Anne's,006-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,1063,525,112,31,395
+Queen Anne's,006-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,218,106,15,6,91
+Queen Anne's,006-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,1048,512,106,30,400
+Queen Anne's,006-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,214,109,19,6,80
+Queen Anne's,006-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,1020,501,110,29,380
+Queen Anne's,006-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,235,118,15,6,96
+Queen Anne's,006-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,1050,508,110,32,400
+Queen Anne's,006-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,217,115,17,5,80
+Queen Anne's,006-001,Board of Education,002,NON,Mathew Drayer,613,285,69,20,239
+Queen Anne's,006-001,Board of Education,002,NON,"Richard ""Dick"" Smith",590,301,49,16,224
+Queen Anne's,006-001,Board of Education,002,,Other Write-Ins,19,8,0,0,11
+Queen Anne's,006-001,Board of Education,003,NON,Carrie Sutherland,1077,523,104,30,420
+Queen Anne's,006-001,Board of Education,003,,Other Write-Ins,24,8,1,1,14
+Queen Anne's,006-001,Board of Education,004,NON,Kendra L. Eichler,1092,540,100,30,422
+Queen Anne's,006-001,Board of Education,004,,Other Write-Ins,23,8,2,1,12
+Queen Anne's,007-001,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,531,99,175,12,245
+Queen Anne's,007-001,President - Vice Pres,,REP,Donald J. Trump and JD Vance,1011,258,88,21,644
+Queen Anne's,007-001,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,10,4,0,1,5
+Queen Anne's,007-001,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,3,1,0,0,2
+Queen Anne's,007-001,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",20,5,1,2,12
+Queen Anne's,007-001,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,1,1,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,,Other Write-Ins,5,2,2,0,1
+Queen Anne's,007-001,U.S. Senator,,DEM,Angela Alsobrooks,410,81,132,9,188
+Queen Anne's,007-001,U.S. Senator,,REP,Larry Hogan,1088,269,127,25,667
+Queen Anne's,007-001,U.S. Senator,,LIB,Mike Scott,68,17,4,2,45
+Queen Anne's,007-001,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Queen Anne's,007-001,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Queen Anne's,007-001,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Queen Anne's,007-001,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Queen Anne's,007-001,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Queen Anne's,007-001,U.S. Senator,,,Other Write-Ins,6,2,0,0,4
+Queen Anne's,007-001,U.S. Congress,01,DEM,"Blane H. Miller, III",471,95,152,9,215
+Queen Anne's,007-001,U.S. Congress,01,REP,Andy Harris,1015,258,94,21,642
+Queen Anne's,007-001,U.S. Congress,01,LIB,Joshua W. O'Brien,49,13,5,4,27
+Queen Anne's,007-001,U.S. Congress,01,,Other Write-Ins,4,0,0,0,4
+Queen Anne's,007-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,1040,239,174,24,603
+Queen Anne's,007-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,256,57,26,7,166
+Queen Anne's,007-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,1002,237,168,23,574
+Queen Anne's,007-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,267,54,27,7,179
+Queen Anne's,007-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,991,228,167,25,571
+Queen Anne's,007-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,281,62,29,6,184
+Queen Anne's,007-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,993,229,169,22,573
+Queen Anne's,007-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,265,56,26,7,176
+Queen Anne's,007-001,Board of Education,002,NON,Mathew Drayer,614,140,96,16,362
+Queen Anne's,007-001,Board of Education,002,NON,"Richard ""Dick"" Smith",546,128,71,8,339
+Queen Anne's,007-001,Board of Education,002,,Other Write-Ins,10,2,1,0,7
+Queen Anne's,007-001,Board of Education,003,NON,Carrie Sutherland,1087,245,151,28,663
+Queen Anne's,007-001,Board of Education,003,,Other Write-Ins,17,3,2,0,12
+Queen Anne's,007-001,Board of Education,004,NON,Kendra L. Eichler,1086,246,150,27,663
+Queen Anne's,007-001,Board of Education,004,,Other Write-Ins,18,3,2,0,13
+Queen Anne's,001-001,Ballot Question 1,,,Yes,733,145,83,80,425
+Queen Anne's,001-001,Ballot Question 1,,,No,573,175,35,32,331
+Queen Anne's,002-001,Ballot Question 1,,,Yes,1708,482,372,39,815
+Queen Anne's,002-001,Ballot Question 1,,,No,834,318,77,8,431
+Queen Anne's,003-002,Ballot Question 1,,,Yes,3452,1489,681,63,1219
+Queen Anne's,003-002,Ballot Question 1,,,No,1992,1080,181,27,704
+Queen Anne's,004-001,Ballot Question 1,,,Yes,1429,573,259,20,577
+Queen Anne's,004-001,Ballot Question 1,,,No,814,443,42,12,317
+Queen Anne's,004-002,Ballot Question 1,,,Yes,3434,1555,864,125,890
+Queen Anne's,004-002,Ballot Question 1,,,No,1826,1089,193,43,501
+Queen Anne's,004-003,Ballot Question 1,,,Yes,2314,872,574,46,822
+Queen Anne's,004-003,Ballot Question 1,,,No,1298,724,153,23,398
+Queen Anne's,004-006,Ballot Question 1,,,Yes,1331,454,274,28,575
+Queen Anne's,004-006,Ballot Question 1,,,No,838,423,79,9,327
+Queen Anne's,005-001,Ballot Question 1,,,Yes,918,335,248,25,310
+Queen Anne's,005-001,Ballot Question 1,,,No,556,307,52,13,184
+Queen Anne's,005-002,Ballot Question 1,,,Yes,2478,962,577,58,881
+Queen Anne's,005-002,Ballot Question 1,,,No,1442,769,129,26,518
+Queen Anne's,006-001,Ballot Question 1,,,Yes,885,391,122,31,341
+Queen Anne's,006-001,Ballot Question 1,,,No,628,335,43,8,242
+Queen Anne's,007-001,Ballot Question 1,,,Yes,965,188,204,23,550
+Queen Anne's,007-001,Ballot Question 1,,,No,521,159,47,8,307

@@ -1,0 +1,2097 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Calvert,001-001,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",17,1,5,2,9
+Calvert,001-001,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,11,2,4,3,2
+Calvert,001-001,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,113,16,45,19,33
+Calvert,001-001,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,31,0,15,7,9
+Calvert,001-001,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,3,0,2,0,1
+Calvert,001-001,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,13,1,4,3,5
+Calvert,001-001,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,24,1,13,2,8
+Calvert,001-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,103,22,19,22,40
+Calvert,001-001,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,195,34,82,36,43
+Calvert,001-001,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,2,2,0,0,0
+Calvert,001-001,Comptroller,,DEM,Timothy J. Adams,103,10,36,17,40
+Calvert,001-001,Comptroller,,DEM,Brooke Elizabeth Lierman,365,56,138,73,98
+Calvert,001-001,Attorney General,,DEM,Anthony G. Brown,194,34,67,28,65
+Calvert,001-001,Attorney General,,DEM,Katie Curran O'Malley,306,43,118,63,82
+Calvert,001-001,U.S. Senator,,DEM,Michelle L. Smith,77,14,22,10,31
+Calvert,001-001,U.S. Senator,,DEM,Chris Van Hollen,437,64,173,85,115
+Calvert,001-001,U.S. Congress,05,DEM,Steny Hoyer,445,62,179,80,124
+Calvert,001-001,U.S. Congress,05,DEM,Keith Washington,19,3,5,3,8
+Calvert,001-001,U.S. Congress,05,DEM,McKayla Wilkes,52,12,10,12,18
+Calvert,001-001,House of Delegates,29C,DEM,Bill Bates,414,64,155,78,117
+Calvert,001-001,County Commissioner At Large,,DEM,Emad Emile Dides,304,47,118,55,84
+Calvert,001-001,County Commissioner At Large,,DEM,Chelsea Anne Montague,399,64,150,74,111
+Calvert,001-001,County Commissioner,001,DEM,Tricia V. Powell,427,68,162,80,117
+Calvert,001-001,County Commissioner,002,DEM,David M. Gray,407,65,153,75,114
+Calvert,001-001,County Commissioner,003,DEM,Darrell Roberts,401,63,150,76,112
+Calvert,001-001,State's Attorney,,DEM,Rick Piereck,411,63,156,74,118
+Calvert,001-001,Clerk Circuit Court,,DEM,Kathy P. Smith,437,69,166,79,123
+Calvert,001-001,Register of Wills,,DEM,Margaret H. Phipps,443,68,171,79,125
+Calvert,001-001,Judge Orphans' Court,,DEM,Thomas M. Pelagatti,422,64,166,75,117
+Calvert,001-001,Sheriff,,DEM,"Vaughn ""Jay"" Johnson",421,65,157,77,122
+Calvert,001-001,Dem Cent Comm at Large,,DEM,Collin Berglund,363,57,137,66,103
+Calvert,001-001,Dem Cent Comm at Large,,DEM,Kara J. Dudley,386,63,145,71,107
+Calvert,001-001,Dem Cent Comm at Large,,DEM,Cristin Orr Shiffer,374,62,136,69,107
+Calvert,001-001,Dem Cent Committee,001,DEM,Lauren Elyard,397,61,151,76,109
+Calvert,001-001,Dem Cent Committee,001,DEM,David M. Salazar,361,60,139,64,98
+Calvert,001-002,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",30,5,6,5,14
+Calvert,001-002,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,5,0,2,1,2
+Calvert,001-002,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,65,6,25,10,24
+Calvert,001-002,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,5,1,0,1,3
+Calvert,001-002,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,4,2,1,1,0
+Calvert,001-002,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,13,2,2,0,9
+Calvert,001-002,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,10,2,1,2,5
+Calvert,001-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,77,14,15,11,37
+Calvert,001-002,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,70,18,25,9,18
+Calvert,001-002,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,8,3,3,2,0
+Calvert,001-002,Comptroller,,DEM,Timothy J. Adams,104,20,31,15,38
+Calvert,001-002,Comptroller,,DEM,Brooke Elizabeth Lierman,171,28,47,25,71
+Calvert,001-002,Attorney General,,DEM,Anthony G. Brown,174,36,38,17,83
+Calvert,001-002,Attorney General,,DEM,Katie Curran O'Malley,111,16,42,23,30
+Calvert,001-002,U.S. Senator,,DEM,Michelle L. Smith,105,16,22,14,53
+Calvert,001-002,U.S. Senator,,DEM,Chris Van Hollen,181,38,60,27,56
+Calvert,001-002,U.S. Congress,05,DEM,Steny Hoyer,206,41,65,28,72
+Calvert,001-002,U.S. Congress,05,DEM,Keith Washington,25,1,6,5,13
+Calvert,001-002,U.S. Congress,05,DEM,McKayla Wilkes,63,12,12,8,31
+Calvert,001-002,House of Delegates,29C,DEM,Bill Bates,211,39,54,31,87
+Calvert,001-002,County Commissioner At Large,,DEM,Emad Emile Dides,154,33,43,23,55
+Calvert,001-002,County Commissioner At Large,,DEM,Chelsea Anne Montague,203,38,53,33,79
+Calvert,001-002,County Commissioner,001,DEM,Tricia V. Powell,216,40,55,33,88
+Calvert,001-002,County Commissioner,002,DEM,David M. Gray,208,44,51,31,82
+Calvert,001-002,County Commissioner,003,DEM,Darrell Roberts,199,42,45,31,81
+Calvert,001-002,State's Attorney,,DEM,Rick Piereck,207,42,53,31,81
+Calvert,001-002,Clerk Circuit Court,,DEM,Kathy P. Smith,234,46,62,35,91
+Calvert,001-002,Register of Wills,,DEM,Margaret H. Phipps,234,48,62,34,90
+Calvert,001-002,Judge Orphans' Court,,DEM,Thomas M. Pelagatti,221,46,59,33,83
+Calvert,001-002,Sheriff,,DEM,"Vaughn ""Jay"" Johnson",238,45,63,38,92
+Calvert,001-002,Dem Cent Comm at Large,,DEM,Collin Berglund,165,36,42,31,56
+Calvert,001-002,Dem Cent Comm at Large,,DEM,Kara J. Dudley,196,40,46,32,78
+Calvert,001-002,Dem Cent Comm at Large,,DEM,Cristin Orr Shiffer,170,39,41,33,57
+Calvert,001-002,Dem Cent Committee,001,DEM,Lauren Elyard,208,41,51,33,83
+Calvert,001-002,Dem Cent Committee,001,DEM,David M. Salazar,174,38,41,35,60
+Calvert,001-003,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",15,1,0,2,12
+Calvert,001-003,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,10,4,0,0,6
+Calvert,001-003,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,81,9,32,12,28
+Calvert,001-003,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,14,4,2,0,8
+Calvert,001-003,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,1,0,0,0,1
+Calvert,001-003,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,14,3,2,5,4
+Calvert,001-003,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,10,1,3,2,4
+Calvert,001-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,65,11,16,10,28
+Calvert,001-003,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,72,10,22,18,22
+Calvert,001-003,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,1,0,0,0,1
+Calvert,001-003,Comptroller,,DEM,Timothy J. Adams,60,8,19,5,28
+Calvert,001-003,Comptroller,,DEM,Brooke Elizabeth Lierman,199,34,47,41,77
+Calvert,001-003,Attorney General,,DEM,Anthony G. Brown,137,27,33,20,57
+Calvert,001-003,Attorney General,,DEM,Katie Curran O'Malley,140,15,44,26,55
+Calvert,001-003,U.S. Senator,,DEM,Michelle L. Smith,74,15,7,9,43
+Calvert,001-003,U.S. Senator,,DEM,Chris Van Hollen,204,28,70,39,67
+Calvert,001-003,U.S. Congress,05,DEM,Steny Hoyer,219,27,75,35,82
+Calvert,001-003,U.S. Congress,05,DEM,Keith Washington,17,4,1,0,12
+Calvert,001-003,U.S. Congress,05,DEM,McKayla Wilkes,53,13,6,14,20
+Calvert,001-003,State Senator,27,DEM,Rou Etienne,32,5,8,3,16
+Calvert,001-003,State Senator,27,DEM,Michael A. Jackson,224,36,58,37,93
+Calvert,001-003,County Commissioner At Large,,DEM,Emad Emile Dides,171,30,51,29,61
+Calvert,001-003,County Commissioner At Large,,DEM,Chelsea Anne Montague,230,40,59,39,92
+Calvert,001-003,County Commissioner,001,DEM,Tricia V. Powell,233,40,62,38,93
+Calvert,001-003,County Commissioner,002,DEM,David M. Gray,229,37,61,35,96
+Calvert,001-003,County Commissioner,003,DEM,Darrell Roberts,224,37,62,33,92
+Calvert,001-003,State's Attorney,,DEM,Rick Piereck,232,40,62,35,95
+Calvert,001-003,Clerk Circuit Court,,DEM,Kathy P. Smith,255,43,69,39,104
+Calvert,001-003,Register of Wills,,DEM,Margaret H. Phipps,257,43,71,41,102
+Calvert,001-003,Judge Orphans' Court,,DEM,Thomas M. Pelagatti,242,42,67,37,96
+Calvert,001-003,Sheriff,,DEM,"Vaughn ""Jay"" Johnson",239,41,65,39,94
+Calvert,001-003,Dem Cent Comm at Large,,DEM,Collin Berglund,173,30,52,31,60
+Calvert,001-003,Dem Cent Comm at Large,,DEM,Kara J. Dudley,199,38,46,35,80
+Calvert,001-003,Dem Cent Comm at Large,,DEM,Cristin Orr Shiffer,182,31,51,30,70
+Calvert,001-003,Dem Cent Committee,001,DEM,Lauren Elyard,211,38,51,36,86
+Calvert,001-003,Dem Cent Committee,001,DEM,David M. Salazar,185,29,56,34,66
+Calvert,001-004,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",27,5,5,2,15
+Calvert,001-004,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,18,2,1,2,13
+Calvert,001-004,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,88,17,26,11,34
+Calvert,001-004,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,21,1,5,3,12
+Calvert,001-004,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,5,0,0,1,4
+Calvert,001-004,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,10,1,0,4,5
+Calvert,001-004,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,26,4,8,3,11
+Calvert,001-004,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,116,27,24,12,53
+Calvert,001-004,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,120,16,56,21,27
+Calvert,001-004,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,2,1,1,0,0
+Calvert,001-004,Comptroller,,DEM,Timothy J. Adams,134,22,34,11,67
+Calvert,001-004,Comptroller,,DEM,Brooke Elizabeth Lierman,273,50,86,40,97
+Calvert,001-004,Attorney General,,DEM,Anthony G. Brown,239,42,63,21,113
+Calvert,001-004,Attorney General,,DEM,Katie Curran O'Malley,187,31,62,37,57
+Calvert,001-004,U.S. Senator,,DEM,Michelle L. Smith,103,14,25,10,54
+Calvert,001-004,U.S. Senator,,DEM,Chris Van Hollen,323,57,102,47,117
+Calvert,001-004,U.S. Congress,05,DEM,Steny Hoyer,341,59,111,48,123
+Calvert,001-004,U.S. Congress,05,DEM,Keith Washington,32,3,4,2,23
+Calvert,001-004,U.S. Congress,05,DEM,McKayla Wilkes,66,13,10,8,35
+Calvert,001-004,State Senator,27,DEM,Rou Etienne,49,3,13,5,28
+Calvert,001-004,State Senator,27,DEM,Michael A. Jackson,352,68,99,46,139
+Calvert,001-004,County Commissioner At Large,,DEM,Emad Emile Dides,220,42,64,30,84
+Calvert,001-004,County Commissioner At Large,,DEM,Chelsea Anne Montague,305,58,93,39,115
+Calvert,001-004,County Commissioner,001,DEM,Tricia V. Powell,322,60,95,45,122
+Calvert,001-004,County Commissioner,002,DEM,David M. Gray,318,60,96,39,123
+Calvert,001-004,County Commissioner,003,DEM,Darrell Roberts,304,56,98,37,113
+Calvert,001-004,State's Attorney,,DEM,Rick Piereck,322,60,99,42,121
+Calvert,001-004,Clerk Circuit Court,,DEM,Kathy P. Smith,365,65,112,47,141
+Calvert,001-004,Register of Wills,,DEM,Margaret H. Phipps,372,65,115,47,145
+Calvert,001-004,Judge Orphans' Court,,DEM,Thomas M. Pelagatti,344,64,102,43,135
+Calvert,001-004,Sheriff,,DEM,"Vaughn ""Jay"" Johnson",357,60,104,46,147
+Calvert,001-004,Dem Cent Comm at Large,,DEM,Collin Berglund,238,46,79,28,85
+Calvert,001-004,Dem Cent Comm at Large,,DEM,Kara J. Dudley,304,58,92,37,117
+Calvert,001-004,Dem Cent Comm at Large,,DEM,Cristin Orr Shiffer,252,47,82,33,90
+Calvert,001-004,Dem Cent Committee,001,DEM,Lauren Elyard,304,53,92,36,123
+Calvert,001-004,Dem Cent Committee,001,DEM,David M. Salazar,263,47,91,32,93
+Calvert,001-005,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",23,3,10,2,8
+Calvert,001-005,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,6,2,1,0,3
+Calvert,001-005,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,52,11,18,7,16
+Calvert,001-005,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,18,2,2,3,11
+Calvert,001-005,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,3,2,0,0,1
+Calvert,001-005,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,17,5,2,4,6
+Calvert,001-005,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,19,5,8,2,4
+Calvert,001-005,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,66,8,20,7,31
+Calvert,001-005,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,78,14,20,15,29
+Calvert,001-005,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,3,0,1,1,1
+Calvert,001-005,Comptroller,,DEM,Timothy J. Adams,89,9,32,12,36
+Calvert,001-005,Comptroller,,DEM,Brooke Elizabeth Lierman,183,38,47,27,71
+Calvert,001-005,Attorney General,,DEM,Anthony G. Brown,156,26,47,16,67
+Calvert,001-005,Attorney General,,DEM,Katie Curran O'Malley,124,21,36,23,44
+Calvert,001-005,U.S. Senator,,DEM,Michelle L. Smith,102,9,28,17,48
+Calvert,001-005,U.S. Senator,,DEM,Chris Van Hollen,172,36,55,22,59
+Calvert,001-005,U.S. Congress,05,DEM,Steny Hoyer,204,33,65,26,80
+Calvert,001-005,U.S. Congress,05,DEM,Keith Washington,25,4,9,3,9
+Calvert,001-005,U.S. Congress,05,DEM,McKayla Wilkes,62,14,13,12,23
+Calvert,001-005,House of Delegates,29C,DEM,Bill Bates,232,42,65,34,91
+Calvert,001-005,County Commissioner At Large,,DEM,Emad Emile Dides,180,28,53,31,68
+Calvert,001-005,County Commissioner At Large,,DEM,Chelsea Anne Montague,231,39,66,31,95
+Calvert,001-005,County Commissioner,001,DEM,Tricia V. Powell,236,43,69,32,92
+Calvert,001-005,County Commissioner,002,DEM,David M. Gray,223,39,65,31,88
+Calvert,001-005,County Commissioner,003,DEM,Darrell Roberts,226,38,64,31,93
+Calvert,001-005,State's Attorney,,DEM,Rick Piereck,228,42,63,34,89
+Calvert,001-005,Clerk Circuit Court,,DEM,Kathy P. Smith,246,45,73,34,94
+Calvert,001-005,Register of Wills,,DEM,Margaret H. Phipps,248,47,71,36,94
+Calvert,001-005,Judge Orphans' Court,,DEM,Thomas M. Pelagatti,242,44,70,35,93
+Calvert,001-005,Sheriff,,DEM,"Vaughn ""Jay"" Johnson",243,39,73,33,98
+Calvert,001-005,Dem Cent Comm at Large,,DEM,Collin Berglund,174,31,48,24,71
+Calvert,001-005,Dem Cent Comm at Large,,DEM,Kara J. Dudley,203,33,60,31,79
+Calvert,001-005,Dem Cent Comm at Large,,DEM,Cristin Orr Shiffer,177,35,46,23,73
+Calvert,001-005,Dem Cent Committee,001,DEM,Lauren Elyard,223,38,64,32,89
+Calvert,001-005,Dem Cent Committee,001,DEM,David M. Salazar,178,33,55,26,64
+Calvert,001-006,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",29,9,8,3,9
+Calvert,001-006,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,13,1,0,3,9
+Calvert,001-006,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,59,7,21,9,22
+Calvert,001-006,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,13,1,4,2,6
+Calvert,001-006,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,3,2,0,0,1
+Calvert,001-006,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,19,4,1,1,13
+Calvert,001-006,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,23,11,4,6,2
+Calvert,001-006,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,83,26,18,10,29
+Calvert,001-006,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,74,14,22,13,25
+Calvert,001-006,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,1,1,0,0,0
+Calvert,001-006,Comptroller,,DEM,Timothy J. Adams,98,30,15,11,42
+Calvert,001-006,Comptroller,,DEM,Brooke Elizabeth Lierman,205,43,61,37,64
+Calvert,001-006,Attorney General,,DEM,Anthony G. Brown,164,50,35,18,61
+Calvert,001-006,Attorney General,,DEM,Katie Curran O'Malley,149,24,44,30,51
+Calvert,001-006,U.S. Senator,,DEM,Michelle L. Smith,84,20,11,14,39
+Calvert,001-006,U.S. Senator,,DEM,Chris Van Hollen,234,55,71,35,73
+Calvert,001-006,U.S. Congress,05,DEM,Steny Hoyer,219,49,61,33,76
+Calvert,001-006,U.S. Congress,05,DEM,Keith Washington,24,6,2,3,13
+Calvert,001-006,U.S. Congress,05,DEM,McKayla Wilkes,77,21,18,12,26
+Calvert,001-006,House of Delegates,29C,DEM,Bill Bates,269,71,63,39,96
+Calvert,001-006,County Commissioner At Large,,DEM,Emad Emile Dides,206,56,54,32,64
+Calvert,001-006,County Commissioner At Large,,DEM,Chelsea Anne Montague,264,69,65,38,92
+Calvert,001-006,County Commissioner,001,DEM,Tricia V. Powell,271,69,65,39,98
+Calvert,001-006,County Commissioner,002,DEM,David M. Gray,263,67,61,40,95
+Calvert,001-006,County Commissioner,003,DEM,Darrell Roberts,260,69,61,39,91
+Calvert,001-006,State's Attorney,,DEM,Rick Piereck,265,69,62,39,95
+Calvert,001-006,Clerk Circuit Court,,DEM,Kathy P. Smith,276,70,68,42,96
+Calvert,001-006,Register of Wills,,DEM,Margaret H. Phipps,277,69,69,42,97
+Calvert,001-006,Judge Orphans' Court,,DEM,Thomas M. Pelagatti,274,69,68,40,97
+Calvert,001-006,Sheriff,,DEM,"Vaughn ""Jay"" Johnson",267,68,67,39,93
+Calvert,001-006,Dem Cent Comm at Large,,DEM,Collin Berglund,220,60,56,32,72
+Calvert,001-006,Dem Cent Comm at Large,,DEM,Kara J. Dudley,251,67,63,40,81
+Calvert,001-006,Dem Cent Comm at Large,,DEM,Cristin Orr Shiffer,229,56,62,36,75
+Calvert,001-006,Dem Cent Committee,001,DEM,Lauren Elyard,260,66,66,39,89
+Calvert,001-006,Dem Cent Committee,001,DEM,David M. Salazar,227,65,59,30,73
+Calvert,001-007,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",13,4,3,3,3
+Calvert,001-007,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,15,3,1,1,10
+Calvert,001-007,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,67,7,21,14,25
+Calvert,001-007,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,14,1,4,1,8
+Calvert,001-007,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,2,0,0,0,2
+Calvert,001-007,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,14,1,2,1,10
+Calvert,001-007,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,21,4,4,6,7
+Calvert,001-007,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,51,9,6,11,25
+Calvert,001-007,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,115,21,35,19,40
+Calvert,001-007,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,1,0,0,0,1
+Calvert,001-007,Comptroller,,DEM,Timothy J. Adams,82,11,21,13,37
+Calvert,001-007,Comptroller,,DEM,Brooke Elizabeth Lierman,207,35,48,39,85
+Calvert,001-007,Attorney General,,DEM,Anthony G. Brown,132,24,27,21,60
+Calvert,001-007,Attorney General,,DEM,Katie Curran O'Malley,170,24,46,33,67
+Calvert,001-007,U.S. Senator,,DEM,Michelle L. Smith,78,12,13,10,43
+Calvert,001-007,U.S. Senator,,DEM,Chris Van Hollen,230,35,62,45,88
+Calvert,001-007,U.S. Congress,05,DEM,Steny Hoyer,229,36,62,41,90
+Calvert,001-007,U.S. Congress,05,DEM,Keith Washington,24,6,3,6,9
+Calvert,001-007,U.S. Congress,05,DEM,McKayla Wilkes,59,8,11,9,31
+Calvert,001-007,House of Delegates,29C,DEM,Bill Bates,251,42,59,37,113
+Calvert,001-007,County Commissioner At Large,,DEM,Emad Emile Dides,194,30,53,31,80
+Calvert,001-007,County Commissioner At Large,,DEM,Chelsea Anne Montague,233,40,57,33,103
+Calvert,001-007,County Commissioner,001,DEM,Tricia V. Powell,239,39,60,36,104
+Calvert,001-007,County Commissioner,002,DEM,David M. Gray,241,40,60,34,107
+Calvert,001-007,County Commissioner,003,DEM,Darrell Roberts,240,40,58,36,106
+Calvert,001-007,State's Attorney,,DEM,Rick Piereck,243,41,59,36,107
+Calvert,001-007,Clerk Circuit Court,,DEM,Kathy P. Smith,257,43,65,36,113
+Calvert,001-007,Register of Wills,,DEM,Margaret H. Phipps,262,44,67,37,114
+Calvert,001-007,Judge Orphans' Court,,DEM,Thomas M. Pelagatti,254,45,62,35,112
+Calvert,001-007,Sheriff,,DEM,"Vaughn ""Jay"" Johnson",252,43,60,40,109
+Calvert,001-007,Dem Cent Comm at Large,,DEM,Collin Berglund,194,31,53,30,80
+Calvert,001-007,Dem Cent Comm at Large,,DEM,Kara J. Dudley,229,40,53,37,99
+Calvert,001-007,Dem Cent Comm at Large,,DEM,Cristin Orr Shiffer,210,36,56,29,89
+Calvert,001-007,Dem Cent Committee,001,DEM,Lauren Elyard,230,35,60,36,99
+Calvert,001-007,Dem Cent Committee,001,DEM,David M. Salazar,205,32,51,36,86
+Calvert,002-001,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",18,3,4,2,9
+Calvert,002-001,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,8,1,4,0,3
+Calvert,002-001,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,68,12,18,7,31
+Calvert,002-001,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,14,2,1,4,7
+Calvert,002-001,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,1,0,0,0,1
+Calvert,002-001,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,10,4,2,1,3
+Calvert,002-001,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,7,1,3,0,3
+Calvert,002-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,66,28,10,9,19
+Calvert,002-001,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,84,12,26,25,21
+Calvert,002-001,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,1,0,1,0,0
+Calvert,002-001,Comptroller,,DEM,Timothy J. Adams,84,22,16,13,33
+Calvert,002-001,Comptroller,,DEM,Brooke Elizabeth Lierman,172,36,48,33,55
+Calvert,002-001,Attorney General,,DEM,Anthony G. Brown,156,37,36,24,59
+Calvert,002-001,Attorney General,,DEM,Katie Curran O'Malley,111,25,29,24,33
+Calvert,002-001,U.S. Senator,,DEM,Michelle L. Smith,76,18,14,11,33
+Calvert,002-001,U.S. Senator,,DEM,Chris Van Hollen,199,44,57,38,60
+Calvert,002-001,U.S. Congress,05,DEM,Steny Hoyer,216,44,59,35,78
+Calvert,002-001,U.S. Congress,05,DEM,Keith Washington,24,7,2,6,9
+Calvert,002-001,U.S. Congress,05,DEM,McKayla Wilkes,43,11,11,9,12
+Calvert,002-001,State Senator,27,DEM,Rou Etienne,19,4,5,3,7
+Calvert,002-001,State Senator,27,DEM,Michael A. Jackson,241,52,59,46,84
+Calvert,002-001,County Commissioner At Large,,DEM,Emad Emile Dides,142,32,31,28,51
+Calvert,002-001,County Commissioner At Large,,DEM,Chelsea Anne Montague,217,46,53,43,75
+Calvert,002-001,County Commissioner,001,DEM,Tricia V. Powell,226,47,55,45,79
+Calvert,002-001,County Commissioner,002,DEM,David M. Gray,220,44,53,42,81
+Calvert,002-001,County Commissioner,003,DEM,Darrell Roberts,220,46,54,43,77
+Calvert,002-001,State's Attorney,,DEM,Rick Piereck,228,49,55,43,81
+Calvert,002-001,Clerk Circuit Court,,DEM,Kathy P. Smith,249,54,63,45,87
+Calvert,002-001,Register of Wills,,DEM,Margaret H. Phipps,251,54,62,44,91
+Calvert,002-001,Judge Orphans' Court,,DEM,Thomas M. Pelagatti,241,50,60,46,85
+Calvert,002-001,Sheriff,,DEM,"Vaughn ""Jay"" Johnson",249,56,60,45,88
+Calvert,002-001,Dem Cent Comm at Large,,DEM,Collin Berglund,171,44,44,33,50
+Calvert,002-001,Dem Cent Comm at Large,,DEM,Kara J. Dudley,199,46,52,38,63
+Calvert,002-001,Dem Cent Comm at Large,,DEM,Cristin Orr Shiffer,170,43,46,33,48
+Calvert,002-001,Dem Cent Committee,002,DEM,Gabriel Gough,178,45,44,34,55
+Calvert,002-001,Dem Cent Committee,002,DEM,Cindy L. Yoe,209,49,52,39,69
+Calvert,002-002,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",25,5,5,3,12
+Calvert,002-002,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,10,2,1,0,7
+Calvert,002-002,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,80,10,35,6,29
+Calvert,002-002,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,12,2,6,1,3
+Calvert,002-002,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,1,0,1,0,0
+Calvert,002-002,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,8,2,2,0,4
+Calvert,002-002,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,13,2,4,4,3
+Calvert,002-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,101,23,15,6,57
+Calvert,002-002,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,91,17,28,13,33
+Calvert,002-002,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,1,0,0,0,1
+Calvert,002-002,Comptroller,,DEM,Timothy J. Adams,141,24,31,17,69
+Calvert,002-002,Comptroller,,DEM,Brooke Elizabeth Lierman,168,35,55,11,67
+Calvert,002-002,Attorney General,,DEM,Anthony G. Brown,213,35,50,18,110
+Calvert,002-002,Attorney General,,DEM,Katie Curran O'Malley,114,26,42,9,37
+Calvert,002-002,U.S. Senator,,DEM,Michelle L. Smith,102,18,22,8,54
+Calvert,002-002,U.S. Senator,,DEM,Chris Van Hollen,226,42,75,21,88
+Calvert,002-002,U.S. Congress,05,DEM,Steny Hoyer,256,47,77,20,112
+Calvert,002-002,U.S. Congress,05,DEM,Keith Washington,21,2,4,3,12
+Calvert,002-002,U.S. Congress,05,DEM,McKayla Wilkes,58,11,15,9,23
+Calvert,002-002,State Senator,27,DEM,Rou Etienne,30,3,10,2,15
+Calvert,002-002,State Senator,27,DEM,Michael A. Jackson,288,58,77,25,128
+Calvert,002-002,County Commissioner At Large,,DEM,Emad Emile Dides,164,33,35,17,79
+Calvert,002-002,County Commissioner At Large,,DEM,Chelsea Anne Montague,222,47,53,23,99
+Calvert,002-002,County Commissioner,001,DEM,Tricia V. Powell,241,45,62,21,113
+Calvert,002-002,County Commissioner,002,DEM,David M. Gray,246,44,62,21,119
+Calvert,002-002,County Commissioner,003,DEM,Darrell Roberts,227,41,57,19,110
+Calvert,002-002,State's Attorney,,DEM,Rick Piereck,230,40,59,21,110
+Calvert,002-002,Clerk Circuit Court,,DEM,Kathy P. Smith,288,53,79,26,130
+Calvert,002-002,Register of Wills,,DEM,Margaret H. Phipps,291,56,80,26,129
+Calvert,002-002,Judge Orphans' Court,,DEM,Thomas M. Pelagatti,275,53,72,25,125
+Calvert,002-002,Sheriff,,DEM,"Vaughn ""Jay"" Johnson",270,49,66,24,131
+Calvert,002-002,Dem Cent Comm at Large,,DEM,Collin Berglund,155,30,43,14,68
+Calvert,002-002,Dem Cent Comm at Large,,DEM,Kara J. Dudley,210,41,53,21,95
+Calvert,002-002,Dem Cent Comm at Large,,DEM,Cristin Orr Shiffer,158,34,40,15,69
+Calvert,002-002,Dem Cent Committee,002,DEM,Gabriel Gough,179,39,46,17,77
+Calvert,002-002,Dem Cent Committee,002,DEM,Cindy L. Yoe,236,45,62,22,107
+Calvert,002-003,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",49,8,17,8,16
+Calvert,002-003,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,20,1,4,5,10
+Calvert,002-003,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,196,40,67,29,60
+Calvert,002-003,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,51,9,22,5,15
+Calvert,002-003,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,9,1,1,1,6
+Calvert,002-003,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,23,4,9,3,7
+Calvert,002-003,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,36,4,14,6,12
+Calvert,002-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,192,57,49,23,63
+Calvert,002-003,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,260,41,101,42,76
+Calvert,002-003,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,3,1,1,0,1
+Calvert,002-003,Comptroller,,DEM,Timothy J. Adams,263,59,72,33,99
+Calvert,002-003,Comptroller,,DEM,Brooke Elizabeth Lierman,511,99,194,81,137
+Calvert,002-003,Attorney General,,DEM,Anthony G. Brown,468,107,137,59,165
+Calvert,002-003,Attorney General,,DEM,Katie Curran O'Malley,352,55,144,63,90
+Calvert,002-003,U.S. Senator,,DEM,Michelle L. Smith,204,55,48,27,74
+Calvert,002-003,U.S. Senator,,DEM,Chris Van Hollen,628,111,237,96,184
+Calvert,002-003,U.S. Congress,05,DEM,Steny Hoyer,669,129,246,98,196
+Calvert,002-003,U.S. Congress,05,DEM,Keith Washington,49,13,9,8,19
+Calvert,002-003,U.S. Congress,05,DEM,McKayla Wilkes,135,26,35,17,57
+Calvert,002-003,State Senator,27,DEM,Rou Etienne,85,21,22,11,31
+Calvert,002-003,State Senator,27,DEM,Michael A. Jackson,699,139,244,102,214
+Calvert,002-003,County Commissioner At Large,,DEM,Emad Emile Dides,473,101,163,73,136
+Calvert,002-003,County Commissioner At Large,,DEM,Chelsea Anne Montague,623,125,219,91,188
+Calvert,002-003,County Commissioner,001,DEM,Tricia V. Powell,642,128,225,94,195
+Calvert,002-003,County Commissioner,002,DEM,David M. Gray,636,125,224,91,196
+Calvert,002-003,County Commissioner,003,DEM,Darrell Roberts,623,123,218,90,192
+Calvert,002-003,State's Attorney,,DEM,Rick Piereck,655,126,231,99,199
+Calvert,002-003,Clerk Circuit Court,,DEM,Kathy P. Smith,728,146,258,98,226
+Calvert,002-003,Register of Wills,,DEM,Margaret H. Phipps,743,149,261,102,231
+Calvert,002-003,Judge Orphans' Court,,DEM,Thomas M. Pelagatti,696,133,250,93,220
+Calvert,002-003,Sheriff,,DEM,"Vaughn ""Jay"" Johnson",672,131,227,100,214
+Calvert,002-003,Dem Cent Comm at Large,,DEM,Collin Berglund,530,103,194,83,150
+Calvert,002-003,Dem Cent Comm at Large,,DEM,Kara J. Dudley,581,114,197,89,181
+Calvert,002-003,Dem Cent Comm at Large,,DEM,Cristin Orr Shiffer,520,103,192,76,149
+Calvert,002-003,Dem Cent Committee,002,DEM,Gabriel Gough,547,108,195,84,160
+Calvert,002-003,Dem Cent Committee,002,DEM,Cindy L. Yoe,628,122,219,91,196
+Calvert,002-004,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",24,4,5,3,12
+Calvert,002-004,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,16,1,6,2,7
+Calvert,002-004,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,75,13,29,14,19
+Calvert,002-004,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,15,5,1,3,6
+Calvert,002-004,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,4,1,1,0,2
+Calvert,002-004,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,11,1,2,1,7
+Calvert,002-004,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,25,2,12,3,8
+Calvert,002-004,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,90,28,24,10,28
+Calvert,002-004,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,130,28,51,12,39
+Calvert,002-004,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,3,0,1,1,1
+Calvert,002-004,Comptroller,,DEM,Timothy J. Adams,92,28,27,6,31
+Calvert,002-004,Comptroller,,DEM,Brooke Elizabeth Lierman,284,54,96,38,96
+Calvert,002-004,Attorney General,,DEM,Anthony G. Brown,183,51,55,16,61
+Calvert,002-004,Attorney General,,DEM,Katie Curran O'Malley,199,33,71,30,65
+Calvert,002-004,U.S. Senator,,DEM,Michelle L. Smith,99,19,27,11,42
+Calvert,002-004,U.S. Senator,,DEM,Chris Van Hollen,290,64,101,38,87
+Calvert,002-004,U.S. Congress,05,DEM,Steny Hoyer,315,69,117,38,91
+Calvert,002-004,U.S. Congress,05,DEM,Keith Washington,28,6,7,4,11
+Calvert,002-004,U.S. Congress,05,DEM,McKayla Wilkes,51,8,8,7,28
+Calvert,002-004,State Senator,27,DEM,Rou Etienne,37,7,9,8,13
+Calvert,002-004,State Senator,27,DEM,Michael A. Jackson,338,78,110,35,115
+Calvert,002-004,County Commissioner At Large,,DEM,Emad Emile Dides,213,44,73,28,68
+Calvert,002-004,County Commissioner At Large,,DEM,Chelsea Anne Montague,307,64,104,40,99
+Calvert,002-004,County Commissioner,001,DEM,Tricia V. Powell,321,64,108,41,108
+Calvert,002-004,County Commissioner,002,DEM,David M. Gray,309,62,105,42,100
+Calvert,002-004,County Commissioner,003,DEM,Darrell Roberts,308,60,105,41,102
+Calvert,002-004,State's Attorney,,DEM,Rick Piereck,305,64,100,41,100
+Calvert,002-004,Clerk Circuit Court,,DEM,Kathy P. Smith,344,69,116,43,116
+Calvert,002-004,Register of Wills,,DEM,Margaret H. Phipps,349,70,120,42,117
+Calvert,002-004,Judge Orphans' Court,,DEM,Thomas M. Pelagatti,334,67,113,44,110
+Calvert,002-004,Sheriff,,DEM,"Vaughn ""Jay"" Johnson",345,74,112,44,115
+Calvert,002-004,Dem Cent Comm at Large,,DEM,Collin Berglund,225,47,75,29,74
+Calvert,002-004,Dem Cent Comm at Large,,DEM,Kara J. Dudley,296,60,102,37,97
+Calvert,002-004,Dem Cent Comm at Large,,DEM,Cristin Orr Shiffer,257,56,88,31,82
+Calvert,002-004,Dem Cent Committee,002,DEM,Gabriel Gough,242,47,84,33,78
+Calvert,002-004,Dem Cent Committee,002,DEM,Cindy L. Yoe,312,67,105,38,102
+Calvert,002-005,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",15,2,4,3,6
+Calvert,002-005,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,6,1,1,0,4
+Calvert,002-005,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,80,10,26,19,25
+Calvert,002-005,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,16,5,3,5,3
+Calvert,002-005,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,6,0,2,2,2
+Calvert,002-005,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,10,2,3,1,4
+Calvert,002-005,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,8,1,4,3,0
+Calvert,002-005,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,81,22,18,12,29
+Calvert,002-005,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,91,16,27,17,31
+Calvert,002-005,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,3,0,1,0,2
+Calvert,002-005,Comptroller,,DEM,Timothy J. Adams,75,13,16,13,33
+Calvert,002-005,Comptroller,,DEM,Brooke Elizabeth Lierman,224,41,72,42,69
+Calvert,002-005,Attorney General,,DEM,Anthony G. Brown,150,28,46,23,53
+Calvert,002-005,Attorney General,,DEM,Katie Curran O'Malley,170,30,48,36,56
+Calvert,002-005,U.S. Senator,,DEM,Michelle L. Smith,72,9,18,9,36
+Calvert,002-005,U.S. Senator,,DEM,Chris Van Hollen,248,50,75,53,70
+Calvert,002-005,U.S. Congress,05,DEM,Steny Hoyer,268,51,81,53,83
+Calvert,002-005,U.S. Congress,05,DEM,Keith Washington,19,1,6,1,11
+Calvert,002-005,U.S. Congress,05,DEM,McKayla Wilkes,40,6,9,7,18
+Calvert,002-005,State Senator,27,DEM,Rou Etienne,32,7,5,5,15
+Calvert,002-005,State Senator,27,DEM,Michael A. Jackson,272,50,81,53,88
+Calvert,002-005,County Commissioner At Large,,DEM,Emad Emile Dides,190,33,62,39,56
+Calvert,002-005,County Commissioner At Large,,DEM,Chelsea Anne Montague,247,49,69,50,79
+Calvert,002-005,County Commissioner,001,DEM,Tricia V. Powell,253,50,71,46,86
+Calvert,002-005,County Commissioner,002,DEM,David M. Gray,249,49,73,46,81
+Calvert,002-005,County Commissioner,003,DEM,Darrell Roberts,252,49,68,52,83
+Calvert,002-005,State's Attorney,,DEM,Rick Piereck,262,48,75,52,87
+Calvert,002-005,Clerk Circuit Court,,DEM,Kathy P. Smith,280,52,78,55,95
+Calvert,002-005,Register of Wills,,DEM,Margaret H. Phipps,287,53,81,58,95
+Calvert,002-005,Judge Orphans' Court,,DEM,Thomas M. Pelagatti,268,51,75,54,88
+Calvert,002-005,Sheriff,,DEM,"Vaughn ""Jay"" Johnson",262,50,73,50,89
+Calvert,002-005,Dem Cent Comm at Large,,DEM,Collin Berglund,201,42,62,40,57
+Calvert,002-005,Dem Cent Comm at Large,,DEM,Kara J. Dudley,245,53,71,45,76
+Calvert,002-005,Dem Cent Comm at Large,,DEM,Cristin Orr Shiffer,202,40,63,36,63
+Calvert,002-005,Dem Cent Committee,002,DEM,Gabriel Gough,205,44,63,42,56
+Calvert,002-005,Dem Cent Committee,002,DEM,Cindy L. Yoe,244,47,73,46,78
+Calvert,002-006,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",30,5,7,2,16
+Calvert,002-006,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,10,1,1,1,7
+Calvert,002-006,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,83,13,26,11,33
+Calvert,002-006,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,21,3,4,2,12
+Calvert,002-006,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,3,0,0,0,3
+Calvert,002-006,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,12,3,0,1,8
+Calvert,002-006,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,10,2,2,0,6
+Calvert,002-006,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,90,25,20,10,35
+Calvert,002-006,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,99,14,36,22,27
+Calvert,002-006,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,0,0,0,0,0
+Calvert,002-006,Comptroller,,DEM,Timothy J. Adams,131,20,33,16,62
+Calvert,002-006,Comptroller,,DEM,Brooke Elizabeth Lierman,203,42,57,25,79
+Calvert,002-006,Attorney General,,DEM,Anthony G. Brown,183,34,49,18,82
+Calvert,002-006,Attorney General,,DEM,Katie Curran O'Malley,162,32,43,26,61
+Calvert,002-006,U.S. Senator,,DEM,Michelle L. Smith,112,21,22,12,57
+Calvert,002-006,U.S. Senator,,DEM,Chris Van Hollen,236,46,72,34,84
+Calvert,002-006,U.S. Congress,05,DEM,Steny Hoyer,252,50,79,36,87
+Calvert,002-006,U.S. Congress,05,DEM,Keith Washington,39,5,4,7,23
+Calvert,002-006,U.S. Congress,05,DEM,McKayla Wilkes,69,13,14,6,36
+Calvert,002-006,State Senator,27,DEM,Rou Etienne,43,7,12,5,19
+Calvert,002-006,State Senator,27,DEM,Michael A. Jackson,289,57,75,37,120
+Calvert,002-006,County Commissioner At Large,,DEM,Emad Emile Dides,213,39,51,24,99
+Calvert,002-006,County Commissioner At Large,,DEM,Chelsea Anne Montague,262,48,69,31,114
+Calvert,002-006,County Commissioner,001,DEM,Tricia V. Powell,288,55,74,34,125
+Calvert,002-006,County Commissioner,002,DEM,David M. Gray,287,57,76,33,121
+Calvert,002-006,County Commissioner,003,DEM,Darrell Roberts,276,53,71,35,117
+Calvert,002-006,State's Attorney,,DEM,Rick Piereck,284,57,72,36,119
+Calvert,002-006,Clerk Circuit Court,,DEM,Kathy P. Smith,316,60,81,43,132
+Calvert,002-006,Register of Wills,,DEM,Margaret H. Phipps,319,59,85,47,128
+Calvert,002-006,Judge Orphans' Court,,DEM,Thomas M. Pelagatti,291,53,71,41,126
+Calvert,002-006,Sheriff,,DEM,"Vaughn ""Jay"" Johnson",303,57,80,43,123
+Calvert,002-006,Dem Cent Comm at Large,,DEM,Collin Berglund,209,35,54,24,96
+Calvert,002-006,Dem Cent Comm at Large,,DEM,Kara J. Dudley,257,53,66,31,107
+Calvert,002-006,Dem Cent Comm at Large,,DEM,Cristin Orr Shiffer,222,41,58,27,96
+Calvert,002-006,Dem Cent Committee,002,DEM,Gabriel Gough,229,41,56,30,102
+Calvert,002-006,Dem Cent Committee,002,DEM,Cindy L. Yoe,266,49,75,33,109
+Calvert,003-001,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",15,0,6,0,9
+Calvert,003-001,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,10,2,5,1,2
+Calvert,003-001,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,79,8,21,13,37
+Calvert,003-001,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,13,2,5,2,4
+Calvert,003-001,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,1,0,0,0,1
+Calvert,003-001,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,9,0,2,1,6
+Calvert,003-001,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,28,4,7,7,10
+Calvert,003-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,80,8,21,19,32
+Calvert,003-001,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,71,10,14,9,38
+Calvert,003-001,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,0,0,0,0,0
+Calvert,003-001,Comptroller,,DEM,Timothy J. Adams,74,5,16,12,41
+Calvert,003-001,Comptroller,,DEM,Brooke Elizabeth Lierman,219,26,58,42,93
+Calvert,003-001,Attorney General,,DEM,Anthony G. Brown,148,15,38,25,70
+Calvert,003-001,Attorney General,,DEM,Katie Curran O'Malley,157,17,42,30,68
+Calvert,003-001,U.S. Senator,,DEM,Michelle L. Smith,75,3,17,14,41
+Calvert,003-001,U.S. Senator,,DEM,Chris Van Hollen,227,28,61,41,97
+Calvert,003-001,U.S. Congress,05,DEM,Steny Hoyer,224,28,63,42,91
+Calvert,003-001,U.S. Congress,05,DEM,Keith Washington,20,2,3,3,12
+Calvert,003-001,U.S. Congress,05,DEM,McKayla Wilkes,65,4,15,9,37
+Calvert,003-001,State Senator,27,DEM,Rou Etienne,40,0,15,6,19
+Calvert,003-001,State Senator,27,DEM,Michael A. Jackson,255,32,61,46,116
+Calvert,003-001,House of Delegates,27B,DEM,June Jones,13,1,5,2,5
+Calvert,003-001,House of Delegates,27B,DEM,Rachel Jones,154,14,33,29,78
+Calvert,003-001,House of Delegates,27B,DEM,"Jeffrie E. Long, Jr.",125,14,41,22,48
+Calvert,003-001,County Commissioner At Large,,DEM,Emad Emile Dides,188,21,46,33,88
+Calvert,003-001,County Commissioner At Large,,DEM,Chelsea Anne Montague,249,27,61,46,115
+Calvert,003-001,County Commissioner,001,DEM,Tricia V. Powell,247,27,61,45,114
+Calvert,003-001,County Commissioner,002,DEM,David M. Gray,235,27,57,41,110
+Calvert,003-001,County Commissioner,003,DEM,Darrell Roberts,240,25,61,44,110
+Calvert,003-001,State's Attorney,,DEM,Rick Piereck,258,27,63,48,120
+Calvert,003-001,Clerk Circuit Court,,DEM,Kathy P. Smith,253,27,63,44,119
+Calvert,003-001,Register of Wills,,DEM,Margaret H. Phipps,259,27,68,46,118
+Calvert,003-001,Judge Orphans' Court,,DEM,Thomas M. Pelagatti,243,28,60,44,111
+Calvert,003-001,Sheriff,,DEM,"Vaughn ""Jay"" Johnson",256,28,63,46,119
+Calvert,003-001,Dem Cent Comm at Large,,DEM,Collin Berglund,196,24,48,36,88
+Calvert,003-001,Dem Cent Comm at Large,,DEM,Kara J. Dudley,230,30,55,40,105
+Calvert,003-001,Dem Cent Comm at Large,,DEM,Cristin Orr Shiffer,200,22,53,37,88
+Calvert,003-001,Dem Cent Committee,003,DEM,Renita Alexander,232,28,57,43,104
+Calvert,003-001,Dem Cent Committee,003,DEM,Duwane Rager,204,24,53,39,88
+Calvert,003-003,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",46,7,10,6,23
+Calvert,003-003,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,24,4,6,0,14
+Calvert,003-003,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,119,24,35,17,43
+Calvert,003-003,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,22,5,7,3,7
+Calvert,003-003,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,5,1,1,0,3
+Calvert,003-003,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,17,3,8,2,4
+Calvert,003-003,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,34,7,12,7,8
+Calvert,003-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,149,34,40,17,58
+Calvert,003-003,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,187,40,63,34,50
+Calvert,003-003,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,4,1,1,0,2
+Calvert,003-003,Comptroller,,DEM,Timothy J. Adams,190,36,64,25,65
+Calvert,003-003,Comptroller,,DEM,Brooke Elizabeth Lierman,369,78,110,57,124
+Calvert,003-003,Attorney General,,DEM,Anthony G. Brown,320,66,89,44,121
+Calvert,003-003,Attorney General,,DEM,Katie Curran O'Malley,261,55,85,40,81
+Calvert,003-003,U.S. Senator,,DEM,Michelle L. Smith,161,34,37,15,75
+Calvert,003-003,U.S. Senator,,DEM,Chris Van Hollen,429,89,144,72,124
+Calvert,003-003,U.S. Congress,05,DEM,Steny Hoyer,441,97,147,67,130
+Calvert,003-003,U.S. Congress,05,DEM,Keith Washington,52,8,11,4,29
+Calvert,003-003,U.S. Congress,05,DEM,McKayla Wilkes,108,20,25,17,46
+Calvert,003-003,State Senator,27,DEM,Rou Etienne,59,15,14,8,22
+Calvert,003-003,State Senator,27,DEM,Michael A. Jackson,512,103,156,69,184
+Calvert,003-003,County Commissioner At Large,,DEM,Emad Emile Dides,340,75,104,44,117
+Calvert,003-003,County Commissioner At Large,,DEM,Chelsea Anne Montague,444,94,134,63,153
+Calvert,003-003,County Commissioner,001,DEM,Tricia V. Powell,464,104,137,63,160
+Calvert,003-003,County Commissioner,002,DEM,David M. Gray,462,105,136,60,161
+Calvert,003-003,County Commissioner,003,DEM,Darrell Roberts,459,103,137,58,161
+Calvert,003-003,State's Attorney,,DEM,Rick Piereck,468,107,138,58,165
+Calvert,003-003,Clerk Circuit Court,,DEM,Kathy P. Smith,512,119,153,65,175
+Calvert,003-003,Register of Wills,,DEM,Margaret H. Phipps,523,119,157,68,179
+Calvert,003-003,Judge Orphans' Court,,DEM,Thomas M. Pelagatti,475,114,136,63,162
+Calvert,003-003,Sheriff,,DEM,"Vaughn ""Jay"" Johnson",505,111,151,69,174
+Calvert,003-003,Dem Cent Comm at Large,,DEM,Collin Berglund,356,86,116,44,110
+Calvert,003-003,Dem Cent Comm at Large,,DEM,Kara J. Dudley,427,98,129,54,146
+Calvert,003-003,Dem Cent Comm at Large,,DEM,Cristin Orr Shiffer,390,88,124,49,129
+Calvert,003-003,Dem Cent Committee,003,DEM,Renita Alexander,453,103,133,58,159
+Calvert,003-003,Dem Cent Committee,003,DEM,Duwane Rager,373,89,114,49,121
+Calvert,003-004,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",8,1,2,1,4
+Calvert,003-004,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,8,3,1,2,2
+Calvert,003-004,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,66,8,20,6,32
+Calvert,003-004,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,16,3,5,1,7
+Calvert,003-004,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,4,0,2,0,2
+Calvert,003-004,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,9,3,0,3,3
+Calvert,003-004,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,22,4,4,4,10
+Calvert,003-004,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,59,8,12,11,28
+Calvert,003-004,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,78,15,21,18,24
+Calvert,003-004,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,1,1,0,0,0
+Calvert,003-004,Comptroller,,DEM,Timothy J. Adams,71,12,15,13,31
+Calvert,003-004,Comptroller,,DEM,Brooke Elizabeth Lierman,181,27,52,29,73
+Calvert,003-004,Attorney General,,DEM,Anthony G. Brown,128,24,26,23,55
+Calvert,003-004,Attorney General,,DEM,Katie Curran O'Malley,140,21,44,22,53
+Calvert,003-004,U.S. Senator,,DEM,Michelle L. Smith,59,11,11,12,25
+Calvert,003-004,U.S. Senator,,DEM,Chris Van Hollen,206,35,59,31,81
+Calvert,003-004,U.S. Congress,05,DEM,Steny Hoyer,188,26,47,29,86
+Calvert,003-004,U.S. Congress,05,DEM,Keith Washington,17,5,4,5,3
+Calvert,003-004,U.S. Congress,05,DEM,McKayla Wilkes,65,15,19,11,20
+Calvert,003-004,State Senator,27,DEM,Rou Etienne,30,5,8,1,16
+Calvert,003-004,State Senator,27,DEM,Michael A. Jackson,224,38,57,41,88
+Calvert,003-004,House of Delegates,27B,DEM,June Jones,20,3,9,1,7
+Calvert,003-004,House of Delegates,27B,DEM,Rachel Jones,138,18,27,29,64
+Calvert,003-004,House of Delegates,27B,DEM,"Jeffrie E. Long, Jr.",95,22,28,12,33
+Calvert,003-004,County Commissioner At Large,,DEM,Emad Emile Dides,147,31,39,18,59
+Calvert,003-004,County Commissioner At Large,,DEM,Chelsea Anne Montague,206,40,52,34,80
+Calvert,003-004,County Commissioner,001,DEM,Tricia V. Powell,216,41,55,31,89
+Calvert,003-004,County Commissioner,002,DEM,David M. Gray,206,39,53,29,85
+Calvert,003-004,County Commissioner,003,DEM,Darrell Roberts,208,38,55,32,83
+Calvert,003-004,State's Attorney,,DEM,Rick Piereck,215,40,55,33,87
+Calvert,003-004,Clerk Circuit Court,,DEM,Kathy P. Smith,227,41,58,36,92
+Calvert,003-004,Register of Wills,,DEM,Margaret H. Phipps,228,40,58,35,95
+Calvert,003-004,Judge Orphans' Court,,DEM,Thomas M. Pelagatti,213,40,53,33,87
+Calvert,003-004,Sheriff,,DEM,"Vaughn ""Jay"" Johnson",204,36,48,35,85
+Calvert,003-004,Dem Cent Comm at Large,,DEM,Collin Berglund,159,36,40,23,60
+Calvert,003-004,Dem Cent Comm at Large,,DEM,Kara J. Dudley,184,35,53,25,71
+Calvert,003-004,Dem Cent Comm at Large,,DEM,Cristin Orr Shiffer,174,33,41,26,74
+Calvert,003-004,Dem Cent Committee,003,DEM,Renita Alexander,201,37,55,29,80
+Calvert,003-004,Dem Cent Committee,003,DEM,Duwane Rager,158,30,41,24,63
+Calvert,003-005,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",23,6,4,8,5
+Calvert,003-005,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,10,3,3,1,3
+Calvert,003-005,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,109,28,34,17,30
+Calvert,003-005,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,17,3,7,5,2
+Calvert,003-005,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,3,0,3,0,0
+Calvert,003-005,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,14,1,3,6,4
+Calvert,003-005,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,23,11,6,4,2
+Calvert,003-005,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,116,23,29,25,39
+Calvert,003-005,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,116,24,37,23,32
+Calvert,003-005,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,1,0,0,0,1
+Calvert,003-005,Comptroller,,DEM,Timothy J. Adams,151,36,44,29,42
+Calvert,003-005,Comptroller,,DEM,Brooke Elizabeth Lierman,255,54,79,51,71
+Calvert,003-005,Attorney General,,DEM,Anthony G. Brown,264,58,79,53,74
+Calvert,003-005,Attorney General,,DEM,Katie Curran O'Malley,163,36,48,35,44
+Calvert,003-005,U.S. Senator,,DEM,Michelle L. Smith,111,22,20,19,50
+Calvert,003-005,U.S. Senator,,DEM,Chris Van Hollen,317,73,107,64,73
+Calvert,003-005,U.S. Congress,05,DEM,Steny Hoyer,324,79,96,67,82
+Calvert,003-005,U.S. Congress,05,DEM,Keith Washington,31,6,10,3,12
+Calvert,003-005,U.S. Congress,05,DEM,McKayla Wilkes,85,12,24,17,32
+Calvert,003-005,State Senator,27,DEM,Rou Etienne,41,9,11,4,17
+Calvert,003-005,State Senator,27,DEM,Michael A. Jackson,373,85,110,76,102
+Calvert,003-005,House of Delegates,27B,DEM,June Jones,27,6,5,5,11
+Calvert,003-005,House of Delegates,27B,DEM,Rachel Jones,220,52,71,48,49
+Calvert,003-005,House of Delegates,27B,DEM,"Jeffrie E. Long, Jr.",169,38,48,28,55
+Calvert,003-005,County Commissioner At Large,,DEM,Emad Emile Dides,241,55,69,49,68
+Calvert,003-005,County Commissioner At Large,,DEM,Chelsea Anne Montague,318,74,93,63,88
+Calvert,003-005,County Commissioner,001,DEM,Tricia V. Powell,331,79,94,67,91
+Calvert,003-005,County Commissioner,002,DEM,David M. Gray,330,81,91,67,91
+Calvert,003-005,County Commissioner,003,DEM,Darrell Roberts,322,75,93,65,89
+Calvert,003-005,State's Attorney,,DEM,Rick Piereck,329,75,98,66,90
+Calvert,003-005,Clerk Circuit Court,,DEM,Kathy P. Smith,366,89,110,71,96
+Calvert,003-005,Register of Wills,,DEM,Margaret H. Phipps,376,90,114,73,99
+Calvert,003-005,Judge Orphans' Court,,DEM,Thomas M. Pelagatti,348,85,97,68,98
+Calvert,003-005,Sheriff,,DEM,"Vaughn ""Jay"" Johnson",357,84,106,69,98
+Calvert,003-005,Dem Cent Comm at Large,,DEM,Collin Berglund,256,61,64,51,80
+Calvert,003-005,Dem Cent Comm at Large,,DEM,Kara J. Dudley,293,70,83,55,85
+Calvert,003-005,Dem Cent Comm at Large,,DEM,Cristin Orr Shiffer,266,66,76,49,75
+Calvert,003-005,Dem Cent Committee,003,DEM,Renita Alexander,319,81,92,54,92
+Calvert,003-005,Dem Cent Committee,003,DEM,Duwane Rager,269,63,68,56,82
+Calvert,003-006,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",25,10,6,3,6
+Calvert,003-006,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,15,4,3,0,8
+Calvert,003-006,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,84,16,25,11,32
+Calvert,003-006,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,20,2,7,2,9
+Calvert,003-006,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,0,0,0,0,0
+Calvert,003-006,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,11,3,2,0,6
+Calvert,003-006,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,29,6,13,5,5
+Calvert,003-006,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,71,22,16,13,20
+Calvert,003-006,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,148,36,50,25,37
+Calvert,003-006,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,3,0,0,1,2
+Calvert,003-006,Comptroller,,DEM,Timothy J. Adams,83,28,24,8,23
+Calvert,003-006,Comptroller,,DEM,Brooke Elizabeth Lierman,290,63,90,50,87
+Calvert,003-006,Attorney General,,DEM,Anthony G. Brown,179,50,48,37,44
+Calvert,003-006,Attorney General,,DEM,Katie Curran O'Malley,223,47,72,26,78
+Calvert,003-006,U.S. Senator,,DEM,Michelle L. Smith,89,23,22,11,33
+Calvert,003-006,U.S. Senator,,DEM,Chris Van Hollen,316,71,104,51,90
+Calvert,003-006,U.S. Congress,05,DEM,Steny Hoyer,312,71,104,44,93
+Calvert,003-006,U.S. Congress,05,DEM,Keith Washington,28,6,2,6,14
+Calvert,003-006,U.S. Congress,05,DEM,McKayla Wilkes,73,19,23,14,17
+Calvert,003-006,State Senator,27,DEM,Rou Etienne,48,9,8,2,29
+Calvert,003-006,State Senator,27,DEM,Michael A. Jackson,335,86,108,57,84
+Calvert,003-006,House of Delegates,27B,DEM,June Jones,19,2,8,1,8
+Calvert,003-006,House of Delegates,27B,DEM,Rachel Jones,170,42,54,28,46
+Calvert,003-006,House of Delegates,27B,DEM,"Jeffrie E. Long, Jr.",186,48,55,29,54
+Calvert,003-006,County Commissioner At Large,,DEM,Emad Emile Dides,246,61,76,40,69
+Calvert,003-006,County Commissioner At Large,,DEM,Chelsea Anne Montague,316,80,95,53,88
+Calvert,003-006,County Commissioner,001,DEM,Tricia V. Powell,316,79,94,49,94
+Calvert,003-006,County Commissioner,002,DEM,David M. Gray,308,77,94,47,90
+Calvert,003-006,County Commissioner,003,DEM,Darrell Roberts,310,78,94,49,89
+Calvert,003-006,State's Attorney,,DEM,Rick Piereck,312,81,94,45,92
+Calvert,003-006,Clerk Circuit Court,,DEM,Kathy P. Smith,327,82,101,49,95
+Calvert,003-006,Register of Wills,,DEM,Margaret H. Phipps,338,83,103,52,100
+Calvert,003-006,Judge Orphans' Court,,DEM,Thomas M. Pelagatti,314,81,98,47,88
+Calvert,003-006,Sheriff,,DEM,"Vaughn ""Jay"" Johnson",324,80,105,51,88
+Calvert,003-006,Dem Cent Comm at Large,,DEM,Collin Berglund,256,65,89,37,65
+Calvert,003-006,Dem Cent Comm at Large,,DEM,Kara J. Dudley,285,72,88,42,83
+Calvert,003-006,Dem Cent Comm at Large,,DEM,Cristin Orr Shiffer,261,71,82,42,66
+Calvert,003-006,Dem Cent Committee,003,DEM,Renita Alexander,290,75,87,41,87
+Calvert,003-006,Dem Cent Committee,003,DEM,Duwane Rager,258,67,85,36,70
+Calvert,003-007,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",10,1,2,1,6
+Calvert,003-007,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,6,2,0,2,2
+Calvert,003-007,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,81,8,29,19,25
+Calvert,003-007,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,20,5,5,4,6
+Calvert,003-007,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,3,0,0,1,2
+Calvert,003-007,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,16,4,6,1,5
+Calvert,003-007,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,10,0,2,3,5
+Calvert,003-007,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,60,11,14,17,18
+Calvert,003-007,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,116,25,44,25,22
+Calvert,003-007,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,2,0,0,1,1
+Calvert,003-007,Comptroller,,DEM,Timothy J. Adams,82,12,24,18,28
+Calvert,003-007,Comptroller,,DEM,Brooke Elizabeth Lierman,225,43,74,50,58
+Calvert,003-007,Attorney General,,DEM,Anthony G. Brown,137,22,41,28,46
+Calvert,003-007,Attorney General,,DEM,Katie Curran O'Malley,186,34,63,43,46
+Calvert,003-007,U.S. Senator,,DEM,Michelle L. Smith,67,14,7,14,32
+Calvert,003-007,U.S. Senator,,DEM,Chris Van Hollen,265,45,100,59,61
+Calvert,003-007,U.S. Congress,05,DEM,Steny Hoyer,247,43,82,63,59
+Calvert,003-007,U.S. Congress,05,DEM,Keith Washington,35,6,7,8,14
+Calvert,003-007,U.S. Congress,05,DEM,McKayla Wilkes,51,10,18,4,19
+Calvert,003-007,State Senator,27,DEM,Rou Etienne,35,6,6,10,13
+Calvert,003-007,State Senator,27,DEM,Michael A. Jackson,263,49,88,58,68
+Calvert,003-007,House of Delegates,27B,DEM,June Jones,20,4,6,1,9
+Calvert,003-007,House of Delegates,27B,DEM,Rachel Jones,162,29,40,44,49
+Calvert,003-007,House of Delegates,27B,DEM,"Jeffrie E. Long, Jr.",122,23,49,23,27
+Calvert,003-007,County Commissioner At Large,,DEM,Emad Emile Dides,197,27,53,58,59
+Calvert,003-007,County Commissioner At Large,,DEM,Chelsea Anne Montague,233,39,66,58,70
+Calvert,003-007,County Commissioner,001,DEM,Tricia V. Powell,236,40,66,62,68
+Calvert,003-007,County Commissioner,002,DEM,David M. Gray,233,38,66,60,69
+Calvert,003-007,County Commissioner,003,DEM,Darrell Roberts,233,39,65,61,68
+Calvert,003-007,State's Attorney,,DEM,Rick Piereck,237,40,67,60,70
+Calvert,003-007,Clerk Circuit Court,,DEM,Kathy P. Smith,263,46,76,62,79
+Calvert,003-007,Register of Wills,,DEM,Margaret H. Phipps,265,46,79,63,77
+Calvert,003-007,Judge Orphans' Court,,DEM,Thomas M. Pelagatti,250,42,75,61,72
+Calvert,003-007,Sheriff,,DEM,"Vaughn ""Jay"" Johnson",247,43,72,60,72
+Calvert,003-007,Dem Cent Comm at Large,,DEM,Collin Berglund,201,34,55,56,56
+Calvert,003-007,Dem Cent Comm at Large,,DEM,Kara J. Dudley,226,40,64,58,64
+Calvert,003-007,Dem Cent Comm at Large,,DEM,Cristin Orr Shiffer,206,36,59,50,61
+Calvert,003-007,Dem Cent Committee,003,DEM,Renita Alexander,230,39,66,58,67
+Calvert,003-007,Dem Cent Committee,003,DEM,Duwane Rager,201,33,57,53,58
+Calvert,003-008,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",36,4,8,6,18
+Calvert,003-008,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,13,1,2,3,7
+Calvert,003-008,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,104,12,29,14,49
+Calvert,003-008,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,16,0,6,4,6
+Calvert,003-008,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,3,0,1,0,2
+Calvert,003-008,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,23,1,4,4,14
+Calvert,003-008,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,16,1,3,5,7
+Calvert,003-008,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,111,15,16,13,67
+Calvert,003-008,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,139,14,37,31,57
+Calvert,003-008,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,4,1,0,0,3
+Calvert,003-008,Comptroller,,DEM,Timothy J. Adams,118,8,29,14,67
+Calvert,003-008,Comptroller,,DEM,Brooke Elizabeth Lierman,315,40,70,61,144
+Calvert,003-008,Attorney General,,DEM,Anthony G. Brown,214,26,47,31,110
+Calvert,003-008,Attorney General,,DEM,Katie Curran O'Malley,237,25,57,46,109
+Calvert,003-008,U.S. Senator,,DEM,Michelle L. Smith,134,12,31,20,71
+Calvert,003-008,U.S. Senator,,DEM,Chris Van Hollen,325,38,74,60,153
+Calvert,003-008,U.S. Congress,05,DEM,Steny Hoyer,344,36,83,65,160
+Calvert,003-008,U.S. Congress,05,DEM,Keith Washington,36,2,7,3,24
+Calvert,003-008,U.S. Congress,05,DEM,McKayla Wilkes,90,14,18,11,47
+Calvert,003-008,State Senator,27,DEM,Rou Etienne,63,9,6,4,44
+Calvert,003-008,State Senator,27,DEM,Michael A. Jackson,384,41,89,73,181
+Calvert,003-008,House of Delegates,27B,DEM,June Jones,31,3,10,2,16
+Calvert,003-008,House of Delegates,27B,DEM,Rachel Jones,277,33,50,49,145
+Calvert,003-008,House of Delegates,27B,DEM,"Jeffrie E. Long, Jr.",143,13,40,28,62
+Calvert,003-008,County Commissioner At Large,,DEM,Emad Emile Dides,284,33,66,47,138
+Calvert,003-008,County Commissioner At Large,,DEM,Chelsea Anne Montague,365,43,85,65,172
+Calvert,003-008,County Commissioner,001,DEM,Tricia V. Powell,370,42,78,61,189
+Calvert,003-008,County Commissioner,002,DEM,David M. Gray,359,42,77,62,178
+Calvert,003-008,County Commissioner,003,DEM,Darrell Roberts,367,43,80,63,181
+Calvert,003-008,State's Attorney,,DEM,Rick Piereck,374,44,80,64,186
+Calvert,003-008,Clerk Circuit Court,,DEM,Kathy P. Smith,390,43,86,70,191
+Calvert,003-008,Register of Wills,,DEM,Margaret H. Phipps,392,45,84,69,194
+Calvert,003-008,Judge Orphans' Court,,DEM,Thomas M. Pelagatti,368,42,82,64,180
+Calvert,003-008,Sheriff,,DEM,"Vaughn ""Jay"" Johnson",384,43,86,65,190
+Calvert,003-008,Dem Cent Comm at Large,,DEM,Collin Berglund,298,37,70,50,141
+Calvert,003-008,Dem Cent Comm at Large,,DEM,Kara J. Dudley,342,38,74,59,171
+Calvert,003-008,Dem Cent Comm at Large,,DEM,Cristin Orr Shiffer,300,39,68,54,139
+Calvert,003-008,Dem Cent Committee,003,DEM,Renita Alexander,366,41,84,61,180
+Calvert,003-008,Dem Cent Committee,003,DEM,Duwane Rager,299,37,73,55,134
+Calvert,001-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,288,41,56,28,163
+Calvert,001-001,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",17,2,5,2,8
+Calvert,001-001,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,211,44,34,25,108
+Calvert,001-001,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,13,3,2,3,5
+Calvert,001-001,Comptroller,,REP,Barry Glassman,410,66,78,45,221
+Calvert,001-001,Attorney General,,REP,Michael Anthony Peroutka,235,44,46,20,125
+Calvert,001-001,Attorney General,,REP,Jim Shalleck,198,30,39,26,103
+Calvert,001-001,U.S. Senator,,REP,Chris Chaffee,198,44,29,18,107
+Calvert,001-001,U.S. Senator,,REP,George Davis,29,2,9,2,16
+Calvert,001-001,U.S. Senator,,REP,Nnabu Eze,18,1,7,1,9
+Calvert,001-001,U.S. Senator,,REP,Lorie R. Friend,42,2,10,6,24
+Calvert,001-001,U.S. Senator,,REP,Reba A. Hawkins,20,1,2,3,14
+Calvert,001-001,U.S. Senator,,REP,Jon McGreevey,14,1,3,0,10
+Calvert,001-001,U.S. Senator,,REP,Joseph Perez,34,4,7,5,18
+Calvert,001-001,U.S. Senator,,REP,Todd A. Puglisi,29,6,1,4,18
+Calvert,001-001,U.S. Senator,,REP,James Tarantin,39,6,11,6,16
+Calvert,001-001,U.S. Senator,,REP,John Thormann,37,8,7,5,17
+Calvert,001-001,U.S. Congress,05,REP,DuVal Cubero,9,0,3,0,6
+Calvert,001-001,U.S. Congress,05,REP,Vanessa Marie Hoffman,33,3,9,4,17
+Calvert,001-001,U.S. Congress,05,REP,Toni Jarboe-Duley,10,1,2,3,4
+Calvert,001-001,U.S. Congress,05,REP,Michael S. Lemon,18,0,6,3,9
+Calvert,001-001,U.S. Congress,05,REP,Chris Palombi,347,73,58,34,182
+Calvert,001-001,U.S. Congress,05,REP,Patrick Lucky Stevens,10,1,3,1,5
+Calvert,001-001,U.S. Congress,05,REP,Tannis Villanova,47,7,8,5,27
+Calvert,001-001,State Senator,29,REP,Jack Bailey,414,70,80,46,218
+Calvert,001-001,House of Delegates,29C,REP,Timothy E. Gowen,148,19,34,15,80
+Calvert,001-001,House of Delegates,29C,REP,Todd B. Morgan,293,56,52,35,150
+Calvert,001-001,County Commissioner At Large,,REP,Myra Gowans,90,9,21,8,52
+Calvert,001-001,County Commissioner At Large,,REP,"Earl ""Buddy"" Hance",319,61,56,30,172
+Calvert,001-001,County Commissioner At Large,,REP,Paul Harrison,139,30,27,18,64
+Calvert,001-001,County Commissioner At Large,,REP,Todd Ireland,298,54,51,33,160
+Calvert,001-001,County Commissioner,001,REP,Patrick E. Flaherty,63,4,17,4,38
+Calvert,001-001,County Commissioner,001,REP,Mike Hart,261,53,42,31,135
+Calvert,001-001,County Commissioner,001,REP,Steve Jones,200,36,37,22,105
+Calvert,001-001,County Commissioner,002,REP,"Mark C. Cox, Sr.",231,44,37,24,126
+Calvert,001-001,County Commissioner,002,REP,Chris J. Gadway,253,46,48,29,130
+Calvert,001-001,County Commissioner,003,REP,Catherine Grasso,264,46,54,27,137
+Calvert,001-001,County Commissioner,003,REP,Kelly D. McConkey,184,43,25,17,99
+Calvert,001-001,County Commissioner,003,REP,Evan R. Turzanski,38,4,8,6,20
+Calvert,001-001,Treasurer,,REP,Beth Chaaya,181,25,37,16,103
+Calvert,001-001,Treasurer,,REP,Nova Tracy-Soper,274,53,44,36,141
+Calvert,001-001,State's Attorney,,REP,Bob Harvey,404,72,75,43,214
+Calvert,001-001,Register of Wills,,REP,Mark S. Lynch,395,67,75,42,211
+Calvert,001-001,Judge Orphans' Court,,REP,Leslie M. Downs,369,69,69,37,194
+Calvert,001-001,Judge Orphans' Court,,REP,Ted LeBlanc,362,70,63,37,192
+Calvert,001-001,Sheriff,,REP,Ricky Cox,217,36,33,29,119
+Calvert,001-001,Sheriff,,REP,Craig W. Kontra,101,14,14,12,61
+Calvert,001-001,Sheriff,,REP,Dave McDowell,160,34,39,14,73
+Calvert,001-001,Sheriff,,REP,Mike Wilson,53,8,12,4,29
+Calvert,001-001,REP Cent Committee,,REP,Joshua Johnson,243,42,48,23,130
+Calvert,001-001,REP Cent Committee,,REP,Elizabeth C. King,260,48,61,22,129
+Calvert,001-001,REP Cent Committee,,REP,Lisa Lavallee,244,45,55,21,123
+Calvert,001-001,REP Cent Committee,,REP,"James McQueen, Sr.",265,47,64,22,132
+Calvert,001-001,REP Cent Committee,,REP,J. P. Sherkus,211,44,47,17,103
+Calvert,001-001,REP Cent Committee,,REP,Cal Steuart,270,48,55,27,140
+Calvert,001-001,REP Cent Committee,,REP,Tisha L. Stone,217,43,50,18,106
+Calvert,001-001,REP Cent Committee,,REP,Tannis Villanova,234,47,47,20,120
+Calvert,001-001,REP Cent Committee,,REP,Dale A. Weems,304,57,57,26,164
+Calvert,001-001,REP Cent Committee,,REP,Donna M. Zupancic,225,40,53,22,110
+Calvert,001-002,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,187,38,17,14,118
+Calvert,001-002,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",14,2,5,3,4
+Calvert,001-002,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,97,19,16,10,52
+Calvert,001-002,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,8,4,1,1,2
+Calvert,001-002,Comptroller,,REP,Barry Glassman,232,48,27,24,133
+Calvert,001-002,Attorney General,,REP,Michael Anthony Peroutka,149,29,17,15,88
+Calvert,001-002,Attorney General,,REP,Jim Shalleck,102,23,13,8,58
+Calvert,001-002,U.S. Senator,,REP,Chris Chaffee,149,29,16,13,91
+Calvert,001-002,U.S. Senator,,REP,George Davis,25,5,6,2,12
+Calvert,001-002,U.S. Senator,,REP,Nnabu Eze,5,1,0,0,4
+Calvert,001-002,U.S. Senator,,REP,Lorie R. Friend,17,4,5,3,5
+Calvert,001-002,U.S. Senator,,REP,Reba A. Hawkins,16,1,0,3,12
+Calvert,001-002,U.S. Senator,,REP,Jon McGreevey,4,1,1,0,2
+Calvert,001-002,U.S. Senator,,REP,Joseph Perez,20,4,3,2,11
+Calvert,001-002,U.S. Senator,,REP,Todd A. Puglisi,13,3,0,1,9
+Calvert,001-002,U.S. Senator,,REP,James Tarantin,8,2,0,0,6
+Calvert,001-002,U.S. Senator,,REP,John Thormann,19,4,2,2,11
+Calvert,001-002,U.S. Congress,05,REP,DuVal Cubero,6,2,2,0,2
+Calvert,001-002,U.S. Congress,05,REP,Vanessa Marie Hoffman,11,2,0,2,7
+Calvert,001-002,U.S. Congress,05,REP,Toni Jarboe-Duley,7,3,1,0,3
+Calvert,001-002,U.S. Congress,05,REP,Michael S. Lemon,9,3,2,1,3
+Calvert,001-002,U.S. Congress,05,REP,Chris Palombi,214,43,27,21,123
+Calvert,001-002,U.S. Congress,05,REP,Patrick Lucky Stevens,7,1,1,1,4
+Calvert,001-002,U.S. Congress,05,REP,Tannis Villanova,26,5,2,0,19
+Calvert,001-002,State Senator,29,REP,Jack Bailey,232,50,28,22,132
+Calvert,001-002,House of Delegates,29C,REP,Timothy E. Gowen,125,22,12,13,78
+Calvert,001-002,House of Delegates,29C,REP,Todd B. Morgan,137,29,21,12,75
+Calvert,001-002,County Commissioner At Large,,REP,Myra Gowans,46,15,6,5,20
+Calvert,001-002,County Commissioner At Large,,REP,"Earl ""Buddy"" Hance",204,46,26,25,107
+Calvert,001-002,County Commissioner At Large,,REP,Paul Harrison,79,11,12,2,54
+Calvert,001-002,County Commissioner At Large,,REP,Todd Ireland,167,35,16,13,103
+Calvert,001-002,County Commissioner,001,REP,Patrick E. Flaherty,22,2,2,3,15
+Calvert,001-002,County Commissioner,001,REP,Mike Hart,221,50,24,21,126
+Calvert,001-002,County Commissioner,001,REP,Steve Jones,68,15,11,5,37
+Calvert,001-002,County Commissioner,002,REP,"Mark C. Cox, Sr.",144,36,17,14,77
+Calvert,001-002,County Commissioner,002,REP,Chris J. Gadway,149,29,18,12,90
+Calvert,001-002,County Commissioner,003,REP,Catherine Grasso,141,35,22,10,74
+Calvert,001-002,County Commissioner,003,REP,Kelly D. McConkey,121,21,12,11,77
+Calvert,001-002,County Commissioner,003,REP,Evan R. Turzanski,32,7,3,4,18
+Calvert,001-002,Treasurer,,REP,Beth Chaaya,89,20,7,9,53
+Calvert,001-002,Treasurer,,REP,Nova Tracy-Soper,189,43,26,18,102
+Calvert,001-002,State's Attorney,,REP,Bob Harvey,229,55,28,23,123
+Calvert,001-002,Register of Wills,,REP,Mark S. Lynch,226,50,28,25,123
+Calvert,001-002,Judge Orphans' Court,,REP,Leslie M. Downs,212,44,30,20,118
+Calvert,001-002,Judge Orphans' Court,,REP,Ted LeBlanc,202,40,27,22,113
+Calvert,001-002,Sheriff,,REP,Ricky Cox,113,22,9,14,68
+Calvert,001-002,Sheriff,,REP,Craig W. Kontra,82,19,12,3,48
+Calvert,001-002,Sheriff,,REP,Dave McDowell,85,21,11,6,47
+Calvert,001-002,Sheriff,,REP,Mike Wilson,38,5,6,6,21
+Calvert,001-002,REP Cent Committee,,REP,Joshua Johnson,125,25,19,13,68
+Calvert,001-002,REP Cent Committee,,REP,Elizabeth C. King,152,30,26,13,83
+Calvert,001-002,REP Cent Committee,,REP,Lisa Lavallee,127,25,24,11,67
+Calvert,001-002,REP Cent Committee,,REP,"James McQueen, Sr.",144,25,19,16,84
+Calvert,001-002,REP Cent Committee,,REP,J. P. Sherkus,116,23,20,10,63
+Calvert,001-002,REP Cent Committee,,REP,Cal Steuart,144,33,24,13,74
+Calvert,001-002,REP Cent Committee,,REP,Tisha L. Stone,112,26,17,10,59
+Calvert,001-002,REP Cent Committee,,REP,Tannis Villanova,140,21,17,13,89
+Calvert,001-002,REP Cent Committee,,REP,Dale A. Weems,175,34,23,11,107
+Calvert,001-002,REP Cent Committee,,REP,Donna M. Zupancic,126,25,24,12,65
+Calvert,001-003,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,239,37,24,8,170
+Calvert,001-003,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",17,5,3,1,8
+Calvert,001-003,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,147,35,15,22,75
+Calvert,001-003,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,6,0,2,1,3
+Calvert,001-003,Comptroller,,REP,Barry Glassman,277,56,29,21,171
+Calvert,001-003,Attorney General,,REP,Michael Anthony Peroutka,158,33,13,8,104
+Calvert,001-003,Attorney General,,REP,Jim Shalleck,148,32,16,15,85
+Calvert,001-003,U.S. Senator,,REP,Chris Chaffee,185,39,15,7,124
+Calvert,001-003,U.S. Senator,,REP,George Davis,30,6,5,1,18
+Calvert,001-003,U.S. Senator,,REP,Nnabu Eze,7,2,1,1,3
+Calvert,001-003,U.S. Senator,,REP,Lorie R. Friend,19,4,2,2,11
+Calvert,001-003,U.S. Senator,,REP,Reba A. Hawkins,17,3,2,2,10
+Calvert,001-003,U.S. Senator,,REP,Jon McGreevey,12,1,0,1,10
+Calvert,001-003,U.S. Senator,,REP,Joseph Perez,18,1,1,1,15
+Calvert,001-003,U.S. Senator,,REP,Todd A. Puglisi,24,6,4,0,14
+Calvert,001-003,U.S. Senator,,REP,James Tarantin,21,2,1,5,13
+Calvert,001-003,U.S. Senator,,REP,John Thormann,19,6,4,3,6
+Calvert,001-003,U.S. Congress,05,REP,DuVal Cubero,1,0,0,0,1
+Calvert,001-003,U.S. Congress,05,REP,Vanessa Marie Hoffman,27,0,4,6,17
+Calvert,001-003,U.S. Congress,05,REP,Toni Jarboe-Duley,8,0,1,0,7
+Calvert,001-003,U.S. Congress,05,REP,Michael S. Lemon,11,1,1,3,6
+Calvert,001-003,U.S. Congress,05,REP,Chris Palombi,273,58,27,12,176
+Calvert,001-003,U.S. Congress,05,REP,Patrick Lucky Stevens,12,1,1,1,9
+Calvert,001-003,U.S. Congress,05,REP,Tannis Villanova,32,14,4,1,13
+Calvert,001-003,State Senator,27,REP,Al Larsen,164,34,16,7,107
+Calvert,001-003,State Senator,27,REP,Kenneth B. Lee,145,32,12,14,87
+Calvert,001-003,House of Delegates,27C,REP,Mark N. Fisher,295,57,31,20,187
+Calvert,001-003,House of Delegates,27C,REP,Kevin D. Merillat,90,20,5,9,56
+Calvert,001-003,County Commissioner At Large,,REP,Myra Gowans,45,11,8,6,20
+Calvert,001-003,County Commissioner At Large,,REP,"Earl ""Buddy"" Hance",275,53,29,23,170
+Calvert,001-003,County Commissioner At Large,,REP,Paul Harrison,97,27,7,2,61
+Calvert,001-003,County Commissioner At Large,,REP,Todd Ireland,232,43,22,18,149
+Calvert,001-003,County Commissioner,001,REP,Patrick E. Flaherty,33,8,1,1,23
+Calvert,001-003,County Commissioner,001,REP,Mike Hart,217,50,20,19,128
+Calvert,001-003,County Commissioner,001,REP,Steve Jones,145,26,17,12,90
+Calvert,001-003,County Commissioner,002,REP,"Mark C. Cox, Sr.",192,38,16,11,127
+Calvert,001-003,County Commissioner,002,REP,Chris J. Gadway,190,40,22,15,113
+Calvert,001-003,County Commissioner,003,REP,Catherine Grasso,176,26,21,17,112
+Calvert,001-003,County Commissioner,003,REP,Kelly D. McConkey,157,41,12,11,93
+Calvert,001-003,County Commissioner,003,REP,Evan R. Turzanski,42,8,4,1,29
+Calvert,001-003,Treasurer,,REP,Beth Chaaya,123,21,8,9,85
+Calvert,001-003,Treasurer,,REP,Nova Tracy-Soper,221,53,29,15,124
+Calvert,001-003,State's Attorney,,REP,Bob Harvey,281,62,30,22,167
+Calvert,001-003,Register of Wills,,REP,Mark S. Lynch,273,59,30,20,164
+Calvert,001-003,Judge Orphans' Court,,REP,Leslie M. Downs,236,56,24,18,138
+Calvert,001-003,Judge Orphans' Court,,REP,Ted LeBlanc,229,55,22,18,134
+Calvert,001-003,Sheriff,,REP,Ricky Cox,165,42,8,7,108
+Calvert,001-003,Sheriff,,REP,Craig W. Kontra,101,18,13,11,59
+Calvert,001-003,Sheriff,,REP,Dave McDowell,108,17,22,8,61
+Calvert,001-003,Sheriff,,REP,Mike Wilson,46,8,1,7,30
+Calvert,001-003,REP Cent Committee,,REP,Joshua Johnson,119,24,12,5,78
+Calvert,001-003,REP Cent Committee,,REP,Elizabeth C. King,147,31,16,12,88
+Calvert,001-003,REP Cent Committee,,REP,Lisa Lavallee,120,26,14,9,71
+Calvert,001-003,REP Cent Committee,,REP,"James McQueen, Sr.",131,25,10,8,88
+Calvert,001-003,REP Cent Committee,,REP,J. P. Sherkus,105,25,12,8,60
+Calvert,001-003,REP Cent Committee,,REP,Cal Steuart,147,37,15,8,87
+Calvert,001-003,REP Cent Committee,,REP,Tisha L. Stone,121,23,13,9,76
+Calvert,001-003,REP Cent Committee,,REP,Tannis Villanova,145,28,12,12,93
+Calvert,001-003,REP Cent Committee,,REP,Dale A. Weems,210,41,24,10,135
+Calvert,001-003,REP Cent Committee,,REP,Donna M. Zupancic,130,28,13,9,80
+Calvert,001-004,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,499,143,19,15,322
+Calvert,001-004,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",18,4,4,1,9
+Calvert,001-004,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,249,54,24,31,140
+Calvert,001-004,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,13,4,1,1,7
+Calvert,001-004,Comptroller,,REP,Barry Glassman,550,146,38,40,326
+Calvert,001-004,Attorney General,,REP,Michael Anthony Peroutka,347,93,25,15,214
+Calvert,001-004,Attorney General,,REP,Jim Shalleck,260,72,17,22,149
+Calvert,001-004,U.S. Senator,,REP,Chris Chaffee,391,98,14,21,258
+Calvert,001-004,U.S. Senator,,REP,George Davis,50,15,3,2,30
+Calvert,001-004,U.S. Senator,,REP,Nnabu Eze,15,4,7,0,4
+Calvert,001-004,U.S. Senator,,REP,Lorie R. Friend,39,7,5,8,19
+Calvert,001-004,U.S. Senator,,REP,Reba A. Hawkins,22,4,2,3,13
+Calvert,001-004,U.S. Senator,,REP,Jon McGreevey,10,3,0,2,5
+Calvert,001-004,U.S. Senator,,REP,Joseph Perez,30,7,1,3,19
+Calvert,001-004,U.S. Senator,,REP,Todd A. Puglisi,28,10,5,0,13
+Calvert,001-004,U.S. Senator,,REP,James Tarantin,34,17,3,4,10
+Calvert,001-004,U.S. Senator,,REP,John Thormann,55,14,2,2,37
+Calvert,001-004,U.S. Congress,05,REP,DuVal Cubero,7,1,0,0,6
+Calvert,001-004,U.S. Congress,05,REP,Vanessa Marie Hoffman,33,6,5,1,21
+Calvert,001-004,U.S. Congress,05,REP,Toni Jarboe-Duley,11,5,0,1,5
+Calvert,001-004,U.S. Congress,05,REP,Michael S. Lemon,10,3,2,1,4
+Calvert,001-004,U.S. Congress,05,REP,Chris Palombi,636,172,37,39,388
+Calvert,001-004,U.S. Congress,05,REP,Patrick Lucky Stevens,15,3,0,3,9
+Calvert,001-004,U.S. Congress,05,REP,Tannis Villanova,31,7,3,4,17
+Calvert,001-004,State Senator,27,REP,Al Larsen,368,96,22,25,225
+Calvert,001-004,State Senator,27,REP,Kenneth B. Lee,236,58,16,15,147
+Calvert,001-004,House of Delegates,27C,REP,Mark N. Fisher,586,175,33,32,346
+Calvert,001-004,House of Delegates,27C,REP,Kevin D. Merillat,179,31,17,16,115
+Calvert,001-004,County Commissioner At Large,,REP,Myra Gowans,61,13,6,6,36
+Calvert,001-004,County Commissioner At Large,,REP,"Earl ""Buddy"" Hance",589,171,37,36,345
+Calvert,001-004,County Commissioner At Large,,REP,Paul Harrison,184,51,15,9,109
+Calvert,001-004,County Commissioner At Large,,REP,Todd Ireland,501,133,26,37,305
+Calvert,001-004,County Commissioner,001,REP,Patrick E. Flaherty,82,21,10,5,46
+Calvert,001-004,County Commissioner,001,REP,Mike Hart,423,115,27,23,258
+Calvert,001-004,County Commissioner,001,REP,Steve Jones,258,69,13,23,153
+Calvert,001-004,County Commissioner,002,REP,"Mark C. Cox, Sr.",410,101,20,30,259
+Calvert,001-004,County Commissioner,002,REP,Chris J. Gadway,355,105,29,20,201
+Calvert,001-004,County Commissioner,003,REP,Catherine Grasso,384,107,16,30,231
+Calvert,001-004,County Commissioner,003,REP,Kelly D. McConkey,282,71,18,14,179
+Calvert,001-004,County Commissioner,003,REP,Evan R. Turzanski,83,22,13,8,40
+Calvert,001-004,Treasurer,,REP,Beth Chaaya,205,55,10,10,130
+Calvert,001-004,Treasurer,,REP,Nova Tracy-Soper,492,141,37,37,277
+Calvert,001-004,State's Attorney,,REP,Bob Harvey,567,156,42,42,327
+Calvert,001-004,Register of Wills,,REP,Mark S. Lynch,534,139,38,40,317
+Calvert,001-004,Judge Orphans' Court,,REP,Leslie M. Downs,488,126,30,39,293
+Calvert,001-004,Judge Orphans' Court,,REP,Ted LeBlanc,489,129,34,39,287
+Calvert,001-004,Sheriff,,REP,Ricky Cox,337,85,14,27,211
+Calvert,001-004,Sheriff,,REP,Craig W. Kontra,157,43,8,5,101
+Calvert,001-004,Sheriff,,REP,Dave McDowell,213,56,16,14,127
+Calvert,001-004,Sheriff,,REP,Mike Wilson,108,30,16,7,55
+Calvert,001-004,REP Cent Committee,,REP,Joshua Johnson,264,74,12,21,157
+Calvert,001-004,REP Cent Committee,,REP,Elizabeth C. King,301,87,14,24,176
+Calvert,001-004,REP Cent Committee,,REP,Lisa Lavallee,267,79,14,22,152
+Calvert,001-004,REP Cent Committee,,REP,"James McQueen, Sr.",311,85,14,24,188
+Calvert,001-004,REP Cent Committee,,REP,J. P. Sherkus,235,67,13,20,135
+Calvert,001-004,REP Cent Committee,,REP,Cal Steuart,302,88,15,24,175
+Calvert,001-004,REP Cent Committee,,REP,Tisha L. Stone,227,62,12,22,131
+Calvert,001-004,REP Cent Committee,,REP,Tannis Villanova,262,71,14,17,160
+Calvert,001-004,REP Cent Committee,,REP,Dale A. Weems,421,125,21,26,249
+Calvert,001-004,REP Cent Committee,,REP,Donna M. Zupancic,283,90,14,23,156
+Calvert,001-005,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,234,63,15,14,142
+Calvert,001-005,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",14,2,1,2,9
+Calvert,001-005,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,96,26,6,10,54
+Calvert,001-005,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,11,3,1,1,6
+Calvert,001-005,Comptroller,,REP,Barry Glassman,284,73,19,23,169
+Calvert,001-005,Attorney General,,REP,Michael Anthony Peroutka,198,54,13,14,117
+Calvert,001-005,Attorney General,,REP,Jim Shalleck,106,29,10,11,56
+Calvert,001-005,U.S. Senator,,REP,Chris Chaffee,150,46,9,6,89
+Calvert,001-005,U.S. Senator,,REP,George Davis,21,7,0,3,11
+Calvert,001-005,U.S. Senator,,REP,Nnabu Eze,23,6,2,1,14
+Calvert,001-005,U.S. Senator,,REP,Lorie R. Friend,19,4,2,4,9
+Calvert,001-005,U.S. Senator,,REP,Reba A. Hawkins,11,0,1,2,8
+Calvert,001-005,U.S. Senator,,REP,Jon McGreevey,14,3,0,0,11
+Calvert,001-005,U.S. Senator,,REP,Joseph Perez,22,9,1,2,10
+Calvert,001-005,U.S. Senator,,REP,Todd A. Puglisi,11,2,1,0,8
+Calvert,001-005,U.S. Senator,,REP,James Tarantin,21,5,3,3,10
+Calvert,001-005,U.S. Senator,,REP,John Thormann,28,4,3,3,18
+Calvert,001-005,U.S. Congress,05,REP,DuVal Cubero,7,3,1,1,2
+Calvert,001-005,U.S. Congress,05,REP,Vanessa Marie Hoffman,22,12,2,2,6
+Calvert,001-005,U.S. Congress,05,REP,Toni Jarboe-Duley,5,0,0,3,2
+Calvert,001-005,U.S. Congress,05,REP,Michael S. Lemon,4,0,1,1,2
+Calvert,001-005,U.S. Congress,05,REP,Chris Palombi,245,58,18,15,154
+Calvert,001-005,U.S. Congress,05,REP,Patrick Lucky Stevens,8,2,1,0,5
+Calvert,001-005,U.S. Congress,05,REP,Tannis Villanova,37,11,0,4,22
+Calvert,001-005,State Senator,29,REP,Jack Bailey,281,74,22,22,163
+Calvert,001-005,House of Delegates,29C,REP,Timothy E. Gowen,158,33,15,13,97
+Calvert,001-005,House of Delegates,29C,REP,Todd B. Morgan,143,46,8,11,78
+Calvert,001-005,County Commissioner At Large,,REP,Myra Gowans,56,18,6,4,28
+Calvert,001-005,County Commissioner At Large,,REP,"Earl ""Buddy"" Hance",212,57,16,16,123
+Calvert,001-005,County Commissioner At Large,,REP,Paul Harrison,91,26,7,9,49
+Calvert,001-005,County Commissioner At Large,,REP,Todd Ireland,187,53,12,12,110
+Calvert,001-005,County Commissioner,001,REP,Patrick E. Flaherty,30,4,5,3,18
+Calvert,001-005,County Commissioner,001,REP,Mike Hart,247,69,14,17,147
+Calvert,001-005,County Commissioner,001,REP,Steve Jones,72,18,5,7,42
+Calvert,001-005,County Commissioner,002,REP,"Mark C. Cox, Sr.",166,38,9,14,105
+Calvert,001-005,County Commissioner,002,REP,Chris J. Gadway,168,49,14,11,94
+Calvert,001-005,County Commissioner,003,REP,Catherine Grasso,125,33,3,10,79
+Calvert,001-005,County Commissioner,003,REP,Kelly D. McConkey,163,43,16,10,94
+Calvert,001-005,County Commissioner,003,REP,Evan R. Turzanski,45,12,5,4,24
+Calvert,001-005,Treasurer,,REP,Beth Chaaya,113,27,7,11,68
+Calvert,001-005,Treasurer,,REP,Nova Tracy-Soper,196,58,15,12,111
+Calvert,001-005,State's Attorney,,REP,Bob Harvey,283,73,20,25,165
+Calvert,001-005,Register of Wills,,REP,Mark S. Lynch,282,73,20,23,166
+Calvert,001-005,Judge Orphans' Court,,REP,Leslie M. Downs,246,65,21,22,138
+Calvert,001-005,Judge Orphans' Court,,REP,Ted LeBlanc,235,66,16,20,133
+Calvert,001-005,Sheriff,,REP,Ricky Cox,138,41,6,12,79
+Calvert,001-005,Sheriff,,REP,Craig W. Kontra,104,22,8,9,65
+Calvert,001-005,Sheriff,,REP,Dave McDowell,79,24,8,4,43
+Calvert,001-005,Sheriff,,REP,Mike Wilson,34,8,1,1,24
+Calvert,001-005,REP Cent Committee,,REP,Joshua Johnson,146,46,12,13,75
+Calvert,001-005,REP Cent Committee,,REP,Elizabeth C. King,160,45,10,11,94
+Calvert,001-005,REP Cent Committee,,REP,Lisa Lavallee,144,43,8,12,81
+Calvert,001-005,REP Cent Committee,,REP,"James McQueen, Sr.",169,42,15,10,102
+Calvert,001-005,REP Cent Committee,,REP,J. P. Sherkus,128,38,7,11,72
+Calvert,001-005,REP Cent Committee,,REP,Cal Steuart,148,43,12,13,80
+Calvert,001-005,REP Cent Committee,,REP,Tisha L. Stone,125,36,10,8,71
+Calvert,001-005,REP Cent Committee,,REP,Tannis Villanova,165,48,10,11,96
+Calvert,001-005,REP Cent Committee,,REP,Dale A. Weems,186,56,16,13,101
+Calvert,001-005,REP Cent Committee,,REP,Donna M. Zupancic,134,35,10,12,77
+Calvert,001-006,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,201,55,11,10,125
+Calvert,001-006,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",19,4,4,2,9
+Calvert,001-006,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,141,32,18,17,74
+Calvert,001-006,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,7,1,0,0,6
+Calvert,001-006,Comptroller,,REP,Barry Glassman,299,79,21,25,174
+Calvert,001-006,Attorney General,,REP,Michael Anthony Peroutka,166,51,9,11,95
+Calvert,001-006,Attorney General,,REP,Jim Shalleck,142,36,13,14,79
+Calvert,001-006,U.S. Senator,,REP,Chris Chaffee,147,38,9,12,88
+Calvert,001-006,U.S. Senator,,REP,George Davis,14,1,1,0,12
+Calvert,001-006,U.S. Senator,,REP,Nnabu Eze,16,4,0,1,11
+Calvert,001-006,U.S. Senator,,REP,Lorie R. Friend,20,6,3,0,11
+Calvert,001-006,U.S. Senator,,REP,Reba A. Hawkins,18,6,2,0,10
+Calvert,001-006,U.S. Senator,,REP,Jon McGreevey,11,2,1,2,6
+Calvert,001-006,U.S. Senator,,REP,Joseph Perez,21,5,2,1,13
+Calvert,001-006,U.S. Senator,,REP,Todd A. Puglisi,20,8,2,3,7
+Calvert,001-006,U.S. Senator,,REP,James Tarantin,22,8,3,3,8
+Calvert,001-006,U.S. Senator,,REP,John Thormann,29,9,4,1,15
+Calvert,001-006,U.S. Congress,05,REP,DuVal Cubero,7,1,0,0,6
+Calvert,001-006,U.S. Congress,05,REP,Vanessa Marie Hoffman,24,4,6,3,11
+Calvert,001-006,U.S. Congress,05,REP,Toni Jarboe-Duley,9,5,0,1,3
+Calvert,001-006,U.S. Congress,05,REP,Michael S. Lemon,10,2,0,2,6
+Calvert,001-006,U.S. Congress,05,REP,Chris Palombi,244,67,17,14,146
+Calvert,001-006,U.S. Congress,05,REP,Patrick Lucky Stevens,17,2,2,2,11
+Calvert,001-006,U.S. Congress,05,REP,Tannis Villanova,31,9,1,1,20
+Calvert,001-006,State Senator,29,REP,Jack Bailey,290,78,23,24,165
+Calvert,001-006,House of Delegates,29C,REP,Timothy E. Gowen,157,48,12,11,86
+Calvert,001-006,House of Delegates,29C,REP,Todd B. Morgan,172,39,12,14,107
+Calvert,001-006,County Commissioner At Large,,REP,Myra Gowans,60,19,6,3,32
+Calvert,001-006,County Commissioner At Large,,REP,"Earl ""Buddy"" Hance",195,53,12,14,116
+Calvert,001-006,County Commissioner At Large,,REP,Paul Harrison,86,21,5,7,53
+Calvert,001-006,County Commissioner At Large,,REP,Todd Ireland,191,51,22,14,104
+Calvert,001-006,County Commissioner,001,REP,Patrick E. Flaherty,33,9,3,3,18
+Calvert,001-006,County Commissioner,001,REP,Mike Hart,263,71,22,19,151
+Calvert,001-006,County Commissioner,001,REP,Steve Jones,81,15,11,7,48
+Calvert,001-006,County Commissioner,002,REP,"Mark C. Cox, Sr.",167,42,12,9,104
+Calvert,001-006,County Commissioner,002,REP,Chris J. Gadway,169,48,19,14,88
+Calvert,001-006,County Commissioner,003,REP,Catherine Grasso,146,41,11,11,83
+Calvert,001-006,County Commissioner,003,REP,Kelly D. McConkey,151,40,13,13,85
+Calvert,001-006,County Commissioner,003,REP,Evan R. Turzanski,43,8,4,3,28
+Calvert,001-006,Treasurer,,REP,Beth Chaaya,122,31,12,7,72
+Calvert,001-006,Treasurer,,REP,Nova Tracy-Soper,195,53,17,17,108
+Calvert,001-006,State's Attorney,,REP,Bob Harvey,291,75,23,23,170
+Calvert,001-006,Register of Wills,,REP,Mark S. Lynch,283,77,21,23,162
+Calvert,001-006,Judge Orphans' Court,,REP,Leslie M. Downs,255,73,20,18,144
+Calvert,001-006,Judge Orphans' Court,,REP,Ted LeBlanc,234,67,19,18,130
+Calvert,001-006,Sheriff,,REP,Ricky Cox,133,23,17,11,82
+Calvert,001-006,Sheriff,,REP,Craig W. Kontra,111,30,3,5,73
+Calvert,001-006,Sheriff,,REP,Dave McDowell,89,31,9,8,41
+Calvert,001-006,Sheriff,,REP,Mike Wilson,47,10,7,5,25
+Calvert,001-006,REP Cent Committee,,REP,Joshua Johnson,151,52,6,10,83
+Calvert,001-006,REP Cent Committee,,REP,Elizabeth C. King,172,52,14,14,92
+Calvert,001-006,REP Cent Committee,,REP,Lisa Lavallee,145,50,4,9,82
+Calvert,001-006,REP Cent Committee,,REP,"James McQueen, Sr.",176,57,10,10,99
+Calvert,001-006,REP Cent Committee,,REP,J. P. Sherkus,133,44,6,9,74
+Calvert,001-006,REP Cent Committee,,REP,Cal Steuart,143,45,7,13,78
+Calvert,001-006,REP Cent Committee,,REP,Tisha L. Stone,137,45,6,10,76
+Calvert,001-006,REP Cent Committee,,REP,Tannis Villanova,141,39,8,10,84
+Calvert,001-006,REP Cent Committee,,REP,Dale A. Weems,180,61,12,10,97
+Calvert,001-006,REP Cent Committee,,REP,Donna M. Zupancic,143,42,9,9,83
+Calvert,001-007,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,231,43,12,7,169
+Calvert,001-007,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",15,3,1,1,10
+Calvert,001-007,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,150,28,16,22,84
+Calvert,001-007,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,7,3,0,1,3
+Calvert,001-007,Comptroller,,REP,Barry Glassman,323,60,17,30,216
+Calvert,001-007,Attorney General,,REP,Michael Anthony Peroutka,189,34,7,10,138
+Calvert,001-007,Attorney General,,REP,Jim Shalleck,148,27,15,17,89
+Calvert,001-007,U.S. Senator,,REP,Chris Chaffee,183,40,10,13,120
+Calvert,001-007,U.S. Senator,,REP,George Davis,20,5,2,1,12
+Calvert,001-007,U.S. Senator,,REP,Nnabu Eze,5,0,0,0,5
+Calvert,001-007,U.S. Senator,,REP,Lorie R. Friend,16,5,2,3,6
+Calvert,001-007,U.S. Senator,,REP,Reba A. Hawkins,19,5,5,0,9
+Calvert,001-007,U.S. Senator,,REP,Jon McGreevey,19,3,0,0,16
+Calvert,001-007,U.S. Senator,,REP,Joseph Perez,26,3,0,0,23
+Calvert,001-007,U.S. Senator,,REP,Todd A. Puglisi,19,1,2,3,13
+Calvert,001-007,U.S. Senator,,REP,James Tarantin,22,5,2,0,15
+Calvert,001-007,U.S. Senator,,REP,John Thormann,27,2,1,7,17
+Calvert,001-007,U.S. Congress,05,REP,DuVal Cubero,4,1,1,0,2
+Calvert,001-007,U.S. Congress,05,REP,Vanessa Marie Hoffman,18,4,2,1,11
+Calvert,001-007,U.S. Congress,05,REP,Toni Jarboe-Duley,13,3,0,2,8
+Calvert,001-007,U.S. Congress,05,REP,Michael S. Lemon,12,3,1,0,8
+Calvert,001-007,U.S. Congress,05,REP,Chris Palombi,287,57,20,22,188
+Calvert,001-007,U.S. Congress,05,REP,Patrick Lucky Stevens,13,4,1,1,7
+Calvert,001-007,U.S. Congress,05,REP,Tannis Villanova,29,3,0,2,24
+Calvert,001-007,State Senator,29,REP,Jack Bailey,320,60,18,29,213
+Calvert,001-007,House of Delegates,29C,REP,Timothy E. Gowen,160,27,6,20,107
+Calvert,001-007,House of Delegates,29C,REP,Todd B. Morgan,190,39,16,9,126
+Calvert,001-007,County Commissioner At Large,,REP,Myra Gowans,72,13,7,8,44
+Calvert,001-007,County Commissioner At Large,,REP,"Earl ""Buddy"" Hance",263,52,22,21,168
+Calvert,001-007,County Commissioner At Large,,REP,Paul Harrison,91,15,5,4,67
+Calvert,001-007,County Commissioner At Large,,REP,Todd Ireland,228,42,18,18,150
+Calvert,001-007,County Commissioner,001,REP,Patrick E. Flaherty,33,7,0,5,21
+Calvert,001-007,County Commissioner,001,REP,Mike Hart,286,52,25,20,189
+Calvert,001-007,County Commissioner,001,REP,Steve Jones,96,24,7,8,57
+Calvert,001-007,County Commissioner,002,REP,"Mark C. Cox, Sr.",182,37,10,10,125
+Calvert,001-007,County Commissioner,002,REP,Chris J. Gadway,196,36,17,19,124
+Calvert,001-007,County Commissioner,003,REP,Catherine Grasso,172,36,12,19,105
+Calvert,001-007,County Commissioner,003,REP,Kelly D. McConkey,163,31,11,8,113
+Calvert,001-007,County Commissioner,003,REP,Evan R. Turzanski,33,7,4,2,20
+Calvert,001-007,Treasurer,,REP,Beth Chaaya,126,18,5,10,93
+Calvert,001-007,Treasurer,,REP,Nova Tracy-Soper,236,53,20,20,143
+Calvert,001-007,State's Attorney,,REP,Bob Harvey,322,63,18,27,214
+Calvert,001-007,Register of Wills,,REP,Mark S. Lynch,314,60,16,28,210
+Calvert,001-007,Judge Orphans' Court,,REP,Leslie M. Downs,263,56,16,23,168
+Calvert,001-007,Judge Orphans' Court,,REP,Ted LeBlanc,286,57,15,26,188
+Calvert,001-007,Sheriff,,REP,Ricky Cox,154,22,8,11,113
+Calvert,001-007,Sheriff,,REP,Craig W. Kontra,99,26,8,7,58
+Calvert,001-007,Sheriff,,REP,Dave McDowell,127,27,14,7,79
+Calvert,001-007,Sheriff,,REP,Mike Wilson,31,9,2,7,13
+Calvert,001-007,REP Cent Committee,,REP,Joshua Johnson,165,37,10,2,116
+Calvert,001-007,REP Cent Committee,,REP,Elizabeth C. King,184,39,10,10,125
+Calvert,001-007,REP Cent Committee,,REP,Lisa Lavallee,160,30,7,8,115
+Calvert,001-007,REP Cent Committee,,REP,"James McQueen, Sr.",184,36,12,7,129
+Calvert,001-007,REP Cent Committee,,REP,J. P. Sherkus,136,26,12,6,92
+Calvert,001-007,REP Cent Committee,,REP,Cal Steuart,175,35,13,7,120
+Calvert,001-007,REP Cent Committee,,REP,Tisha L. Stone,147,26,10,6,105
+Calvert,001-007,REP Cent Committee,,REP,Tannis Villanova,159,29,9,10,111
+Calvert,001-007,REP Cent Committee,,REP,Dale A. Weems,236,48,21,17,150
+Calvert,001-007,REP Cent Committee,,REP,Donna M. Zupancic,164,29,8,8,119
+Calvert,002-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,216,46,16,11,143
+Calvert,002-001,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",7,1,2,1,3
+Calvert,002-001,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,102,33,11,9,49
+Calvert,002-001,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,3,0,0,0,3
+Calvert,002-001,Comptroller,,REP,Barry Glassman,235,51,21,17,146
+Calvert,002-001,Attorney General,,REP,Michael Anthony Peroutka,137,34,7,6,90
+Calvert,002-001,Attorney General,,REP,Jim Shalleck,124,28,16,12,68
+Calvert,002-001,U.S. Senator,,REP,Chris Chaffee,172,43,16,8,105
+Calvert,002-001,U.S. Senator,,REP,George Davis,6,0,0,3,3
+Calvert,002-001,U.S. Senator,,REP,Nnabu Eze,2,1,0,0,1
+Calvert,002-001,U.S. Senator,,REP,Lorie R. Friend,16,5,3,0,8
+Calvert,002-001,U.S. Senator,,REP,Reba A. Hawkins,12,3,0,1,8
+Calvert,002-001,U.S. Senator,,REP,Jon McGreevey,8,1,0,3,4
+Calvert,002-001,U.S. Senator,,REP,Joseph Perez,14,6,2,0,6
+Calvert,002-001,U.S. Senator,,REP,Todd A. Puglisi,20,2,2,1,15
+Calvert,002-001,U.S. Senator,,REP,James Tarantin,17,2,5,3,7
+Calvert,002-001,U.S. Senator,,REP,John Thormann,15,5,0,1,9
+Calvert,002-001,U.S. Congress,05,REP,DuVal Cubero,2,0,1,0,1
+Calvert,002-001,U.S. Congress,05,REP,Vanessa Marie Hoffman,13,3,2,3,5
+Calvert,002-001,U.S. Congress,05,REP,Toni Jarboe-Duley,12,2,0,2,8
+Calvert,002-001,U.S. Congress,05,REP,Michael S. Lemon,14,2,1,2,9
+Calvert,002-001,U.S. Congress,05,REP,Chris Palombi,241,63,24,9,145
+Calvert,002-001,U.S. Congress,05,REP,Patrick Lucky Stevens,5,0,0,1,4
+Calvert,002-001,U.S. Congress,05,REP,Tannis Villanova,19,3,0,3,13
+Calvert,002-001,State Senator,27,REP,Al Larsen,136,27,15,9,85
+Calvert,002-001,State Senator,27,REP,Kenneth B. Lee,122,32,10,10,70
+Calvert,002-001,House of Delegates,27C,REP,Mark N. Fisher,227,55,21,12,139
+Calvert,002-001,House of Delegates,27C,REP,Kevin D. Merillat,93,20,8,11,54
+Calvert,002-001,County Commissioner At Large,,REP,Myra Gowans,39,10,3,7,19
+Calvert,002-001,County Commissioner At Large,,REP,"Earl ""Buddy"" Hance",209,48,15,12,134
+Calvert,002-001,County Commissioner At Large,,REP,Paul Harrison,87,16,13,9,49
+Calvert,002-001,County Commissioner At Large,,REP,Todd Ireland,205,53,20,10,122
+Calvert,002-001,County Commissioner,001,REP,Patrick E. Flaherty,41,9,8,6,18
+Calvert,002-001,County Commissioner,001,REP,Mike Hart,153,38,10,6,99
+Calvert,002-001,County Commissioner,001,REP,Steve Jones,132,32,11,10,79
+Calvert,002-001,County Commissioner,002,REP,"Mark C. Cox, Sr.",196,47,20,14,115
+Calvert,002-001,County Commissioner,002,REP,Chris J. Gadway,133,35,10,10,78
+Calvert,002-001,County Commissioner,003,REP,Catherine Grasso,156,48,13,10,85
+Calvert,002-001,County Commissioner,003,REP,Kelly D. McConkey,114,26,10,7,71
+Calvert,002-001,County Commissioner,003,REP,Evan R. Turzanski,50,3,7,5,35
+Calvert,002-001,Treasurer,,REP,Beth Chaaya,77,17,9,9,42
+Calvert,002-001,Treasurer,,REP,Nova Tracy-Soper,218,52,20,13,133
+Calvert,002-001,State's Attorney,,REP,Bob Harvey,245,57,23,21,144
+Calvert,002-001,Register of Wills,,REP,Mark S. Lynch,228,49,20,19,140
+Calvert,002-001,Judge Orphans' Court,,REP,Leslie M. Downs,214,50,18,18,128
+Calvert,002-001,Judge Orphans' Court,,REP,Ted LeBlanc,202,50,17,15,120
+Calvert,002-001,Sheriff,,REP,Ricky Cox,154,36,7,12,99
+Calvert,002-001,Sheriff,,REP,Craig W. Kontra,76,18,14,7,37
+Calvert,002-001,Sheriff,,REP,Dave McDowell,86,18,7,4,57
+Calvert,002-001,Sheriff,,REP,Mike Wilson,29,12,1,1,15
+Calvert,002-001,REP Cent Committee,,REP,Joshua Johnson,107,21,7,3,76
+Calvert,002-001,REP Cent Committee,,REP,Elizabeth C. King,116,21,11,4,80
+Calvert,002-001,REP Cent Committee,,REP,Lisa Lavallee,102,24,9,4,65
+Calvert,002-001,REP Cent Committee,,REP,"James McQueen, Sr.",122,23,12,4,83
+Calvert,002-001,REP Cent Committee,,REP,J. P. Sherkus,93,17,7,2,67
+Calvert,002-001,REP Cent Committee,,REP,Cal Steuart,141,28,11,9,93
+Calvert,002-001,REP Cent Committee,,REP,Tisha L. Stone,98,19,6,4,69
+Calvert,002-001,REP Cent Committee,,REP,Tannis Villanova,108,23,7,5,73
+Calvert,002-001,REP Cent Committee,,REP,Dale A. Weems,177,42,17,9,109
+Calvert,002-001,REP Cent Committee,,REP,Donna M. Zupancic,111,29,9,4,69
+Calvert,002-002,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,298,67,13,22,196
+Calvert,002-002,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",14,4,1,3,6
+Calvert,002-002,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,197,53,23,21,100
+Calvert,002-002,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,9,3,1,1,4
+Calvert,002-002,Comptroller,,REP,Barry Glassman,388,98,33,40,217
+Calvert,002-002,Attorney General,,REP,Michael Anthony Peroutka,226,64,13,21,128
+Calvert,002-002,Attorney General,,REP,Jim Shalleck,171,41,18,17,95
+Calvert,002-002,U.S. Senator,,REP,Chris Chaffee,272,70,12,24,166
+Calvert,002-002,U.S. Senator,,REP,George Davis,23,5,2,3,13
+Calvert,002-002,U.S. Senator,,REP,Nnabu Eze,4,1,1,2,0
+Calvert,002-002,U.S. Senator,,REP,Lorie R. Friend,27,10,3,0,14
+Calvert,002-002,U.S. Senator,,REP,Reba A. Hawkins,12,4,2,1,5
+Calvert,002-002,U.S. Senator,,REP,Jon McGreevey,17,7,1,0,9
+Calvert,002-002,U.S. Senator,,REP,Joseph Perez,23,7,2,4,10
+Calvert,002-002,U.S. Senator,,REP,Todd A. Puglisi,22,4,2,2,14
+Calvert,002-002,U.S. Senator,,REP,James Tarantin,19,3,4,0,12
+Calvert,002-002,U.S. Senator,,REP,John Thormann,28,5,4,4,15
+Calvert,002-002,U.S. Congress,05,REP,DuVal Cubero,4,0,0,2,2
+Calvert,002-002,U.S. Congress,05,REP,Vanessa Marie Hoffman,24,10,2,3,9
+Calvert,002-002,U.S. Congress,05,REP,Toni Jarboe-Duley,22,7,3,4,8
+Calvert,002-002,U.S. Congress,05,REP,Michael S. Lemon,14,4,0,1,9
+Calvert,002-002,U.S. Congress,05,REP,Chris Palombi,347,80,25,25,217
+Calvert,002-002,U.S. Congress,05,REP,Patrick Lucky Stevens,10,1,1,0,8
+Calvert,002-002,U.S. Congress,05,REP,Tannis Villanova,45,17,4,5,19
+Calvert,002-002,State Senator,27,REP,Al Larsen,213,58,13,15,127
+Calvert,002-002,State Senator,27,REP,Kenneth B. Lee,201,48,20,22,111
+Calvert,002-002,House of Delegates,27C,REP,Mark N. Fisher,430,114,40,32,244
+Calvert,002-002,House of Delegates,27C,REP,Kevin D. Merillat,98,22,3,13,60
+Calvert,002-002,County Commissioner At Large,,REP,Myra Gowans,66,21,8,5,32
+Calvert,002-002,County Commissioner At Large,,REP,"Earl ""Buddy"" Hance",340,78,37,30,195
+Calvert,002-002,County Commissioner At Large,,REP,Paul Harrison,120,27,3,18,72
+Calvert,002-002,County Commissioner At Large,,REP,Todd Ireland,347,93,31,26,197
+Calvert,002-002,County Commissioner,001,REP,Patrick E. Flaherty,64,11,11,4,38
+Calvert,002-002,County Commissioner,001,REP,Mike Hart,218,54,20,16,128
+Calvert,002-002,County Commissioner,001,REP,Steve Jones,223,66,13,25,119
+Calvert,002-002,County Commissioner,002,REP,"Mark C. Cox, Sr.",324,70,31,29,194
+Calvert,002-002,County Commissioner,002,REP,Chris J. Gadway,199,64,15,18,102
+Calvert,002-002,County Commissioner,003,REP,Catherine Grasso,240,67,34,22,117
+Calvert,002-002,County Commissioner,003,REP,Kelly D. McConkey,196,53,10,15,118
+Calvert,002-002,County Commissioner,003,REP,Evan R. Turzanski,53,8,1,5,39
+Calvert,002-002,Treasurer,,REP,Beth Chaaya,141,38,7,16,80
+Calvert,002-002,Treasurer,,REP,Nova Tracy-Soper,338,85,37,30,186
+Calvert,002-002,State's Attorney,,REP,Bob Harvey,417,100,39,42,236
+Calvert,002-002,Register of Wills,,REP,Mark S. Lynch,368,97,32,36,203
+Calvert,002-002,Judge Orphans' Court,,REP,Leslie M. Downs,332,84,32,31,185
+Calvert,002-002,Judge Orphans' Court,,REP,Ted LeBlanc,324,85,30,38,171
+Calvert,002-002,Sheriff,,REP,Ricky Cox,204,65,11,15,113
+Calvert,002-002,Sheriff,,REP,Craig W. Kontra,133,41,7,17,68
+Calvert,002-002,Sheriff,,REP,Dave McDowell,176,27,26,15,108
+Calvert,002-002,Sheriff,,REP,Mike Wilson,44,8,4,1,31
+Calvert,002-002,REP Cent Committee,,REP,Joshua Johnson,191,52,17,15,107
+Calvert,002-002,REP Cent Committee,,REP,Elizabeth C. King,197,61,22,15,99
+Calvert,002-002,REP Cent Committee,,REP,Lisa Lavallee,169,53,17,13,86
+Calvert,002-002,REP Cent Committee,,REP,"James McQueen, Sr.",199,60,23,9,107
+Calvert,002-002,REP Cent Committee,,REP,J. P. Sherkus,153,50,15,11,77
+Calvert,002-002,REP Cent Committee,,REP,Cal Steuart,214,64,22,14,114
+Calvert,002-002,REP Cent Committee,,REP,Tisha L. Stone,154,49,18,8,79
+Calvert,002-002,REP Cent Committee,,REP,Tannis Villanova,193,59,19,17,98
+Calvert,002-002,REP Cent Committee,,REP,Dale A. Weems,288,76,29,27,156
+Calvert,002-002,REP Cent Committee,,REP,Donna M. Zupancic,183,54,23,11,95
+Calvert,002-003,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,850,220,73,59,498
+Calvert,002-003,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",40,17,7,1,15
+Calvert,002-003,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,509,118,68,66,257
+Calvert,002-003,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,22,4,5,5,8
+Calvert,002-003,Comptroller,,REP,Barry Glassman,1032,246,129,99,558
+Calvert,002-003,Attorney General,,REP,Michael Anthony Peroutka,619,159,70,46,344
+Calvert,002-003,Attorney General,,REP,Jim Shalleck,471,106,61,50,254
+Calvert,002-003,U.S. Senator,,REP,Chris Chaffee,595,171,53,40,331
+Calvert,002-003,U.S. Senator,,REP,George Davis,82,12,11,11,48
+Calvert,002-003,U.S. Senator,,REP,Nnabu Eze,24,3,3,2,16
+Calvert,002-003,U.S. Senator,,REP,Lorie R. Friend,56,16,8,2,30
+Calvert,002-003,U.S. Senator,,REP,Reba A. Hawkins,49,10,5,12,22
+Calvert,002-003,U.S. Senator,,REP,Jon McGreevey,36,11,3,2,20
+Calvert,002-003,U.S. Senator,,REP,Joseph Perez,78,16,11,3,48
+Calvert,002-003,U.S. Senator,,REP,Todd A. Puglisi,75,15,9,9,42
+Calvert,002-003,U.S. Senator,,REP,James Tarantin,73,21,10,5,37
+Calvert,002-003,U.S. Senator,,REP,John Thormann,110,23,27,8,52
+Calvert,002-003,U.S. Congress,05,REP,DuVal Cubero,18,5,2,3,8
+Calvert,002-003,U.S. Congress,05,REP,Vanessa Marie Hoffman,55,13,11,5,26
+Calvert,002-003,U.S. Congress,05,REP,Toni Jarboe-Duley,47,12,7,5,23
+Calvert,002-003,U.S. Congress,05,REP,Michael S. Lemon,28,1,3,1,23
+Calvert,002-003,U.S. Congress,05,REP,Chris Palombi,969,265,103,75,526
+Calvert,002-003,U.S. Congress,05,REP,Patrick Lucky Stevens,32,4,5,0,23
+Calvert,002-003,U.S. Congress,05,REP,Tannis Villanova,108,21,17,11,59
+Calvert,002-003,State Senator,27,REP,Al Larsen,566,135,64,44,323
+Calvert,002-003,State Senator,27,REP,Kenneth B. Lee,559,151,70,46,292
+Calvert,002-003,House of Delegates,27C,REP,Mark N. Fisher,1069,291,121,90,567
+Calvert,002-003,House of Delegates,27C,REP,Kevin D. Merillat,327,74,38,33,182
+Calvert,002-003,County Commissioner At Large,,REP,Myra Gowans,211,59,33,19,100
+Calvert,002-003,County Commissioner At Large,,REP,"Earl ""Buddy"" Hance",873,221,104,81,467
+Calvert,002-003,County Commissioner At Large,,REP,Paul Harrison,383,118,42,29,194
+Calvert,002-003,County Commissioner At Large,,REP,Todd Ireland,830,223,89,67,451
+Calvert,002-003,County Commissioner,001,REP,Patrick E. Flaherty,188,45,25,16,102
+Calvert,002-003,County Commissioner,001,REP,Mike Hart,586,146,85,44,311
+Calvert,002-003,County Commissioner,001,REP,Steve Jones,579,161,53,54,311
+Calvert,002-003,County Commissioner,002,REP,"Mark C. Cox, Sr.",828,210,89,71,458
+Calvert,002-003,County Commissioner,002,REP,Chris J. Gadway,575,147,70,55,303
+Calvert,002-003,County Commissioner,003,REP,Catherine Grasso,802,201,103,57,441
+Calvert,002-003,County Commissioner,003,REP,Kelly D. McConkey,414,116,40,53,205
+Calvert,002-003,County Commissioner,003,REP,Evan R. Turzanski,172,42,20,16,94
+Calvert,002-003,Treasurer,,REP,Beth Chaaya,353,86,38,39,190
+Calvert,002-003,Treasurer,,REP,Nova Tracy-Soper,899,235,118,71,475
+Calvert,002-003,State's Attorney,,REP,Bob Harvey,1044,264,128,91,561
+Calvert,002-003,Register of Wills,,REP,Mark S. Lynch,991,236,129,91,535
+Calvert,002-003,Judge Orphans' Court,,REP,Leslie M. Downs,918,224,124,84,486
+Calvert,002-003,Judge Orphans' Court,,REP,Ted LeBlanc,844,213,117,81,433
+Calvert,002-003,Sheriff,,REP,Ricky Cox,656,172,67,51,366
+Calvert,002-003,Sheriff,,REP,Craig W. Kontra,294,86,39,31,138
+Calvert,002-003,Sheriff,,REP,Dave McDowell,374,91,53,37,193
+Calvert,002-003,Sheriff,,REP,Mike Wilson,174,35,14,19,106
+Calvert,002-003,REP Cent Committee,,REP,Joshua Johnson,482,115,61,42,264
+Calvert,002-003,REP Cent Committee,,REP,Elizabeth C. King,563,146,79,44,294
+Calvert,002-003,REP Cent Committee,,REP,Lisa Lavallee,475,103,73,43,256
+Calvert,002-003,REP Cent Committee,,REP,"James McQueen, Sr.",543,127,80,45,291
+Calvert,002-003,REP Cent Committee,,REP,J. P. Sherkus,441,104,64,37,236
+Calvert,002-003,REP Cent Committee,,REP,Cal Steuart,613,158,83,46,326
+Calvert,002-003,REP Cent Committee,,REP,Tisha L. Stone,432,101,61,37,233
+Calvert,002-003,REP Cent Committee,,REP,Tannis Villanova,523,129,69,45,280
+Calvert,002-003,REP Cent Committee,,REP,Dale A. Weems,726,186,92,46,402
+Calvert,002-003,REP Cent Committee,,REP,Donna M. Zupancic,496,125,71,38,262
+Calvert,002-004,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,240,66,20,15,139
+Calvert,002-004,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",17,5,4,0,8
+Calvert,002-004,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,129,31,23,17,58
+Calvert,002-004,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,11,0,2,1,8
+Calvert,002-004,Comptroller,,REP,Barry Glassman,304,76,38,21,169
+Calvert,002-004,Attorney General,,REP,Michael Anthony Peroutka,194,54,29,8,103
+Calvert,002-004,Attorney General,,REP,Jim Shalleck,132,27,15,14,76
+Calvert,002-004,U.S. Senator,,REP,Chris Chaffee,181,51,17,13,100
+Calvert,002-004,U.S. Senator,,REP,George Davis,18,5,4,2,7
+Calvert,002-004,U.S. Senator,,REP,Nnabu Eze,9,2,1,1,5
+Calvert,002-004,U.S. Senator,,REP,Lorie R. Friend,30,4,6,3,17
+Calvert,002-004,U.S. Senator,,REP,Reba A. Hawkins,8,1,3,0,4
+Calvert,002-004,U.S. Senator,,REP,Jon McGreevey,16,4,2,0,10
+Calvert,002-004,U.S. Senator,,REP,Joseph Perez,22,4,5,2,11
+Calvert,002-004,U.S. Senator,,REP,Todd A. Puglisi,26,2,0,2,22
+Calvert,002-004,U.S. Senator,,REP,James Tarantin,22,10,4,1,7
+Calvert,002-004,U.S. Senator,,REP,John Thormann,19,4,2,1,12
+Calvert,002-004,U.S. Congress,05,REP,DuVal Cubero,5,2,1,0,2
+Calvert,002-004,U.S. Congress,05,REP,Vanessa Marie Hoffman,17,2,3,1,11
+Calvert,002-004,U.S. Congress,05,REP,Toni Jarboe-Duley,12,4,0,3,5
+Calvert,002-004,U.S. Congress,05,REP,Michael S. Lemon,5,0,4,1,0
+Calvert,002-004,U.S. Congress,05,REP,Chris Palombi,286,78,26,20,162
+Calvert,002-004,U.S. Congress,05,REP,Patrick Lucky Stevens,11,1,2,0,8
+Calvert,002-004,U.S. Congress,05,REP,Tannis Villanova,36,8,10,1,17
+Calvert,002-004,State Senator,27,REP,Al Larsen,173,51,24,12,86
+Calvert,002-004,State Senator,27,REP,Kenneth B. Lee,157,33,21,13,90
+Calvert,002-004,House of Delegates,27C,REP,Mark N. Fisher,328,86,42,22,178
+Calvert,002-004,House of Delegates,27C,REP,Kevin D. Merillat,72,17,7,7,41
+Calvert,002-004,County Commissioner At Large,,REP,Myra Gowans,46,11,8,6,21
+Calvert,002-004,County Commissioner At Large,,REP,"Earl ""Buddy"" Hance",290,81,39,22,148
+Calvert,002-004,County Commissioner At Large,,REP,Paul Harrison,87,19,5,7,56
+Calvert,002-004,County Commissioner At Large,,REP,Todd Ireland,226,64,25,16,121
+Calvert,002-004,County Commissioner,001,REP,Patrick E. Flaherty,50,17,8,2,23
+Calvert,002-004,County Commissioner,001,REP,Mike Hart,187,50,22,10,105
+Calvert,002-004,County Commissioner,001,REP,Steve Jones,159,36,17,17,89
+Calvert,002-004,County Commissioner,002,REP,"Mark C. Cox, Sr.",203,55,18,15,115
+Calvert,002-004,County Commissioner,002,REP,Chris J. Gadway,198,49,28,16,105
+Calvert,002-004,County Commissioner,003,REP,Catherine Grasso,190,57,30,16,87
+Calvert,002-004,County Commissioner,003,REP,Kelly D. McConkey,162,43,14,10,95
+Calvert,002-004,County Commissioner,003,REP,Evan R. Turzanski,34,4,1,4,25
+Calvert,002-004,Treasurer,,REP,Beth Chaaya,106,23,13,5,65
+Calvert,002-004,Treasurer,,REP,Nova Tracy-Soper,268,78,30,23,137
+Calvert,002-004,State's Attorney,,REP,Bob Harvey,309,76,38,19,176
+Calvert,002-004,Register of Wills,,REP,Mark S. Lynch,290,69,36,19,166
+Calvert,002-004,Judge Orphans' Court,,REP,Leslie M. Downs,272,64,38,20,150
+Calvert,002-004,Judge Orphans' Court,,REP,Ted LeBlanc,237,56,33,20,128
+Calvert,002-004,Sheriff,,REP,Ricky Cox,160,38,12,16,94
+Calvert,002-004,Sheriff,,REP,Craig W. Kontra,112,38,12,12,50
+Calvert,002-004,Sheriff,,REP,Dave McDowell,112,29,23,4,56
+Calvert,002-004,Sheriff,,REP,Mike Wilson,31,2,3,1,25
+Calvert,002-004,REP Cent Committee,,REP,Joshua Johnson,133,32,19,9,73
+Calvert,002-004,REP Cent Committee,,REP,Elizabeth C. King,151,39,24,7,81
+Calvert,002-004,REP Cent Committee,,REP,Lisa Lavallee,141,34,26,8,73
+Calvert,002-004,REP Cent Committee,,REP,"James McQueen, Sr.",145,37,24,8,76
+Calvert,002-004,REP Cent Committee,,REP,J. P. Sherkus,113,29,17,6,61
+Calvert,002-004,REP Cent Committee,,REP,Cal Steuart,171,40,20,11,100
+Calvert,002-004,REP Cent Committee,,REP,Tisha L. Stone,115,25,20,6,64
+Calvert,002-004,REP Cent Committee,,REP,Tannis Villanova,146,33,23,8,82
+Calvert,002-004,REP Cent Committee,,REP,Dale A. Weems,212,57,32,13,110
+Calvert,002-004,REP Cent Committee,,REP,Donna M. Zupancic,116,30,20,6,60
+Calvert,002-005,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,354,72,24,25,233
+Calvert,002-005,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",14,1,5,1,7
+Calvert,002-005,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,195,36,19,25,115
+Calvert,002-005,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,8,2,0,1,5
+Calvert,002-005,Comptroller,,REP,Barry Glassman,415,86,30,41,258
+Calvert,002-005,Attorney General,,REP,Michael Anthony Peroutka,281,61,26,18,176
+Calvert,002-005,Attorney General,,REP,Jim Shalleck,152,26,11,21,94
+Calvert,002-005,U.S. Senator,,REP,Chris Chaffee,241,46,23,13,159
+Calvert,002-005,U.S. Senator,,REP,George Davis,24,1,3,2,18
+Calvert,002-005,U.S. Senator,,REP,Nnabu Eze,16,2,2,2,10
+Calvert,002-005,U.S. Senator,,REP,Lorie R. Friend,22,6,1,4,11
+Calvert,002-005,U.S. Senator,,REP,Reba A. Hawkins,23,5,3,4,11
+Calvert,002-005,U.S. Senator,,REP,Jon McGreevey,20,4,2,0,14
+Calvert,002-005,U.S. Senator,,REP,Joseph Perez,35,7,3,1,24
+Calvert,002-005,U.S. Senator,,REP,Todd A. Puglisi,32,16,4,2,10
+Calvert,002-005,U.S. Senator,,REP,James Tarantin,26,4,0,4,18
+Calvert,002-005,U.S. Senator,,REP,John Thormann,53,7,2,8,36
+Calvert,002-005,U.S. Congress,05,REP,DuVal Cubero,6,0,0,0,6
+Calvert,002-005,U.S. Congress,05,REP,Vanessa Marie Hoffman,23,4,2,2,15
+Calvert,002-005,U.S. Congress,05,REP,Toni Jarboe-Duley,8,2,1,0,5
+Calvert,002-005,U.S. Congress,05,REP,Michael S. Lemon,16,1,4,0,11
+Calvert,002-005,U.S. Congress,05,REP,Chris Palombi,408,86,29,37,256
+Calvert,002-005,U.S. Congress,05,REP,Patrick Lucky Stevens,13,1,1,0,11
+Calvert,002-005,U.S. Congress,05,REP,Tannis Villanova,36,10,4,2,20
+Calvert,002-005,State Senator,27,REP,Al Larsen,232,37,16,22,157
+Calvert,002-005,State Senator,27,REP,Kenneth B. Lee,209,43,19,19,128
+Calvert,002-005,House of Delegates,27C,REP,Mark N. Fisher,450,84,38,39,289
+Calvert,002-005,House of Delegates,27C,REP,Kevin D. Merillat,109,24,11,9,65
+Calvert,002-005,County Commissioner At Large,,REP,Myra Gowans,82,16,9,5,52
+Calvert,002-005,County Commissioner At Large,,REP,"Earl ""Buddy"" Hance",322,64,31,31,196
+Calvert,002-005,County Commissioner At Large,,REP,Paul Harrison,168,38,12,11,107
+Calvert,002-005,County Commissioner At Large,,REP,Todd Ireland,362,72,27,33,230
+Calvert,002-005,County Commissioner,001,REP,Patrick E. Flaherty,91,20,7,14,50
+Calvert,002-005,County Commissioner,001,REP,Mike Hart,242,59,18,16,149
+Calvert,002-005,County Commissioner,001,REP,Steve Jones,217,33,21,18,145
+Calvert,002-005,County Commissioner,002,REP,"Mark C. Cox, Sr.",286,47,24,22,193
+Calvert,002-005,County Commissioner,002,REP,Chris J. Gadway,248,63,17,24,144
+Calvert,002-005,County Commissioner,003,REP,Catherine Grasso,315,80,21,27,187
+Calvert,002-005,County Commissioner,003,REP,Kelly D. McConkey,150,18,12,13,107
+Calvert,002-005,County Commissioner,003,REP,Evan R. Turzanski,74,13,11,5,45
+Calvert,002-005,Treasurer,,REP,Beth Chaaya,135,25,10,6,94
+Calvert,002-005,Treasurer,,REP,Nova Tracy-Soper,351,78,31,32,210
+Calvert,002-005,State's Attorney,,REP,Bob Harvey,421,90,32,38,261
+Calvert,002-005,Register of Wills,,REP,Mark S. Lynch,396,84,30,36,246
+Calvert,002-005,Judge Orphans' Court,,REP,Leslie M. Downs,358,80,27,34,217
+Calvert,002-005,Judge Orphans' Court,,REP,Ted LeBlanc,335,79,27,29,200
+Calvert,002-005,Sheriff,,REP,Ricky Cox,256,44,23,27,162
+Calvert,002-005,Sheriff,,REP,Craig W. Kontra,115,20,15,9,71
+Calvert,002-005,Sheriff,,REP,Dave McDowell,183,49,12,15,107
+Calvert,002-005,Sheriff,,REP,Mike Wilson,41,5,1,2,33
+Calvert,002-005,REP Cent Committee,,REP,Joshua Johnson,182,38,15,13,116
+Calvert,002-005,REP Cent Committee,,REP,Elizabeth C. King,219,50,21,15,133
+Calvert,002-005,REP Cent Committee,,REP,Lisa Lavallee,190,40,11,15,124
+Calvert,002-005,REP Cent Committee,,REP,"James McQueen, Sr.",215,47,19,13,136
+Calvert,002-005,REP Cent Committee,,REP,J. P. Sherkus,160,39,11,8,102
+Calvert,002-005,REP Cent Committee,,REP,Cal Steuart,227,52,18,13,144
+Calvert,002-005,REP Cent Committee,,REP,Tisha L. Stone,169,34,13,12,110
+Calvert,002-005,REP Cent Committee,,REP,Tannis Villanova,203,45,17,20,121
+Calvert,002-005,REP Cent Committee,,REP,Dale A. Weems,277,68,21,22,166
+Calvert,002-005,REP Cent Committee,,REP,Donna M. Zupancic,183,43,11,14,115
+Calvert,002-006,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,348,76,32,23,217
+Calvert,002-006,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",21,2,5,1,13
+Calvert,002-006,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,183,56,25,12,90
+Calvert,002-006,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,9,0,4,3,2
+Calvert,002-006,Comptroller,,REP,Barry Glassman,414,95,46,27,246
+Calvert,002-006,Attorney General,,REP,Michael Anthony Peroutka,279,59,25,17,178
+Calvert,002-006,Attorney General,,REP,Jim Shalleck,173,48,23,14,88
+Calvert,002-006,U.S. Senator,,REP,Chris Chaffee,271,75,16,16,164
+Calvert,002-006,U.S. Senator,,REP,George Davis,26,3,6,4,13
+Calvert,002-006,U.S. Senator,,REP,Nnabu Eze,12,2,0,1,9
+Calvert,002-006,U.S. Senator,,REP,Lorie R. Friend,33,10,4,1,18
+Calvert,002-006,U.S. Senator,,REP,Reba A. Hawkins,25,4,4,1,16
+Calvert,002-006,U.S. Senator,,REP,Jon McGreevey,11,5,1,0,5
+Calvert,002-006,U.S. Senator,,REP,Joseph Perez,28,4,4,5,15
+Calvert,002-006,U.S. Senator,,REP,Todd A. Puglisi,25,5,3,0,17
+Calvert,002-006,U.S. Senator,,REP,James Tarantin,29,6,6,1,16
+Calvert,002-006,U.S. Senator,,REP,John Thormann,40,5,11,5,19
+Calvert,002-006,U.S. Congress,05,REP,DuVal Cubero,6,0,1,0,5
+Calvert,002-006,U.S. Congress,05,REP,Vanessa Marie Hoffman,25,1,6,2,16
+Calvert,002-006,U.S. Congress,05,REP,Toni Jarboe-Duley,21,2,3,0,16
+Calvert,002-006,U.S. Congress,05,REP,Michael S. Lemon,20,5,2,2,11
+Calvert,002-006,U.S. Congress,05,REP,Chris Palombi,402,107,35,25,235
+Calvert,002-006,U.S. Congress,05,REP,Patrick Lucky Stevens,16,3,4,2,7
+Calvert,002-006,U.S. Congress,05,REP,Tannis Villanova,34,6,4,2,22
+Calvert,002-006,State Senator,27,REP,Al Larsen,254,54,28,13,159
+Calvert,002-006,State Senator,27,REP,Kenneth B. Lee,191,51,23,17,100
+Calvert,002-006,House of Delegates,27C,REP,Mark N. Fisher,439,111,49,22,257
+Calvert,002-006,House of Delegates,27C,REP,Kevin D. Merillat,120,24,16,14,66
+Calvert,002-006,County Commissioner At Large,,REP,Myra Gowans,79,29,10,9,31
+Calvert,002-006,County Commissioner At Large,,REP,"Earl ""Buddy"" Hance",330,92,38,24,176
+Calvert,002-006,County Commissioner At Large,,REP,Paul Harrison,171,35,17,6,113
+Calvert,002-006,County Commissioner At Large,,REP,Todd Ireland,342,89,42,23,188
+Calvert,002-006,County Commissioner,001,REP,Patrick E. Flaherty,96,22,8,6,60
+Calvert,002-006,County Commissioner,001,REP,Mike Hart,223,52,26,8,137
+Calvert,002-006,County Commissioner,001,REP,Steve Jones,231,58,31,26,116
+Calvert,002-006,County Commissioner,002,REP,"Mark C. Cox, Sr.",335,88,41,21,185
+Calvert,002-006,County Commissioner,002,REP,Chris J. Gadway,211,48,21,17,125
+Calvert,002-006,County Commissioner,003,REP,Catherine Grasso,268,81,33,25,129
+Calvert,002-006,County Commissioner,003,REP,Kelly D. McConkey,195,38,18,7,132
+Calvert,002-006,County Commissioner,003,REP,Evan R. Turzanski,80,12,11,5,52
+Calvert,002-006,Treasurer,,REP,Beth Chaaya,176,41,20,13,102
+Calvert,002-006,Treasurer,,REP,Nova Tracy-Soper,315,84,37,20,174
+Calvert,002-006,State's Attorney,,REP,Bob Harvey,427,98,51,29,249
+Calvert,002-006,Register of Wills,,REP,Mark S. Lynch,411,91,45,28,247
+Calvert,002-006,Judge Orphans' Court,,REP,Leslie M. Downs,376,89,45,27,215
+Calvert,002-006,Judge Orphans' Court,,REP,Ted LeBlanc,342,88,38,24,192
+Calvert,002-006,Sheriff,,REP,Ricky Cox,242,62,26,18,136
+Calvert,002-006,Sheriff,,REP,Craig W. Kontra,127,31,14,11,71
+Calvert,002-006,Sheriff,,REP,Dave McDowell,173,41,24,8,100
+Calvert,002-006,Sheriff,,REP,Mike Wilson,46,8,3,3,32
+Calvert,002-006,REP Cent Committee,,REP,Joshua Johnson,217,54,24,19,120
+Calvert,002-006,REP Cent Committee,,REP,Elizabeth C. King,245,61,25,20,139
+Calvert,002-006,REP Cent Committee,,REP,Lisa Lavallee,214,57,19,17,121
+Calvert,002-006,REP Cent Committee,,REP,"James McQueen, Sr.",232,53,19,20,140
+Calvert,002-006,REP Cent Committee,,REP,J. P. Sherkus,195,53,16,15,111
+Calvert,002-006,REP Cent Committee,,REP,Cal Steuart,259,64,30,17,148
+Calvert,002-006,REP Cent Committee,,REP,Tisha L. Stone,183,46,22,13,102
+Calvert,002-006,REP Cent Committee,,REP,Tannis Villanova,235,60,22,15,138
+Calvert,002-006,REP Cent Committee,,REP,Dale A. Weems,307,81,32,17,177
+Calvert,002-006,REP Cent Committee,,REP,Donna M. Zupancic,212,59,19,17,117
+Calvert,003-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,174,24,10,12,128
+Calvert,003-001,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",11,1,2,2,6
+Calvert,003-001,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,88,8,12,9,59
+Calvert,003-001,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,3,2,1,0,0
+Calvert,003-001,Comptroller,,REP,Barry Glassman,207,25,20,18,144
+Calvert,003-001,Attorney General,,REP,Michael Anthony Peroutka,106,17,6,2,81
+Calvert,003-001,Attorney General,,REP,Jim Shalleck,110,11,16,14,69
+Calvert,003-001,U.S. Senator,,REP,Chris Chaffee,99,14,11,8,66
+Calvert,003-001,U.S. Senator,,REP,George Davis,13,1,2,2,8
+Calvert,003-001,U.S. Senator,,REP,Nnabu Eze,2,0,0,0,2
+Calvert,003-001,U.S. Senator,,REP,Lorie R. Friend,21,7,1,0,13
+Calvert,003-001,U.S. Senator,,REP,Reba A. Hawkins,11,3,0,1,7
+Calvert,003-001,U.S. Senator,,REP,Jon McGreevey,9,1,0,2,6
+Calvert,003-001,U.S. Senator,,REP,Joseph Perez,16,0,2,0,14
+Calvert,003-001,U.S. Senator,,REP,Todd A. Puglisi,22,2,1,4,15
+Calvert,003-001,U.S. Senator,,REP,James Tarantin,17,3,0,2,12
+Calvert,003-001,U.S. Senator,,REP,John Thormann,24,2,4,0,18
+Calvert,003-001,U.S. Congress,05,REP,DuVal Cubero,3,0,0,1,2
+Calvert,003-001,U.S. Congress,05,REP,Vanessa Marie Hoffman,17,1,0,2,14
+Calvert,003-001,U.S. Congress,05,REP,Toni Jarboe-Duley,10,1,2,2,5
+Calvert,003-001,U.S. Congress,05,REP,Michael S. Lemon,12,0,1,1,10
+Calvert,003-001,U.S. Congress,05,REP,Chris Palombi,169,24,15,12,118
+Calvert,003-001,U.S. Congress,05,REP,Patrick Lucky Stevens,6,0,0,1,5
+Calvert,003-001,U.S. Congress,05,REP,Tannis Villanova,35,5,4,2,24
+Calvert,003-001,State Senator,27,REP,Al Larsen,112,11,14,9,78
+Calvert,003-001,State Senator,27,REP,Kenneth B. Lee,98,15,9,9,65
+Calvert,003-001,County Commissioner At Large,,REP,Myra Gowans,49,10,7,2,30
+Calvert,003-001,County Commissioner At Large,,REP,"Earl ""Buddy"" Hance",158,21,11,13,113
+Calvert,003-001,County Commissioner At Large,,REP,Paul Harrison,72,10,5,2,55
+Calvert,003-001,County Commissioner At Large,,REP,Todd Ireland,151,17,12,17,105
+Calvert,003-001,County Commissioner,001,REP,Patrick E. Flaherty,55,12,6,4,33
+Calvert,003-001,County Commissioner,001,REP,Mike Hart,116,15,9,7,85
+Calvert,003-001,County Commissioner,001,REP,Steve Jones,84,3,7,10,64
+Calvert,003-001,County Commissioner,002,REP,"Mark C. Cox, Sr.",117,9,9,12,87
+Calvert,003-001,County Commissioner,002,REP,Chris J. Gadway,138,22,15,8,93
+Calvert,003-001,County Commissioner,003,REP,Catherine Grasso,150,21,18,11,100
+Calvert,003-001,County Commissioner,003,REP,Kelly D. McConkey,78,9,6,7,56
+Calvert,003-001,County Commissioner,003,REP,Evan R. Turzanski,43,4,2,5,32
+Calvert,003-001,Treasurer,,REP,Beth Chaaya,85,10,5,9,61
+Calvert,003-001,Treasurer,,REP,Nova Tracy-Soper,157,25,16,11,105
+Calvert,003-001,State's Attorney,,REP,Bob Harvey,204,26,17,18,143
+Calvert,003-001,Register of Wills,,REP,Mark S. Lynch,202,27,16,18,141
+Calvert,003-001,Judge Orphans' Court,,REP,Leslie M. Downs,186,27,16,15,128
+Calvert,003-001,Judge Orphans' Court,,REP,Ted LeBlanc,174,22,14,17,121
+Calvert,003-001,Sheriff,,REP,Ricky Cox,83,7,4,8,64
+Calvert,003-001,Sheriff,,REP,Craig W. Kontra,85,14,6,4,61
+Calvert,003-001,Sheriff,,REP,Dave McDowell,87,14,13,11,49
+Calvert,003-001,Sheriff,,REP,Mike Wilson,27,1,2,3,21
+Calvert,003-001,REP Cent Committee,,REP,Joshua Johnson,112,17,7,13,75
+Calvert,003-001,REP Cent Committee,,REP,Elizabeth C. King,134,19,10,15,90
+Calvert,003-001,REP Cent Committee,,REP,Lisa Lavallee,121,13,10,15,83
+Calvert,003-001,REP Cent Committee,,REP,"James McQueen, Sr.",123,16,11,11,85
+Calvert,003-001,REP Cent Committee,,REP,J. P. Sherkus,104,13,6,10,75
+Calvert,003-001,REP Cent Committee,,REP,Cal Steuart,138,19,8,15,96
+Calvert,003-001,REP Cent Committee,,REP,Tisha L. Stone,89,14,4,9,62
+Calvert,003-001,REP Cent Committee,,REP,Tannis Villanova,110,15,9,10,76
+Calvert,003-001,REP Cent Committee,,REP,Dale A. Weems,134,18,11,12,93
+Calvert,003-001,REP Cent Committee,,REP,Donna M. Zupancic,116,17,12,10,77
+Calvert,003-003,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,415,112,24,26,253
+Calvert,003-003,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",19,7,1,2,9
+Calvert,003-003,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,225,47,28,24,126
+Calvert,003-003,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,10,4,3,1,2
+Calvert,003-003,Comptroller,,REP,Barry Glassman,491,126,52,35,278
+Calvert,003-003,Attorney General,,REP,Michael Anthony Peroutka,316,84,19,19,194
+Calvert,003-003,Attorney General,,REP,Jim Shalleck,219,49,29,22,119
+Calvert,003-003,U.S. Senator,,REP,Chris Chaffee,294,78,29,17,170
+Calvert,003-003,U.S. Senator,,REP,George Davis,36,10,2,3,21
+Calvert,003-003,U.S. Senator,,REP,Nnabu Eze,10,3,1,1,5
+Calvert,003-003,U.S. Senator,,REP,Lorie R. Friend,37,8,6,3,20
+Calvert,003-003,U.S. Senator,,REP,Reba A. Hawkins,28,7,0,4,17
+Calvert,003-003,U.S. Senator,,REP,Jon McGreevey,13,1,3,2,7
+Calvert,003-003,U.S. Senator,,REP,Joseph Perez,32,9,3,5,15
+Calvert,003-003,U.S. Senator,,REP,Todd A. Puglisi,34,5,3,1,25
+Calvert,003-003,U.S. Senator,,REP,James Tarantin,35,7,3,3,22
+Calvert,003-003,U.S. Senator,,REP,John Thormann,54,16,4,3,31
+Calvert,003-003,U.S. Congress,05,REP,DuVal Cubero,6,1,0,0,5
+Calvert,003-003,U.S. Congress,05,REP,Vanessa Marie Hoffman,33,7,7,2,17
+Calvert,003-003,U.S. Congress,05,REP,Toni Jarboe-Duley,32,11,2,2,17
+Calvert,003-003,U.S. Congress,05,REP,Michael S. Lemon,22,7,1,1,13
+Calvert,003-003,U.S. Congress,05,REP,Chris Palombi,447,115,36,35,261
+Calvert,003-003,U.S. Congress,05,REP,Patrick Lucky Stevens,14,1,1,0,12
+Calvert,003-003,U.S. Congress,05,REP,Tannis Villanova,56,17,2,5,32
+Calvert,003-003,State Senator,27,REP,Al Larsen,266,63,23,17,163
+Calvert,003-003,State Senator,27,REP,Kenneth B. Lee,256,69,26,20,141
+Calvert,003-003,House of Delegates,27C,REP,Mark N. Fisher,472,136,39,32,265
+Calvert,003-003,House of Delegates,27C,REP,Kevin D. Merillat,157,26,23,11,97
+Calvert,003-003,County Commissioner At Large,,REP,Myra Gowans,95,25,11,10,49
+Calvert,003-003,County Commissioner At Large,,REP,"Earl ""Buddy"" Hance",412,113,41,26,232
+Calvert,003-003,County Commissioner At Large,,REP,Paul Harrison,147,32,16,10,89
+Calvert,003-003,County Commissioner At Large,,REP,Todd Ireland,382,101,35,30,216
+Calvert,003-003,County Commissioner,001,REP,Patrick E. Flaherty,109,27,7,5,70
+Calvert,003-003,County Commissioner,001,REP,Mike Hart,247,62,21,13,151
+Calvert,003-003,County Commissioner,001,REP,Steve Jones,266,69,28,30,139
+Calvert,003-003,County Commissioner,002,REP,"Mark C. Cox, Sr.",316,64,26,24,202
+Calvert,003-003,County Commissioner,002,REP,Chris J. Gadway,303,94,32,25,152
+Calvert,003-003,County Commissioner,003,REP,Catherine Grasso,334,91,40,30,173
+Calvert,003-003,County Commissioner,003,REP,Kelly D. McConkey,241,59,19,17,146
+Calvert,003-003,County Commissioner,003,REP,Evan R. Turzanski,63,12,3,4,44
+Calvert,003-003,Treasurer,,REP,Beth Chaaya,198,47,18,18,115
+Calvert,003-003,Treasurer,,REP,Nova Tracy-Soper,389,102,44,22,221
+Calvert,003-003,State's Attorney,,REP,Bob Harvey,488,124,55,35,274
+Calvert,003-003,Register of Wills,,REP,Mark S. Lynch,484,121,54,33,276
+Calvert,003-003,Judge Orphans' Court,,REP,Leslie M. Downs,433,113,44,34,242
+Calvert,003-003,Judge Orphans' Court,,REP,Ted LeBlanc,388,100,41,31,216
+Calvert,003-003,Sheriff,,REP,Ricky Cox,302,73,24,28,177
+Calvert,003-003,Sheriff,,REP,Craig W. Kontra,113,27,11,6,69
+Calvert,003-003,Sheriff,,REP,Dave McDowell,200,54,23,13,110
+Calvert,003-003,Sheriff,,REP,Mike Wilson,72,19,7,9,37
+Calvert,003-003,REP Cent Committee,,REP,Joshua Johnson,245,52,24,16,153
+Calvert,003-003,REP Cent Committee,,REP,Elizabeth C. King,273,75,26,17,155
+Calvert,003-003,REP Cent Committee,,REP,Lisa Lavallee,240,65,19,16,140
+Calvert,003-003,REP Cent Committee,,REP,"James McQueen, Sr.",277,76,24,14,163
+Calvert,003-003,REP Cent Committee,,REP,J. P. Sherkus,220,63,22,13,122
+Calvert,003-003,REP Cent Committee,,REP,Cal Steuart,280,77,25,18,160
+Calvert,003-003,REP Cent Committee,,REP,Tisha L. Stone,215,56,22,10,127
+Calvert,003-003,REP Cent Committee,,REP,Tannis Villanova,246,70,20,16,140
+Calvert,003-003,REP Cent Committee,,REP,Dale A. Weems,334,81,27,23,203
+Calvert,003-003,REP Cent Committee,,REP,Donna M. Zupancic,238,69,24,17,128
+Calvert,003-004,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,219,43,7,12,157
+Calvert,003-004,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",14,4,1,4,5
+Calvert,003-004,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,106,11,9,11,75
+Calvert,003-004,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,7,1,0,2,4
+Calvert,003-004,Comptroller,,REP,Barry Glassman,269,47,14,21,187
+Calvert,003-004,Attorney General,,REP,Michael Anthony Peroutka,172,34,4,9,125
+Calvert,003-004,Attorney General,,REP,Jim Shalleck,126,19,11,13,83
+Calvert,003-004,U.S. Senator,,REP,Chris Chaffee,154,31,6,7,110
+Calvert,003-004,U.S. Senator,,REP,George Davis,14,1,3,3,7
+Calvert,003-004,U.S. Senator,,REP,Nnabu Eze,11,0,2,2,7
+Calvert,003-004,U.S. Senator,,REP,Lorie R. Friend,26,3,1,3,19
+Calvert,003-004,U.S. Senator,,REP,Reba A. Hawkins,15,5,0,2,8
+Calvert,003-004,U.S. Senator,,REP,Jon McGreevey,12,0,0,3,9
+Calvert,003-004,U.S. Senator,,REP,Joseph Perez,17,1,2,0,14
+Calvert,003-004,U.S. Senator,,REP,Todd A. Puglisi,19,0,1,2,16
+Calvert,003-004,U.S. Senator,,REP,James Tarantin,14,6,2,0,6
+Calvert,003-004,U.S. Senator,,REP,John Thormann,28,7,0,0,21
+Calvert,003-004,U.S. Congress,05,REP,DuVal Cubero,10,2,0,1,7
+Calvert,003-004,U.S. Congress,05,REP,Vanessa Marie Hoffman,26,3,0,2,21
+Calvert,003-004,U.S. Congress,05,REP,Toni Jarboe-Duley,15,3,0,0,12
+Calvert,003-004,U.S. Congress,05,REP,Michael S. Lemon,16,5,1,1,9
+Calvert,003-004,U.S. Congress,05,REP,Chris Palombi,204,40,13,13,138
+Calvert,003-004,U.S. Congress,05,REP,Patrick Lucky Stevens,10,0,0,1,9
+Calvert,003-004,U.S. Congress,05,REP,Tannis Villanova,29,3,3,2,21
+Calvert,003-004,State Senator,27,REP,Al Larsen,132,22,2,14,94
+Calvert,003-004,State Senator,27,REP,Kenneth B. Lee,151,21,13,8,109
+Calvert,003-004,County Commissioner At Large,,REP,Myra Gowans,46,8,3,1,34
+Calvert,003-004,County Commissioner At Large,,REP,"Earl ""Buddy"" Hance",205,34,15,19,137
+Calvert,003-004,County Commissioner At Large,,REP,Paul Harrison,91,18,3,1,69
+Calvert,003-004,County Commissioner At Large,,REP,Todd Ireland,188,33,8,15,132
+Calvert,003-004,County Commissioner,001,REP,Patrick E. Flaherty,79,8,2,11,58
+Calvert,003-004,County Commissioner,001,REP,Mike Hart,121,22,6,8,85
+Calvert,003-004,County Commissioner,001,REP,Steve Jones,117,24,9,5,79
+Calvert,003-004,County Commissioner,002,REP,"Mark C. Cox, Sr.",156,20,10,6,120
+Calvert,003-004,County Commissioner,002,REP,Chris J. Gadway,165,38,7,15,105
+Calvert,003-004,County Commissioner,003,REP,Catherine Grasso,170,31,8,16,115
+Calvert,003-004,County Commissioner,003,REP,Kelly D. McConkey,123,24,7,8,84
+Calvert,003-004,County Commissioner,003,REP,Evan R. Turzanski,31,2,1,0,28
+Calvert,003-004,Treasurer,,REP,Beth Chaaya,119,14,1,7,97
+Calvert,003-004,Treasurer,,REP,Nova Tracy-Soper,192,41,14,17,120
+Calvert,003-004,State's Attorney,,REP,Bob Harvey,269,45,15,20,189
+Calvert,003-004,Register of Wills,,REP,Mark S. Lynch,262,42,15,20,185
+Calvert,003-004,Judge Orphans' Court,,REP,Leslie M. Downs,251,42,14,17,178
+Calvert,003-004,Judge Orphans' Court,,REP,Ted LeBlanc,217,37,13,14,153
+Calvert,003-004,Sheriff,,REP,Ricky Cox,115,25,4,7,79
+Calvert,003-004,Sheriff,,REP,Craig W. Kontra,89,13,7,13,56
+Calvert,003-004,Sheriff,,REP,Dave McDowell,105,20,5,6,74
+Calvert,003-004,Sheriff,,REP,Mike Wilson,47,6,3,2,36
+Calvert,003-004,REP Cent Committee,,REP,Joshua Johnson,140,25,5,11,99
+Calvert,003-004,REP Cent Committee,,REP,Elizabeth C. King,151,20,7,11,113
+Calvert,003-004,REP Cent Committee,,REP,Lisa Lavallee,135,21,7,9,98
+Calvert,003-004,REP Cent Committee,,REP,"James McQueen, Sr.",157,28,6,10,113
+Calvert,003-004,REP Cent Committee,,REP,J. P. Sherkus,121,23,6,8,84
+Calvert,003-004,REP Cent Committee,,REP,Cal Steuart,155,34,7,10,104
+Calvert,003-004,REP Cent Committee,,REP,Tisha L. Stone,136,22,6,7,101
+Calvert,003-004,REP Cent Committee,,REP,Tannis Villanova,112,15,7,8,82
+Calvert,003-004,REP Cent Committee,,REP,Dale A. Weems,171,26,8,15,122
+Calvert,003-004,REP Cent Committee,,REP,Donna M. Zupancic,119,16,6,11,86
+Calvert,003-005,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,240,52,24,22,142
+Calvert,003-005,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",12,3,3,1,5
+Calvert,003-005,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,165,37,21,17,90
+Calvert,003-005,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,11,2,3,1,5
+Calvert,003-005,Comptroller,,REP,Barry Glassman,317,72,40,26,179
+Calvert,003-005,Attorney General,,REP,Michael Anthony Peroutka,202,49,19,14,120
+Calvert,003-005,Attorney General,,REP,Jim Shalleck,142,31,20,11,80
+Calvert,003-005,U.S. Senator,,REP,Chris Chaffee,137,37,11,8,81
+Calvert,003-005,U.S. Senator,,REP,George Davis,19,1,4,1,13
+Calvert,003-005,U.S. Senator,,REP,Nnabu Eze,12,1,2,0,9
+Calvert,003-005,U.S. Senator,,REP,Lorie R. Friend,32,5,10,3,14
+Calvert,003-005,U.S. Senator,,REP,Reba A. Hawkins,19,4,4,3,8
+Calvert,003-005,U.S. Senator,,REP,Jon McGreevey,15,5,1,1,8
+Calvert,003-005,U.S. Senator,,REP,Joseph Perez,29,8,2,3,16
+Calvert,003-005,U.S. Senator,,REP,Todd A. Puglisi,29,7,4,1,17
+Calvert,003-005,U.S. Senator,,REP,James Tarantin,24,6,3,0,15
+Calvert,003-005,U.S. Senator,,REP,John Thormann,31,5,4,3,19
+Calvert,003-005,U.S. Congress,05,REP,DuVal Cubero,5,0,0,1,4
+Calvert,003-005,U.S. Congress,05,REP,Vanessa Marie Hoffman,25,3,6,3,13
+Calvert,003-005,U.S. Congress,05,REP,Toni Jarboe-Duley,12,3,3,1,5
+Calvert,003-005,U.S. Congress,05,REP,Michael S. Lemon,15,3,2,1,9
+Calvert,003-005,U.S. Congress,05,REP,Chris Palombi,269,73,33,15,148
+Calvert,003-005,U.S. Congress,05,REP,Patrick Lucky Stevens,8,1,1,1,5
+Calvert,003-005,U.S. Congress,05,REP,Tannis Villanova,43,6,2,4,31
+Calvert,003-005,State Senator,27,REP,Al Larsen,173,55,18,10,90
+Calvert,003-005,State Senator,27,REP,Kenneth B. Lee,151,25,20,13,93
+Calvert,003-005,County Commissioner At Large,,REP,Myra Gowans,79,15,13,11,40
+Calvert,003-005,County Commissioner At Large,,REP,"Earl ""Buddy"" Hance",261,60,30,29,142
+Calvert,003-005,County Commissioner At Large,,REP,Paul Harrison,116,24,14,8,70
+Calvert,003-005,County Commissioner At Large,,REP,Todd Ireland,209,50,30,18,111
+Calvert,003-005,County Commissioner,001,REP,Patrick E. Flaherty,81,12,15,6,48
+Calvert,003-005,County Commissioner,001,REP,Mike Hart,169,37,16,20,96
+Calvert,003-005,County Commissioner,001,REP,Steve Jones,131,39,17,11,64
+Calvert,003-005,County Commissioner,002,REP,"Mark C. Cox, Sr.",199,45,21,11,122
+Calvert,003-005,County Commissioner,002,REP,Chris J. Gadway,195,44,29,29,93
+Calvert,003-005,County Commissioner,003,REP,Catherine Grasso,215,47,33,21,114
+Calvert,003-005,County Commissioner,003,REP,Kelly D. McConkey,126,31,7,11,77
+Calvert,003-005,County Commissioner,003,REP,Evan R. Turzanski,61,9,10,8,34
+Calvert,003-005,Treasurer,,REP,Beth Chaaya,117,28,10,7,72
+Calvert,003-005,Treasurer,,REP,Nova Tracy-Soper,244,55,37,27,125
+Calvert,003-005,State's Attorney,,REP,Bob Harvey,327,81,44,28,174
+Calvert,003-005,Register of Wills,,REP,Mark S. Lynch,319,78,42,27,172
+Calvert,003-005,Judge Orphans' Court,,REP,Leslie M. Downs,279,70,39,22,148
+Calvert,003-005,Judge Orphans' Court,,REP,Ted LeBlanc,272,65,37,20,150
+Calvert,003-005,Sheriff,,REP,Ricky Cox,183,46,23,18,96
+Calvert,003-005,Sheriff,,REP,Craig W. Kontra,83,11,6,8,58
+Calvert,003-005,Sheriff,,REP,Dave McDowell,137,32,18,12,75
+Calvert,003-005,Sheriff,,REP,Mike Wilson,35,7,6,6,16
+Calvert,003-005,REP Cent Committee,,REP,Joshua Johnson,150,37,15,7,91
+Calvert,003-005,REP Cent Committee,,REP,Elizabeth C. King,175,44,18,9,104
+Calvert,003-005,REP Cent Committee,,REP,Lisa Lavallee,143,38,14,6,85
+Calvert,003-005,REP Cent Committee,,REP,"James McQueen, Sr.",159,41,11,10,97
+Calvert,003-005,REP Cent Committee,,REP,J. P. Sherkus,128,30,17,6,75
+Calvert,003-005,REP Cent Committee,,REP,Cal Steuart,181,47,16,14,104
+Calvert,003-005,REP Cent Committee,,REP,Tisha L. Stone,138,37,14,6,81
+Calvert,003-005,REP Cent Committee,,REP,Tannis Villanova,168,40,15,10,103
+Calvert,003-005,REP Cent Committee,,REP,Dale A. Weems,179,47,17,11,104
+Calvert,003-005,REP Cent Committee,,REP,Donna M. Zupancic,153,37,19,9,88
+Calvert,003-006,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,390,100,32,25,233
+Calvert,003-006,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",24,5,7,3,9
+Calvert,003-006,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,278,55,52,43,128
+Calvert,003-006,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,10,3,4,1,2
+Calvert,003-006,Comptroller,,REP,Barry Glassman,499,124,73,52,250
+Calvert,003-006,Attorney General,,REP,Michael Anthony Peroutka,320,85,38,22,175
+Calvert,003-006,Attorney General,,REP,Jim Shalleck,224,50,37,33,104
+Calvert,003-006,U.S. Senator,,REP,Chris Chaffee,261,77,29,19,136
+Calvert,003-006,U.S. Senator,,REP,George Davis,32,10,4,2,16
+Calvert,003-006,U.S. Senator,,REP,Nnabu Eze,17,1,2,1,13
+Calvert,003-006,U.S. Senator,,REP,Lorie R. Friend,46,7,4,7,28
+Calvert,003-006,U.S. Senator,,REP,Reba A. Hawkins,20,9,2,1,8
+Calvert,003-006,U.S. Senator,,REP,Jon McGreevey,21,4,1,2,14
+Calvert,003-006,U.S. Senator,,REP,Joseph Perez,41,6,9,10,16
+Calvert,003-006,U.S. Senator,,REP,Todd A. Puglisi,41,9,6,4,22
+Calvert,003-006,U.S. Senator,,REP,James Tarantin,53,15,7,5,26
+Calvert,003-006,U.S. Senator,,REP,John Thormann,51,10,12,8,21
+Calvert,003-006,U.S. Congress,05,REP,DuVal Cubero,9,3,4,0,2
+Calvert,003-006,U.S. Congress,05,REP,Vanessa Marie Hoffman,26,6,2,2,16
+Calvert,003-006,U.S. Congress,05,REP,Toni Jarboe-Duley,35,9,8,2,16
+Calvert,003-006,U.S. Congress,05,REP,Michael S. Lemon,18,2,0,1,15
+Calvert,003-006,U.S. Congress,05,REP,Chris Palombi,427,105,46,39,237
+Calvert,003-006,U.S. Congress,05,REP,Patrick Lucky Stevens,11,3,2,1,5
+Calvert,003-006,U.S. Congress,05,REP,Tannis Villanova,95,24,14,14,43
+Calvert,003-006,State Senator,27,REP,Al Larsen,272,70,29,27,146
+Calvert,003-006,State Senator,27,REP,Kenneth B. Lee,285,65,45,29,146
+Calvert,003-006,County Commissioner At Large,,REP,Myra Gowans,157,38,22,23,74
+Calvert,003-006,County Commissioner At Large,,REP,"Earl ""Buddy"" Hance",441,111,60,46,224
+Calvert,003-006,County Commissioner At Large,,REP,Paul Harrison,138,34,13,10,81
+Calvert,003-006,County Commissioner At Large,,REP,Todd Ireland,359,88,41,32,198
+Calvert,003-006,County Commissioner,001,REP,Patrick E. Flaherty,105,31,14,18,42
+Calvert,003-006,County Commissioner,001,REP,Mike Hart,287,68,38,26,155
+Calvert,003-006,County Commissioner,001,REP,Steve Jones,248,56,29,19,144
+Calvert,003-006,County Commissioner,002,REP,"Mark C. Cox, Sr.",290,72,34,23,161
+Calvert,003-006,County Commissioner,002,REP,Chris J. Gadway,360,86,51,38,185
+Calvert,003-006,County Commissioner,003,REP,Catherine Grasso,437,100,77,39,221
+Calvert,003-006,County Commissioner,003,REP,Kelly D. McConkey,188,49,12,16,111
+Calvert,003-006,County Commissioner,003,REP,Evan R. Turzanski,68,15,5,13,35
+Calvert,003-006,Treasurer,,REP,Beth Chaaya,186,40,20,20,106
+Calvert,003-006,Treasurer,,REP,Nova Tracy-Soper,414,107,53,41,213
+Calvert,003-006,State's Attorney,,REP,Bob Harvey,498,124,72,49,253
+Calvert,003-006,Register of Wills,,REP,Mark S. Lynch,481,116,67,48,250
+Calvert,003-006,Judge Orphans' Court,,REP,Leslie M. Downs,462,118,67,47,230
+Calvert,003-006,Judge Orphans' Court,,REP,Ted LeBlanc,403,95,58,40,210
+Calvert,003-006,Sheriff,,REP,Ricky Cox,287,77,29,25,156
+Calvert,003-006,Sheriff,,REP,Craig W. Kontra,121,33,17,13,58
+Calvert,003-006,Sheriff,,REP,Dave McDowell,223,41,35,26,121
+Calvert,003-006,Sheriff,,REP,Mike Wilson,79,16,12,9,42
+Calvert,003-006,REP Cent Committee,,REP,Joshua Johnson,232,63,31,22,116
+Calvert,003-006,REP Cent Committee,,REP,Elizabeth C. King,286,75,38,33,140
+Calvert,003-006,REP Cent Committee,,REP,Lisa Lavallee,260,74,31,30,125
+Calvert,003-006,REP Cent Committee,,REP,"James McQueen, Sr.",249,75,33,24,117
+Calvert,003-006,REP Cent Committee,,REP,J. P. Sherkus,238,69,30,15,124
+Calvert,003-006,REP Cent Committee,,REP,Cal Steuart,299,80,38,34,147
+Calvert,003-006,REP Cent Committee,,REP,Tisha L. Stone,235,68,29,27,111
+Calvert,003-006,REP Cent Committee,,REP,Tannis Villanova,292,73,45,31,143
+Calvert,003-006,REP Cent Committee,,REP,Dale A. Weems,325,94,40,29,162
+Calvert,003-006,REP Cent Committee,,REP,Donna M. Zupancic,255,74,38,27,116
+Calvert,003-007,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,259,76,21,21,141
+Calvert,003-007,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",15,3,5,3,4
+Calvert,003-007,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,198,45,27,32,94
+Calvert,003-007,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,9,3,1,2,3
+Calvert,003-007,Comptroller,,REP,Barry Glassman,370,95,43,48,184
+Calvert,003-007,Attorney General,,REP,Michael Anthony Peroutka,238,66,15,21,136
+Calvert,003-007,Attorney General,,REP,Jim Shalleck,150,37,20,24,69
+Calvert,003-007,U.S. Senator,,REP,Chris Chaffee,165,42,16,23,84
+Calvert,003-007,U.S. Senator,,REP,George Davis,24,6,1,2,15
+Calvert,003-007,U.S. Senator,,REP,Nnabu Eze,25,4,1,0,20
+Calvert,003-007,U.S. Senator,,REP,Lorie R. Friend,35,7,5,1,22
+Calvert,003-007,U.S. Senator,,REP,Reba A. Hawkins,27,5,4,6,12
+Calvert,003-007,U.S. Senator,,REP,Jon McGreevey,22,10,0,2,10
+Calvert,003-007,U.S. Senator,,REP,Joseph Perez,19,7,0,2,10
+Calvert,003-007,U.S. Senator,,REP,Todd A. Puglisi,29,12,2,2,13
+Calvert,003-007,U.S. Senator,,REP,James Tarantin,31,14,6,5,6
+Calvert,003-007,U.S. Senator,,REP,John Thormann,39,6,6,3,24
+Calvert,003-007,U.S. Congress,05,REP,DuVal Cubero,9,2,0,3,4
+Calvert,003-007,U.S. Congress,05,REP,Vanessa Marie Hoffman,26,3,1,1,21
+Calvert,003-007,U.S. Congress,05,REP,Toni Jarboe-Duley,17,6,2,2,7
+Calvert,003-007,U.S. Congress,05,REP,Michael S. Lemon,12,4,2,1,5
+Calvert,003-007,U.S. Congress,05,REP,Chris Palombi,321,84,40,38,159
+Calvert,003-007,U.S. Congress,05,REP,Patrick Lucky Stevens,14,4,1,1,8
+Calvert,003-007,U.S. Congress,05,REP,Tannis Villanova,40,15,3,4,18
+Calvert,003-007,State Senator,27,REP,Al Larsen,196,58,17,25,96
+Calvert,003-007,State Senator,27,REP,Kenneth B. Lee,184,43,18,21,102
+Calvert,003-007,County Commissioner At Large,,REP,Myra Gowans,109,32,12,19,46
+Calvert,003-007,County Commissioner At Large,,REP,"Earl ""Buddy"" Hance",308,81,34,39,154
+Calvert,003-007,County Commissioner At Large,,REP,Paul Harrison,117,39,12,10,56
+Calvert,003-007,County Commissioner At Large,,REP,Todd Ireland,229,59,23,20,127
+Calvert,003-007,County Commissioner,001,REP,Patrick E. Flaherty,93,33,8,7,45
+Calvert,003-007,County Commissioner,001,REP,Mike Hart,189,53,23,30,83
+Calvert,003-007,County Commissioner,001,REP,Steve Jones,140,28,14,17,81
+Calvert,003-007,County Commissioner,002,REP,"Mark C. Cox, Sr.",195,49,16,28,102
+Calvert,003-007,County Commissioner,002,REP,Chris J. Gadway,242,66,32,28,116
+Calvert,003-007,County Commissioner,003,REP,Catherine Grasso,279,90,34,25,130
+Calvert,003-007,County Commissioner,003,REP,Kelly D. McConkey,129,25,15,15,74
+Calvert,003-007,County Commissioner,003,REP,Evan R. Turzanski,58,9,3,17,29
+Calvert,003-007,Treasurer,,REP,Beth Chaaya,132,40,12,12,68
+Calvert,003-007,Treasurer,,REP,Nova Tracy-Soper,274,74,29,32,139
+Calvert,003-007,State's Attorney,,REP,Bob Harvey,377,101,41,52,183
+Calvert,003-007,Register of Wills,,REP,Mark S. Lynch,365,99,40,48,178
+Calvert,003-007,Judge Orphans' Court,,REP,Leslie M. Downs,346,94,38,43,171
+Calvert,003-007,Judge Orphans' Court,,REP,Ted LeBlanc,298,80,32,35,151
+Calvert,003-007,Sheriff,,REP,Ricky Cox,171,43,18,16,94
+Calvert,003-007,Sheriff,,REP,Craig W. Kontra,79,25,6,11,37
+Calvert,003-007,Sheriff,,REP,Dave McDowell,191,54,26,26,85
+Calvert,003-007,Sheriff,,REP,Mike Wilson,47,8,4,7,28
+Calvert,003-007,REP Cent Committee,,REP,Joshua Johnson,181,51,18,22,90
+Calvert,003-007,REP Cent Committee,,REP,Elizabeth C. King,214,61,21,22,110
+Calvert,003-007,REP Cent Committee,,REP,Lisa Lavallee,189,54,20,25,90
+Calvert,003-007,REP Cent Committee,,REP,"James McQueen, Sr.",205,60,21,25,99
+Calvert,003-007,REP Cent Committee,,REP,J. P. Sherkus,193,51,19,24,99
+Calvert,003-007,REP Cent Committee,,REP,Cal Steuart,213,61,21,20,111
+Calvert,003-007,REP Cent Committee,,REP,Tisha L. Stone,162,44,18,19,81
+Calvert,003-007,REP Cent Committee,,REP,Tannis Villanova,181,58,21,21,81
+Calvert,003-007,REP Cent Committee,,REP,Dale A. Weems,212,63,19,24,106
+Calvert,003-007,REP Cent Committee,,REP,Donna M. Zupancic,185,49,23,23,90
+Calvert,003-008,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,199,30,24,13,132
+Calvert,003-008,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",13,3,1,1,8
+Calvert,003-008,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,162,23,14,13,112
+Calvert,003-008,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,9,3,1,0,5
+Calvert,003-008,Comptroller,,REP,Barry Glassman,278,39,32,19,188
+Calvert,003-008,Attorney General,,REP,Michael Anthony Peroutka,165,27,17,14,107
+Calvert,003-008,Attorney General,,REP,Jim Shalleck,138,20,15,6,97
+Calvert,003-008,U.S. Senator,,REP,Chris Chaffee,124,27,16,3,78
+Calvert,003-008,U.S. Senator,,REP,George Davis,17,3,1,1,12
+Calvert,003-008,U.S. Senator,,REP,Nnabu Eze,10,1,0,0,9
+Calvert,003-008,U.S. Senator,,REP,Lorie R. Friend,29,0,6,2,21
+Calvert,003-008,U.S. Senator,,REP,Reba A. Hawkins,14,1,1,2,10
+Calvert,003-008,U.S. Senator,,REP,Jon McGreevey,15,0,0,1,14
+Calvert,003-008,U.S. Senator,,REP,Joseph Perez,15,3,0,2,10
+Calvert,003-008,U.S. Senator,,REP,Todd A. Puglisi,29,2,4,2,21
+Calvert,003-008,U.S. Senator,,REP,James Tarantin,27,4,6,4,13
+Calvert,003-008,U.S. Senator,,REP,John Thormann,46,3,4,5,34
+Calvert,003-008,U.S. Congress,05,REP,DuVal Cubero,7,1,2,0,4
+Calvert,003-008,U.S. Congress,05,REP,Vanessa Marie Hoffman,25,2,2,3,18
+Calvert,003-008,U.S. Congress,05,REP,Toni Jarboe-Duley,10,1,1,0,8
+Calvert,003-008,U.S. Congress,05,REP,Michael S. Lemon,13,0,0,3,10
+Calvert,003-008,U.S. Congress,05,REP,Chris Palombi,238,40,25,12,161
+Calvert,003-008,U.S. Congress,05,REP,Patrick Lucky Stevens,14,2,1,1,10
+Calvert,003-008,U.S. Congress,05,REP,Tannis Villanova,36,7,3,5,21
+Calvert,003-008,State Senator,27,REP,Al Larsen,148,14,21,9,104
+Calvert,003-008,State Senator,27,REP,Kenneth B. Lee,138,25,16,11,86
+Calvert,003-008,County Commissioner At Large,,REP,Myra Gowans,59,8,9,6,36
+Calvert,003-008,County Commissioner At Large,,REP,"Earl ""Buddy"" Hance",221,38,28,13,142
+Calvert,003-008,County Commissioner At Large,,REP,Paul Harrison,106,8,9,6,83
+Calvert,003-008,County Commissioner At Large,,REP,Todd Ireland,217,35,22,18,142
+Calvert,003-008,County Commissioner,001,REP,Patrick E. Flaherty,65,10,9,4,42
+Calvert,003-008,County Commissioner,001,REP,Mike Hart,140,24,12,8,96
+Calvert,003-008,County Commissioner,001,REP,Steve Jones,155,24,20,13,98
+Calvert,003-008,County Commissioner,002,REP,"Mark C. Cox, Sr.",162,27,16,7,112
+Calvert,003-008,County Commissioner,002,REP,Chris J. Gadway,185,28,25,15,117
+Calvert,003-008,County Commissioner,003,REP,Catherine Grasso,175,33,20,11,111
+Calvert,003-008,County Commissioner,003,REP,Kelly D. McConkey,142,16,15,12,99
+Calvert,003-008,County Commissioner,003,REP,Evan R. Turzanski,53,8,7,3,35
+Calvert,003-008,Treasurer,,REP,Beth Chaaya,112,18,10,4,80
+Calvert,003-008,Treasurer,,REP,Nova Tracy-Soper,211,35,28,20,128
+Calvert,003-008,State's Attorney,,REP,Bob Harvey,278,41,33,15,189
+Calvert,003-008,Register of Wills,,REP,Mark S. Lynch,265,36,33,16,180
+Calvert,003-008,Judge Orphans' Court,,REP,Leslie M. Downs,248,37,27,16,168
+Calvert,003-008,Judge Orphans' Court,,REP,Ted LeBlanc,224,29,30,15,150
+Calvert,003-008,Sheriff,,REP,Ricky Cox,180,27,18,6,129
+Calvert,003-008,Sheriff,,REP,Craig W. Kontra,80,14,10,13,43
+Calvert,003-008,Sheriff,,REP,Dave McDowell,93,13,13,6,61
+Calvert,003-008,Sheriff,,REP,Mike Wilson,42,6,3,5,28
+Calvert,003-008,REP Cent Committee,,REP,Joshua Johnson,139,16,18,6,99
+Calvert,003-008,REP Cent Committee,,REP,Elizabeth C. King,171,21,20,11,119
+Calvert,003-008,REP Cent Committee,,REP,Lisa Lavallee,142,18,14,10,100
+Calvert,003-008,REP Cent Committee,,REP,"James McQueen, Sr.",150,19,19,9,103
+Calvert,003-008,REP Cent Committee,,REP,J. P. Sherkus,124,16,15,9,84
+Calvert,003-008,REP Cent Committee,,REP,Cal Steuart,180,24,22,16,118
+Calvert,003-008,REP Cent Committee,,REP,Tisha L. Stone,127,16,15,11,85
+Calvert,003-008,REP Cent Committee,,REP,Tannis Villanova,151,25,16,13,97
+Calvert,003-008,REP Cent Committee,,REP,Dale A. Weems,190,25,18,15,132
+Calvert,003-008,REP Cent Committee,,REP,Donna M. Zupancic,138,16,22,9,91
+Calvert,001-001,Board of Ed at Large,,NPA,Scott M. Devine,107,22,16,13,56
+Calvert,001-001,Board of Ed at Large,,NPA,Scott Fowler,179,15,59,23,82
+Calvert,001-001,Board of Ed at Large,,NPA,Lisa Grenis,278,61,53,44,120
+Calvert,001-001,Board of Ed at Large,,NPA,"Christina ""Tina"" Hall",203,27,55,41,80
+Calvert,001-001,Board of Ed at Large,,NPA,Camille T. Khaleesi,298,51,85,68,94
+Calvert,001-001,Board of Ed at Large,,NPA,Joseph L. Marchio,137,19,31,14,73
+Calvert,001-001,Board of Ed at Large,,NPA,Tracy H. McGuire,355,57,110,68,120
+Calvert,001-001,Board of Ed at Large,,NPA,Jana Post,143,28,33,18,64
+Calvert,001-001,Board of Ed at Large,,NPA,Damien Lee Villanova,141,27,32,18,64
+Calvert,001-002,Board of Ed at Large,,NPA,Scott M. Devine,55,14,8,4,29
+Calvert,001-002,Board of Ed at Large,,NPA,Scott Fowler,99,21,18,14,46
+Calvert,001-002,Board of Ed at Large,,NPA,Lisa Grenis,152,46,30,9,67
+Calvert,001-002,Board of Ed at Large,,NPA,"Christina ""Tina"" Hall",116,16,25,16,59
+Calvert,001-002,Board of Ed at Large,,NPA,Camille T. Khaleesi,157,26,45,34,52
+Calvert,001-002,Board of Ed at Large,,NPA,Joseph L. Marchio,75,16,13,6,40
+Calvert,001-002,Board of Ed at Large,,NPA,Tracy H. McGuire,189,35,52,36,66
+Calvert,001-002,Board of Ed at Large,,NPA,Jana Post,129,32,17,8,72
+Calvert,001-002,Board of Ed at Large,,NPA,Damien Lee Villanova,111,14,14,14,69
+Calvert,001-003,Board of Ed at Large,,NPA,Scott M. Devine,63,10,12,1,40
+Calvert,001-003,Board of Ed at Large,,NPA,Scott Fowler,124,20,14,9,81
+Calvert,001-003,Board of Ed at Large,,NPA,Lisa Grenis,198,38,27,19,114
+Calvert,001-003,Board of Ed at Large,,NPA,"Christina ""Tina"" Hall",113,18,21,19,55
+Calvert,001-003,Board of Ed at Large,,NPA,Camille T. Khaleesi,178,23,44,39,72
+Calvert,001-003,Board of Ed at Large,,NPA,Joseph L. Marchio,96,19,9,7,61
+Calvert,001-003,Board of Ed at Large,,NPA,Tracy H. McGuire,235,39,44,46,106
+Calvert,001-003,Board of Ed at Large,,NPA,Jana Post,149,22,19,16,92
+Calvert,001-003,Board of Ed at Large,,NPA,Damien Lee Villanova,80,21,9,6,44
+Calvert,001-004,Board of Ed at Large,,NPA,Scott M. Devine,154,27,15,10,102
+Calvert,001-004,Board of Ed at Large,,NPA,Scott Fowler,211,36,30,15,130
+Calvert,001-004,Board of Ed at Large,,NPA,Lisa Grenis,377,106,36,31,204
+Calvert,001-004,Board of Ed at Large,,NPA,"Christina ""Tina"" Hall",179,33,29,18,99
+Calvert,001-004,Board of Ed at Large,,NPA,Camille T. Khaleesi,243,54,51,40,98
+Calvert,001-004,Board of Ed at Large,,NPA,Joseph L. Marchio,188,52,11,10,115
+Calvert,001-004,Board of Ed at Large,,NPA,Tracy H. McGuire,328,59,78,49,142
+Calvert,001-004,Board of Ed at Large,,NPA,Jana Post,280,90,27,21,142
+Calvert,001-004,Board of Ed at Large,,NPA,Damien Lee Villanova,166,37,15,15,99
+Calvert,001-005,Board of Ed at Large,,NPA,Scott M. Devine,71,15,5,6,45
+Calvert,001-005,Board of Ed at Large,,NPA,Scott Fowler,105,20,17,7,61
+Calvert,001-005,Board of Ed at Large,,NPA,Lisa Grenis,140,43,19,17,61
+Calvert,001-005,Board of Ed at Large,,NPA,"Christina ""Tina"" Hall",104,17,27,15,45
+Calvert,001-005,Board of Ed at Large,,NPA,Camille T. Khaleesi,196,42,42,42,70
+Calvert,001-005,Board of Ed at Large,,NPA,Joseph L. Marchio,100,25,8,9,58
+Calvert,001-005,Board of Ed at Large,,NPA,Tracy H. McGuire,208,40,51,27,90
+Calvert,001-005,Board of Ed at Large,,NPA,Jana Post,128,40,14,13,61
+Calvert,001-005,Board of Ed at Large,,NPA,Damien Lee Villanova,130,29,12,8,81
+Calvert,001-006,Board of Ed at Large,,NPA,Scott M. Devine,65,12,6,8,39
+Calvert,001-006,Board of Ed at Large,,NPA,Scott Fowler,129,45,8,11,65
+Calvert,001-006,Board of Ed at Large,,NPA,Lisa Grenis,161,40,21,27,73
+Calvert,001-006,Board of Ed at Large,,NPA,"Christina ""Tina"" Hall",133,35,13,17,68
+Calvert,001-006,Board of Ed at Large,,NPA,Camille T. Khaleesi,196,59,39,28,70
+Calvert,001-006,Board of Ed at Large,,NPA,Joseph L. Marchio,108,32,9,11,56
+Calvert,001-006,Board of Ed at Large,,NPA,Tracy H. McGuire,187,69,34,28,56
+Calvert,001-006,Board of Ed at Large,,NPA,Jana Post,136,27,22,12,75
+Calvert,001-006,Board of Ed at Large,,NPA,Damien Lee Villanova,117,19,13,7,78
+Calvert,001-007,Board of Ed at Large,,NPA,Scott M. Devine,57,11,3,7,36
+Calvert,001-007,Board of Ed at Large,,NPA,Scott Fowler,127,18,15,6,88
+Calvert,001-007,Board of Ed at Large,,NPA,Lisa Grenis,156,37,16,20,83
+Calvert,001-007,Board of Ed at Large,,NPA,"Christina ""Tina"" Hall",135,21,22,14,78
+Calvert,001-007,Board of Ed at Large,,NPA,Camille T. Khaleesi,169,30,31,36,72
+Calvert,001-007,Board of Ed at Large,,NPA,Joseph L. Marchio,117,24,3,6,84
+Calvert,001-007,Board of Ed at Large,,NPA,Tracy H. McGuire,245,40,48,34,123
+Calvert,001-007,Board of Ed at Large,,NPA,Jana Post,127,26,13,9,79
+Calvert,001-007,Board of Ed at Large,,NPA,Damien Lee Villanova,102,22,9,12,59
+Calvert,002-001,Board of Ed at Large,,NPA,Scott M. Devine,59,12,8,4,35
+Calvert,002-001,Board of Ed at Large,,NPA,Scott Fowler,104,20,17,7,60
+Calvert,002-001,Board of Ed at Large,,NPA,Lisa Grenis,192,44,22,17,109
+Calvert,002-001,Board of Ed at Large,,NPA,"Christina ""Tina"" Hall",97,19,16,10,52
+Calvert,002-001,Board of Ed at Large,,NPA,Camille T. Khaleesi,141,34,34,30,43
+Calvert,002-001,Board of Ed at Large,,NPA,Joseph L. Marchio,82,9,18,8,47
+Calvert,002-001,Board of Ed at Large,,NPA,Tracy H. McGuire,190,39,47,33,71
+Calvert,002-001,Board of Ed at Large,,NPA,Jana Post,145,41,19,8,77
+Calvert,002-001,Board of Ed at Large,,NPA,Damien Lee Villanova,94,21,9,8,56
+Calvert,002-002,Board of Ed at Large,,NPA,Scott M. Devine,80,21,10,2,47
+Calvert,002-002,Board of Ed at Large,,NPA,Scott Fowler,189,35,27,13,114
+Calvert,002-002,Board of Ed at Large,,NPA,Lisa Grenis,258,73,32,28,125
+Calvert,002-002,Board of Ed at Large,,NPA,"Christina ""Tina"" Hall",143,29,27,9,78
+Calvert,002-002,Board of Ed at Large,,NPA,Camille T. Khaleesi,141,37,30,19,55
+Calvert,002-002,Board of Ed at Large,,NPA,Joseph L. Marchio,104,22,9,15,58
+Calvert,002-002,Board of Ed at Large,,NPA,Tracy H. McGuire,253,55,61,26,111
+Calvert,002-002,Board of Ed at Large,,NPA,Jana Post,187,38,24,13,112
+Calvert,002-002,Board of Ed at Large,,NPA,Damien Lee Villanova,102,20,9,16,57
+Calvert,002-003,Board of Ed at Large,,NPA,Scott M. Devine,244,49,41,22,132
+Calvert,002-003,Board of Ed at Large,,NPA,Scott Fowler,365,65,71,44,185
+Calvert,002-003,Board of Ed at Large,,NPA,Lisa Grenis,1050,268,159,124,499
+Calvert,002-003,Board of Ed at Large,,NPA,"Christina ""Tina"" Hall",278,36,69,45,128
+Calvert,002-003,Board of Ed at Large,,NPA,Camille T. Khaleesi,500,130,129,92,149
+Calvert,002-003,Board of Ed at Large,,NPA,Joseph L. Marchio,252,78,26,27,121
+Calvert,002-003,Board of Ed at Large,,NPA,Tracy H. McGuire,673,141,180,102,250
+Calvert,002-003,Board of Ed at Large,,NPA,Jana Post,596,162,67,51,316
+Calvert,002-003,Board of Ed at Large,,NPA,Damien Lee Villanova,282,63,52,35,132
+Calvert,002-004,Board of Ed at Large,,NPA,Scott M. Devine,72,24,8,3,37
+Calvert,002-004,Board of Ed at Large,,NPA,Scott Fowler,158,40,31,18,69
+Calvert,002-004,Board of Ed at Large,,NPA,Lisa Grenis,226,55,36,23,112
+Calvert,002-004,Board of Ed at Large,,NPA,"Christina ""Tina"" Hall",124,30,29,19,46
+Calvert,002-004,Board of Ed at Large,,NPA,Camille T. Khaleesi,246,54,67,37,88
+Calvert,002-004,Board of Ed at Large,,NPA,Joseph L. Marchio,92,27,19,8,38
+Calvert,002-004,Board of Ed at Large,,NPA,Tracy H. McGuire,326,67,91,48,120
+Calvert,002-004,Board of Ed at Large,,NPA,Jana Post,156,40,18,16,82
+Calvert,002-004,Board of Ed at Large,,NPA,Damien Lee Villanova,105,25,17,6,57
+Calvert,002-005,Board of Ed at Large,,NPA,Scott M. Devine,91,18,11,13,49
+Calvert,002-005,Board of Ed at Large,,NPA,Scott Fowler,144,21,29,16,78
+Calvert,002-005,Board of Ed at Large,,NPA,Lisa Grenis,336,73,33,38,192
+Calvert,002-005,Board of Ed at Large,,NPA,"Christina ""Tina"" Hall",125,29,34,15,47
+Calvert,002-005,Board of Ed at Large,,NPA,Camille T. Khaleesi,188,41,33,42,72
+Calvert,002-005,Board of Ed at Large,,NPA,Joseph L. Marchio,124,29,9,10,76
+Calvert,002-005,Board of Ed at Large,,NPA,Tracy H. McGuire,274,47,54,52,121
+Calvert,002-005,Board of Ed at Large,,NPA,Jana Post,224,45,21,21,137
+Calvert,002-005,Board of Ed at Large,,NPA,Damien Lee Villanova,97,5,18,11,63
+Calvert,002-006,Board of Ed at Large,,NPA,Scott M. Devine,110,27,12,3,68
+Calvert,002-006,Board of Ed at Large,,NPA,Scott Fowler,177,33,30,16,98
+Calvert,002-006,Board of Ed at Large,,NPA,Lisa Grenis,334,82,33,29,190
+Calvert,002-006,Board of Ed at Large,,NPA,"Christina ""Tina"" Hall",130,22,22,15,71
+Calvert,002-006,Board of Ed at Large,,NPA,Camille T. Khaleesi,217,52,52,37,76
+Calvert,002-006,Board of Ed at Large,,NPA,Joseph L. Marchio,114,22,19,15,58
+Calvert,002-006,Board of Ed at Large,,NPA,Tracy H. McGuire,243,49,52,32,110
+Calvert,002-006,Board of Ed at Large,,NPA,Jana Post,216,40,17,21,138
+Calvert,002-006,Board of Ed at Large,,NPA,Damien Lee Villanova,138,30,24,11,73
+Calvert,003-001,Board of Ed at Large,,NPA,Scott M. Devine,56,6,10,5,35
+Calvert,003-001,Board of Ed at Large,,NPA,Scott Fowler,110,14,10,18,68
+Calvert,003-001,Board of Ed at Large,,NPA,Lisa Grenis,160,21,29,14,96
+Calvert,003-001,Board of Ed at Large,,NPA,"Christina ""Tina"" Hall",116,13,20,14,69
+Calvert,003-001,Board of Ed at Large,,NPA,Camille T. Khaleesi,184,23,39,36,86
+Calvert,003-001,Board of Ed at Large,,NPA,Joseph L. Marchio,73,9,9,8,47
+Calvert,003-001,Board of Ed at Large,,NPA,Tracy H. McGuire,177,21,27,43,86
+Calvert,003-001,Board of Ed at Large,,NPA,Jana Post,85,8,13,10,54
+Calvert,003-001,Board of Ed at Large,,NPA,Damien Lee Villanova,100,7,21,5,67
+Calvert,003-003,Board of Ed at Large,,NPA,Scott M. Devine,126,25,16,16,69
+Calvert,003-003,Board of Ed at Large,,NPA,Scott Fowler,237,49,30,27,131
+Calvert,003-003,Board of Ed at Large,,NPA,Lisa Grenis,416,106,73,48,189
+Calvert,003-003,Board of Ed at Large,,NPA,"Christina ""Tina"" Hall",206,42,48,24,92
+Calvert,003-003,Board of Ed at Large,,NPA,Camille T. Khaleesi,357,77,84,78,118
+Calvert,003-003,Board of Ed at Large,,NPA,Joseph L. Marchio,155,38,19,14,84
+Calvert,003-003,Board of Ed at Large,,NPA,Tracy H. McGuire,399,92,95,67,145
+Calvert,003-003,Board of Ed at Large,,NPA,Jana Post,295,77,32,25,161
+Calvert,003-003,Board of Ed at Large,,NPA,Damien Lee Villanova,188,51,30,21,86
+Calvert,003-004,Board of Ed at Large,,NPA,Scott M. Devine,86,13,10,6,57
+Calvert,003-004,Board of Ed at Large,,NPA,Scott Fowler,139,22,15,15,87
+Calvert,003-004,Board of Ed at Large,,NPA,Lisa Grenis,201,39,23,15,124
+Calvert,003-004,Board of Ed at Large,,NPA,"Christina ""Tina"" Hall",102,16,15,21,50
+Calvert,003-004,Board of Ed at Large,,NPA,Camille T. Khaleesi,153,27,29,33,64
+Calvert,003-004,Board of Ed at Large,,NPA,Joseph L. Marchio,64,8,4,4,48
+Calvert,003-004,Board of Ed at Large,,NPA,Tracy H. McGuire,176,32,40,30,74
+Calvert,003-004,Board of Ed at Large,,NPA,Jana Post,136,27,10,9,90
+Calvert,003-004,Board of Ed at Large,,NPA,Damien Lee Villanova,81,8,9,9,55
+Calvert,003-005,Board of Ed at Large,,NPA,Scott M. Devine,102,22,15,13,52
+Calvert,003-005,Board of Ed at Large,,NPA,Scott Fowler,164,39,34,21,70
+Calvert,003-005,Board of Ed at Large,,NPA,Lisa Grenis,242,62,34,39,107
+Calvert,003-005,Board of Ed at Large,,NPA,"Christina ""Tina"" Hall",113,31,22,26,34
+Calvert,003-005,Board of Ed at Large,,NPA,Camille T. Khaleesi,236,64,64,62,46
+Calvert,003-005,Board of Ed at Large,,NPA,Joseph L. Marchio,110,23,17,15,55
+Calvert,003-005,Board of Ed at Large,,NPA,Tracy H. McGuire,301,78,77,65,81
+Calvert,003-005,Board of Ed at Large,,NPA,Jana Post,174,36,30,25,83
+Calvert,003-005,Board of Ed at Large,,NPA,Damien Lee Villanova,131,22,21,22,66
+Calvert,003-006,Board of Ed at Large,,NPA,Scott M. Devine,109,26,20,10,53
+Calvert,003-006,Board of Ed at Large,,NPA,Scott Fowler,183,38,35,22,88
+Calvert,003-006,Board of Ed at Large,,NPA,Lisa Grenis,414,104,50,47,213
+Calvert,003-006,Board of Ed at Large,,NPA,"Christina ""Tina"" Hall",127,30,37,15,45
+Calvert,003-006,Board of Ed at Large,,NPA,Camille T. Khaleesi,218,47,57,44,70
+Calvert,003-006,Board of Ed at Large,,NPA,Joseph L. Marchio,144,36,15,9,84
+Calvert,003-006,Board of Ed at Large,,NPA,Tracy H. McGuire,304,63,67,63,111
+Calvert,003-006,Board of Ed at Large,,NPA,Jana Post,283,65,36,33,149
+Calvert,003-006,Board of Ed at Large,,NPA,Damien Lee Villanova,198,47,29,39,83
+Calvert,003-007,Board of Ed at Large,,NPA,Scott M. Devine,100,24,10,17,49
+Calvert,003-007,Board of Ed at Large,,NPA,Scott Fowler,173,42,24,22,85
+Calvert,003-007,Board of Ed at Large,,NPA,Lisa Grenis,256,69,43,38,106
+Calvert,003-007,Board of Ed at Large,,NPA,"Christina ""Tina"" Hall",123,26,18,34,45
+Calvert,003-007,Board of Ed at Large,,NPA,Camille T. Khaleesi,166,31,44,50,41
+Calvert,003-007,Board of Ed at Large,,NPA,Joseph L. Marchio,99,25,12,9,53
+Calvert,003-007,Board of Ed at Large,,NPA,Tracy H. McGuire,224,47,60,47,70
+Calvert,003-007,Board of Ed at Large,,NPA,Jana Post,189,53,19,24,93
+Calvert,003-007,Board of Ed at Large,,NPA,Damien Lee Villanova,96,23,18,13,42
+Calvert,003-008,Board of Ed at Large,,NPA,Scott M. Devine,82,14,8,11,49
+Calvert,003-008,Board of Ed at Large,,NPA,Scott Fowler,145,17,16,18,94
+Calvert,003-008,Board of Ed at Large,,NPA,Lisa Grenis,238,36,36,29,137
+Calvert,003-008,Board of Ed at Large,,NPA,"Christina ""Tina"" Hall",161,12,35,30,84
+Calvert,003-008,Board of Ed at Large,,NPA,Camille T. Khaleesi,311,35,48,72,156
+Calvert,003-008,Board of Ed at Large,,NPA,Joseph L. Marchio,106,14,10,13,69
+Calvert,003-008,Board of Ed at Large,,NPA,Tracy H. McGuire,307,35,54,58,160
+Calvert,003-008,Board of Ed at Large,,NPA,Jana Post,162,26,34,15,87
+Calvert,003-008,Board of Ed at Large,,NPA,Damien Lee Villanova,92,16,14,4,58

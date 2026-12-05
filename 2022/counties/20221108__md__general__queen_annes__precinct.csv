@@ -1,0 +1,859 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Queen Anne's,001-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,668,67,34,13,554
+Queen Anne's,001-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,218,31,50,3,134
+Queen Anne's,001-001,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,18,3,2,0,13
+Queen Anne's,001-001,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,7,0,0,0,7
+Queen Anne's,001-001,Governor / Lt. Governor,,WCP,David Harding and Cathy White,12,0,0,0,12
+Queen Anne's,001-001,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,0,0,0,0,0
+Queen Anne's,001-001,Governor / Lt. Governor,,,Other Write-Ins,1,0,0,0,1
+Queen Anne's,001-001,Comptroller,,REP,Barry Glassman,710,69,39,13,589
+Queen Anne's,001-001,Comptroller,,DEM,Brooke Elizabeth Lierman,204,32,46,3,123
+Queen Anne's,001-001,Comptroller,,,Other Write-Ins,2,0,1,0,1
+Queen Anne's,001-001,Attorney General,,REP,Michael Anthony Peroutka,679,68,36,13,562
+Queen Anne's,001-001,Attorney General,,DEM,Anthony G. Brown,225,31,49,3,142
+Queen Anne's,001-001,Attorney General,,,Other Write-Ins,1,0,0,0,1
+Queen Anne's,001-001,U.S. Senator,,REP,Chris Chaffee,675,67,33,13,562
+Queen Anne's,001-001,U.S. Senator,,DEM,Chris Van Hollen,235,33,51,3,148
+Queen Anne's,001-001,U.S. Senator,,DEM,Scottie Griffin,1,1,0,0,0
+Queen Anne's,001-001,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Queen Anne's,001-001,U.S. Senator,,,Other Write-Ins,2,0,1,0,1
+Queen Anne's,001-001,U.S. Congress,01,REP,Andy Harris,643,59,30,13,541
+Queen Anne's,001-001,U.S. Congress,01,DEM,Heather R. Mizeur,253,40,52,3,158
+Queen Anne's,001-001,U.S. Congress,01,LIB,Daniel Frank Thibeault,22,3,2,0,17
+Queen Anne's,001-001,U.S. Congress,01,,Other Write-Ins,1,0,0,0,1
+Queen Anne's,001-001,State Senator,36,REP,"Stephen S. Hershey, Jr.",771,82,47,12,630
+Queen Anne's,001-001,State Senator,36,,Other Write-Ins,10,1,1,0,8
+Queen Anne's,001-001,House of Delegates,36,REP,Steve Arentz,774,83,45,12,634
+Queen Anne's,001-001,House of Delegates,36,REP,Jeff Ghrist,752,82,42,9,619
+Queen Anne's,001-001,House of Delegates,36,REP,Jay A. Jacobs,755,82,43,11,619
+Queen Anne's,001-001,House of Delegates,36,,Other Write-Ins,22,0,4,0,18
+Queen Anne's,001-001,County Commissioner At Large,,REP,Jim Moran,700,73,35,13,579
+Queen Anne's,001-001,County Commissioner At Large,,DEM,Merle Joy Schwartz,197,26,46,3,122
+Queen Anne's,001-001,County Commissioner At Large,,,Other Write-Ins,1,0,0,0,1
+Queen Anne's,001-001,County Commissioner,001,REP,Jack Wilson,704,73,35,13,583
+Queen Anne's,001-001,County Commissioner,001,DEM,Marion Grier,188,26,46,3,113
+Queen Anne's,001-001,County Commissioner,001,,Other Write-Ins,2,0,0,0,2
+Queen Anne's,001-001,County Commissioner,002,REP,Patrick McLaughlin,676,62,32,13,569
+Queen Anne's,001-001,County Commissioner,002,DEM,Andrea Alduino,207,32,47,3,125
+Queen Anne's,001-001,County Commissioner,002,,Other Write-Ins,1,0,0,0,1
+Queen Anne's,001-001,County Commissioner,003,REP,Phil Dumenil,681,67,31,13,570
+Queen Anne's,001-001,County Commissioner,003,DEM,Lynn M. Mason,198,27,45,3,123
+Queen Anne's,001-001,County Commissioner,003,,Other Write-Ins,1,0,0,0,1
+Queen Anne's,001-001,County Commissioner,004,REP,Chris Corchiarino,678,67,34,13,564
+Queen Anne's,001-001,County Commissioner,004,DEM,Deborah Krueger,199,28,43,3,125
+Queen Anne's,001-001,County Commissioner,004,,Other Write-Ins,1,0,0,0,1
+Queen Anne's,001-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,664,77,49,11,527
+Queen Anne's,001-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,94,7,11,1,75
+Queen Anne's,001-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,631,70,45,11,505
+Queen Anne's,001-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,107,7,12,1,87
+Queen Anne's,001-001,State's Attorney,,REP,Lance G. Richardson,777,82,50,13,632
+Queen Anne's,001-001,State's Attorney,,,Other Write-Ins,8,1,1,0,6
+Queen Anne's,001-001,Clerk Circuit Court,,REP,Katherine Beane Hager,760,82,48,13,617
+Queen Anne's,001-001,Clerk Circuit Court,,,Other Write-Ins,5,0,1,0,4
+Queen Anne's,001-001,Register of Wills,,REP,Laura Nan Cook,766,79,47,13,627
+Queen Anne's,001-001,Register of Wills,,,Other Write-Ins,6,1,1,0,4
+Queen Anne's,001-001,Judge Orphans' Court,,REP,Kimberly Jean Cascia,616,67,32,12,505
+Queen Anne's,001-001,Judge Orphans' Court,,REP,Thomas M. Walsh,572,64,34,11,463
+Queen Anne's,001-001,Judge Orphans' Court,,REP,Eric Wargotz,562,62,37,10,453
+Queen Anne's,001-001,Judge Orphans' Court,,DEM,John W. Crook,158,21,35,1,101
+Queen Anne's,001-001,Judge Orphans' Court,,DEM,Ryan E. Holdgreve,142,20,36,2,84
+Queen Anne's,001-001,Judge Orphans' Court,,DEM,Crystal Woodward,183,31,42,1,109
+Queen Anne's,001-001,Judge Orphans' Court,,,Other Write-Ins,3,0,0,0,3
+Queen Anne's,001-001,Sheriff,,REP,Gary Hofmann,781,84,52,13,632
+Queen Anne's,001-001,Sheriff,,,Other Write-Ins,13,1,1,0,11
+Queen Anne's,001-001,Board of Ed at Large,,NON,Alexis Capes,395,35,23,8,329
+Queen Anne's,001-001,Board of Ed at Large,,NON,Kent Laing,289,36,26,2,225
+Queen Anne's,001-001,Board of Ed at Large,,,Other Write-Ins,3,0,0,0,3
+Queen Anne's,001-001,Board of Education,001,NON,Shannon Long Bent,351,28,33,6,284
+Queen Anne's,001-001,Board of Education,001,NON,Chris Blanton,321,41,13,5,262
+Queen Anne's,001-001,Board of Education,001,,Other Write-Ins,2,0,0,0,2
+Queen Anne's,002-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,1091,208,66,12,805
+Queen Anne's,002-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,735,147,205,13,370
+Queen Anne's,002-001,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,39,9,2,0,28
+Queen Anne's,002-001,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,10,4,2,0,4
+Queen Anne's,002-001,Governor / Lt. Governor,,WCP,David Harding and Cathy White,20,2,7,0,11
+Queen Anne's,002-001,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,1,0,0,0,1
+Queen Anne's,002-001,Governor / Lt. Governor,,,Other Write-Ins,8,4,1,0,3
+Queen Anne's,002-001,Comptroller,,REP,Barry Glassman,1231,235,94,17,885
+Queen Anne's,002-001,Comptroller,,DEM,Brooke Elizabeth Lierman,667,138,189,11,329
+Queen Anne's,002-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Queen Anne's,002-001,Attorney General,,REP,Michael Anthony Peroutka,1181,231,83,15,852
+Queen Anne's,002-001,Attorney General,,DEM,Anthony G. Brown,706,142,195,11,358
+Queen Anne's,002-001,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Queen Anne's,002-001,U.S. Senator,,REP,Chris Chaffee,1170,229,78,15,848
+Queen Anne's,002-001,U.S. Senator,,DEM,Chris Van Hollen,724,141,204,12,367
+Queen Anne's,002-001,U.S. Senator,,DEM,Scottie Griffin,0,0,0,0,0
+Queen Anne's,002-001,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Queen Anne's,002-001,U.S. Senator,,,Other Write-Ins,1,1,0,0,0
+Queen Anne's,002-001,U.S. Congress,01,REP,Andy Harris,1069,210,66,14,779
+Queen Anne's,002-001,U.S. Congress,01,DEM,Heather R. Mizeur,799,158,216,14,411
+Queen Anne's,002-001,U.S. Congress,01,LIB,Daniel Frank Thibeault,45,9,1,0,35
+Queen Anne's,002-001,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Queen Anne's,002-001,State Senator,36,REP,"Stephen S. Hershey, Jr.",1448,277,143,17,1011
+Queen Anne's,002-001,State Senator,36,,Other Write-Ins,48,11,6,0,31
+Queen Anne's,002-001,House of Delegates,36,REP,Steve Arentz,1446,278,139,18,1011
+Queen Anne's,002-001,House of Delegates,36,REP,Jeff Ghrist,1395,264,119,17,995
+Queen Anne's,002-001,House of Delegates,36,REP,Jay A. Jacobs,1456,277,139,20,1020
+Queen Anne's,002-001,House of Delegates,36,,Other Write-Ins,100,27,18,3,52
+Queen Anne's,002-001,County Commissioner At Large,,REP,Jim Moran,1249,249,106,14,880
+Queen Anne's,002-001,County Commissioner At Large,,DEM,Merle Joy Schwartz,614,119,163,12,320
+Queen Anne's,002-001,County Commissioner At Large,,,Other Write-Ins,2,1,0,0,1
+Queen Anne's,002-001,County Commissioner,001,REP,Jack Wilson,1242,247,103,14,878
+Queen Anne's,002-001,County Commissioner,001,DEM,Marion Grier,617,119,167,12,319
+Queen Anne's,002-001,County Commissioner,001,,Other Write-Ins,3,0,0,0,3
+Queen Anne's,002-001,County Commissioner,002,REP,Patrick McLaughlin,1202,236,91,14,861
+Queen Anne's,002-001,County Commissioner,002,DEM,Andrea Alduino,636,131,167,10,328
+Queen Anne's,002-001,County Commissioner,002,,Other Write-Ins,0,0,0,0,0
+Queen Anne's,002-001,County Commissioner,003,REP,Phil Dumenil,1198,236,90,15,857
+Queen Anne's,002-001,County Commissioner,003,DEM,Lynn M. Mason,648,132,172,10,334
+Queen Anne's,002-001,County Commissioner,003,,Other Write-Ins,0,0,0,0,0
+Queen Anne's,002-001,County Commissioner,004,REP,Chris Corchiarino,1196,247,87,13,849
+Queen Anne's,002-001,County Commissioner,004,DEM,Deborah Krueger,628,119,167,11,331
+Queen Anne's,002-001,County Commissioner,004,,Other Write-Ins,0,0,0,0,0
+Queen Anne's,002-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,1330,273,171,18,868
+Queen Anne's,002-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,204,44,24,1,135
+Queen Anne's,002-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,1297,269,166,18,844
+Queen Anne's,002-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,214,42,28,1,143
+Queen Anne's,002-001,State's Attorney,,REP,Lance G. Richardson,1497,286,159,18,1034
+Queen Anne's,002-001,State's Attorney,,,Other Write-Ins,24,8,6,0,10
+Queen Anne's,002-001,Clerk Circuit Court,,REP,Katherine Beane Hager,1475,281,149,19,1026
+Queen Anne's,002-001,Clerk Circuit Court,,,Other Write-Ins,19,5,5,0,9
+Queen Anne's,002-001,Register of Wills,,REP,Laura Nan Cook,1487,284,157,17,1029
+Queen Anne's,002-001,Register of Wills,,,Other Write-Ins,16,5,3,0,8
+Queen Anne's,002-001,Judge Orphans' Court,,REP,Kimberly Jean Cascia,1119,223,94,14,788
+Queen Anne's,002-001,Judge Orphans' Court,,REP,Thomas M. Walsh,1006,208,85,9,704
+Queen Anne's,002-001,Judge Orphans' Court,,REP,Eric Wargotz,1011,210,90,9,702
+Queen Anne's,002-001,Judge Orphans' Court,,DEM,John W. Crook,510,105,152,9,244
+Queen Anne's,002-001,Judge Orphans' Court,,DEM,Ryan E. Holdgreve,493,110,140,10,233
+Queen Anne's,002-001,Judge Orphans' Court,,DEM,Crystal Woodward,614,126,166,10,312
+Queen Anne's,002-001,Judge Orphans' Court,,,Other Write-Ins,0,0,0,0,0
+Queen Anne's,002-001,Sheriff,,REP,Gary Hofmann,1493,283,154,21,1035
+Queen Anne's,002-001,Sheriff,,,Other Write-Ins,47,11,10,0,26
+Queen Anne's,002-001,Board of Ed at Large,,NON,Alexis Capes,779,147,72,11,549
+Queen Anne's,002-001,Board of Ed at Large,,NON,Kent Laing,666,132,118,10,406
+Queen Anne's,002-001,Board of Ed at Large,,,Other Write-Ins,12,4,1,0,7
+Queen Anne's,002-001,Board of Education,001,NON,Shannon Long Bent,829,170,137,12,510
+Queen Anne's,002-001,Board of Education,001,NON,Chris Blanton,583,99,46,6,432
+Queen Anne's,002-001,Board of Education,001,,Other Write-Ins,7,3,0,0,4
+Queen Anne's,003-002,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,2397,744,227,29,1397
+Queen Anne's,003-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,1889,537,661,32,659
+Queen Anne's,003-002,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,81,27,15,1,38
+Queen Anne's,003-002,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,18,5,5,0,8
+Queen Anne's,003-002,Governor / Lt. Governor,,WCP,David Harding and Cathy White,26,9,3,0,14
+Queen Anne's,003-002,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,1,0,0,0,1
+Queen Anne's,003-002,Governor / Lt. Governor,,,Other Write-Ins,12,3,5,0,4
+Queen Anne's,003-002,Comptroller,,REP,Barry Glassman,2757,864,331,35,1527
+Queen Anne's,003-002,Comptroller,,DEM,Brooke Elizabeth Lierman,1620,450,584,29,557
+Queen Anne's,003-002,Comptroller,,,Other Write-Ins,4,0,3,0,1
+Queen Anne's,003-002,Attorney General,,REP,Michael Anthony Peroutka,2570,807,271,33,1459
+Queen Anne's,003-002,Attorney General,,DEM,Anthony G. Brown,1793,501,639,32,621
+Queen Anne's,003-002,Attorney General,,,Other Write-Ins,5,0,3,0,2
+Queen Anne's,003-002,U.S. Senator,,REP,Chris Chaffee,2564,804,271,33,1456
+Queen Anne's,003-002,U.S. Senator,,DEM,Chris Van Hollen,1837,511,652,33,641
+Queen Anne's,003-002,U.S. Senator,,DEM,Scottie Griffin,0,0,0,0,0
+Queen Anne's,003-002,U.S. Senator,,UNA,Andrew J. Wildman,1,0,0,0,1
+Queen Anne's,003-002,U.S. Senator,,,Other Write-Ins,3,0,2,0,1
+Queen Anne's,003-002,U.S. Congress,01,REP,Andy Harris,2406,751,262,21,1372
+Queen Anne's,003-002,U.S. Congress,01,DEM,Heather R. Mizeur,1937,559,653,31,694
+Queen Anne's,003-002,U.S. Congress,01,LIB,Daniel Frank Thibeault,77,16,11,1,49
+Queen Anne's,003-002,U.S. Congress,01,,Other Write-Ins,4,1,2,0,1
+Queen Anne's,003-002,State Senator,36,REP,"Stephen S. Hershey, Jr.",3211,1022,456,29,1704
+Queen Anne's,003-002,State Senator,36,,Other Write-Ins,132,34,44,3,51
+Queen Anne's,003-002,House of Delegates,36,REP,Steve Arentz,3226,1031,474,28,1693
+Queen Anne's,003-002,House of Delegates,36,REP,Jeff Ghrist,3097,989,419,28,1661
+Queen Anne's,003-002,House of Delegates,36,REP,Jay A. Jacobs,3105,988,416,28,1673
+Queen Anne's,003-002,House of Delegates,36,,Other Write-Ins,275,39,121,5,110
+Queen Anne's,003-002,County Commissioner At Large,,REP,Jim Moran,2768,890,341,22,1515
+Queen Anne's,003-002,County Commissioner At Large,,DEM,Merle Joy Schwartz,1538,415,546,20,557
+Queen Anne's,003-002,County Commissioner At Large,,,Other Write-Ins,5,1,1,0,3
+Queen Anne's,003-002,County Commissioner,001,REP,Jack Wilson,2746,885,334,20,1507
+Queen Anne's,003-002,County Commissioner,001,DEM,Marion Grier,1539,413,549,21,556
+Queen Anne's,003-002,County Commissioner,001,,Other Write-Ins,7,1,2,0,4
+Queen Anne's,003-002,County Commissioner,002,REP,Patrick McLaughlin,2628,834,295,20,1479
+Queen Anne's,003-002,County Commissioner,002,DEM,Andrea Alduino,1614,459,570,21,564
+Queen Anne's,003-002,County Commissioner,002,,Other Write-Ins,7,1,1,0,5
+Queen Anne's,003-002,County Commissioner,003,REP,Phil Dumenil,2664,864,318,21,1461
+Queen Anne's,003-002,County Commissioner,003,DEM,Lynn M. Mason,1596,431,555,20,590
+Queen Anne's,003-002,County Commissioner,003,,Other Write-Ins,4,0,1,0,3
+Queen Anne's,003-002,County Commissioner,004,REP,Chris Corchiarino,2656,857,312,20,1467
+Queen Anne's,003-002,County Commissioner,004,DEM,Deborah Krueger,1560,426,555,21,558
+Queen Anne's,003-002,County Commissioner,004,,Other Write-Ins,5,0,1,0,4
+Queen Anne's,003-002,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,3063,1025,556,27,1455
+Queen Anne's,003-002,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,462,118,95,6,243
+Queen Anne's,003-002,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,2970,989,531,27,1423
+Queen Anne's,003-002,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,494,124,109,5,256
+Queen Anne's,003-002,State's Attorney,,REP,Lance G. Richardson,3388,1075,527,27,1759
+Queen Anne's,003-002,State's Attorney,,,Other Write-Ins,61,6,32,1,22
+Queen Anne's,003-002,Clerk Circuit Court,,REP,Katherine Beane Hager,3318,1062,504,25,1727
+Queen Anne's,003-002,Clerk Circuit Court,,,Other Write-Ins,59,6,31,2,20
+Queen Anne's,003-002,Register of Wills,,REP,Laura Nan Cook,3362,1073,521,25,1743
+Queen Anne's,003-002,Register of Wills,,,Other Write-Ins,48,3,27,2,16
+Queen Anne's,003-002,Judge Orphans' Court,,REP,Kimberly Jean Cascia,2473,812,314,16,1331
+Queen Anne's,003-002,Judge Orphans' Court,,REP,Thomas M. Walsh,2292,780,292,17,1203
+Queen Anne's,003-002,Judge Orphans' Court,,REP,Eric Wargotz,2228,743,307,15,1163
+Queen Anne's,003-002,Judge Orphans' Court,,DEM,John W. Crook,1252,353,459,15,425
+Queen Anne's,003-002,Judge Orphans' Court,,DEM,Ryan E. Holdgreve,1282,366,471,14,431
+Queen Anne's,003-002,Judge Orphans' Court,,DEM,Crystal Woodward,1465,424,520,14,507
+Queen Anne's,003-002,Judge Orphans' Court,,,Other Write-Ins,8,3,5,0,0
+Queen Anne's,003-002,Sheriff,,REP,Gary Hofmann,3523,1112,578,32,1801
+Queen Anne's,003-002,Sheriff,,,Other Write-Ins,76,8,30,1,37
+Queen Anne's,003-002,Board of Ed at Large,,NON,Alexis Capes,1718,523,252,16,927
+Queen Anne's,003-002,Board of Ed at Large,,NON,Kent Laing,1645,509,376,18,742
+Queen Anne's,003-002,Board of Ed at Large,,,Other Write-Ins,23,5,9,1,8
+Queen Anne's,003-002,Board of Education,001,NON,Shannon Long Bent,1802,531,452,22,797
+Queen Anne's,003-002,Board of Education,001,NON,Chris Blanton,1407,449,140,10,808
+Queen Anne's,003-002,Board of Education,001,,Other Write-Ins,17,2,10,0,5
+Queen Anne's,004-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,954,241,60,13,640
+Queen Anne's,004-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,648,180,141,21,306
+Queen Anne's,004-001,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,30,8,1,3,18
+Queen Anne's,004-001,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,11,4,0,0,7
+Queen Anne's,004-001,Governor / Lt. Governor,,WCP,David Harding and Cathy White,16,5,2,0,9
+Queen Anne's,004-001,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,0,0,0,0,0
+Queen Anne's,004-001,Governor / Lt. Governor,,,Other Write-Ins,2,0,1,0,1
+Queen Anne's,004-001,Comptroller,,REP,Barry Glassman,1079,280,80,19,700
+Queen Anne's,004-001,Comptroller,,DEM,Brooke Elizabeth Lierman,563,157,122,18,266
+Queen Anne's,004-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Queen Anne's,004-001,Attorney General,,REP,Michael Anthony Peroutka,1036,263,74,15,684
+Queen Anne's,004-001,Attorney General,,DEM,Anthony G. Brown,587,170,127,22,268
+Queen Anne's,004-001,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Queen Anne's,004-001,U.S. Senator,,REP,Chris Chaffee,1020,263,65,16,676
+Queen Anne's,004-001,U.S. Senator,,DEM,Chris Van Hollen,622,173,133,21,295
+Queen Anne's,004-001,U.S. Senator,,DEM,Scottie Griffin,2,1,0,0,1
+Queen Anne's,004-001,U.S. Senator,,UNA,Andrew J. Wildman,1,0,0,0,1
+Queen Anne's,004-001,U.S. Senator,,,Other Write-Ins,0,0,0,0,0
+Queen Anne's,004-001,U.S. Congress,01,REP,Andy Harris,971,247,59,17,648
+Queen Anne's,004-001,U.S. Congress,01,DEM,Heather R. Mizeur,644,186,137,19,302
+Queen Anne's,004-001,U.S. Congress,01,LIB,Daniel Frank Thibeault,39,4,7,2,26
+Queen Anne's,004-001,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Queen Anne's,004-001,State Senator,36,REP,"Stephen S. Hershey, Jr.",1235,321,98,22,794
+Queen Anne's,004-001,State Senator,36,,Other Write-Ins,45,17,8,0,20
+Queen Anne's,004-001,House of Delegates,36,REP,Steve Arentz,1238,320,97,19,802
+Queen Anne's,004-001,House of Delegates,36,REP,Jeff Ghrist,1207,315,90,22,780
+Queen Anne's,004-001,House of Delegates,36,REP,Jay A. Jacobs,1213,318,92,20,783
+Queen Anne's,004-001,House of Delegates,36,,Other Write-Ins,86,22,22,0,42
+Queen Anne's,004-001,County Commissioner At Large,,REP,Jim Moran,1064,273,77,18,696
+Queen Anne's,004-001,County Commissioner At Large,,DEM,Merle Joy Schwartz,541,151,114,19,257
+Queen Anne's,004-001,County Commissioner At Large,,,Other Write-Ins,0,0,0,0,0
+Queen Anne's,004-001,County Commissioner,001,REP,Jack Wilson,1046,270,75,18,683
+Queen Anne's,004-001,County Commissioner,001,DEM,Marion Grier,550,153,117,19,261
+Queen Anne's,004-001,County Commissioner,001,,Other Write-Ins,1,0,1,0,0
+Queen Anne's,004-001,County Commissioner,002,REP,Patrick McLaughlin,1038,269,71,17,681
+Queen Anne's,004-001,County Commissioner,002,DEM,Andrea Alduino,557,154,118,18,267
+Queen Anne's,004-001,County Commissioner,002,,Other Write-Ins,1,0,0,0,1
+Queen Anne's,004-001,County Commissioner,003,REP,Phil Dumenil,1047,275,74,17,681
+Queen Anne's,004-001,County Commissioner,003,DEM,Lynn M. Mason,550,151,116,19,264
+Queen Anne's,004-001,County Commissioner,003,,Other Write-Ins,1,0,0,0,1
+Queen Anne's,004-001,County Commissioner,004,REP,Chris Corchiarino,1034,268,69,17,680
+Queen Anne's,004-001,County Commissioner,004,DEM,Deborah Krueger,555,153,119,20,263
+Queen Anne's,004-001,County Commissioner,004,,Other Write-Ins,1,0,0,0,1
+Queen Anne's,004-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,1159,328,106,26,699
+Queen Anne's,004-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,167,44,20,5,98
+Queen Anne's,004-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,1124,318,100,24,682
+Queen Anne's,004-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,189,50,25,5,109
+Queen Anne's,004-001,State's Attorney,,REP,Lance G. Richardson,1260,331,99,23,807
+Queen Anne's,004-001,State's Attorney,,,Other Write-Ins,21,4,7,0,10
+Queen Anne's,004-001,Clerk Circuit Court,,REP,Katherine Beane Hager,1248,331,99,22,796
+Queen Anne's,004-001,Clerk Circuit Court,,,Other Write-Ins,16,3,6,0,7
+Queen Anne's,004-001,Register of Wills,,REP,Laura Nan Cook,1267,336,102,22,807
+Queen Anne's,004-001,Register of Wills,,,Other Write-Ins,17,4,6,0,7
+Queen Anne's,004-001,Judge Orphans' Court,,REP,Kimberly Jean Cascia,1035,269,79,17,670
+Queen Anne's,004-001,Judge Orphans' Court,,REP,Thomas M. Walsh,873,249,70,10,544
+Queen Anne's,004-001,Judge Orphans' Court,,REP,Eric Wargotz,807,239,65,7,496
+Queen Anne's,004-001,Judge Orphans' Court,,DEM,John W. Crook,391,122,84,15,170
+Queen Anne's,004-001,Judge Orphans' Court,,DEM,Ryan E. Holdgreve,375,113,86,11,165
+Queen Anne's,004-001,Judge Orphans' Court,,DEM,Crystal Woodward,492,137,105,16,234
+Queen Anne's,004-001,Judge Orphans' Court,,,Other Write-Ins,4,0,1,3,0
+Queen Anne's,004-001,Sheriff,,REP,Gary Hofmann,1370,366,129,27,848
+Queen Anne's,004-001,Sheriff,,,Other Write-Ins,24,2,7,1,14
+Queen Anne's,004-001,Board of Ed at Large,,NON,Alexis Capes,754,220,57,15,462
+Queen Anne's,004-001,Board of Ed at Large,,NON,Kent Laing,497,136,72,10,279
+Queen Anne's,004-001,Board of Ed at Large,,,Other Write-Ins,15,1,4,0,10
+Queen Anne's,004-001,Board of Education,001,NON,Shannon Long Bent,673,168,95,14,396
+Queen Anne's,004-001,Board of Education,001,NON,Chris Blanton,533,179,26,6,322
+Queen Anne's,004-001,Board of Education,001,,Other Write-Ins,13,0,2,2,9
+Queen Anne's,004-002,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,1901,658,149,29,1065
+Queen Anne's,004-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,1532,516,416,40,560
+Queen Anne's,004-002,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,79,16,16,2,45
+Queen Anne's,004-002,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,20,7,5,1,7
+Queen Anne's,004-002,Governor / Lt. Governor,,WCP,David Harding and Cathy White,32,14,4,0,14
+Queen Anne's,004-002,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,6,1,1,0,4
+Queen Anne's,004-002,Governor / Lt. Governor,,,Other Write-Ins,11,6,4,0,1
+Queen Anne's,004-002,Comptroller,,REP,Barry Glassman,2235,788,209,32,1206
+Queen Anne's,004-002,Comptroller,,DEM,Brooke Elizabeth Lierman,1325,433,386,40,466
+Queen Anne's,004-002,Comptroller,,,Other Write-Ins,2,0,1,0,1
+Queen Anne's,004-002,Attorney General,,REP,Michael Anthony Peroutka,2069,725,172,31,1141
+Queen Anne's,004-002,Attorney General,,DEM,Anthony G. Brown,1445,477,410,39,519
+Queen Anne's,004-002,Attorney General,,,Other Write-Ins,4,0,2,0,2
+Queen Anne's,004-002,U.S. Senator,,REP,Chris Chaffee,2069,723,177,28,1141
+Queen Anne's,004-002,U.S. Senator,,DEM,Chris Van Hollen,1503,496,419,45,543
+Queen Anne's,004-002,U.S. Senator,,DEM,Scottie Griffin,3,1,0,0,2
+Queen Anne's,004-002,U.S. Senator,,UNA,Andrew J. Wildman,1,0,0,0,1
+Queen Anne's,004-002,U.S. Senator,,,Other Write-Ins,3,1,1,0,1
+Queen Anne's,004-002,U.S. Congress,01,REP,Andy Harris,1940,676,166,31,1067
+Queen Anne's,004-002,U.S. Congress,01,DEM,Heather R. Mizeur,1562,531,422,40,569
+Queen Anne's,004-002,U.S. Congress,01,LIB,Daniel Frank Thibeault,88,20,14,2,52
+Queen Anne's,004-002,U.S. Congress,01,,Other Write-Ins,1,0,1,0,0
+Queen Anne's,004-002,State Senator,36,REP,"Stephen S. Hershey, Jr.",2541,897,258,45,1341
+Queen Anne's,004-002,State Senator,36,,Other Write-Ins,133,44,30,3,56
+Queen Anne's,004-002,House of Delegates,36,REP,Steve Arentz,2541,890,262,45,1344
+Queen Anne's,004-002,House of Delegates,36,REP,Jeff Ghrist,2454,869,229,45,1311
+Queen Anne's,004-002,House of Delegates,36,REP,Jay A. Jacobs,2436,860,227,45,1304
+Queen Anne's,004-002,House of Delegates,36,,Other Write-Ins,212,63,65,2,82
+Queen Anne's,004-002,County Commissioner At Large,,REP,Jim Moran,2213,789,204,35,1185
+Queen Anne's,004-002,County Commissioner At Large,,DEM,Merle Joy Schwartz,1298,420,369,35,474
+Queen Anne's,004-002,County Commissioner At Large,,,Other Write-Ins,4,1,1,0,2
+Queen Anne's,004-002,County Commissioner,001,REP,Jack Wilson,2187,783,199,37,1168
+Queen Anne's,004-002,County Commissioner,001,DEM,Marion Grier,1304,423,365,33,483
+Queen Anne's,004-002,County Commissioner,001,,Other Write-Ins,3,0,1,0,2
+Queen Anne's,004-002,County Commissioner,002,REP,Patrick McLaughlin,2136,764,182,35,1155
+Queen Anne's,004-002,County Commissioner,002,DEM,Andrea Alduino,1316,431,371,34,480
+Queen Anne's,004-002,County Commissioner,002,,Other Write-Ins,2,0,1,0,1
+Queen Anne's,004-002,County Commissioner,003,REP,Phil Dumenil,2149,768,195,35,1151
+Queen Anne's,004-002,County Commissioner,003,DEM,Lynn M. Mason,1312,425,363,34,490
+Queen Anne's,004-002,County Commissioner,003,,Other Write-Ins,4,1,1,0,2
+Queen Anne's,004-002,County Commissioner,004,REP,Chris Corchiarino,2149,765,191,33,1160
+Queen Anne's,004-002,County Commissioner,004,DEM,Deborah Krueger,1287,428,357,37,465
+Queen Anne's,004-002,County Commissioner,004,,Other Write-Ins,3,0,1,0,2
+Queen Anne's,004-002,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,2531,945,358,47,1181
+Queen Anne's,004-002,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,373,109,57,10,197
+Queen Anne's,004-002,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,2452,920,335,43,1154
+Queen Anne's,004-002,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,408,117,68,14,209
+Queen Anne's,004-002,State's Attorney,,REP,Lance G. Richardson,2646,934,295,47,1370
+Queen Anne's,004-002,State's Attorney,,,Other Write-Ins,72,18,25,2,27
+Queen Anne's,004-002,Clerk Circuit Court,,REP,Katherine Beane Hager,2599,911,287,47,1354
+Queen Anne's,004-002,Clerk Circuit Court,,,Other Write-Ins,57,15,20,1,21
+Queen Anne's,004-002,Register of Wills,,REP,Laura Nan Cook,2630,915,302,50,1363
+Queen Anne's,004-002,Register of Wills,,,Other Write-Ins,51,17,15,0,19
+Queen Anne's,004-002,Judge Orphans' Court,,REP,Kimberly Jean Cascia,2084,761,214,27,1082
+Queen Anne's,004-002,Judge Orphans' Court,,REP,Thomas M. Walsh,1866,693,195,27,951
+Queen Anne's,004-002,Judge Orphans' Court,,REP,Eric Wargotz,1735,648,180,27,880
+Queen Anne's,004-002,Judge Orphans' Court,,DEM,John W. Crook,992,348,290,24,330
+Queen Anne's,004-002,Judge Orphans' Court,,DEM,Ryan E. Holdgreve,964,325,295,28,316
+Queen Anne's,004-002,Judge Orphans' Court,,DEM,Crystal Woodward,1211,405,339,35,432
+Queen Anne's,004-002,Judge Orphans' Court,,,Other Write-Ins,4,2,1,0,1
+Queen Anne's,004-002,Sheriff,,REP,Gary Hofmann,2843,975,369,52,1447
+Queen Anne's,004-002,Sheriff,,,Other Write-Ins,56,13,17,0,26
+Queen Anne's,004-002,Board of Ed at Large,,NON,Alexis Capes,1668,612,188,26,842
+Queen Anne's,004-002,Board of Ed at Large,,NON,Kent Laing,976,332,188,22,434
+Queen Anne's,004-002,Board of Ed at Large,,,Other Write-Ins,18,4,3,0,11
+Queen Anne's,004-002,Board of Education,001,NON,Shannon Long Bent,1285,417,264,29,575
+Queen Anne's,004-002,Board of Education,001,NON,Chris Blanton,1341,527,102,24,688
+Queen Anne's,004-002,Board of Education,001,,Other Write-Ins,12,3,2,0,7
+Queen Anne's,004-003,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,1478,472,105,34,867
+Queen Anne's,004-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,1073,300,314,29,430
+Queen Anne's,004-003,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,53,13,5,2,33
+Queen Anne's,004-003,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,10,4,0,0,6
+Queen Anne's,004-003,Governor / Lt. Governor,,WCP,David Harding and Cathy White,30,4,4,1,21
+Queen Anne's,004-003,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,6,3,0,0,3
+Queen Anne's,004-003,Governor / Lt. Governor,,,Other Write-Ins,13,5,3,0,5
+Queen Anne's,004-003,Comptroller,,REP,Barry Glassman,1740,548,157,40,995
+Queen Anne's,004-003,Comptroller,,DEM,Brooke Elizabeth Lierman,901,248,268,25,360
+Queen Anne's,004-003,Comptroller,,,Other Write-Ins,1,0,0,0,1
+Queen Anne's,004-003,Attorney General,,REP,Michael Anthony Peroutka,1649,522,137,38,952
+Queen Anne's,004-003,Attorney General,,DEM,Anthony G. Brown,971,265,290,25,391
+Queen Anne's,004-003,Attorney General,,,Other Write-Ins,5,0,0,0,5
+Queen Anne's,004-003,U.S. Senator,,REP,Chris Chaffee,1633,514,132,39,948
+Queen Anne's,004-003,U.S. Senator,,DEM,Chris Van Hollen,1023,289,298,26,410
+Queen Anne's,004-003,U.S. Senator,,DEM,Scottie Griffin,0,0,0,0,0
+Queen Anne's,004-003,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Queen Anne's,004-003,U.S. Senator,,,Other Write-Ins,2,0,0,0,2
+Queen Anne's,004-003,U.S. Congress,01,REP,Andy Harris,1512,479,126,32,875
+Queen Anne's,004-003,U.S. Congress,01,DEM,Heather R. Mizeur,1062,311,299,30,422
+Queen Anne's,004-003,U.S. Congress,01,LIB,Daniel Frank Thibeault,73,10,5,3,55
+Queen Anne's,004-003,U.S. Congress,01,,Other Write-Ins,11,2,1,0,8
+Queen Anne's,004-003,State Senator,36,REP,"Stephen S. Hershey, Jr.",1946,615,207,45,1079
+Queen Anne's,004-003,State Senator,36,,Other Write-Ins,100,26,24,0,50
+Queen Anne's,004-003,House of Delegates,36,REP,Steve Arentz,1944,617,207,45,1075
+Queen Anne's,004-003,House of Delegates,36,REP,Jeff Ghrist,1873,606,173,44,1050
+Queen Anne's,004-003,House of Delegates,36,REP,Jay A. Jacobs,1870,601,170,45,1054
+Queen Anne's,004-003,House of Delegates,36,,Other Write-Ins,203,50,67,1,85
+Queen Anne's,004-003,County Commissioner At Large,,REP,Jim Moran,1673,524,163,33,953
+Queen Anne's,004-003,County Commissioner At Large,,DEM,Merle Joy Schwartz,914,269,247,27,371
+Queen Anne's,004-003,County Commissioner At Large,,,Other Write-Ins,3,0,0,1,2
+Queen Anne's,004-003,County Commissioner,001,REP,Jack Wilson,1672,529,151,40,952
+Queen Anne's,004-003,County Commissioner,001,DEM,Marion Grier,888,258,246,19,365
+Queen Anne's,004-003,County Commissioner,001,,Other Write-Ins,6,1,0,1,4
+Queen Anne's,004-003,County Commissioner,002,REP,Patrick McLaughlin,1655,524,136,36,959
+Queen Anne's,004-003,County Commissioner,002,DEM,Andrea Alduino,899,261,253,24,361
+Queen Anne's,004-003,County Commissioner,002,,Other Write-Ins,4,1,0,0,3
+Queen Anne's,004-003,County Commissioner,003,REP,Phil Dumenil,1656,523,142,36,955
+Queen Anne's,004-003,County Commissioner,003,DEM,Lynn M. Mason,899,259,251,23,366
+Queen Anne's,004-003,County Commissioner,003,,Other Write-Ins,5,2,0,1,2
+Queen Anne's,004-003,County Commissioner,004,REP,Chris Corchiarino,1690,534,160,36,960
+Queen Anne's,004-003,County Commissioner,004,DEM,Deborah Krueger,872,251,248,24,349
+Queen Anne's,004-003,County Commissioner,004,,Other Write-Ins,3,1,0,0,2
+Queen Anne's,004-003,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,1835,587,240,41,967
+Queen Anne's,004-003,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,280,86,47,6,141
+Queen Anne's,004-003,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,1791,564,234,44,949
+Queen Anne's,004-003,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,307,94,51,6,156
+Queen Anne's,004-003,State's Attorney,,REP,Lance G. Richardson,2006,638,219,46,1103
+Queen Anne's,004-003,State's Attorney,,,Other Write-Ins,51,13,18,0,20
+Queen Anne's,004-003,Clerk Circuit Court,,REP,Katherine Beane Hager,1976,628,213,46,1089
+Queen Anne's,004-003,Clerk Circuit Court,,,Other Write-Ins,47,10,16,0,21
+Queen Anne's,004-003,Register of Wills,,REP,Laura Nan Cook,1986,627,220,46,1093
+Queen Anne's,004-003,Register of Wills,,,Other Write-Ins,46,9,16,0,21
+Queen Anne's,004-003,Judge Orphans' Court,,REP,Kimberly Jean Cascia,1654,531,175,37,911
+Queen Anne's,004-003,Judge Orphans' Court,,REP,Thomas M. Walsh,1450,485,145,30,790
+Queen Anne's,004-003,Judge Orphans' Court,,REP,Eric Wargotz,1373,452,132,27,762
+Queen Anne's,004-003,Judge Orphans' Court,,DEM,John W. Crook,636,181,184,16,255
+Queen Anne's,004-003,Judge Orphans' Court,,DEM,Ryan E. Holdgreve,656,182,193,15,266
+Queen Anne's,004-003,Judge Orphans' Court,,DEM,Crystal Woodward,810,242,230,17,321
+Queen Anne's,004-003,Judge Orphans' Court,,,Other Write-Ins,8,0,0,0,8
+Queen Anne's,004-003,Sheriff,,REP,Gary Hofmann,2134,666,250,56,1162
+Queen Anne's,004-003,Sheriff,,,Other Write-Ins,52,12,17,1,22
+Queen Anne's,004-003,Board of Ed at Large,,NON,Alexis Capes,1291,438,115,29,709
+Queen Anne's,004-003,Board of Ed at Large,,NON,Kent Laing,717,196,168,13,340
+Queen Anne's,004-003,Board of Ed at Large,,,Other Write-Ins,15,2,2,0,11
+Queen Anne's,004-003,Board of Education,001,NON,Shannon Long Bent,982,281,201,18,482
+Queen Anne's,004-003,Board of Education,001,NON,Chris Blanton,1005,348,73,27,557
+Queen Anne's,004-003,Board of Education,001,,Other Write-Ins,11,1,2,0,8
+Queen Anne's,004-006,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,984,190,80,26,688
+Queen Anne's,004-006,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,605,146,138,19,302
+Queen Anne's,004-006,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,35,4,10,1,20
+Queen Anne's,004-006,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,11,2,2,0,7
+Queen Anne's,004-006,Governor / Lt. Governor,,WCP,David Harding and Cathy White,14,3,0,1,10
+Queen Anne's,004-006,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,0,0,0,0,0
+Queen Anne's,004-006,Governor / Lt. Governor,,,Other Write-Ins,6,1,0,0,5
+Queen Anne's,004-006,Comptroller,,REP,Barry Glassman,1131,219,106,30,776
+Queen Anne's,004-006,Comptroller,,DEM,Brooke Elizabeth Lierman,509,126,116,17,250
+Queen Anne's,004-006,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Queen Anne's,004-006,Attorney General,,REP,Michael Anthony Peroutka,1066,205,100,26,735
+Queen Anne's,004-006,Attorney General,,DEM,Anthony G. Brown,560,135,123,18,284
+Queen Anne's,004-006,Attorney General,,,Other Write-Ins,2,1,0,0,1
+Queen Anne's,004-006,U.S. Senator,,REP,Chris Chaffee,1066,203,98,27,738
+Queen Anne's,004-006,U.S. Senator,,DEM,Chris Van Hollen,580,142,128,20,290
+Queen Anne's,004-006,U.S. Senator,,DEM,Scottie Griffin,0,0,0,0,0
+Queen Anne's,004-006,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Queen Anne's,004-006,U.S. Senator,,,Other Write-Ins,0,0,0,0,0
+Queen Anne's,004-006,U.S. Congress,01,REP,Andy Harris,979,182,84,25,688
+Queen Anne's,004-006,U.S. Congress,01,DEM,Heather R. Mizeur,628,156,133,21,318
+Queen Anne's,004-006,U.S. Congress,01,LIB,Daniel Frank Thibeault,41,5,7,1,28
+Queen Anne's,004-006,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Queen Anne's,004-006,State Senator,36,REP,"Stephen S. Hershey, Jr.",1249,233,118,36,862
+Queen Anne's,004-006,State Senator,36,,Other Write-Ins,48,19,6,1,22
+Queen Anne's,004-006,House of Delegates,36,REP,Steve Arentz,1245,234,121,36,854
+Queen Anne's,004-006,House of Delegates,36,REP,Jeff Ghrist,1208,227,103,35,843
+Queen Anne's,004-006,House of Delegates,36,REP,Jay A. Jacobs,1205,229,103,35,838
+Queen Anne's,004-006,House of Delegates,36,,Other Write-Ins,106,41,14,3,48
+Queen Anne's,004-006,County Commissioner At Large,,REP,Jim Moran,1098,204,101,31,762
+Queen Anne's,004-006,County Commissioner At Large,,DEM,Merle Joy Schwartz,523,137,118,14,254
+Queen Anne's,004-006,County Commissioner At Large,,,Other Write-Ins,0,0,0,0,0
+Queen Anne's,004-006,County Commissioner,001,REP,Jack Wilson,1082,203,94,30,755
+Queen Anne's,004-006,County Commissioner,001,DEM,Marion Grier,524,135,117,16,256
+Queen Anne's,004-006,County Commissioner,001,,Other Write-Ins,0,0,0,0,0
+Queen Anne's,004-006,County Commissioner,002,REP,Patrick McLaughlin,1065,203,87,30,745
+Queen Anne's,004-006,County Commissioner,002,DEM,Andrea Alduino,532,136,120,16,260
+Queen Anne's,004-006,County Commissioner,002,,Other Write-Ins,0,0,0,0,0
+Queen Anne's,004-006,County Commissioner,003,REP,Phil Dumenil,1062,199,89,30,744
+Queen Anne's,004-006,County Commissioner,003,DEM,Lynn M. Mason,532,137,116,16,263
+Queen Anne's,004-006,County Commissioner,003,,Other Write-Ins,0,0,0,0,0
+Queen Anne's,004-006,County Commissioner,004,REP,Chris Corchiarino,1068,193,95,30,750
+Queen Anne's,004-006,County Commissioner,004,DEM,Deborah Krueger,528,140,118,16,254
+Queen Anne's,004-006,County Commissioner,004,,Other Write-Ins,0,0,0,0,0
+Queen Anne's,004-006,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,1168,247,123,30,768
+Queen Anne's,004-006,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,174,40,30,5,99
+Queen Anne's,004-006,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,1136,246,120,28,742
+Queen Anne's,004-006,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,186,39,29,4,114
+Queen Anne's,004-006,State's Attorney,,REP,Lance G. Richardson,1278,248,130,36,864
+Queen Anne's,004-006,State's Attorney,,,Other Write-Ins,29,12,4,1,12
+Queen Anne's,004-006,Clerk Circuit Court,,REP,Katherine Beane Hager,1269,245,128,36,860
+Queen Anne's,004-006,Clerk Circuit Court,,,Other Write-Ins,27,11,4,1,11
+Queen Anne's,004-006,Register of Wills,,REP,Laura Nan Cook,1279,248,126,36,869
+Queen Anne's,004-006,Register of Wills,,,Other Write-Ins,28,11,4,1,12
+Queen Anne's,004-006,Judge Orphans' Court,,REP,Kimberly Jean Cascia,1023,210,109,24,680
+Queen Anne's,004-006,Judge Orphans' Court,,REP,Thomas M. Walsh,931,209,97,19,606
+Queen Anne's,004-006,Judge Orphans' Court,,REP,Eric Wargotz,867,188,87,19,573
+Queen Anne's,004-006,Judge Orphans' Court,,DEM,John W. Crook,377,97,79,13,188
+Queen Anne's,004-006,Judge Orphans' Court,,DEM,Ryan E. Holdgreve,362,95,80,15,172
+Queen Anne's,004-006,Judge Orphans' Court,,DEM,Crystal Woodward,461,114,102,16,229
+Queen Anne's,004-006,Judge Orphans' Court,,,Other Write-Ins,1,0,0,0,1
+Queen Anne's,004-006,Sheriff,,REP,Gary Hofmann,1355,271,147,35,902
+Queen Anne's,004-006,Sheriff,,,Other Write-Ins,27,8,3,0,16
+Queen Anne's,004-006,Board of Ed at Large,,NON,Alexis Capes,748,160,67,18,503
+Queen Anne's,004-006,Board of Ed at Large,,NON,Kent Laing,465,107,75,10,273
+Queen Anne's,004-006,Board of Ed at Large,,,Other Write-Ins,7,2,0,0,5
+Queen Anne's,004-006,Board of Education,001,NON,Shannon Long Bent,638,110,79,17,432
+Queen Anne's,004-006,Board of Education,001,NON,Chris Blanton,544,152,54,13,325
+Queen Anne's,004-006,Board of Education,001,,Other Write-Ins,8,2,1,0,5
+Queen Anne's,005-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,627,201,53,19,354
+Queen Anne's,005-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,454,139,136,13,166
+Queen Anne's,005-001,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,11,4,3,0,4
+Queen Anne's,005-001,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,9,3,1,0,5
+Queen Anne's,005-001,Governor / Lt. Governor,,WCP,David Harding and Cathy White,10,3,1,0,6
+Queen Anne's,005-001,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,0,0,0,0,0
+Queen Anne's,005-001,Governor / Lt. Governor,,,Other Write-Ins,9,2,2,0,5
+Queen Anne's,005-001,Comptroller,,REP,Barry Glassman,734,235,79,19,401
+Queen Anne's,005-001,Comptroller,,DEM,Brooke Elizabeth Lierman,372,111,117,13,131
+Queen Anne's,005-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Queen Anne's,005-001,Attorney General,,REP,Michael Anthony Peroutka,682,227,60,17,378
+Queen Anne's,005-001,Attorney General,,DEM,Anthony G. Brown,417,122,134,15,146
+Queen Anne's,005-001,Attorney General,,,Other Write-Ins,1,1,0,0,0
+Queen Anne's,005-001,U.S. Senator,,REP,Chris Chaffee,674,219,58,18,379
+Queen Anne's,005-001,U.S. Senator,,DEM,Chris Van Hollen,436,131,136,14,155
+Queen Anne's,005-001,U.S. Senator,,DEM,Scottie Griffin,0,0,0,0,0
+Queen Anne's,005-001,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Queen Anne's,005-001,U.S. Senator,,,Other Write-Ins,1,0,1,0,0
+Queen Anne's,005-001,U.S. Congress,01,REP,Andy Harris,640,208,61,17,354
+Queen Anne's,005-001,U.S. Congress,01,DEM,Heather R. Mizeur,446,136,130,14,166
+Queen Anne's,005-001,U.S. Congress,01,LIB,Daniel Frank Thibeault,28,7,3,1,17
+Queen Anne's,005-001,U.S. Congress,01,,Other Write-Ins,1,0,1,0,0
+Queen Anne's,005-001,State Senator,36,REP,"Stephen S. Hershey, Jr.",829,263,116,19,431
+Queen Anne's,005-001,State Senator,36,,Other Write-Ins,25,8,5,1,11
+Queen Anne's,005-001,House of Delegates,36,REP,Steve Arentz,845,269,122,19,435
+Queen Anne's,005-001,House of Delegates,36,REP,Jeff Ghrist,809,262,105,20,422
+Queen Anne's,005-001,House of Delegates,36,REP,Jay A. Jacobs,807,263,108,20,416
+Queen Anne's,005-001,House of Delegates,36,,Other Write-Ins,43,13,15,3,12
+Queen Anne's,005-001,County Commissioner At Large,,REP,Jim Moran,720,238,85,19,378
+Queen Anne's,005-001,County Commissioner At Large,,DEM,Merle Joy Schwartz,372,109,107,12,144
+Queen Anne's,005-001,County Commissioner At Large,,,Other Write-Ins,1,0,1,0,0
+Queen Anne's,005-001,County Commissioner,001,REP,Jack Wilson,717,231,82,18,386
+Queen Anne's,005-001,County Commissioner,001,DEM,Marion Grier,373,114,107,14,138
+Queen Anne's,005-001,County Commissioner,001,,Other Write-Ins,2,0,1,0,1
+Queen Anne's,005-001,County Commissioner,002,REP,Patrick McLaughlin,696,224,77,18,377
+Queen Anne's,005-001,County Commissioner,002,DEM,Andrea Alduino,384,119,110,14,141
+Queen Anne's,005-001,County Commissioner,002,,Other Write-Ins,2,0,1,0,1
+Queen Anne's,005-001,County Commissioner,003,REP,Phil Dumenil,700,230,78,18,374
+Queen Anne's,005-001,County Commissioner,003,DEM,Lynn M. Mason,383,115,108,14,146
+Queen Anne's,005-001,County Commissioner,003,,Other Write-Ins,2,0,1,0,1
+Queen Anne's,005-001,County Commissioner,004,REP,Chris Corchiarino,707,231,79,18,379
+Queen Anne's,005-001,County Commissioner,004,DEM,Deborah Krueger,365,111,105,14,135
+Queen Anne's,005-001,County Commissioner,004,,Other Write-Ins,1,0,1,0,0
+Queen Anne's,005-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,801,269,133,19,380
+Queen Anne's,005-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,108,27,22,5,54
+Queen Anne's,005-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,791,262,138,20,371
+Queen Anne's,005-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,105,32,15,4,54
+Queen Anne's,005-001,State's Attorney,,REP,Lance G. Richardson,882,286,125,24,447
+Queen Anne's,005-001,State's Attorney,,,Other Write-Ins,11,2,5,1,3
+Queen Anne's,005-001,Clerk Circuit Court,,REP,Katherine Beane Hager,863,277,129,23,434
+Queen Anne's,005-001,Clerk Circuit Court,,,Other Write-Ins,9,2,4,1,2
+Queen Anne's,005-001,Register of Wills,,REP,Laura Nan Cook,875,278,133,23,441
+Queen Anne's,005-001,Register of Wills,,,Other Write-Ins,8,2,3,1,2
+Queen Anne's,005-001,Judge Orphans' Court,,REP,Kimberly Jean Cascia,648,221,75,14,338
+Queen Anne's,005-001,Judge Orphans' Court,,REP,Thomas M. Walsh,629,222,82,10,315
+Queen Anne's,005-001,Judge Orphans' Court,,REP,Eric Wargotz,606,220,80,10,296
+Queen Anne's,005-001,Judge Orphans' Court,,DEM,John W. Crook,291,90,87,10,104
+Queen Anne's,005-001,Judge Orphans' Court,,DEM,Ryan E. Holdgreve,293,87,88,11,107
+Queen Anne's,005-001,Judge Orphans' Court,,DEM,Crystal Woodward,368,104,119,12,133
+Queen Anne's,005-001,Judge Orphans' Court,,,Other Write-Ins,0,0,0,0,0
+Queen Anne's,005-001,Sheriff,,REP,Gary Hofmann,905,291,140,25,449
+Queen Anne's,005-001,Sheriff,,,Other Write-Ins,12,5,1,0,6
+Queen Anne's,005-001,Board of Ed at Large,,NON,Alexis Capes,438,150,60,12,216
+Queen Anne's,005-001,Board of Ed at Large,,NON,Kent Laing,406,118,82,10,196
+Queen Anne's,005-001,Board of Ed at Large,,,Other Write-Ins,5,3,0,1,1
+Queen Anne's,005-001,Board of Education,001,NON,Shannon Long Bent,447,131,97,11,208
+Queen Anne's,005-001,Board of Education,001,NON,Chris Blanton,347,127,37,9,174
+Queen Anne's,005-001,Board of Education,001,,Other Write-Ins,3,0,0,1,2
+Queen Anne's,005-002,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,1693,514,139,34,1006
+Queen Anne's,005-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,1101,306,289,29,477
+Queen Anne's,005-002,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,56,16,8,5,27
+Queen Anne's,005-002,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,14,0,4,0,10
+Queen Anne's,005-002,Governor / Lt. Governor,,WCP,David Harding and Cathy White,27,8,1,0,18
+Queen Anne's,005-002,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,0,0,0,0,0
+Queen Anne's,005-002,Governor / Lt. Governor,,,Other Write-Ins,9,2,0,1,6
+Queen Anne's,005-002,Comptroller,,REP,Barry Glassman,1922,581,172,36,1133
+Queen Anne's,005-002,Comptroller,,DEM,Brooke Elizabeth Lierman,954,261,260,32,401
+Queen Anne's,005-002,Comptroller,,,Other Write-Ins,3,0,0,0,3
+Queen Anne's,005-002,Attorney General,,REP,Michael Anthony Peroutka,1807,548,150,36,1073
+Queen Anne's,005-002,Attorney General,,DEM,Anthony G. Brown,1042,289,277,33,443
+Queen Anne's,005-002,Attorney General,,,Other Write-Ins,4,0,0,0,4
+Queen Anne's,005-002,U.S. Senator,,REP,Chris Chaffee,1809,552,142,35,1080
+Queen Anne's,005-002,U.S. Senator,,DEM,Chris Van Hollen,1075,292,295,33,455
+Queen Anne's,005-002,U.S. Senator,,DEM,Scottie Griffin,1,0,0,0,1
+Queen Anne's,005-002,U.S. Senator,,UNA,Andrew J. Wildman,1,1,0,0,0
+Queen Anne's,005-002,U.S. Senator,,,Other Write-Ins,4,0,0,1,3
+Queen Anne's,005-002,U.S. Congress,01,REP,Andy Harris,1718,524,139,34,1021
+Queen Anne's,005-002,U.S. Congress,01,DEM,Heather R. Mizeur,1103,303,289,32,479
+Queen Anne's,005-002,U.S. Congress,01,LIB,Daniel Frank Thibeault,63,13,9,3,38
+Queen Anne's,005-002,U.S. Congress,01,,Other Write-Ins,3,2,0,0,1
+Queen Anne's,005-002,State Senator,36,REP,"Stephen S. Hershey, Jr.",2151,645,221,43,1242
+Queen Anne's,005-002,State Senator,36,,Other Write-Ins,102,33,10,2,57
+Queen Anne's,005-002,House of Delegates,36,REP,Steve Arentz,2153,636,228,44,1245
+Queen Anne's,005-002,House of Delegates,36,REP,Jeff Ghrist,2086,623,190,43,1230
+Queen Anne's,005-002,House of Delegates,36,REP,Jay A. Jacobs,2074,624,189,42,1219
+Queen Anne's,005-002,House of Delegates,36,,Other Write-Ins,176,46,27,3,100
+Queen Anne's,005-002,County Commissioner At Large,,REP,Jim Moran,1918,581,179,36,1122
+Queen Anne's,005-002,County Commissioner At Large,,DEM,Merle Joy Schwartz,919,254,247,32,386
+Queen Anne's,005-002,County Commissioner At Large,,,Other Write-Ins,2,0,0,0,2
+Queen Anne's,005-002,County Commissioner,001,REP,Jack Wilson,1881,575,175,37,1094
+Queen Anne's,005-002,County Commissioner,001,DEM,Marion Grier,920,250,239,31,400
+Queen Anne's,005-002,County Commissioner,001,,Other Write-Ins,5,1,1,0,3
+Queen Anne's,005-002,County Commissioner,002,REP,Patrick McLaughlin,1845,563,161,36,1085
+Queen Anne's,005-002,County Commissioner,002,DEM,Andrea Alduino,933,254,247,31,401
+Queen Anne's,005-002,County Commissioner,002,,Other Write-Ins,4,0,0,0,4
+Queen Anne's,005-002,County Commissioner,003,REP,Phil Dumenil,1874,567,166,37,1104
+Queen Anne's,005-002,County Commissioner,003,DEM,Lynn M. Mason,924,257,245,30,392
+Queen Anne's,005-002,County Commissioner,003,,Other Write-Ins,4,0,1,0,3
+Queen Anne's,005-002,County Commissioner,004,REP,Chris Corchiarino,1844,559,162,37,1086
+Queen Anne's,005-002,County Commissioner,004,DEM,Deborah Krueger,924,260,241,31,392
+Queen Anne's,005-002,County Commissioner,004,,Other Write-Ins,4,0,0,0,4
+Queen Anne's,005-002,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,1956,635,233,42,1046
+Queen Anne's,005-002,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,354,83,60,12,199
+Queen Anne's,005-002,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,1914,622,226,41,1025
+Queen Anne's,005-002,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,364,85,57,13,209
+Queen Anne's,005-002,State's Attorney,,REP,Lance G. Richardson,2210,662,228,43,1277
+Queen Anne's,005-002,State's Attorney,,,Other Write-Ins,55,11,11,1,32
+Queen Anne's,005-002,Clerk Circuit Court,,REP,Katherine Beane Hager,2181,662,228,42,1249
+Queen Anne's,005-002,Clerk Circuit Court,,,Other Write-Ins,45,7,9,1,28
+Queen Anne's,005-002,Register of Wills,,REP,Laura Nan Cook,2209,661,234,43,1271
+Queen Anne's,005-002,Register of Wills,,,Other Write-Ins,44,7,9,1,27
+Queen Anne's,005-002,Judge Orphans' Court,,REP,Kimberly Jean Cascia,1700,533,166,33,968
+Queen Anne's,005-002,Judge Orphans' Court,,REP,Thomas M. Walsh,1629,535,159,32,903
+Queen Anne's,005-002,Judge Orphans' Court,,REP,Eric Wargotz,1507,490,143,27,847
+Queen Anne's,005-002,Judge Orphans' Court,,DEM,John W. Crook,722,214,197,24,287
+Queen Anne's,005-002,Judge Orphans' Court,,DEM,Ryan E. Holdgreve,691,210,191,22,268
+Queen Anne's,005-002,Judge Orphans' Court,,DEM,Crystal Woodward,864,244,231,32,357
+Queen Anne's,005-002,Judge Orphans' Court,,,Other Write-Ins,11,1,0,0,10
+Queen Anne's,005-002,Sheriff,,REP,Gary Hofmann,2332,708,270,49,1305
+Queen Anne's,005-002,Sheriff,,,Other Write-Ins,65,16,8,1,40
+Queen Anne's,005-002,Board of Ed at Large,,NON,Alexis Capes,1334,413,124,27,770
+Queen Anne's,005-002,Board of Ed at Large,,NON,Kent Laing,778,234,142,21,381
+Queen Anne's,005-002,Board of Ed at Large,,,Other Write-Ins,27,5,5,1,16
+Queen Anne's,005-002,Board of Education,001,NON,Shannon Long Bent,1036,288,183,32,533
+Queen Anne's,005-002,Board of Education,001,NON,Chris Blanton,1033,349,75,15,594
+Queen Anne's,005-002,Board of Education,001,,Other Write-Ins,19,4,3,1,11
+Queen Anne's,006-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,733,184,32,23,494
+Queen Anne's,006-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,261,79,63,12,107
+Queen Anne's,006-001,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,20,3,3,3,11
+Queen Anne's,006-001,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,9,2,2,0,5
+Queen Anne's,006-001,Governor / Lt. Governor,,WCP,David Harding and Cathy White,13,5,3,0,5
+Queen Anne's,006-001,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,0,0,0,0,0
+Queen Anne's,006-001,Governor / Lt. Governor,,,Other Write-Ins,3,1,1,0,1
+Queen Anne's,006-001,Comptroller,,REP,Barry Glassman,811,209,44,25,533
+Queen Anne's,006-001,Comptroller,,DEM,Brooke Elizabeth Lierman,223,67,59,11,86
+Queen Anne's,006-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Queen Anne's,006-001,Attorney General,,REP,Michael Anthony Peroutka,770,191,42,21,516
+Queen Anne's,006-001,Attorney General,,DEM,Anthony G. Brown,247,81,58,14,94
+Queen Anne's,006-001,Attorney General,,,Other Write-Ins,1,0,0,0,1
+Queen Anne's,006-001,U.S. Senator,,REP,Chris Chaffee,768,196,41,21,510
+Queen Anne's,006-001,U.S. Senator,,DEM,Chris Van Hollen,263,79,63,14,107
+Queen Anne's,006-001,U.S. Senator,,DEM,Scottie Griffin,0,0,0,0,0
+Queen Anne's,006-001,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Queen Anne's,006-001,U.S. Senator,,,Other Write-Ins,0,0,0,0,0
+Queen Anne's,006-001,U.S. Congress,01,REP,Andy Harris,757,190,38,24,505
+Queen Anne's,006-001,U.S. Congress,01,DEM,Heather R. Mizeur,261,81,63,12,105
+Queen Anne's,006-001,U.S. Congress,01,LIB,Daniel Frank Thibeault,21,6,2,2,11
+Queen Anne's,006-001,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Queen Anne's,006-001,State Senator,36,REP,"Stephen S. Hershey, Jr.",884,234,58,29,563
+Queen Anne's,006-001,State Senator,36,,Other Write-Ins,13,2,1,0,10
+Queen Anne's,006-001,House of Delegates,36,REP,Steve Arentz,885,231,58,29,567
+Queen Anne's,006-001,House of Delegates,36,REP,Jeff Ghrist,871,232,51,27,561
+Queen Anne's,006-001,House of Delegates,36,REP,Jay A. Jacobs,865,226,51,27,561
+Queen Anne's,006-001,House of Delegates,36,,Other Write-Ins,27,1,4,3,19
+Queen Anne's,006-001,County Commissioner At Large,,REP,Jim Moran,803,204,45,27,527
+Queen Anne's,006-001,County Commissioner At Large,,DEM,Merle Joy Schwartz,215,68,52,7,88
+Queen Anne's,006-001,County Commissioner At Large,,,Other Write-Ins,1,0,1,0,0
+Queen Anne's,006-001,County Commissioner,001,REP,Jack Wilson,805,201,48,25,531
+Queen Anne's,006-001,County Commissioner,001,DEM,Marion Grier,211,71,51,7,82
+Queen Anne's,006-001,County Commissioner,001,,Other Write-Ins,1,0,0,0,1
+Queen Anne's,006-001,County Commissioner,002,REP,Patrick McLaughlin,787,202,46,22,517
+Queen Anne's,006-001,County Commissioner,002,DEM,Andrea Alduino,216,68,48,8,92
+Queen Anne's,006-001,County Commissioner,002,,Other Write-Ins,0,0,0,0,0
+Queen Anne's,006-001,County Commissioner,003,REP,Phil Dumenil,787,199,41,24,523
+Queen Anne's,006-001,County Commissioner,003,DEM,Lynn M. Mason,217,71,54,8,84
+Queen Anne's,006-001,County Commissioner,003,,Other Write-Ins,0,0,0,0,0
+Queen Anne's,006-001,County Commissioner,004,REP,Chris Corchiarino,777,200,41,22,514
+Queen Anne's,006-001,County Commissioner,004,DEM,Deborah Krueger,215,67,52,9,87
+Queen Anne's,006-001,County Commissioner,004,,Other Write-Ins,0,0,0,0,0
+Queen Anne's,006-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,782,208,72,22,480
+Queen Anne's,006-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,100,29,5,6,60
+Queen Anne's,006-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,754,202,64,21,467
+Queen Anne's,006-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,107,29,8,7,63
+Queen Anne's,006-001,State's Attorney,,REP,Lance G. Richardson,910,248,67,28,567
+Queen Anne's,006-001,State's Attorney,,,Other Write-Ins,10,2,2,1,5
+Queen Anne's,006-001,Clerk Circuit Court,,REP,Katherine Beane Hager,902,242,63,28,569
+Queen Anne's,006-001,Clerk Circuit Court,,,Other Write-Ins,7,0,1,1,5
+Queen Anne's,006-001,Register of Wills,,REP,Laura Nan Cook,914,246,72,30,566
+Queen Anne's,006-001,Register of Wills,,,Other Write-Ins,6,1,0,1,4
+Queen Anne's,006-001,Judge Orphans' Court,,REP,Kimberly Jean Cascia,719,195,42,22,460
+Queen Anne's,006-001,Judge Orphans' Court,,REP,Thomas M. Walsh,662,184,41,17,420
+Queen Anne's,006-001,Judge Orphans' Court,,REP,Eric Wargotz,644,187,39,19,399
+Queen Anne's,006-001,Judge Orphans' Court,,DEM,John W. Crook,177,52,50,8,67
+Queen Anne's,006-001,Judge Orphans' Court,,DEM,Ryan E. Holdgreve,169,54,51,1,63
+Queen Anne's,006-001,Judge Orphans' Court,,DEM,Crystal Woodward,208,69,52,4,83
+Queen Anne's,006-001,Judge Orphans' Court,,,Other Write-Ins,1,0,0,0,1
+Queen Anne's,006-001,Sheriff,,REP,Gary Hofmann,931,246,76,33,576
+Queen Anne's,006-001,Sheriff,,,Other Write-Ins,16,3,1,1,11
+Queen Anne's,006-001,Board of Ed at Large,,NON,Alexis Capes,450,122,33,14,281
+Queen Anne's,006-001,Board of Ed at Large,,NON,Kent Laing,364,95,36,12,221
+Queen Anne's,006-001,Board of Ed at Large,,,Other Write-Ins,4,1,0,0,3
+Queen Anne's,006-001,Board of Education,001,NON,Shannon Long Bent,425,111,45,10,259
+Queen Anne's,006-001,Board of Education,001,NON,Chris Blanton,348,94,23,13,218
+Queen Anne's,006-001,Board of Education,001,,Other Write-Ins,1,0,0,0,1
+Queen Anne's,007-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,597,78,49,8,462
+Queen Anne's,007-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,397,64,107,8,218
+Queen Anne's,007-001,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,15,3,1,0,11
+Queen Anne's,007-001,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,3,0,0,0,3
+Queen Anne's,007-001,Governor / Lt. Governor,,WCP,David Harding and Cathy White,14,3,3,0,8
+Queen Anne's,007-001,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,0,0,0,0,0
+Queen Anne's,007-001,Governor / Lt. Governor,,,Other Write-Ins,2,0,0,0,2
+Queen Anne's,007-001,Comptroller,,REP,Barry Glassman,653,88,64,8,493
+Queen Anne's,007-001,Comptroller,,DEM,Brooke Elizabeth Lierman,377,63,100,8,206
+Queen Anne's,007-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Queen Anne's,007-001,Attorney General,,REP,Michael Anthony Peroutka,625,88,55,8,474
+Queen Anne's,007-001,Attorney General,,DEM,Anthony G. Brown,399,61,108,8,222
+Queen Anne's,007-001,Attorney General,,,Other Write-Ins,1,0,0,0,1
+Queen Anne's,007-001,U.S. Senator,,REP,Chris Chaffee,616,88,46,8,474
+Queen Anne's,007-001,U.S. Senator,,DEM,Chris Van Hollen,412,62,118,8,224
+Queen Anne's,007-001,U.S. Senator,,DEM,Scottie Griffin,2,1,0,0,1
+Queen Anne's,007-001,U.S. Senator,,UNA,Andrew J. Wildman,1,0,0,0,1
+Queen Anne's,007-001,U.S. Senator,,,Other Write-Ins,1,0,0,0,1
+Queen Anne's,007-001,U.S. Congress,01,REP,Andy Harris,568,83,52,8,425
+Queen Anne's,007-001,U.S. Congress,01,DEM,Heather R. Mizeur,439,65,113,8,253
+Queen Anne's,007-001,U.S. Congress,01,LIB,Daniel Frank Thibeault,27,2,2,0,23
+Queen Anne's,007-001,U.S. Congress,01,,Other Write-Ins,2,1,0,0,1
+Queen Anne's,007-001,State Senator,36,REP,"Stephen S. Hershey, Jr.",771,114,86,10,561
+Queen Anne's,007-001,State Senator,36,,Other Write-Ins,36,5,2,1,28
+Queen Anne's,007-001,House of Delegates,36,REP,Steve Arentz,770,107,89,10,564
+Queen Anne's,007-001,House of Delegates,36,REP,Jeff Ghrist,763,110,83,10,560
+Queen Anne's,007-001,House of Delegates,36,REP,Jay A. Jacobs,767,108,86,10,563
+Queen Anne's,007-001,House of Delegates,36,,Other Write-Ins,50,6,6,3,35
+Queen Anne's,007-001,County Commissioner At Large,,REP,Jim Moran,649,90,60,8,491
+Queen Anne's,007-001,County Commissioner At Large,,DEM,Merle Joy Schwartz,358,57,98,7,196
+Queen Anne's,007-001,County Commissioner At Large,,,Other Write-Ins,0,0,0,0,0
+Queen Anne's,007-001,County Commissioner,001,REP,Jack Wilson,654,92,63,8,491
+Queen Anne's,007-001,County Commissioner,001,DEM,Marion Grier,355,55,93,7,200
+Queen Anne's,007-001,County Commissioner,001,,Other Write-Ins,0,0,0,0,0
+Queen Anne's,007-001,County Commissioner,002,REP,Patrick McLaughlin,631,85,54,8,484
+Queen Anne's,007-001,County Commissioner,002,DEM,Andrea Alduino,364,60,96,7,201
+Queen Anne's,007-001,County Commissioner,002,,Other Write-Ins,1,0,0,0,1
+Queen Anne's,007-001,County Commissioner,003,REP,Phil Dumenil,612,86,47,8,471
+Queen Anne's,007-001,County Commissioner,003,DEM,Lynn M. Mason,379,58,103,7,211
+Queen Anne's,007-001,County Commissioner,003,,Other Write-Ins,0,0,0,0,0
+Queen Anne's,007-001,County Commissioner,004,REP,Chris Corchiarino,620,85,48,8,479
+Queen Anne's,007-001,County Commissioner,004,DEM,Deborah Krueger,366,59,100,7,200
+Queen Anne's,007-001,County Commissioner,004,,Other Write-Ins,0,0,0,0,0
+Queen Anne's,007-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,741,115,93,10,523
+Queen Anne's,007-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,127,18,20,3,86
+Queen Anne's,007-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,702,112,87,9,494
+Queen Anne's,007-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,154,19,25,3,107
+Queen Anne's,007-001,State's Attorney,,REP,Lance G. Richardson,792,115,91,11,575
+Queen Anne's,007-001,State's Attorney,,,Other Write-Ins,17,1,1,0,15
+Queen Anne's,007-001,Clerk Circuit Court,,REP,Katherine Beane Hager,795,114,91,10,580
+Queen Anne's,007-001,Clerk Circuit Court,,,Other Write-Ins,9,1,1,0,7
+Queen Anne's,007-001,Register of Wills,,REP,Laura Nan Cook,796,115,94,10,577
+Queen Anne's,007-001,Register of Wills,,,Other Write-Ins,11,1,1,0,9
+Queen Anne's,007-001,Judge Orphans' Court,,REP,Kimberly Jean Cascia,585,81,61,7,436
+Queen Anne's,007-001,Judge Orphans' Court,,REP,Thomas M. Walsh,522,78,51,6,387
+Queen Anne's,007-001,Judge Orphans' Court,,REP,Eric Wargotz,512,77,49,7,379
+Queen Anne's,007-001,Judge Orphans' Court,,DEM,John W. Crook,293,44,87,6,156
+Queen Anne's,007-001,Judge Orphans' Court,,DEM,Ryan E. Holdgreve,292,47,85,6,154
+Queen Anne's,007-001,Judge Orphans' Court,,DEM,Crystal Woodward,338,59,90,5,184
+Queen Anne's,007-001,Judge Orphans' Court,,,Other Write-Ins,0,0,0,0,0
+Queen Anne's,007-001,Sheriff,,REP,Gary Hofmann,797,112,99,11,575
+Queen Anne's,007-001,Sheriff,,,Other Write-Ins,24,3,3,0,18
+Queen Anne's,007-001,Board of Ed at Large,,NON,Alexis Capes,430,67,55,6,302
+Queen Anne's,007-001,Board of Ed at Large,,NON,Kent Laing,359,56,59,6,238
+Queen Anne's,007-001,Board of Ed at Large,,,Other Write-Ins,9,2,1,1,5
+Queen Anne's,007-001,Board of Education,001,NON,Shannon Long Bent,474,65,92,6,311
+Queen Anne's,007-001,Board of Education,001,NON,Chris Blanton,293,55,22,5,211
+Queen Anne's,007-001,Board of Education,001,,Other Write-Ins,7,1,0,1,5
+Queen Anne's,001-001,Ballot Question 1,,,Yes,561,70,42,12,437
+Queen Anne's,001-001,Ballot Question 1,,,No,249,21,25,0,203
+Queen Anne's,001-001,Ballot Question 2,,,Yes,746,84,65,12,585
+Queen Anne's,001-001,Ballot Question 2,,,No,98,11,8,0,79
+Queen Anne's,001-001,Ballot Question 3,,,Yes,508,65,36,6,401
+Queen Anne's,001-001,Ballot Question 3,,,No,317,27,35,4,251
+Queen Anne's,001-001,Ballot Question 4,,,Yes,462,49,39,10,364
+Queen Anne's,001-001,Ballot Question 4,,,No,417,51,34,5,327
+Queen Anne's,001-001,Ballot Question 5,,,Yes,393,34,33,8,318
+Queen Anne's,001-001,Ballot Question 5,,,No,348,50,22,1,275
+Queen Anne's,002-001,Ballot Question 1,,,Yes,1207,237,183,18,769
+Queen Anne's,002-001,Ballot Question 1,,,No,484,100,63,2,319
+Queen Anne's,002-001,Ballot Question 2,,,Yes,1598,309,246,21,1022
+Queen Anne's,002-001,Ballot Question 2,,,No,191,44,21,0,126
+Queen Anne's,002-001,Ballot Question 3,,,Yes,1097,225,157,16,699
+Queen Anne's,002-001,Ballot Question 3,,,No,634,118,95,6,415
+Queen Anne's,002-001,Ballot Question 4,,,Yes,1130,199,190,16,725
+Queen Anne's,002-001,Ballot Question 4,,,No,730,163,89,8,470
+Queen Anne's,002-001,Ballot Question 5,,,Yes,860,153,119,20,568
+Queen Anne's,002-001,Ballot Question 5,,,No,628,150,63,1,414
+Queen Anne's,003-002,Ballot Question 1,,,Yes,2935,933,617,41,1344
+Queen Anne's,003-002,Ballot Question 1,,,No,1018,282,184,16,536
+Queen Anne's,003-002,Ballot Question 2,,,Yes,3687,1115,780,53,1739
+Queen Anne's,003-002,Ballot Question 2,,,No,417,129,67,5,216
+Queen Anne's,003-002,Ballot Question 3,,,Yes,2617,878,508,41,1190
+Queen Anne's,003-002,Ballot Question 3,,,No,1371,351,293,16,711
+Queen Anne's,003-002,Ballot Question 4,,,Yes,2526,679,573,43,1231
+Queen Anne's,003-002,Ballot Question 4,,,No,1759,616,293,20,830
+Queen Anne's,003-002,Ballot Question 5,,,Yes,1949,581,393,35,940
+Queen Anne's,003-002,Ballot Question 5,,,No,1513,500,242,15,756
+Queen Anne's,004-001,Ballot Question 1,,,Yes,1064,296,133,23,612
+Queen Anne's,004-001,Ballot Question 1,,,No,424,104,36,11,273
+Queen Anne's,004-001,Ballot Question 2,,,Yes,1396,377,176,30,813
+Queen Anne's,004-001,Ballot Question 2,,,No,148,39,7,4,98
+Queen Anne's,004-001,Ballot Question 3,,,Yes,966,276,110,25,555
+Queen Anne's,004-001,Ballot Question 3,,,No,550,124,69,9,348
+Queen Anne's,004-001,Ballot Question 4,,,Yes,1048,247,136,29,636
+Queen Anne's,004-001,Ballot Question 4,,,No,567,175,59,9,324
+Queen Anne's,004-001,Ballot Question 5,,,Yes,663,167,82,20,394
+Queen Anne's,004-001,Ballot Question 5,,,No,671,178,53,10,430
+Queen Anne's,004-002,Ballot Question 1,,,Yes,2412,871,399,51,1091
+Queen Anne's,004-002,Ballot Question 1,,,No,774,249,109,8,408
+Queen Anne's,004-002,Ballot Question 2,,,Yes,3042,1035,527,66,1414
+Queen Anne's,004-002,Ballot Question 2,,,No,303,117,35,2,149
+Queen Anne's,004-002,Ballot Question 3,,,Yes,2192,822,361,39,970
+Queen Anne's,004-002,Ballot Question 3,,,No,1080,326,171,22,561
+Queen Anne's,004-002,Ballot Question 4,,,Yes,2069,648,413,47,961
+Queen Anne's,004-002,Ballot Question 4,,,No,1429,548,166,24,691
+Queen Anne's,004-002,Ballot Question 5,,,Yes,1617,535,257,35,790
+Queen Anne's,004-002,Ballot Question 5,,,No,1233,487,148,16,582
+Queen Anne's,004-003,Ballot Question 1,,,Yes,1742,555,265,42,880
+Queen Anne's,004-003,Ballot Question 1,,,No,635,182,96,15,342
+Queen Anne's,004-003,Ballot Question 2,,,Yes,2237,669,366,54,1148
+Queen Anne's,004-003,Ballot Question 2,,,No,252,87,30,5,130
+Queen Anne's,004-003,Ballot Question 3,,,Yes,1613,514,263,40,796
+Queen Anne's,004-003,Ballot Question 3,,,No,796,232,108,17,439
+Queen Anne's,004-003,Ballot Question 4,,,Yes,1523,401,287,47,788
+Queen Anne's,004-003,Ballot Question 4,,,No,1051,375,123,17,536
+Queen Anne's,004-003,Ballot Question 5,,,Yes,1181,344,198,29,610
+Queen Anne's,004-003,Ballot Question 5,,,No,935,328,89,20,498
+Queen Anne's,004-006,Ballot Question 1,,,Yes,1076,233,148,27,668
+Queen Anne's,004-006,Ballot Question 1,,,No,391,93,47,8,243
+Queen Anne's,004-006,Ballot Question 2,,,Yes,1372,285,199,33,855
+Queen Anne's,004-006,Ballot Question 2,,,No,162,45,12,5,100
+Queen Anne's,004-006,Ballot Question 3,,,Yes,991,198,140,26,627
+Queen Anne's,004-006,Ballot Question 3,,,No,493,128,60,9,296
+Queen Anne's,004-006,Ballot Question 4,,,Yes,964,200,148,31,585
+Queen Anne's,004-006,Ballot Question 4,,,No,640,137,69,13,421
+Queen Anne's,004-006,Ballot Question 5,,,Yes,724,143,102,24,455
+Queen Anne's,004-006,Ballot Question 5,,,No,598,150,51,12,385
+Queen Anne's,005-001,Ballot Question 1,,,Yes,716,240,113,20,343
+Queen Anne's,005-001,Ballot Question 1,,,No,264,72,58,7,127
+Queen Anne's,005-001,Ballot Question 2,,,Yes,952,310,173,26,443
+Queen Anne's,005-001,Ballot Question 2,,,No,72,18,8,4,42
+Queen Anne's,005-001,Ballot Question 3,,,Yes,683,229,119,14,321
+Queen Anne's,005-001,Ballot Question 3,,,No,306,88,57,12,149
+Queen Anne's,005-001,Ballot Question 4,,,Yes,635,181,124,19,311
+Queen Anne's,005-001,Ballot Question 4,,,No,456,166,69,11,210
+Queen Anne's,005-001,Ballot Question 5,,,Yes,458,134,84,13,227
+Queen Anne's,005-001,Ballot Question 5,,,No,388,150,43,8,187
+Queen Anne's,005-002,Ballot Question 1,,,Yes,1854,587,257,45,965
+Queen Anne's,005-002,Ballot Question 1,,,No,701,186,103,15,397
+Queen Anne's,005-002,Ballot Question 2,,,Yes,2419,726,377,55,1261
+Queen Anne's,005-002,Ballot Question 2,,,No,259,70,27,6,156
+Queen Anne's,005-002,Ballot Question 3,,,Yes,1726,565,233,32,896
+Queen Anne's,005-002,Ballot Question 3,,,No,850,211,138,26,475
+Queen Anne's,005-002,Ballot Question 4,,,Yes,1653,441,281,49,882
+Queen Anne's,005-002,Ballot Question 4,,,No,1126,379,137,15,595
+Queen Anne's,005-002,Ballot Question 5,,,Yes,1216,344,183,40,649
+Queen Anne's,005-002,Ballot Question 5,,,No,1033,343,92,18,580
+Queen Anne's,006-001,Ballot Question 1,,,Yes,638,170,61,22,385
+Queen Anne's,006-001,Ballot Question 1,,,No,284,78,22,9,175
+Queen Anne's,006-001,Ballot Question 2,,,Yes,863,227,94,31,511
+Queen Anne's,006-001,Ballot Question 2,,,No,108,32,3,1,72
+Queen Anne's,006-001,Ballot Question 3,,,Yes,571,156,50,15,350
+Queen Anne's,006-001,Ballot Question 3,,,No,370,91,38,15,226
+Queen Anne's,006-001,Ballot Question 4,,,Yes,535,133,62,22,318
+Queen Anne's,006-001,Ballot Question 4,,,No,473,136,36,14,287
+Queen Anne's,006-001,Ballot Question 5,,,Yes,444,102,37,18,287
+Queen Anne's,006-001,Ballot Question 5,,,No,399,128,27,9,235
+Queen Anne's,007-001,Ballot Question 1,,,Yes,646,95,87,12,452
+Queen Anne's,007-001,Ballot Question 1,,,No,278,41,48,3,186
+Queen Anne's,007-001,Ballot Question 2,,,Yes,838,128,131,12,567
+Queen Anne's,007-001,Ballot Question 2,,,No,119,11,20,2,86
+Queen Anne's,007-001,Ballot Question 3,,,Yes,599,87,94,8,410
+Queen Anne's,007-001,Ballot Question 3,,,No,346,53,50,6,237
+Queen Anne's,007-001,Ballot Question 4,,,Yes,616,73,103,10,430
+Queen Anne's,007-001,Ballot Question 4,,,No,385,72,54,4,255
+Queen Anne's,007-001,Ballot Question 5,,,Yes,462,58,66,8,330
+Queen Anne's,007-001,Ballot Question 5,,,No,364,67,44,6,247

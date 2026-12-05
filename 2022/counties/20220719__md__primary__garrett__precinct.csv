@@ -1,0 +1,1863 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Garrett,001-000,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",3,1,1,1,0
+Garrett,001-000,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,6,1,0,0,5
+Garrett,001-000,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,41,7,19,4,11
+Garrett,001-000,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,3,0,0,0,3
+Garrett,001-000,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,0,0,0,0,0
+Garrett,001-000,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,7,1,2,2,2
+Garrett,001-000,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,3,0,2,0,1
+Garrett,001-000,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,14,5,4,0,5
+Garrett,001-000,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,40,7,23,1,9
+Garrett,001-000,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,1,0,0,0,1
+Garrett,001-000,Comptroller,,DEM,Timothy J. Adams,13,3,3,1,6
+Garrett,001-000,Comptroller,,DEM,Brooke Elizabeth Lierman,99,18,45,7,29
+Garrett,001-000,Attorney General,,DEM,Anthony G. Brown,29,5,9,3,12
+Garrett,001-000,Attorney General,,DEM,Katie Curran O'Malley,87,17,39,5,26
+Garrett,001-000,U.S. Senator,,DEM,Michelle L. Smith,21,2,6,2,11
+Garrett,001-000,U.S. Senator,,DEM,Chris Van Hollen,96,19,43,6,28
+Garrett,001-000,U.S. Congress,06,DEM,George Gluck,6,0,2,2,2
+Garrett,001-000,U.S. Congress,06,DEM,Ben Smilowitz,4,0,1,0,3
+Garrett,001-000,U.S. Congress,06,DEM,David J. Trone,107,21,45,6,35
+Garrett,001-000,State Senator,01,DEM,Michael Dreisbach,108,19,46,8,35
+Garrett,001-000,House of Delegates,01A,DEM,Robert Spear,102,19,44,7,32
+Garrett,001-000,County Commissioner,001,DEM,Judy A. Carbone,110,21,49,7,33
+Garrett,001-000,County Commissioner,002,DEM,Pat Hunt,103,20,45,7,31
+Garrett,001-000,County Commissioner,003,DEM,Erin-Ruth Oxford de Natividad,104,19,46,7,32
+Garrett,001-000,DEM Cent Committee,,DEM,Judy A. Carbone,102,20,43,8,31
+Garrett,001-000,DEM Cent Committee,,DEM,Tracy L. Edwards,85,18,38,6,23
+Garrett,001-000,DEM Cent Committee,,DEM,Darryl O. Glotfelty,84,18,37,5,24
+Garrett,001-000,DEM Cent Committee,,DEM,Jeff Hovis,67,14,30,4,19
+Garrett,001-000,DEM Cent Committee,,DEM,James Hunter,68,15,31,5,17
+Garrett,001-000,DEM Cent Committee,,DEM,Erin-Ruth Oxford de Natividad,83,19,37,5,22
+Garrett,001-000,DEM Cent Committee,,DEM,Betty M. Pritt,94,20,42,5,27
+Garrett,001-000,DEM Cent Committee,,DEM,Robert Spear,83,17,35,6,25
+Garrett,002-000,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",3,0,0,1,2
+Garrett,002-000,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,0,0,0,0,0
+Garrett,002-000,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,30,0,12,3,15
+Garrett,002-000,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,3,1,1,0,1
+Garrett,002-000,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,0,0,0,0,0
+Garrett,002-000,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,3,0,2,0,1
+Garrett,002-000,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,5,1,3,1,0
+Garrett,002-000,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,8,2,2,0,4
+Garrett,002-000,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,11,2,3,2,4
+Garrett,002-000,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,3,0,0,1,2
+Garrett,002-000,Comptroller,,DEM,Timothy J. Adams,15,2,8,2,3
+Garrett,002-000,Comptroller,,DEM,Brooke Elizabeth Lierman,44,4,16,3,21
+Garrett,002-000,Attorney General,,DEM,Anthony G. Brown,20,1,6,2,11
+Garrett,002-000,Attorney General,,DEM,Katie Curran O'Malley,43,5,18,5,15
+Garrett,002-000,U.S. Senator,,DEM,Michelle L. Smith,19,2,7,3,7
+Garrett,002-000,U.S. Senator,,DEM,Chris Van Hollen,45,4,16,5,20
+Garrett,002-000,U.S. Congress,06,DEM,George Gluck,3,0,3,0,0
+Garrett,002-000,U.S. Congress,06,DEM,Ben Smilowitz,3,1,0,2,0
+Garrett,002-000,U.S. Congress,06,DEM,David J. Trone,61,5,21,6,29
+Garrett,002-000,State Senator,01,DEM,Michael Dreisbach,52,6,19,6,21
+Garrett,002-000,House of Delegates,01A,DEM,Robert Spear,50,6,19,4,21
+Garrett,002-000,County Commissioner,001,DEM,Judy A. Carbone,61,6,24,7,24
+Garrett,002-000,County Commissioner,002,DEM,Pat Hunt,52,6,19,6,21
+Garrett,002-000,County Commissioner,003,DEM,Erin-Ruth Oxford de Natividad,48,6,18,4,20
+Garrett,002-000,DEM Cent Committee,,DEM,Judy A. Carbone,55,5,20,8,22
+Garrett,002-000,DEM Cent Committee,,DEM,Tracy L. Edwards,37,5,13,4,15
+Garrett,002-000,DEM Cent Committee,,DEM,Darryl O. Glotfelty,42,5,17,6,14
+Garrett,002-000,DEM Cent Committee,,DEM,Jeff Hovis,34,5,12,6,11
+Garrett,002-000,DEM Cent Committee,,DEM,James Hunter,28,5,13,3,7
+Garrett,002-000,DEM Cent Committee,,DEM,Erin-Ruth Oxford de Natividad,40,5,15,3,17
+Garrett,002-000,DEM Cent Committee,,DEM,Betty M. Pritt,40,6,15,4,15
+Garrett,002-000,DEM Cent Committee,,DEM,Robert Spear,39,5,16,3,15
+Garrett,003-001,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",2,0,0,0,2
+Garrett,003-001,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,1,0,0,0,1
+Garrett,003-001,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,32,5,11,2,14
+Garrett,003-001,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,2,0,0,0,2
+Garrett,003-001,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,0,0,0,0,0
+Garrett,003-001,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,2,1,1,0,0
+Garrett,003-001,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,0,0,0,0,0
+Garrett,003-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,13,0,3,2,8
+Garrett,003-001,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,14,4,7,0,3
+Garrett,003-001,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,2,0,1,0,1
+Garrett,003-001,Comptroller,,DEM,Timothy J. Adams,18,1,9,0,8
+Garrett,003-001,Comptroller,,DEM,Brooke Elizabeth Lierman,49,10,13,4,22
+Garrett,003-001,Attorney General,,DEM,Anthony G. Brown,25,4,7,3,11
+Garrett,003-001,Attorney General,,DEM,Katie Curran O'Malley,44,7,16,2,19
+Garrett,003-001,U.S. Senator,,DEM,Michelle L. Smith,22,4,6,0,12
+Garrett,003-001,U.S. Senator,,DEM,Chris Van Hollen,48,8,17,6,17
+Garrett,003-001,U.S. Congress,06,DEM,George Gluck,2,1,0,0,1
+Garrett,003-001,U.S. Congress,06,DEM,Ben Smilowitz,6,0,0,0,6
+Garrett,003-001,U.S. Congress,06,DEM,David J. Trone,63,11,23,6,23
+Garrett,003-001,State Senator,01,DEM,Michael Dreisbach,56,10,16,5,25
+Garrett,003-001,House of Delegates,01A,DEM,Robert Spear,59,10,18,4,27
+Garrett,003-001,County Commissioner,001,DEM,Judy A. Carbone,58,11,17,5,25
+Garrett,003-001,County Commissioner,002,DEM,Pat Hunt,53,9,15,4,25
+Garrett,003-001,County Commissioner,003,DEM,Erin-Ruth Oxford de Natividad,53,10,15,4,24
+Garrett,003-001,DEM Cent Committee,,DEM,Judy A. Carbone,47,10,12,4,21
+Garrett,003-001,DEM Cent Committee,,DEM,Tracy L. Edwards,46,7,15,3,21
+Garrett,003-001,DEM Cent Committee,,DEM,Darryl O. Glotfelty,50,10,15,4,21
+Garrett,003-001,DEM Cent Committee,,DEM,Jeff Hovis,31,7,10,2,12
+Garrett,003-001,DEM Cent Committee,,DEM,James Hunter,34,8,11,2,13
+Garrett,003-001,DEM Cent Committee,,DEM,Erin-Ruth Oxford de Natividad,38,8,9,3,18
+Garrett,003-001,DEM Cent Committee,,DEM,Betty M. Pritt,39,9,11,4,15
+Garrett,003-001,DEM Cent Committee,,DEM,Robert Spear,42,8,15,3,16
+Garrett,003-002,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",2,0,2,0,0
+Garrett,003-002,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,4,3,1,0,0
+Garrett,003-002,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,6,2,2,0,2
+Garrett,003-002,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,0,0,0,0,0
+Garrett,003-002,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,0,0,0,0,0
+Garrett,003-002,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,2,2,0,0,0
+Garrett,003-002,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,2,0,2,0,0
+Garrett,003-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,5,0,3,0,2
+Garrett,003-002,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,6,0,2,0,4
+Garrett,003-002,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,2,1,0,0,1
+Garrett,003-002,Comptroller,,DEM,Timothy J. Adams,10,5,3,0,2
+Garrett,003-002,Comptroller,,DEM,Brooke Elizabeth Lierman,21,5,9,0,7
+Garrett,003-002,Attorney General,,DEM,Anthony G. Brown,12,1,6,0,5
+Garrett,003-002,Attorney General,,DEM,Katie Curran O'Malley,17,8,6,0,3
+Garrett,003-002,U.S. Senator,,DEM,Michelle L. Smith,11,4,5,0,2
+Garrett,003-002,U.S. Senator,,DEM,Chris Van Hollen,19,5,7,0,7
+Garrett,003-002,U.S. Congress,06,DEM,George Gluck,2,1,1,0,0
+Garrett,003-002,U.S. Congress,06,DEM,Ben Smilowitz,5,1,3,0,1
+Garrett,003-002,U.S. Congress,06,DEM,David J. Trone,23,7,8,0,8
+Garrett,003-002,State Senator,01,DEM,Michael Dreisbach,24,5,10,0,9
+Garrett,003-002,House of Delegates,01A,DEM,Robert Spear,26,6,11,0,9
+Garrett,003-002,County Commissioner,001,DEM,Judy A. Carbone,25,5,11,0,9
+Garrett,003-002,County Commissioner,002,DEM,Pat Hunt,26,6,11,0,9
+Garrett,003-002,County Commissioner,003,DEM,Erin-Ruth Oxford de Natividad,25,5,11,0,9
+Garrett,003-002,DEM Cent Committee,,DEM,Judy A. Carbone,25,7,11,0,7
+Garrett,003-002,DEM Cent Committee,,DEM,Tracy L. Edwards,28,9,11,0,8
+Garrett,003-002,DEM Cent Committee,,DEM,Darryl O. Glotfelty,24,6,10,0,8
+Garrett,003-002,DEM Cent Committee,,DEM,Jeff Hovis,21,5,9,0,7
+Garrett,003-002,DEM Cent Committee,,DEM,James Hunter,19,5,7,0,7
+Garrett,003-002,DEM Cent Committee,,DEM,Erin-Ruth Oxford de Natividad,21,6,8,0,7
+Garrett,003-002,DEM Cent Committee,,DEM,Betty M. Pritt,26,8,11,0,7
+Garrett,003-002,DEM Cent Committee,,DEM,Robert Spear,24,4,12,0,8
+Garrett,004-000,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",0,0,0,0,0
+Garrett,004-000,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,0,0,0,0,0
+Garrett,004-000,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,4,1,1,0,2
+Garrett,004-000,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,1,0,0,0,1
+Garrett,004-000,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,0,0,0,0,0
+Garrett,004-000,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,1,1,0,0,0
+Garrett,004-000,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,0,0,0,0,0
+Garrett,004-000,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,1,0,1,0,0
+Garrett,004-000,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,4,1,2,0,1
+Garrett,004-000,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,0,0,0,0,0
+Garrett,004-000,Comptroller,,DEM,Timothy J. Adams,3,0,2,0,1
+Garrett,004-000,Comptroller,,DEM,Brooke Elizabeth Lierman,7,3,2,0,2
+Garrett,004-000,Attorney General,,DEM,Anthony G. Brown,4,1,1,0,2
+Garrett,004-000,Attorney General,,DEM,Katie Curran O'Malley,7,2,3,0,2
+Garrett,004-000,U.S. Senator,,DEM,Michelle L. Smith,3,0,0,0,3
+Garrett,004-000,U.S. Senator,,DEM,Chris Van Hollen,8,3,4,0,1
+Garrett,004-000,U.S. Congress,06,DEM,George Gluck,0,0,0,0,0
+Garrett,004-000,U.S. Congress,06,DEM,Ben Smilowitz,0,0,0,0,0
+Garrett,004-000,U.S. Congress,06,DEM,David J. Trone,10,3,4,0,3
+Garrett,004-000,State Senator,01,DEM,Michael Dreisbach,8,1,4,0,3
+Garrett,004-000,House of Delegates,01A,DEM,Robert Spear,9,3,3,0,3
+Garrett,004-000,County Commissioner,001,DEM,Judy A. Carbone,10,3,4,0,3
+Garrett,004-000,County Commissioner,002,DEM,Pat Hunt,9,3,3,0,3
+Garrett,004-000,County Commissioner,003,DEM,Erin-Ruth Oxford de Natividad,8,3,3,0,2
+Garrett,004-000,DEM Cent Committee,,DEM,Judy A. Carbone,10,3,4,0,3
+Garrett,004-000,DEM Cent Committee,,DEM,Tracy L. Edwards,7,3,1,0,3
+Garrett,004-000,DEM Cent Committee,,DEM,Darryl O. Glotfelty,8,3,2,0,3
+Garrett,004-000,DEM Cent Committee,,DEM,Jeff Hovis,8,3,3,0,2
+Garrett,004-000,DEM Cent Committee,,DEM,James Hunter,7,3,1,0,3
+Garrett,004-000,DEM Cent Committee,,DEM,Erin-Ruth Oxford de Natividad,7,3,2,0,2
+Garrett,004-000,DEM Cent Committee,,DEM,Betty M. Pritt,9,3,4,0,2
+Garrett,004-000,DEM Cent Committee,,DEM,Robert Spear,6,3,1,0,2
+Garrett,005-000,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",2,0,1,0,1
+Garrett,005-000,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,2,0,1,0,1
+Garrett,005-000,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,36,7,10,1,18
+Garrett,005-000,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,5,1,0,2,2
+Garrett,005-000,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,1,0,1,0,0
+Garrett,005-000,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,1,0,0,0,1
+Garrett,005-000,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,0,0,0,0,0
+Garrett,005-000,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,10,1,1,2,6
+Garrett,005-000,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,25,4,8,2,11
+Garrett,005-000,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,0,0,0,0,0
+Garrett,005-000,Comptroller,,DEM,Timothy J. Adams,14,0,5,3,6
+Garrett,005-000,Comptroller,,DEM,Brooke Elizabeth Lierman,65,12,16,5,32
+Garrett,005-000,Attorney General,,DEM,Anthony G. Brown,24,3,3,5,13
+Garrett,005-000,Attorney General,,DEM,Katie Curran O'Malley,59,10,19,3,27
+Garrett,005-000,U.S. Senator,,DEM,Michelle L. Smith,17,1,5,2,9
+Garrett,005-000,U.S. Senator,,DEM,Chris Van Hollen,67,12,17,7,31
+Garrett,005-000,U.S. Congress,06,DEM,George Gluck,3,1,0,0,2
+Garrett,005-000,U.S. Congress,06,DEM,Ben Smilowitz,3,0,2,0,1
+Garrett,005-000,U.S. Congress,06,DEM,David J. Trone,78,12,20,9,37
+Garrett,005-000,State Senator,01,DEM,Michael Dreisbach,72,12,19,7,34
+Garrett,005-000,House of Delegates,01A,DEM,Robert Spear,69,12,18,6,33
+Garrett,005-000,County Commissioner,001,DEM,Judy A. Carbone,78,12,20,7,39
+Garrett,005-000,County Commissioner,002,DEM,Pat Hunt,70,11,19,6,34
+Garrett,005-000,County Commissioner,003,DEM,Erin-Ruth Oxford de Natividad,71,11,19,6,35
+Garrett,005-000,DEM Cent Committee,,DEM,Judy A. Carbone,71,11,19,8,33
+Garrett,005-000,DEM Cent Committee,,DEM,Tracy L. Edwards,54,9,13,6,26
+Garrett,005-000,DEM Cent Committee,,DEM,Darryl O. Glotfelty,65,11,17,7,30
+Garrett,005-000,DEM Cent Committee,,DEM,Jeff Hovis,49,10,12,5,22
+Garrett,005-000,DEM Cent Committee,,DEM,James Hunter,51,10,14,5,22
+Garrett,005-000,DEM Cent Committee,,DEM,Erin-Ruth Oxford de Natividad,59,11,15,6,27
+Garrett,005-000,DEM Cent Committee,,DEM,Betty M. Pritt,53,10,12,5,26
+Garrett,005-000,DEM Cent Committee,,DEM,Robert Spear,57,10,12,7,28
+Garrett,006-000,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",3,0,1,0,2
+Garrett,006-000,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,10,1,2,0,7
+Garrett,006-000,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,53,4,24,2,23
+Garrett,006-000,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,17,0,6,0,11
+Garrett,006-000,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,2,1,0,0,1
+Garrett,006-000,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,7,0,2,0,5
+Garrett,006-000,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,5,2,2,0,1
+Garrett,006-000,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,16,5,4,4,3
+Garrett,006-000,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,28,3,17,4,4
+Garrett,006-000,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,1,0,0,0,1
+Garrett,006-000,Comptroller,,DEM,Timothy J. Adams,25,2,11,2,10
+Garrett,006-000,Comptroller,,DEM,Brooke Elizabeth Lierman,115,14,45,7,49
+Garrett,006-000,Attorney General,,DEM,Anthony G. Brown,41,10,14,1,16
+Garrett,006-000,Attorney General,,DEM,Katie Curran O'Malley,103,6,44,9,44
+Garrett,006-000,U.S. Senator,,DEM,Michelle L. Smith,39,3,12,0,24
+Garrett,006-000,U.S. Senator,,DEM,Chris Van Hollen,103,12,45,10,36
+Garrett,006-000,U.S. Congress,06,DEM,George Gluck,4,0,1,0,3
+Garrett,006-000,U.S. Congress,06,DEM,Ben Smilowitz,12,2,4,2,4
+Garrett,006-000,U.S. Congress,06,DEM,David J. Trone,128,14,53,8,53
+Garrett,006-000,State Senator,01,DEM,Michael Dreisbach,128,13,53,8,54
+Garrett,006-000,House of Delegates,01A,DEM,Robert Spear,127,13,51,9,54
+Garrett,006-000,County Commissioner,001,DEM,Judy A. Carbone,128,13,53,10,52
+Garrett,006-000,County Commissioner,002,DEM,Pat Hunt,124,13,53,8,50
+Garrett,006-000,County Commissioner,003,DEM,Erin-Ruth Oxford de Natividad,118,11,50,7,50
+Garrett,006-000,DEM Cent Committee,,DEM,Judy A. Carbone,124,14,50,10,50
+Garrett,006-000,DEM Cent Committee,,DEM,Tracy L. Edwards,88,10,38,7,33
+Garrett,006-000,DEM Cent Committee,,DEM,Darryl O. Glotfelty,109,10,47,7,45
+Garrett,006-000,DEM Cent Committee,,DEM,Jeff Hovis,84,11,34,6,33
+Garrett,006-000,DEM Cent Committee,,DEM,James Hunter,80,7,36,5,32
+Garrett,006-000,DEM Cent Committee,,DEM,Erin-Ruth Oxford de Natividad,101,10,41,7,43
+Garrett,006-000,DEM Cent Committee,,DEM,Betty M. Pritt,115,14,44,10,47
+Garrett,006-000,DEM Cent Committee,,DEM,Robert Spear,99,12,41,7,39
+Garrett,007-000,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",8,4,3,1,0
+Garrett,007-000,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,5,3,1,0,1
+Garrett,007-000,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,42,14,8,1,19
+Garrett,007-000,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,5,0,3,0,2
+Garrett,007-000,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,1,0,1,0,0
+Garrett,007-000,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,3,0,0,0,3
+Garrett,007-000,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,2,0,0,0,2
+Garrett,007-000,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,21,7,7,0,7
+Garrett,007-000,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,18,2,6,5,5
+Garrett,007-000,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,0,0,0,0,0
+Garrett,007-000,Comptroller,,DEM,Timothy J. Adams,18,6,6,0,6
+Garrett,007-000,Comptroller,,DEM,Brooke Elizabeth Lierman,79,22,22,7,28
+Garrett,007-000,Attorney General,,DEM,Anthony G. Brown,43,12,9,3,19
+Garrett,007-000,Attorney General,,DEM,Katie Curran O'Malley,57,16,19,4,18
+Garrett,007-000,U.S. Senator,,DEM,Michelle L. Smith,24,7,6,1,10
+Garrett,007-000,U.S. Senator,,DEM,Chris Van Hollen,78,23,22,6,27
+Garrett,007-000,U.S. Congress,06,DEM,George Gluck,2,1,0,0,1
+Garrett,007-000,U.S. Congress,06,DEM,Ben Smilowitz,10,6,0,1,3
+Garrett,007-000,U.S. Congress,06,DEM,David J. Trone,93,23,29,6,35
+Garrett,007-000,State Senator,01,DEM,Michael Dreisbach,90,29,23,6,32
+Garrett,007-000,House of Delegates,01A,DEM,Robert Spear,89,29,23,6,31
+Garrett,007-000,County Commissioner,001,DEM,Judy A. Carbone,92,30,22,7,33
+Garrett,007-000,County Commissioner,002,DEM,Pat Hunt,90,29,23,6,32
+Garrett,007-000,County Commissioner,003,DEM,Erin-Ruth Oxford de Natividad,88,29,21,5,33
+Garrett,007-000,DEM Cent Committee,,DEM,Judy A. Carbone,80,24,19,5,32
+Garrett,007-000,DEM Cent Committee,,DEM,Tracy L. Edwards,67,18,20,4,25
+Garrett,007-000,DEM Cent Committee,,DEM,Darryl O. Glotfelty,67,18,19,6,24
+Garrett,007-000,DEM Cent Committee,,DEM,Jeff Hovis,59,13,14,4,28
+Garrett,007-000,DEM Cent Committee,,DEM,James Hunter,58,16,15,4,23
+Garrett,007-000,DEM Cent Committee,,DEM,Erin-Ruth Oxford de Natividad,72,20,19,4,29
+Garrett,007-000,DEM Cent Committee,,DEM,Betty M. Pritt,75,21,19,4,31
+Garrett,007-000,DEM Cent Committee,,DEM,Robert Spear,72,18,20,6,28
+Garrett,008-001,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",1,0,0,0,1
+Garrett,008-001,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,0,0,0,0,0
+Garrett,008-001,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,5,0,2,0,3
+Garrett,008-001,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,1,0,1,0,0
+Garrett,008-001,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,0,0,0,0,0
+Garrett,008-001,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,0,0,0,0,0
+Garrett,008-001,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,0,0,0,0,0
+Garrett,008-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,2,0,1,1,0
+Garrett,008-001,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,1,1,0,0,0
+Garrett,008-001,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,0,0,0,0,0
+Garrett,008-001,Comptroller,,DEM,Timothy J. Adams,3,0,2,0,1
+Garrett,008-001,Comptroller,,DEM,Brooke Elizabeth Lierman,9,2,4,0,3
+Garrett,008-001,Attorney General,,DEM,Anthony G. Brown,5,2,1,0,2
+Garrett,008-001,Attorney General,,DEM,Katie Curran O'Malley,8,1,5,0,2
+Garrett,008-001,U.S. Senator,,DEM,Michelle L. Smith,3,0,0,0,3
+Garrett,008-001,U.S. Senator,,DEM,Chris Van Hollen,9,2,6,0,1
+Garrett,008-001,U.S. Congress,06,DEM,George Gluck,1,1,0,0,0
+Garrett,008-001,U.S. Congress,06,DEM,Ben Smilowitz,2,0,1,0,1
+Garrett,008-001,U.S. Congress,06,DEM,David J. Trone,10,2,5,0,3
+Garrett,008-001,State Senator,01,DEM,Michael Dreisbach,13,3,5,1,4
+Garrett,008-001,House of Delegates,01A,DEM,Robert Spear,14,3,6,1,4
+Garrett,008-001,County Commissioner,001,DEM,Judy A. Carbone,14,3,6,1,4
+Garrett,008-001,County Commissioner,002,DEM,Pat Hunt,14,3,6,1,4
+Garrett,008-001,County Commissioner,003,DEM,Erin-Ruth Oxford de Natividad,14,3,6,1,4
+Garrett,008-001,DEM Cent Committee,,DEM,Judy A. Carbone,11,2,6,1,2
+Garrett,008-001,DEM Cent Committee,,DEM,Tracy L. Edwards,10,2,6,0,2
+Garrett,008-001,DEM Cent Committee,,DEM,Darryl O. Glotfelty,10,2,6,0,2
+Garrett,008-001,DEM Cent Committee,,DEM,Jeff Hovis,9,2,6,0,1
+Garrett,008-001,DEM Cent Committee,,DEM,James Hunter,9,2,6,0,1
+Garrett,008-001,DEM Cent Committee,,DEM,Erin-Ruth Oxford de Natividad,10,2,6,0,2
+Garrett,008-001,DEM Cent Committee,,DEM,Betty M. Pritt,11,3,6,0,2
+Garrett,008-001,DEM Cent Committee,,DEM,Robert Spear,11,2,6,1,2
+Garrett,008-002,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",1,0,0,1,0
+Garrett,008-002,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,0,0,0,0,0
+Garrett,008-002,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,8,1,3,1,3
+Garrett,008-002,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,1,0,0,0,1
+Garrett,008-002,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,0,0,0,0,0
+Garrett,008-002,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,0,0,0,0,0
+Garrett,008-002,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,1,0,1,0,0
+Garrett,008-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,3,2,1,0,0
+Garrett,008-002,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,3,0,2,0,1
+Garrett,008-002,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,0,0,0,0,0
+Garrett,008-002,Comptroller,,DEM,Timothy J. Adams,4,1,2,1,0
+Garrett,008-002,Comptroller,,DEM,Brooke Elizabeth Lierman,11,2,4,0,5
+Garrett,008-002,Attorney General,,DEM,Anthony G. Brown,6,0,3,1,2
+Garrett,008-002,Attorney General,,DEM,Katie Curran O'Malley,11,3,4,1,3
+Garrett,008-002,U.S. Senator,,DEM,Michelle L. Smith,3,1,2,0,0
+Garrett,008-002,U.S. Senator,,DEM,Chris Van Hollen,14,2,5,2,5
+Garrett,008-002,U.S. Congress,06,DEM,George Gluck,3,0,2,1,0
+Garrett,008-002,U.S. Congress,06,DEM,Ben Smilowitz,1,1,0,0,0
+Garrett,008-002,U.S. Congress,06,DEM,David J. Trone,13,2,5,1,5
+Garrett,008-002,State Senator,01,DEM,Michael Dreisbach,11,3,4,1,3
+Garrett,008-002,House of Delegates,01A,DEM,Robert Spear,10,3,4,1,2
+Garrett,008-002,County Commissioner,001,DEM,Judy A. Carbone,14,3,6,1,4
+Garrett,008-002,County Commissioner,002,DEM,Pat Hunt,9,3,3,1,2
+Garrett,008-002,County Commissioner,003,DEM,Erin-Ruth Oxford de Natividad,9,3,4,1,1
+Garrett,008-002,DEM Cent Committee,,DEM,Judy A. Carbone,14,3,5,1,5
+Garrett,008-002,DEM Cent Committee,,DEM,Tracy L. Edwards,9,2,4,2,1
+Garrett,008-002,DEM Cent Committee,,DEM,Darryl O. Glotfelty,10,3,5,0,2
+Garrett,008-002,DEM Cent Committee,,DEM,Jeff Hovis,7,1,4,0,2
+Garrett,008-002,DEM Cent Committee,,DEM,James Hunter,7,3,3,1,0
+Garrett,008-002,DEM Cent Committee,,DEM,Erin-Ruth Oxford de Natividad,5,2,3,0,0
+Garrett,008-002,DEM Cent Committee,,DEM,Betty M. Pritt,11,2,5,0,4
+Garrett,008-002,DEM Cent Committee,,DEM,Robert Spear,9,3,4,1,1
+Garrett,009-000,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",0,0,0,0,0
+Garrett,009-000,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,1,0,0,0,1
+Garrett,009-000,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,26,0,8,4,14
+Garrett,009-000,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,0,0,0,0,0
+Garrett,009-000,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,1,0,0,0,1
+Garrett,009-000,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,3,0,2,0,1
+Garrett,009-000,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,7,0,3,1,3
+Garrett,009-000,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,6,0,2,0,4
+Garrett,009-000,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,6,1,2,2,1
+Garrett,009-000,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,0,0,0,0,0
+Garrett,009-000,Comptroller,,DEM,Timothy J. Adams,10,0,4,1,5
+Garrett,009-000,Comptroller,,DEM,Brooke Elizabeth Lierman,35,1,14,4,16
+Garrett,009-000,Attorney General,,DEM,Anthony G. Brown,21,1,6,2,12
+Garrett,009-000,Attorney General,,DEM,Katie Curran O'Malley,22,0,11,2,9
+Garrett,009-000,U.S. Senator,,DEM,Michelle L. Smith,12,0,5,1,6
+Garrett,009-000,U.S. Senator,,DEM,Chris Van Hollen,37,1,13,6,17
+Garrett,009-000,U.S. Congress,06,DEM,George Gluck,4,0,2,0,2
+Garrett,009-000,U.S. Congress,06,DEM,Ben Smilowitz,3,0,1,1,1
+Garrett,009-000,U.S. Congress,06,DEM,David J. Trone,45,1,15,6,23
+Garrett,009-000,State Senator,01,DEM,Michael Dreisbach,34,0,11,4,19
+Garrett,009-000,House of Delegates,01A,DEM,Robert Spear,35,0,10,5,20
+Garrett,009-000,County Commissioner,001,DEM,Judy A. Carbone,41,1,15,5,20
+Garrett,009-000,County Commissioner,002,DEM,Pat Hunt,34,1,11,3,19
+Garrett,009-000,County Commissioner,003,DEM,Erin-Ruth Oxford de Natividad,35,1,12,3,19
+Garrett,009-000,DEM Cent Committee,,DEM,Judy A. Carbone,41,1,14,7,19
+Garrett,009-000,DEM Cent Committee,,DEM,Tracy L. Edwards,37,1,11,7,18
+Garrett,009-000,DEM Cent Committee,,DEM,Darryl O. Glotfelty,32,0,11,7,14
+Garrett,009-000,DEM Cent Committee,,DEM,Jeff Hovis,31,1,10,7,13
+Garrett,009-000,DEM Cent Committee,,DEM,James Hunter,29,1,8,7,13
+Garrett,009-000,DEM Cent Committee,,DEM,Erin-Ruth Oxford de Natividad,35,1,13,7,14
+Garrett,009-000,DEM Cent Committee,,DEM,Betty M. Pritt,34,1,11,7,15
+Garrett,009-000,DEM Cent Committee,,DEM,Robert Spear,31,0,9,7,15
+Garrett,010-000,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",7,0,6,0,1
+Garrett,010-000,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,5,0,1,0,4
+Garrett,010-000,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,41,12,17,0,12
+Garrett,010-000,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,2,1,1,0,0
+Garrett,010-000,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,1,0,0,0,1
+Garrett,010-000,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,1,0,0,0,1
+Garrett,010-000,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,2,1,1,0,0
+Garrett,010-000,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,8,1,6,0,1
+Garrett,010-000,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,32,5,12,1,14
+Garrett,010-000,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,1,0,0,1,0
+Garrett,010-000,Comptroller,,DEM,Timothy J. Adams,23,6,3,0,14
+Garrett,010-000,Comptroller,,DEM,Brooke Elizabeth Lierman,72,15,35,2,20
+Garrett,010-000,Attorney General,,DEM,Anthony G. Brown,42,10,14,0,18
+Garrett,010-000,Attorney General,,DEM,Katie Curran O'Malley,64,11,34,2,17
+Garrett,010-000,U.S. Senator,,DEM,Michelle L. Smith,32,5,12,1,14
+Garrett,010-000,U.S. Senator,,DEM,Chris Van Hollen,69,14,34,1,20
+Garrett,010-000,U.S. Congress,06,DEM,George Gluck,5,1,0,0,4
+Garrett,010-000,U.S. Congress,06,DEM,Ben Smilowitz,6,1,3,0,2
+Garrett,010-000,U.S. Congress,06,DEM,David J. Trone,95,19,44,2,30
+Garrett,010-000,State Senator,01,DEM,Michael Dreisbach,86,17,37,1,31
+Garrett,010-000,House of Delegates,01A,DEM,Robert Spear,85,18,37,1,29
+Garrett,010-000,County Commissioner,001,DEM,Judy A. Carbone,88,18,39,1,30
+Garrett,010-000,County Commissioner,002,DEM,Pat Hunt,79,17,35,1,26
+Garrett,010-000,County Commissioner,003,DEM,Erin-Ruth Oxford de Natividad,81,18,35,1,27
+Garrett,010-000,DEM Cent Committee,,DEM,Judy A. Carbone,81,16,36,1,28
+Garrett,010-000,DEM Cent Committee,,DEM,Tracy L. Edwards,60,13,25,1,21
+Garrett,010-000,DEM Cent Committee,,DEM,Darryl O. Glotfelty,67,14,32,0,21
+Garrett,010-000,DEM Cent Committee,,DEM,Jeff Hovis,55,11,27,0,17
+Garrett,010-000,DEM Cent Committee,,DEM,James Hunter,50,12,22,0,16
+Garrett,010-000,DEM Cent Committee,,DEM,Erin-Ruth Oxford de Natividad,61,14,29,1,17
+Garrett,010-000,DEM Cent Committee,,DEM,Betty M. Pritt,83,15,37,1,30
+Garrett,010-000,DEM Cent Committee,,DEM,Robert Spear,59,13,25,0,21
+Garrett,011-000,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",0,0,0,0,0
+Garrett,011-000,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,0,0,0,0,0
+Garrett,011-000,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,1,0,1,0,0
+Garrett,011-000,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,2,0,2,0,0
+Garrett,011-000,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,0,0,0,0,0
+Garrett,011-000,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,0,0,0,0,0
+Garrett,011-000,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,0,0,0,0,0
+Garrett,011-000,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,0,0,0,0,0
+Garrett,011-000,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,0,0,0,0,0
+Garrett,011-000,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,0,0,0,0,0
+Garrett,011-000,Comptroller,,DEM,Timothy J. Adams,0,0,0,0,0
+Garrett,011-000,Comptroller,,DEM,Brooke Elizabeth Lierman,3,0,3,0,0
+Garrett,011-000,Attorney General,,DEM,Anthony G. Brown,3,0,3,0,0
+Garrett,011-000,Attorney General,,DEM,Katie Curran O'Malley,0,0,0,0,0
+Garrett,011-000,U.S. Senator,,DEM,Michelle L. Smith,0,0,0,0,0
+Garrett,011-000,U.S. Senator,,DEM,Chris Van Hollen,3,0,3,0,0
+Garrett,011-000,U.S. Congress,06,DEM,George Gluck,0,0,0,0,0
+Garrett,011-000,U.S. Congress,06,DEM,Ben Smilowitz,0,0,0,0,0
+Garrett,011-000,U.S. Congress,06,DEM,David J. Trone,3,0,3,0,0
+Garrett,011-000,State Senator,01,DEM,Michael Dreisbach,0,0,0,0,0
+Garrett,011-000,House of Delegates,01A,DEM,Robert Spear,3,0,3,0,0
+Garrett,011-000,County Commissioner,001,DEM,Judy A. Carbone,2,0,2,0,0
+Garrett,011-000,County Commissioner,002,DEM,Pat Hunt,2,0,2,0,0
+Garrett,011-000,County Commissioner,003,DEM,Erin-Ruth Oxford de Natividad,3,0,3,0,0
+Garrett,011-000,DEM Cent Committee,,DEM,Judy A. Carbone,3,0,3,0,0
+Garrett,011-000,DEM Cent Committee,,DEM,Tracy L. Edwards,2,0,2,0,0
+Garrett,011-000,DEM Cent Committee,,DEM,Darryl O. Glotfelty,2,0,2,0,0
+Garrett,011-000,DEM Cent Committee,,DEM,Jeff Hovis,2,0,2,0,0
+Garrett,011-000,DEM Cent Committee,,DEM,James Hunter,2,0,2,0,0
+Garrett,011-000,DEM Cent Committee,,DEM,Erin-Ruth Oxford de Natividad,2,0,2,0,0
+Garrett,011-000,DEM Cent Committee,,DEM,Betty M. Pritt,2,0,2,0,0
+Garrett,011-000,DEM Cent Committee,,DEM,Robert Spear,2,0,2,0,0
+Garrett,012-000,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",1,0,0,0,1
+Garrett,012-000,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,0,0,0,0,0
+Garrett,012-000,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,10,1,6,0,3
+Garrett,012-000,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,4,0,2,0,2
+Garrett,012-000,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,0,0,0,0,0
+Garrett,012-000,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,0,0,0,0,0
+Garrett,012-000,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,0,0,0,0,0
+Garrett,012-000,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,6,0,2,0,4
+Garrett,012-000,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,7,0,5,0,2
+Garrett,012-000,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,1,1,0,0,0
+Garrett,012-000,Comptroller,,DEM,Timothy J. Adams,5,1,2,0,2
+Garrett,012-000,Comptroller,,DEM,Brooke Elizabeth Lierman,21,1,12,0,8
+Garrett,012-000,Attorney General,,DEM,Anthony G. Brown,8,0,2,0,6
+Garrett,012-000,Attorney General,,DEM,Katie Curran O'Malley,20,2,13,0,5
+Garrett,012-000,U.S. Senator,,DEM,Michelle L. Smith,5,0,2,0,3
+Garrett,012-000,U.S. Senator,,DEM,Chris Van Hollen,24,2,13,0,9
+Garrett,012-000,U.S. Congress,06,DEM,George Gluck,3,0,1,0,2
+Garrett,012-000,U.S. Congress,06,DEM,Ben Smilowitz,6,0,4,0,2
+Garrett,012-000,U.S. Congress,06,DEM,David J. Trone,20,2,10,0,8
+Garrett,012-000,State Senator,01,DEM,Michael Dreisbach,28,2,15,0,11
+Garrett,012-000,House of Delegates,01A,DEM,Robert Spear,28,2,15,0,11
+Garrett,012-000,County Commissioner,001,DEM,Judy A. Carbone,30,2,16,0,12
+Garrett,012-000,County Commissioner,002,DEM,Pat Hunt,29,2,15,0,12
+Garrett,012-000,County Commissioner,003,DEM,Erin-Ruth Oxford de Natividad,29,2,15,0,12
+Garrett,012-000,DEM Cent Committee,,DEM,Judy A. Carbone,27,2,16,0,9
+Garrett,012-000,DEM Cent Committee,,DEM,Tracy L. Edwards,18,1,10,0,7
+Garrett,012-000,DEM Cent Committee,,DEM,Darryl O. Glotfelty,25,1,14,0,10
+Garrett,012-000,DEM Cent Committee,,DEM,Jeff Hovis,16,1,8,0,7
+Garrett,012-000,DEM Cent Committee,,DEM,James Hunter,14,1,7,0,6
+Garrett,012-000,DEM Cent Committee,,DEM,Erin-Ruth Oxford de Natividad,20,2,11,0,7
+Garrett,012-000,DEM Cent Committee,,DEM,Betty M. Pritt,19,2,11,0,6
+Garrett,012-000,DEM Cent Committee,,DEM,Robert Spear,21,2,11,0,8
+Garrett,013-000,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",2,0,0,0,2
+Garrett,013-000,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,3,0,0,0,3
+Garrett,013-000,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,11,2,1,1,7
+Garrett,013-000,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,1,0,0,0,1
+Garrett,013-000,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,1,0,0,0,1
+Garrett,013-000,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,1,0,1,0,0
+Garrett,013-000,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,3,0,2,0,1
+Garrett,013-000,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,1,0,0,0,1
+Garrett,013-000,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,1,0,0,0,1
+Garrett,013-000,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,1,0,0,0,1
+Garrett,013-000,Comptroller,,DEM,Timothy J. Adams,7,0,0,0,7
+Garrett,013-000,Comptroller,,DEM,Brooke Elizabeth Lierman,16,2,3,1,10
+Garrett,013-000,Attorney General,,DEM,Anthony G. Brown,13,0,0,0,13
+Garrett,013-000,Attorney General,,DEM,Katie Curran O'Malley,13,2,4,1,6
+Garrett,013-000,U.S. Senator,,DEM,Michelle L. Smith,11,0,2,0,9
+Garrett,013-000,U.S. Senator,,DEM,Chris Van Hollen,15,2,2,1,10
+Garrett,013-000,U.S. Congress,06,DEM,George Gluck,0,0,0,0,0
+Garrett,013-000,U.S. Congress,06,DEM,Ben Smilowitz,4,0,0,0,4
+Garrett,013-000,U.S. Congress,06,DEM,David J. Trone,21,2,4,1,14
+Garrett,013-000,State Senator,01,DEM,Michael Dreisbach,22,2,3,1,16
+Garrett,013-000,House of Delegates,01A,DEM,Robert Spear,22,2,3,1,16
+Garrett,013-000,County Commissioner,001,DEM,Judy A. Carbone,21,2,3,1,15
+Garrett,013-000,County Commissioner,002,DEM,Pat Hunt,19,2,3,1,13
+Garrett,013-000,County Commissioner,003,DEM,Erin-Ruth Oxford de Natividad,19,2,3,1,13
+Garrett,013-000,DEM Cent Committee,,DEM,Judy A. Carbone,15,2,3,1,9
+Garrett,013-000,DEM Cent Committee,,DEM,Tracy L. Edwards,12,1,1,1,9
+Garrett,013-000,DEM Cent Committee,,DEM,Darryl O. Glotfelty,11,2,0,1,8
+Garrett,013-000,DEM Cent Committee,,DEM,Jeff Hovis,9,1,0,1,7
+Garrett,013-000,DEM Cent Committee,,DEM,James Hunter,11,1,1,1,8
+Garrett,013-000,DEM Cent Committee,,DEM,Erin-Ruth Oxford de Natividad,11,1,1,1,8
+Garrett,013-000,DEM Cent Committee,,DEM,Betty M. Pritt,17,2,2,1,12
+Garrett,013-000,DEM Cent Committee,,DEM,Robert Spear,12,1,0,1,10
+Garrett,014-001,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",4,1,2,0,1
+Garrett,014-001,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,4,2,1,1,0
+Garrett,014-001,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,35,5,21,2,7
+Garrett,014-001,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,13,3,8,0,2
+Garrett,014-001,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,1,1,0,0,0
+Garrett,014-001,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,8,0,1,0,7
+Garrett,014-001,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,7,3,4,0,0
+Garrett,014-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,33,14,6,2,11
+Garrett,014-001,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,23,10,4,1,8
+Garrett,014-001,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,0,0,0,0,0
+Garrett,014-001,Comptroller,,DEM,Timothy J. Adams,20,4,7,2,7
+Garrett,014-001,Comptroller,,DEM,Brooke Elizabeth Lierman,101,34,37,4,26
+Garrett,014-001,Attorney General,,DEM,Anthony G. Brown,35,7,14,0,14
+Garrett,014-001,Attorney General,,DEM,Katie Curran O'Malley,88,32,29,6,21
+Garrett,014-001,U.S. Senator,,DEM,Michelle L. Smith,25,4,7,1,13
+Garrett,014-001,U.S. Senator,,DEM,Chris Van Hollen,96,34,35,5,22
+Garrett,014-001,U.S. Congress,06,DEM,George Gluck,2,0,0,0,2
+Garrett,014-001,U.S. Congress,06,DEM,Ben Smilowitz,14,6,1,1,6
+Garrett,014-001,U.S. Congress,06,DEM,David J. Trone,113,32,47,5,29
+Garrett,014-001,State Senator,01,DEM,Michael Dreisbach,111,35,39,6,31
+Garrett,014-001,House of Delegates,01A,DEM,Robert Spear,111,35,39,6,31
+Garrett,014-001,County Commissioner,001,DEM,Judy A. Carbone,116,35,42,5,34
+Garrett,014-001,County Commissioner,002,DEM,Pat Hunt,106,35,37,5,29
+Garrett,014-001,County Commissioner,003,DEM,Erin-Ruth Oxford de Natividad,104,32,35,5,32
+Garrett,014-001,DEM Cent Committee,,DEM,Judy A. Carbone,105,29,40,4,32
+Garrett,014-001,DEM Cent Committee,,DEM,Tracy L. Edwards,85,27,28,5,25
+Garrett,014-001,DEM Cent Committee,,DEM,Darryl O. Glotfelty,83,30,26,4,23
+Garrett,014-001,DEM Cent Committee,,DEM,Jeff Hovis,73,26,25,3,19
+Garrett,014-001,DEM Cent Committee,,DEM,James Hunter,73,25,24,2,22
+Garrett,014-001,DEM Cent Committee,,DEM,Erin-Ruth Oxford de Natividad,89,27,32,2,28
+Garrett,014-001,DEM Cent Committee,,DEM,Betty M. Pritt,101,30,37,5,29
+Garrett,014-001,DEM Cent Committee,,DEM,Robert Spear,86,28,31,3,24
+Garrett,014-002,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",2,0,2,0,0
+Garrett,014-002,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,3,0,3,0,0
+Garrett,014-002,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,15,3,4,0,8
+Garrett,014-002,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,0,0,0,0,0
+Garrett,014-002,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,0,0,0,0,0
+Garrett,014-002,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,0,0,0,0,0
+Garrett,014-002,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,3,0,3,0,0
+Garrett,014-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,8,1,3,0,4
+Garrett,014-002,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,10,0,9,0,1
+Garrett,014-002,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,1,1,0,0,0
+Garrett,014-002,Comptroller,,DEM,Timothy J. Adams,8,0,3,0,5
+Garrett,014-002,Comptroller,,DEM,Brooke Elizabeth Lierman,34,5,20,0,9
+Garrett,014-002,Attorney General,,DEM,Anthony G. Brown,21,5,9,0,7
+Garrett,014-002,Attorney General,,DEM,Katie Curran O'Malley,23,0,16,0,7
+Garrett,014-002,U.S. Senator,,DEM,Michelle L. Smith,9,1,6,0,2
+Garrett,014-002,U.S. Senator,,DEM,Chris Van Hollen,35,4,19,0,12
+Garrett,014-002,U.S. Congress,06,DEM,George Gluck,0,0,0,0,0
+Garrett,014-002,U.S. Congress,06,DEM,Ben Smilowitz,3,0,2,0,1
+Garrett,014-002,U.S. Congress,06,DEM,David J. Trone,40,5,23,0,12
+Garrett,014-002,State Senator,01,DEM,Michael Dreisbach,36,5,21,0,10
+Garrett,014-002,House of Delegates,01A,DEM,Robert Spear,35,4,20,0,11
+Garrett,014-002,County Commissioner,001,DEM,Judy A. Carbone,35,4,19,0,12
+Garrett,014-002,County Commissioner,002,DEM,Pat Hunt,31,4,19,0,8
+Garrett,014-002,County Commissioner,003,DEM,Erin-Ruth Oxford de Natividad,36,4,22,0,10
+Garrett,014-002,DEM Cent Committee,,DEM,Judy A. Carbone,36,3,21,0,12
+Garrett,014-002,DEM Cent Committee,,DEM,Tracy L. Edwards,24,2,14,0,8
+Garrett,014-002,DEM Cent Committee,,DEM,Darryl O. Glotfelty,28,2,16,0,10
+Garrett,014-002,DEM Cent Committee,,DEM,Jeff Hovis,27,3,14,0,10
+Garrett,014-002,DEM Cent Committee,,DEM,James Hunter,24,1,15,0,8
+Garrett,014-002,DEM Cent Committee,,DEM,Erin-Ruth Oxford de Natividad,28,4,14,0,10
+Garrett,014-002,DEM Cent Committee,,DEM,Betty M. Pritt,28,3,14,0,11
+Garrett,014-002,DEM Cent Committee,,DEM,Robert Spear,30,1,21,0,8
+Garrett,015-000,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",1,0,1,0,0
+Garrett,015-000,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,1,0,0,0,1
+Garrett,015-000,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,14,1,4,0,9
+Garrett,015-000,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,1,0,1,0,0
+Garrett,015-000,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,0,0,0,0,0
+Garrett,015-000,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,0,0,0,0,0
+Garrett,015-000,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,2,0,1,0,1
+Garrett,015-000,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,7,1,3,1,2
+Garrett,015-000,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,4,0,2,0,2
+Garrett,015-000,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,0,0,0,0,0
+Garrett,015-000,Comptroller,,DEM,Timothy J. Adams,4,0,0,0,4
+Garrett,015-000,Comptroller,,DEM,Brooke Elizabeth Lierman,23,2,10,1,10
+Garrett,015-000,Attorney General,,DEM,Anthony G. Brown,16,0,7,1,8
+Garrett,015-000,Attorney General,,DEM,Katie Curran O'Malley,14,2,5,0,7
+Garrett,015-000,U.S. Senator,,DEM,Michelle L. Smith,10,0,3,0,7
+Garrett,015-000,U.S. Senator,,DEM,Chris Van Hollen,20,2,9,1,8
+Garrett,015-000,U.S. Congress,06,DEM,George Gluck,0,0,0,0,0
+Garrett,015-000,U.S. Congress,06,DEM,Ben Smilowitz,7,0,3,0,4
+Garrett,015-000,U.S. Congress,06,DEM,David J. Trone,23,2,9,1,11
+Garrett,015-000,State Senator,01,DEM,Michael Dreisbach,19,2,6,0,11
+Garrett,015-000,House of Delegates,01A,DEM,Robert Spear,20,2,7,0,11
+Garrett,015-000,County Commissioner,001,DEM,Judy A. Carbone,23,2,8,0,13
+Garrett,015-000,County Commissioner,002,DEM,Pat Hunt,21,2,8,0,11
+Garrett,015-000,County Commissioner,003,DEM,Erin-Ruth Oxford de Natividad,20,2,7,0,11
+Garrett,015-000,DEM Cent Committee,,DEM,Judy A. Carbone,18,1,6,1,10
+Garrett,015-000,DEM Cent Committee,,DEM,Tracy L. Edwards,23,2,8,1,12
+Garrett,015-000,DEM Cent Committee,,DEM,Darryl O. Glotfelty,19,2,8,0,9
+Garrett,015-000,DEM Cent Committee,,DEM,Jeff Hovis,15,2,5,0,8
+Garrett,015-000,DEM Cent Committee,,DEM,James Hunter,15,1,5,0,9
+Garrett,015-000,DEM Cent Committee,,DEM,Erin-Ruth Oxford de Natividad,12,1,6,0,5
+Garrett,015-000,DEM Cent Committee,,DEM,Betty M. Pritt,15,1,6,1,7
+Garrett,015-000,DEM Cent Committee,,DEM,Robert Spear,18,1,6,0,11
+Garrett,016-000,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",3,1,0,1,1
+Garrett,016-000,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,7,3,0,0,4
+Garrett,016-000,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,54,16,22,3,13
+Garrett,016-000,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,10,1,3,0,6
+Garrett,016-000,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,0,0,0,0,0
+Garrett,016-000,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,8,4,3,0,1
+Garrett,016-000,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,5,2,1,1,1
+Garrett,016-000,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,23,6,5,1,11
+Garrett,016-000,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,20,7,5,0,8
+Garrett,016-000,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,4,2,0,0,2
+Garrett,016-000,Comptroller,,DEM,Timothy J. Adams,32,9,13,0,10
+Garrett,016-000,Comptroller,,DEM,Brooke Elizabeth Lierman,96,31,24,6,35
+Garrett,016-000,Attorney General,,DEM,Anthony G. Brown,56,17,15,1,23
+Garrett,016-000,Attorney General,,DEM,Katie Curran O'Malley,77,23,25,5,24
+Garrett,016-000,U.S. Senator,,DEM,Michelle L. Smith,43,12,9,1,21
+Garrett,016-000,U.S. Senator,,DEM,Chris Van Hollen,91,29,30,5,27
+Garrett,016-000,U.S. Congress,06,DEM,George Gluck,5,0,2,0,3
+Garrett,016-000,U.S. Congress,06,DEM,Ben Smilowitz,12,0,2,0,10
+Garrett,016-000,U.S. Congress,06,DEM,David J. Trone,114,43,35,6,30
+Garrett,016-000,State Senator,01,DEM,Michael Dreisbach,112,31,35,5,41
+Garrett,016-000,House of Delegates,01A,DEM,Robert Spear,113,32,35,6,40
+Garrett,016-000,County Commissioner,001,DEM,Judy A. Carbone,118,34,37,6,41
+Garrett,016-000,County Commissioner,002,DEM,Pat Hunt,111,30,35,6,40
+Garrett,016-000,County Commissioner,003,DEM,Erin-Ruth Oxford de Natividad,110,32,33,4,41
+Garrett,016-000,DEM Cent Committee,,DEM,Judy A. Carbone,106,34,32,6,34
+Garrett,016-000,DEM Cent Committee,,DEM,Tracy L. Edwards,85,22,28,4,31
+Garrett,016-000,DEM Cent Committee,,DEM,Darryl O. Glotfelty,89,28,31,6,24
+Garrett,016-000,DEM Cent Committee,,DEM,Jeff Hovis,81,23,27,4,27
+Garrett,016-000,DEM Cent Committee,,DEM,James Hunter,74,21,26,4,23
+Garrett,016-000,DEM Cent Committee,,DEM,Erin-Ruth Oxford de Natividad,94,25,30,4,35
+Garrett,016-000,DEM Cent Committee,,DEM,Betty M. Pritt,103,29,33,6,35
+Garrett,016-000,DEM Cent Committee,,DEM,Robert Spear,90,26,28,6,30
+Garrett,001-000,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,220,35,8,9,168
+Garrett,001-000,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",21,4,5,1,11
+Garrett,001-000,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,107,13,13,4,77
+Garrett,001-000,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,3,0,0,0,3
+Garrett,001-000,Comptroller,,REP,Barry Glassman,273,42,25,10,196
+Garrett,001-000,Attorney General,,REP,Michael Anthony Peroutka,141,21,11,7,102
+Garrett,001-000,Attorney General,,REP,Jim Shalleck,122,23,9,3,87
+Garrett,001-000,U.S. Senator,,REP,Chris Chaffee,52,11,6,0,35
+Garrett,001-000,U.S. Senator,,REP,George Davis,19,3,1,1,14
+Garrett,001-000,U.S. Senator,,REP,Nnabu Eze,3,1,0,0,2
+Garrett,001-000,U.S. Senator,,REP,Lorie R. Friend,101,10,9,5,77
+Garrett,001-000,U.S. Senator,,REP,Reba A. Hawkins,7,0,0,1,6
+Garrett,001-000,U.S. Senator,,REP,Jon McGreevey,15,2,0,2,11
+Garrett,001-000,U.S. Senator,,REP,Joseph Perez,23,7,1,1,14
+Garrett,001-000,U.S. Senator,,REP,Todd A. Puglisi,2,1,0,0,1
+Garrett,001-000,U.S. Senator,,REP,James Tarantin,14,3,4,0,7
+Garrett,001-000,U.S. Senator,,REP,John Thormann,39,7,3,1,28
+Garrett,001-000,U.S. Congress,06,REP,Colt M. Black,21,6,1,0,14
+Garrett,001-000,U.S. Congress,06,REP,Matthew Foldi,26,1,3,0,22
+Garrett,001-000,U.S. Congress,06,REP,Jonathan Jenkins,16,3,2,1,10
+Garrett,001-000,U.S. Congress,06,REP,Neil C. Parrott,244,34,19,11,180
+Garrett,001-000,U.S. Congress,06,REP,Robert Poissonnier,3,1,0,0,2
+Garrett,001-000,U.S. Congress,06,REP,Mariela Roca,11,3,0,0,8
+Garrett,001-000,State Senator,01,REP,Mike McKay,151,22,10,3,116
+Garrett,001-000,State Senator,01,REP,Jake Shade,187,29,17,11,130
+Garrett,001-000,House of Delegates,01A,REP,Andy Adams,23,2,3,1,17
+Garrett,001-000,House of Delegates,01A,REP,"Jim Hinebaugh, Jr.",216,31,21,9,155
+Garrett,001-000,House of Delegates,01A,REP,Kenneth Linn Sisk,2,1,0,0,1
+Garrett,001-000,House of Delegates,01A,REP,Tim Thomas,101,17,4,4,76
+Garrett,001-000,County Commissioner,001,REP,James A. Parsons,69,12,6,1,50
+Garrett,001-000,County Commissioner,001,REP,S. Larry Tichnell,271,38,22,13,198
+Garrett,001-000,County Commissioner,002,REP,Paul C. Edwards,293,43,27,11,212
+Garrett,001-000,County Commissioner,003,REP,David Junior Martin,64,8,3,5,48
+Garrett,001-000,County Commissioner,003,REP,Jay Moyer,105,16,12,6,71
+Garrett,001-000,County Commissioner,003,REP,Ryan Savage,60,12,6,0,42
+Garrett,001-000,County Commissioner,003,REP,Michael C. Smith,71,10,3,1,57
+Garrett,001-000,County Commissioner,003,REP,Jeremy A. Whitacre,26,5,1,2,18
+Garrett,001-000,State's Attorney,,REP,Justin Gregory,236,32,10,8,186
+Garrett,001-000,State's Attorney,,REP,Lisa Thayer Welch,114,20,15,6,73
+Garrett,001-000,Clerk Circuit Court,,REP,Bill Bittinger,229,31,17,9,172
+Garrett,001-000,Clerk Circuit Court,,REP,Brian Schlossnagle,102,20,7,3,72
+Garrett,001-000,Register of Wills,,REP,Rita L. Watson,302,47,26,10,219
+Garrett,001-000,Judge Orphans' Court,,REP,Michele R. Comas,85,14,6,5,60
+Garrett,001-000,Judge Orphans' Court,,REP,"Ernest J. Gregg, Jr.",196,32,24,6,134
+Garrett,001-000,Judge Orphans' Court,,REP,Vladimir A. Johnson,48,12,3,5,28
+Garrett,001-000,Judge Orphans' Court,,REP,Jeffrey D. Murphy,145,30,8,5,102
+Garrett,001-000,Judge Orphans' Court,,REP,Jack Rush Turney,177,23,20,6,128
+Garrett,001-000,Sheriff,,REP,Bryson Meyers,299,48,26,10,215
+Garrett,001-000,REP Cent Committee,,REP,Andy Adams,85,12,9,3,61
+Garrett,001-000,REP Cent Committee,,REP,Billy Bishoff,152,27,12,2,111
+Garrett,001-000,REP Cent Committee,,REP,Jeffery L. Conner,82,15,8,3,56
+Garrett,001-000,REP Cent Committee,,REP,Justin H. Conner,90,19,10,2,59
+Garrett,001-000,REP Cent Committee,,REP,Patty Hammond,111,23,11,4,73
+Garrett,001-000,REP Cent Committee,,REP,Becky Heath,162,38,12,9,103
+Garrett,001-000,REP Cent Committee,,REP,Lisa Michael Herman,135,26,15,3,91
+Garrett,001-000,REP Cent Committee,,REP,James A. Parsons,84,14,7,2,61
+Garrett,001-000,REP Cent Committee,,REP,Justin Russell Rinker,88,18,10,1,59
+Garrett,001-000,REP Cent Committee,,REP,Vana S. Rinker,50,7,1,2,40
+Garrett,001-000,REP Cent Committee,,REP,Cross Ritchey,106,24,11,3,68
+Garrett,001-000,REP Cent Committee,,REP,Luanne Ruddell,122,25,8,2,87
+Garrett,001-000,REP Cent Committee,,REP,Tom Sheahen,106,19,12,4,71
+Garrett,001-000,REP Cent Committee,,REP,Brenda E. Skipper,132,27,13,6,86
+Garrett,001-000,REP Cent Committee,,REP,Mary J. Wolters,94,22,8,2,62
+Garrett,002-000,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,181,12,4,5,160
+Garrett,002-000,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",21,1,6,2,12
+Garrett,002-000,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,85,7,9,1,68
+Garrett,002-000,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,2,0,0,1,1
+Garrett,002-000,Comptroller,,REP,Barry Glassman,226,18,13,5,190
+Garrett,002-000,Attorney General,,REP,Michael Anthony Peroutka,88,10,4,2,72
+Garrett,002-000,Attorney General,,REP,Jim Shalleck,150,7,11,6,126
+Garrett,002-000,U.S. Senator,,REP,Chris Chaffee,34,2,3,2,27
+Garrett,002-000,U.S. Senator,,REP,George Davis,28,0,3,3,22
+Garrett,002-000,U.S. Senator,,REP,Nnabu Eze,3,0,0,0,3
+Garrett,002-000,U.S. Senator,,REP,Lorie R. Friend,111,6,4,2,99
+Garrett,002-000,U.S. Senator,,REP,Reba A. Hawkins,9,0,1,0,8
+Garrett,002-000,U.S. Senator,,REP,Jon McGreevey,9,1,0,0,8
+Garrett,002-000,U.S. Senator,,REP,Joseph Perez,19,2,2,0,15
+Garrett,002-000,U.S. Senator,,REP,Todd A. Puglisi,1,0,0,0,1
+Garrett,002-000,U.S. Senator,,REP,James Tarantin,20,6,0,0,14
+Garrett,002-000,U.S. Senator,,REP,John Thormann,13,0,2,1,10
+Garrett,002-000,U.S. Congress,06,REP,Colt M. Black,30,2,2,1,25
+Garrett,002-000,U.S. Congress,06,REP,Matthew Foldi,16,4,0,0,12
+Garrett,002-000,U.S. Congress,06,REP,Jonathan Jenkins,27,0,2,2,23
+Garrett,002-000,U.S. Congress,06,REP,Neil C. Parrott,178,13,13,5,147
+Garrett,002-000,U.S. Congress,06,REP,Robert Poissonnier,5,0,0,0,5
+Garrett,002-000,U.S. Congress,06,REP,Mariela Roca,26,0,2,1,23
+Garrett,002-000,State Senator,01,REP,Mike McKay,144,7,10,4,123
+Garrett,002-000,State Senator,01,REP,Jake Shade,138,13,9,3,113
+Garrett,002-000,House of Delegates,01A,REP,Andy Adams,13,0,0,2,11
+Garrett,002-000,House of Delegates,01A,REP,"Jim Hinebaugh, Jr.",132,9,12,2,109
+Garrett,002-000,House of Delegates,01A,REP,Kenneth Linn Sisk,3,0,0,1,2
+Garrett,002-000,House of Delegates,01A,REP,Tim Thomas,136,10,8,4,114
+Garrett,002-000,County Commissioner,001,REP,James A. Parsons,71,3,5,2,61
+Garrett,002-000,County Commissioner,001,REP,S. Larry Tichnell,217,17,15,7,178
+Garrett,002-000,County Commissioner,002,REP,Paul C. Edwards,250,18,18,6,208
+Garrett,002-000,County Commissioner,003,REP,David Junior Martin,27,1,1,0,25
+Garrett,002-000,County Commissioner,003,REP,Jay Moyer,25,0,3,2,20
+Garrett,002-000,County Commissioner,003,REP,Ryan Savage,108,6,7,6,89
+Garrett,002-000,County Commissioner,003,REP,Michael C. Smith,69,5,7,0,57
+Garrett,002-000,County Commissioner,003,REP,Jeremy A. Whitacre,60,6,4,1,49
+Garrett,002-000,State's Attorney,,REP,Justin Gregory,194,15,15,4,160
+Garrett,002-000,State's Attorney,,REP,Lisa Thayer Welch,99,3,7,5,84
+Garrett,002-000,Clerk Circuit Court,,REP,Bill Bittinger,86,7,5,5,69
+Garrett,002-000,Clerk Circuit Court,,REP,Brian Schlossnagle,193,11,14,4,164
+Garrett,002-000,Register of Wills,,REP,Rita L. Watson,248,17,14,6,211
+Garrett,002-000,Judge Orphans' Court,,REP,Michele R. Comas,64,6,7,0,51
+Garrett,002-000,Judge Orphans' Court,,REP,"Ernest J. Gregg, Jr.",148,8,13,4,123
+Garrett,002-000,Judge Orphans' Court,,REP,Vladimir A. Johnson,109,5,7,3,94
+Garrett,002-000,Judge Orphans' Court,,REP,Jeffrey D. Murphy,84,10,5,5,64
+Garrett,002-000,Judge Orphans' Court,,REP,Jack Rush Turney,139,8,9,5,117
+Garrett,002-000,Sheriff,,REP,Bryson Meyers,244,18,15,6,205
+Garrett,002-000,REP Cent Committee,,REP,Andy Adams,74,7,2,4,61
+Garrett,002-000,REP Cent Committee,,REP,Billy Bishoff,165,12,10,6,137
+Garrett,002-000,REP Cent Committee,,REP,Jeffery L. Conner,90,8,3,4,75
+Garrett,002-000,REP Cent Committee,,REP,Justin H. Conner,91,10,1,4,76
+Garrett,002-000,REP Cent Committee,,REP,Patty Hammond,73,4,7,1,61
+Garrett,002-000,REP Cent Committee,,REP,Becky Heath,127,9,11,6,101
+Garrett,002-000,REP Cent Committee,,REP,Lisa Michael Herman,141,11,11,3,116
+Garrett,002-000,REP Cent Committee,,REP,James A. Parsons,98,10,5,5,78
+Garrett,002-000,REP Cent Committee,,REP,Justin Russell Rinker,62,4,1,4,53
+Garrett,002-000,REP Cent Committee,,REP,Vana S. Rinker,43,2,3,1,37
+Garrett,002-000,REP Cent Committee,,REP,Cross Ritchey,92,8,7,5,72
+Garrett,002-000,REP Cent Committee,,REP,Luanne Ruddell,81,6,5,1,69
+Garrett,002-000,REP Cent Committee,,REP,Tom Sheahen,83,8,8,7,60
+Garrett,002-000,REP Cent Committee,,REP,Brenda E. Skipper,128,8,10,2,108
+Garrett,002-000,REP Cent Committee,,REP,Mary J. Wolters,66,7,3,2,54
+Garrett,003-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,234,58,11,7,158
+Garrett,003-001,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",31,9,8,0,14
+Garrett,003-001,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,95,23,11,3,58
+Garrett,003-001,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,3,1,0,0,2
+Garrett,003-001,Comptroller,,REP,Barry Glassman,284,72,26,10,176
+Garrett,003-001,Attorney General,,REP,Michael Anthony Peroutka,126,30,8,7,81
+Garrett,003-001,Attorney General,,REP,Jim Shalleck,182,46,18,3,115
+Garrett,003-001,U.S. Senator,,REP,Chris Chaffee,42,13,2,1,26
+Garrett,003-001,U.S. Senator,,REP,George Davis,35,12,1,3,19
+Garrett,003-001,U.S. Senator,,REP,Nnabu Eze,10,0,0,0,10
+Garrett,003-001,U.S. Senator,,REP,Lorie R. Friend,136,34,13,2,87
+Garrett,003-001,U.S. Senator,,REP,Reba A. Hawkins,14,1,4,1,8
+Garrett,003-001,U.S. Senator,,REP,Jon McGreevey,13,1,1,0,11
+Garrett,003-001,U.S. Senator,,REP,Joseph Perez,17,2,2,2,11
+Garrett,003-001,U.S. Senator,,REP,Todd A. Puglisi,3,0,1,1,1
+Garrett,003-001,U.S. Senator,,REP,James Tarantin,17,7,2,0,8
+Garrett,003-001,U.S. Senator,,REP,John Thormann,39,9,2,0,28
+Garrett,003-001,U.S. Congress,06,REP,Colt M. Black,22,4,3,1,14
+Garrett,003-001,U.S. Congress,06,REP,Matthew Foldi,17,4,4,2,7
+Garrett,003-001,U.S. Congress,06,REP,Jonathan Jenkins,30,11,5,0,14
+Garrett,003-001,U.S. Congress,06,REP,Neil C. Parrott,279,71,18,7,183
+Garrett,003-001,U.S. Congress,06,REP,Robert Poissonnier,3,0,0,0,3
+Garrett,003-001,U.S. Congress,06,REP,Mariela Roca,10,2,1,0,7
+Garrett,003-001,State Senator,01,REP,Mike McKay,156,36,10,3,107
+Garrett,003-001,State Senator,01,REP,Jake Shade,213,59,22,8,124
+Garrett,003-001,House of Delegates,01A,REP,Andy Adams,25,12,0,0,13
+Garrett,003-001,House of Delegates,01A,REP,"Jim Hinebaugh, Jr.",200,55,20,6,119
+Garrett,003-001,House of Delegates,01A,REP,Kenneth Linn Sisk,0,0,0,0,0
+Garrett,003-001,House of Delegates,01A,REP,Tim Thomas,137,28,7,5,97
+Garrett,003-001,County Commissioner,001,REP,James A. Parsons,83,19,8,4,52
+Garrett,003-001,County Commissioner,001,REP,S. Larry Tichnell,263,75,19,7,162
+Garrett,003-001,County Commissioner,002,REP,Paul C. Edwards,313,86,24,10,193
+Garrett,003-001,County Commissioner,003,REP,David Junior Martin,35,8,3,2,22
+Garrett,003-001,County Commissioner,003,REP,Jay Moyer,55,19,10,1,25
+Garrett,003-001,County Commissioner,003,REP,Ryan Savage,156,43,10,2,101
+Garrett,003-001,County Commissioner,003,REP,Michael C. Smith,71,22,6,4,39
+Garrett,003-001,County Commissioner,003,REP,Jeremy A. Whitacre,38,3,0,2,33
+Garrett,003-001,State's Attorney,,REP,Justin Gregory,202,54,13,6,129
+Garrett,003-001,State's Attorney,,REP,Lisa Thayer Welch,170,40,19,5,106
+Garrett,003-001,Clerk Circuit Court,,REP,Bill Bittinger,192,53,14,8,117
+Garrett,003-001,Clerk Circuit Court,,REP,Brian Schlossnagle,164,40,13,2,109
+Garrett,003-001,Register of Wills,,REP,Rita L. Watson,308,78,26,9,195
+Garrett,003-001,Judge Orphans' Court,,REP,Michele R. Comas,86,23,5,2,56
+Garrett,003-001,Judge Orphans' Court,,REP,"Ernest J. Gregg, Jr.",214,56,23,7,128
+Garrett,003-001,Judge Orphans' Court,,REP,Vladimir A. Johnson,99,29,2,0,68
+Garrett,003-001,Judge Orphans' Court,,REP,Jeffrey D. Murphy,129,35,13,6,75
+Garrett,003-001,Judge Orphans' Court,,REP,Jack Rush Turney,153,40,12,6,95
+Garrett,003-001,Sheriff,,REP,Bryson Meyers,295,75,22,9,189
+Garrett,003-001,REP Cent Committee,,REP,Andy Adams,106,29,8,1,68
+Garrett,003-001,REP Cent Committee,,REP,Billy Bishoff,155,48,15,5,87
+Garrett,003-001,REP Cent Committee,,REP,Jeffery L. Conner,151,45,12,1,93
+Garrett,003-001,REP Cent Committee,,REP,Justin H. Conner,141,46,6,2,87
+Garrett,003-001,REP Cent Committee,,REP,Patty Hammond,95,20,11,1,63
+Garrett,003-001,REP Cent Committee,,REP,Becky Heath,136,44,11,3,78
+Garrett,003-001,REP Cent Committee,,REP,Lisa Michael Herman,141,42,13,4,82
+Garrett,003-001,REP Cent Committee,,REP,James A. Parsons,104,33,10,0,61
+Garrett,003-001,REP Cent Committee,,REP,Justin Russell Rinker,83,25,2,4,52
+Garrett,003-001,REP Cent Committee,,REP,Vana S. Rinker,49,24,3,0,22
+Garrett,003-001,REP Cent Committee,,REP,Cross Ritchey,151,45,10,4,92
+Garrett,003-001,REP Cent Committee,,REP,Luanne Ruddell,135,24,15,2,94
+Garrett,003-001,REP Cent Committee,,REP,Tom Sheahen,91,25,10,1,55
+Garrett,003-001,REP Cent Committee,,REP,Brenda E. Skipper,161,41,14,4,102
+Garrett,003-001,REP Cent Committee,,REP,Mary J. Wolters,86,22,7,3,54
+Garrett,003-002,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,71,13,4,0,54
+Garrett,003-002,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",6,0,3,0,3
+Garrett,003-002,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,19,5,2,0,12
+Garrett,003-002,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,2,0,0,0,2
+Garrett,003-002,Comptroller,,REP,Barry Glassman,71,13,5,0,53
+Garrett,003-002,Attorney General,,REP,Michael Anthony Peroutka,37,3,4,0,30
+Garrett,003-002,Attorney General,,REP,Jim Shalleck,37,9,4,0,24
+Garrett,003-002,U.S. Senator,,REP,Chris Chaffee,11,5,1,0,5
+Garrett,003-002,U.S. Senator,,REP,George Davis,9,2,1,0,6
+Garrett,003-002,U.S. Senator,,REP,Nnabu Eze,6,0,0,0,6
+Garrett,003-002,U.S. Senator,,REP,Lorie R. Friend,33,6,4,0,23
+Garrett,003-002,U.S. Senator,,REP,Reba A. Hawkins,1,0,0,0,1
+Garrett,003-002,U.S. Senator,,REP,Jon McGreevey,2,2,0,0,0
+Garrett,003-002,U.S. Senator,,REP,Joseph Perez,10,0,0,0,10
+Garrett,003-002,U.S. Senator,,REP,Todd A. Puglisi,3,0,1,0,2
+Garrett,003-002,U.S. Senator,,REP,James Tarantin,0,0,0,0,0
+Garrett,003-002,U.S. Senator,,REP,John Thormann,6,0,0,0,6
+Garrett,003-002,U.S. Congress,06,REP,Colt M. Black,6,2,1,0,3
+Garrett,003-002,U.S. Congress,06,REP,Matthew Foldi,12,0,1,0,11
+Garrett,003-002,U.S. Congress,06,REP,Jonathan Jenkins,17,7,1,0,9
+Garrett,003-002,U.S. Congress,06,REP,Neil C. Parrott,56,9,6,0,41
+Garrett,003-002,U.S. Congress,06,REP,Robert Poissonnier,0,0,0,0,0
+Garrett,003-002,U.S. Congress,06,REP,Mariela Roca,2,0,0,0,2
+Garrett,003-002,State Senator,01,REP,Mike McKay,54,11,3,0,40
+Garrett,003-002,State Senator,01,REP,Jake Shade,44,8,6,0,30
+Garrett,003-002,House of Delegates,01A,REP,Andy Adams,5,0,1,0,4
+Garrett,003-002,House of Delegates,01A,REP,"Jim Hinebaugh, Jr.",60,14,7,0,39
+Garrett,003-002,House of Delegates,01A,REP,Kenneth Linn Sisk,0,0,0,0,0
+Garrett,003-002,House of Delegates,01A,REP,Tim Thomas,32,5,1,0,26
+Garrett,003-002,County Commissioner,001,REP,James A. Parsons,22,0,4,0,18
+Garrett,003-002,County Commissioner,001,REP,S. Larry Tichnell,66,17,5,0,44
+Garrett,003-002,County Commissioner,002,REP,Paul C. Edwards,82,18,8,0,56
+Garrett,003-002,County Commissioner,003,REP,David Junior Martin,9,2,1,0,6
+Garrett,003-002,County Commissioner,003,REP,Jay Moyer,11,2,1,0,8
+Garrett,003-002,County Commissioner,003,REP,Ryan Savage,41,9,4,0,28
+Garrett,003-002,County Commissioner,003,REP,Michael C. Smith,20,4,0,0,16
+Garrett,003-002,County Commissioner,003,REP,Jeremy A. Whitacre,9,0,1,0,8
+Garrett,003-002,State's Attorney,,REP,Justin Gregory,68,14,4,0,50
+Garrett,003-002,State's Attorney,,REP,Lisa Thayer Welch,28,5,5,0,18
+Garrett,003-002,Clerk Circuit Court,,REP,Bill Bittinger,58,10,3,0,45
+Garrett,003-002,Clerk Circuit Court,,REP,Brian Schlossnagle,32,7,6,0,19
+Garrett,003-002,Register of Wills,,REP,Rita L. Watson,79,15,8,0,56
+Garrett,003-002,Judge Orphans' Court,,REP,Michele R. Comas,26,4,4,0,18
+Garrett,003-002,Judge Orphans' Court,,REP,"Ernest J. Gregg, Jr.",56,14,7,0,35
+Garrett,003-002,Judge Orphans' Court,,REP,Vladimir A. Johnson,21,5,0,0,16
+Garrett,003-002,Judge Orphans' Court,,REP,Jeffrey D. Murphy,37,8,4,0,25
+Garrett,003-002,Judge Orphans' Court,,REP,Jack Rush Turney,40,8,4,0,28
+Garrett,003-002,Sheriff,,REP,Bryson Meyers,82,17,6,0,59
+Garrett,003-002,REP Cent Committee,,REP,Andy Adams,27,5,2,0,20
+Garrett,003-002,REP Cent Committee,,REP,Billy Bishoff,31,7,3,0,21
+Garrett,003-002,REP Cent Committee,,REP,Jeffery L. Conner,41,12,3,0,26
+Garrett,003-002,REP Cent Committee,,REP,Justin H. Conner,41,12,3,0,26
+Garrett,003-002,REP Cent Committee,,REP,Patty Hammond,28,6,4,0,18
+Garrett,003-002,REP Cent Committee,,REP,Becky Heath,37,12,4,0,21
+Garrett,003-002,REP Cent Committee,,REP,Lisa Michael Herman,38,6,6,0,26
+Garrett,003-002,REP Cent Committee,,REP,James A. Parsons,21,3,2,0,16
+Garrett,003-002,REP Cent Committee,,REP,Justin Russell Rinker,30,6,2,0,22
+Garrett,003-002,REP Cent Committee,,REP,Vana S. Rinker,10,3,0,0,7
+Garrett,003-002,REP Cent Committee,,REP,Cross Ritchey,51,14,5,0,32
+Garrett,003-002,REP Cent Committee,,REP,Luanne Ruddell,27,7,3,0,17
+Garrett,003-002,REP Cent Committee,,REP,Tom Sheahen,18,2,2,0,14
+Garrett,003-002,REP Cent Committee,,REP,Brenda E. Skipper,44,6,5,0,33
+Garrett,003-002,REP Cent Committee,,REP,Mary J. Wolters,26,5,6,0,15
+Garrett,004-000,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,102,4,3,1,94
+Garrett,004-000,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",5,0,3,0,2
+Garrett,004-000,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,23,0,5,0,18
+Garrett,004-000,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,0,0,0,0,0
+Garrett,004-000,Comptroller,,REP,Barry Glassman,105,4,10,1,90
+Garrett,004-000,Attorney General,,REP,Michael Anthony Peroutka,62,4,3,0,55
+Garrett,004-000,Attorney General,,REP,Jim Shalleck,54,0,8,1,45
+Garrett,004-000,U.S. Senator,,REP,Chris Chaffee,18,0,1,0,17
+Garrett,004-000,U.S. Senator,,REP,George Davis,15,0,3,0,12
+Garrett,004-000,U.S. Senator,,REP,Nnabu Eze,6,2,0,0,4
+Garrett,004-000,U.S. Senator,,REP,Lorie R. Friend,47,0,5,0,42
+Garrett,004-000,U.S. Senator,,REP,Reba A. Hawkins,5,0,0,0,5
+Garrett,004-000,U.S. Senator,,REP,Jon McGreevey,5,0,0,0,5
+Garrett,004-000,U.S. Senator,,REP,Joseph Perez,7,0,0,0,7
+Garrett,004-000,U.S. Senator,,REP,Todd A. Puglisi,1,0,0,0,1
+Garrett,004-000,U.S. Senator,,REP,James Tarantin,4,0,1,0,3
+Garrett,004-000,U.S. Senator,,REP,John Thormann,7,2,0,0,5
+Garrett,004-000,U.S. Congress,06,REP,Colt M. Black,19,0,2,1,16
+Garrett,004-000,U.S. Congress,06,REP,Matthew Foldi,8,0,0,0,8
+Garrett,004-000,U.S. Congress,06,REP,Jonathan Jenkins,9,0,2,0,7
+Garrett,004-000,U.S. Congress,06,REP,Neil C. Parrott,83,4,6,0,73
+Garrett,004-000,U.S. Congress,06,REP,Robert Poissonnier,1,0,0,0,1
+Garrett,004-000,U.S. Congress,06,REP,Mariela Roca,7,0,0,0,7
+Garrett,004-000,State Senator,01,REP,Mike McKay,72,4,4,1,63
+Garrett,004-000,State Senator,01,REP,Jake Shade,59,0,7,0,52
+Garrett,004-000,House of Delegates,01A,REP,Andy Adams,12,0,2,0,10
+Garrett,004-000,House of Delegates,01A,REP,"Jim Hinebaugh, Jr.",72,2,10,0,60
+Garrett,004-000,House of Delegates,01A,REP,Kenneth Linn Sisk,3,0,0,0,3
+Garrett,004-000,House of Delegates,01A,REP,Tim Thomas,46,2,0,1,43
+Garrett,004-000,County Commissioner,001,REP,James A. Parsons,27,3,3,1,20
+Garrett,004-000,County Commissioner,001,REP,S. Larry Tichnell,103,1,9,0,93
+Garrett,004-000,County Commissioner,002,REP,Paul C. Edwards,113,2,12,1,98
+Garrett,004-000,County Commissioner,003,REP,David Junior Martin,18,0,3,0,15
+Garrett,004-000,County Commissioner,003,REP,Jay Moyer,11,0,3,0,8
+Garrett,004-000,County Commissioner,003,REP,Ryan Savage,24,0,1,1,22
+Garrett,004-000,County Commissioner,003,REP,Michael C. Smith,58,4,0,0,54
+Garrett,004-000,County Commissioner,003,REP,Jeremy A. Whitacre,14,0,5,0,9
+Garrett,004-000,State's Attorney,,REP,Justin Gregory,92,2,6,1,83
+Garrett,004-000,State's Attorney,,REP,Lisa Thayer Welch,39,2,6,0,31
+Garrett,004-000,Clerk Circuit Court,,REP,Bill Bittinger,80,3,10,1,66
+Garrett,004-000,Clerk Circuit Court,,REP,Brian Schlossnagle,45,0,2,0,43
+Garrett,004-000,Register of Wills,,REP,Rita L. Watson,112,4,10,0,98
+Garrett,004-000,Judge Orphans' Court,,REP,Michele R. Comas,31,2,7,1,21
+Garrett,004-000,Judge Orphans' Court,,REP,"Ernest J. Gregg, Jr.",66,2,3,0,61
+Garrett,004-000,Judge Orphans' Court,,REP,Vladimir A. Johnson,19,2,2,0,15
+Garrett,004-000,Judge Orphans' Court,,REP,Jeffrey D. Murphy,43,2,2,1,38
+Garrett,004-000,Judge Orphans' Court,,REP,Jack Rush Turney,61,2,7,1,51
+Garrett,004-000,Sheriff,,REP,Bryson Meyers,108,4,10,1,93
+Garrett,004-000,REP Cent Committee,,REP,Andy Adams,44,2,7,0,35
+Garrett,004-000,REP Cent Committee,,REP,Billy Bishoff,44,2,8,1,33
+Garrett,004-000,REP Cent Committee,,REP,Jeffery L. Conner,45,0,4,1,40
+Garrett,004-000,REP Cent Committee,,REP,Justin H. Conner,35,2,4,1,28
+Garrett,004-000,REP Cent Committee,,REP,Patty Hammond,41,2,5,0,34
+Garrett,004-000,REP Cent Committee,,REP,Becky Heath,53,2,10,0,41
+Garrett,004-000,REP Cent Committee,,REP,Lisa Michael Herman,46,2,6,0,38
+Garrett,004-000,REP Cent Committee,,REP,James A. Parsons,47,1,7,0,39
+Garrett,004-000,REP Cent Committee,,REP,Justin Russell Rinker,27,2,2,0,23
+Garrett,004-000,REP Cent Committee,,REP,Vana S. Rinker,19,0,4,0,15
+Garrett,004-000,REP Cent Committee,,REP,Cross Ritchey,29,2,1,0,26
+Garrett,004-000,REP Cent Committee,,REP,Luanne Ruddell,37,0,7,0,30
+Garrett,004-000,REP Cent Committee,,REP,Tom Sheahen,45,2,7,0,36
+Garrett,004-000,REP Cent Committee,,REP,Brenda E. Skipper,61,4,8,1,48
+Garrett,004-000,REP Cent Committee,,REP,Mary J. Wolters,29,0,3,0,26
+Garrett,005-000,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,228,17,19,13,179
+Garrett,005-000,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",28,2,11,0,15
+Garrett,005-000,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,127,24,16,2,85
+Garrett,005-000,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,2,0,2,0,0
+Garrett,005-000,Comptroller,,REP,Barry Glassman,292,35,44,10,203
+Garrett,005-000,Attorney General,,REP,Michael Anthony Peroutka,129,16,14,5,94
+Garrett,005-000,Attorney General,,REP,Jim Shalleck,159,19,28,8,104
+Garrett,005-000,U.S. Senator,,REP,Chris Chaffee,51,12,10,0,29
+Garrett,005-000,U.S. Senator,,REP,George Davis,28,0,3,0,25
+Garrett,005-000,U.S. Senator,,REP,Nnabu Eze,4,0,0,0,4
+Garrett,005-000,U.S. Senator,,REP,Lorie R. Friend,116,9,20,4,83
+Garrett,005-000,U.S. Senator,,REP,Reba A. Hawkins,13,1,3,2,7
+Garrett,005-000,U.S. Senator,,REP,Jon McGreevey,12,1,1,2,8
+Garrett,005-000,U.S. Senator,,REP,Joseph Perez,25,5,2,1,17
+Garrett,005-000,U.S. Senator,,REP,Todd A. Puglisi,4,1,0,1,2
+Garrett,005-000,U.S. Senator,,REP,James Tarantin,23,4,4,1,14
+Garrett,005-000,U.S. Senator,,REP,John Thormann,32,1,1,2,28
+Garrett,005-000,U.S. Congress,06,REP,Colt M. Black,24,2,1,1,20
+Garrett,005-000,U.S. Congress,06,REP,Matthew Foldi,46,2,8,0,36
+Garrett,005-000,U.S. Congress,06,REP,Jonathan Jenkins,34,6,1,3,24
+Garrett,005-000,U.S. Congress,06,REP,Neil C. Parrott,243,25,35,9,174
+Garrett,005-000,U.S. Congress,06,REP,Robert Poissonnier,4,0,0,0,4
+Garrett,005-000,U.S. Congress,06,REP,Mariela Roca,18,6,3,1,8
+Garrett,005-000,State Senator,01,REP,Mike McKay,195,23,30,4,138
+Garrett,005-000,State Senator,01,REP,Jake Shade,181,19,20,8,134
+Garrett,005-000,House of Delegates,01A,REP,Andy Adams,14,1,0,2,11
+Garrett,005-000,House of Delegates,01A,REP,"Jim Hinebaugh, Jr.",230,32,31,6,161
+Garrett,005-000,House of Delegates,01A,REP,Kenneth Linn Sisk,5,0,2,1,2
+Garrett,005-000,House of Delegates,01A,REP,Tim Thomas,135,8,20,6,101
+Garrett,005-000,County Commissioner,001,REP,James A. Parsons,83,5,19,4,55
+Garrett,005-000,County Commissioner,001,REP,S. Larry Tichnell,285,34,33,9,209
+Garrett,005-000,County Commissioner,002,REP,Paul C. Edwards,331,39,49,12,231
+Garrett,005-000,County Commissioner,003,REP,David Junior Martin,31,6,5,0,20
+Garrett,005-000,County Commissioner,003,REP,Jay Moyer,52,9,10,4,29
+Garrett,005-000,County Commissioner,003,REP,Ryan Savage,210,22,28,9,151
+Garrett,005-000,County Commissioner,003,REP,Michael C. Smith,55,3,3,0,49
+Garrett,005-000,County Commissioner,003,REP,Jeremy A. Whitacre,36,3,6,1,26
+Garrett,005-000,State's Attorney,,REP,Justin Gregory,255,23,30,13,189
+Garrett,005-000,State's Attorney,,REP,Lisa Thayer Welch,143,20,26,2,95
+Garrett,005-000,Clerk Circuit Court,,REP,Bill Bittinger,140,20,17,9,94
+Garrett,005-000,Clerk Circuit Court,,REP,Brian Schlossnagle,231,23,32,5,171
+Garrett,005-000,Register of Wills,,REP,Rita L. Watson,338,39,51,11,237
+Garrett,005-000,Judge Orphans' Court,,REP,Michele R. Comas,81,7,14,4,56
+Garrett,005-000,Judge Orphans' Court,,REP,"Ernest J. Gregg, Jr.",222,28,36,3,155
+Garrett,005-000,Judge Orphans' Court,,REP,Vladimir A. Johnson,100,11,19,4,66
+Garrett,005-000,Judge Orphans' Court,,REP,Jeffrey D. Murphy,140,17,18,2,103
+Garrett,005-000,Judge Orphans' Court,,REP,Jack Rush Turney,201,29,33,3,136
+Garrett,005-000,Sheriff,,REP,Bryson Meyers,330,38,48,12,232
+Garrett,005-000,REP Cent Committee,,REP,Andy Adams,91,9,13,2,67
+Garrett,005-000,REP Cent Committee,,REP,Billy Bishoff,200,18,27,6,149
+Garrett,005-000,REP Cent Committee,,REP,Jeffery L. Conner,138,15,17,5,101
+Garrett,005-000,REP Cent Committee,,REP,Justin H. Conner,135,18,19,4,94
+Garrett,005-000,REP Cent Committee,,REP,Patty Hammond,94,12,20,2,60
+Garrett,005-000,REP Cent Committee,,REP,Becky Heath,173,19,28,7,119
+Garrett,005-000,REP Cent Committee,,REP,Lisa Michael Herman,151,22,25,6,98
+Garrett,005-000,REP Cent Committee,,REP,James A. Parsons,97,13,27,1,56
+Garrett,005-000,REP Cent Committee,,REP,Justin Russell Rinker,88,8,17,2,61
+Garrett,005-000,REP Cent Committee,,REP,Vana S. Rinker,53,5,11,1,36
+Garrett,005-000,REP Cent Committee,,REP,Cross Ritchey,164,17,16,7,124
+Garrett,005-000,REP Cent Committee,,REP,Luanne Ruddell,121,16,23,2,80
+Garrett,005-000,REP Cent Committee,,REP,Tom Sheahen,101,12,18,3,68
+Garrett,005-000,REP Cent Committee,,REP,Brenda E. Skipper,155,13,24,3,115
+Garrett,005-000,REP Cent Committee,,REP,Mary J. Wolters,72,5,11,2,54
+Garrett,006-000,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,241,40,15,7,179
+Garrett,006-000,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",29,8,7,1,13
+Garrett,006-000,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,128,25,13,2,88
+Garrett,006-000,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,8,1,2,0,5
+Garrett,006-000,Comptroller,,REP,Barry Glassman,330,64,35,8,223
+Garrett,006-000,Attorney General,,REP,Michael Anthony Peroutka,162,28,13,5,116
+Garrett,006-000,Attorney General,,REP,Jim Shalleck,152,31,16,3,102
+Garrett,006-000,U.S. Senator,,REP,Chris Chaffee,52,12,3,1,36
+Garrett,006-000,U.S. Senator,,REP,George Davis,37,12,1,1,23
+Garrett,006-000,U.S. Senator,,REP,Nnabu Eze,5,1,0,0,4
+Garrett,006-000,U.S. Senator,,REP,Lorie R. Friend,137,21,12,3,101
+Garrett,006-000,U.S. Senator,,REP,Reba A. Hawkins,16,4,6,1,5
+Garrett,006-000,U.S. Senator,,REP,Jon McGreevey,26,3,0,1,22
+Garrett,006-000,U.S. Senator,,REP,Joseph Perez,21,2,1,1,17
+Garrett,006-000,U.S. Senator,,REP,Todd A. Puglisi,7,1,1,0,5
+Garrett,006-000,U.S. Senator,,REP,James Tarantin,23,7,6,0,10
+Garrett,006-000,U.S. Senator,,REP,John Thormann,25,5,3,1,16
+Garrett,006-000,U.S. Congress,06,REP,Colt M. Black,43,3,4,2,34
+Garrett,006-000,U.S. Congress,06,REP,Matthew Foldi,30,10,1,0,19
+Garrett,006-000,U.S. Congress,06,REP,Jonathan Jenkins,34,8,0,2,24
+Garrett,006-000,U.S. Congress,06,REP,Neil C. Parrott,249,50,23,4,172
+Garrett,006-000,U.S. Congress,06,REP,Robert Poissonnier,2,0,0,0,2
+Garrett,006-000,U.S. Congress,06,REP,Mariela Roca,23,1,8,1,13
+Garrett,006-000,State Senator,01,REP,Mike McKay,246,44,24,5,173
+Garrett,006-000,State Senator,01,REP,Jake Shade,155,28,16,5,106
+Garrett,006-000,House of Delegates,01A,REP,Andy Adams,38,5,3,0,30
+Garrett,006-000,House of Delegates,01A,REP,"Jim Hinebaugh, Jr.",248,52,34,5,157
+Garrett,006-000,House of Delegates,01A,REP,Kenneth Linn Sisk,3,0,0,0,3
+Garrett,006-000,House of Delegates,01A,REP,Tim Thomas,120,18,6,5,91
+Garrett,006-000,County Commissioner,001,REP,James A. Parsons,89,16,3,4,66
+Garrett,006-000,County Commissioner,001,REP,S. Larry Tichnell,303,53,36,4,210
+Garrett,006-000,County Commissioner,002,REP,Paul C. Edwards,351,64,37,9,241
+Garrett,006-000,County Commissioner,003,REP,David Junior Martin,40,6,5,1,28
+Garrett,006-000,County Commissioner,003,REP,Jay Moyer,81,18,14,2,47
+Garrett,006-000,County Commissioner,003,REP,Ryan Savage,179,22,9,2,146
+Garrett,006-000,County Commissioner,003,REP,Michael C. Smith,90,16,14,2,58
+Garrett,006-000,County Commissioner,003,REP,Jeremy A. Whitacre,27,12,1,2,12
+Garrett,006-000,State's Attorney,,REP,Justin Gregory,253,44,15,4,190
+Garrett,006-000,State's Attorney,,REP,Lisa Thayer Welch,165,31,27,5,102
+Garrett,006-000,Clerk Circuit Court,,REP,Bill Bittinger,182,26,17,4,135
+Garrett,006-000,Clerk Circuit Court,,REP,Brian Schlossnagle,218,43,27,4,144
+Garrett,006-000,Register of Wills,,REP,Rita L. Watson,358,70,37,8,243
+Garrett,006-000,Judge Orphans' Court,,REP,Michele R. Comas,87,16,13,3,55
+Garrett,006-000,Judge Orphans' Court,,REP,"Ernest J. Gregg, Jr.",260,47,23,5,185
+Garrett,006-000,Judge Orphans' Court,,REP,Vladimir A. Johnson,77,15,6,0,56
+Garrett,006-000,Judge Orphans' Court,,REP,Jeffrey D. Murphy,154,24,17,7,106
+Garrett,006-000,Judge Orphans' Court,,REP,Jack Rush Turney,230,43,25,6,156
+Garrett,006-000,Sheriff,,REP,Bryson Meyers,369,67,41,9,252
+Garrett,006-000,REP Cent Committee,,REP,Andy Adams,109,26,8,1,74
+Garrett,006-000,REP Cent Committee,,REP,Billy Bishoff,216,32,15,3,166
+Garrett,006-000,REP Cent Committee,,REP,Jeffery L. Conner,127,23,10,2,92
+Garrett,006-000,REP Cent Committee,,REP,Justin H. Conner,122,19,8,2,93
+Garrett,006-000,REP Cent Committee,,REP,Patty Hammond,130,30,12,1,87
+Garrett,006-000,REP Cent Committee,,REP,Becky Heath,195,37,14,2,142
+Garrett,006-000,REP Cent Committee,,REP,Lisa Michael Herman,230,41,22,4,163
+Garrett,006-000,REP Cent Committee,,REP,James A. Parsons,112,15,7,3,87
+Garrett,006-000,REP Cent Committee,,REP,Justin Russell Rinker,70,13,5,1,51
+Garrett,006-000,REP Cent Committee,,REP,Vana S. Rinker,63,16,6,2,39
+Garrett,006-000,REP Cent Committee,,REP,Cross Ritchey,151,25,16,2,108
+Garrett,006-000,REP Cent Committee,,REP,Luanne Ruddell,162,40,14,2,106
+Garrett,006-000,REP Cent Committee,,REP,Tom Sheahen,120,24,15,2,79
+Garrett,006-000,REP Cent Committee,,REP,Brenda E. Skipper,180,29,16,3,132
+Garrett,006-000,REP Cent Committee,,REP,Mary J. Wolters,108,28,13,1,66
+Garrett,007-000,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,300,86,17,5,192
+Garrett,007-000,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",36,13,12,0,11
+Garrett,007-000,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,127,35,21,1,70
+Garrett,007-000,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,5,0,0,0,5
+Garrett,007-000,Comptroller,,REP,Barry Glassman,373,104,39,2,228
+Garrett,007-000,Attorney General,,REP,Michael Anthony Peroutka,171,44,17,3,107
+Garrett,007-000,Attorney General,,REP,Jim Shalleck,196,57,20,1,118
+Garrett,007-000,U.S. Senator,,REP,Chris Chaffee,73,25,2,1,45
+Garrett,007-000,U.S. Senator,,REP,George Davis,39,8,7,1,23
+Garrett,007-000,U.S. Senator,,REP,Nnabu Eze,6,2,2,0,2
+Garrett,007-000,U.S. Senator,,REP,Lorie R. Friend,138,34,21,1,82
+Garrett,007-000,U.S. Senator,,REP,Reba A. Hawkins,18,3,2,0,13
+Garrett,007-000,U.S. Senator,,REP,Jon McGreevey,14,4,0,0,10
+Garrett,007-000,U.S. Senator,,REP,Joseph Perez,17,8,0,0,9
+Garrett,007-000,U.S. Senator,,REP,Todd A. Puglisi,11,3,0,0,8
+Garrett,007-000,U.S. Senator,,REP,James Tarantin,29,12,2,1,14
+Garrett,007-000,U.S. Senator,,REP,John Thormann,41,9,6,0,26
+Garrett,007-000,U.S. Congress,06,REP,Colt M. Black,30,5,5,0,20
+Garrett,007-000,U.S. Congress,06,REP,Matthew Foldi,40,7,7,0,26
+Garrett,007-000,U.S. Congress,06,REP,Jonathan Jenkins,30,8,6,1,15
+Garrett,007-000,U.S. Congress,06,REP,Neil C. Parrott,350,109,28,5,208
+Garrett,007-000,U.S. Congress,06,REP,Robert Poissonnier,2,0,1,0,1
+Garrett,007-000,U.S. Congress,06,REP,Mariela Roca,12,2,2,0,8
+Garrett,007-000,State Senator,01,REP,Mike McKay,213,52,17,2,142
+Garrett,007-000,State Senator,01,REP,Jake Shade,256,81,34,4,137
+Garrett,007-000,House of Delegates,01A,REP,Andy Adams,43,15,5,1,22
+Garrett,007-000,House of Delegates,01A,REP,"Jim Hinebaugh, Jr.",281,82,41,2,156
+Garrett,007-000,House of Delegates,01A,REP,Kenneth Linn Sisk,4,0,0,0,4
+Garrett,007-000,House of Delegates,01A,REP,Tim Thomas,156,38,9,3,106
+Garrett,007-000,County Commissioner,001,REP,James A. Parsons,123,38,14,1,70
+Garrett,007-000,County Commissioner,001,REP,S. Larry Tichnell,355,98,40,3,214
+Garrett,007-000,County Commissioner,002,REP,Paul C. Edwards,421,120,44,2,255
+Garrett,007-000,County Commissioner,003,REP,David Junior Martin,114,38,16,1,59
+Garrett,007-000,County Commissioner,003,REP,Jay Moyer,152,41,26,0,85
+Garrett,007-000,County Commissioner,003,REP,Ryan Savage,56,22,0,0,34
+Garrett,007-000,County Commissioner,003,REP,Michael C. Smith,96,23,6,3,64
+Garrett,007-000,County Commissioner,003,REP,Jeremy A. Whitacre,69,14,7,0,48
+Garrett,007-000,State's Attorney,,REP,Justin Gregory,366,101,35,4,226
+Garrett,007-000,State's Attorney,,REP,Lisa Thayer Welch,124,40,18,1,65
+Garrett,007-000,Clerk Circuit Court,,REP,Bill Bittinger,348,97,36,2,213
+Garrett,007-000,Clerk Circuit Court,,REP,Brian Schlossnagle,125,37,15,2,71
+Garrett,007-000,Register of Wills,,REP,Rita L. Watson,434,124,47,2,261
+Garrett,007-000,Judge Orphans' Court,,REP,Michele R. Comas,101,32,15,1,53
+Garrett,007-000,Judge Orphans' Court,,REP,"Ernest J. Gregg, Jr.",317,83,37,4,193
+Garrett,007-000,Judge Orphans' Court,,REP,Vladimir A. Johnson,56,17,5,1,33
+Garrett,007-000,Judge Orphans' Court,,REP,Jeffrey D. Murphy,236,72,28,1,135
+Garrett,007-000,Judge Orphans' Court,,REP,Jack Rush Turney,294,87,30,1,176
+Garrett,007-000,Sheriff,,REP,Bryson Meyers,437,129,42,2,264
+Garrett,007-000,REP Cent Committee,,REP,Andy Adams,140,39,14,2,85
+Garrett,007-000,REP Cent Committee,,REP,Billy Bishoff,188,60,17,3,108
+Garrett,007-000,REP Cent Committee,,REP,Jeffery L. Conner,110,34,9,2,65
+Garrett,007-000,REP Cent Committee,,REP,Justin H. Conner,108,34,10,2,62
+Garrett,007-000,REP Cent Committee,,REP,Patty Hammond,163,43,21,2,97
+Garrett,007-000,REP Cent Committee,,REP,Becky Heath,246,71,21,5,149
+Garrett,007-000,REP Cent Committee,,REP,Lisa Michael Herman,151,44,20,1,86
+Garrett,007-000,REP Cent Committee,,REP,James A. Parsons,137,33,18,2,84
+Garrett,007-000,REP Cent Committee,,REP,Justin Russell Rinker,123,39,11,2,71
+Garrett,007-000,REP Cent Committee,,REP,Vana S. Rinker,67,18,9,1,39
+Garrett,007-000,REP Cent Committee,,REP,Cross Ritchey,114,36,15,1,62
+Garrett,007-000,REP Cent Committee,,REP,Luanne Ruddell,145,39,13,1,92
+Garrett,007-000,REP Cent Committee,,REP,Tom Sheahen,150,40,17,3,90
+Garrett,007-000,REP Cent Committee,,REP,Brenda E. Skipper,222,58,25,2,137
+Garrett,007-000,REP Cent Committee,,REP,Mary J. Wolters,128,41,18,1,68
+Garrett,008-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,85,11,3,2,69
+Garrett,008-001,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",7,2,1,2,2
+Garrett,008-001,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,41,6,3,3,29
+Garrett,008-001,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,1,0,0,0,1
+Garrett,008-001,Comptroller,,REP,Barry Glassman,104,16,6,3,79
+Garrett,008-001,Attorney General,,REP,Michael Anthony Peroutka,53,6,2,1,44
+Garrett,008-001,Attorney General,,REP,Jim Shalleck,52,9,5,3,35
+Garrett,008-001,U.S. Senator,,REP,Chris Chaffee,23,2,1,1,19
+Garrett,008-001,U.S. Senator,,REP,George Davis,10,0,1,1,8
+Garrett,008-001,U.S. Senator,,REP,Nnabu Eze,1,0,0,0,1
+Garrett,008-001,U.S. Senator,,REP,Lorie R. Friend,40,5,1,3,31
+Garrett,008-001,U.S. Senator,,REP,Reba A. Hawkins,6,1,0,0,5
+Garrett,008-001,U.S. Senator,,REP,Jon McGreevey,2,0,0,0,2
+Garrett,008-001,U.S. Senator,,REP,Joseph Perez,4,0,0,0,4
+Garrett,008-001,U.S. Senator,,REP,Todd A. Puglisi,3,1,0,0,2
+Garrett,008-001,U.S. Senator,,REP,James Tarantin,5,1,2,0,2
+Garrett,008-001,U.S. Senator,,REP,John Thormann,14,4,1,0,9
+Garrett,008-001,U.S. Congress,06,REP,Colt M. Black,5,1,0,0,4
+Garrett,008-001,U.S. Congress,06,REP,Matthew Foldi,8,0,1,1,6
+Garrett,008-001,U.S. Congress,06,REP,Jonathan Jenkins,11,0,1,0,10
+Garrett,008-001,U.S. Congress,06,REP,Neil C. Parrott,95,16,7,4,68
+Garrett,008-001,U.S. Congress,06,REP,Robert Poissonnier,0,0,0,0,0
+Garrett,008-001,U.S. Congress,06,REP,Mariela Roca,9,0,0,1,8
+Garrett,008-001,State Senator,01,REP,Mike McKay,67,10,2,2,53
+Garrett,008-001,State Senator,01,REP,Jake Shade,62,8,7,4,43
+Garrett,008-001,House of Delegates,01A,REP,Andy Adams,14,0,2,1,11
+Garrett,008-001,House of Delegates,01A,REP,"Jim Hinebaugh, Jr.",78,11,10,4,53
+Garrett,008-001,House of Delegates,01A,REP,Kenneth Linn Sisk,1,0,0,0,1
+Garrett,008-001,House of Delegates,01A,REP,Tim Thomas,45,8,1,1,35
+Garrett,008-001,County Commissioner,001,REP,James A. Parsons,42,3,1,1,37
+Garrett,008-001,County Commissioner,001,REP,S. Larry Tichnell,100,16,12,6,66
+Garrett,008-001,County Commissioner,002,REP,Paul C. Edwards,124,18,11,6,89
+Garrett,008-001,County Commissioner,003,REP,David Junior Martin,35,3,1,2,29
+Garrett,008-001,County Commissioner,003,REP,Jay Moyer,36,9,6,4,17
+Garrett,008-001,County Commissioner,003,REP,Ryan Savage,10,0,0,0,10
+Garrett,008-001,County Commissioner,003,REP,Michael C. Smith,37,6,4,0,27
+Garrett,008-001,County Commissioner,003,REP,Jeremy A. Whitacre,19,1,0,0,18
+Garrett,008-001,State's Attorney,,REP,Justin Gregory,121,17,8,2,94
+Garrett,008-001,State's Attorney,,REP,Lisa Thayer Welch,23,2,5,5,11
+Garrett,008-001,Clerk Circuit Court,,REP,Bill Bittinger,92,11,8,4,69
+Garrett,008-001,Clerk Circuit Court,,REP,Brian Schlossnagle,44,8,4,2,30
+Garrett,008-001,Register of Wills,,REP,Rita L. Watson,122,17,10,7,88
+Garrett,008-001,Judge Orphans' Court,,REP,Michele R. Comas,26,3,4,2,17
+Garrett,008-001,Judge Orphans' Court,,REP,"Ernest J. Gregg, Jr.",85,13,9,4,59
+Garrett,008-001,Judge Orphans' Court,,REP,Vladimir A. Johnson,16,2,0,1,13
+Garrett,008-001,Judge Orphans' Court,,REP,Jeffrey D. Murphy,60,8,5,1,46
+Garrett,008-001,Judge Orphans' Court,,REP,Jack Rush Turney,88,13,7,7,61
+Garrett,008-001,Sheriff,,REP,Bryson Meyers,122,17,11,5,89
+Garrett,008-001,REP Cent Committee,,REP,Andy Adams,45,6,3,1,35
+Garrett,008-001,REP Cent Committee,,REP,Billy Bishoff,49,8,5,2,34
+Garrett,008-001,REP Cent Committee,,REP,Jeffery L. Conner,33,6,3,1,23
+Garrett,008-001,REP Cent Committee,,REP,Justin H. Conner,25,5,1,1,18
+Garrett,008-001,REP Cent Committee,,REP,Patty Hammond,49,4,4,2,39
+Garrett,008-001,REP Cent Committee,,REP,Becky Heath,66,7,8,1,50
+Garrett,008-001,REP Cent Committee,,REP,Lisa Michael Herman,36,4,2,2,28
+Garrett,008-001,REP Cent Committee,,REP,James A. Parsons,50,4,6,2,38
+Garrett,008-001,REP Cent Committee,,REP,Justin Russell Rinker,31,8,3,1,19
+Garrett,008-001,REP Cent Committee,,REP,Vana S. Rinker,28,4,4,1,19
+Garrett,008-001,REP Cent Committee,,REP,Cross Ritchey,31,7,0,1,23
+Garrett,008-001,REP Cent Committee,,REP,Luanne Ruddell,41,4,2,4,31
+Garrett,008-001,REP Cent Committee,,REP,Tom Sheahen,49,9,2,4,34
+Garrett,008-001,REP Cent Committee,,REP,Brenda E. Skipper,68,10,4,2,52
+Garrett,008-001,REP Cent Committee,,REP,Mary J. Wolters,40,6,3,2,29
+Garrett,008-002,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,145,34,8,0,103
+Garrett,008-002,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",6,0,1,0,5
+Garrett,008-002,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,31,2,2,0,27
+Garrett,008-002,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,2,1,0,0,1
+Garrett,008-002,Comptroller,,REP,Barry Glassman,139,27,11,0,101
+Garrett,008-002,Attorney General,,REP,Michael Anthony Peroutka,62,18,1,0,43
+Garrett,008-002,Attorney General,,REP,Jim Shalleck,77,12,8,0,57
+Garrett,008-002,U.S. Senator,,REP,Chris Chaffee,32,4,0,0,28
+Garrett,008-002,U.S. Senator,,REP,George Davis,22,3,1,0,18
+Garrett,008-002,U.S. Senator,,REP,Nnabu Eze,7,1,0,0,6
+Garrett,008-002,U.S. Senator,,REP,Lorie R. Friend,39,12,5,0,22
+Garrett,008-002,U.S. Senator,,REP,Reba A. Hawkins,4,0,1,0,3
+Garrett,008-002,U.S. Senator,,REP,Jon McGreevey,12,3,0,0,9
+Garrett,008-002,U.S. Senator,,REP,Joseph Perez,7,0,3,0,4
+Garrett,008-002,U.S. Senator,,REP,Todd A. Puglisi,0,0,0,0,0
+Garrett,008-002,U.S. Senator,,REP,James Tarantin,10,4,1,0,5
+Garrett,008-002,U.S. Senator,,REP,John Thormann,25,7,0,0,18
+Garrett,008-002,U.S. Congress,06,REP,Colt M. Black,7,0,1,0,6
+Garrett,008-002,U.S. Congress,06,REP,Matthew Foldi,13,5,0,0,8
+Garrett,008-002,U.S. Congress,06,REP,Jonathan Jenkins,8,2,3,0,3
+Garrett,008-002,U.S. Congress,06,REP,Neil C. Parrott,145,32,5,0,108
+Garrett,008-002,U.S. Congress,06,REP,Robert Poissonnier,0,0,0,0,0
+Garrett,008-002,U.S. Congress,06,REP,Mariela Roca,5,0,2,0,3
+Garrett,008-002,State Senator,01,REP,Mike McKay,105,20,2,0,83
+Garrett,008-002,State Senator,01,REP,Jake Shade,80,18,11,0,51
+Garrett,008-002,House of Delegates,01A,REP,Andy Adams,11,3,0,0,8
+Garrett,008-002,House of Delegates,01A,REP,"Jim Hinebaugh, Jr.",111,22,12,0,77
+Garrett,008-002,House of Delegates,01A,REP,Kenneth Linn Sisk,2,0,0,0,2
+Garrett,008-002,House of Delegates,01A,REP,Tim Thomas,65,14,2,0,49
+Garrett,008-002,County Commissioner,001,REP,James A. Parsons,45,8,4,0,33
+Garrett,008-002,County Commissioner,001,REP,S. Larry Tichnell,140,29,10,0,101
+Garrett,008-002,County Commissioner,002,REP,Paul C. Edwards,152,33,13,0,106
+Garrett,008-002,County Commissioner,003,REP,David Junior Martin,54,9,4,0,41
+Garrett,008-002,County Commissioner,003,REP,Jay Moyer,62,14,5,0,43
+Garrett,008-002,County Commissioner,003,REP,Ryan Savage,24,7,2,0,15
+Garrett,008-002,County Commissioner,003,REP,Michael C. Smith,39,7,1,0,31
+Garrett,008-002,County Commissioner,003,REP,Jeremy A. Whitacre,15,2,2,0,11
+Garrett,008-002,State's Attorney,,REP,Justin Gregory,168,32,10,0,126
+Garrett,008-002,State's Attorney,,REP,Lisa Thayer Welch,29,6,4,0,19
+Garrett,008-002,Clerk Circuit Court,,REP,Bill Bittinger,114,24,8,0,82
+Garrett,008-002,Clerk Circuit Court,,REP,Brian Schlossnagle,72,15,4,0,53
+Garrett,008-002,Register of Wills,,REP,Rita L. Watson,159,33,14,0,112
+Garrett,008-002,Judge Orphans' Court,,REP,Michele R. Comas,33,7,4,0,22
+Garrett,008-002,Judge Orphans' Court,,REP,"Ernest J. Gregg, Jr.",108,24,5,0,79
+Garrett,008-002,Judge Orphans' Court,,REP,Vladimir A. Johnson,23,5,0,0,18
+Garrett,008-002,Judge Orphans' Court,,REP,Jeffrey D. Murphy,92,24,4,0,64
+Garrett,008-002,Judge Orphans' Court,,REP,Jack Rush Turney,112,31,9,0,72
+Garrett,008-002,Sheriff,,REP,Bryson Meyers,167,35,12,0,120
+Garrett,008-002,REP Cent Committee,,REP,Andy Adams,52,16,5,0,31
+Garrett,008-002,REP Cent Committee,,REP,Billy Bishoff,76,17,6,0,53
+Garrett,008-002,REP Cent Committee,,REP,Jeffery L. Conner,47,16,3,0,28
+Garrett,008-002,REP Cent Committee,,REP,Justin H. Conner,41,12,2,0,27
+Garrett,008-002,REP Cent Committee,,REP,Patty Hammond,63,17,6,0,40
+Garrett,008-002,REP Cent Committee,,REP,Becky Heath,94,17,8,0,69
+Garrett,008-002,REP Cent Committee,,REP,Lisa Michael Herman,45,15,1,0,29
+Garrett,008-002,REP Cent Committee,,REP,James A. Parsons,44,10,5,0,29
+Garrett,008-002,REP Cent Committee,,REP,Justin Russell Rinker,31,9,5,0,17
+Garrett,008-002,REP Cent Committee,,REP,Vana S. Rinker,26,6,6,0,14
+Garrett,008-002,REP Cent Committee,,REP,Cross Ritchey,45,7,7,0,31
+Garrett,008-002,REP Cent Committee,,REP,Luanne Ruddell,58,17,4,0,37
+Garrett,008-002,REP Cent Committee,,REP,Tom Sheahen,61,17,6,0,38
+Garrett,008-002,REP Cent Committee,,REP,Brenda E. Skipper,79,16,8,0,55
+Garrett,008-002,REP Cent Committee,,REP,Mary J. Wolters,36,7,3,0,26
+Garrett,009-000,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,113,15,3,4,91
+Garrett,009-000,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",15,2,3,1,9
+Garrett,009-000,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,68,11,8,2,47
+Garrett,009-000,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,3,0,0,0,3
+Garrett,009-000,Comptroller,,REP,Barry Glassman,163,22,13,6,122
+Garrett,009-000,Attorney General,,REP,Michael Anthony Peroutka,62,5,0,3,54
+Garrett,009-000,Attorney General,,REP,Jim Shalleck,104,17,10,3,74
+Garrett,009-000,U.S. Senator,,REP,Chris Chaffee,26,6,0,1,19
+Garrett,009-000,U.S. Senator,,REP,George Davis,22,1,5,1,15
+Garrett,009-000,U.S. Senator,,REP,Nnabu Eze,4,0,0,0,4
+Garrett,009-000,U.S. Senator,,REP,Lorie R. Friend,80,13,4,2,61
+Garrett,009-000,U.S. Senator,,REP,Reba A. Hawkins,11,2,1,0,8
+Garrett,009-000,U.S. Senator,,REP,Jon McGreevey,11,1,0,0,10
+Garrett,009-000,U.S. Senator,,REP,Joseph Perez,8,2,0,0,6
+Garrett,009-000,U.S. Senator,,REP,Todd A. Puglisi,0,0,0,0,0
+Garrett,009-000,U.S. Senator,,REP,James Tarantin,6,0,0,2,4
+Garrett,009-000,U.S. Senator,,REP,John Thormann,9,1,0,0,8
+Garrett,009-000,U.S. Congress,06,REP,Colt M. Black,19,2,1,1,15
+Garrett,009-000,U.S. Congress,06,REP,Matthew Foldi,18,6,0,0,12
+Garrett,009-000,U.S. Congress,06,REP,Jonathan Jenkins,37,8,0,3,26
+Garrett,009-000,U.S. Congress,06,REP,Neil C. Parrott,112,11,11,0,90
+Garrett,009-000,U.S. Congress,06,REP,Robert Poissonnier,3,0,1,0,2
+Garrett,009-000,U.S. Congress,06,REP,Mariela Roca,3,1,0,2,0
+Garrett,009-000,State Senator,01,REP,Mike McKay,102,9,7,0,86
+Garrett,009-000,State Senator,01,REP,Jake Shade,101,19,8,7,67
+Garrett,009-000,House of Delegates,01A,REP,Andy Adams,10,2,0,1,7
+Garrett,009-000,House of Delegates,01A,REP,"Jim Hinebaugh, Jr.",122,18,13,2,89
+Garrett,009-000,House of Delegates,01A,REP,Kenneth Linn Sisk,4,0,0,2,2
+Garrett,009-000,House of Delegates,01A,REP,Tim Thomas,61,9,3,2,47
+Garrett,009-000,County Commissioner,001,REP,James A. Parsons,47,5,4,4,34
+Garrett,009-000,County Commissioner,001,REP,S. Larry Tichnell,144,21,13,2,108
+Garrett,009-000,County Commissioner,002,REP,Paul C. Edwards,181,23,14,6,138
+Garrett,009-000,County Commissioner,003,REP,David Junior Martin,25,2,3,1,19
+Garrett,009-000,County Commissioner,003,REP,Jay Moyer,22,5,4,4,9
+Garrett,009-000,County Commissioner,003,REP,Ryan Savage,89,8,4,1,76
+Garrett,009-000,County Commissioner,003,REP,Michael C. Smith,34,10,1,0,23
+Garrett,009-000,County Commissioner,003,REP,Jeremy A. Whitacre,22,2,3,0,17
+Garrett,009-000,State's Attorney,,REP,Justin Gregory,78,13,4,1,60
+Garrett,009-000,State's Attorney,,REP,Lisa Thayer Welch,121,15,9,5,92
+Garrett,009-000,Clerk Circuit Court,,REP,Bill Bittinger,105,13,8,1,83
+Garrett,009-000,Clerk Circuit Court,,REP,Brian Schlossnagle,80,14,3,5,58
+Garrett,009-000,Register of Wills,,REP,Rita L. Watson,174,24,12,6,132
+Garrett,009-000,Judge Orphans' Court,,REP,Michele R. Comas,58,7,5,3,43
+Garrett,009-000,Judge Orphans' Court,,REP,"Ernest J. Gregg, Jr.",123,17,12,4,90
+Garrett,009-000,Judge Orphans' Court,,REP,Vladimir A. Johnson,37,5,0,2,30
+Garrett,009-000,Judge Orphans' Court,,REP,Jeffrey D. Murphy,79,15,5,0,59
+Garrett,009-000,Judge Orphans' Court,,REP,Jack Rush Turney,81,13,8,2,58
+Garrett,009-000,Sheriff,,REP,Bryson Meyers,167,22,14,4,127
+Garrett,009-000,REP Cent Committee,,REP,Andy Adams,41,3,1,2,35
+Garrett,009-000,REP Cent Committee,,REP,Billy Bishoff,69,10,7,1,51
+Garrett,009-000,REP Cent Committee,,REP,Jeffery L. Conner,120,19,12,3,86
+Garrett,009-000,REP Cent Committee,,REP,Justin H. Conner,106,19,8,3,76
+Garrett,009-000,REP Cent Committee,,REP,Patty Hammond,68,12,6,1,49
+Garrett,009-000,REP Cent Committee,,REP,Becky Heath,76,15,8,1,52
+Garrett,009-000,REP Cent Committee,,REP,Lisa Michael Herman,94,16,5,2,71
+Garrett,009-000,REP Cent Committee,,REP,James A. Parsons,47,8,3,1,35
+Garrett,009-000,REP Cent Committee,,REP,Justin Russell Rinker,35,4,3,0,28
+Garrett,009-000,REP Cent Committee,,REP,Vana S. Rinker,28,2,4,1,21
+Garrett,009-000,REP Cent Committee,,REP,Cross Ritchey,122,21,7,2,92
+Garrett,009-000,REP Cent Committee,,REP,Luanne Ruddell,73,12,8,1,52
+Garrett,009-000,REP Cent Committee,,REP,Tom Sheahen,51,6,7,2,36
+Garrett,009-000,REP Cent Committee,,REP,Brenda E. Skipper,63,12,3,2,46
+Garrett,009-000,REP Cent Committee,,REP,Mary J. Wolters,62,11,8,1,42
+Garrett,010-000,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,276,52,18,6,200
+Garrett,010-000,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",21,6,3,1,11
+Garrett,010-000,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,96,17,18,1,60
+Garrett,010-000,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,1,0,0,0,1
+Garrett,010-000,Comptroller,,REP,Barry Glassman,314,56,33,7,218
+Garrett,010-000,Attorney General,,REP,Michael Anthony Peroutka,159,39,15,2,103
+Garrett,010-000,Attorney General,,REP,Jim Shalleck,165,24,20,3,118
+Garrett,010-000,U.S. Senator,,REP,Chris Chaffee,70,17,4,0,49
+Garrett,010-000,U.S. Senator,,REP,George Davis,30,4,3,0,23
+Garrett,010-000,U.S. Senator,,REP,Nnabu Eze,9,1,0,0,8
+Garrett,010-000,U.S. Senator,,REP,Lorie R. Friend,135,23,15,6,91
+Garrett,010-000,U.S. Senator,,REP,Reba A. Hawkins,18,0,5,1,12
+Garrett,010-000,U.S. Senator,,REP,Jon McGreevey,18,5,2,0,11
+Garrett,010-000,U.S. Senator,,REP,Joseph Perez,22,3,2,0,17
+Garrett,010-000,U.S. Senator,,REP,Todd A. Puglisi,4,1,0,0,3
+Garrett,010-000,U.S. Senator,,REP,James Tarantin,18,6,0,0,12
+Garrett,010-000,U.S. Senator,,REP,John Thormann,22,2,3,1,16
+Garrett,010-000,U.S. Congress,06,REP,Colt M. Black,29,5,4,0,20
+Garrett,010-000,U.S. Congress,06,REP,Matthew Foldi,47,9,3,3,32
+Garrett,010-000,U.S. Congress,06,REP,Jonathan Jenkins,31,5,6,1,19
+Garrett,010-000,U.S. Congress,06,REP,Neil C. Parrott,267,54,20,3,190
+Garrett,010-000,U.S. Congress,06,REP,Robert Poissonnier,4,0,1,0,3
+Garrett,010-000,U.S. Congress,06,REP,Mariela Roca,10,2,2,0,6
+Garrett,010-000,State Senator,01,REP,Mike McKay,195,34,19,4,138
+Garrett,010-000,State Senator,01,REP,Jake Shade,185,38,21,3,123
+Garrett,010-000,House of Delegates,01A,REP,Andy Adams,40,12,1,0,27
+Garrett,010-000,House of Delegates,01A,REP,"Jim Hinebaugh, Jr.",220,37,31,3,149
+Garrett,010-000,House of Delegates,01A,REP,Kenneth Linn Sisk,4,0,0,1,3
+Garrett,010-000,House of Delegates,01A,REP,Tim Thomas,135,26,10,4,95
+Garrett,010-000,County Commissioner,001,REP,James A. Parsons,122,24,7,2,89
+Garrett,010-000,County Commissioner,001,REP,S. Larry Tichnell,274,48,31,6,189
+Garrett,010-000,County Commissioner,002,REP,Paul C. Edwards,335,53,34,8,240
+Garrett,010-000,County Commissioner,003,REP,David Junior Martin,98,19,6,0,73
+Garrett,010-000,County Commissioner,003,REP,Jay Moyer,118,20,12,5,81
+Garrett,010-000,County Commissioner,003,REP,Ryan Savage,45,8,4,0,33
+Garrett,010-000,County Commissioner,003,REP,Michael C. Smith,84,24,6,1,53
+Garrett,010-000,County Commissioner,003,REP,Jeremy A. Whitacre,56,7,9,2,38
+Garrett,010-000,State's Attorney,,REP,Justin Gregory,306,47,18,5,236
+Garrett,010-000,State's Attorney,,REP,Lisa Thayer Welch,101,28,23,2,48
+Garrett,010-000,Clerk Circuit Court,,REP,Bill Bittinger,250,51,26,4,169
+Garrett,010-000,Clerk Circuit Court,,REP,Brian Schlossnagle,134,25,11,3,95
+Garrett,010-000,Register of Wills,,REP,Rita L. Watson,346,62,36,6,242
+Garrett,010-000,Judge Orphans' Court,,REP,Michele R. Comas,110,18,16,0,76
+Garrett,010-000,Judge Orphans' Court,,REP,"Ernest J. Gregg, Jr.",236,47,29,3,157
+Garrett,010-000,Judge Orphans' Court,,REP,Vladimir A. Johnson,71,9,6,1,55
+Garrett,010-000,Judge Orphans' Court,,REP,Jeffrey D. Murphy,195,40,19,4,132
+Garrett,010-000,Judge Orphans' Court,,REP,Jack Rush Turney,228,52,19,3,154
+Garrett,010-000,Sheriff,,REP,Bryson Meyers,361,66,35,6,254
+Garrett,010-000,REP Cent Committee,,REP,Andy Adams,108,21,9,1,77
+Garrett,010-000,REP Cent Committee,,REP,Billy Bishoff,141,23,19,4,95
+Garrett,010-000,REP Cent Committee,,REP,Jeffery L. Conner,87,13,5,3,66
+Garrett,010-000,REP Cent Committee,,REP,Justin H. Conner,84,10,10,3,61
+Garrett,010-000,REP Cent Committee,,REP,Patty Hammond,140,21,12,5,102
+Garrett,010-000,REP Cent Committee,,REP,Becky Heath,202,34,19,4,145
+Garrett,010-000,REP Cent Committee,,REP,Lisa Michael Herman,111,20,11,2,78
+Garrett,010-000,REP Cent Committee,,REP,James A. Parsons,132,26,17,4,85
+Garrett,010-000,REP Cent Committee,,REP,Justin Russell Rinker,96,18,7,1,70
+Garrett,010-000,REP Cent Committee,,REP,Vana S. Rinker,70,16,7,1,46
+Garrett,010-000,REP Cent Committee,,REP,Cross Ritchey,76,16,5,4,51
+Garrett,010-000,REP Cent Committee,,REP,Luanne Ruddell,122,28,9,4,81
+Garrett,010-000,REP Cent Committee,,REP,Tom Sheahen,127,27,13,4,83
+Garrett,010-000,REP Cent Committee,,REP,Brenda E. Skipper,191,36,14,2,139
+Garrett,010-000,REP Cent Committee,,REP,Mary J. Wolters,109,14,11,5,79
+Garrett,011-000,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,28,1,3,0,24
+Garrett,011-000,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",3,0,1,0,2
+Garrett,011-000,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,3,0,0,0,3
+Garrett,011-000,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,0,0,0,0,0
+Garrett,011-000,Comptroller,,REP,Barry Glassman,31,1,3,0,27
+Garrett,011-000,Attorney General,,REP,Michael Anthony Peroutka,15,1,2,0,12
+Garrett,011-000,Attorney General,,REP,Jim Shalleck,17,0,1,0,16
+Garrett,011-000,U.S. Senator,,REP,Chris Chaffee,0,0,0,0,0
+Garrett,011-000,U.S. Senator,,REP,George Davis,2,0,0,0,2
+Garrett,011-000,U.S. Senator,,REP,Nnabu Eze,3,0,0,0,3
+Garrett,011-000,U.S. Senator,,REP,Lorie R. Friend,11,1,2,0,8
+Garrett,011-000,U.S. Senator,,REP,Reba A. Hawkins,6,0,0,0,6
+Garrett,011-000,U.S. Senator,,REP,Jon McGreevey,5,0,0,0,5
+Garrett,011-000,U.S. Senator,,REP,Joseph Perez,0,0,0,0,0
+Garrett,011-000,U.S. Senator,,REP,Todd A. Puglisi,0,0,0,0,0
+Garrett,011-000,U.S. Senator,,REP,James Tarantin,0,0,0,0,0
+Garrett,011-000,U.S. Senator,,REP,John Thormann,4,0,0,0,4
+Garrett,011-000,U.S. Congress,06,REP,Colt M. Black,1,0,0,0,1
+Garrett,011-000,U.S. Congress,06,REP,Matthew Foldi,1,0,0,0,1
+Garrett,011-000,U.S. Congress,06,REP,Jonathan Jenkins,5,0,1,0,4
+Garrett,011-000,U.S. Congress,06,REP,Neil C. Parrott,22,1,2,0,19
+Garrett,011-000,U.S. Congress,06,REP,Robert Poissonnier,0,0,0,0,0
+Garrett,011-000,U.S. Congress,06,REP,Mariela Roca,3,0,0,0,3
+Garrett,011-000,State Senator,01,REP,Mike McKay,17,1,4,0,12
+Garrett,011-000,State Senator,01,REP,Jake Shade,18,0,0,0,18
+Garrett,011-000,House of Delegates,01A,REP,Andy Adams,0,0,0,0,0
+Garrett,011-000,House of Delegates,01A,REP,"Jim Hinebaugh, Jr.",27,1,3,0,23
+Garrett,011-000,House of Delegates,01A,REP,Kenneth Linn Sisk,0,0,0,0,0
+Garrett,011-000,House of Delegates,01A,REP,Tim Thomas,7,0,1,0,6
+Garrett,011-000,County Commissioner,001,REP,James A. Parsons,3,0,0,0,3
+Garrett,011-000,County Commissioner,001,REP,S. Larry Tichnell,31,1,4,0,26
+Garrett,011-000,County Commissioner,002,REP,Paul C. Edwards,30,1,4,0,25
+Garrett,011-000,County Commissioner,003,REP,David Junior Martin,5,0,0,0,5
+Garrett,011-000,County Commissioner,003,REP,Jay Moyer,5,0,0,0,5
+Garrett,011-000,County Commissioner,003,REP,Ryan Savage,12,0,0,0,12
+Garrett,011-000,County Commissioner,003,REP,Michael C. Smith,11,1,3,0,7
+Garrett,011-000,County Commissioner,003,REP,Jeremy A. Whitacre,0,0,0,0,0
+Garrett,011-000,State's Attorney,,REP,Justin Gregory,18,0,0,0,18
+Garrett,011-000,State's Attorney,,REP,Lisa Thayer Welch,16,1,3,0,12
+Garrett,011-000,Clerk Circuit Court,,REP,Bill Bittinger,21,1,2,0,18
+Garrett,011-000,Clerk Circuit Court,,REP,Brian Schlossnagle,12,0,1,0,11
+Garrett,011-000,Register of Wills,,REP,Rita L. Watson,30,1,3,0,26
+Garrett,011-000,Judge Orphans' Court,,REP,Michele R. Comas,6,0,0,0,6
+Garrett,011-000,Judge Orphans' Court,,REP,"Ernest J. Gregg, Jr.",18,1,3,0,14
+Garrett,011-000,Judge Orphans' Court,,REP,Vladimir A. Johnson,2,0,0,0,2
+Garrett,011-000,Judge Orphans' Court,,REP,Jeffrey D. Murphy,9,0,0,0,9
+Garrett,011-000,Judge Orphans' Court,,REP,Jack Rush Turney,10,0,0,0,10
+Garrett,011-000,Sheriff,,REP,Bryson Meyers,25,1,3,0,21
+Garrett,011-000,REP Cent Committee,,REP,Andy Adams,7,0,0,0,7
+Garrett,011-000,REP Cent Committee,,REP,Billy Bishoff,5,0,0,0,5
+Garrett,011-000,REP Cent Committee,,REP,Jeffery L. Conner,21,0,0,0,21
+Garrett,011-000,REP Cent Committee,,REP,Justin H. Conner,17,0,0,0,17
+Garrett,011-000,REP Cent Committee,,REP,Patty Hammond,5,0,0,0,5
+Garrett,011-000,REP Cent Committee,,REP,Becky Heath,14,1,2,0,11
+Garrett,011-000,REP Cent Committee,,REP,Lisa Michael Herman,9,0,0,0,9
+Garrett,011-000,REP Cent Committee,,REP,James A. Parsons,8,0,1,0,7
+Garrett,011-000,REP Cent Committee,,REP,Justin Russell Rinker,5,0,0,0,5
+Garrett,011-000,REP Cent Committee,,REP,Vana S. Rinker,3,0,0,0,3
+Garrett,011-000,REP Cent Committee,,REP,Cross Ritchey,13,0,0,0,13
+Garrett,011-000,REP Cent Committee,,REP,Luanne Ruddell,2,0,0,0,2
+Garrett,011-000,REP Cent Committee,,REP,Tom Sheahen,5,0,0,0,5
+Garrett,011-000,REP Cent Committee,,REP,Brenda E. Skipper,3,0,0,0,3
+Garrett,011-000,REP Cent Committee,,REP,Mary J. Wolters,3,0,0,0,3
+Garrett,012-000,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,86,7,3,2,74
+Garrett,012-000,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",11,1,4,1,5
+Garrett,012-000,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,35,5,5,1,24
+Garrett,012-000,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,0,0,0,0,0
+Garrett,012-000,Comptroller,,REP,Barry Glassman,96,6,8,3,79
+Garrett,012-000,Attorney General,,REP,Michael Anthony Peroutka,31,2,2,1,26
+Garrett,012-000,Attorney General,,REP,Jim Shalleck,50,3,3,1,43
+Garrett,012-000,U.S. Senator,,REP,Chris Chaffee,19,0,2,1,16
+Garrett,012-000,U.S. Senator,,REP,George Davis,6,0,0,0,6
+Garrett,012-000,U.S. Senator,,REP,Nnabu Eze,2,1,0,0,1
+Garrett,012-000,U.S. Senator,,REP,Lorie R. Friend,48,6,2,2,38
+Garrett,012-000,U.S. Senator,,REP,Reba A. Hawkins,5,1,1,0,3
+Garrett,012-000,U.S. Senator,,REP,Jon McGreevey,1,0,0,0,1
+Garrett,012-000,U.S. Senator,,REP,Joseph Perez,4,0,0,0,4
+Garrett,012-000,U.S. Senator,,REP,Todd A. Puglisi,0,0,0,0,0
+Garrett,012-000,U.S. Senator,,REP,James Tarantin,5,1,0,0,4
+Garrett,012-000,U.S. Senator,,REP,John Thormann,7,0,0,1,6
+Garrett,012-000,U.S. Congress,06,REP,Colt M. Black,8,0,1,0,7
+Garrett,012-000,U.S. Congress,06,REP,Matthew Foldi,11,0,0,0,11
+Garrett,012-000,U.S. Congress,06,REP,Jonathan Jenkins,6,0,1,2,3
+Garrett,012-000,U.S. Congress,06,REP,Neil C. Parrott,92,10,5,2,75
+Garrett,012-000,U.S. Congress,06,REP,Robert Poissonnier,1,0,1,0,0
+Garrett,012-000,U.S. Congress,06,REP,Mariela Roca,2,0,0,0,2
+Garrett,012-000,State Senator,01,REP,Mike McKay,56,7,2,2,45
+Garrett,012-000,State Senator,01,REP,Jake Shade,67,4,7,2,54
+Garrett,012-000,House of Delegates,01A,REP,Andy Adams,6,1,0,0,5
+Garrett,012-000,House of Delegates,01A,REP,"Jim Hinebaugh, Jr.",79,9,7,3,60
+Garrett,012-000,House of Delegates,01A,REP,Kenneth Linn Sisk,2,1,0,0,1
+Garrett,012-000,House of Delegates,01A,REP,Tim Thomas,42,1,3,1,37
+Garrett,012-000,County Commissioner,001,REP,James A. Parsons,24,1,2,0,21
+Garrett,012-000,County Commissioner,001,REP,S. Larry Tichnell,100,12,7,3,78
+Garrett,012-000,County Commissioner,002,REP,Paul C. Edwards,112,9,10,3,90
+Garrett,012-000,County Commissioner,003,REP,David Junior Martin,12,3,1,0,8
+Garrett,012-000,County Commissioner,003,REP,Jay Moyer,20,2,2,1,15
+Garrett,012-000,County Commissioner,003,REP,Ryan Savage,62,2,4,3,53
+Garrett,012-000,County Commissioner,003,REP,Michael C. Smith,26,3,1,0,22
+Garrett,012-000,County Commissioner,003,REP,Jeremy A. Whitacre,10,2,3,0,5
+Garrett,012-000,State's Attorney,,REP,Justin Gregory,87,8,2,4,73
+Garrett,012-000,State's Attorney,,REP,Lisa Thayer Welch,43,5,8,0,30
+Garrett,012-000,Clerk Circuit Court,,REP,Bill Bittinger,75,8,8,3,56
+Garrett,012-000,Clerk Circuit Court,,REP,Brian Schlossnagle,50,5,1,1,43
+Garrett,012-000,Register of Wills,,REP,Rita L. Watson,114,11,9,3,91
+Garrett,012-000,Judge Orphans' Court,,REP,Michele R. Comas,25,2,4,0,19
+Garrett,012-000,Judge Orphans' Court,,REP,"Ernest J. Gregg, Jr.",72,7,3,3,59
+Garrett,012-000,Judge Orphans' Court,,REP,Vladimir A. Johnson,19,3,0,0,16
+Garrett,012-000,Judge Orphans' Court,,REP,Jeffrey D. Murphy,51,5,2,3,41
+Garrett,012-000,Judge Orphans' Court,,REP,Jack Rush Turney,57,8,1,3,45
+Garrett,012-000,Sheriff,,REP,Bryson Meyers,106,9,9,3,85
+Garrett,012-000,REP Cent Committee,,REP,Andy Adams,28,3,0,1,24
+Garrett,012-000,REP Cent Committee,,REP,Billy Bishoff,48,4,2,4,38
+Garrett,012-000,REP Cent Committee,,REP,Jeffery L. Conner,35,4,1,1,29
+Garrett,012-000,REP Cent Committee,,REP,Justin H. Conner,36,4,0,2,30
+Garrett,012-000,REP Cent Committee,,REP,Patty Hammond,23,0,0,1,22
+Garrett,012-000,REP Cent Committee,,REP,Becky Heath,54,4,2,2,46
+Garrett,012-000,REP Cent Committee,,REP,Lisa Michael Herman,43,3,1,4,35
+Garrett,012-000,REP Cent Committee,,REP,James A. Parsons,38,4,0,2,32
+Garrett,012-000,REP Cent Committee,,REP,Justin Russell Rinker,22,4,0,1,17
+Garrett,012-000,REP Cent Committee,,REP,Vana S. Rinker,22,3,1,2,16
+Garrett,012-000,REP Cent Committee,,REP,Cross Ritchey,42,2,1,2,37
+Garrett,012-000,REP Cent Committee,,REP,Luanne Ruddell,40,2,2,0,36
+Garrett,012-000,REP Cent Committee,,REP,Tom Sheahen,26,2,2,2,20
+Garrett,012-000,REP Cent Committee,,REP,Brenda E. Skipper,64,9,2,1,52
+Garrett,012-000,REP Cent Committee,,REP,Mary J. Wolters,21,2,0,1,18
+Garrett,013-000,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,57,11,6,0,40
+Garrett,013-000,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",10,2,2,0,6
+Garrett,013-000,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,14,1,3,0,10
+Garrett,013-000,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,1,0,0,0,1
+Garrett,013-000,Comptroller,,REP,Barry Glassman,61,12,8,0,41
+Garrett,013-000,Attorney General,,REP,Michael Anthony Peroutka,30,6,4,0,20
+Garrett,013-000,Attorney General,,REP,Jim Shalleck,29,4,1,0,24
+Garrett,013-000,U.S. Senator,,REP,Chris Chaffee,11,2,0,0,9
+Garrett,013-000,U.S. Senator,,REP,George Davis,8,2,1,0,5
+Garrett,013-000,U.S. Senator,,REP,Nnabu Eze,1,0,0,0,1
+Garrett,013-000,U.S. Senator,,REP,Lorie R. Friend,17,4,2,0,11
+Garrett,013-000,U.S. Senator,,REP,Reba A. Hawkins,0,0,0,0,0
+Garrett,013-000,U.S. Senator,,REP,Jon McGreevey,11,1,1,0,9
+Garrett,013-000,U.S. Senator,,REP,Joseph Perez,4,1,0,0,3
+Garrett,013-000,U.S. Senator,,REP,Todd A. Puglisi,0,0,0,0,0
+Garrett,013-000,U.S. Senator,,REP,James Tarantin,0,0,0,0,0
+Garrett,013-000,U.S. Senator,,REP,John Thormann,9,2,0,0,7
+Garrett,013-000,U.S. Congress,06,REP,Colt M. Black,15,3,1,0,11
+Garrett,013-000,U.S. Congress,06,REP,Matthew Foldi,10,0,2,0,8
+Garrett,013-000,U.S. Congress,06,REP,Jonathan Jenkins,5,1,1,0,3
+Garrett,013-000,U.S. Congress,06,REP,Neil C. Parrott,42,9,4,0,29
+Garrett,013-000,U.S. Congress,06,REP,Robert Poissonnier,1,0,1,0,0
+Garrett,013-000,U.S. Congress,06,REP,Mariela Roca,1,0,0,0,1
+Garrett,013-000,State Senator,01,REP,Mike McKay,44,7,4,0,33
+Garrett,013-000,State Senator,01,REP,Jake Shade,30,5,5,0,20
+Garrett,013-000,House of Delegates,01A,REP,Andy Adams,0,0,0,0,0
+Garrett,013-000,House of Delegates,01A,REP,"Jim Hinebaugh, Jr.",48,6,9,0,33
+Garrett,013-000,House of Delegates,01A,REP,Kenneth Linn Sisk,0,0,0,0,0
+Garrett,013-000,House of Delegates,01A,REP,Tim Thomas,29,8,1,0,20
+Garrett,013-000,County Commissioner,001,REP,James A. Parsons,27,3,1,0,23
+Garrett,013-000,County Commissioner,001,REP,S. Larry Tichnell,48,10,7,0,31
+Garrett,013-000,County Commissioner,002,REP,Paul C. Edwards,63,10,8,0,45
+Garrett,013-000,County Commissioner,003,REP,David Junior Martin,20,1,5,0,14
+Garrett,013-000,County Commissioner,003,REP,Jay Moyer,17,4,2,0,11
+Garrett,013-000,County Commissioner,003,REP,Ryan Savage,12,3,0,0,9
+Garrett,013-000,County Commissioner,003,REP,Michael C. Smith,19,2,0,0,17
+Garrett,013-000,County Commissioner,003,REP,Jeremy A. Whitacre,9,2,1,0,6
+Garrett,013-000,State's Attorney,,REP,Justin Gregory,57,10,4,0,43
+Garrett,013-000,State's Attorney,,REP,Lisa Thayer Welch,25,4,7,0,14
+Garrett,013-000,Clerk Circuit Court,,REP,Bill Bittinger,51,8,5,0,38
+Garrett,013-000,Clerk Circuit Court,,REP,Brian Schlossnagle,25,6,3,0,16
+Garrett,013-000,Register of Wills,,REP,Rita L. Watson,69,12,8,0,49
+Garrett,013-000,Judge Orphans' Court,,REP,Michele R. Comas,27,4,2,0,21
+Garrett,013-000,Judge Orphans' Court,,REP,"Ernest J. Gregg, Jr.",42,10,6,0,26
+Garrett,013-000,Judge Orphans' Court,,REP,Vladimir A. Johnson,17,3,1,0,13
+Garrett,013-000,Judge Orphans' Court,,REP,Jeffrey D. Murphy,42,6,6,0,30
+Garrett,013-000,Judge Orphans' Court,,REP,Jack Rush Turney,39,8,5,0,26
+Garrett,013-000,Sheriff,,REP,Bryson Meyers,68,14,6,0,48
+Garrett,013-000,REP Cent Committee,,REP,Andy Adams,24,4,1,0,19
+Garrett,013-000,REP Cent Committee,,REP,Billy Bishoff,25,6,0,0,19
+Garrett,013-000,REP Cent Committee,,REP,Jeffery L. Conner,16,4,0,0,12
+Garrett,013-000,REP Cent Committee,,REP,Justin H. Conner,23,4,1,0,18
+Garrett,013-000,REP Cent Committee,,REP,Patty Hammond,21,6,1,0,14
+Garrett,013-000,REP Cent Committee,,REP,Becky Heath,34,7,1,0,26
+Garrett,013-000,REP Cent Committee,,REP,Lisa Michael Herman,20,4,0,0,16
+Garrett,013-000,REP Cent Committee,,REP,James A. Parsons,28,3,3,0,22
+Garrett,013-000,REP Cent Committee,,REP,Justin Russell Rinker,19,2,1,0,16
+Garrett,013-000,REP Cent Committee,,REP,Vana S. Rinker,15,3,1,0,11
+Garrett,013-000,REP Cent Committee,,REP,Cross Ritchey,14,3,0,0,11
+Garrett,013-000,REP Cent Committee,,REP,Luanne Ruddell,18,5,1,0,12
+Garrett,013-000,REP Cent Committee,,REP,Tom Sheahen,16,5,1,0,10
+Garrett,013-000,REP Cent Committee,,REP,Brenda E. Skipper,36,5,4,0,27
+Garrett,013-000,REP Cent Committee,,REP,Mary J. Wolters,14,4,1,0,9
+Garrett,014-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,420,120,37,5,258
+Garrett,014-001,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",30,14,9,1,6
+Garrett,014-001,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,189,59,27,2,101
+Garrett,014-001,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,8,2,1,0,5
+Garrett,014-001,Comptroller,,REP,Barry Glassman,495,152,71,5,267
+Garrett,014-001,Attorney General,,REP,Michael Anthony Peroutka,256,87,22,2,145
+Garrett,014-001,Attorney General,,REP,Jim Shalleck,262,69,40,4,149
+Garrett,014-001,U.S. Senator,,REP,Chris Chaffee,123,33,12,0,78
+Garrett,014-001,U.S. Senator,,REP,George Davis,47,18,6,0,23
+Garrett,014-001,U.S. Senator,,REP,Nnabu Eze,19,5,0,1,13
+Garrett,014-001,U.S. Senator,,REP,Lorie R. Friend,177,53,25,2,97
+Garrett,014-001,U.S. Senator,,REP,Reba A. Hawkins,24,7,5,1,11
+Garrett,014-001,U.S. Senator,,REP,Jon McGreevey,27,11,3,0,13
+Garrett,014-001,U.S. Senator,,REP,Joseph Perez,44,14,3,0,27
+Garrett,014-001,U.S. Senator,,REP,Todd A. Puglisi,5,1,0,0,4
+Garrett,014-001,U.S. Senator,,REP,James Tarantin,59,23,6,1,29
+Garrett,014-001,U.S. Senator,,REP,John Thormann,37,8,1,1,27
+Garrett,014-001,U.S. Congress,06,REP,Colt M. Black,44,8,5,0,31
+Garrett,014-001,U.S. Congress,06,REP,Matthew Foldi,62,17,9,2,34
+Garrett,014-001,U.S. Congress,06,REP,Jonathan Jenkins,47,15,4,2,26
+Garrett,014-001,U.S. Congress,06,REP,Neil C. Parrott,460,144,53,5,258
+Garrett,014-001,U.S. Congress,06,REP,Robert Poissonnier,3,0,2,0,1
+Garrett,014-001,U.S. Congress,06,REP,Mariela Roca,23,7,4,0,12
+Garrett,014-001,State Senator,01,REP,Mike McKay,357,101,35,6,215
+Garrett,014-001,State Senator,01,REP,Jake Shade,289,93,45,3,148
+Garrett,014-001,House of Delegates,01A,REP,Andy Adams,50,15,5,0,30
+Garrett,014-001,House of Delegates,01A,REP,"Jim Hinebaugh, Jr.",432,128,56,5,243
+Garrett,014-001,House of Delegates,01A,REP,Kenneth Linn Sisk,4,2,0,0,2
+Garrett,014-001,House of Delegates,01A,REP,Tim Thomas,180,60,18,4,98
+Garrett,014-001,County Commissioner,001,REP,James A. Parsons,161,50,7,2,102
+Garrett,014-001,County Commissioner,001,REP,S. Larry Tichnell,492,151,71,8,262
+Garrett,014-001,County Commissioner,002,REP,Paul C. Edwards,560,176,72,8,304
+Garrett,014-001,County Commissioner,003,REP,David Junior Martin,116,40,12,2,62
+Garrett,014-001,County Commissioner,003,REP,Jay Moyer,198,60,34,4,100
+Garrett,014-001,County Commissioner,003,REP,Ryan Savage,84,24,8,0,52
+Garrett,014-001,County Commissioner,003,REP,Michael C. Smith,167,44,13,3,107
+Garrett,014-001,County Commissioner,003,REP,Jeremy A. Whitacre,106,38,12,1,55
+Garrett,014-001,State's Attorney,,REP,Justin Gregory,478,152,43,8,275
+Garrett,014-001,State's Attorney,,REP,Lisa Thayer Welch,212,60,41,2,109
+Garrett,014-001,Clerk Circuit Court,,REP,Bill Bittinger,458,145,53,4,256
+Garrett,014-001,Clerk Circuit Court,,REP,Brian Schlossnagle,194,55,24,6,109
+Garrett,014-001,Register of Wills,,REP,Rita L. Watson,572,179,76,6,311
+Garrett,014-001,Judge Orphans' Court,,REP,Michele R. Comas,117,28,20,1,68
+Garrett,014-001,Judge Orphans' Court,,REP,"Ernest J. Gregg, Jr.",408,134,57,8,209
+Garrett,014-001,Judge Orphans' Court,,REP,Vladimir A. Johnson,87,28,6,0,53
+Garrett,014-001,Judge Orphans' Court,,REP,Jeffrey D. Murphy,304,95,37,4,168
+Garrett,014-001,Judge Orphans' Court,,REP,Jack Rush Turney,415,121,58,7,229
+Garrett,014-001,Sheriff,,REP,Bryson Meyers,596,187,70,8,331
+Garrett,014-001,REP Cent Committee,,REP,Andy Adams,188,63,22,3,100
+Garrett,014-001,REP Cent Committee,,REP,Billy Bishoff,246,76,36,5,129
+Garrett,014-001,REP Cent Committee,,REP,Jeffery L. Conner,168,57,22,3,86
+Garrett,014-001,REP Cent Committee,,REP,Justin H. Conner,162,54,25,1,82
+Garrett,014-001,REP Cent Committee,,REP,Patty Hammond,207,71,26,2,108
+Garrett,014-001,REP Cent Committee,,REP,Becky Heath,334,110,44,5,175
+Garrett,014-001,REP Cent Committee,,REP,Lisa Michael Herman,217,75,29,4,109
+Garrett,014-001,REP Cent Committee,,REP,James A. Parsons,200,55,24,3,118
+Garrett,014-001,REP Cent Committee,,REP,Justin Russell Rinker,177,58,19,2,98
+Garrett,014-001,REP Cent Committee,,REP,Vana S. Rinker,110,38,24,3,45
+Garrett,014-001,REP Cent Committee,,REP,Cross Ritchey,164,59,16,2,87
+Garrett,014-001,REP Cent Committee,,REP,Luanne Ruddell,224,70,29,2,123
+Garrett,014-001,REP Cent Committee,,REP,Tom Sheahen,234,70,41,4,119
+Garrett,014-001,REP Cent Committee,,REP,Brenda E. Skipper,275,83,32,5,155
+Garrett,014-001,REP Cent Committee,,REP,Mary J. Wolters,214,71,35,4,104
+Garrett,014-002,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,199,28,17,0,154
+Garrett,014-002,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",10,3,1,1,5
+Garrett,014-002,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,67,11,12,0,44
+Garrett,014-002,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,7,4,0,0,3
+Garrett,014-002,Comptroller,,REP,Barry Glassman,223,44,24,1,154
+Garrett,014-002,Attorney General,,REP,Michael Anthony Peroutka,111,16,12,1,82
+Garrett,014-002,Attorney General,,REP,Jim Shalleck,109,24,12,0,73
+Garrett,014-002,U.S. Senator,,REP,Chris Chaffee,54,9,1,0,44
+Garrett,014-002,U.S. Senator,,REP,George Davis,28,6,6,0,16
+Garrett,014-002,U.S. Senator,,REP,Nnabu Eze,2,0,1,0,1
+Garrett,014-002,U.S. Senator,,REP,Lorie R. Friend,62,9,6,0,47
+Garrett,014-002,U.S. Senator,,REP,Reba A. Hawkins,19,4,2,1,12
+Garrett,014-002,U.S. Senator,,REP,Jon McGreevey,13,3,0,0,10
+Garrett,014-002,U.S. Senator,,REP,Joseph Perez,16,2,3,0,11
+Garrett,014-002,U.S. Senator,,REP,Todd A. Puglisi,6,2,0,0,4
+Garrett,014-002,U.S. Senator,,REP,James Tarantin,10,1,1,0,8
+Garrett,014-002,U.S. Senator,,REP,John Thormann,25,3,1,0,21
+Garrett,014-002,U.S. Congress,06,REP,Colt M. Black,19,1,3,2,13
+Garrett,014-002,U.S. Congress,06,REP,Matthew Foldi,23,4,1,0,18
+Garrett,014-002,U.S. Congress,06,REP,Jonathan Jenkins,24,6,3,0,15
+Garrett,014-002,U.S. Congress,06,REP,Neil C. Parrott,202,33,20,0,149
+Garrett,014-002,U.S. Congress,06,REP,Robert Poissonnier,1,0,0,0,1
+Garrett,014-002,U.S. Congress,06,REP,Mariela Roca,10,3,0,0,7
+Garrett,014-002,State Senator,01,REP,Mike McKay,146,25,11,0,110
+Garrett,014-002,State Senator,01,REP,Jake Shade,128,21,16,1,90
+Garrett,014-002,House of Delegates,01A,REP,Andy Adams,43,7,6,1,29
+Garrett,014-002,House of Delegates,01A,REP,"Jim Hinebaugh, Jr.",134,32,20,0,82
+Garrett,014-002,House of Delegates,01A,REP,Kenneth Linn Sisk,3,0,2,0,1
+Garrett,014-002,House of Delegates,01A,REP,Tim Thomas,107,10,3,0,94
+Garrett,014-002,County Commissioner,001,REP,James A. Parsons,100,13,11,1,75
+Garrett,014-002,County Commissioner,001,REP,S. Larry Tichnell,195,38,22,1,134
+Garrett,014-002,County Commissioner,002,REP,Paul C. Edwards,238,43,27,1,167
+Garrett,014-002,County Commissioner,003,REP,David Junior Martin,125,18,10,1,96
+Garrett,014-002,County Commissioner,003,REP,Jay Moyer,70,13,12,0,45
+Garrett,014-002,County Commissioner,003,REP,Ryan Savage,21,6,3,0,12
+Garrett,014-002,County Commissioner,003,REP,Michael C. Smith,49,7,4,0,38
+Garrett,014-002,County Commissioner,003,REP,Jeremy A. Whitacre,36,6,2,1,27
+Garrett,014-002,State's Attorney,,REP,Justin Gregory,251,42,21,1,187
+Garrett,014-002,State's Attorney,,REP,Lisa Thayer Welch,53,9,9,1,34
+Garrett,014-002,Clerk Circuit Court,,REP,Bill Bittinger,218,35,21,1,161
+Garrett,014-002,Clerk Circuit Court,,REP,Brian Schlossnagle,83,14,10,1,58
+Garrett,014-002,Register of Wills,,REP,Rita L. Watson,264,47,29,1,187
+Garrett,014-002,Judge Orphans' Court,,REP,Michele R. Comas,73,16,5,1,51
+Garrett,014-002,Judge Orphans' Court,,REP,"Ernest J. Gregg, Jr.",167,35,22,1,109
+Garrett,014-002,Judge Orphans' Court,,REP,Vladimir A. Johnson,50,8,1,0,41
+Garrett,014-002,Judge Orphans' Court,,REP,Jeffrey D. Murphy,169,33,15,1,120
+Garrett,014-002,Judge Orphans' Court,,REP,Jack Rush Turney,158,29,17,1,111
+Garrett,014-002,Sheriff,,REP,Bryson Meyers,272,47,30,2,193
+Garrett,014-002,REP Cent Committee,,REP,Andy Adams,109,21,12,1,75
+Garrett,014-002,REP Cent Committee,,REP,Billy Bishoff,107,23,10,1,73
+Garrett,014-002,REP Cent Committee,,REP,Jeffery L. Conner,75,18,3,1,53
+Garrett,014-002,REP Cent Committee,,REP,Justin H. Conner,84,21,7,1,55
+Garrett,014-002,REP Cent Committee,,REP,Patty Hammond,85,16,6,1,62
+Garrett,014-002,REP Cent Committee,,REP,Becky Heath,138,27,10,1,100
+Garrett,014-002,REP Cent Committee,,REP,Lisa Michael Herman,81,16,10,0,55
+Garrett,014-002,REP Cent Committee,,REP,James A. Parsons,94,11,13,0,70
+Garrett,014-002,REP Cent Committee,,REP,Justin Russell Rinker,83,14,9,1,59
+Garrett,014-002,REP Cent Committee,,REP,Vana S. Rinker,44,11,6,0,27
+Garrett,014-002,REP Cent Committee,,REP,Cross Ritchey,66,8,2,0,56
+Garrett,014-002,REP Cent Committee,,REP,Luanne Ruddell,69,17,5,0,47
+Garrett,014-002,REP Cent Committee,,REP,Tom Sheahen,81,18,9,1,53
+Garrett,014-002,REP Cent Committee,,REP,Brenda E. Skipper,135,25,11,1,98
+Garrett,014-002,REP Cent Committee,,REP,Mary J. Wolters,67,14,6,1,46
+Garrett,015-000,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,77,8,4,0,65
+Garrett,015-000,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",5,0,2,0,3
+Garrett,015-000,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,37,7,7,0,23
+Garrett,015-000,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,1,0,0,0,1
+Garrett,015-000,Comptroller,,REP,Barry Glassman,81,8,11,0,62
+Garrett,015-000,Attorney General,,REP,Michael Anthony Peroutka,40,4,5,0,31
+Garrett,015-000,Attorney General,,REP,Jim Shalleck,40,2,4,0,34
+Garrett,015-000,U.S. Senator,,REP,Chris Chaffee,11,1,0,0,10
+Garrett,015-000,U.S. Senator,,REP,George Davis,12,0,2,0,10
+Garrett,015-000,U.S. Senator,,REP,Nnabu Eze,0,0,0,0,0
+Garrett,015-000,U.S. Senator,,REP,Lorie R. Friend,41,3,4,0,34
+Garrett,015-000,U.S. Senator,,REP,Reba A. Hawkins,4,0,0,0,4
+Garrett,015-000,U.S. Senator,,REP,Jon McGreevey,5,1,0,0,4
+Garrett,015-000,U.S. Senator,,REP,Joseph Perez,6,1,3,0,2
+Garrett,015-000,U.S. Senator,,REP,Todd A. Puglisi,2,0,0,0,2
+Garrett,015-000,U.S. Senator,,REP,James Tarantin,5,4,0,0,1
+Garrett,015-000,U.S. Senator,,REP,John Thormann,4,0,1,0,3
+Garrett,015-000,U.S. Congress,06,REP,Colt M. Black,8,1,0,0,7
+Garrett,015-000,U.S. Congress,06,REP,Matthew Foldi,12,3,1,0,8
+Garrett,015-000,U.S. Congress,06,REP,Jonathan Jenkins,11,2,3,0,6
+Garrett,015-000,U.S. Congress,06,REP,Neil C. Parrott,69,6,7,0,56
+Garrett,015-000,U.S. Congress,06,REP,Robert Poissonnier,2,0,0,0,2
+Garrett,015-000,U.S. Congress,06,REP,Mariela Roca,2,0,1,0,1
+Garrett,015-000,State Senator,01,REP,Mike McKay,50,3,4,0,43
+Garrett,015-000,State Senator,01,REP,Jake Shade,67,12,10,0,45
+Garrett,015-000,House of Delegates,01A,REP,Andy Adams,2,1,0,0,1
+Garrett,015-000,House of Delegates,01A,REP,"Jim Hinebaugh, Jr.",75,12,9,0,54
+Garrett,015-000,House of Delegates,01A,REP,Kenneth Linn Sisk,0,0,0,0,0
+Garrett,015-000,House of Delegates,01A,REP,Tim Thomas,39,2,2,0,35
+Garrett,015-000,County Commissioner,001,REP,James A. Parsons,28,1,2,0,25
+Garrett,015-000,County Commissioner,001,REP,S. Larry Tichnell,78,13,9,0,56
+Garrett,015-000,County Commissioner,002,REP,Paul C. Edwards,94,11,14,0,69
+Garrett,015-000,County Commissioner,003,REP,David Junior Martin,9,1,0,0,8
+Garrett,015-000,County Commissioner,003,REP,Jay Moyer,10,2,0,0,8
+Garrett,015-000,County Commissioner,003,REP,Ryan Savage,62,9,3,0,50
+Garrett,015-000,County Commissioner,003,REP,Michael C. Smith,16,2,4,0,10
+Garrett,015-000,County Commissioner,003,REP,Jeremy A. Whitacre,5,0,2,0,3
+Garrett,015-000,State's Attorney,,REP,Justin Gregory,61,7,9,0,45
+Garrett,015-000,State's Attorney,,REP,Lisa Thayer Welch,51,8,4,0,39
+Garrett,015-000,Clerk Circuit Court,,REP,Bill Bittinger,65,9,11,0,45
+Garrett,015-000,Clerk Circuit Court,,REP,Brian Schlossnagle,40,4,2,0,34
+Garrett,015-000,Register of Wills,,REP,Rita L. Watson,89,8,12,0,69
+Garrett,015-000,Judge Orphans' Court,,REP,Michele R. Comas,21,0,2,0,19
+Garrett,015-000,Judge Orphans' Court,,REP,"Ernest J. Gregg, Jr.",69,10,7,0,52
+Garrett,015-000,Judge Orphans' Court,,REP,Vladimir A. Johnson,28,4,1,0,23
+Garrett,015-000,Judge Orphans' Court,,REP,Jeffrey D. Murphy,39,4,5,0,30
+Garrett,015-000,Judge Orphans' Court,,REP,Jack Rush Turney,35,2,5,0,28
+Garrett,015-000,Sheriff,,REP,Bryson Meyers,84,8,12,0,64
+Garrett,015-000,REP Cent Committee,,REP,Andy Adams,30,1,3,0,26
+Garrett,015-000,REP Cent Committee,,REP,Billy Bishoff,39,2,7,0,30
+Garrett,015-000,REP Cent Committee,,REP,Jeffery L. Conner,83,10,6,0,67
+Garrett,015-000,REP Cent Committee,,REP,Justin H. Conner,78,10,5,0,63
+Garrett,015-000,REP Cent Committee,,REP,Patty Hammond,25,1,0,0,24
+Garrett,015-000,REP Cent Committee,,REP,Becky Heath,38,2,6,0,30
+Garrett,015-000,REP Cent Committee,,REP,Lisa Michael Herman,47,4,2,0,41
+Garrett,015-000,REP Cent Committee,,REP,James A. Parsons,24,0,3,0,21
+Garrett,015-000,REP Cent Committee,,REP,Justin Russell Rinker,28,3,3,0,22
+Garrett,015-000,REP Cent Committee,,REP,Vana S. Rinker,16,2,0,0,14
+Garrett,015-000,REP Cent Committee,,REP,Cross Ritchey,72,7,9,0,56
+Garrett,015-000,REP Cent Committee,,REP,Luanne Ruddell,28,2,4,0,22
+Garrett,015-000,REP Cent Committee,,REP,Tom Sheahen,17,2,3,0,12
+Garrett,015-000,REP Cent Committee,,REP,Brenda E. Skipper,32,2,5,0,25
+Garrett,015-000,REP Cent Committee,,REP,Mary J. Wolters,21,2,0,0,19
+Garrett,016-000,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,411,109,21,4,277
+Garrett,016-000,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",23,11,7,0,5
+Garrett,016-000,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,163,60,17,2,84
+Garrett,016-000,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,6,0,0,0,6
+Garrett,016-000,Comptroller,,REP,Barry Glassman,472,141,38,7,286
+Garrett,016-000,Attorney General,,REP,Michael Anthony Peroutka,213,53,9,0,151
+Garrett,016-000,Attorney General,,REP,Jim Shalleck,271,88,27,4,152
+Garrett,016-000,U.S. Senator,,REP,Chris Chaffee,124,45,9,4,66
+Garrett,016-000,U.S. Senator,,REP,George Davis,57,15,3,0,39
+Garrett,016-000,U.S. Senator,,REP,Nnabu Eze,13,5,3,0,5
+Garrett,016-000,U.S. Senator,,REP,Lorie R. Friend,167,51,15,0,101
+Garrett,016-000,U.S. Senator,,REP,Reba A. Hawkins,11,4,1,0,6
+Garrett,016-000,U.S. Senator,,REP,Jon McGreevey,24,4,2,0,18
+Garrett,016-000,U.S. Senator,,REP,Joseph Perez,28,6,1,1,20
+Garrett,016-000,U.S. Senator,,REP,Todd A. Puglisi,8,3,0,0,5
+Garrett,016-000,U.S. Senator,,REP,James Tarantin,36,7,2,0,27
+Garrett,016-000,U.S. Senator,,REP,John Thormann,51,14,3,1,33
+Garrett,016-000,U.S. Congress,06,REP,Colt M. Black,39,8,3,2,26
+Garrett,016-000,U.S. Congress,06,REP,Matthew Foldi,62,26,4,0,32
+Garrett,016-000,U.S. Congress,06,REP,Jonathan Jenkins,27,10,4,0,13
+Garrett,016-000,U.S. Congress,06,REP,Neil C. Parrott,426,125,31,3,267
+Garrett,016-000,U.S. Congress,06,REP,Robert Poissonnier,8,1,2,1,4
+Garrett,016-000,U.S. Congress,06,REP,Mariela Roca,23,7,2,0,14
+Garrett,016-000,State Senator,01,REP,Mike McKay,316,75,25,4,212
+Garrett,016-000,State Senator,01,REP,Jake Shade,273,99,24,2,148
+Garrett,016-000,House of Delegates,01A,REP,Andy Adams,40,12,1,0,27
+Garrett,016-000,House of Delegates,01A,REP,"Jim Hinebaugh, Jr.",373,111,34,5,223
+Garrett,016-000,House of Delegates,01A,REP,Kenneth Linn Sisk,5,1,2,0,2
+Garrett,016-000,House of Delegates,01A,REP,Tim Thomas,196,55,14,1,126
+Garrett,016-000,County Commissioner,001,REP,James A. Parsons,138,25,10,3,100
+Garrett,016-000,County Commissioner,001,REP,S. Larry Tichnell,485,154,41,4,286
+Garrett,016-000,County Commissioner,002,REP,Paul C. Edwards,553,160,47,7,339
+Garrett,016-000,County Commissioner,003,REP,David Junior Martin,140,39,9,1,91
+Garrett,016-000,County Commissioner,003,REP,Jay Moyer,213,74,29,2,108
+Garrett,016-000,County Commissioner,003,REP,Ryan Savage,82,15,8,2,57
+Garrett,016-000,County Commissioner,003,REP,Michael C. Smith,109,34,3,1,71
+Garrett,016-000,County Commissioner,003,REP,Jeremy A. Whitacre,84,18,4,0,62
+Garrett,016-000,State's Attorney,,REP,Justin Gregory,483,133,35,3,312
+Garrett,016-000,State's Attorney,,REP,Lisa Thayer Welch,155,49,21,3,82
+Garrett,016-000,Clerk Circuit Court,,REP,Bill Bittinger,448,127,37,6,278
+Garrett,016-000,Clerk Circuit Court,,REP,Brian Schlossnagle,166,52,14,1,99
+Garrett,016-000,Register of Wills,,REP,Rita L. Watson,557,167,48,6,336
+Garrett,016-000,Judge Orphans' Court,,REP,Michele R. Comas,122,32,11,0,79
+Garrett,016-000,Judge Orphans' Court,,REP,"Ernest J. Gregg, Jr.",388,119,35,5,229
+Garrett,016-000,Judge Orphans' Court,,REP,Vladimir A. Johnson,90,26,6,1,57
+Garrett,016-000,Judge Orphans' Court,,REP,Jeffrey D. Murphy,341,111,23,2,205
+Garrett,016-000,Judge Orphans' Court,,REP,Jack Rush Turney,376,107,34,5,230
+Garrett,016-000,Sheriff,,REP,Bryson Meyers,564,165,47,7,345
+Garrett,016-000,REP Cent Committee,,REP,Andy Adams,171,42,11,2,116
+Garrett,016-000,REP Cent Committee,,REP,Billy Bishoff,216,67,18,1,130
+Garrett,016-000,REP Cent Committee,,REP,Jeffery L. Conner,143,49,12,0,82
+Garrett,016-000,REP Cent Committee,,REP,Justin H. Conner,142,44,12,0,86
+Garrett,016-000,REP Cent Committee,,REP,Patty Hammond,207,64,17,1,125
+Garrett,016-000,REP Cent Committee,,REP,Becky Heath,333,104,30,3,196
+Garrett,016-000,REP Cent Committee,,REP,Lisa Michael Herman,202,71,9,1,121
+Garrett,016-000,REP Cent Committee,,REP,James A. Parsons,174,39,20,3,112
+Garrett,016-000,REP Cent Committee,,REP,Justin Russell Rinker,155,44,11,2,98
+Garrett,016-000,REP Cent Committee,,REP,Vana S. Rinker,102,22,12,2,66
+Garrett,016-000,REP Cent Committee,,REP,Cross Ritchey,145,47,10,1,87
+Garrett,016-000,REP Cent Committee,,REP,Luanne Ruddell,190,70,14,3,103
+Garrett,016-000,REP Cent Committee,,REP,Tom Sheahen,184,58,14,2,110
+Garrett,016-000,REP Cent Committee,,REP,Brenda E. Skipper,296,74,31,2,189
+Garrett,016-000,REP Cent Committee,,REP,Mary J. Wolters,166,58,10,2,96
+Garrett,001-000,Board of Education,003,NPA,Becky Heath,159,24,27,8,100
+Garrett,001-000,Board of Education,003,NPA,Josh Hinebaugh,167,27,28,4,108
+Garrett,001-000,Board of Education,003,NPA,Brenda E. Skipper,98,13,12,8,65
+Garrett,002-000,Board of Education,003,NPA,Becky Heath,80,4,14,5,57
+Garrett,002-000,Board of Education,003,NPA,Josh Hinebaugh,158,8,17,4,129
+Garrett,002-000,Board of Education,003,NPA,Brenda E. Skipper,108,10,12,5,81
+Garrett,003-001,Board of Education,003,NPA,Becky Heath,111,27,15,2,67
+Garrett,003-001,Board of Education,003,NPA,Josh Hinebaugh,192,49,21,9,113
+Garrett,003-001,Board of Education,003,NPA,Brenda E. Skipper,105,24,15,2,64
+Garrett,003-002,Board of Education,003,NPA,Becky Heath,22,7,2,0,13
+Garrett,003-002,Board of Education,003,NPA,Josh Hinebaugh,50,10,8,0,32
+Garrett,003-002,Board of Education,003,NPA,Brenda E. Skipper,39,3,6,0,30
+Garrett,004-000,Board of Education,003,NPA,Becky Heath,44,5,8,0,31
+Garrett,004-000,Board of Education,003,NPA,Josh Hinebaugh,59,0,7,0,52
+Garrett,004-000,Board of Education,003,NPA,Brenda E. Skipper,34,1,1,2,30
+Garrett,005-000,Board of Education,003,NPA,Becky Heath,150,16,18,10,106
+Garrett,005-000,Board of Education,003,NPA,Josh Hinebaugh,166,23,28,7,108
+Garrett,005-000,Board of Education,003,NPA,Brenda E. Skipper,103,11,19,5,68
+Garrett,006-000,Board of Education,003,NPA,Becky Heath,198,38,28,8,124
+Garrett,006-000,Board of Education,003,NPA,Josh Hinebaugh,235,35,35,5,160
+Garrett,006-000,Board of Education,003,NPA,Brenda E. Skipper,110,14,30,6,60
+Garrett,007-000,Board of Education,003,NPA,Becky Heath,219,56,26,5,132
+Garrett,007-000,Board of Education,003,NPA,Josh Hinebaugh,236,76,29,3,128
+Garrett,007-000,Board of Education,003,NPA,Brenda E. Skipper,115,32,23,4,56
+Garrett,008-001,Board of Education,003,NPA,Becky Heath,47,4,7,2,34
+Garrett,008-001,Board of Education,003,NPA,Josh Hinebaugh,66,12,7,3,44
+Garrett,008-001,Board of Education,003,NPA,Brenda E. Skipper,38,4,4,2,28
+Garrett,008-002,Board of Education,003,NPA,Becky Heath,88,16,10,1,61
+Garrett,008-002,Board of Education,003,NPA,Josh Hinebaugh,71,20,4,0,47
+Garrett,008-002,Board of Education,003,NPA,Brenda E. Skipper,34,4,2,0,28
+Garrett,009-000,Board of Education,003,NPA,Becky Heath,74,9,8,3,54
+Garrett,009-000,Board of Education,003,NPA,Josh Hinebaugh,89,11,5,5,68
+Garrett,009-000,Board of Education,003,NPA,Brenda E. Skipper,57,6,8,2,41
+Garrett,010-000,Board of Education,003,NPA,Becky Heath,185,31,30,4,120
+Garrett,010-000,Board of Education,003,NPA,Josh Hinebaugh,193,41,34,0,118
+Garrett,010-000,Board of Education,003,NPA,Brenda E. Skipper,105,19,16,4,66
+Garrett,011-000,Board of Education,003,NPA,Becky Heath,9,1,2,0,6
+Garrett,011-000,Board of Education,003,NPA,Josh Hinebaugh,17,0,3,0,14
+Garrett,011-000,Board of Education,003,NPA,Brenda E. Skipper,5,0,1,0,4
+Garrett,012-000,Board of Education,003,NPA,Becky Heath,36,3,6,0,27
+Garrett,012-000,Board of Education,003,NPA,Josh Hinebaugh,61,2,11,4,44
+Garrett,012-000,Board of Education,003,NPA,Brenda E. Skipper,54,9,7,0,38
+Garrett,013-000,Board of Education,003,NPA,Becky Heath,15,7,1,0,7
+Garrett,013-000,Board of Education,003,NPA,Josh Hinebaugh,47,5,3,0,39
+Garrett,013-000,Board of Education,003,NPA,Brenda E. Skipper,34,3,6,1,24
+Garrett,014-001,Board of Education,003,NPA,Becky Heath,259,77,39,5,138
+Garrett,014-001,Board of Education,003,NPA,Josh Hinebaugh,313,110,35,3,165
+Garrett,014-001,Board of Education,003,NPA,Brenda E. Skipper,187,52,35,6,94
+Garrett,014-002,Board of Education,003,NPA,Becky Heath,119,17,17,1,84
+Garrett,014-002,Board of Education,003,NPA,Josh Hinebaugh,113,23,15,0,75
+Garrett,014-002,Board of Education,003,NPA,Brenda E. Skipper,89,12,18,1,58
+Garrett,015-000,Board of Education,003,NPA,Becky Heath,30,2,2,0,26
+Garrett,015-000,Board of Education,003,NPA,Josh Hinebaugh,68,9,15,0,44
+Garrett,015-000,Board of Education,003,NPA,Brenda E. Skipper,21,0,4,1,16
+Garrett,016-000,Board of Education,003,NPA,Becky Heath,261,80,33,4,144
+Garrett,016-000,Board of Education,003,NPA,Josh Hinebaugh,296,79,33,7,177
+Garrett,016-000,Board of Education,003,NPA,Brenda E. Skipper,161,47,20,3,91

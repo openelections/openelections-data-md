@@ -1,0 +1,1382 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Worcester,001-001,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",13,0,4,1,8
+Worcester,001-001,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,12,0,5,1,6
+Worcester,001-001,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,111,6,53,5,47
+Worcester,001-001,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,20,1,13,2,4
+Worcester,001-001,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,2,1,1,0,0
+Worcester,001-001,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,7,0,0,0,7
+Worcester,001-001,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,25,4,7,0,14
+Worcester,001-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,98,8,27,5,58
+Worcester,001-001,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,37,3,13,0,21
+Worcester,001-001,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,1,0,0,0,1
+Worcester,001-001,Comptroller,,DEM,Timothy J. Adams,140,9,69,4,58
+Worcester,001-001,Comptroller,,DEM,Brooke Elizabeth Lierman,183,14,56,10,103
+Worcester,001-001,Attorney General,,DEM,Anthony G. Brown,180,16,60,3,101
+Worcester,001-001,Attorney General,,DEM,Katie Curran O'Malley,150,7,69,9,65
+Worcester,001-001,U.S. Senator,,DEM,Michelle L. Smith,118,12,41,1,64
+Worcester,001-001,U.S. Senator,,DEM,Chris Van Hollen,211,11,87,13,100
+Worcester,001-001,U.S. Congress,01,DEM,R. David Harden,131,7,60,5,59
+Worcester,001-001,U.S. Congress,01,DEM,Heather R. Mizeur,193,16,66,7,104
+Worcester,001-001,State Senator,38,DEM,Michele Gregory,268,19,100,11,138
+Worcester,001-001,House of Delegates,38A,DEM,Todd J. Nock,279,17,102,11,149
+Worcester,001-001,County Commissioner,001,DEM,Joshua C. Nordstrom,279,20,104,11,144
+Worcester,001-001,Dem Cent Comm at Large,,DEM,Laurie Anne Brittingham,249,19,92,11,127
+Worcester,001-001,Dem Cent Comm at Large,,DEM,"Lanny Hickman, Jr.",192,13,78,7,94
+Worcester,001-001,Dem Cent Comm at Large,,DEM,Cherie L. McNett,183,12,79,5,87
+Worcester,001-002,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",2,0,0,0,2
+Worcester,001-002,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,0,0,0,0,0
+Worcester,001-002,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,35,2,19,4,10
+Worcester,001-002,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,6,0,1,0,5
+Worcester,001-002,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,0,0,0,0,0
+Worcester,001-002,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,2,0,0,0,2
+Worcester,001-002,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,5,0,4,0,1
+Worcester,001-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,12,2,7,0,3
+Worcester,001-002,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,17,0,7,1,9
+Worcester,001-002,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,0,0,0,0,0
+Worcester,001-002,Comptroller,,DEM,Timothy J. Adams,19,0,9,3,7
+Worcester,001-002,Comptroller,,DEM,Brooke Elizabeth Lierman,55,3,28,1,23
+Worcester,001-002,Attorney General,,DEM,Anthony G. Brown,27,1,13,0,13
+Worcester,001-002,Attorney General,,DEM,Katie Curran O'Malley,50,2,27,4,17
+Worcester,001-002,U.S. Senator,,DEM,Michelle L. Smith,18,1,4,1,12
+Worcester,001-002,U.S. Senator,,DEM,Chris Van Hollen,60,3,33,4,20
+Worcester,001-002,U.S. Congress,01,DEM,R. David Harden,27,3,10,2,12
+Worcester,001-002,U.S. Congress,01,DEM,Heather R. Mizeur,51,1,28,2,20
+Worcester,001-002,State Senator,38,DEM,Michele Gregory,70,3,35,4,28
+Worcester,001-002,House of Delegates,38A,DEM,Todd J. Nock,67,3,36,4,24
+Worcester,001-002,County Commissioner,001,DEM,Joshua C. Nordstrom,67,3,34,5,25
+Worcester,001-002,Dem Cent Comm at Large,,DEM,Laurie Anne Brittingham,65,3,32,2,28
+Worcester,001-002,Dem Cent Comm at Large,,DEM,"Lanny Hickman, Jr.",52,3,25,3,21
+Worcester,001-002,Dem Cent Comm at Large,,DEM,Cherie L. McNett,47,3,24,3,17
+Worcester,002-001,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",4,0,0,1,3
+Worcester,002-001,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,5,0,3,0,2
+Worcester,002-001,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,18,1,8,2,7
+Worcester,002-001,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,2,1,1,0,0
+Worcester,002-001,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,1,0,0,1,0
+Worcester,002-001,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,3,0,1,0,2
+Worcester,002-001,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,1,0,1,0,0
+Worcester,002-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,11,0,2,0,9
+Worcester,002-001,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,17,0,4,0,13
+Worcester,002-001,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,2,0,0,1,1
+Worcester,002-001,Comptroller,,DEM,Timothy J. Adams,31,0,11,3,17
+Worcester,002-001,Comptroller,,DEM,Brooke Elizabeth Lierman,27,2,7,2,16
+Worcester,002-001,Attorney General,,DEM,Anthony G. Brown,40,0,13,3,24
+Worcester,002-001,Attorney General,,DEM,Katie Curran O'Malley,22,2,7,2,11
+Worcester,002-001,U.S. Senator,,DEM,Michelle L. Smith,25,1,7,1,16
+Worcester,002-001,U.S. Senator,,DEM,Chris Van Hollen,34,1,12,4,17
+Worcester,002-001,U.S. Congress,01,DEM,R. David Harden,27,0,7,2,18
+Worcester,002-001,U.S. Congress,01,DEM,Heather R. Mizeur,34,2,12,3,17
+Worcester,002-001,State Senator,38,DEM,Michele Gregory,57,2,19,5,31
+Worcester,002-001,House of Delegates,38A,DEM,Todd J. Nock,59,2,19,5,33
+Worcester,002-001,County Commissioner,002,DEM,Catherine Freeman,6,0,3,1,2
+Worcester,002-001,County Commissioner,002,DEM,Diana Purnell,57,2,16,4,35
+Worcester,002-001,Dem Cent Comm at Large,,DEM,Laurie Anne Brittingham,54,2,16,5,31
+Worcester,002-001,Dem Cent Comm at Large,,DEM,"Lanny Hickman, Jr.",35,1,11,3,20
+Worcester,002-001,Dem Cent Comm at Large,,DEM,Cherie L. McNett,31,1,10,1,19
+Worcester,002-001,Dem Cent Committee,002,DEM,Roxie V. Dennis,59,2,19,5,33
+Worcester,002-002,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",6,0,2,1,3
+Worcester,002-002,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,3,0,1,0,2
+Worcester,002-002,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,57,5,27,2,23
+Worcester,002-002,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,7,0,4,0,3
+Worcester,002-002,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,0,0,0,0,0
+Worcester,002-002,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,5,1,2,1,1
+Worcester,002-002,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,10,0,3,2,5
+Worcester,002-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,39,6,9,0,24
+Worcester,002-002,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,27,1,14,0,12
+Worcester,002-002,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,1,0,0,0,1
+Worcester,002-002,Comptroller,,DEM,Timothy J. Adams,74,5,29,5,35
+Worcester,002-002,Comptroller,,DEM,Brooke Elizabeth Lierman,67,8,26,1,32
+Worcester,002-002,Attorney General,,DEM,Anthony G. Brown,97,6,31,4,56
+Worcester,002-002,Attorney General,,DEM,Katie Curran O'Malley,51,7,24,2,18
+Worcester,002-002,U.S. Senator,,DEM,Michelle L. Smith,51,3,14,3,31
+Worcester,002-002,U.S. Senator,,DEM,Chris Van Hollen,89,10,36,3,40
+Worcester,002-002,U.S. Congress,01,DEM,R. David Harden,49,2,16,3,28
+Worcester,002-002,U.S. Congress,01,DEM,Heather R. Mizeur,90,11,33,3,43
+Worcester,002-002,State Senator,38,DEM,Michele Gregory,112,13,41,6,52
+Worcester,002-002,House of Delegates,38A,DEM,Todd J. Nock,114,13,42,6,53
+Worcester,002-002,County Commissioner,002,DEM,Catherine Freeman,37,2,13,1,21
+Worcester,002-002,County Commissioner,002,DEM,Diana Purnell,119,11,47,4,57
+Worcester,002-002,Dem Cent Comm at Large,,DEM,Laurie Anne Brittingham,117,13,47,5,52
+Worcester,002-002,Dem Cent Comm at Large,,DEM,"Lanny Hickman, Jr.",69,11,26,3,29
+Worcester,002-002,Dem Cent Comm at Large,,DEM,Cherie L. McNett,57,10,22,1,24
+Worcester,002-002,Dem Cent Committee,002,DEM,Roxie V. Dennis,134,13,55,4,62
+Worcester,002-003,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",1,0,0,0,1
+Worcester,002-003,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,3,1,0,2,0
+Worcester,002-003,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,27,6,12,4,5
+Worcester,002-003,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,1,0,0,0,1
+Worcester,002-003,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,1,0,0,0,1
+Worcester,002-003,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,0,0,0,0,0
+Worcester,002-003,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,3,0,2,0,1
+Worcester,002-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,11,2,2,0,7
+Worcester,002-003,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,5,2,1,0,2
+Worcester,002-003,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,0,0,0,0,0
+Worcester,002-003,Comptroller,,DEM,Timothy J. Adams,13,1,5,2,5
+Worcester,002-003,Comptroller,,DEM,Brooke Elizabeth Lierman,33,8,8,3,14
+Worcester,002-003,Attorney General,,DEM,Anthony G. Brown,22,5,2,6,9
+Worcester,002-003,Attorney General,,DEM,Katie Curran O'Malley,28,6,13,0,9
+Worcester,002-003,U.S. Senator,,DEM,Michelle L. Smith,14,3,3,0,8
+Worcester,002-003,U.S. Senator,,DEM,Chris Van Hollen,37,8,13,6,10
+Worcester,002-003,U.S. Congress,01,DEM,R. David Harden,16,3,4,3,6
+Worcester,002-003,U.S. Congress,01,DEM,Heather R. Mizeur,30,7,11,2,10
+Worcester,002-003,State Senator,38,DEM,Michele Gregory,36,7,9,4,16
+Worcester,002-003,House of Delegates,38A,DEM,Todd J. Nock,37,7,9,4,17
+Worcester,002-003,County Commissioner,002,DEM,Catherine Freeman,13,2,6,1,4
+Worcester,002-003,County Commissioner,002,DEM,Diana Purnell,36,9,9,3,15
+Worcester,002-003,Dem Cent Comm at Large,,DEM,Laurie Anne Brittingham,35,8,8,4,15
+Worcester,002-003,Dem Cent Comm at Large,,DEM,"Lanny Hickman, Jr.",27,6,8,2,11
+Worcester,002-003,Dem Cent Comm at Large,,DEM,Cherie L. McNett,26,6,8,3,9
+Worcester,002-003,Dem Cent Committee,002,DEM,Roxie V. Dennis,40,7,10,6,17
+Worcester,002-004,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",6,1,2,1,2
+Worcester,002-004,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,4,0,1,0,3
+Worcester,002-004,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,28,7,13,4,4
+Worcester,002-004,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,6,2,2,0,2
+Worcester,002-004,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,0,0,0,0,0
+Worcester,002-004,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,2,1,0,0,1
+Worcester,002-004,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,6,1,2,1,2
+Worcester,002-004,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,26,12,4,0,10
+Worcester,002-004,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,11,2,2,0,7
+Worcester,002-004,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,1,0,0,0,1
+Worcester,002-004,Comptroller,,DEM,Timothy J. Adams,31,12,9,2,8
+Worcester,002-004,Comptroller,,DEM,Brooke Elizabeth Lierman,50,12,15,2,21
+Worcester,002-004,Attorney General,,DEM,Anthony G. Brown,56,19,13,4,20
+Worcester,002-004,Attorney General,,DEM,Katie Curran O'Malley,31,6,12,2,11
+Worcester,002-004,U.S. Senator,,DEM,Michelle L. Smith,28,7,6,2,13
+Worcester,002-004,U.S. Senator,,DEM,Chris Van Hollen,57,17,19,3,18
+Worcester,002-004,U.S. Congress,01,DEM,R. David Harden,33,13,7,3,10
+Worcester,002-004,U.S. Congress,01,DEM,Heather R. Mizeur,49,9,18,3,19
+Worcester,002-004,State Senator,38,DEM,Michele Gregory,62,17,21,3,21
+Worcester,002-004,County Commissioner,002,DEM,Catherine Freeman,13,2,3,0,8
+Worcester,002-004,County Commissioner,002,DEM,Diana Purnell,76,23,22,5,26
+Worcester,002-004,Dem Cent Comm at Large,,DEM,Laurie Anne Brittingham,77,22,23,4,28
+Worcester,002-004,Dem Cent Comm at Large,,DEM,"Lanny Hickman, Jr.",36,10,12,0,14
+Worcester,002-004,Dem Cent Comm at Large,,DEM,Cherie L. McNett,33,7,12,0,14
+Worcester,002-004,Dem Cent Committee,002,DEM,Roxie V. Dennis,87,24,26,6,31
+Worcester,002-005,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",10,4,3,1,2
+Worcester,002-005,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,3,1,1,0,1
+Worcester,002-005,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,69,14,20,2,33
+Worcester,002-005,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,9,2,2,0,5
+Worcester,002-005,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,2,1,0,0,1
+Worcester,002-005,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,7,3,1,0,3
+Worcester,002-005,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,22,1,8,0,13
+Worcester,002-005,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,64,18,8,2,36
+Worcester,002-005,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,22,6,6,1,9
+Worcester,002-005,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,2,0,1,0,1
+Worcester,002-005,Comptroller,,DEM,Timothy J. Adams,56,16,10,2,28
+Worcester,002-005,Comptroller,,DEM,Brooke Elizabeth Lierman,133,30,37,3,63
+Worcester,002-005,Attorney General,,DEM,Anthony G. Brown,112,29,23,2,58
+Worcester,002-005,Attorney General,,DEM,Katie Curran O'Malley,97,20,28,4,45
+Worcester,002-005,U.S. Senator,,DEM,Michelle L. Smith,74,13,16,3,42
+Worcester,002-005,U.S. Senator,,DEM,Chris Van Hollen,131,34,36,3,58
+Worcester,002-005,U.S. Congress,01,DEM,R. David Harden,55,11,16,2,26
+Worcester,002-005,U.S. Congress,01,DEM,Heather R. Mizeur,138,34,33,2,69
+Worcester,002-005,State Senator,38,DEM,Michele Gregory,170,41,41,4,84
+Worcester,002-005,House of Delegates,38A,DEM,Todd J. Nock,167,40,40,4,83
+Worcester,002-005,County Commissioner,002,DEM,Catherine Freeman,33,15,10,0,8
+Worcester,002-005,County Commissioner,002,DEM,Diana Purnell,179,35,39,7,98
+Worcester,002-005,Dem Cent Comm at Large,,DEM,Laurie Anne Brittingham,176,42,42,7,85
+Worcester,002-005,Dem Cent Comm at Large,,DEM,"Lanny Hickman, Jr.",98,26,25,2,45
+Worcester,002-005,Dem Cent Comm at Large,,DEM,Cherie L. McNett,99,28,23,1,47
+Worcester,002-005,Dem Cent Committee,002,DEM,Roxie V. Dennis,200,49,46,7,98
+Worcester,003-001,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",13,2,4,1,6
+Worcester,003-001,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,8,2,4,1,1
+Worcester,003-001,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,82,4,46,5,27
+Worcester,003-001,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,19,0,5,0,14
+Worcester,003-001,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,1,0,1,0,0
+Worcester,003-001,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,2,0,1,0,1
+Worcester,003-001,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,8,2,0,0,6
+Worcester,003-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,25,6,6,1,12
+Worcester,003-001,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,37,3,19,1,14
+Worcester,003-001,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,3,0,1,0,2
+Worcester,003-001,Comptroller,,DEM,Timothy J. Adams,42,4,22,2,14
+Worcester,003-001,Comptroller,,DEM,Brooke Elizabeth Lierman,141,15,61,6,59
+Worcester,003-001,Attorney General,,DEM,Anthony G. Brown,57,6,25,1,25
+Worcester,003-001,Attorney General,,DEM,Katie Curran O'Malley,140,13,62,8,57
+Worcester,003-001,U.S. Senator,,DEM,Michelle L. Smith,53,5,14,1,33
+Worcester,003-001,U.S. Senator,,DEM,Chris Van Hollen,143,14,72,8,49
+Worcester,003-001,U.S. Congress,01,DEM,R. David Harden,53,6,30,2,15
+Worcester,003-001,U.S. Congress,01,DEM,Heather R. Mizeur,131,13,50,7,61
+Worcester,003-001,State Senator,38,DEM,Michele Gregory,156,19,68,8,61
+Worcester,003-001,Dem Cent Comm at Large,,DEM,Laurie Anne Brittingham,151,18,67,9,57
+Worcester,003-001,Dem Cent Comm at Large,,DEM,"Lanny Hickman, Jr.",122,15,52,7,48
+Worcester,003-001,Dem Cent Comm at Large,,DEM,Cherie L. McNett,127,16,60,6,45
+Worcester,003-002,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",3,0,2,0,1
+Worcester,003-002,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,8,1,3,0,4
+Worcester,003-002,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,50,8,17,2,23
+Worcester,003-002,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,13,0,7,2,4
+Worcester,003-002,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,1,0,0,0,1
+Worcester,003-002,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,4,1,2,0,1
+Worcester,003-002,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,7,3,3,0,1
+Worcester,003-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,23,4,8,0,11
+Worcester,003-002,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,39,8,21,2,8
+Worcester,003-002,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,1,1,0,0,0
+Worcester,003-002,Comptroller,,DEM,Timothy J. Adams,30,5,11,2,12
+Worcester,003-002,Comptroller,,DEM,Brooke Elizabeth Lierman,109,20,45,3,41
+Worcester,003-002,Attorney General,,DEM,Anthony G. Brown,36,4,15,1,16
+Worcester,003-002,Attorney General,,DEM,Katie Curran O'Malley,110,22,43,5,40
+Worcester,003-002,U.S. Senator,,DEM,Michelle L. Smith,38,5,13,1,19
+Worcester,003-002,U.S. Senator,,DEM,Chris Van Hollen,110,21,50,4,35
+Worcester,003-002,U.S. Congress,01,DEM,R. David Harden,45,12,13,2,18
+Worcester,003-002,U.S. Congress,01,DEM,Heather R. Mizeur,97,13,46,4,34
+Worcester,003-002,State Senator,38,DEM,Michele Gregory,121,22,51,4,44
+Worcester,003-002,Dem Cent Comm at Large,,DEM,Laurie Anne Brittingham,112,22,40,3,47
+Worcester,003-002,Dem Cent Comm at Large,,DEM,"Lanny Hickman, Jr.",97,22,38,2,35
+Worcester,003-002,Dem Cent Comm at Large,,DEM,Cherie L. McNett,90,20,33,1,36
+Worcester,003-003,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",4,0,2,0,2
+Worcester,003-003,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,4,0,0,0,4
+Worcester,003-003,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,49,6,19,3,21
+Worcester,003-003,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,3,1,2,0,0
+Worcester,003-003,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,1,0,1,0,0
+Worcester,003-003,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,3,0,0,0,3
+Worcester,003-003,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,18,6,3,1,8
+Worcester,003-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,29,7,4,2,16
+Worcester,003-003,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,19,4,5,0,10
+Worcester,003-003,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,0,0,0,0,0
+Worcester,003-003,Comptroller,,DEM,Timothy J. Adams,19,1,4,1,13
+Worcester,003-003,Comptroller,,DEM,Brooke Elizabeth Lierman,101,20,30,6,45
+Worcester,003-003,Attorney General,,DEM,Anthony G. Brown,48,5,11,2,30
+Worcester,003-003,Attorney General,,DEM,Katie Curran O'Malley,82,18,26,5,33
+Worcester,003-003,U.S. Senator,,DEM,Michelle L. Smith,30,3,8,1,18
+Worcester,003-003,U.S. Senator,,DEM,Chris Van Hollen,100,21,28,5,46
+Worcester,003-003,U.S. Congress,01,DEM,R. David Harden,29,3,9,2,15
+Worcester,003-003,U.S. Congress,01,DEM,Heather R. Mizeur,98,18,27,4,49
+Worcester,003-003,State Senator,38,DEM,Michele Gregory,97,14,24,6,53
+Worcester,003-003,House of Delegates,38A,DEM,Todd J. Nock,95,14,23,6,52
+Worcester,003-003,Dem Cent Comm at Large,,DEM,Laurie Anne Brittingham,100,15,29,4,52
+Worcester,003-003,Dem Cent Comm at Large,,DEM,"Lanny Hickman, Jr.",80,12,25,4,39
+Worcester,003-003,Dem Cent Comm at Large,,DEM,Cherie L. McNett,86,18,24,4,40
+Worcester,004-001,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",5,1,3,0,1
+Worcester,004-001,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,5,0,4,1,0
+Worcester,004-001,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,72,9,32,2,29
+Worcester,004-001,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,17,2,8,0,7
+Worcester,004-001,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,1,1,0,0,0
+Worcester,004-001,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,6,2,1,0,3
+Worcester,004-001,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,17,2,9,1,5
+Worcester,004-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,33,7,7,1,18
+Worcester,004-001,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,40,1,10,3,26
+Worcester,004-001,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,3,0,1,0,2
+Worcester,004-001,Comptroller,,DEM,Timothy J. Adams,45,5,19,3,18
+Worcester,004-001,Comptroller,,DEM,Brooke Elizabeth Lierman,138,19,48,5,66
+Worcester,004-001,Attorney General,,DEM,Anthony G. Brown,76,13,19,1,43
+Worcester,004-001,Attorney General,,DEM,Katie Curran O'Malley,117,11,50,7,49
+Worcester,004-001,U.S. Senator,,DEM,Michelle L. Smith,44,8,14,1,21
+Worcester,004-001,U.S. Senator,,DEM,Chris Van Hollen,151,15,60,7,69
+Worcester,004-001,U.S. Congress,01,DEM,R. David Harden,52,7,25,1,19
+Worcester,004-001,U.S. Congress,01,DEM,Heather R. Mizeur,135,16,43,6,70
+Worcester,004-001,State Senator,38,DEM,Michele Gregory,149,19,57,6,67
+Worcester,004-001,House of Delegates,38A,DEM,Todd J. Nock,147,19,57,6,65
+Worcester,004-001,Dem Cent Comm at Large,,DEM,Laurie Anne Brittingham,135,17,45,5,68
+Worcester,004-001,Dem Cent Comm at Large,,DEM,"Lanny Hickman, Jr.",116,16,41,5,54
+Worcester,004-001,Dem Cent Comm at Large,,DEM,Cherie L. McNett,104,16,36,2,50
+Worcester,004-001,Dem Cent Committee,004,DEM,Christina S. Hulslander,132,17,48,5,62
+Worcester,004-001,Dem Cent Committee,004,DEM,Chase Phillips,123,17,41,5,60
+Worcester,004-002,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",3,1,0,0,2
+Worcester,004-002,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,1,0,0,0,1
+Worcester,004-002,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,32,5,14,3,10
+Worcester,004-002,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,7,1,4,0,2
+Worcester,004-002,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,0,0,0,0,0
+Worcester,004-002,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,1,0,0,0,1
+Worcester,004-002,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,5,3,1,1,0
+Worcester,004-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,29,4,5,0,20
+Worcester,004-002,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,12,1,5,1,5
+Worcester,004-002,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,0,0,0,0,0
+Worcester,004-002,Comptroller,,DEM,Timothy J. Adams,17,2,8,0,7
+Worcester,004-002,Comptroller,,DEM,Brooke Elizabeth Lierman,72,13,20,4,35
+Worcester,004-002,Attorney General,,DEM,Anthony G. Brown,33,5,10,0,18
+Worcester,004-002,Attorney General,,DEM,Katie Curran O'Malley,58,10,19,5,24
+Worcester,004-002,U.S. Senator,,DEM,Michelle L. Smith,22,4,7,1,10
+Worcester,004-002,U.S. Senator,,DEM,Chris Van Hollen,69,11,22,4,32
+Worcester,004-002,U.S. Congress,01,DEM,R. David Harden,23,2,12,3,6
+Worcester,004-002,U.S. Congress,01,DEM,Heather R. Mizeur,67,13,17,1,36
+Worcester,004-002,State Senator,38,DEM,Michele Gregory,76,14,22,4,36
+Worcester,004-002,House of Delegates,38A,DEM,Todd J. Nock,72,13,22,3,34
+Worcester,004-002,Dem Cent Comm at Large,,DEM,Laurie Anne Brittingham,76,13,24,3,36
+Worcester,004-002,Dem Cent Comm at Large,,DEM,"Lanny Hickman, Jr.",59,12,21,2,24
+Worcester,004-002,Dem Cent Comm at Large,,DEM,Cherie L. McNett,59,11,21,1,26
+Worcester,004-002,Dem Cent Committee,004,DEM,Christina S. Hulslander,72,12,22,2,36
+Worcester,004-002,Dem Cent Committee,004,DEM,Chase Phillips,57,12,21,3,21
+Worcester,004-003,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",3,1,0,0,2
+Worcester,004-003,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,1,0,0,0,1
+Worcester,004-003,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,6,1,1,0,4
+Worcester,004-003,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,1,0,0,0,1
+Worcester,004-003,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,0,0,0,0,0
+Worcester,004-003,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,0,0,0,0,0
+Worcester,004-003,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,2,1,1,0,0
+Worcester,004-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,4,0,0,0,4
+Worcester,004-003,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,3,0,1,0,2
+Worcester,004-003,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,0,0,0,0,0
+Worcester,004-003,Comptroller,,DEM,Timothy J. Adams,10,1,3,0,6
+Worcester,004-003,Comptroller,,DEM,Brooke Elizabeth Lierman,10,2,0,0,8
+Worcester,004-003,Attorney General,,DEM,Anthony G. Brown,9,1,0,0,8
+Worcester,004-003,Attorney General,,DEM,Katie Curran O'Malley,10,2,2,0,6
+Worcester,004-003,U.S. Senator,,DEM,Michelle L. Smith,7,1,1,0,5
+Worcester,004-003,U.S. Senator,,DEM,Chris Van Hollen,12,2,2,0,8
+Worcester,004-003,U.S. Congress,01,DEM,R. David Harden,11,1,1,0,9
+Worcester,004-003,U.S. Congress,01,DEM,Heather R. Mizeur,8,1,2,0,5
+Worcester,004-003,State Senator,38,DEM,Michele Gregory,14,2,1,0,11
+Worcester,004-003,Dem Cent Comm at Large,,DEM,Laurie Anne Brittingham,13,2,1,0,10
+Worcester,004-003,Dem Cent Comm at Large,,DEM,"Lanny Hickman, Jr.",14,1,1,0,12
+Worcester,004-003,Dem Cent Comm at Large,,DEM,Cherie L. McNett,10,1,1,0,8
+Worcester,004-003,Dem Cent Committee,004,DEM,Christina S. Hulslander,18,3,3,0,12
+Worcester,004-003,Dem Cent Committee,004,DEM,Chase Phillips,12,1,1,0,10
+Worcester,004-004,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",8,0,6,1,1
+Worcester,004-004,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,5,1,3,1,0
+Worcester,004-004,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,32,2,14,4,12
+Worcester,004-004,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,6,0,3,0,3
+Worcester,004-004,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,0,0,0,0,0
+Worcester,004-004,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,5,0,1,0,4
+Worcester,004-004,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,3,0,3,0,0
+Worcester,004-004,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,16,1,6,1,8
+Worcester,004-004,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,15,1,6,0,8
+Worcester,004-004,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,2,0,0,0,2
+Worcester,004-004,Comptroller,,DEM,Timothy J. Adams,28,2,9,2,15
+Worcester,004-004,Comptroller,,DEM,Brooke Elizabeth Lierman,61,3,33,4,21
+Worcester,004-004,Attorney General,,DEM,Anthony G. Brown,31,0,12,2,17
+Worcester,004-004,Attorney General,,DEM,Katie Curran O'Malley,62,5,32,4,21
+Worcester,004-004,U.S. Senator,,DEM,Michelle L. Smith,27,1,8,2,16
+Worcester,004-004,U.S. Senator,,DEM,Chris Van Hollen,61,4,33,4,20
+Worcester,004-004,U.S. Congress,01,DEM,R. David Harden,30,2,15,2,11
+Worcester,004-004,U.S. Congress,01,DEM,Heather R. Mizeur,56,3,25,3,25
+Worcester,004-004,State Senator,38,DEM,Michele Gregory,76,5,33,6,32
+Worcester,004-004,Dem Cent Comm at Large,,DEM,Laurie Anne Brittingham,73,5,33,4,31
+Worcester,004-004,Dem Cent Comm at Large,,DEM,"Lanny Hickman, Jr.",53,4,29,2,18
+Worcester,004-004,Dem Cent Comm at Large,,DEM,Cherie L. McNett,56,3,31,2,20
+Worcester,004-004,Dem Cent Committee,004,DEM,Christina S. Hulslander,75,5,34,3,33
+Worcester,004-004,Dem Cent Committee,004,DEM,Chase Phillips,56,2,31,2,21
+Worcester,005-001,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",10,3,3,0,4
+Worcester,005-001,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,12,0,8,0,4
+Worcester,005-001,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,131,14,81,1,35
+Worcester,005-001,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,30,3,17,2,8
+Worcester,005-001,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,4,1,2,0,1
+Worcester,005-001,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,2,0,2,0,0
+Worcester,005-001,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,16,3,7,0,6
+Worcester,005-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,55,4,33,1,17
+Worcester,005-001,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,129,25,50,4,50
+Worcester,005-001,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,2,0,0,0,2
+Worcester,005-001,Comptroller,,DEM,Timothy J. Adams,60,8,38,1,13
+Worcester,005-001,Comptroller,,DEM,Brooke Elizabeth Lierman,304,42,151,7,104
+Worcester,005-001,Attorney General,,DEM,Anthony G. Brown,115,16,58,5,36
+Worcester,005-001,Attorney General,,DEM,Katie Curran O'Malley,266,36,141,2,87
+Worcester,005-001,U.S. Senator,,DEM,Michelle L. Smith,52,6,22,1,23
+Worcester,005-001,U.S. Senator,,DEM,Chris Van Hollen,334,46,180,7,101
+Worcester,005-001,U.S. Congress,01,DEM,R. David Harden,90,7,54,5,24
+Worcester,005-001,U.S. Congress,01,DEM,Heather R. Mizeur,280,43,138,3,96
+Worcester,005-001,State Senator,38,DEM,Michele Gregory,323,43,169,8,103
+Worcester,005-001,Dem Cent Comm at Large,,DEM,Laurie Anne Brittingham,287,37,149,7,94
+Worcester,005-001,Dem Cent Comm at Large,,DEM,"Lanny Hickman, Jr.",249,31,132,6,80
+Worcester,005-001,Dem Cent Comm at Large,,DEM,Cherie L. McNett,260,40,134,7,79
+Worcester,005-001,Dem Cent Committee,005,DEM,Vicky A. Wallace,316,41,162,7,106
+Worcester,005-002,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",5,0,2,0,3
+Worcester,005-002,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,9,1,2,1,5
+Worcester,005-002,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,122,17,66,6,33
+Worcester,005-002,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,32,6,12,0,14
+Worcester,005-002,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,2,0,1,0,1
+Worcester,005-002,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,4,1,1,1,1
+Worcester,005-002,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,11,1,4,0,6
+Worcester,005-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,59,7,21,4,27
+Worcester,005-002,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,87,11,41,0,35
+Worcester,005-002,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,1,0,0,0,1
+Worcester,005-002,Comptroller,,DEM,Timothy J. Adams,67,6,33,4,24
+Worcester,005-002,Comptroller,,DEM,Brooke Elizabeth Lierman,245,38,106,7,94
+Worcester,005-002,Attorney General,,DEM,Anthony G. Brown,81,7,32,2,40
+Worcester,005-002,Attorney General,,DEM,Katie Curran O'Malley,245,36,117,10,82
+Worcester,005-002,U.S. Senator,,DEM,Michelle L. Smith,55,10,18,2,25
+Worcester,005-002,U.S. Senator,,DEM,Chris Van Hollen,269,33,128,10,98
+Worcester,005-002,U.S. Congress,01,DEM,R. David Harden,89,12,46,5,26
+Worcester,005-002,U.S. Congress,01,DEM,Heather R. Mizeur,225,31,93,7,94
+Worcester,005-002,State Senator,38,DEM,Michele Gregory,277,38,114,11,114
+Worcester,005-002,Dem Cent Comm at Large,,DEM,Laurie Anne Brittingham,253,39,108,8,98
+Worcester,005-002,Dem Cent Comm at Large,,DEM,"Lanny Hickman, Jr.",216,35,89,8,84
+Worcester,005-002,Dem Cent Comm at Large,,DEM,Cherie L. McNett,219,35,94,8,82
+Worcester,005-002,Dem Cent Committee,005,DEM,Vicky A. Wallace,278,38,121,9,110
+Worcester,006-001,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",5,0,3,0,2
+Worcester,006-001,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,6,2,2,1,1
+Worcester,006-001,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,146,14,82,6,44
+Worcester,006-001,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,31,1,22,0,8
+Worcester,006-001,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,2,1,1,0,0
+Worcester,006-001,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,6,0,3,0,3
+Worcester,006-001,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,13,1,6,0,6
+Worcester,006-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,51,7,26,1,17
+Worcester,006-001,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,97,15,41,2,39
+Worcester,006-001,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,2,0,0,0,2
+Worcester,006-001,Comptroller,,DEM,Timothy J. Adams,67,4,42,1,20
+Worcester,006-001,Comptroller,,DEM,Brooke Elizabeth Lierman,278,37,134,9,98
+Worcester,006-001,Attorney General,,DEM,Anthony G. Brown,105,15,49,4,37
+Worcester,006-001,Attorney General,,DEM,Katie Curran O'Malley,244,26,129,7,82
+Worcester,006-001,U.S. Senator,,DEM,Michelle L. Smith,58,4,25,1,28
+Worcester,006-001,U.S. Senator,,DEM,Chris Van Hollen,296,37,158,9,92
+Worcester,006-001,U.S. Congress,01,DEM,R. David Harden,95,11,57,4,23
+Worcester,006-001,U.S. Congress,01,DEM,Heather R. Mizeur,245,29,118,6,92
+Worcester,006-001,State Senator,38,DEM,Michele Gregory,308,37,159,10,102
+Worcester,006-001,Dem Cent Comm at Large,,DEM,Laurie Anne Brittingham,263,32,137,6,88
+Worcester,006-001,Dem Cent Comm at Large,,DEM,"Lanny Hickman, Jr.",236,30,124,6,76
+Worcester,006-001,Dem Cent Comm at Large,,DEM,Cherie L. McNett,239,30,131,5,73
+Worcester,006-001,Dem Cent Committee,006,DEM,Martin A. Radinsky,280,35,141,8,96
+Worcester,006-002,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",3,0,1,0,2
+Worcester,006-002,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,6,1,4,0,1
+Worcester,006-002,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,27,3,14,2,8
+Worcester,006-002,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,14,1,8,0,5
+Worcester,006-002,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,0,0,0,0,0
+Worcester,006-002,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,1,0,1,0,0
+Worcester,006-002,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,4,2,1,0,1
+Worcester,006-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,23,6,8,4,5
+Worcester,006-002,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,25,3,13,3,6
+Worcester,006-002,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,0,0,0,0,0
+Worcester,006-002,Comptroller,,DEM,Timothy J. Adams,23,2,16,1,4
+Worcester,006-002,Comptroller,,DEM,Brooke Elizabeth Lierman,76,14,31,8,23
+Worcester,006-002,Attorney General,,DEM,Anthony G. Brown,35,5,19,3,8
+Worcester,006-002,Attorney General,,DEM,Katie Curran O'Malley,65,11,30,6,18
+Worcester,006-002,U.S. Senator,,DEM,Michelle L. Smith,18,2,9,0,7
+Worcester,006-002,U.S. Senator,,DEM,Chris Van Hollen,84,14,41,8,21
+Worcester,006-002,U.S. Congress,01,DEM,R. David Harden,32,11,15,1,5
+Worcester,006-002,U.S. Congress,01,DEM,Heather R. Mizeur,64,5,33,7,19
+Worcester,006-002,State Senator,38,DEM,Michele Gregory,86,15,41,6,24
+Worcester,006-002,Dem Cent Comm at Large,,DEM,Laurie Anne Brittingham,80,12,41,6,21
+Worcester,006-002,Dem Cent Comm at Large,,DEM,"Lanny Hickman, Jr.",71,10,35,4,22
+Worcester,006-002,Dem Cent Comm at Large,,DEM,Cherie L. McNett,71,11,35,4,21
+Worcester,006-002,Dem Cent Committee,006,DEM,Martin A. Radinsky,89,13,45,7,24
+Worcester,006-003,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",4,0,2,0,2
+Worcester,006-003,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,4,0,0,0,4
+Worcester,006-003,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,59,4,25,4,26
+Worcester,006-003,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,6,3,2,0,1
+Worcester,006-003,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,2,0,0,0,2
+Worcester,006-003,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,6,1,1,0,4
+Worcester,006-003,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,6,1,1,2,2
+Worcester,006-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,18,1,6,2,9
+Worcester,006-003,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,28,1,13,1,13
+Worcester,006-003,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,6,0,2,0,4
+Worcester,006-003,Comptroller,,DEM,Timothy J. Adams,23,2,9,4,8
+Worcester,006-003,Comptroller,,DEM,Brooke Elizabeth Lierman,113,9,41,5,58
+Worcester,006-003,Attorney General,,DEM,Anthony G. Brown,39,3,16,2,18
+Worcester,006-003,Attorney General,,DEM,Katie Curran O'Malley,98,8,36,7,47
+Worcester,006-003,U.S. Senator,,DEM,Michelle L. Smith,37,2,6,2,27
+Worcester,006-003,U.S. Senator,,DEM,Chris Van Hollen,103,9,46,7,41
+Worcester,006-003,U.S. Congress,01,DEM,R. David Harden,27,1,10,3,13
+Worcester,006-003,U.S. Congress,01,DEM,Heather R. Mizeur,107,10,40,6,51
+Worcester,006-003,State Senator,38,DEM,Michele Gregory,108,10,45,4,49
+Worcester,006-003,Dem Cent Comm at Large,,DEM,Laurie Anne Brittingham,108,9,47,2,50
+Worcester,006-003,Dem Cent Comm at Large,,DEM,"Lanny Hickman, Jr.",75,8,34,3,30
+Worcester,006-003,Dem Cent Comm at Large,,DEM,Cherie L. McNett,89,10,36,3,40
+Worcester,006-003,Dem Cent Committee,006,DEM,Martin A. Radinsky,110,10,44,5,51
+Worcester,007-001,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III and Nancy Navarro",13,0,7,0,6
+Worcester,007-001,Governor / Lt. Governor,,DEM,Jon Baron and Natalie Williams,14,1,8,1,4
+Worcester,007-001,Governor / Lt. Governor,,DEM,Peter Franchot and Monique Anderson-Walker,208,16,112,6,74
+Worcester,007-001,Governor / Lt. Governor,,DEM,Douglas F. Gansler and Candace Hollingsworth,49,7,23,1,18
+Worcester,007-001,Governor / Lt. Governor,,DEM,Ralph W. Jaffe and Mark Greben,4,1,1,0,2
+Worcester,007-001,Governor / Lt. Governor,,DEM,Ashwani Jain and LaTrece Hawkins Lytes,4,0,2,0,2
+Worcester,007-001,Governor / Lt. Governor,,DEM,John King and Michelle Daugherty Siri,22,2,14,1,5
+Worcester,007-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,59,4,28,2,25
+Worcester,007-001,Governor / Lt. Governor,,DEM,Tom Perez and Shannon Sneed,110,13,42,2,53
+Worcester,007-001,Governor / Lt. Governor,,DEM,Jerome M. Segal and Justinian M. Dispenza,4,1,0,0,3
+Worcester,007-001,Comptroller,,DEM,Timothy J. Adams,98,5,53,0,40
+Worcester,007-001,Comptroller,,DEM,Brooke Elizabeth Lierman,365,39,175,11,140
+Worcester,007-001,Attorney General,,DEM,Anthony G. Brown,136,17,58,4,57
+Worcester,007-001,Attorney General,,DEM,Katie Curran O'Malley,348,26,181,8,133
+Worcester,007-001,U.S. Senator,,DEM,Michelle L. Smith,100,8,44,2,46
+Worcester,007-001,U.S. Senator,,DEM,Chris Van Hollen,386,36,193,12,145
+Worcester,007-001,U.S. Congress,01,DEM,R. David Harden,141,10,66,1,64
+Worcester,007-001,U.S. Congress,01,DEM,Heather R. Mizeur,324,33,163,8,120
+Worcester,007-001,State Senator,38,DEM,Michele Gregory,385,39,187,6,153
+Worcester,007-001,Dem Cent Comm at Large,,DEM,Laurie Anne Brittingham,350,34,163,5,148
+Worcester,007-001,Dem Cent Comm at Large,,DEM,"Lanny Hickman, Jr.",279,32,126,4,117
+Worcester,007-001,Dem Cent Comm at Large,,DEM,Cherie L. McNett,287,33,129,5,120
+Worcester,007-001,Dem Cent Committee,007,DEM,M. Patricia Lockett,369,36,175,4,154
+Worcester,001-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,406,22,28,7,349
+Worcester,001-001,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",12,1,1,0,10
+Worcester,001-001,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,106,9,17,2,78
+Worcester,001-001,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,8,0,3,1,4
+Worcester,001-001,Comptroller,,REP,Barry Glassman,432,29,35,8,360
+Worcester,001-001,Attorney General,,REP,Michael Anthony Peroutka,320,17,21,5,277
+Worcester,001-001,Attorney General,,REP,Jim Shalleck,139,13,23,2,101
+Worcester,001-001,U.S. Senator,,REP,Chris Chaffee,124,11,14,1,98
+Worcester,001-001,U.S. Senator,,REP,George Davis,49,3,7,2,37
+Worcester,001-001,U.S. Senator,,REP,Nnabu Eze,24,6,0,0,18
+Worcester,001-001,U.S. Senator,,REP,Lorie R. Friend,82,5,2,2,73
+Worcester,001-001,U.S. Senator,,REP,Reba A. Hawkins,37,2,3,0,32
+Worcester,001-001,U.S. Senator,,REP,Jon McGreevey,12,1,0,1,10
+Worcester,001-001,U.S. Senator,,REP,Joseph Perez,34,0,8,1,25
+Worcester,001-001,U.S. Senator,,REP,Todd A. Puglisi,18,0,2,0,16
+Worcester,001-001,U.S. Senator,,REP,James Tarantin,21,0,4,0,17
+Worcester,001-001,U.S. Senator,,REP,John Thormann,47,2,7,0,38
+Worcester,001-001,U.S. Congress,01,REP,Andy Harris,485,32,38,8,407
+Worcester,001-001,State Senator,38,REP,Mary Beth Carozza,475,32,42,8,393
+Worcester,001-001,House of Delegates,38A,REP,Charles James Otto,468,32,40,8,388
+Worcester,001-001,County Commissioner,001,REP,Caryn Abbott,448,31,35,8,374
+Worcester,001-001,State's Attorney,,REP,Kris Heiser,443,32,38,7,366
+Worcester,001-001,Clerk Circuit Court,,REP,Susan Richardson Braniecki,440,32,35,7,366
+Worcester,001-001,Register of Wills,,REP,Terri Delaney Westcott,434,32,35,7,360
+Worcester,001-001,Judge Orphans' Court,,REP,Mike Diffendal,379,30,34,7,308
+Worcester,001-001,Judge Orphans' Court,,REP,Linda M. Hess,373,31,30,6,306
+Worcester,001-001,Judge Orphans' Court,,REP,Cheryl Jacobs,359,30,27,7,295
+Worcester,001-001,Sheriff,,REP,Jeffrey C. Buhrt,85,2,8,4,71
+Worcester,001-001,Sheriff,,REP,Matthew Crisafulli,449,30,46,7,366
+Worcester,001-001,REP Cent Committee,,REP,Thomas A. Babcock,222,21,23,3,175
+Worcester,001-001,REP Cent Committee,,REP,Beverly J. Bigler,147,13,13,1,120
+Worcester,001-001,REP Cent Committee,,REP,Anita Chandler,174,17,17,4,136
+Worcester,001-001,REP Cent Committee,,REP,Sophia Christian,147,15,10,3,119
+Worcester,001-001,REP Cent Committee,,REP,M. Penny Evans,159,20,16,4,119
+Worcester,001-001,REP Cent Committee,,REP,Wanda Lynn Gray,128,12,8,2,106
+Worcester,001-001,REP Cent Committee,,REP,"Willard Dale Hall, Jr.",246,17,36,5,188
+Worcester,001-001,REP Cent Committee,,REP,Andrew J. Hobbs,201,21,20,5,155
+Worcester,001-001,REP Cent Committee,,REP,Jana D. Hobbs,176,17,15,4,140
+Worcester,001-001,REP Cent Committee,,REP,Susan H. Ostrowski,176,14,15,7,140
+Worcester,001-001,REP Cent Committee,,REP,Jenny E. Porch,131,13,13,5,100
+Worcester,001-001,REP Cent Committee,,REP,Elizabeth Rodier,121,14,8,5,94
+Worcester,001-001,REP Cent Committee,,REP,Gail L. Schuler,140,9,18,3,110
+Worcester,001-001,REP Cent Committee,,REP,Carl B. Smith,154,10,23,5,116
+Worcester,001-001,REP Cent Committee,,REP,Harry W. Wimbrow,263,16,33,6,208
+Worcester,001-002,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,124,10,8,4,102
+Worcester,001-002,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",2,1,0,0,1
+Worcester,001-002,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,21,1,1,1,18
+Worcester,001-002,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,2,1,0,0,1
+Worcester,001-002,Comptroller,,REP,Barry Glassman,112,9,7,3,93
+Worcester,001-002,Attorney General,,REP,Michael Anthony Peroutka,89,3,6,1,79
+Worcester,001-002,Attorney General,,REP,Jim Shalleck,32,5,2,2,23
+Worcester,001-002,U.S. Senator,,REP,Chris Chaffee,44,2,4,0,38
+Worcester,001-002,U.S. Senator,,REP,George Davis,10,0,1,1,8
+Worcester,001-002,U.S. Senator,,REP,Nnabu Eze,2,0,0,0,2
+Worcester,001-002,U.S. Senator,,REP,Lorie R. Friend,26,0,0,1,25
+Worcester,001-002,U.S. Senator,,REP,Reba A. Hawkins,2,0,1,0,1
+Worcester,001-002,U.S. Senator,,REP,Jon McGreevey,2,0,0,0,2
+Worcester,001-002,U.S. Senator,,REP,Joseph Perez,13,1,0,0,12
+Worcester,001-002,U.S. Senator,,REP,Todd A. Puglisi,3,1,1,0,1
+Worcester,001-002,U.S. Senator,,REP,James Tarantin,10,3,1,1,5
+Worcester,001-002,U.S. Senator,,REP,John Thormann,10,3,0,1,6
+Worcester,001-002,U.S. Congress,01,REP,Andy Harris,136,13,8,4,111
+Worcester,001-002,State Senator,38,REP,Mary Beth Carozza,135,11,10,5,109
+Worcester,001-002,House of Delegates,38A,REP,Charles James Otto,126,11,9,3,103
+Worcester,001-002,County Commissioner,001,REP,Caryn Abbott,125,10,8,4,103
+Worcester,001-002,State's Attorney,,REP,Kris Heiser,126,11,9,3,103
+Worcester,001-002,Clerk Circuit Court,,REP,Susan Richardson Braniecki,128,10,8,3,107
+Worcester,001-002,Register of Wills,,REP,Terri Delaney Westcott,123,10,8,3,102
+Worcester,001-002,Judge Orphans' Court,,REP,Mike Diffendal,105,10,7,3,85
+Worcester,001-002,Judge Orphans' Court,,REP,Linda M. Hess,101,9,8,3,81
+Worcester,001-002,Judge Orphans' Court,,REP,Cheryl Jacobs,97,7,7,3,80
+Worcester,001-002,Sheriff,,REP,Jeffrey C. Buhrt,35,6,0,0,29
+Worcester,001-002,Sheriff,,REP,Matthew Crisafulli,116,7,10,5,94
+Worcester,001-002,REP Cent Committee,,REP,Thomas A. Babcock,75,5,7,2,61
+Worcester,001-002,REP Cent Committee,,REP,Beverly J. Bigler,50,4,5,0,41
+Worcester,001-002,REP Cent Committee,,REP,Anita Chandler,47,2,3,0,42
+Worcester,001-002,REP Cent Committee,,REP,Sophia Christian,40,5,5,1,29
+Worcester,001-002,REP Cent Committee,,REP,M. Penny Evans,50,4,3,0,43
+Worcester,001-002,REP Cent Committee,,REP,Wanda Lynn Gray,46,4,3,0,39
+Worcester,001-002,REP Cent Committee,,REP,"Willard Dale Hall, Jr.",51,1,4,0,46
+Worcester,001-002,REP Cent Committee,,REP,Andrew J. Hobbs,61,3,5,1,52
+Worcester,001-002,REP Cent Committee,,REP,Jana D. Hobbs,45,3,4,1,37
+Worcester,001-002,REP Cent Committee,,REP,Susan H. Ostrowski,36,1,4,1,30
+Worcester,001-002,REP Cent Committee,,REP,Jenny E. Porch,47,3,2,2,40
+Worcester,001-002,REP Cent Committee,,REP,Elizabeth Rodier,27,2,3,1,21
+Worcester,001-002,REP Cent Committee,,REP,Gail L. Schuler,28,0,7,2,19
+Worcester,001-002,REP Cent Committee,,REP,Carl B. Smith,62,5,6,2,49
+Worcester,001-002,REP Cent Committee,,REP,Harry W. Wimbrow,64,6,8,0,50
+Worcester,002-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,39,4,0,0,35
+Worcester,002-001,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",0,0,0,0,0
+Worcester,002-001,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,8,0,1,0,7
+Worcester,002-001,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,0,0,0,0,0
+Worcester,002-001,Comptroller,,REP,Barry Glassman,30,3,0,0,27
+Worcester,002-001,Attorney General,,REP,Michael Anthony Peroutka,26,3,0,0,23
+Worcester,002-001,Attorney General,,REP,Jim Shalleck,13,1,1,0,11
+Worcester,002-001,U.S. Senator,,REP,Chris Chaffee,12,2,0,0,10
+Worcester,002-001,U.S. Senator,,REP,George Davis,3,0,0,0,3
+Worcester,002-001,U.S. Senator,,REP,Nnabu Eze,1,0,0,0,1
+Worcester,002-001,U.S. Senator,,REP,Lorie R. Friend,6,0,1,0,5
+Worcester,002-001,U.S. Senator,,REP,Reba A. Hawkins,2,0,0,0,2
+Worcester,002-001,U.S. Senator,,REP,Jon McGreevey,3,2,0,0,1
+Worcester,002-001,U.S. Senator,,REP,Joseph Perez,4,0,0,0,4
+Worcester,002-001,U.S. Senator,,REP,Todd A. Puglisi,0,0,0,0,0
+Worcester,002-001,U.S. Senator,,REP,James Tarantin,1,0,0,0,1
+Worcester,002-001,U.S. Senator,,REP,John Thormann,4,0,0,0,4
+Worcester,002-001,U.S. Congress,01,REP,Andy Harris,39,3,1,0,35
+Worcester,002-001,State Senator,38,REP,Mary Beth Carozza,37,3,1,0,33
+Worcester,002-001,House of Delegates,38A,REP,Charles James Otto,30,3,1,0,26
+Worcester,002-001,State's Attorney,,REP,Kris Heiser,32,3,1,0,28
+Worcester,002-001,Clerk Circuit Court,,REP,Susan Richardson Braniecki,31,3,1,0,27
+Worcester,002-001,Register of Wills,,REP,Terri Delaney Westcott,30,3,1,0,26
+Worcester,002-001,Judge Orphans' Court,,REP,Mike Diffendal,26,3,1,0,22
+Worcester,002-001,Judge Orphans' Court,,REP,Linda M. Hess,26,3,0,0,23
+Worcester,002-001,Judge Orphans' Court,,REP,Cheryl Jacobs,26,3,0,0,23
+Worcester,002-001,Sheriff,,REP,Jeffrey C. Buhrt,17,2,1,0,14
+Worcester,002-001,Sheriff,,REP,Matthew Crisafulli,31,2,0,0,29
+Worcester,002-001,REP Cent Committee,,REP,Thomas A. Babcock,17,2,0,0,15
+Worcester,002-001,REP Cent Committee,,REP,Beverly J. Bigler,15,2,0,0,13
+Worcester,002-001,REP Cent Committee,,REP,Anita Chandler,12,2,0,0,10
+Worcester,002-001,REP Cent Committee,,REP,Sophia Christian,12,2,0,0,10
+Worcester,002-001,REP Cent Committee,,REP,M. Penny Evans,8,1,0,0,7
+Worcester,002-001,REP Cent Committee,,REP,Wanda Lynn Gray,11,3,0,0,8
+Worcester,002-001,REP Cent Committee,,REP,"Willard Dale Hall, Jr.",12,2,0,0,10
+Worcester,002-001,REP Cent Committee,,REP,Andrew J. Hobbs,17,2,1,0,14
+Worcester,002-001,REP Cent Committee,,REP,Jana D. Hobbs,13,3,0,0,10
+Worcester,002-001,REP Cent Committee,,REP,Susan H. Ostrowski,13,2,0,0,11
+Worcester,002-001,REP Cent Committee,,REP,Jenny E. Porch,8,0,0,0,8
+Worcester,002-001,REP Cent Committee,,REP,Elizabeth Rodier,9,2,0,0,7
+Worcester,002-001,REP Cent Committee,,REP,Gail L. Schuler,7,2,0,0,5
+Worcester,002-001,REP Cent Committee,,REP,Carl B. Smith,14,2,0,0,12
+Worcester,002-001,REP Cent Committee,,REP,Harry W. Wimbrow,16,0,0,0,16
+Worcester,002-002,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,57,6,3,6,42
+Worcester,002-002,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",3,0,0,1,2
+Worcester,002-002,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,22,6,4,1,11
+Worcester,002-002,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,0,0,0,0,0
+Worcester,002-002,Comptroller,,REP,Barry Glassman,57,9,4,8,36
+Worcester,002-002,Attorney General,,REP,Michael Anthony Peroutka,41,6,3,4,28
+Worcester,002-002,Attorney General,,REP,Jim Shalleck,26,3,2,5,16
+Worcester,002-002,U.S. Senator,,REP,Chris Chaffee,22,2,1,4,15
+Worcester,002-002,U.S. Senator,,REP,George Davis,6,0,0,2,4
+Worcester,002-002,U.S. Senator,,REP,Nnabu Eze,4,0,0,0,4
+Worcester,002-002,U.S. Senator,,REP,Lorie R. Friend,7,0,2,0,5
+Worcester,002-002,U.S. Senator,,REP,Reba A. Hawkins,4,0,0,1,3
+Worcester,002-002,U.S. Senator,,REP,Jon McGreevey,3,1,0,1,1
+Worcester,002-002,U.S. Senator,,REP,Joseph Perez,7,1,0,0,6
+Worcester,002-002,U.S. Senator,,REP,Todd A. Puglisi,3,0,0,0,3
+Worcester,002-002,U.S. Senator,,REP,James Tarantin,9,3,0,0,6
+Worcester,002-002,U.S. Senator,,REP,John Thormann,5,1,1,1,2
+Worcester,002-002,U.S. Congress,01,REP,Andy Harris,68,11,4,7,46
+Worcester,002-002,State Senator,38,REP,Mary Beth Carozza,66,12,4,8,42
+Worcester,002-002,House of Delegates,38A,REP,Charles James Otto,66,11,3,7,45
+Worcester,002-002,State's Attorney,,REP,Kris Heiser,64,11,4,8,41
+Worcester,002-002,Clerk Circuit Court,,REP,Susan Richardson Braniecki,66,11,5,8,42
+Worcester,002-002,Register of Wills,,REP,Terri Delaney Westcott,68,11,4,8,45
+Worcester,002-002,Judge Orphans' Court,,REP,Mike Diffendal,53,11,2,7,33
+Worcester,002-002,Judge Orphans' Court,,REP,Linda M. Hess,47,10,3,6,28
+Worcester,002-002,Judge Orphans' Court,,REP,Cheryl Jacobs,44,7,2,7,28
+Worcester,002-002,Sheriff,,REP,Jeffrey C. Buhrt,20,2,3,3,12
+Worcester,002-002,Sheriff,,REP,Matthew Crisafulli,60,10,4,6,40
+Worcester,002-002,REP Cent Committee,,REP,Thomas A. Babcock,32,5,1,3,23
+Worcester,002-002,REP Cent Committee,,REP,Beverly J. Bigler,20,1,1,3,15
+Worcester,002-002,REP Cent Committee,,REP,Anita Chandler,27,4,2,4,17
+Worcester,002-002,REP Cent Committee,,REP,Sophia Christian,21,1,1,3,16
+Worcester,002-002,REP Cent Committee,,REP,M. Penny Evans,27,8,2,3,14
+Worcester,002-002,REP Cent Committee,,REP,Wanda Lynn Gray,21,2,1,3,15
+Worcester,002-002,REP Cent Committee,,REP,"Willard Dale Hall, Jr.",21,5,1,3,12
+Worcester,002-002,REP Cent Committee,,REP,Andrew J. Hobbs,18,4,0,3,11
+Worcester,002-002,REP Cent Committee,,REP,Jana D. Hobbs,17,5,1,2,9
+Worcester,002-002,REP Cent Committee,,REP,Susan H. Ostrowski,14,3,0,2,9
+Worcester,002-002,REP Cent Committee,,REP,Jenny E. Porch,25,4,0,5,16
+Worcester,002-002,REP Cent Committee,,REP,Elizabeth Rodier,15,3,1,3,8
+Worcester,002-002,REP Cent Committee,,REP,Gail L. Schuler,15,0,1,4,10
+Worcester,002-002,REP Cent Committee,,REP,Carl B. Smith,27,4,1,3,19
+Worcester,002-002,REP Cent Committee,,REP,Harry W. Wimbrow,33,8,0,2,23
+Worcester,002-003,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,55,8,7,0,40
+Worcester,002-003,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",1,0,0,0,1
+Worcester,002-003,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,15,5,3,0,7
+Worcester,002-003,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,0,0,0,0,0
+Worcester,002-003,Comptroller,,REP,Barry Glassman,49,10,9,0,30
+Worcester,002-003,Attorney General,,REP,Michael Anthony Peroutka,28,4,7,0,17
+Worcester,002-003,Attorney General,,REP,Jim Shalleck,22,5,2,0,15
+Worcester,002-003,U.S. Senator,,REP,Chris Chaffee,16,1,5,0,10
+Worcester,002-003,U.S. Senator,,REP,George Davis,7,1,1,0,5
+Worcester,002-003,U.S. Senator,,REP,Nnabu Eze,0,0,0,0,0
+Worcester,002-003,U.S. Senator,,REP,Lorie R. Friend,5,2,0,0,3
+Worcester,002-003,U.S. Senator,,REP,Reba A. Hawkins,4,0,0,0,4
+Worcester,002-003,U.S. Senator,,REP,Jon McGreevey,3,0,1,0,2
+Worcester,002-003,U.S. Senator,,REP,Joseph Perez,4,2,0,0,2
+Worcester,002-003,U.S. Senator,,REP,Todd A. Puglisi,1,0,0,0,1
+Worcester,002-003,U.S. Senator,,REP,James Tarantin,1,0,0,0,1
+Worcester,002-003,U.S. Senator,,REP,John Thormann,8,4,1,0,3
+Worcester,002-003,U.S. Congress,01,REP,Andy Harris,61,11,12,0,38
+Worcester,002-003,State Senator,38,REP,Mary Beth Carozza,64,12,12,0,40
+Worcester,002-003,House of Delegates,38A,REP,Charles James Otto,54,11,10,0,33
+Worcester,002-003,State's Attorney,,REP,Kris Heiser,57,12,10,0,35
+Worcester,002-003,Clerk Circuit Court,,REP,Susan Richardson Braniecki,57,12,11,0,34
+Worcester,002-003,Register of Wills,,REP,Terri Delaney Westcott,56,12,10,0,34
+Worcester,002-003,Judge Orphans' Court,,REP,Mike Diffendal,40,9,8,0,23
+Worcester,002-003,Judge Orphans' Court,,REP,Linda M. Hess,41,10,8,0,23
+Worcester,002-003,Judge Orphans' Court,,REP,Cheryl Jacobs,37,9,8,0,20
+Worcester,002-003,Sheriff,,REP,Jeffrey C. Buhrt,6,0,0,0,6
+Worcester,002-003,Sheriff,,REP,Matthew Crisafulli,64,13,12,0,39
+Worcester,002-003,REP Cent Committee,,REP,Thomas A. Babcock,28,5,3,0,20
+Worcester,002-003,REP Cent Committee,,REP,Beverly J. Bigler,15,4,2,0,9
+Worcester,002-003,REP Cent Committee,,REP,Anita Chandler,19,4,3,0,12
+Worcester,002-003,REP Cent Committee,,REP,Sophia Christian,11,4,1,0,6
+Worcester,002-003,REP Cent Committee,,REP,M. Penny Evans,11,3,3,0,5
+Worcester,002-003,REP Cent Committee,,REP,Wanda Lynn Gray,18,1,6,0,11
+Worcester,002-003,REP Cent Committee,,REP,"Willard Dale Hall, Jr.",17,8,1,0,8
+Worcester,002-003,REP Cent Committee,,REP,Andrew J. Hobbs,13,3,1,0,9
+Worcester,002-003,REP Cent Committee,,REP,Jana D. Hobbs,14,5,1,0,8
+Worcester,002-003,REP Cent Committee,,REP,Susan H. Ostrowski,18,3,2,0,13
+Worcester,002-003,REP Cent Committee,,REP,Jenny E. Porch,22,6,2,0,14
+Worcester,002-003,REP Cent Committee,,REP,Elizabeth Rodier,10,2,1,0,7
+Worcester,002-003,REP Cent Committee,,REP,Gail L. Schuler,16,6,2,0,8
+Worcester,002-003,REP Cent Committee,,REP,Carl B. Smith,15,3,4,0,8
+Worcester,002-003,REP Cent Committee,,REP,Harry W. Wimbrow,29,6,4,0,19
+Worcester,002-004,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,16,8,2,3,3
+Worcester,002-004,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",0,0,0,0,0
+Worcester,002-004,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,8,2,0,1,5
+Worcester,002-004,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,1,1,0,0,0
+Worcester,002-004,Comptroller,,REP,Barry Glassman,18,11,0,2,5
+Worcester,002-004,Attorney General,,REP,Michael Anthony Peroutka,15,6,1,3,5
+Worcester,002-004,Attorney General,,REP,Jim Shalleck,9,5,0,1,3
+Worcester,002-004,U.S. Senator,,REP,Chris Chaffee,2,0,0,1,1
+Worcester,002-004,U.S. Senator,,REP,George Davis,4,1,0,1,2
+Worcester,002-004,U.S. Senator,,REP,Nnabu Eze,0,0,0,0,0
+Worcester,002-004,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Worcester,002-004,U.S. Senator,,REP,Reba A. Hawkins,4,4,0,0,0
+Worcester,002-004,U.S. Senator,,REP,Jon McGreevey,3,1,1,1,0
+Worcester,002-004,U.S. Senator,,REP,Joseph Perez,2,0,0,1,1
+Worcester,002-004,U.S. Senator,,REP,Todd A. Puglisi,3,1,0,0,2
+Worcester,002-004,U.S. Senator,,REP,James Tarantin,4,4,0,0,0
+Worcester,002-004,U.S. Senator,,REP,John Thormann,2,0,0,0,2
+Worcester,002-004,U.S. Congress,01,REP,Andy Harris,24,11,2,6,5
+Worcester,002-004,State Senator,38,REP,Mary Beth Carozza,25,12,2,4,7
+Worcester,002-004,House of Delegates,38C,REP,Wayne A. Hartman,24,12,2,5,5
+Worcester,002-004,State's Attorney,,REP,Kris Heiser,22,12,1,4,5
+Worcester,002-004,Clerk Circuit Court,,REP,Susan Richardson Braniecki,20,12,0,3,5
+Worcester,002-004,Register of Wills,,REP,Terri Delaney Westcott,22,12,0,3,7
+Worcester,002-004,Judge Orphans' Court,,REP,Mike Diffendal,16,11,0,1,4
+Worcester,002-004,Judge Orphans' Court,,REP,Linda M. Hess,16,10,0,1,5
+Worcester,002-004,Judge Orphans' Court,,REP,Cheryl Jacobs,15,9,0,1,5
+Worcester,002-004,Sheriff,,REP,Jeffrey C. Buhrt,8,5,0,1,2
+Worcester,002-004,Sheriff,,REP,Matthew Crisafulli,18,7,2,4,5
+Worcester,002-004,REP Cent Committee,,REP,Thomas A. Babcock,12,5,0,1,6
+Worcester,002-004,REP Cent Committee,,REP,Beverly J. Bigler,8,3,2,1,2
+Worcester,002-004,REP Cent Committee,,REP,Anita Chandler,8,3,1,2,2
+Worcester,002-004,REP Cent Committee,,REP,Sophia Christian,9,5,0,1,3
+Worcester,002-004,REP Cent Committee,,REP,M. Penny Evans,8,4,2,1,1
+Worcester,002-004,REP Cent Committee,,REP,Wanda Lynn Gray,5,3,0,0,2
+Worcester,002-004,REP Cent Committee,,REP,"Willard Dale Hall, Jr.",11,4,1,1,5
+Worcester,002-004,REP Cent Committee,,REP,Andrew J. Hobbs,12,4,1,2,5
+Worcester,002-004,REP Cent Committee,,REP,Jana D. Hobbs,9,4,1,2,2
+Worcester,002-004,REP Cent Committee,,REP,Susan H. Ostrowski,12,8,0,1,3
+Worcester,002-004,REP Cent Committee,,REP,Jenny E. Porch,6,2,1,1,2
+Worcester,002-004,REP Cent Committee,,REP,Elizabeth Rodier,8,2,2,1,3
+Worcester,002-004,REP Cent Committee,,REP,Gail L. Schuler,8,4,1,2,1
+Worcester,002-004,REP Cent Committee,,REP,Carl B. Smith,7,2,0,1,4
+Worcester,002-004,REP Cent Committee,,REP,Harry W. Wimbrow,14,7,1,1,5
+Worcester,002-005,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,61,16,4,0,41
+Worcester,002-005,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",1,0,0,0,1
+Worcester,002-005,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,35,4,7,0,24
+Worcester,002-005,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,1,0,0,0,1
+Worcester,002-005,Comptroller,,REP,Barry Glassman,75,17,7,0,51
+Worcester,002-005,Attorney General,,REP,Michael Anthony Peroutka,51,11,4,0,36
+Worcester,002-005,Attorney General,,REP,Jim Shalleck,34,7,6,0,21
+Worcester,002-005,U.S. Senator,,REP,Chris Chaffee,17,2,2,0,13
+Worcester,002-005,U.S. Senator,,REP,George Davis,5,0,1,0,4
+Worcester,002-005,U.S. Senator,,REP,Nnabu Eze,2,1,0,0,1
+Worcester,002-005,U.S. Senator,,REP,Lorie R. Friend,11,1,0,0,10
+Worcester,002-005,U.S. Senator,,REP,Reba A. Hawkins,4,1,0,0,3
+Worcester,002-005,U.S. Senator,,REP,Jon McGreevey,6,2,1,0,3
+Worcester,002-005,U.S. Senator,,REP,Joseph Perez,7,2,2,0,3
+Worcester,002-005,U.S. Senator,,REP,Todd A. Puglisi,2,1,0,0,1
+Worcester,002-005,U.S. Senator,,REP,James Tarantin,9,3,2,0,4
+Worcester,002-005,U.S. Senator,,REP,John Thormann,14,5,0,0,9
+Worcester,002-005,U.S. Congress,01,REP,Andy Harris,85,17,8,0,60
+Worcester,002-005,State Senator,38,REP,Mary Beth Carozza,84,17,9,0,58
+Worcester,002-005,House of Delegates,38A,REP,Charles James Otto,75,16,8,0,51
+Worcester,002-005,State's Attorney,,REP,Kris Heiser,78,15,9,0,54
+Worcester,002-005,Clerk Circuit Court,,REP,Susan Richardson Braniecki,77,15,8,0,54
+Worcester,002-005,Register of Wills,,REP,Terri Delaney Westcott,74,15,8,0,51
+Worcester,002-005,Judge Orphans' Court,,REP,Mike Diffendal,65,15,7,0,43
+Worcester,002-005,Judge Orphans' Court,,REP,Linda M. Hess,59,15,6,0,38
+Worcester,002-005,Judge Orphans' Court,,REP,Cheryl Jacobs,61,16,7,0,38
+Worcester,002-005,Sheriff,,REP,Jeffrey C. Buhrt,11,2,2,0,7
+Worcester,002-005,Sheriff,,REP,Matthew Crisafulli,84,18,8,0,58
+Worcester,002-005,REP Cent Committee,,REP,Thomas A. Babcock,45,10,5,0,30
+Worcester,002-005,REP Cent Committee,,REP,Beverly J. Bigler,24,7,2,0,15
+Worcester,002-005,REP Cent Committee,,REP,Anita Chandler,27,7,3,0,17
+Worcester,002-005,REP Cent Committee,,REP,Sophia Christian,29,8,4,0,17
+Worcester,002-005,REP Cent Committee,,REP,M. Penny Evans,32,9,2,0,21
+Worcester,002-005,REP Cent Committee,,REP,Wanda Lynn Gray,17,4,2,0,11
+Worcester,002-005,REP Cent Committee,,REP,"Willard Dale Hall, Jr.",35,10,5,0,20
+Worcester,002-005,REP Cent Committee,,REP,Andrew J. Hobbs,34,6,3,0,25
+Worcester,002-005,REP Cent Committee,,REP,Jana D. Hobbs,33,8,4,0,21
+Worcester,002-005,REP Cent Committee,,REP,Susan H. Ostrowski,30,7,1,0,22
+Worcester,002-005,REP Cent Committee,,REP,Jenny E. Porch,18,5,4,0,9
+Worcester,002-005,REP Cent Committee,,REP,Elizabeth Rodier,26,5,2,0,19
+Worcester,002-005,REP Cent Committee,,REP,Gail L. Schuler,29,10,4,0,15
+Worcester,002-005,REP Cent Committee,,REP,Carl B. Smith,26,9,5,0,12
+Worcester,002-005,REP Cent Committee,,REP,Harry W. Wimbrow,58,14,6,0,38
+Worcester,003-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,305,31,19,6,249
+Worcester,003-001,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",20,1,11,2,6
+Worcester,003-001,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,208,19,21,8,160
+Worcester,003-001,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,8,1,2,1,4
+Worcester,003-001,Comptroller,,REP,Barry Glassman,425,44,46,16,319
+Worcester,003-001,Attorney General,,REP,Michael Anthony Peroutka,253,25,19,8,201
+Worcester,003-001,Attorney General,,REP,Jim Shalleck,181,23,25,7,126
+Worcester,003-001,U.S. Senator,,REP,Chris Chaffee,126,11,16,3,96
+Worcester,003-001,U.S. Senator,,REP,George Davis,44,3,6,3,32
+Worcester,003-001,U.S. Senator,,REP,Nnabu Eze,12,0,1,0,11
+Worcester,003-001,U.S. Senator,,REP,Lorie R. Friend,40,2,3,1,34
+Worcester,003-001,U.S. Senator,,REP,Reba A. Hawkins,27,4,3,0,20
+Worcester,003-001,U.S. Senator,,REP,Jon McGreevey,22,2,0,1,19
+Worcester,003-001,U.S. Senator,,REP,Joseph Perez,29,3,2,0,24
+Worcester,003-001,U.S. Senator,,REP,Todd A. Puglisi,38,5,5,3,25
+Worcester,003-001,U.S. Senator,,REP,James Tarantin,56,8,5,4,39
+Worcester,003-001,U.S. Senator,,REP,John Thormann,49,9,3,1,36
+Worcester,003-001,U.S. Congress,01,REP,Andy Harris,471,50,44,15,362
+Worcester,003-001,State Senator,38,REP,Mary Beth Carozza,491,50,50,16,375
+Worcester,003-001,House of Delegates,38C,REP,Wayne A. Hartman,467,49,50,16,352
+Worcester,003-001,County Commissioner,003,REP,Eric Fiori,185,10,12,3,160
+Worcester,003-001,County Commissioner,003,REP,Thomas L. Gulyas,118,14,15,4,85
+Worcester,003-001,County Commissioner,003,REP,Shawn Anthony Kotwica,96,10,10,2,74
+Worcester,003-001,County Commissioner,003,REP,Tim VanVonno,145,19,16,4,106
+Worcester,003-001,State's Attorney,,REP,Kris Heiser,455,50,48,14,343
+Worcester,003-001,Clerk Circuit Court,,REP,Susan Richardson Braniecki,456,50,49,15,342
+Worcester,003-001,Register of Wills,,REP,Terri Delaney Westcott,433,49,45,14,325
+Worcester,003-001,Judge Orphans' Court,,REP,Mike Diffendal,383,41,37,13,292
+Worcester,003-001,Judge Orphans' Court,,REP,Linda M. Hess,346,38,31,12,265
+Worcester,003-001,Judge Orphans' Court,,REP,Cheryl Jacobs,325,40,30,11,244
+Worcester,003-001,Sheriff,,REP,Jeffrey C. Buhrt,51,9,7,1,34
+Worcester,003-001,Sheriff,,REP,Matthew Crisafulli,488,44,45,15,384
+Worcester,003-001,REP Cent Committee,,REP,Thomas A. Babcock,230,26,21,10,173
+Worcester,003-001,REP Cent Committee,,REP,Beverly J. Bigler,175,22,17,8,128
+Worcester,003-001,REP Cent Committee,,REP,Anita Chandler,182,19,18,7,138
+Worcester,003-001,REP Cent Committee,,REP,Sophia Christian,156,18,14,5,119
+Worcester,003-001,REP Cent Committee,,REP,M. Penny Evans,136,14,13,7,102
+Worcester,003-001,REP Cent Committee,,REP,Wanda Lynn Gray,106,10,13,3,80
+Worcester,003-001,REP Cent Committee,,REP,"Willard Dale Hall, Jr.",175,24,20,8,123
+Worcester,003-001,REP Cent Committee,,REP,Andrew J. Hobbs,178,21,24,10,123
+Worcester,003-001,REP Cent Committee,,REP,Jana D. Hobbs,107,10,10,6,81
+Worcester,003-001,REP Cent Committee,,REP,Susan H. Ostrowski,195,26,18,10,141
+Worcester,003-001,REP Cent Committee,,REP,Jenny E. Porch,87,9,5,1,72
+Worcester,003-001,REP Cent Committee,,REP,Elizabeth Rodier,130,18,13,8,91
+Worcester,003-001,REP Cent Committee,,REP,Gail L. Schuler,145,21,18,8,98
+Worcester,003-001,REP Cent Committee,,REP,Carl B. Smith,112,18,9,9,76
+Worcester,003-001,REP Cent Committee,,REP,Harry W. Wimbrow,241,25,24,12,180
+Worcester,003-002,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,210,25,22,5,158
+Worcester,003-002,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",9,3,3,0,3
+Worcester,003-002,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,136,28,27,2,79
+Worcester,003-002,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,4,1,2,0,1
+Worcester,003-002,Comptroller,,REP,Barry Glassman,267,39,44,5,179
+Worcester,003-002,Attorney General,,REP,Michael Anthony Peroutka,180,27,24,3,126
+Worcester,003-002,Attorney General,,REP,Jim Shalleck,108,14,16,2,76
+Worcester,003-002,U.S. Senator,,REP,Chris Chaffee,71,13,7,1,50
+Worcester,003-002,U.S. Senator,,REP,George Davis,24,3,7,0,14
+Worcester,003-002,U.S. Senator,,REP,Nnabu Eze,9,2,1,0,6
+Worcester,003-002,U.S. Senator,,REP,Lorie R. Friend,36,5,5,0,26
+Worcester,003-002,U.S. Senator,,REP,Reba A. Hawkins,13,2,0,0,11
+Worcester,003-002,U.S. Senator,,REP,Jon McGreevey,18,0,4,1,13
+Worcester,003-002,U.S. Senator,,REP,Joseph Perez,18,4,4,1,9
+Worcester,003-002,U.S. Senator,,REP,Todd A. Puglisi,31,1,3,2,25
+Worcester,003-002,U.S. Senator,,REP,James Tarantin,29,5,6,0,18
+Worcester,003-002,U.S. Senator,,REP,John Thormann,26,2,5,0,19
+Worcester,003-002,U.S. Congress,01,REP,Andy Harris,305,47,43,5,210
+Worcester,003-002,State Senator,38,REP,Mary Beth Carozza,314,50,49,5,210
+Worcester,003-002,House of Delegates,38C,REP,Wayne A. Hartman,290,47,45,5,193
+Worcester,003-002,County Commissioner,003,REP,Eric Fiori,91,16,10,1,64
+Worcester,003-002,County Commissioner,003,REP,Thomas L. Gulyas,121,22,29,3,67
+Worcester,003-002,County Commissioner,003,REP,Shawn Anthony Kotwica,24,0,2,0,22
+Worcester,003-002,County Commissioner,003,REP,Tim VanVonno,118,22,11,2,83
+Worcester,003-002,State's Attorney,,REP,Kris Heiser,288,44,44,6,194
+Worcester,003-002,Clerk Circuit Court,,REP,Susan Richardson Braniecki,287,43,43,5,196
+Worcester,003-002,Register of Wills,,REP,Terri Delaney Westcott,274,39,41,5,189
+Worcester,003-002,Judge Orphans' Court,,REP,Mike Diffendal,261,40,42,2,177
+Worcester,003-002,Judge Orphans' Court,,REP,Linda M. Hess,225,29,37,3,156
+Worcester,003-002,Judge Orphans' Court,,REP,Cheryl Jacobs,216,29,36,4,147
+Worcester,003-002,Sheriff,,REP,Jeffrey C. Buhrt,29,6,5,0,18
+Worcester,003-002,Sheriff,,REP,Matthew Crisafulli,319,52,47,6,214
+Worcester,003-002,REP Cent Committee,,REP,Thomas A. Babcock,137,20,19,1,97
+Worcester,003-002,REP Cent Committee,,REP,Beverly J. Bigler,113,17,21,1,74
+Worcester,003-002,REP Cent Committee,,REP,Anita Chandler,112,15,18,1,78
+Worcester,003-002,REP Cent Committee,,REP,Sophia Christian,107,12,18,1,76
+Worcester,003-002,REP Cent Committee,,REP,M. Penny Evans,95,17,17,2,59
+Worcester,003-002,REP Cent Committee,,REP,Wanda Lynn Gray,90,13,12,3,62
+Worcester,003-002,REP Cent Committee,,REP,"Willard Dale Hall, Jr.",114,19,21,2,72
+Worcester,003-002,REP Cent Committee,,REP,Andrew J. Hobbs,101,16,17,1,67
+Worcester,003-002,REP Cent Committee,,REP,Jana D. Hobbs,76,13,15,1,47
+Worcester,003-002,REP Cent Committee,,REP,Susan H. Ostrowski,134,22,21,1,90
+Worcester,003-002,REP Cent Committee,,REP,Jenny E. Porch,73,9,12,1,51
+Worcester,003-002,REP Cent Committee,,REP,Elizabeth Rodier,104,16,20,1,67
+Worcester,003-002,REP Cent Committee,,REP,Gail L. Schuler,100,15,16,1,68
+Worcester,003-002,REP Cent Committee,,REP,Carl B. Smith,70,13,9,0,48
+Worcester,003-002,REP Cent Committee,,REP,Harry W. Wimbrow,167,29,17,2,119
+Worcester,003-003,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,82,12,10,5,55
+Worcester,003-003,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",5,2,0,0,3
+Worcester,003-003,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,69,17,8,2,42
+Worcester,003-003,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,1,1,0,0,0
+Worcester,003-003,Comptroller,,REP,Barry Glassman,119,27,16,6,70
+Worcester,003-003,Attorney General,,REP,Michael Anthony Peroutka,61,12,4,3,42
+Worcester,003-003,Attorney General,,REP,Jim Shalleck,66,14,9,4,39
+Worcester,003-003,U.S. Senator,,REP,Chris Chaffee,36,6,3,3,24
+Worcester,003-003,U.S. Senator,,REP,George Davis,14,0,6,1,7
+Worcester,003-003,U.S. Senator,,REP,Nnabu Eze,15,5,0,1,9
+Worcester,003-003,U.S. Senator,,REP,Lorie R. Friend,10,4,2,0,4
+Worcester,003-003,U.S. Senator,,REP,Reba A. Hawkins,5,3,2,0,0
+Worcester,003-003,U.S. Senator,,REP,Jon McGreevey,6,1,0,1,4
+Worcester,003-003,U.S. Senator,,REP,Joseph Perez,8,2,0,1,5
+Worcester,003-003,U.S. Senator,,REP,Todd A. Puglisi,7,1,1,0,5
+Worcester,003-003,U.S. Senator,,REP,James Tarantin,16,3,0,0,13
+Worcester,003-003,U.S. Senator,,REP,John Thormann,13,2,1,0,10
+Worcester,003-003,U.S. Congress,01,REP,Andy Harris,128,28,14,6,80
+Worcester,003-003,State Senator,38,REP,Mary Beth Carozza,133,30,15,6,82
+Worcester,003-003,House of Delegates,38A,REP,Charles James Otto,125,28,15,6,76
+Worcester,003-003,County Commissioner,003,REP,Eric Fiori,57,13,8,6,30
+Worcester,003-003,County Commissioner,003,REP,Thomas L. Gulyas,57,13,7,1,36
+Worcester,003-003,County Commissioner,003,REP,Shawn Anthony Kotwica,7,1,0,0,6
+Worcester,003-003,County Commissioner,003,REP,Tim VanVonno,33,5,4,0,24
+Worcester,003-003,State's Attorney,,REP,Kris Heiser,125,29,16,6,74
+Worcester,003-003,Clerk Circuit Court,,REP,Susan Richardson Braniecki,128,29,16,6,77
+Worcester,003-003,Register of Wills,,REP,Terri Delaney Westcott,122,28,16,6,72
+Worcester,003-003,Judge Orphans' Court,,REP,Mike Diffendal,103,24,10,5,64
+Worcester,003-003,Judge Orphans' Court,,REP,Linda M. Hess,104,24,14,5,61
+Worcester,003-003,Judge Orphans' Court,,REP,Cheryl Jacobs,101,22,12,3,64
+Worcester,003-003,Sheriff,,REP,Jeffrey C. Buhrt,20,2,2,1,15
+Worcester,003-003,Sheriff,,REP,Matthew Crisafulli,140,30,17,7,86
+Worcester,003-003,REP Cent Committee,,REP,Thomas A. Babcock,77,17,13,5,42
+Worcester,003-003,REP Cent Committee,,REP,Beverly J. Bigler,41,7,9,0,25
+Worcester,003-003,REP Cent Committee,,REP,Anita Chandler,54,18,5,2,29
+Worcester,003-003,REP Cent Committee,,REP,Sophia Christian,39,10,6,1,22
+Worcester,003-003,REP Cent Committee,,REP,M. Penny Evans,46,10,7,4,25
+Worcester,003-003,REP Cent Committee,,REP,Wanda Lynn Gray,42,12,3,1,26
+Worcester,003-003,REP Cent Committee,,REP,"Willard Dale Hall, Jr.",52,16,6,2,28
+Worcester,003-003,REP Cent Committee,,REP,Andrew J. Hobbs,43,5,6,2,30
+Worcester,003-003,REP Cent Committee,,REP,Jana D. Hobbs,34,9,4,0,21
+Worcester,003-003,REP Cent Committee,,REP,Susan H. Ostrowski,60,18,10,1,31
+Worcester,003-003,REP Cent Committee,,REP,Jenny E. Porch,27,6,2,2,17
+Worcester,003-003,REP Cent Committee,,REP,Elizabeth Rodier,48,15,8,2,23
+Worcester,003-003,REP Cent Committee,,REP,Gail L. Schuler,42,13,4,1,24
+Worcester,003-003,REP Cent Committee,,REP,Carl B. Smith,43,8,7,2,26
+Worcester,003-003,REP Cent Committee,,REP,Harry W. Wimbrow,93,21,13,6,53
+Worcester,004-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,305,39,35,4,227
+Worcester,004-001,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",16,0,5,0,11
+Worcester,004-001,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,119,7,23,1,88
+Worcester,004-001,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,11,3,6,0,2
+Worcester,004-001,Comptroller,,REP,Barry Glassman,357,41,50,4,262
+Worcester,004-001,Attorney General,,REP,Michael Anthony Peroutka,216,27,25,1,163
+Worcester,004-001,Attorney General,,REP,Jim Shalleck,138,17,25,0,96
+Worcester,004-001,U.S. Senator,,REP,Chris Chaffee,95,15,9,1,70
+Worcester,004-001,U.S. Senator,,REP,George Davis,35,2,3,0,30
+Worcester,004-001,U.S. Senator,,REP,Nnabu Eze,11,2,0,0,9
+Worcester,004-001,U.S. Senator,,REP,Lorie R. Friend,52,8,8,0,36
+Worcester,004-001,U.S. Senator,,REP,Reba A. Hawkins,22,3,4,0,15
+Worcester,004-001,U.S. Senator,,REP,Jon McGreevey,11,2,3,1,5
+Worcester,004-001,U.S. Senator,,REP,Joseph Perez,34,4,3,0,27
+Worcester,004-001,U.S. Senator,,REP,Todd A. Puglisi,16,1,3,0,12
+Worcester,004-001,U.S. Senator,,REP,James Tarantin,22,4,3,0,15
+Worcester,004-001,U.S. Senator,,REP,John Thormann,51,3,13,1,34
+Worcester,004-001,U.S. Congress,01,REP,Andy Harris,393,46,53,4,290
+Worcester,004-001,State Senator,38,REP,Mary Beth Carozza,392,47,57,5,283
+Worcester,004-001,House of Delegates,38A,REP,Charles James Otto,384,45,55,5,279
+Worcester,004-001,County Commissioner,004,REP,Nancy K. Bradford,83,12,16,3,52
+Worcester,004-001,County Commissioner,004,REP,"Theodore ""Ted"" J. Elder",71,6,4,1,60
+Worcester,004-001,County Commissioner,004,REP,Jeff McMahon,149,15,22,1,111
+Worcester,004-001,County Commissioner,004,REP,Virgil L. Shockley,162,16,30,1,115
+Worcester,004-001,State's Attorney,,REP,Kris Heiser,379,45,52,4,278
+Worcester,004-001,Clerk Circuit Court,,REP,Susan Richardson Braniecki,378,46,53,3,276
+Worcester,004-001,Register of Wills,,REP,Terri Delaney Westcott,383,46,54,3,280
+Worcester,004-001,Judge Orphans' Court,,REP,Mike Diffendal,301,36,44,2,219
+Worcester,004-001,Judge Orphans' Court,,REP,Linda M. Hess,304,39,43,2,220
+Worcester,004-001,Judge Orphans' Court,,REP,Cheryl Jacobs,284,36,42,1,205
+Worcester,004-001,Sheriff,,REP,Jeffrey C. Buhrt,88,13,13,2,60
+Worcester,004-001,Sheriff,,REP,Matthew Crisafulli,369,34,56,4,275
+Worcester,004-001,REP Cent Committee,,REP,Thomas A. Babcock,188,20,25,3,140
+Worcester,004-001,REP Cent Committee,,REP,Beverly J. Bigler,112,11,27,1,73
+Worcester,004-001,REP Cent Committee,,REP,Anita Chandler,138,14,24,1,99
+Worcester,004-001,REP Cent Committee,,REP,Sophia Christian,101,13,15,1,72
+Worcester,004-001,REP Cent Committee,,REP,M. Penny Evans,136,19,20,1,96
+Worcester,004-001,REP Cent Committee,,REP,Wanda Lynn Gray,148,21,25,2,100
+Worcester,004-001,REP Cent Committee,,REP,"Willard Dale Hall, Jr.",167,24,21,1,121
+Worcester,004-001,REP Cent Committee,,REP,Andrew J. Hobbs,153,20,26,1,106
+Worcester,004-001,REP Cent Committee,,REP,Jana D. Hobbs,122,17,22,1,82
+Worcester,004-001,REP Cent Committee,,REP,Susan H. Ostrowski,134,20,22,2,90
+Worcester,004-001,REP Cent Committee,,REP,Jenny E. Porch,156,23,27,1,105
+Worcester,004-001,REP Cent Committee,,REP,Elizabeth Rodier,100,14,25,2,59
+Worcester,004-001,REP Cent Committee,,REP,Gail L. Schuler,101,9,22,1,69
+Worcester,004-001,REP Cent Committee,,REP,Carl B. Smith,163,17,27,2,117
+Worcester,004-001,REP Cent Committee,,REP,Harry W. Wimbrow,218,26,31,3,158
+Worcester,004-002,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,92,25,5,1,61
+Worcester,004-002,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",3,0,0,0,3
+Worcester,004-002,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,55,14,3,0,38
+Worcester,004-002,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,2,0,0,0,2
+Worcester,004-002,Comptroller,,REP,Barry Glassman,130,33,6,1,90
+Worcester,004-002,Attorney General,,REP,Michael Anthony Peroutka,70,18,5,0,47
+Worcester,004-002,Attorney General,,REP,Jim Shalleck,65,15,2,1,47
+Worcester,004-002,U.S. Senator,,REP,Chris Chaffee,31,6,1,1,23
+Worcester,004-002,U.S. Senator,,REP,George Davis,12,1,0,0,11
+Worcester,004-002,U.S. Senator,,REP,Nnabu Eze,8,4,2,0,2
+Worcester,004-002,U.S. Senator,,REP,Lorie R. Friend,14,3,0,0,11
+Worcester,004-002,U.S. Senator,,REP,Reba A. Hawkins,6,3,1,0,2
+Worcester,004-002,U.S. Senator,,REP,Jon McGreevey,8,2,0,0,6
+Worcester,004-002,U.S. Senator,,REP,Joseph Perez,10,3,0,0,7
+Worcester,004-002,U.S. Senator,,REP,Todd A. Puglisi,8,2,0,0,6
+Worcester,004-002,U.S. Senator,,REP,James Tarantin,13,5,1,0,7
+Worcester,004-002,U.S. Senator,,REP,John Thormann,21,4,1,0,16
+Worcester,004-002,U.S. Congress,01,REP,Andy Harris,139,33,8,1,97
+Worcester,004-002,State Senator,38,REP,Mary Beth Carozza,138,34,7,1,96
+Worcester,004-002,House of Delegates,38A,REP,Charles James Otto,130,30,7,1,92
+Worcester,004-002,County Commissioner,004,REP,Nancy K. Bradford,57,15,3,1,38
+Worcester,004-002,County Commissioner,004,REP,"Theodore ""Ted"" J. Elder",33,9,4,0,20
+Worcester,004-002,County Commissioner,004,REP,Jeff McMahon,31,9,2,0,20
+Worcester,004-002,County Commissioner,004,REP,Virgil L. Shockley,31,6,0,0,25
+Worcester,004-002,State's Attorney,,REP,Kris Heiser,135,35,6,1,93
+Worcester,004-002,Clerk Circuit Court,,REP,Susan Richardson Braniecki,135,34,8,1,92
+Worcester,004-002,Register of Wills,,REP,Terri Delaney Westcott,132,34,7,1,90
+Worcester,004-002,Judge Orphans' Court,,REP,Mike Diffendal,110,26,5,1,78
+Worcester,004-002,Judge Orphans' Court,,REP,Linda M. Hess,102,24,6,1,71
+Worcester,004-002,Judge Orphans' Court,,REP,Cheryl Jacobs,111,28,5,1,77
+Worcester,004-002,Sheriff,,REP,Jeffrey C. Buhrt,10,2,2,1,5
+Worcester,004-002,Sheriff,,REP,Matthew Crisafulli,141,36,7,0,98
+Worcester,004-002,REP Cent Committee,,REP,Thomas A. Babcock,83,23,3,1,56
+Worcester,004-002,REP Cent Committee,,REP,Beverly J. Bigler,48,15,3,1,29
+Worcester,004-002,REP Cent Committee,,REP,Anita Chandler,52,12,2,1,37
+Worcester,004-002,REP Cent Committee,,REP,Sophia Christian,43,13,3,1,26
+Worcester,004-002,REP Cent Committee,,REP,M. Penny Evans,43,14,2,1,26
+Worcester,004-002,REP Cent Committee,,REP,Wanda Lynn Gray,54,13,3,1,37
+Worcester,004-002,REP Cent Committee,,REP,"Willard Dale Hall, Jr.",46,15,2,1,28
+Worcester,004-002,REP Cent Committee,,REP,Andrew J. Hobbs,57,16,3,1,37
+Worcester,004-002,REP Cent Committee,,REP,Jana D. Hobbs,40,12,5,1,22
+Worcester,004-002,REP Cent Committee,,REP,Susan H. Ostrowski,57,13,4,0,40
+Worcester,004-002,REP Cent Committee,,REP,Jenny E. Porch,33,9,3,0,21
+Worcester,004-002,REP Cent Committee,,REP,Elizabeth Rodier,49,13,2,0,34
+Worcester,004-002,REP Cent Committee,,REP,Gail L. Schuler,43,13,4,0,26
+Worcester,004-002,REP Cent Committee,,REP,Carl B. Smith,35,10,2,0,23
+Worcester,004-002,REP Cent Committee,,REP,Harry W. Wimbrow,95,31,6,0,58
+Worcester,004-003,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,44,9,3,0,32
+Worcester,004-003,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",3,1,1,0,1
+Worcester,004-003,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,20,4,2,0,14
+Worcester,004-003,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,1,0,1,0,0
+Worcester,004-003,Comptroller,,REP,Barry Glassman,59,13,8,0,38
+Worcester,004-003,Attorney General,,REP,Michael Anthony Peroutka,39,6,4,0,29
+Worcester,004-003,Attorney General,,REP,Jim Shalleck,23,7,3,0,13
+Worcester,004-003,U.S. Senator,,REP,Chris Chaffee,9,0,1,0,8
+Worcester,004-003,U.S. Senator,,REP,George Davis,5,1,1,0,3
+Worcester,004-003,U.S. Senator,,REP,Nnabu Eze,5,2,0,0,3
+Worcester,004-003,U.S. Senator,,REP,Lorie R. Friend,7,2,1,0,4
+Worcester,004-003,U.S. Senator,,REP,Reba A. Hawkins,4,1,1,0,2
+Worcester,004-003,U.S. Senator,,REP,Jon McGreevey,6,0,0,0,6
+Worcester,004-003,U.S. Senator,,REP,Joseph Perez,3,0,1,0,2
+Worcester,004-003,U.S. Senator,,REP,Todd A. Puglisi,3,0,0,0,3
+Worcester,004-003,U.S. Senator,,REP,James Tarantin,6,4,2,0,0
+Worcester,004-003,U.S. Senator,,REP,John Thormann,13,3,0,0,10
+Worcester,004-003,U.S. Congress,01,REP,Andy Harris,62,13,8,0,41
+Worcester,004-003,State Senator,38,REP,Mary Beth Carozza,64,13,8,0,43
+Worcester,004-003,House of Delegates,38C,REP,Wayne A. Hartman,61,13,8,0,40
+Worcester,004-003,County Commissioner,004,REP,Nancy K. Bradford,26,3,3,0,20
+Worcester,004-003,County Commissioner,004,REP,"Theodore ""Ted"" J. Elder",23,8,2,0,13
+Worcester,004-003,County Commissioner,004,REP,Jeff McMahon,7,3,0,0,4
+Worcester,004-003,County Commissioner,004,REP,Virgil L. Shockley,15,0,4,0,11
+Worcester,004-003,State's Attorney,,REP,Kris Heiser,61,13,8,0,40
+Worcester,004-003,Clerk Circuit Court,,REP,Susan Richardson Braniecki,63,13,8,0,42
+Worcester,004-003,Register of Wills,,REP,Terri Delaney Westcott,62,13,8,0,41
+Worcester,004-003,Judge Orphans' Court,,REP,Mike Diffendal,54,13,7,0,34
+Worcester,004-003,Judge Orphans' Court,,REP,Linda M. Hess,52,12,6,0,34
+Worcester,004-003,Judge Orphans' Court,,REP,Cheryl Jacobs,52,12,5,0,35
+Worcester,004-003,Sheriff,,REP,Jeffrey C. Buhrt,11,3,0,0,8
+Worcester,004-003,Sheriff,,REP,Matthew Crisafulli,59,11,9,0,39
+Worcester,004-003,REP Cent Committee,,REP,Thomas A. Babcock,35,10,2,0,23
+Worcester,004-003,REP Cent Committee,,REP,Beverly J. Bigler,22,8,2,0,12
+Worcester,004-003,REP Cent Committee,,REP,Anita Chandler,24,5,3,0,16
+Worcester,004-003,REP Cent Committee,,REP,Sophia Christian,18,3,4,0,11
+Worcester,004-003,REP Cent Committee,,REP,M. Penny Evans,24,8,3,0,13
+Worcester,004-003,REP Cent Committee,,REP,Wanda Lynn Gray,25,7,4,0,14
+Worcester,004-003,REP Cent Committee,,REP,"Willard Dale Hall, Jr.",35,8,4,0,23
+Worcester,004-003,REP Cent Committee,,REP,Andrew J. Hobbs,24,4,2,0,18
+Worcester,004-003,REP Cent Committee,,REP,Jana D. Hobbs,16,4,2,0,10
+Worcester,004-003,REP Cent Committee,,REP,Susan H. Ostrowski,28,9,3,0,16
+Worcester,004-003,REP Cent Committee,,REP,Jenny E. Porch,12,0,4,0,8
+Worcester,004-003,REP Cent Committee,,REP,Elizabeth Rodier,20,7,1,0,12
+Worcester,004-003,REP Cent Committee,,REP,Gail L. Schuler,19,7,1,0,11
+Worcester,004-003,REP Cent Committee,,REP,Carl B. Smith,19,2,0,0,17
+Worcester,004-003,REP Cent Committee,,REP,Harry W. Wimbrow,52,11,6,0,35
+Worcester,004-004,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,159,17,10,2,130
+Worcester,004-004,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",2,0,0,0,2
+Worcester,004-004,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,57,7,9,3,38
+Worcester,004-004,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,4,0,1,0,3
+Worcester,004-004,Comptroller,,REP,Barry Glassman,181,23,14,2,142
+Worcester,004-004,Attorney General,,REP,Michael Anthony Peroutka,118,17,11,3,87
+Worcester,004-004,Attorney General,,REP,Jim Shalleck,79,5,6,1,67
+Worcester,004-004,U.S. Senator,,REP,Chris Chaffee,50,7,3,2,38
+Worcester,004-004,U.S. Senator,,REP,George Davis,29,1,1,0,27
+Worcester,004-004,U.S. Senator,,REP,Nnabu Eze,9,0,1,0,8
+Worcester,004-004,U.S. Senator,,REP,Lorie R. Friend,17,4,1,0,12
+Worcester,004-004,U.S. Senator,,REP,Reba A. Hawkins,19,0,2,1,16
+Worcester,004-004,U.S. Senator,,REP,Jon McGreevey,6,0,0,0,6
+Worcester,004-004,U.S. Senator,,REP,Joseph Perez,13,1,1,0,11
+Worcester,004-004,U.S. Senator,,REP,Todd A. Puglisi,16,4,3,0,9
+Worcester,004-004,U.S. Senator,,REP,James Tarantin,14,4,0,0,10
+Worcester,004-004,U.S. Senator,,REP,John Thormann,21,2,5,0,14
+Worcester,004-004,U.S. Congress,01,REP,Andy Harris,200,25,17,4,154
+Worcester,004-004,State Senator,38,REP,Mary Beth Carozza,207,25,18,4,160
+Worcester,004-004,House of Delegates,38C,REP,Wayne A. Hartman,198,25,17,4,152
+Worcester,004-004,County Commissioner,004,REP,Nancy K. Bradford,55,3,3,3,46
+Worcester,004-004,County Commissioner,004,REP,"Theodore ""Ted"" J. Elder",112,16,12,2,82
+Worcester,004-004,County Commissioner,004,REP,Jeff McMahon,32,3,3,0,26
+Worcester,004-004,County Commissioner,004,REP,Virgil L. Shockley,25,3,2,0,20
+Worcester,004-004,State's Attorney,,REP,Kris Heiser,195,25,16,3,151
+Worcester,004-004,Clerk Circuit Court,,REP,Susan Richardson Braniecki,194,25,15,3,151
+Worcester,004-004,Register of Wills,,REP,Terri Delaney Westcott,191,25,15,4,147
+Worcester,004-004,Judge Orphans' Court,,REP,Mike Diffendal,156,22,12,3,119
+Worcester,004-004,Judge Orphans' Court,,REP,Linda M. Hess,156,23,13,3,117
+Worcester,004-004,Judge Orphans' Court,,REP,Cheryl Jacobs,150,22,11,3,114
+Worcester,004-004,Sheriff,,REP,Jeffrey C. Buhrt,31,3,2,1,25
+Worcester,004-004,Sheriff,,REP,Matthew Crisafulli,190,22,17,5,146
+Worcester,004-004,REP Cent Committee,,REP,Thomas A. Babcock,140,19,11,2,108
+Worcester,004-004,REP Cent Committee,,REP,Beverly J. Bigler,79,12,8,0,59
+Worcester,004-004,REP Cent Committee,,REP,Anita Chandler,68,5,5,1,57
+Worcester,004-004,REP Cent Committee,,REP,Sophia Christian,59,7,4,2,46
+Worcester,004-004,REP Cent Committee,,REP,M. Penny Evans,66,11,5,1,49
+Worcester,004-004,REP Cent Committee,,REP,Wanda Lynn Gray,110,17,9,3,81
+Worcester,004-004,REP Cent Committee,,REP,"Willard Dale Hall, Jr.",85,13,10,2,60
+Worcester,004-004,REP Cent Committee,,REP,Andrew J. Hobbs,82,10,7,3,62
+Worcester,004-004,REP Cent Committee,,REP,Jana D. Hobbs,64,9,5,1,49
+Worcester,004-004,REP Cent Committee,,REP,Susan H. Ostrowski,79,12,10,2,55
+Worcester,004-004,REP Cent Committee,,REP,Jenny E. Porch,51,7,5,1,38
+Worcester,004-004,REP Cent Committee,,REP,Elizabeth Rodier,60,11,7,1,41
+Worcester,004-004,REP Cent Committee,,REP,Gail L. Schuler,49,4,5,1,39
+Worcester,004-004,REP Cent Committee,,REP,Carl B. Smith,71,9,9,1,52
+Worcester,004-004,REP Cent Committee,,REP,Harry W. Wimbrow,150,15,13,2,120
+Worcester,005-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,317,48,50,2,217
+Worcester,005-001,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",13,4,3,0,6
+Worcester,005-001,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,209,40,49,6,114
+Worcester,005-001,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,7,0,4,0,3
+Worcester,005-001,Comptroller,,REP,Barry Glassman,432,75,88,7,262
+Worcester,005-001,Attorney General,,REP,Michael Anthony Peroutka,285,48,44,2,191
+Worcester,005-001,Attorney General,,REP,Jim Shalleck,177,28,46,4,99
+Worcester,005-001,U.S. Senator,,REP,Chris Chaffee,92,16,12,0,64
+Worcester,005-001,U.S. Senator,,REP,George Davis,29,8,12,0,9
+Worcester,005-001,U.S. Senator,,REP,Nnabu Eze,25,3,8,0,14
+Worcester,005-001,U.S. Senator,,REP,Lorie R. Friend,72,6,7,0,59
+Worcester,005-001,U.S. Senator,,REP,Reba A. Hawkins,25,5,5,1,14
+Worcester,005-001,U.S. Senator,,REP,Jon McGreevey,18,3,2,1,12
+Worcester,005-001,U.S. Senator,,REP,Joseph Perez,29,7,6,0,16
+Worcester,005-001,U.S. Senator,,REP,Todd A. Puglisi,31,3,9,0,19
+Worcester,005-001,U.S. Senator,,REP,James Tarantin,54,16,7,2,29
+Worcester,005-001,U.S. Senator,,REP,John Thormann,74,9,17,0,48
+Worcester,005-001,U.S. Congress,01,REP,Andy Harris,466,86,87,8,285
+Worcester,005-001,State Senator,38,REP,Mary Beth Carozza,494,86,101,9,298
+Worcester,005-001,House of Delegates,38C,REP,Wayne A. Hartman,463,80,93,9,281
+Worcester,005-001,County Commissioner,005,REP,Chip Bertino,356,68,85,6,197
+Worcester,005-001,County Commissioner,005,REP,Grant Helvey,175,23,20,1,131
+Worcester,005-001,State's Attorney,,REP,Kris Heiser,454,83,88,8,275
+Worcester,005-001,Clerk Circuit Court,,REP,Susan Richardson Braniecki,442,78,89,6,269
+Worcester,005-001,Register of Wills,,REP,Terri Delaney Westcott,435,76,88,6,265
+Worcester,005-001,Judge Orphans' Court,,REP,Mike Diffendal,381,65,84,6,226
+Worcester,005-001,Judge Orphans' Court,,REP,Linda M. Hess,402,73,88,6,235
+Worcester,005-001,Judge Orphans' Court,,REP,Cheryl Jacobs,378,66,85,6,221
+Worcester,005-001,Sheriff,,REP,Jeffrey C. Buhrt,51,9,9,0,33
+Worcester,005-001,Sheriff,,REP,Matthew Crisafulli,474,81,91,9,293
+Worcester,005-001,REP Cent Committee,,REP,Thomas A. Babcock,226,32,36,1,157
+Worcester,005-001,REP Cent Committee,,REP,Beverly J. Bigler,218,37,39,3,139
+Worcester,005-001,REP Cent Committee,,REP,Anita Chandler,154,33,27,2,92
+Worcester,005-001,REP Cent Committee,,REP,Sophia Christian,187,40,33,0,114
+Worcester,005-001,REP Cent Committee,,REP,M. Penny Evans,138,29,23,1,85
+Worcester,005-001,REP Cent Committee,,REP,Wanda Lynn Gray,144,21,19,1,103
+Worcester,005-001,REP Cent Committee,,REP,"Willard Dale Hall, Jr.",159,33,34,0,92
+Worcester,005-001,REP Cent Committee,,REP,Andrew J. Hobbs,190,27,34,2,127
+Worcester,005-001,REP Cent Committee,,REP,Jana D. Hobbs,131,23,20,1,87
+Worcester,005-001,REP Cent Committee,,REP,Susan H. Ostrowski,272,52,55,3,162
+Worcester,005-001,REP Cent Committee,,REP,Jenny E. Porch,118,21,18,1,78
+Worcester,005-001,REP Cent Committee,,REP,Elizabeth Rodier,193,37,30,2,124
+Worcester,005-001,REP Cent Committee,,REP,Gail L. Schuler,164,37,38,1,88
+Worcester,005-001,REP Cent Committee,,REP,Carl B. Smith,140,23,30,0,87
+Worcester,005-001,REP Cent Committee,,REP,Harry W. Wimbrow,227,42,45,2,138
+Worcester,005-002,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,287,42,24,9,212
+Worcester,005-002,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",22,4,11,0,7
+Worcester,005-002,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,166,19,39,5,103
+Worcester,005-002,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,6,1,1,0,4
+Worcester,005-002,Comptroller,,REP,Barry Glassman,383,49,64,10,260
+Worcester,005-002,Attorney General,,REP,Michael Anthony Peroutka,227,30,22,8,167
+Worcester,005-002,Attorney General,,REP,Jim Shalleck,173,17,39,4,113
+Worcester,005-002,U.S. Senator,,REP,Chris Chaffee,123,16,17,2,88
+Worcester,005-002,U.S. Senator,,REP,George Davis,30,5,5,1,19
+Worcester,005-002,U.S. Senator,,REP,Nnabu Eze,5,0,0,0,5
+Worcester,005-002,U.S. Senator,,REP,Lorie R. Friend,49,8,7,1,33
+Worcester,005-002,U.S. Senator,,REP,Reba A. Hawkins,26,0,4,2,20
+Worcester,005-002,U.S. Senator,,REP,Jon McGreevey,30,8,2,1,19
+Worcester,005-002,U.S. Senator,,REP,Joseph Perez,36,2,8,0,26
+Worcester,005-002,U.S. Senator,,REP,Todd A. Puglisi,20,4,5,0,11
+Worcester,005-002,U.S. Senator,,REP,James Tarantin,44,3,8,1,32
+Worcester,005-002,U.S. Senator,,REP,John Thormann,47,6,8,2,31
+Worcester,005-002,U.S. Congress,01,REP,Andy Harris,412,52,64,11,285
+Worcester,005-002,State Senator,38,REP,Mary Beth Carozza,422,53,69,10,290
+Worcester,005-002,House of Delegates,38C,REP,Wayne A. Hartman,401,48,64,9,280
+Worcester,005-002,County Commissioner,005,REP,Chip Bertino,306,44,53,10,199
+Worcester,005-002,County Commissioner,005,REP,Grant Helvey,163,20,20,1,122
+Worcester,005-002,State's Attorney,,REP,Kris Heiser,390,50,63,9,268
+Worcester,005-002,Clerk Circuit Court,,REP,Susan Richardson Braniecki,389,50,65,8,266
+Worcester,005-002,Register of Wills,,REP,Terri Delaney Westcott,380,48,65,8,259
+Worcester,005-002,Judge Orphans' Court,,REP,Mike Diffendal,335,42,58,6,229
+Worcester,005-002,Judge Orphans' Court,,REP,Linda M. Hess,344,41,60,6,237
+Worcester,005-002,Judge Orphans' Court,,REP,Cheryl Jacobs,320,42,59,6,213
+Worcester,005-002,Sheriff,,REP,Jeffrey C. Buhrt,57,7,8,2,40
+Worcester,005-002,Sheriff,,REP,Matthew Crisafulli,404,59,61,10,274
+Worcester,005-002,REP Cent Committee,,REP,Thomas A. Babcock,198,22,32,4,140
+Worcester,005-002,REP Cent Committee,,REP,Beverly J. Bigler,186,24,26,4,132
+Worcester,005-002,REP Cent Committee,,REP,Anita Chandler,158,18,26,3,111
+Worcester,005-002,REP Cent Committee,,REP,Sophia Christian,149,13,20,2,114
+Worcester,005-002,REP Cent Committee,,REP,M. Penny Evans,129,13,22,2,92
+Worcester,005-002,REP Cent Committee,,REP,Wanda Lynn Gray,119,15,16,2,86
+Worcester,005-002,REP Cent Committee,,REP,"Willard Dale Hall, Jr.",169,22,26,3,118
+Worcester,005-002,REP Cent Committee,,REP,Andrew J. Hobbs,164,22,29,4,109
+Worcester,005-002,REP Cent Committee,,REP,Jana D. Hobbs,111,10,17,3,81
+Worcester,005-002,REP Cent Committee,,REP,Susan H. Ostrowski,226,35,32,5,154
+Worcester,005-002,REP Cent Committee,,REP,Jenny E. Porch,114,12,18,2,82
+Worcester,005-002,REP Cent Committee,,REP,Elizabeth Rodier,162,23,26,3,110
+Worcester,005-002,REP Cent Committee,,REP,Gail L. Schuler,152,17,23,2,110
+Worcester,005-002,REP Cent Committee,,REP,Carl B. Smith,117,14,24,2,77
+Worcester,005-002,REP Cent Committee,,REP,Harry W. Wimbrow,193,19,36,4,134
+Worcester,006-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,335,74,47,6,208
+Worcester,006-001,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",16,5,6,1,4
+Worcester,006-001,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,209,23,53,10,123
+Worcester,006-001,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,6,1,1,0,4
+Worcester,006-001,Comptroller,,REP,Barry Glassman,454,85,81,12,276
+Worcester,006-001,Attorney General,,REP,Michael Anthony Peroutka,286,58,44,8,176
+Worcester,006-001,Attorney General,,REP,Jim Shalleck,184,29,35,7,113
+Worcester,006-001,U.S. Senator,,REP,Chris Chaffee,93,17,18,2,56
+Worcester,006-001,U.S. Senator,,REP,George Davis,25,2,8,0,15
+Worcester,006-001,U.S. Senator,,REP,Nnabu Eze,15,2,1,0,12
+Worcester,006-001,U.S. Senator,,REP,Lorie R. Friend,48,4,5,2,37
+Worcester,006-001,U.S. Senator,,REP,Reba A. Hawkins,29,10,5,1,13
+Worcester,006-001,U.S. Senator,,REP,Jon McGreevey,41,9,10,0,22
+Worcester,006-001,U.S. Senator,,REP,Joseph Perez,28,6,4,0,18
+Worcester,006-001,U.S. Senator,,REP,Todd A. Puglisi,24,2,3,1,18
+Worcester,006-001,U.S. Senator,,REP,James Tarantin,56,18,7,2,29
+Worcester,006-001,U.S. Senator,,REP,John Thormann,96,15,17,4,60
+Worcester,006-001,U.S. Congress,01,REP,Andy Harris,496,91,88,13,304
+Worcester,006-001,State Senator,38,REP,Mary Beth Carozza,500,95,91,13,301
+Worcester,006-001,House of Delegates,38C,REP,Wayne A. Hartman,486,93,88,13,292
+Worcester,006-001,County Commissioner,006,REP,"Richard Allen Addis, Jr.",193,38,25,3,127
+Worcester,006-001,County Commissioner,006,REP,"Madison ""Jim"" Bunting, Jr.",369,63,88,11,207
+Worcester,006-001,State's Attorney,,REP,Kris Heiser,469,88,81,13,287
+Worcester,006-001,Clerk Circuit Court,,REP,Susan Richardson Braniecki,459,89,82,11,277
+Worcester,006-001,Register of Wills,,REP,Terri Delaney Westcott,456,88,81,11,276
+Worcester,006-001,Judge Orphans' Court,,REP,Mike Diffendal,397,84,73,10,230
+Worcester,006-001,Judge Orphans' Court,,REP,Linda M. Hess,410,86,73,8,243
+Worcester,006-001,Judge Orphans' Court,,REP,Cheryl Jacobs,398,76,75,8,239
+Worcester,006-001,Sheriff,,REP,Jeffrey C. Buhrt,53,7,11,1,34
+Worcester,006-001,Sheriff,,REP,Matthew Crisafulli,497,94,95,14,294
+Worcester,006-001,REP Cent Committee,,REP,Thomas A. Babcock,226,41,33,4,148
+Worcester,006-001,REP Cent Committee,,REP,Beverly J. Bigler,219,54,31,4,130
+Worcester,006-001,REP Cent Committee,,REP,Anita Chandler,178,35,27,5,111
+Worcester,006-001,REP Cent Committee,,REP,Sophia Christian,177,41,23,5,108
+Worcester,006-001,REP Cent Committee,,REP,M. Penny Evans,130,25,23,4,78
+Worcester,006-001,REP Cent Committee,,REP,Wanda Lynn Gray,118,27,16,2,73
+Worcester,006-001,REP Cent Committee,,REP,"Willard Dale Hall, Jr.",191,31,36,3,121
+Worcester,006-001,REP Cent Committee,,REP,Andrew J. Hobbs,191,31,33,5,122
+Worcester,006-001,REP Cent Committee,,REP,Jana D. Hobbs,138,25,15,2,96
+Worcester,006-001,REP Cent Committee,,REP,Susan H. Ostrowski,255,58,32,7,158
+Worcester,006-001,REP Cent Committee,,REP,Jenny E. Porch,123,21,17,2,83
+Worcester,006-001,REP Cent Committee,,REP,Elizabeth Rodier,190,54,24,3,109
+Worcester,006-001,REP Cent Committee,,REP,Gail L. Schuler,171,40,17,4,110
+Worcester,006-001,REP Cent Committee,,REP,Carl B. Smith,164,24,32,5,103
+Worcester,006-001,REP Cent Committee,,REP,Harry W. Wimbrow,258,47,38,9,164
+Worcester,006-002,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,100,14,6,2,78
+Worcester,006-002,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",10,6,1,3,0
+Worcester,006-002,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,90,10,26,1,53
+Worcester,006-002,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,3,0,1,0,2
+Worcester,006-002,Comptroller,,REP,Barry Glassman,150,24,23,5,98
+Worcester,006-002,Attorney General,,REP,Michael Anthony Peroutka,98,13,9,4,72
+Worcester,006-002,Attorney General,,REP,Jim Shalleck,65,13,16,1,35
+Worcester,006-002,U.S. Senator,,REP,Chris Chaffee,39,4,9,3,23
+Worcester,006-002,U.S. Senator,,REP,George Davis,13,1,3,0,9
+Worcester,006-002,U.S. Senator,,REP,Nnabu Eze,8,0,0,1,7
+Worcester,006-002,U.S. Senator,,REP,Lorie R. Friend,25,2,1,0,22
+Worcester,006-002,U.S. Senator,,REP,Reba A. Hawkins,13,2,5,0,6
+Worcester,006-002,U.S. Senator,,REP,Jon McGreevey,13,4,1,0,8
+Worcester,006-002,U.S. Senator,,REP,Joseph Perez,6,2,1,0,3
+Worcester,006-002,U.S. Senator,,REP,Todd A. Puglisi,12,2,2,0,8
+Worcester,006-002,U.S. Senator,,REP,James Tarantin,11,1,2,0,8
+Worcester,006-002,U.S. Senator,,REP,John Thormann,20,10,0,1,9
+Worcester,006-002,U.S. Congress,01,REP,Andy Harris,168,24,26,5,113
+Worcester,006-002,State Senator,38,REP,Mary Beth Carozza,176,26,25,6,119
+Worcester,006-002,House of Delegates,38C,REP,Wayne A. Hartman,165,27,24,5,109
+Worcester,006-002,County Commissioner,006,REP,"Richard Allen Addis, Jr.",74,11,12,1,50
+Worcester,006-002,County Commissioner,006,REP,"Madison ""Jim"" Bunting, Jr.",116,19,17,4,76
+Worcester,006-002,State's Attorney,,REP,Kris Heiser,162,27,24,5,106
+Worcester,006-002,Clerk Circuit Court,,REP,Susan Richardson Braniecki,161,28,22,5,106
+Worcester,006-002,Register of Wills,,REP,Terri Delaney Westcott,157,27,22,5,103
+Worcester,006-002,Judge Orphans' Court,,REP,Mike Diffendal,141,23,20,5,93
+Worcester,006-002,Judge Orphans' Court,,REP,Linda M. Hess,144,23,21,5,95
+Worcester,006-002,Judge Orphans' Court,,REP,Cheryl Jacobs,141,25,19,5,92
+Worcester,006-002,Sheriff,,REP,Jeffrey C. Buhrt,17,2,2,0,13
+Worcester,006-002,Sheriff,,REP,Matthew Crisafulli,174,28,27,5,114
+Worcester,006-002,REP Cent Committee,,REP,Thomas A. Babcock,89,13,8,5,63
+Worcester,006-002,REP Cent Committee,,REP,Beverly J. Bigler,59,9,11,3,36
+Worcester,006-002,REP Cent Committee,,REP,Anita Chandler,53,10,5,3,35
+Worcester,006-002,REP Cent Committee,,REP,Sophia Christian,54,6,8,3,37
+Worcester,006-002,REP Cent Committee,,REP,M. Penny Evans,45,7,4,3,31
+Worcester,006-002,REP Cent Committee,,REP,Wanda Lynn Gray,46,2,4,0,40
+Worcester,006-002,REP Cent Committee,,REP,"Willard Dale Hall, Jr.",71,17,10,2,42
+Worcester,006-002,REP Cent Committee,,REP,Andrew J. Hobbs,77,11,7,5,54
+Worcester,006-002,REP Cent Committee,,REP,Jana D. Hobbs,57,8,6,0,43
+Worcester,006-002,REP Cent Committee,,REP,Susan H. Ostrowski,57,12,5,3,37
+Worcester,006-002,REP Cent Committee,,REP,Jenny E. Porch,52,10,8,3,31
+Worcester,006-002,REP Cent Committee,,REP,Elizabeth Rodier,43,5,7,0,31
+Worcester,006-002,REP Cent Committee,,REP,Gail L. Schuler,53,7,7,0,39
+Worcester,006-002,REP Cent Committee,,REP,Carl B. Smith,55,9,6,2,38
+Worcester,006-002,REP Cent Committee,,REP,Harry W. Wimbrow,110,18,15,6,71
+Worcester,006-003,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,202,18,25,5,154
+Worcester,006-003,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",10,2,1,0,7
+Worcester,006-003,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,128,8,16,5,99
+Worcester,006-003,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,3,0,0,0,3
+Worcester,006-003,Comptroller,,REP,Barry Glassman,263,20,26,6,211
+Worcester,006-003,Attorney General,,REP,Michael Anthony Peroutka,169,16,13,4,136
+Worcester,006-003,Attorney General,,REP,Jim Shalleck,111,8,20,4,79
+Worcester,006-003,U.S. Senator,,REP,Chris Chaffee,74,5,7,2,60
+Worcester,006-003,U.S. Senator,,REP,George Davis,28,1,4,1,22
+Worcester,006-003,U.S. Senator,,REP,Nnabu Eze,8,1,4,0,3
+Worcester,006-003,U.S. Senator,,REP,Lorie R. Friend,31,2,2,0,27
+Worcester,006-003,U.S. Senator,,REP,Reba A. Hawkins,22,2,3,0,17
+Worcester,006-003,U.S. Senator,,REP,Jon McGreevey,2,0,0,0,2
+Worcester,006-003,U.S. Senator,,REP,Joseph Perez,22,6,2,1,13
+Worcester,006-003,U.S. Senator,,REP,Todd A. Puglisi,21,3,2,1,15
+Worcester,006-003,U.S. Senator,,REP,James Tarantin,21,2,2,1,16
+Worcester,006-003,U.S. Senator,,REP,John Thormann,38,0,9,1,28
+Worcester,006-003,U.S. Congress,01,REP,Andy Harris,285,20,30,7,228
+Worcester,006-003,State Senator,38,REP,Mary Beth Carozza,293,23,29,7,234
+Worcester,006-003,House of Delegates,38C,REP,Wayne A. Hartman,281,22,28,6,225
+Worcester,006-003,County Commissioner,006,REP,"Richard Allen Addis, Jr.",160,16,22,3,119
+Worcester,006-003,County Commissioner,006,REP,"Madison ""Jim"" Bunting, Jr.",192,13,23,7,149
+Worcester,006-003,State's Attorney,,REP,Kris Heiser,273,22,25,7,219
+Worcester,006-003,Clerk Circuit Court,,REP,Susan Richardson Braniecki,275,22,28,7,218
+Worcester,006-003,Register of Wills,,REP,Terri Delaney Westcott,264,22,27,6,209
+Worcester,006-003,Judge Orphans' Court,,REP,Mike Diffendal,226,21,21,6,178
+Worcester,006-003,Judge Orphans' Court,,REP,Linda M. Hess,218,20,23,5,170
+Worcester,006-003,Judge Orphans' Court,,REP,Cheryl Jacobs,214,20,20,6,168
+Worcester,006-003,Sheriff,,REP,Jeffrey C. Buhrt,30,5,6,0,19
+Worcester,006-003,Sheriff,,REP,Matthew Crisafulli,312,24,35,9,244
+Worcester,006-003,REP Cent Committee,,REP,Thomas A. Babcock,155,22,18,5,110
+Worcester,006-003,REP Cent Committee,,REP,Beverly J. Bigler,115,17,15,5,78
+Worcester,006-003,REP Cent Committee,,REP,Anita Chandler,103,14,9,2,78
+Worcester,006-003,REP Cent Committee,,REP,Sophia Christian,86,8,11,5,62
+Worcester,006-003,REP Cent Committee,,REP,M. Penny Evans,106,9,9,3,85
+Worcester,006-003,REP Cent Committee,,REP,Wanda Lynn Gray,137,16,21,2,98
+Worcester,006-003,REP Cent Committee,,REP,"Willard Dale Hall, Jr.",115,8,14,2,91
+Worcester,006-003,REP Cent Committee,,REP,Andrew J. Hobbs,121,12,10,4,95
+Worcester,006-003,REP Cent Committee,,REP,Jana D. Hobbs,97,8,10,1,78
+Worcester,006-003,REP Cent Committee,,REP,Susan H. Ostrowski,114,13,12,3,86
+Worcester,006-003,REP Cent Committee,,REP,Jenny E. Porch,74,6,9,4,55
+Worcester,006-003,REP Cent Committee,,REP,Elizabeth Rodier,100,13,13,2,72
+Worcester,006-003,REP Cent Committee,,REP,Gail L. Schuler,100,10,13,3,74
+Worcester,006-003,REP Cent Committee,,REP,Carl B. Smith,73,8,13,2,50
+Worcester,006-003,REP Cent Committee,,REP,Harry W. Wimbrow,173,18,19,6,130
+Worcester,007-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,352,22,73,13,244
+Worcester,007-001,Governor / Lt. Governor,,REP,"Robin Ficker and LeRoy F. Yegge, Jr.",9,0,5,0,4
+Worcester,007-001,Governor / Lt. Governor,,REP,Kelly Schulz and Jeff Woolford,292,27,72,10,183
+Worcester,007-001,Governor / Lt. Governor,,REP,Joe Werner and Minh Thanh Luong,7,0,5,0,2
+Worcester,007-001,Comptroller,,REP,Barry Glassman,500,38,117,13,332
+Worcester,007-001,Attorney General,,REP,Michael Anthony Peroutka,312,17,58,11,226
+Worcester,007-001,Attorney General,,REP,Jim Shalleck,239,24,70,5,140
+Worcester,007-001,U.S. Senator,,REP,Chris Chaffee,119,11,27,6,75
+Worcester,007-001,U.S. Senator,,REP,George Davis,41,3,13,1,24
+Worcester,007-001,U.S. Senator,,REP,Nnabu Eze,18,2,3,0,13
+Worcester,007-001,U.S. Senator,,REP,Lorie R. Friend,71,5,21,1,44
+Worcester,007-001,U.S. Senator,,REP,Reba A. Hawkins,33,3,11,2,17
+Worcester,007-001,U.S. Senator,,REP,Jon McGreevey,34,2,13,0,19
+Worcester,007-001,U.S. Senator,,REP,Joseph Perez,41,3,5,0,33
+Worcester,007-001,U.S. Senator,,REP,Todd A. Puglisi,44,0,5,3,36
+Worcester,007-001,U.S. Senator,,REP,James Tarantin,48,6,9,0,33
+Worcester,007-001,U.S. Senator,,REP,John Thormann,104,9,20,4,71
+Worcester,007-001,U.S. Congress,01,REP,Andy Harris,528,40,114,14,360
+Worcester,007-001,State Senator,38,REP,Mary Beth Carozza,562,42,124,13,383
+Worcester,007-001,House of Delegates,38C,REP,Wayne A. Hartman,534,41,122,13,358
+Worcester,007-001,County Commissioner,007,REP,Joseph M. Mitrecic,510,37,118,11,344
+Worcester,007-001,State's Attorney,,REP,Kris Heiser,523,39,121,9,354
+Worcester,007-001,Clerk Circuit Court,,REP,Susan Richardson Braniecki,508,40,119,9,340
+Worcester,007-001,Register of Wills,,REP,Terri Delaney Westcott,495,39,117,9,330
+Worcester,007-001,Judge Orphans' Court,,REP,Mike Diffendal,438,35,102,9,292
+Worcester,007-001,Judge Orphans' Court,,REP,Linda M. Hess,438,33,104,9,292
+Worcester,007-001,Judge Orphans' Court,,REP,Cheryl Jacobs,431,35,97,9,290
+Worcester,007-001,Sheriff,,REP,Jeffrey C. Buhrt,91,2,26,3,60
+Worcester,007-001,Sheriff,,REP,Matthew Crisafulli,519,45,112,11,351
+Worcester,007-001,REP Cent Committee,,REP,Thomas A. Babcock,268,13,67,4,184
+Worcester,007-001,REP Cent Committee,,REP,Beverly J. Bigler,215,19,41,4,151
+Worcester,007-001,REP Cent Committee,,REP,Anita Chandler,230,18,48,7,157
+Worcester,007-001,REP Cent Committee,,REP,Sophia Christian,230,21,42,5,162
+Worcester,007-001,REP Cent Committee,,REP,M. Penny Evans,188,12,35,4,137
+Worcester,007-001,REP Cent Committee,,REP,Wanda Lynn Gray,168,18,31,4,115
+Worcester,007-001,REP Cent Committee,,REP,"Willard Dale Hall, Jr.",214,13,52,4,145
+Worcester,007-001,REP Cent Committee,,REP,Andrew J. Hobbs,215,11,57,4,143
+Worcester,007-001,REP Cent Committee,,REP,Jana D. Hobbs,176,17,38,6,115
+Worcester,007-001,REP Cent Committee,,REP,Susan H. Ostrowski,269,20,50,4,195
+Worcester,007-001,REP Cent Committee,,REP,Jenny E. Porch,146,13,29,1,103
+Worcester,007-001,REP Cent Committee,,REP,Elizabeth Rodier,197,19,40,5,133
+Worcester,007-001,REP Cent Committee,,REP,Gail L. Schuler,210,14,53,5,138
+Worcester,007-001,REP Cent Committee,,REP,Carl B. Smith,189,6,46,3,134
+Worcester,007-001,REP Cent Committee,,REP,Harry W. Wimbrow,284,12,76,5,191

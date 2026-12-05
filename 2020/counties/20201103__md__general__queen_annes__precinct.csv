@@ -1,0 +1,639 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Queen Anne's,001-001,President - Vice Pres,,REP,Donald J. Trump,1016,503,96,87,330
+Queen Anne's,001-001,President - Vice Pres,,DEM,Joe Biden,294,87,131,33,43
+Queen Anne's,001-001,President - Vice Pres,,LIB,Jo Jorgensen,16,3,1,2,10
+Queen Anne's,001-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,12,7,3,0,2
+Queen Anne's,001-001,President - Vice Pres,,BAR,Jerome M. Segal,3,1,0,0,2
+Queen Anne's,001-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Queen Anne's,001-001,President - Vice Pres,,BOT,Other Write-Ins,2,0,1,0,1
+Queen Anne's,001-001,Representative in Congress,01,REP,Andy Harris,1015,505,106,70,334
+Queen Anne's,001-001,Representative in Congress,01,DEM,Mia Mason,270,87,111,30,42
+Queen Anne's,001-001,Representative in Congress,01,BOT,Other Write-Ins,2,1,0,0,1
+Queen Anne's,001-001,Judge of the Circuit Court,02,BOT,Carla Lynn Knight,974,474,148,59,293
+Queen Anne's,001-001,Judge of the Circuit Court,02,BOT,Other Write-Ins,3,1,0,0,2
+Queen Anne's,001-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,879,423,132,68,256
+Queen Anne's,001-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,146,62,11,15,58
+Queen Anne's,001-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,900,433,131,67,269
+Queen Anne's,001-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,126,53,12,22,39
+Queen Anne's,001-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,885,422,129,66,268
+Queen Anne's,001-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,127,58,14,16,39
+Queen Anne's,001-001,Board of Education,002,NON,Richard Dick Smith,911,449,140,52,270
+Queen Anne's,001-001,Board of Education,002,NON,Other Write-Ins,30,12,4,2,12
+Queen Anne's,001-001,Board of Education,003,NON,Helen Bennett,208,88,9,10,101
+Queen Anne's,001-001,Board of Education,003,NON,Buffy Cromwell,36,19,4,4,9
+Queen Anne's,001-001,Board of Education,003,NON,Pamela Turner-Tingle,83,39,11,7,26
+Queen Anne's,001-001,Board of Education,003,NON,Other Write-Ins,47,26,2,8,11
+Queen Anne's,001-001,Board of Education,004,NON,Mark Anderson,27,18,2,2,5
+Queen Anne's,001-001,Board of Education,004,NON,Sean Foley,30,13,0,2,15
+Queen Anne's,001-001,Board of Education,004,NON,Nikki Kennedy,86,41,12,8,25
+Queen Anne's,001-001,Board of Education,004,NON,Schif Schifanelli,181,77,9,5,90
+Queen Anne's,001-001,Board of Education,004,NON,Other Write-Ins,39,22,2,5,10
+Queen Anne's,002-001,President - Vice Pres,,REP,Donald J. Trump,1595,759,241,29,566
+Queen Anne's,002-001,President - Vice Pres,,DEM,Joe Biden,932,261,517,34,120
+Queen Anne's,002-001,President - Vice Pres,,LIB,Jo Jorgensen,32,9,9,0,14
+Queen Anne's,002-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,17,9,2,0,6
+Queen Anne's,002-001,President - Vice Pres,,BAR,Jerome M. Segal,5,3,1,0,1
+Queen Anne's,002-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,UNF,Gloria La Riva,1,0,0,1,0
+Queen Anne's,002-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Queen Anne's,002-001,President - Vice Pres,,BOT,Other Write-Ins,12,3,7,0,2
+Queen Anne's,002-001,Representative in Congress,01,REP,Andy Harris,1627,774,264,28,561
+Queen Anne's,002-001,Representative in Congress,01,DEM,Mia Mason,896,254,484,33,125
+Queen Anne's,002-001,Representative in Congress,01,BOT,Other Write-Ins,2,0,1,0,1
+Queen Anne's,002-001,Judge of the Circuit Court,02,BOT,Carla Lynn Knight,2011,837,550,49,575
+Queen Anne's,002-001,Judge of the Circuit Court,02,BOT,Other Write-Ins,17,4,8,1,4
+Queen Anne's,002-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,1759,734,506,43,476
+Queen Anne's,002-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,288,117,71,7,93
+Queen Anne's,002-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1788,737,511,37,503
+Queen Anne's,002-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,248,107,61,11,69
+Queen Anne's,002-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,1787,742,513,39,493
+Queen Anne's,002-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,241,97,66,10,68
+Queen Anne's,002-001,Board of Education,002,NON,Richard Dick Smith,1806,766,495,42,503
+Queen Anne's,002-001,Board of Education,002,NON,Other Write-Ins,87,41,14,3,29
+Queen Anne's,002-001,Board of Education,003,NON,Helen Bennett,348,152,15,9,172
+Queen Anne's,002-001,Board of Education,003,NON,Buffy Cromwell,39,21,9,0,9
+Queen Anne's,002-001,Board of Education,003,NON,Pamela Turner-Tingle,231,102,79,3,47
+Queen Anne's,002-001,Board of Education,003,NON,Other Write-Ins,103,53,23,2,25
+Queen Anne's,002-001,Board of Education,004,NON,Mark Anderson,52,28,9,0,15
+Queen Anne's,002-001,Board of Education,004,NON,Sean Foley,31,14,3,1,13
+Queen Anne's,002-001,Board of Education,004,NON,Nikki Kennedy,223,83,80,6,54
+Queen Anne's,002-001,Board of Education,004,NON,Schif Schifanelli,285,138,9,4,134
+Queen Anne's,002-001,Board of Education,004,NON,Other Write-Ins,81,40,17,2,22
+Queen Anne's,003-002,President - Vice Pres,,REP,Donald J. Trump,3367,2286,494,77,510
+Queen Anne's,003-002,President - Vice Pres,,DEM,Joe Biden,2012,807,995,82,128
+Queen Anne's,003-002,President - Vice Pres,,LIB,Jo Jorgensen,65,33,16,2,14
+Queen Anne's,003-002,President - Vice Pres,,GRN,Howie Gresham Hawkins,36,18,6,0,12
+Queen Anne's,003-002,President - Vice Pres,,BAR,Jerome M. Segal,12,8,3,0,1
+Queen Anne's,003-002,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,OTH,Brian Carroll,5,3,2,0,0
+Queen Anne's,003-002,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,OTH,Jade Simmons,1,1,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,OTH,Kanye West,2,2,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,UNF,Gloria La Riva,1,1,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Queen Anne's,003-002,President - Vice Pres,,BOT,Other Write-Ins,30,13,10,2,5
+Queen Anne's,003-002,Representative in Congress,01,REP,Andy Harris,3566,2356,576,91,543
+Queen Anne's,003-002,Representative in Congress,01,DEM,Mia Mason,1836,758,891,72,115
+Queen Anne's,003-002,Representative in Congress,01,BOT,Other Write-Ins,5,3,1,0,1
+Queen Anne's,003-002,Judge of the Circuit Court,02,BOT,Carla Lynn Knight,4193,2487,1043,125,538
+Queen Anne's,003-002,Judge of the Circuit Court,02,BOT,Other Write-Ins,46,26,13,1,6
+Queen Anne's,003-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,3680,2185,931,109,455
+Queen Anne's,003-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,553,333,105,23,92
+Queen Anne's,003-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,3675,2200,908,106,461
+Queen Anne's,003-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,506,287,113,24,82
+Queen Anne's,003-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,3742,2230,946,108,458
+Queen Anne's,003-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,494,275,109,22,88
+Queen Anne's,003-002,Board of Education,002,NON,Richard Dick Smith,3669,2199,899,110,461
+Queen Anne's,003-002,Board of Education,002,NON,Other Write-Ins,212,124,45,8,35
+Queen Anne's,003-002,Board of Education,003,NON,Helen Bennett,725,514,51,16,144
+Queen Anne's,003-002,Board of Education,003,NON,Buffy Cromwell,163,105,26,5,27
+Queen Anne's,003-002,Board of Education,003,NON,Pamela Turner-Tingle,530,301,153,12,64
+Queen Anne's,003-002,Board of Education,003,NON,Other Write-Ins,246,155,57,7,27
+Queen Anne's,003-002,Board of Education,004,NON,Mark Anderson,164,105,41,3,15
+Queen Anne's,003-002,Board of Education,004,NON,Sean Foley,89,72,5,3,9
+Queen Anne's,003-002,Board of Education,004,NON,Nikki Kennedy,543,311,151,13,68
+Queen Anne's,003-002,Board of Education,004,NON,Schif Schifanelli,612,444,28,13,127
+Queen Anne's,003-002,Board of Education,004,NON,Other Write-Ins,183,106,46,1,30
+Queen Anne's,004-001,President - Vice Pres,,REP,Donald J. Trump,1417,984,172,42,219
+Queen Anne's,004-001,President - Vice Pres,,DEM,Joe Biden,838,323,433,31,51
+Queen Anne's,004-001,President - Vice Pres,,LIB,Jo Jorgensen,48,21,12,4,11
+Queen Anne's,004-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,15,7,3,0,5
+Queen Anne's,004-001,President - Vice Pres,,BAR,Jerome M. Segal,4,3,0,0,1
+Queen Anne's,004-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,OTH,Kanye West,1,0,1,0,0
+Queen Anne's,004-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Queen Anne's,004-001,President - Vice Pres,,BOT,Other Write-Ins,14,2,9,1,2
+Queen Anne's,004-001,Representative in Congress,01,REP,Andy Harris,1496,998,222,46,230
+Queen Anne's,004-001,Representative in Congress,01,DEM,Mia Mason,765,317,374,24,50
+Queen Anne's,004-001,Representative in Congress,01,BOT,Other Write-Ins,3,1,2,0,0
+Queen Anne's,004-001,Judge of the Circuit Court,02,BOT,Carla Lynn Knight,1638,967,422,51,198
+Queen Anne's,004-001,Judge of the Circuit Court,02,BOT,Other Write-Ins,16,9,6,0,1
+Queen Anne's,004-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,1508,886,390,49,183
+Queen Anne's,004-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,254,161,48,7,38
+Queen Anne's,004-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1512,893,378,48,193
+Queen Anne's,004-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,238,144,58,7,29
+Queen Anne's,004-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,1504,890,385,47,182
+Queen Anne's,004-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,245,147,57,6,35
+Queen Anne's,004-001,Board of Education,002,NON,Richard Dick Smith,1425,841,358,43,183
+Queen Anne's,004-001,Board of Education,002,NON,Other Write-Ins,113,75,20,2,16
+Queen Anne's,004-001,Board of Education,003,NON,Helen Bennett,494,349,45,17,83
+Queen Anne's,004-001,Board of Education,003,NON,Buffy Cromwell,89,49,22,4,14
+Queen Anne's,004-001,Board of Education,003,NON,Pamela Turner-Tingle,282,149,91,5,37
+Queen Anne's,004-001,Board of Education,003,NON,Other Write-Ins,110,79,21,1,9
+Queen Anne's,004-001,Board of Education,004,NON,Mark Anderson,61,34,18,1,8
+Queen Anne's,004-001,Board of Education,004,NON,Sean Foley,56,40,8,0,8
+Queen Anne's,004-001,Board of Education,004,NON,Nikki Kennedy,362,196,102,9,55
+Queen Anne's,004-001,Board of Education,004,NON,Schif Schifanelli,404,301,27,14,62
+Queen Anne's,004-001,Board of Education,004,NON,Other Write-Ins,76,47,22,0,7
+Queen Anne's,004-002,President - Vice Pres,,REP,Donald J. Trump,2698,1798,475,72,353
+Queen Anne's,004-002,President - Vice Pres,,DEM,Joe Biden,1754,702,901,55,96
+Queen Anne's,004-002,President - Vice Pres,,LIB,Jo Jorgensen,59,37,13,2,7
+Queen Anne's,004-002,President - Vice Pres,,GRN,Howie Gresham Hawkins,24,12,7,1,4
+Queen Anne's,004-002,President - Vice Pres,,BAR,Jerome M. Segal,9,7,1,0,1
+Queen Anne's,004-002,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,OTH,Tom Hoefling,1,1,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,OTH,Kanye West,3,2,1,0,0
+Queen Anne's,004-002,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Queen Anne's,004-002,President - Vice Pres,,BOT,Other Write-Ins,29,12,12,1,4
+Queen Anne's,004-002,Representative in Congress,01,REP,Andy Harris,2940,1900,593,78,369
+Queen Anne's,004-002,Representative in Congress,01,DEM,Mia Mason,1540,624,779,49,88
+Queen Anne's,004-002,Representative in Congress,01,BOT,Other Write-Ins,9,2,6,1,0
+Queen Anne's,004-002,Judge of the Circuit Court,02,BOT,Carla Lynn Knight,3261,1902,957,79,323
+Queen Anne's,004-002,Judge of the Circuit Court,02,BOT,Other Write-Ins,40,22,8,2,8
+Queen Anne's,004-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,3025,1753,898,79,295
+Queen Anne's,004-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,488,288,121,8,71
+Queen Anne's,004-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,3051,1769,907,79,296
+Queen Anne's,004-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,428,244,108,9,67
+Queen Anne's,004-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,3018,1755,901,77,285
+Queen Anne's,004-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,448,261,112,7,68
+Queen Anne's,004-002,Board of Education,002,NON,Richard Dick Smith,2846,1656,825,69,296
+Queen Anne's,004-002,Board of Education,002,NON,Other Write-Ins,216,152,32,3,29
+Queen Anne's,004-002,Board of Education,003,NON,Helen Bennett,787,570,85,13,119
+Queen Anne's,004-002,Board of Education,003,NON,Buffy Cromwell,184,130,32,2,20
+Queen Anne's,004-002,Board of Education,003,NON,Pamela Turner-Tingle,433,234,130,13,56
+Queen Anne's,004-002,Board of Education,003,NON,Other Write-Ins,230,158,52,4,16
+Queen Anne's,004-002,Board of Education,004,NON,Mark Anderson,108,64,34,1,9
+Queen Anne's,004-002,Board of Education,004,NON,Sean Foley,80,54,11,4,11
+Queen Anne's,004-002,Board of Education,004,NON,Nikki Kennedy,496,276,141,14,65
+Queen Anne's,004-002,Board of Education,004,NON,Schif Schifanelli,684,519,48,14,103
+Queen Anne's,004-002,Board of Education,004,NON,Other Write-Ins,190,124,42,7,17
+Queen Anne's,004-003,President - Vice Pres,,REP,Donald J. Trump,2163,1461,325,58,319
+Queen Anne's,004-003,President - Vice Pres,,DEM,Joe Biden,1243,434,697,48,64
+Queen Anne's,004-003,President - Vice Pres,,LIB,Jo Jorgensen,56,29,18,1,8
+Queen Anne's,004-003,President - Vice Pres,,GRN,Howie Gresham Hawkins,13,8,3,0,2
+Queen Anne's,004-003,President - Vice Pres,,BAR,Jerome M. Segal,3,3,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,OTH,Kanye West,1,1,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Queen Anne's,004-003,President - Vice Pres,,BOT,Other Write-Ins,29,8,17,0,4
+Queen Anne's,004-003,Representative in Congress,01,REP,Andy Harris,2284,1497,398,56,333
+Queen Anne's,004-003,Representative in Congress,01,DEM,Mia Mason,1132,422,614,43,53
+Queen Anne's,004-003,Representative in Congress,01,BOT,Other Write-Ins,8,3,3,2,0
+Queen Anne's,004-003,Judge of the Circuit Court,02,BOT,Carla Lynn Knight,2481,1433,689,74,285
+Queen Anne's,004-003,Judge of the Circuit Court,02,BOT,Other Write-Ins,34,21,12,1,0
+Queen Anne's,004-003,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,2273,1310,633,70,260
+Queen Anne's,004-003,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,387,228,99,10,50
+Queen Anne's,004-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,2293,1326,641,67,259
+Queen Anne's,004-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,364,212,87,13,52
+Queen Anne's,004-003,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,2259,1301,637,71,250
+Queen Anne's,004-003,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,374,212,96,9,57
+Queen Anne's,004-003,Board of Education,002,NON,Richard Dick Smith,2178,1260,590,65,263
+Queen Anne's,004-003,Board of Education,002,NON,Other Write-Ins,163,111,34,5,13
+Queen Anne's,004-003,Board of Education,003,NON,Helen Bennett,694,501,55,12,126
+Queen Anne's,004-003,Board of Education,003,NON,Buffy Cromwell,104,70,18,3,13
+Queen Anne's,004-003,Board of Education,003,NON,Pamela Turner-Tingle,366,190,132,7,37
+Queen Anne's,004-003,Board of Education,003,NON,Other Write-Ins,147,100,29,3,15
+Queen Anne's,004-003,Board of Education,004,NON,Mark Anderson,91,64,20,1,6
+Queen Anne's,004-003,Board of Education,004,NON,Sean Foley,74,51,11,1,11
+Queen Anne's,004-003,Board of Education,004,NON,Nikki Kennedy,420,228,136,12,44
+Queen Anne's,004-003,Board of Education,004,NON,Schif Schifanelli,629,469,41,12,107
+Queen Anne's,004-003,Board of Education,004,NON,Other Write-Ins,109,68,24,3,14
+Queen Anne's,004-006,President - Vice Pres,,REP,Donald J. Trump,1318,813,206,29,270
+Queen Anne's,004-006,President - Vice Pres,,DEM,Joe Biden,682,247,371,23,41
+Queen Anne's,004-006,President - Vice Pres,,LIB,Jo Jorgensen,22,9,7,1,5
+Queen Anne's,004-006,President - Vice Pres,,GRN,Howie Gresham Hawkins,7,2,4,0,1
+Queen Anne's,004-006,President - Vice Pres,,BAR,Jerome M. Segal,1,1,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Queen Anne's,004-006,President - Vice Pres,,BOT,Other Write-Ins,12,8,2,0,2
+Queen Anne's,004-006,Representative in Congress,01,REP,Andy Harris,1370,818,242,34,276
+Queen Anne's,004-006,Representative in Congress,01,DEM,Mia Mason,619,237,329,20,33
+Queen Anne's,004-006,Representative in Congress,01,BOT,Other Write-Ins,7,3,2,0,2
+Queen Anne's,004-006,Judge of the Circuit Court,02,BOT,Carla Lynn Knight,1436,794,380,33,229
+Queen Anne's,004-006,Judge of the Circuit Court,02,BOT,Other Write-Ins,25,10,9,0,6
+Queen Anne's,004-006,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,1319,723,363,28,205
+Queen Anne's,004-006,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,258,132,62,11,53
+Queen Anne's,004-006,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1319,723,370,28,198
+Queen Anne's,004-006,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,247,131,52,9,55
+Queen Anne's,004-006,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,1322,722,373,27,200
+Queen Anne's,004-006,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,233,130,43,10,50
+Queen Anne's,004-006,Board of Education,002,NON,Richard Dick Smith,1267,699,343,26,199
+Queen Anne's,004-006,Board of Education,002,NON,Other Write-Ins,92,58,16,1,17
+Queen Anne's,004-006,Board of Education,003,NON,Helen Bennett,417,290,28,7,92
+Queen Anne's,004-006,Board of Education,003,NON,Buffy Cromwell,74,43,18,2,11
+Queen Anne's,004-006,Board of Education,003,NON,Pamela Turner-Tingle,168,84,48,3,33
+Queen Anne's,004-006,Board of Education,003,NON,Other Write-Ins,84,54,20,1,9
+Queen Anne's,004-006,Board of Education,004,NON,Mark Anderson,55,33,16,1,5
+Queen Anne's,004-006,Board of Education,004,NON,Sean Foley,37,26,3,2,6
+Queen Anne's,004-006,Board of Education,004,NON,Nikki Kennedy,230,124,62,5,39
+Queen Anne's,004-006,Board of Education,004,NON,Schif Schifanelli,351,258,11,5,77
+Queen Anne's,004-006,Board of Education,004,NON,Other Write-Ins,75,44,20,1,10
+Queen Anne's,005-001,President - Vice Pres,,REP,Donald J. Trump,939,613,176,18,132
+Queen Anne's,005-001,President - Vice Pres,,DEM,Joe Biden,558,194,308,16,40
+Queen Anne's,005-001,President - Vice Pres,,LIB,Jo Jorgensen,21,9,7,1,4
+Queen Anne's,005-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,8,3,3,0,2
+Queen Anne's,005-001,President - Vice Pres,,BAR,Jerome M. Segal,1,0,1,0,0
+Queen Anne's,005-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,OTH,Kanye West,3,1,1,0,1
+Queen Anne's,005-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Queen Anne's,005-001,President - Vice Pres,,BOT,Other Write-Ins,15,4,10,0,1
+Queen Anne's,005-001,Representative in Congress,01,REP,Andy Harris,986,613,216,18,139
+Queen Anne's,005-001,Representative in Congress,01,DEM,Mia Mason,529,200,279,15,35
+Queen Anne's,005-001,Representative in Congress,01,BOT,Other Write-Ins,2,0,2,0,0
+Queen Anne's,005-001,Judge of the Circuit Court,02,BOT,Carla Lynn Knight,1170,638,383,23,126
+Queen Anne's,005-001,Judge of the Circuit Court,02,BOT,Other Write-Ins,17,4,9,0,4
+Queen Anne's,005-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,1056,573,346,20,117
+Queen Anne's,005-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,157,82,47,5,23
+Queen Anne's,005-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1049,567,343,21,118
+Queen Anne's,005-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,140,77,38,3,22
+Queen Anne's,005-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,1085,585,358,21,121
+Queen Anne's,005-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,131,75,35,3,18
+Queen Anne's,005-001,Board of Education,002,NON,Richard Dick Smith,1038,569,329,21,119
+Queen Anne's,005-001,Board of Education,002,NON,Other Write-Ins,56,34,14,1,7
+Queen Anne's,005-001,Board of Education,003,NON,Helen Bennett,239,170,23,3,43
+Queen Anne's,005-001,Board of Education,003,NON,Buffy Cromwell,56,38,12,1,5
+Queen Anne's,005-001,Board of Education,003,NON,Pamela Turner-Tingle,151,81,50,6,14
+Queen Anne's,005-001,Board of Education,003,NON,Other Write-Ins,70,39,19,1,11
+Queen Anne's,005-001,Board of Education,004,NON,Mark Anderson,42,24,10,0,8
+Queen Anne's,005-001,Board of Education,004,NON,Sean Foley,24,16,1,0,7
+Queen Anne's,005-001,Board of Education,004,NON,Nikki Kennedy,147,86,45,5,11
+Queen Anne's,005-001,Board of Education,004,NON,Schif Schifanelli,222,164,14,3,41
+Queen Anne's,005-001,Board of Education,004,NON,Other Write-Ins,53,33,13,0,7
+Queen Anne's,005-002,President - Vice Pres,,REP,Donald J. Trump,2305,1385,418,41,461
+Queen Anne's,005-002,President - Vice Pres,,DEM,Joe Biden,1533,538,777,66,152
+Queen Anne's,005-002,President - Vice Pres,,LIB,Jo Jorgensen,47,17,11,6,13
+Queen Anne's,005-002,President - Vice Pres,,GRN,Howie Gresham Hawkins,17,6,7,1,3
+Queen Anne's,005-002,President - Vice Pres,,BAR,Jerome M. Segal,8,8,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,OTH,Brock Pierce,1,0,0,0,1
+Queen Anne's,005-002,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,OTH,Kanye West,1,0,0,0,1
+Queen Anne's,005-002,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Queen Anne's,005-002,President - Vice Pres,,BOT,Other Write-Ins,28,7,15,0,6
+Queen Anne's,005-002,Representative in Congress,01,REP,Andy Harris,2442,1423,494,48,477
+Queen Anne's,005-002,Representative in Congress,01,DEM,Mia Mason,1400,499,696,64,141
+Queen Anne's,005-002,Representative in Congress,01,BOT,Other Write-Ins,8,5,1,0,2
+Queen Anne's,005-002,Judge of the Circuit Court,02,BOT,Carla Lynn Knight,2793,1448,798,68,479
+Queen Anne's,005-002,Judge of the Circuit Court,02,BOT,Other Write-Ins,45,20,11,1,13
+Queen Anne's,005-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,2578,1311,757,65,445
+Queen Anne's,005-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,429,235,102,14,78
+Queen Anne's,005-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,2578,1323,746,65,444
+Queen Anne's,005-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,406,214,100,13,79
+Queen Anne's,005-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,2555,1319,740,64,432
+Queen Anne's,005-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,409,212,103,12,82
+Queen Anne's,005-002,Board of Education,002,NON,Richard Dick Smith,2520,1299,707,63,451
+Queen Anne's,005-002,Board of Education,002,NON,Other Write-Ins,151,90,30,2,29
+Queen Anne's,005-002,Board of Education,003,NON,Helen Bennett,686,441,51,13,181
+Queen Anne's,005-002,Board of Education,003,NON,Buffy Cromwell,95,57,19,1,18
+Queen Anne's,005-002,Board of Education,003,NON,Pamela Turner-Tingle,476,218,148,15,95
+Queen Anne's,005-002,Board of Education,003,NON,Other Write-Ins,174,88,52,5,29
+Queen Anne's,005-002,Board of Education,004,NON,Mark Anderson,96,50,28,3,15
+Queen Anne's,005-002,Board of Education,004,NON,Sean Foley,58,34,9,0,15
+Queen Anne's,005-002,Board of Education,004,NON,Nikki Kennedy,436,212,125,17,82
+Queen Anne's,005-002,Board of Education,004,NON,Schif Schifanelli,614,404,28,9,173
+Queen Anne's,005-002,Board of Education,004,NON,Other Write-Ins,133,68,36,4,25
+Queen Anne's,006-001,President - Vice Pres,,REP,Donald J. Trump,1053,686,148,13,206
+Queen Anne's,006-001,President - Vice Pres,,DEM,Joe Biden,327,128,158,10,31
+Queen Anne's,006-001,President - Vice Pres,,LIB,Jo Jorgensen,27,17,6,1,3
+Queen Anne's,006-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,5,4,0,0,1
+Queen Anne's,006-001,President - Vice Pres,,BAR,Jerome M. Segal,2,1,1,0,0
+Queen Anne's,006-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,OTH,Kanye West,2,0,0,0,2
+Queen Anne's,006-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,,BOT,Other Write-Ins,5,3,1,0,1
+Queen Anne's,006-001,Representative in Congress,01,REP,Andy Harris,1102,710,166,17,209
+Queen Anne's,006-001,Representative in Congress,01,DEM,Mia Mason,291,114,139,8,30
+Queen Anne's,006-001,Representative in Congress,01,BOT,Other Write-Ins,2,1,0,0,1
+Queen Anne's,006-001,Judge of the Circuit Court,02,BOT,Carla Lynn Knight,1119,674,245,19,181
+Queen Anne's,006-001,Judge of the Circuit Court,02,BOT,Other Write-Ins,9,7,0,0,2
+Queen Anne's,006-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,994,600,214,15,165
+Queen Anne's,006-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,145,83,16,8,38
+Queen Anne's,006-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1013,616,215,19,163
+Queen Anne's,006-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,116,62,14,4,36
+Queen Anne's,006-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,999,602,217,17,163
+Queen Anne's,006-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,123,66,16,6,35
+Queen Anne's,006-001,Board of Education,002,NON,Richard Dick Smith,1011,620,203,20,168
+Queen Anne's,006-001,Board of Education,002,NON,Other Write-Ins,44,30,1,1,12
+Queen Anne's,006-001,Board of Education,003,NON,Helen Bennett,250,176,14,2,58
+Queen Anne's,006-001,Board of Education,003,NON,Buffy Cromwell,48,32,8,0,8
+Queen Anne's,006-001,Board of Education,003,NON,Pamela Turner-Tingle,85,41,18,1,25
+Queen Anne's,006-001,Board of Education,003,NON,Other Write-Ins,67,45,10,2,10
+Queen Anne's,006-001,Board of Education,004,NON,Mark Anderson,28,19,5,0,4
+Queen Anne's,006-001,Board of Education,004,NON,Sean Foley,31,18,2,0,11
+Queen Anne's,006-001,Board of Education,004,NON,Nikki Kennedy,102,54,22,2,24
+Queen Anne's,006-001,Board of Education,004,NON,Schif Schifanelli,220,164,8,1,47
+Queen Anne's,006-001,Board of Education,004,NON,Other Write-Ins,44,21,7,3,13
+Queen Anne's,007-001,President - Vice Pres,,REP,Donald J. Trump,870,417,150,18,285
+Queen Anne's,007-001,President - Vice Pres,,DEM,Joe Biden,536,164,259,20,93
+Queen Anne's,007-001,President - Vice Pres,,LIB,Jo Jorgensen,18,9,1,1,7
+Queen Anne's,007-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,10,8,0,0,2
+Queen Anne's,007-001,President - Vice Pres,,BAR,Jerome M. Segal,6,3,0,0,3
+Queen Anne's,007-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Queen Anne's,007-001,President - Vice Pres,,BOT,Other Write-Ins,12,4,5,0,3
+Queen Anne's,007-001,Representative in Congress,01,REP,Andy Harris,879,421,157,19,282
+Queen Anne's,007-001,Representative in Congress,01,DEM,Mia Mason,536,172,250,20,94
+Queen Anne's,007-001,Representative in Congress,01,BOT,Other Write-Ins,2,0,2,0,0
+Queen Anne's,007-001,Judge of the Circuit Court,02,BOT,Carla Lynn Knight,1082,457,293,29,303
+Queen Anne's,007-001,Judge of the Circuit Court,02,BOT,Other Write-Ins,9,5,3,0,1
+Queen Anne's,007-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,966,426,264,25,251
+Queen Anne's,007-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,184,70,39,5,70
+Queen Anne's,007-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,966,418,266,22,260
+Queen Anne's,007-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,165,70,37,7,51
+Queen Anne's,007-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,958,415,264,20,259
+Queen Anne's,007-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,170,70,37,9,54
+Queen Anne's,007-001,Board of Education,002,NON,Richard Dick Smith,987,426,269,23,269
+Queen Anne's,007-001,Board of Education,002,NON,Other Write-Ins,58,29,10,0,19
+Queen Anne's,007-001,Board of Education,003,NON,Helen Bennett,199,84,14,5,96
+Queen Anne's,007-001,Board of Education,003,NON,Buffy Cromwell,22,13,5,0,4
+Queen Anne's,007-001,Board of Education,003,NON,Pamela Turner-Tingle,145,51,52,4,38
+Queen Anne's,007-001,Board of Education,003,NON,Other Write-Ins,68,34,12,2,20
+Queen Anne's,007-001,Board of Education,004,NON,Mark Anderson,30,15,5,0,10
+Queen Anne's,007-001,Board of Education,004,NON,Sean Foley,18,10,1,0,7
+Queen Anne's,007-001,Board of Education,004,NON,Nikki Kennedy,141,55,47,5,34
+Queen Anne's,007-001,Board of Education,004,NON,Schif Schifanelli,151,65,6,4,76
+Queen Anne's,007-001,Board of Education,004,NON,Other Write-Ins,53,18,9,2,24
+Queen Anne's,001-001,Ballot Question 1,,,Yes,760,332,133,69,226
+Queen Anne's,001-001,Ballot Question 1,,,No,390,208,48,24,110
+Queen Anne's,001-001,Ballot Question 2,,,Yes,811,379,120,78,234
+Queen Anne's,001-001,Ballot Question 2,,,No,388,178,73,18,119
+Queen Anne's,002-001,Ballot Question 1,,,Yes,1563,593,518,42,410
+Queen Anne's,002-001,Ballot Question 1,,,No,757,354,169,11,223
+Queen Anne's,002-001,Ballot Question 2,,,Yes,1632,660,456,41,475
+Queen Anne's,002-001,Ballot Question 2,,,No,792,332,262,15,183
+Queen Anne's,003-002,Ballot Question 1,,,Yes,3211,1766,939,103,403
+Queen Anne's,003-002,Ballot Question 1,,,No,1666,1058,362,42,204
+Queen Anne's,003-002,Ballot Question 2,,,Yes,3473,2004,903,114,452
+Queen Anne's,003-002,Ballot Question 2,,,No,1632,945,471,38,178
+Queen Anne's,004-001,Ballot Question 1,,,Yes,1288,708,386,47,147
+Queen Anne's,004-001,Ballot Question 1,,,No,792,514,149,17,112
+Queen Anne's,004-001,Ballot Question 2,,,Yes,1433,799,376,51,207
+Queen Anne's,004-001,Ballot Question 2,,,No,749,467,196,18,68
+Queen Anne's,004-002,Ballot Question 1,,,Yes,2615,1403,875,77,260
+Queen Anne's,004-002,Ballot Question 1,,,No,1471,926,363,35,147
+Queen Anne's,004-002,Ballot Question 2,,,Yes,2863,1588,899,78,298
+Queen Anne's,004-002,Ballot Question 2,,,No,1426,832,418,39,137
+Queen Anne's,004-003,Ballot Question 1,,,Yes,1954,1028,623,67,236
+Queen Anne's,004-003,Ballot Question 1,,,No,1189,738,306,23,122
+Queen Anne's,004-003,Ballot Question 2,,,Yes,2145,1178,632,75,260
+Queen Anne's,004-003,Ballot Question 2,,,No,1146,656,355,21,114
+Queen Anne's,004-006,Ballot Question 1,,,Yes,1129,569,355,28,177
+Queen Anne's,004-006,Ballot Question 1,,,No,712,417,172,17,106
+Queen Anne's,004-006,Ballot Question 2,,,Yes,1213,621,359,31,202
+Queen Anne's,004-006,Ballot Question 2,,,No,701,397,195,18,91
+Queen Anne's,005-001,Ballot Question 1,,,Yes,911,445,328,25,113
+Queen Anne's,005-001,Ballot Question 1,,,No,471,295,129,2,45
+Queen Anne's,005-001,Ballot Question 2,,,Yes,983,537,311,19,116
+Queen Anne's,005-001,Ballot Question 2,,,No,450,232,166,9,43
+Queen Anne's,005-002,Ballot Question 1,,,Yes,2292,1081,781,68,362
+Queen Anne's,005-002,Ballot Question 1,,,No,1202,711,257,28,206
+Queen Anne's,005-002,Ballot Question 2,,,Yes,2474,1215,777,69,413
+Queen Anne's,005-002,Ballot Question 2,,,No,1193,643,338,35,177
+Queen Anne's,006-001,Ballot Question 1,,,Yes,820,460,208,17,135
+Queen Anne's,006-001,Ballot Question 1,,,No,442,288,67,7,80
+Queen Anne's,006-001,Ballot Question 2,,,Yes,916,519,215,21,161
+Queen Anne's,006-001,Ballot Question 2,,,No,402,256,78,3,65
+Queen Anne's,007-001,Ballot Question 1,,,Yes,849,365,254,23,207
+Queen Anne's,007-001,Ballot Question 1,,,No,447,191,106,9,141
+Queen Anne's,007-001,Ballot Question 2,,,Yes,940,386,274,24,256
+Queen Anne's,007-001,Ballot Question 2,,,No,407,177,113,9,108

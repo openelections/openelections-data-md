@@ -1,0 +1,1274 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Garrett,001-000,Governor / Lt. Governor,,REP,Larry Hogan,490,0,0,0,490
+Garrett,001-000,Governor / Lt. Governor,,DEM,Ben Jealous,55,0,0,0,55
+Garrett,001-000,Governor / Lt. Governor,,LIB,Shawn Quinn,6,0,0,0,6
+Garrett,001-000,Governor / Lt. Governor,,GRN,Ian Schlakman,2,0,0,0,2
+Garrett,001-000,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,001-000,Comptroller,,REP,Anjali Reed Phukan,347,0,0,0,347
+Garrett,001-000,Comptroller,,DEM,Peter Franchot,180,0,0,0,180
+Garrett,001-000,Comptroller,,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,001-000,Attorney General,,REP,Craig Wolf,438,0,0,0,438
+Garrett,001-000,Attorney General,,DEM,Brian E. Frosh,106,0,0,0,106
+Garrett,001-000,Attorney General,,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,001-000,U.S. Senator,,REP,Tony Campbell,399,0,0,0,399
+Garrett,001-000,U.S. Senator,,DEM,Ben Cardin,136,0,0,0,136
+Garrett,001-000,U.S. Senator,,LIB,Arvin Vohra,6,0,0,0,6
+Garrett,001-000,U.S. Senator,,UNF,Neal Simon,5,0,0,0,5
+Garrett,001-000,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Garrett,001-000,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Garrett,001-000,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Garrett,001-000,U.S. Senator,,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,001-000,Representative in Congress,6,REP,Amie Hoeber,425,0,0,0,425
+Garrett,001-000,Representative in Congress,6,DEM,David Trone,106,0,0,0,106
+Garrett,001-000,Representative in Congress,6,LIB,Kevin T. Caldwell,10,0,0,0,10
+Garrett,001-000,Representative in Congress,6,GRN,George Gluck,3,0,0,0,3
+Garrett,001-000,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,001-000,State Senator,1,REP,George C. Edwards,488,0,0,0,488
+Garrett,001-000,State Senator,1,BOT,Other Write-Ins,4,0,0,0,4
+Garrett,001-000,House of Delegates,01A,REP,Wendell R. Beitzel,435,0,0,0,435
+Garrett,001-000,House of Delegates,01A,DEM,Michael Dreisbach,108,0,0,0,108
+Garrett,001-000,House of Delegates,01A,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,001-000,County Commissioner,1,REP,S. Larry Tichnell,397,0,0,0,397
+Garrett,001-000,County Commissioner,1,DEM,Judy A. Carbone,148,0,0,0,148
+Garrett,001-000,County Commissioner,1,BOT,Other Write-Ins,5,0,0,0,5
+Garrett,001-000,County Commissioner,2,REP,Paul C. Edwards,476,0,0,0,476
+Garrett,001-000,County Commissioner,2,BOT,Other Write-Ins,8,0,0,0,8
+Garrett,001-000,County Commissioner,3,REP,"Jim Hinebaugh, Jr.",402,0,0,0,402
+Garrett,001-000,County Commissioner,3,REP,Bob Gatto,83,0,0,0,83
+Garrett,001-000,County Commissioner,3,BOT,Other Write-Ins,3,0,0,0,3
+Garrett,001-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,426,0,0,0,426
+Garrett,001-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,29,0,0,0,29
+Garrett,001-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,412,0,0,0,412
+Garrett,001-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,31,0,0,0,31
+Garrett,001-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,410,0,0,0,410
+Garrett,001-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,31,0,0,0,31
+Garrett,001-000,State's Attorney,,REP,Lisa Thayer Welch,461,0,0,0,461
+Garrett,001-000,State's Attorney,,BOT,Other Write-Ins,6,0,0,0,6
+Garrett,001-000,Clerk Circuit Court,,REP,Timothy W. Miller,477,0,0,0,477
+Garrett,001-000,Clerk Circuit Court,,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,001-000,Register of Wills,,REP,Rita L. Watson,487,0,0,0,487
+Garrett,001-000,Register of Wills,,BOT,Other Write-Ins,2,0,0,0,2
+Garrett,001-000,Judge Orphans Court,,REP,Dan Duggan,393,0,0,0,393
+Garrett,001-000,Judge Orphans Court,,REP,Fred Sanders,292,0,0,0,292
+Garrett,001-000,Judge Orphans Court,,REP,Jack Rush Turney,297,0,0,0,297
+Garrett,001-000,Judge Orphans Court,,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,001-000,Sheriff,,REP,Robert E. Corley,483,0,0,0,483
+Garrett,001-000,Sheriff,,BOT,Other Write-Ins,7,0,0,0,7
+Garrett,001-000,Board of Education,1,NON,Matthew A. Paugh,445,0,0,0,445
+Garrett,001-000,Board of Education,1,NON,Other Write-Ins,3,0,0,0,3
+Garrett,001-000,Board of Education,2,NON,Rodney B. Glotfelty,364,0,0,0,364
+Garrett,001-000,Board of Education,2,NON,Nathan M. Sorber,98,0,0,0,98
+Garrett,001-000,Board of Education,2,NON,Other Write-Ins,2,0,0,0,2
+Garrett,001-000,Board of Education,3,NON,Fred Gregg,256,0,0,0,256
+Garrett,001-000,Board of Education,3,NON,Monica L. Rinker,226,0,0,0,226
+Garrett,001-000,Board of Education,3,NON,Other Write-Ins,0,0,0,0,0
+Garrett,002-000,Governor / Lt. Governor,,REP,Larry Hogan,489,0,0,0,489
+Garrett,002-000,Governor / Lt. Governor,,DEM,Ben Jealous,76,0,0,0,76
+Garrett,002-000,Governor / Lt. Governor,,LIB,Shawn Quinn,12,0,0,0,12
+Garrett,002-000,Governor / Lt. Governor,,GRN,Ian Schlakman,3,0,0,0,3
+Garrett,002-000,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,002-000,Comptroller,,REP,Anjali Reed Phukan,371,0,0,0,371
+Garrett,002-000,Comptroller,,DEM,Peter Franchot,180,0,0,0,180
+Garrett,002-000,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,002-000,Attorney General,,REP,Craig Wolf,447,0,0,0,447
+Garrett,002-000,Attorney General,,DEM,Brian E. Frosh,125,0,0,0,125
+Garrett,002-000,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,002-000,U.S. Senator,,REP,Tony Campbell,414,0,0,0,414
+Garrett,002-000,U.S. Senator,,DEM,Ben Cardin,137,0,0,0,137
+Garrett,002-000,U.S. Senator,,LIB,Arvin Vohra,11,0,0,0,11
+Garrett,002-000,U.S. Senator,,UNF,Neal Simon,7,0,0,0,7
+Garrett,002-000,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Garrett,002-000,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Garrett,002-000,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Garrett,002-000,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,002-000,Representative in Congress,6,REP,Amie Hoeber,431,0,0,0,431
+Garrett,002-000,Representative in Congress,6,DEM,David Trone,130,0,0,0,130
+Garrett,002-000,Representative in Congress,6,LIB,Kevin T. Caldwell,9,0,0,0,9
+Garrett,002-000,Representative in Congress,6,GRN,George Gluck,1,0,0,0,1
+Garrett,002-000,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,002-000,State Senator,1,REP,George C. Edwards,509,0,0,0,509
+Garrett,002-000,State Senator,1,BOT,Other Write-Ins,14,0,0,0,14
+Garrett,002-000,House of Delegates,01A,REP,Wendell R. Beitzel,452,0,0,0,452
+Garrett,002-000,House of Delegates,01A,DEM,Michael Dreisbach,126,0,0,0,126
+Garrett,002-000,House of Delegates,01A,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,002-000,County Commissioner,1,REP,S. Larry Tichnell,403,0,0,0,403
+Garrett,002-000,County Commissioner,1,DEM,Judy A. Carbone,169,0,0,0,169
+Garrett,002-000,County Commissioner,1,BOT,Other Write-Ins,2,0,0,0,2
+Garrett,002-000,County Commissioner,2,REP,Paul C. Edwards,506,0,0,0,506
+Garrett,002-000,County Commissioner,2,BOT,Other Write-Ins,10,0,0,0,10
+Garrett,002-000,County Commissioner,3,REP,"Jim Hinebaugh, Jr.",431,0,0,0,431
+Garrett,002-000,County Commissioner,3,REP,Bob Gatto,70,0,0,0,70
+Garrett,002-000,County Commissioner,3,BOT,Other Write-Ins,5,0,0,0,5
+Garrett,002-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,407,0,0,0,407
+Garrett,002-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,60,0,0,0,60
+Garrett,002-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,414,0,0,0,414
+Garrett,002-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,52,0,0,0,52
+Garrett,002-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,397,0,0,0,397
+Garrett,002-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,65,0,0,0,65
+Garrett,002-000,State's Attorney,,REP,Lisa Thayer Welch,466,0,0,0,466
+Garrett,002-000,State's Attorney,,BOT,Other Write-Ins,13,0,0,0,13
+Garrett,002-000,Clerk Circuit Court,,REP,Timothy W. Miller,493,0,0,0,493
+Garrett,002-000,Clerk Circuit Court,,BOT,Other Write-Ins,6,0,0,0,6
+Garrett,002-000,Register of Wills,,REP,Rita L. Watson,505,0,0,0,505
+Garrett,002-000,Register of Wills,,BOT,Other Write-Ins,5,0,0,0,5
+Garrett,002-000,Judge Orphans Court,,REP,Dan Duggan,368,0,0,0,368
+Garrett,002-000,Judge Orphans Court,,REP,Fred Sanders,304,0,0,0,304
+Garrett,002-000,Judge Orphans Court,,REP,Jack Rush Turney,326,0,0,0,326
+Garrett,002-000,Judge Orphans Court,,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,002-000,Sheriff,,REP,Robert E. Corley,499,0,0,0,499
+Garrett,002-000,Sheriff,,BOT,Other Write-Ins,6,0,0,0,6
+Garrett,002-000,Board of Education,1,NON,Matthew A. Paugh,442,0,0,0,442
+Garrett,002-000,Board of Education,1,NON,Other Write-Ins,1,0,0,0,1
+Garrett,002-000,Board of Education,2,NON,Rodney B. Glotfelty,316,0,0,0,316
+Garrett,002-000,Board of Education,2,NON,Nathan M. Sorber,181,0,0,0,181
+Garrett,002-000,Board of Education,2,NON,Other Write-Ins,0,0,0,0,0
+Garrett,002-000,Board of Education,3,NON,Fred Gregg,238,0,0,0,238
+Garrett,002-000,Board of Education,3,NON,Monica L. Rinker,255,0,0,0,255
+Garrett,002-000,Board of Education,3,NON,Other Write-Ins,0,0,0,0,0
+Garrett,003-001,Governor / Lt. Governor,,REP,Larry Hogan,591,0,0,0,591
+Garrett,003-001,Governor / Lt. Governor,,DEM,Ben Jealous,47,0,0,0,47
+Garrett,003-001,Governor / Lt. Governor,,LIB,Shawn Quinn,5,0,0,0,5
+Garrett,003-001,Governor / Lt. Governor,,GRN,Ian Schlakman,1,0,0,0,1
+Garrett,003-001,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,003-001,Comptroller,,REP,Anjali Reed Phukan,434,0,0,0,434
+Garrett,003-001,Comptroller,,DEM,Peter Franchot,181,0,0,0,181
+Garrett,003-001,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,003-001,Attorney General,,REP,Craig Wolf,542,0,0,0,542
+Garrett,003-001,Attorney General,,DEM,Brian E. Frosh,88,0,0,0,88
+Garrett,003-001,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,003-001,U.S. Senator,,REP,Tony Campbell,503,0,0,0,503
+Garrett,003-001,U.S. Senator,,DEM,Ben Cardin,119,0,0,0,119
+Garrett,003-001,U.S. Senator,,LIB,Arvin Vohra,7,0,0,0,7
+Garrett,003-001,U.S. Senator,,UNF,Neal Simon,10,0,0,0,10
+Garrett,003-001,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Garrett,003-001,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Garrett,003-001,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Garrett,003-001,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,003-001,Representative in Congress,6,REP,Amie Hoeber,517,0,0,0,517
+Garrett,003-001,Representative in Congress,6,DEM,David Trone,108,0,0,0,108
+Garrett,003-001,Representative in Congress,6,LIB,Kevin T. Caldwell,6,0,0,0,6
+Garrett,003-001,Representative in Congress,6,GRN,George Gluck,5,0,0,0,5
+Garrett,003-001,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,003-001,State Senator,1,REP,George C. Edwards,621,0,0,0,621
+Garrett,003-001,State Senator,1,BOT,Other Write-Ins,2,0,0,0,2
+Garrett,003-001,House of Delegates,01A,REP,Wendell R. Beitzel,552,0,0,0,552
+Garrett,003-001,House of Delegates,01A,DEM,Michael Dreisbach,84,0,0,0,84
+Garrett,003-001,House of Delegates,01A,BOT,Other Write-Ins,2,0,0,0,2
+Garrett,003-001,County Commissioner,1,REP,S. Larry Tichnell,507,0,0,0,507
+Garrett,003-001,County Commissioner,1,DEM,Judy A. Carbone,124,0,0,0,124
+Garrett,003-001,County Commissioner,1,BOT,Other Write-Ins,2,0,0,0,2
+Garrett,003-001,County Commissioner,2,REP,Paul C. Edwards,595,0,0,0,595
+Garrett,003-001,County Commissioner,2,BOT,Other Write-Ins,6,0,0,0,6
+Garrett,003-001,County Commissioner,3,REP,"Jim Hinebaugh, Jr.",544,0,0,0,544
+Garrett,003-001,County Commissioner,3,REP,Bob Gatto,46,0,0,0,46
+Garrett,003-001,County Commissioner,3,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,003-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,511,0,0,0,511
+Garrett,003-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,22,0,0,0,22
+Garrett,003-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,477,0,0,0,477
+Garrett,003-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,30,0,0,0,30
+Garrett,003-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,470,0,0,0,470
+Garrett,003-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,38,0,0,0,38
+Garrett,003-001,State's Attorney,,REP,Lisa Thayer Welch,551,0,0,0,551
+Garrett,003-001,State's Attorney,,BOT,Other Write-Ins,4,0,0,0,4
+Garrett,003-001,Clerk Circuit Court,,REP,Timothy W. Miller,572,0,0,0,572
+Garrett,003-001,Clerk Circuit Court,,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,003-001,Register of Wills,,REP,Rita L. Watson,583,0,0,0,583
+Garrett,003-001,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,003-001,Judge Orphans Court,,REP,Dan Duggan,436,0,0,0,436
+Garrett,003-001,Judge Orphans Court,,REP,Fred Sanders,383,0,0,0,383
+Garrett,003-001,Judge Orphans Court,,REP,Jack Rush Turney,366,0,0,0,366
+Garrett,003-001,Judge Orphans Court,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,003-001,Sheriff,,REP,Robert E. Corley,562,0,0,0,562
+Garrett,003-001,Sheriff,,BOT,Other Write-Ins,4,0,0,0,4
+Garrett,003-001,Board of Education,1,NON,Matthew A. Paugh,487,0,0,0,487
+Garrett,003-001,Board of Education,1,NON,Other Write-Ins,0,0,0,0,0
+Garrett,003-001,Board of Education,2,NON,Rodney B. Glotfelty,427,0,0,0,427
+Garrett,003-001,Board of Education,2,NON,Nathan M. Sorber,101,0,0,0,101
+Garrett,003-001,Board of Education,2,NON,Other Write-Ins,0,0,0,0,0
+Garrett,003-001,Board of Education,3,NON,Fred Gregg,297,0,0,0,297
+Garrett,003-001,Board of Education,3,NON,Monica L. Rinker,224,0,0,0,224
+Garrett,003-001,Board of Education,3,NON,Other Write-Ins,0,0,0,0,0
+Garrett,003-002,Governor / Lt. Governor,,REP,Larry Hogan,186,0,0,0,186
+Garrett,003-002,Governor / Lt. Governor,,DEM,Ben Jealous,24,0,0,0,24
+Garrett,003-002,Governor / Lt. Governor,,LIB,Shawn Quinn,0,0,0,0,0
+Garrett,003-002,Governor / Lt. Governor,,GRN,Ian Schlakman,1,0,0,0,1
+Garrett,003-002,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,003-002,Comptroller,,REP,Anjali Reed Phukan,152,0,0,0,152
+Garrett,003-002,Comptroller,,DEM,Peter Franchot,46,0,0,0,46
+Garrett,003-002,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,003-002,Attorney General,,REP,Craig Wolf,181,0,0,0,181
+Garrett,003-002,Attorney General,,DEM,Brian E. Frosh,31,0,0,0,31
+Garrett,003-002,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,003-002,U.S. Senator,,REP,Tony Campbell,170,0,0,0,170
+Garrett,003-002,U.S. Senator,,DEM,Ben Cardin,39,0,0,0,39
+Garrett,003-002,U.S. Senator,,LIB,Arvin Vohra,0,0,0,0,0
+Garrett,003-002,U.S. Senator,,UNF,Neal Simon,3,0,0,0,3
+Garrett,003-002,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Garrett,003-002,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Garrett,003-002,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Garrett,003-002,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,003-002,Representative in Congress,6,REP,Amie Hoeber,176,0,0,0,176
+Garrett,003-002,Representative in Congress,6,DEM,David Trone,35,0,0,0,35
+Garrett,003-002,Representative in Congress,6,LIB,Kevin T. Caldwell,0,0,0,0,0
+Garrett,003-002,Representative in Congress,6,GRN,George Gluck,1,0,0,0,1
+Garrett,003-002,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,003-002,State Senator,1,REP,George C. Edwards,196,0,0,0,196
+Garrett,003-002,State Senator,1,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,003-002,House of Delegates,01A,REP,Wendell R. Beitzel,174,0,0,0,174
+Garrett,003-002,House of Delegates,01A,DEM,Michael Dreisbach,36,0,0,0,36
+Garrett,003-002,House of Delegates,01A,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,003-002,County Commissioner,1,REP,S. Larry Tichnell,174,0,0,0,174
+Garrett,003-002,County Commissioner,1,DEM,Judy A. Carbone,37,0,0,0,37
+Garrett,003-002,County Commissioner,1,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,003-002,County Commissioner,2,REP,Paul C. Edwards,193,0,0,0,193
+Garrett,003-002,County Commissioner,2,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,003-002,County Commissioner,3,REP,"Jim Hinebaugh, Jr.",183,0,0,0,183
+Garrett,003-002,County Commissioner,3,REP,Bob Gatto,11,0,0,0,11
+Garrett,003-002,County Commissioner,3,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,003-002,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,172,0,0,0,172
+Garrett,003-002,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,11,0,0,0,11
+Garrett,003-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,164,0,0,0,164
+Garrett,003-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,12,0,0,0,12
+Garrett,003-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,160,0,0,0,160
+Garrett,003-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,11,0,0,0,11
+Garrett,003-002,State's Attorney,,REP,Lisa Thayer Welch,192,0,0,0,192
+Garrett,003-002,State's Attorney,,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,003-002,Clerk Circuit Court,,REP,Timothy W. Miller,188,0,0,0,188
+Garrett,003-002,Clerk Circuit Court,,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,003-002,Register of Wills,,REP,Rita L. Watson,193,0,0,0,193
+Garrett,003-002,Register of Wills,,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,003-002,Judge Orphans Court,,REP,Dan Duggan,147,0,0,0,147
+Garrett,003-002,Judge Orphans Court,,REP,Fred Sanders,115,0,0,0,115
+Garrett,003-002,Judge Orphans Court,,REP,Jack Rush Turney,111,0,0,0,111
+Garrett,003-002,Judge Orphans Court,,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,003-002,Sheriff,,REP,Robert E. Corley,188,0,0,0,188
+Garrett,003-002,Sheriff,,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,003-002,Board of Education,1,NON,Matthew A. Paugh,165,0,0,0,165
+Garrett,003-002,Board of Education,1,NON,Other Write-Ins,1,0,0,0,1
+Garrett,003-002,Board of Education,2,NON,Rodney B. Glotfelty,148,0,0,0,148
+Garrett,003-002,Board of Education,2,NON,Nathan M. Sorber,29,0,0,0,29
+Garrett,003-002,Board of Education,2,NON,Other Write-Ins,1,0,0,0,1
+Garrett,003-002,Board of Education,3,NON,Fred Gregg,84,0,0,0,84
+Garrett,003-002,Board of Education,3,NON,Monica L. Rinker,89,0,0,0,89
+Garrett,003-002,Board of Education,3,NON,Other Write-Ins,1,0,0,0,1
+Garrett,004-000,Governor / Lt. Governor,,REP,Larry Hogan,208,0,0,0,208
+Garrett,004-000,Governor / Lt. Governor,,DEM,Ben Jealous,11,0,0,0,11
+Garrett,004-000,Governor / Lt. Governor,,LIB,Shawn Quinn,1,0,0,0,1
+Garrett,004-000,Governor / Lt. Governor,,GRN,Ian Schlakman,0,0,0,0,0
+Garrett,004-000,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,004-000,Comptroller,,REP,Anjali Reed Phukan,155,0,0,0,155
+Garrett,004-000,Comptroller,,DEM,Peter Franchot,59,0,0,0,59
+Garrett,004-000,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,004-000,Attorney General,,REP,Craig Wolf,193,0,0,0,193
+Garrett,004-000,Attorney General,,DEM,Brian E. Frosh,26,0,0,0,26
+Garrett,004-000,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,004-000,U.S. Senator,,REP,Tony Campbell,186,0,0,0,186
+Garrett,004-000,U.S. Senator,,DEM,Ben Cardin,32,0,0,0,32
+Garrett,004-000,U.S. Senator,,LIB,Arvin Vohra,0,0,0,0,0
+Garrett,004-000,U.S. Senator,,UNF,Neal Simon,1,0,0,0,1
+Garrett,004-000,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Garrett,004-000,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Garrett,004-000,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Garrett,004-000,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,004-000,Representative in Congress,6,REP,Amie Hoeber,198,0,0,0,198
+Garrett,004-000,Representative in Congress,6,DEM,David Trone,23,0,0,0,23
+Garrett,004-000,Representative in Congress,6,LIB,Kevin T. Caldwell,0,0,0,0,0
+Garrett,004-000,Representative in Congress,6,GRN,George Gluck,0,0,0,0,0
+Garrett,004-000,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,004-000,State Senator,1,REP,George C. Edwards,208,0,0,0,208
+Garrett,004-000,State Senator,1,BOT,Other Write-Ins,3,0,0,0,3
+Garrett,004-000,House of Delegates,01A,REP,Wendell R. Beitzel,197,0,0,0,197
+Garrett,004-000,House of Delegates,01A,DEM,Michael Dreisbach,22,0,0,0,22
+Garrett,004-000,House of Delegates,01A,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,004-000,County Commissioner,1,REP,S. Larry Tichnell,186,0,0,0,186
+Garrett,004-000,County Commissioner,1,DEM,Judy A. Carbone,28,0,0,0,28
+Garrett,004-000,County Commissioner,1,BOT,Other Write-Ins,2,0,0,0,2
+Garrett,004-000,County Commissioner,2,REP,Paul C. Edwards,204,0,0,0,204
+Garrett,004-000,County Commissioner,2,BOT,Other Write-Ins,3,0,0,0,3
+Garrett,004-000,County Commissioner,3,REP,"Jim Hinebaugh, Jr.",183,0,0,0,183
+Garrett,004-000,County Commissioner,3,REP,Bob Gatto,22,0,0,0,22
+Garrett,004-000,County Commissioner,3,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,004-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,197,0,0,0,197
+Garrett,004-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,11,0,0,0,11
+Garrett,004-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,188,0,0,0,188
+Garrett,004-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,15,0,0,0,15
+Garrett,004-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,185,0,0,0,185
+Garrett,004-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,17,0,0,0,17
+Garrett,004-000,State's Attorney,,REP,Lisa Thayer Welch,203,0,0,0,203
+Garrett,004-000,State's Attorney,,BOT,Other Write-Ins,3,0,0,0,3
+Garrett,004-000,Clerk Circuit Court,,REP,Timothy W. Miller,210,0,0,0,210
+Garrett,004-000,Clerk Circuit Court,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,004-000,Register of Wills,,REP,Rita L. Watson,204,0,0,0,204
+Garrett,004-000,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,004-000,Judge Orphans Court,,REP,Dan Duggan,174,0,0,0,174
+Garrett,004-000,Judge Orphans Court,,REP,Fred Sanders,127,0,0,0,127
+Garrett,004-000,Judge Orphans Court,,REP,Jack Rush Turney,131,0,0,0,131
+Garrett,004-000,Judge Orphans Court,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,004-000,Sheriff,,REP,Robert E. Corley,206,0,0,0,206
+Garrett,004-000,Sheriff,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,004-000,Board of Education,1,NON,Matthew A. Paugh,184,0,0,0,184
+Garrett,004-000,Board of Education,1,NON,Other Write-Ins,0,0,0,0,0
+Garrett,004-000,Board of Education,2,NON,Rodney B. Glotfelty,159,0,0,0,159
+Garrett,004-000,Board of Education,2,NON,Nathan M. Sorber,32,0,0,0,32
+Garrett,004-000,Board of Education,2,NON,Other Write-Ins,0,0,0,0,0
+Garrett,004-000,Board of Education,3,NON,Fred Gregg,116,0,0,0,116
+Garrett,004-000,Board of Education,3,NON,Monica L. Rinker,81,0,0,0,81
+Garrett,004-000,Board of Education,3,NON,Other Write-Ins,0,0,0,0,0
+Garrett,005-000,Governor / Lt. Governor,,REP,Larry Hogan,532,0,0,0,532
+Garrett,005-000,Governor / Lt. Governor,,DEM,Ben Jealous,78,0,0,0,78
+Garrett,005-000,Governor / Lt. Governor,,LIB,Shawn Quinn,3,0,0,0,3
+Garrett,005-000,Governor / Lt. Governor,,GRN,Ian Schlakman,4,0,0,0,4
+Garrett,005-000,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,005-000,Comptroller,,REP,Anjali Reed Phukan,378,0,0,0,378
+Garrett,005-000,Comptroller,,DEM,Peter Franchot,213,0,0,0,213
+Garrett,005-000,Comptroller,,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,005-000,Attorney General,,REP,Craig Wolf,476,0,0,0,476
+Garrett,005-000,Attorney General,,DEM,Brian E. Frosh,131,0,0,0,131
+Garrett,005-000,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,005-000,U.S. Senator,,REP,Tony Campbell,446,0,0,0,446
+Garrett,005-000,U.S. Senator,,DEM,Ben Cardin,147,0,0,0,147
+Garrett,005-000,U.S. Senator,,LIB,Arvin Vohra,7,0,0,0,7
+Garrett,005-000,U.S. Senator,,UNF,Neal Simon,11,0,0,0,11
+Garrett,005-000,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Garrett,005-000,U.S. Senator,,UNF,Michael B. Puskar,1,0,0,0,1
+Garrett,005-000,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Garrett,005-000,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,005-000,Representative in Congress,6,REP,Amie Hoeber,466,0,0,0,466
+Garrett,005-000,Representative in Congress,6,DEM,David Trone,135,0,0,0,135
+Garrett,005-000,Representative in Congress,6,LIB,Kevin T. Caldwell,7,0,0,0,7
+Garrett,005-000,Representative in Congress,6,GRN,George Gluck,4,0,0,0,4
+Garrett,005-000,Representative in Congress,6,BOT,Other Write-Ins,2,0,0,0,2
+Garrett,005-000,State Senator,1,REP,George C. Edwards,552,0,0,0,552
+Garrett,005-000,State Senator,1,BOT,Other Write-Ins,5,0,0,0,5
+Garrett,005-000,House of Delegates,01A,REP,Wendell R. Beitzel,476,0,0,0,476
+Garrett,005-000,House of Delegates,01A,DEM,Michael Dreisbach,129,0,0,0,129
+Garrett,005-000,House of Delegates,01A,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,005-000,County Commissioner,1,REP,S. Larry Tichnell,451,0,0,0,451
+Garrett,005-000,County Commissioner,1,DEM,Judy A. Carbone,163,0,0,0,163
+Garrett,005-000,County Commissioner,1,BOT,Other Write-Ins,2,0,0,0,2
+Garrett,005-000,County Commissioner,2,REP,Paul C. Edwards,545,0,0,0,545
+Garrett,005-000,County Commissioner,2,BOT,Other Write-Ins,7,0,0,0,7
+Garrett,005-000,County Commissioner,3,REP,"Jim Hinebaugh, Jr.",474,0,0,0,474
+Garrett,005-000,County Commissioner,3,REP,Bob Gatto,69,0,0,0,69
+Garrett,005-000,County Commissioner,3,BOT,Other Write-Ins,2,0,0,0,2
+Garrett,005-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,476,0,0,0,476
+Garrett,005-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,29,0,0,0,29
+Garrett,005-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,466,0,0,0,466
+Garrett,005-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,33,0,0,0,33
+Garrett,005-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,463,0,0,0,463
+Garrett,005-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,33,0,0,0,33
+Garrett,005-000,State's Attorney,,REP,Lisa Thayer Welch,526,0,0,0,526
+Garrett,005-000,State's Attorney,,BOT,Other Write-Ins,5,0,0,0,5
+Garrett,005-000,Clerk Circuit Court,,REP,Timothy W. Miller,541,0,0,0,541
+Garrett,005-000,Clerk Circuit Court,,BOT,Other Write-Ins,2,0,0,0,2
+Garrett,005-000,Register of Wills,,REP,Rita L. Watson,554,0,0,0,554
+Garrett,005-000,Register of Wills,,BOT,Other Write-Ins,2,0,0,0,2
+Garrett,005-000,Judge Orphans Court,,REP,Dan Duggan,427,0,0,0,427
+Garrett,005-000,Judge Orphans Court,,REP,Fred Sanders,359,0,0,0,359
+Garrett,005-000,Judge Orphans Court,,REP,Jack Rush Turney,372,0,0,0,372
+Garrett,005-000,Judge Orphans Court,,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,005-000,Sheriff,,REP,Robert E. Corley,532,0,0,0,532
+Garrett,005-000,Sheriff,,BOT,Other Write-Ins,6,0,0,0,6
+Garrett,005-000,Board of Education,1,NON,Matthew A. Paugh,483,0,0,0,483
+Garrett,005-000,Board of Education,1,NON,Other Write-Ins,1,0,0,0,1
+Garrett,005-000,Board of Education,2,NON,Rodney B. Glotfelty,392,0,0,0,392
+Garrett,005-000,Board of Education,2,NON,Nathan M. Sorber,144,0,0,0,144
+Garrett,005-000,Board of Education,2,NON,Other Write-Ins,1,0,0,0,1
+Garrett,005-000,Board of Education,3,NON,Fred Gregg,259,0,0,0,259
+Garrett,005-000,Board of Education,3,NON,Monica L. Rinker,269,0,0,0,269
+Garrett,005-000,Board of Education,3,NON,Other Write-Ins,1,0,0,0,1
+Garrett,006-000,Governor / Lt. Governor,,REP,Larry Hogan,512,0,0,0,512
+Garrett,006-000,Governor / Lt. Governor,,DEM,Ben Jealous,84,0,0,0,84
+Garrett,006-000,Governor / Lt. Governor,,LIB,Shawn Quinn,5,0,0,0,5
+Garrett,006-000,Governor / Lt. Governor,,GRN,Ian Schlakman,3,0,0,0,3
+Garrett,006-000,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,006-000,Comptroller,,REP,Anjali Reed Phukan,353,0,0,0,353
+Garrett,006-000,Comptroller,,DEM,Peter Franchot,228,0,0,0,228
+Garrett,006-000,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,006-000,Attorney General,,REP,Craig Wolf,432,0,0,0,432
+Garrett,006-000,Attorney General,,DEM,Brian E. Frosh,164,0,0,0,164
+Garrett,006-000,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,006-000,U.S. Senator,,REP,Tony Campbell,406,0,0,0,406
+Garrett,006-000,U.S. Senator,,DEM,Ben Cardin,182,0,0,0,182
+Garrett,006-000,U.S. Senator,,LIB,Arvin Vohra,7,0,0,0,7
+Garrett,006-000,U.S. Senator,,UNF,Neal Simon,9,0,0,0,9
+Garrett,006-000,U.S. Senator,,DEM,Lih Young,1,0,0,0,1
+Garrett,006-000,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Garrett,006-000,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Garrett,006-000,U.S. Senator,,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,006-000,Representative in Congress,6,REP,Amie Hoeber,429,0,0,0,429
+Garrett,006-000,Representative in Congress,6,DEM,David Trone,161,0,0,0,161
+Garrett,006-000,Representative in Congress,6,LIB,Kevin T. Caldwell,9,0,0,0,9
+Garrett,006-000,Representative in Congress,6,GRN,George Gluck,4,0,0,0,4
+Garrett,006-000,Representative in Congress,6,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,006-000,State Senator,1,REP,George C. Edwards,539,0,0,0,539
+Garrett,006-000,State Senator,1,BOT,Other Write-Ins,15,0,0,0,15
+Garrett,006-000,House of Delegates,01A,REP,Wendell R. Beitzel,448,0,0,0,448
+Garrett,006-000,House of Delegates,01A,DEM,Michael Dreisbach,162,0,0,0,162
+Garrett,006-000,House of Delegates,01A,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,006-000,County Commissioner,1,REP,S. Larry Tichnell,409,0,0,0,409
+Garrett,006-000,County Commissioner,1,DEM,Judy A. Carbone,193,0,0,0,193
+Garrett,006-000,County Commissioner,1,BOT,Other Write-Ins,4,0,0,0,4
+Garrett,006-000,County Commissioner,2,REP,Paul C. Edwards,527,0,0,0,527
+Garrett,006-000,County Commissioner,2,BOT,Other Write-Ins,14,0,0,0,14
+Garrett,006-000,County Commissioner,3,REP,"Jim Hinebaugh, Jr.",441,0,0,0,441
+Garrett,006-000,County Commissioner,3,REP,Bob Gatto,97,0,0,0,97
+Garrett,006-000,County Commissioner,3,BOT,Other Write-Ins,6,0,0,0,6
+Garrett,006-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,484,0,0,0,484
+Garrett,006-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,49,0,0,0,49
+Garrett,006-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,465,0,0,0,465
+Garrett,006-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,55,0,0,0,55
+Garrett,006-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,464,0,0,0,464
+Garrett,006-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,53,0,0,0,53
+Garrett,006-000,State's Attorney,,REP,Lisa Thayer Welch,513,0,0,0,513
+Garrett,006-000,State's Attorney,,BOT,Other Write-Ins,14,0,0,0,14
+Garrett,006-000,Clerk Circuit Court,,REP,Timothy W. Miller,527,0,0,0,527
+Garrett,006-000,Clerk Circuit Court,,BOT,Other Write-Ins,8,0,0,0,8
+Garrett,006-000,Register of Wills,,REP,Rita L. Watson,538,0,0,0,538
+Garrett,006-000,Register of Wills,,BOT,Other Write-Ins,6,0,0,0,6
+Garrett,006-000,Judge Orphans Court,,REP,Dan Duggan,434,0,0,0,434
+Garrett,006-000,Judge Orphans Court,,REP,Fred Sanders,339,0,0,0,339
+Garrett,006-000,Judge Orphans Court,,REP,Jack Rush Turney,338,0,0,0,338
+Garrett,006-000,Judge Orphans Court,,BOT,Other Write-Ins,13,0,0,0,13
+Garrett,006-000,Sheriff,,REP,Robert E. Corley,529,0,0,0,529
+Garrett,006-000,Sheriff,,BOT,Other Write-Ins,11,0,0,0,11
+Garrett,006-000,Board of Education,1,NON,Matthew A. Paugh,491,0,0,0,491
+Garrett,006-000,Board of Education,1,NON,Other Write-Ins,5,0,0,0,5
+Garrett,006-000,Board of Education,2,NON,Rodney B. Glotfelty,396,0,0,0,396
+Garrett,006-000,Board of Education,2,NON,Nathan M. Sorber,137,0,0,0,137
+Garrett,006-000,Board of Education,2,NON,Other Write-Ins,5,0,0,0,5
+Garrett,006-000,Board of Education,3,NON,Fred Gregg,264,0,0,0,264
+Garrett,006-000,Board of Education,3,NON,Monica L. Rinker,262,0,0,0,262
+Garrett,006-000,Board of Education,3,NON,Other Write-Ins,3,0,0,0,3
+Garrett,007-000,Governor / Lt. Governor,,REP,Larry Hogan,397,0,0,0,397
+Garrett,007-000,Governor / Lt. Governor,,DEM,Ben Jealous,49,0,0,0,49
+Garrett,007-000,Governor / Lt. Governor,,LIB,Shawn Quinn,4,0,0,0,4
+Garrett,007-000,Governor / Lt. Governor,,GRN,Ian Schlakman,3,0,0,0,3
+Garrett,007-000,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,007-000,Comptroller,,REP,Anjali Reed Phukan,280,0,0,0,280
+Garrett,007-000,Comptroller,,DEM,Peter Franchot,152,0,0,0,152
+Garrett,007-000,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,007-000,Attorney General,,REP,Craig Wolf,358,0,0,0,358
+Garrett,007-000,Attorney General,,DEM,Brian E. Frosh,86,0,0,0,86
+Garrett,007-000,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,007-000,U.S. Senator,,REP,Tony Campbell,326,0,0,0,326
+Garrett,007-000,U.S. Senator,,DEM,Ben Cardin,107,0,0,0,107
+Garrett,007-000,U.S. Senator,,LIB,Arvin Vohra,6,0,0,0,6
+Garrett,007-000,U.S. Senator,,UNF,Neal Simon,12,0,0,0,12
+Garrett,007-000,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Garrett,007-000,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Garrett,007-000,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Garrett,007-000,U.S. Senator,,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,007-000,Representative in Congress,6,REP,Amie Hoeber,348,0,0,0,348
+Garrett,007-000,Representative in Congress,6,DEM,David Trone,92,0,0,0,92
+Garrett,007-000,Representative in Congress,6,LIB,Kevin T. Caldwell,10,0,0,0,10
+Garrett,007-000,Representative in Congress,6,GRN,George Gluck,4,0,0,0,4
+Garrett,007-000,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,007-000,State Senator,1,REP,George C. Edwards,409,0,0,0,409
+Garrett,007-000,State Senator,1,BOT,Other Write-Ins,7,0,0,0,7
+Garrett,007-000,House of Delegates,01A,REP,Wendell R. Beitzel,327,0,0,0,327
+Garrett,007-000,House of Delegates,01A,DEM,Michael Dreisbach,123,0,0,0,123
+Garrett,007-000,House of Delegates,01A,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,007-000,County Commissioner,1,REP,S. Larry Tichnell,316,0,0,0,316
+Garrett,007-000,County Commissioner,1,DEM,Judy A. Carbone,140,0,0,0,140
+Garrett,007-000,County Commissioner,1,BOT,Other Write-Ins,4,0,0,0,4
+Garrett,007-000,County Commissioner,2,REP,Paul C. Edwards,403,0,0,0,403
+Garrett,007-000,County Commissioner,2,BOT,Other Write-Ins,9,0,0,0,9
+Garrett,007-000,County Commissioner,3,REP,"Jim Hinebaugh, Jr.",317,0,0,0,317
+Garrett,007-000,County Commissioner,3,REP,Bob Gatto,105,0,0,0,105
+Garrett,007-000,County Commissioner,3,BOT,Other Write-Ins,2,0,0,0,2
+Garrett,007-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,342,0,0,0,342
+Garrett,007-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,35,0,0,0,35
+Garrett,007-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,333,0,0,0,333
+Garrett,007-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,40,0,0,0,40
+Garrett,007-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,329,0,0,0,329
+Garrett,007-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,42,0,0,0,42
+Garrett,007-000,State's Attorney,,REP,Lisa Thayer Welch,388,0,0,0,388
+Garrett,007-000,State's Attorney,,BOT,Other Write-Ins,7,0,0,0,7
+Garrett,007-000,Clerk Circuit Court,,REP,Timothy W. Miller,413,0,0,0,413
+Garrett,007-000,Clerk Circuit Court,,BOT,Other Write-Ins,2,0,0,0,2
+Garrett,007-000,Register of Wills,,REP,Rita L. Watson,420,0,0,0,420
+Garrett,007-000,Register of Wills,,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,007-000,Judge Orphans Court,,REP,Dan Duggan,341,0,0,0,341
+Garrett,007-000,Judge Orphans Court,,REP,Fred Sanders,250,0,0,0,250
+Garrett,007-000,Judge Orphans Court,,REP,Jack Rush Turney,258,0,0,0,258
+Garrett,007-000,Judge Orphans Court,,BOT,Other Write-Ins,8,0,0,0,8
+Garrett,007-000,Sheriff,,REP,Robert E. Corley,409,0,0,0,409
+Garrett,007-000,Sheriff,,BOT,Other Write-Ins,3,0,0,0,3
+Garrett,007-000,Board of Education,1,NON,Matthew A. Paugh,376,0,0,0,376
+Garrett,007-000,Board of Education,1,NON,Other Write-Ins,2,0,0,0,2
+Garrett,007-000,Board of Education,2,NON,Rodney B. Glotfelty,279,0,0,0,279
+Garrett,007-000,Board of Education,2,NON,Nathan M. Sorber,116,0,0,0,116
+Garrett,007-000,Board of Education,2,NON,Other Write-Ins,1,0,0,0,1
+Garrett,007-000,Board of Education,3,NON,Fred Gregg,219,0,0,0,219
+Garrett,007-000,Board of Education,3,NON,Monica L. Rinker,225,0,0,0,225
+Garrett,007-000,Board of Education,3,NON,Other Write-Ins,0,0,0,0,0
+Garrett,008-001,Governor / Lt. Governor,,REP,Larry Hogan,172,0,0,0,172
+Garrett,008-001,Governor / Lt. Governor,,DEM,Ben Jealous,11,0,0,0,11
+Garrett,008-001,Governor / Lt. Governor,,LIB,Shawn Quinn,0,0,0,0,0
+Garrett,008-001,Governor / Lt. Governor,,GRN,Ian Schlakman,1,0,0,0,1
+Garrett,008-001,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,008-001,Comptroller,,REP,Anjali Reed Phukan,124,0,0,0,124
+Garrett,008-001,Comptroller,,DEM,Peter Franchot,51,0,0,0,51
+Garrett,008-001,Comptroller,,BOT,Other Write-Ins,2,0,0,0,2
+Garrett,008-001,Attorney General,,REP,Craig Wolf,162,0,0,0,162
+Garrett,008-001,Attorney General,,DEM,Brian E. Frosh,21,0,0,0,21
+Garrett,008-001,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,008-001,U.S. Senator,,REP,Tony Campbell,154,0,0,0,154
+Garrett,008-001,U.S. Senator,,DEM,Ben Cardin,26,0,0,0,26
+Garrett,008-001,U.S. Senator,,LIB,Arvin Vohra,0,0,0,0,0
+Garrett,008-001,U.S. Senator,,UNF,Neal Simon,5,0,0,0,5
+Garrett,008-001,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Garrett,008-001,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Garrett,008-001,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Garrett,008-001,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,008-001,Representative in Congress,6,REP,Amie Hoeber,158,0,0,0,158
+Garrett,008-001,Representative in Congress,6,DEM,David Trone,25,0,0,0,25
+Garrett,008-001,Representative in Congress,6,LIB,Kevin T. Caldwell,1,0,0,0,1
+Garrett,008-001,Representative in Congress,6,GRN,George Gluck,0,0,0,0,0
+Garrett,008-001,Representative in Congress,6,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,008-001,State Senator,1,REP,George C. Edwards,174,0,0,0,174
+Garrett,008-001,State Senator,1,BOT,Other Write-Ins,3,0,0,0,3
+Garrett,008-001,House of Delegates,01A,REP,Wendell R. Beitzel,154,0,0,0,154
+Garrett,008-001,House of Delegates,01A,DEM,Michael Dreisbach,29,0,0,0,29
+Garrett,008-001,House of Delegates,01A,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,008-001,County Commissioner,1,REP,S. Larry Tichnell,146,0,0,0,146
+Garrett,008-001,County Commissioner,1,DEM,Judy A. Carbone,37,0,0,0,37
+Garrett,008-001,County Commissioner,1,BOT,Other Write-Ins,3,0,0,0,3
+Garrett,008-001,County Commissioner,2,REP,Paul C. Edwards,172,0,0,0,172
+Garrett,008-001,County Commissioner,2,BOT,Other Write-Ins,3,0,0,0,3
+Garrett,008-001,County Commissioner,3,REP,"Jim Hinebaugh, Jr.",141,0,0,0,141
+Garrett,008-001,County Commissioner,3,REP,Bob Gatto,32,0,0,0,32
+Garrett,008-001,County Commissioner,3,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,008-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,153,0,0,0,153
+Garrett,008-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,15,0,0,0,15
+Garrett,008-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,152,0,0,0,152
+Garrett,008-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,13,0,0,0,13
+Garrett,008-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,147,0,0,0,147
+Garrett,008-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,16,0,0,0,16
+Garrett,008-001,State's Attorney,,REP,Lisa Thayer Welch,169,0,0,0,169
+Garrett,008-001,State's Attorney,,BOT,Other Write-Ins,3,0,0,0,3
+Garrett,008-001,Clerk Circuit Court,,REP,Timothy W. Miller,169,0,0,0,169
+Garrett,008-001,Clerk Circuit Court,,BOT,Other Write-Ins,3,0,0,0,3
+Garrett,008-001,Register of Wills,,REP,Rita L. Watson,178,0,0,0,178
+Garrett,008-001,Register of Wills,,BOT,Other Write-Ins,2,0,0,0,2
+Garrett,008-001,Judge Orphans Court,,REP,Dan Duggan,136,0,0,0,136
+Garrett,008-001,Judge Orphans Court,,REP,Fred Sanders,108,0,0,0,108
+Garrett,008-001,Judge Orphans Court,,REP,Jack Rush Turney,126,0,0,0,126
+Garrett,008-001,Judge Orphans Court,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,008-001,Sheriff,,REP,Robert E. Corley,169,0,0,0,169
+Garrett,008-001,Sheriff,,BOT,Other Write-Ins,2,0,0,0,2
+Garrett,008-001,Board of Education,1,NON,Matthew A. Paugh,157,0,0,0,157
+Garrett,008-001,Board of Education,1,NON,Other Write-Ins,1,0,0,0,1
+Garrett,008-001,Board of Education,2,NON,Rodney B. Glotfelty,140,0,0,0,140
+Garrett,008-001,Board of Education,2,NON,Nathan M. Sorber,27,0,0,0,27
+Garrett,008-001,Board of Education,2,NON,Other Write-Ins,1,0,0,0,1
+Garrett,008-001,Board of Education,3,NON,Fred Gregg,67,0,0,0,67
+Garrett,008-001,Board of Education,3,NON,Monica L. Rinker,115,0,0,0,115
+Garrett,008-001,Board of Education,3,NON,Other Write-Ins,1,0,0,0,1
+Garrett,008-002,Governor / Lt. Governor,,REP,Larry Hogan,207,0,0,0,207
+Garrett,008-002,Governor / Lt. Governor,,DEM,Ben Jealous,9,0,0,0,9
+Garrett,008-002,Governor / Lt. Governor,,LIB,Shawn Quinn,4,0,0,0,4
+Garrett,008-002,Governor / Lt. Governor,,GRN,Ian Schlakman,0,0,0,0,0
+Garrett,008-002,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,008-002,Comptroller,,REP,Anjali Reed Phukan,159,0,0,0,159
+Garrett,008-002,Comptroller,,DEM,Peter Franchot,47,0,0,0,47
+Garrett,008-002,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,008-002,Attorney General,,REP,Craig Wolf,202,0,0,0,202
+Garrett,008-002,Attorney General,,DEM,Brian E. Frosh,16,0,0,0,16
+Garrett,008-002,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,008-002,U.S. Senator,,REP,Tony Campbell,190,0,0,0,190
+Garrett,008-002,U.S. Senator,,DEM,Ben Cardin,26,0,0,0,26
+Garrett,008-002,U.S. Senator,,LIB,Arvin Vohra,2,0,0,0,2
+Garrett,008-002,U.S. Senator,,UNF,Neal Simon,2,0,0,0,2
+Garrett,008-002,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Garrett,008-002,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Garrett,008-002,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Garrett,008-002,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,008-002,Representative in Congress,6,REP,Amie Hoeber,195,0,0,0,195
+Garrett,008-002,Representative in Congress,6,DEM,David Trone,21,0,0,0,21
+Garrett,008-002,Representative in Congress,6,LIB,Kevin T. Caldwell,3,0,0,0,3
+Garrett,008-002,Representative in Congress,6,GRN,George Gluck,2,0,0,0,2
+Garrett,008-002,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,008-002,State Senator,1,REP,George C. Edwards,211,0,0,0,211
+Garrett,008-002,State Senator,1,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,008-002,House of Delegates,01A,REP,Wendell R. Beitzel,198,0,0,0,198
+Garrett,008-002,House of Delegates,01A,DEM,Michael Dreisbach,25,0,0,0,25
+Garrett,008-002,House of Delegates,01A,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,008-002,County Commissioner,1,REP,S. Larry Tichnell,183,0,0,0,183
+Garrett,008-002,County Commissioner,1,DEM,Judy A. Carbone,36,0,0,0,36
+Garrett,008-002,County Commissioner,1,BOT,Other Write-Ins,2,0,0,0,2
+Garrett,008-002,County Commissioner,2,REP,Paul C. Edwards,205,0,0,0,205
+Garrett,008-002,County Commissioner,2,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,008-002,County Commissioner,3,REP,"Jim Hinebaugh, Jr.",149,0,0,0,149
+Garrett,008-002,County Commissioner,3,REP,Bob Gatto,64,0,0,0,64
+Garrett,008-002,County Commissioner,3,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,008-002,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,167,0,0,0,167
+Garrett,008-002,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,11,0,0,0,11
+Garrett,008-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,153,0,0,0,153
+Garrett,008-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,14,0,0,0,14
+Garrett,008-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,153,0,0,0,153
+Garrett,008-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,15,0,0,0,15
+Garrett,008-002,State's Attorney,,REP,Lisa Thayer Welch,184,0,0,0,184
+Garrett,008-002,State's Attorney,,BOT,Other Write-Ins,4,0,0,0,4
+Garrett,008-002,Clerk Circuit Court,,REP,Timothy W. Miller,208,0,0,0,208
+Garrett,008-002,Clerk Circuit Court,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,008-002,Register of Wills,,REP,Rita L. Watson,211,0,0,0,211
+Garrett,008-002,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,008-002,Judge Orphans Court,,REP,Dan Duggan,169,0,0,0,169
+Garrett,008-002,Judge Orphans Court,,REP,Fred Sanders,126,0,0,0,126
+Garrett,008-002,Judge Orphans Court,,REP,Jack Rush Turney,136,0,0,0,136
+Garrett,008-002,Judge Orphans Court,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,008-002,Sheriff,,REP,Robert E. Corley,209,0,0,0,209
+Garrett,008-002,Sheriff,,BOT,Other Write-Ins,5,0,0,0,5
+Garrett,008-002,Board of Education,1,NON,Matthew A. Paugh,179,0,0,0,179
+Garrett,008-002,Board of Education,1,NON,Other Write-Ins,0,0,0,0,0
+Garrett,008-002,Board of Education,2,NON,Rodney B. Glotfelty,151,0,0,0,151
+Garrett,008-002,Board of Education,2,NON,Nathan M. Sorber,36,0,0,0,36
+Garrett,008-002,Board of Education,2,NON,Other Write-Ins,0,0,0,0,0
+Garrett,008-002,Board of Education,3,NON,Fred Gregg,80,0,0,0,80
+Garrett,008-002,Board of Education,3,NON,Monica L. Rinker,132,0,0,0,132
+Garrett,008-002,Board of Education,3,NON,Other Write-Ins,1,0,0,0,1
+Garrett,009-000,Governor / Lt. Governor,,REP,Larry Hogan,364,0,0,0,364
+Garrett,009-000,Governor / Lt. Governor,,DEM,Ben Jealous,40,0,0,0,40
+Garrett,009-000,Governor / Lt. Governor,,LIB,Shawn Quinn,5,0,0,0,5
+Garrett,009-000,Governor / Lt. Governor,,GRN,Ian Schlakman,2,0,0,0,2
+Garrett,009-000,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,009-000,Comptroller,,REP,Anjali Reed Phukan,242,0,0,0,242
+Garrett,009-000,Comptroller,,DEM,Peter Franchot,153,0,0,0,153
+Garrett,009-000,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,009-000,Attorney General,,REP,Craig Wolf,323,0,0,0,323
+Garrett,009-000,Attorney General,,DEM,Brian E. Frosh,80,0,0,0,80
+Garrett,009-000,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,009-000,U.S. Senator,,REP,Tony Campbell,288,0,0,0,288
+Garrett,009-000,U.S. Senator,,DEM,Ben Cardin,99,0,0,0,99
+Garrett,009-000,U.S. Senator,,LIB,Arvin Vohra,4,0,0,0,4
+Garrett,009-000,U.S. Senator,,UNF,Neal Simon,12,0,0,0,12
+Garrett,009-000,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Garrett,009-000,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Garrett,009-000,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Garrett,009-000,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,009-000,Representative in Congress,6,REP,Amie Hoeber,311,0,0,0,311
+Garrett,009-000,Representative in Congress,6,DEM,David Trone,84,0,0,0,84
+Garrett,009-000,Representative in Congress,6,LIB,Kevin T. Caldwell,7,0,0,0,7
+Garrett,009-000,Representative in Congress,6,GRN,George Gluck,4,0,0,0,4
+Garrett,009-000,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,009-000,State Senator,1,REP,George C. Edwards,368,0,0,0,368
+Garrett,009-000,State Senator,1,BOT,Other Write-Ins,10,0,0,0,10
+Garrett,009-000,House of Delegates,01A,REP,Wendell R. Beitzel,322,0,0,0,322
+Garrett,009-000,House of Delegates,01A,DEM,Michael Dreisbach,83,0,0,0,83
+Garrett,009-000,House of Delegates,01A,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,009-000,County Commissioner,1,REP,S. Larry Tichnell,320,0,0,0,320
+Garrett,009-000,County Commissioner,1,DEM,Judy A. Carbone,84,0,0,0,84
+Garrett,009-000,County Commissioner,1,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,009-000,County Commissioner,2,REP,Paul C. Edwards,361,0,0,0,361
+Garrett,009-000,County Commissioner,2,BOT,Other Write-Ins,8,0,0,0,8
+Garrett,009-000,County Commissioner,3,REP,"Jim Hinebaugh, Jr.",345,0,0,0,345
+Garrett,009-000,County Commissioner,3,REP,Bob Gatto,18,0,0,0,18
+Garrett,009-000,County Commissioner,3,BOT,Other Write-Ins,4,0,0,0,4
+Garrett,009-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,339,0,0,0,339
+Garrett,009-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,33,0,0,0,33
+Garrett,009-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,331,0,0,0,331
+Garrett,009-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,28,0,0,0,28
+Garrett,009-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,324,0,0,0,324
+Garrett,009-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,30,0,0,0,30
+Garrett,009-000,State's Attorney,,REP,Lisa Thayer Welch,356,0,0,0,356
+Garrett,009-000,State's Attorney,,BOT,Other Write-Ins,3,0,0,0,3
+Garrett,009-000,Clerk Circuit Court,,REP,Timothy W. Miller,361,0,0,0,361
+Garrett,009-000,Clerk Circuit Court,,BOT,Other Write-Ins,2,0,0,0,2
+Garrett,009-000,Register of Wills,,REP,Rita L. Watson,363,0,0,0,363
+Garrett,009-000,Register of Wills,,BOT,Other Write-Ins,2,0,0,0,2
+Garrett,009-000,Judge Orphans Court,,REP,Dan Duggan,288,0,0,0,288
+Garrett,009-000,Judge Orphans Court,,REP,Fred Sanders,276,0,0,0,276
+Garrett,009-000,Judge Orphans Court,,REP,Jack Rush Turney,253,0,0,0,253
+Garrett,009-000,Judge Orphans Court,,BOT,Other Write-Ins,3,0,0,0,3
+Garrett,009-000,Sheriff,,REP,Robert E. Corley,366,0,0,0,366
+Garrett,009-000,Sheriff,,BOT,Other Write-Ins,3,0,0,0,3
+Garrett,009-000,Board of Education,1,NON,Matthew A. Paugh,331,0,0,0,331
+Garrett,009-000,Board of Education,1,NON,Other Write-Ins,1,0,0,0,1
+Garrett,009-000,Board of Education,2,NON,Rodney B. Glotfelty,287,0,0,0,287
+Garrett,009-000,Board of Education,2,NON,Nathan M. Sorber,61,0,0,0,61
+Garrett,009-000,Board of Education,2,NON,Other Write-Ins,1,0,0,0,1
+Garrett,009-000,Board of Education,3,NON,Fred Gregg,186,0,0,0,186
+Garrett,009-000,Board of Education,3,NON,Monica L. Rinker,151,0,0,0,151
+Garrett,009-000,Board of Education,3,NON,Other Write-Ins,1,0,0,0,1
+Garrett,010-000,Governor / Lt. Governor,,REP,Larry Hogan,451,0,0,0,451
+Garrett,010-000,Governor / Lt. Governor,,DEM,Ben Jealous,57,0,0,0,57
+Garrett,010-000,Governor / Lt. Governor,,LIB,Shawn Quinn,5,0,0,0,5
+Garrett,010-000,Governor / Lt. Governor,,GRN,Ian Schlakman,1,0,0,0,1
+Garrett,010-000,Governor / Lt. Governor,,BOT,Other Write-Ins,2,0,0,0,2
+Garrett,010-000,Comptroller,,REP,Anjali Reed Phukan,323,0,0,0,323
+Garrett,010-000,Comptroller,,DEM,Peter Franchot,171,0,0,0,171
+Garrett,010-000,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,010-000,Attorney General,,REP,Craig Wolf,407,0,0,0,407
+Garrett,010-000,Attorney General,,DEM,Brian E. Frosh,99,0,0,0,99
+Garrett,010-000,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,010-000,U.S. Senator,,REP,Tony Campbell,387,0,0,0,387
+Garrett,010-000,U.S. Senator,,DEM,Ben Cardin,111,0,0,0,111
+Garrett,010-000,U.S. Senator,,LIB,Arvin Vohra,3,0,0,0,3
+Garrett,010-000,U.S. Senator,,UNF,Neal Simon,7,0,0,0,7
+Garrett,010-000,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Garrett,010-000,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Garrett,010-000,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Garrett,010-000,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,010-000,Representative in Congress,6,REP,Amie Hoeber,394,0,0,0,394
+Garrett,010-000,Representative in Congress,6,DEM,David Trone,103,0,0,0,103
+Garrett,010-000,Representative in Congress,6,LIB,Kevin T. Caldwell,7,0,0,0,7
+Garrett,010-000,Representative in Congress,6,GRN,George Gluck,4,0,0,0,4
+Garrett,010-000,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,010-000,State Senator,1,REP,George C. Edwards,459,0,0,0,459
+Garrett,010-000,State Senator,1,BOT,Other Write-Ins,6,0,0,0,6
+Garrett,010-000,House of Delegates,01A,REP,Wendell R. Beitzel,401,0,0,0,401
+Garrett,010-000,House of Delegates,01A,DEM,Michael Dreisbach,108,0,0,0,108
+Garrett,010-000,House of Delegates,01A,BOT,Other Write-Ins,2,0,0,0,2
+Garrett,010-000,County Commissioner,1,REP,S. Larry Tichnell,365,0,0,0,365
+Garrett,010-000,County Commissioner,1,DEM,Judy A. Carbone,141,0,0,0,141
+Garrett,010-000,County Commissioner,1,BOT,Other Write-Ins,6,0,0,0,6
+Garrett,010-000,County Commissioner,2,REP,Paul C. Edwards,440,0,0,0,440
+Garrett,010-000,County Commissioner,2,BOT,Other Write-Ins,7,0,0,0,7
+Garrett,010-000,County Commissioner,3,REP,"Jim Hinebaugh, Jr.",355,0,0,0,355
+Garrett,010-000,County Commissioner,3,REP,Bob Gatto,83,0,0,0,83
+Garrett,010-000,County Commissioner,3,BOT,Other Write-Ins,2,0,0,0,2
+Garrett,010-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,401,0,0,0,401
+Garrett,010-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,33,0,0,0,33
+Garrett,010-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,389,0,0,0,389
+Garrett,010-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,32,0,0,0,32
+Garrett,010-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,384,0,0,0,384
+Garrett,010-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,34,0,0,0,34
+Garrett,010-000,State's Attorney,,REP,Lisa Thayer Welch,398,0,0,0,398
+Garrett,010-000,State's Attorney,,BOT,Other Write-Ins,12,0,0,0,12
+Garrett,010-000,Clerk Circuit Court,,REP,Timothy W. Miller,454,0,0,0,454
+Garrett,010-000,Clerk Circuit Court,,BOT,Other Write-Ins,4,0,0,0,4
+Garrett,010-000,Register of Wills,,REP,Rita L. Watson,460,0,0,0,460
+Garrett,010-000,Register of Wills,,BOT,Other Write-Ins,5,0,0,0,5
+Garrett,010-000,Judge Orphans Court,,REP,Dan Duggan,361,0,0,0,361
+Garrett,010-000,Judge Orphans Court,,REP,Fred Sanders,300,0,0,0,300
+Garrett,010-000,Judge Orphans Court,,REP,Jack Rush Turney,295,0,0,0,295
+Garrett,010-000,Judge Orphans Court,,BOT,Other Write-Ins,10,0,0,0,10
+Garrett,010-000,Sheriff,,REP,Robert E. Corley,457,0,0,0,457
+Garrett,010-000,Sheriff,,BOT,Other Write-Ins,8,0,0,0,8
+Garrett,010-000,Board of Education,1,NON,Matthew A. Paugh,413,0,0,0,413
+Garrett,010-000,Board of Education,1,NON,Other Write-Ins,6,0,0,0,6
+Garrett,010-000,Board of Education,2,NON,Rodney B. Glotfelty,329,0,0,0,329
+Garrett,010-000,Board of Education,2,NON,Nathan M. Sorber,91,0,0,0,91
+Garrett,010-000,Board of Education,2,NON,Other Write-Ins,3,0,0,0,3
+Garrett,010-000,Board of Education,3,NON,Fred Gregg,212,0,0,0,212
+Garrett,010-000,Board of Education,3,NON,Monica L. Rinker,256,0,0,0,256
+Garrett,010-000,Board of Education,3,NON,Other Write-Ins,3,0,0,0,3
+Garrett,011-000,Governor / Lt. Governor,,REP,Larry Hogan,44,0,0,0,44
+Garrett,011-000,Governor / Lt. Governor,,DEM,Ben Jealous,1,0,0,0,1
+Garrett,011-000,Governor / Lt. Governor,,LIB,Shawn Quinn,0,0,0,0,0
+Garrett,011-000,Governor / Lt. Governor,,GRN,Ian Schlakman,1,0,0,0,1
+Garrett,011-000,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,011-000,Comptroller,,REP,Anjali Reed Phukan,30,0,0,0,30
+Garrett,011-000,Comptroller,,DEM,Peter Franchot,10,0,0,0,10
+Garrett,011-000,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,011-000,Attorney General,,REP,Craig Wolf,40,0,0,0,40
+Garrett,011-000,Attorney General,,DEM,Brian E. Frosh,2,0,0,0,2
+Garrett,011-000,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,011-000,U.S. Senator,,REP,Tony Campbell,42,0,0,0,42
+Garrett,011-000,U.S. Senator,,DEM,Ben Cardin,2,0,0,0,2
+Garrett,011-000,U.S. Senator,,LIB,Arvin Vohra,0,0,0,0,0
+Garrett,011-000,U.S. Senator,,UNF,Neal Simon,1,0,0,0,1
+Garrett,011-000,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Garrett,011-000,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Garrett,011-000,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Garrett,011-000,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,011-000,Representative in Congress,6,REP,Amie Hoeber,44,0,0,0,44
+Garrett,011-000,Representative in Congress,6,DEM,David Trone,2,0,0,0,2
+Garrett,011-000,Representative in Congress,6,LIB,Kevin T. Caldwell,0,0,0,0,0
+Garrett,011-000,Representative in Congress,6,GRN,George Gluck,0,0,0,0,0
+Garrett,011-000,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,011-000,State Senator,1,REP,George C. Edwards,46,0,0,0,46
+Garrett,011-000,State Senator,1,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,011-000,House of Delegates,01A,REP,Wendell R. Beitzel,43,0,0,0,43
+Garrett,011-000,House of Delegates,01A,DEM,Michael Dreisbach,2,0,0,0,2
+Garrett,011-000,House of Delegates,01A,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,011-000,County Commissioner,1,REP,S. Larry Tichnell,42,0,0,0,42
+Garrett,011-000,County Commissioner,1,DEM,Judy A. Carbone,2,0,0,0,2
+Garrett,011-000,County Commissioner,1,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,011-000,County Commissioner,2,REP,Paul C. Edwards,45,0,0,0,45
+Garrett,011-000,County Commissioner,2,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,011-000,County Commissioner,3,REP,"Jim Hinebaugh, Jr.",43,0,0,0,43
+Garrett,011-000,County Commissioner,3,REP,Bob Gatto,0,0,0,0,0
+Garrett,011-000,County Commissioner,3,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,011-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,41,0,0,0,41
+Garrett,011-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,2,0,0,0,2
+Garrett,011-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,37,0,0,0,37
+Garrett,011-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,1,0,0,0,1
+Garrett,011-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,33,0,0,0,33
+Garrett,011-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,2,0,0,0,2
+Garrett,011-000,State's Attorney,,REP,Lisa Thayer Welch,45,0,0,0,45
+Garrett,011-000,State's Attorney,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,011-000,Clerk Circuit Court,,REP,Timothy W. Miller,44,0,0,0,44
+Garrett,011-000,Clerk Circuit Court,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,011-000,Register of Wills,,REP,Rita L. Watson,43,0,0,0,43
+Garrett,011-000,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,011-000,Judge Orphans Court,,REP,Dan Duggan,28,0,0,0,28
+Garrett,011-000,Judge Orphans Court,,REP,Fred Sanders,30,0,0,0,30
+Garrett,011-000,Judge Orphans Court,,REP,Jack Rush Turney,23,0,0,0,23
+Garrett,011-000,Judge Orphans Court,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,011-000,Sheriff,,REP,Robert E. Corley,44,0,0,0,44
+Garrett,011-000,Sheriff,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,011-000,Board of Education,1,NON,Matthew A. Paugh,37,0,0,0,37
+Garrett,011-000,Board of Education,1,NON,Other Write-Ins,0,0,0,0,0
+Garrett,011-000,Board of Education,2,NON,Rodney B. Glotfelty,36,0,0,0,36
+Garrett,011-000,Board of Education,2,NON,Nathan M. Sorber,3,0,0,0,3
+Garrett,011-000,Board of Education,2,NON,Other Write-Ins,0,0,0,0,0
+Garrett,011-000,Board of Education,3,NON,Fred Gregg,23,0,0,0,23
+Garrett,011-000,Board of Education,3,NON,Monica L. Rinker,14,0,0,0,14
+Garrett,011-000,Board of Education,3,NON,Other Write-Ins,0,0,0,0,0
+Garrett,012-000,Governor / Lt. Governor,,REP,Larry Hogan,235,0,0,0,235
+Garrett,012-000,Governor / Lt. Governor,,DEM,Ben Jealous,12,0,0,0,12
+Garrett,012-000,Governor / Lt. Governor,,LIB,Shawn Quinn,2,0,0,0,2
+Garrett,012-000,Governor / Lt. Governor,,GRN,Ian Schlakman,1,0,0,0,1
+Garrett,012-000,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,012-000,Comptroller,,REP,Anjali Reed Phukan,190,0,0,0,190
+Garrett,012-000,Comptroller,,DEM,Peter Franchot,51,0,0,0,51
+Garrett,012-000,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,012-000,Attorney General,,REP,Craig Wolf,221,0,0,0,221
+Garrett,012-000,Attorney General,,DEM,Brian E. Frosh,24,0,0,0,24
+Garrett,012-000,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,012-000,U.S. Senator,,REP,Tony Campbell,211,0,0,0,211
+Garrett,012-000,U.S. Senator,,DEM,Ben Cardin,31,0,0,0,31
+Garrett,012-000,U.S. Senator,,LIB,Arvin Vohra,2,0,0,0,2
+Garrett,012-000,U.S. Senator,,UNF,Neal Simon,5,0,0,0,5
+Garrett,012-000,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Garrett,012-000,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Garrett,012-000,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Garrett,012-000,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,012-000,Representative in Congress,6,REP,Amie Hoeber,217,0,0,0,217
+Garrett,012-000,Representative in Congress,6,DEM,David Trone,25,0,0,0,25
+Garrett,012-000,Representative in Congress,6,LIB,Kevin T. Caldwell,4,0,0,0,4
+Garrett,012-000,Representative in Congress,6,GRN,George Gluck,3,0,0,0,3
+Garrett,012-000,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,012-000,State Senator,1,REP,George C. Edwards,239,0,0,0,239
+Garrett,012-000,State Senator,1,BOT,Other Write-Ins,3,0,0,0,3
+Garrett,012-000,House of Delegates,01A,REP,Wendell R. Beitzel,225,0,0,0,225
+Garrett,012-000,House of Delegates,01A,DEM,Michael Dreisbach,24,0,0,0,24
+Garrett,012-000,House of Delegates,01A,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,012-000,County Commissioner,1,REP,S. Larry Tichnell,200,0,0,0,200
+Garrett,012-000,County Commissioner,1,DEM,Judy A. Carbone,44,0,0,0,44
+Garrett,012-000,County Commissioner,1,BOT,Other Write-Ins,3,0,0,0,3
+Garrett,012-000,County Commissioner,2,REP,Paul C. Edwards,230,0,0,0,230
+Garrett,012-000,County Commissioner,2,BOT,Other Write-Ins,3,0,0,0,3
+Garrett,012-000,County Commissioner,3,REP,"Jim Hinebaugh, Jr.",197,0,0,0,197
+Garrett,012-000,County Commissioner,3,REP,Bob Gatto,38,0,0,0,38
+Garrett,012-000,County Commissioner,3,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,012-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,193,0,0,0,193
+Garrett,012-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,16,0,0,0,16
+Garrett,012-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,189,0,0,0,189
+Garrett,012-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,17,0,0,0,17
+Garrett,012-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,186,0,0,0,186
+Garrett,012-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,19,0,0,0,19
+Garrett,012-000,State's Attorney,,REP,Lisa Thayer Welch,212,0,0,0,212
+Garrett,012-000,State's Attorney,,BOT,Other Write-Ins,8,0,0,0,8
+Garrett,012-000,Clerk Circuit Court,,REP,Timothy W. Miller,231,0,0,0,231
+Garrett,012-000,Clerk Circuit Court,,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,012-000,Register of Wills,,REP,Rita L. Watson,234,0,0,0,234
+Garrett,012-000,Register of Wills,,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,012-000,Judge Orphans Court,,REP,Dan Duggan,182,0,0,0,182
+Garrett,012-000,Judge Orphans Court,,REP,Fred Sanders,148,0,0,0,148
+Garrett,012-000,Judge Orphans Court,,REP,Jack Rush Turney,138,0,0,0,138
+Garrett,012-000,Judge Orphans Court,,BOT,Other Write-Ins,3,0,0,0,3
+Garrett,012-000,Sheriff,,REP,Robert E. Corley,226,0,0,0,226
+Garrett,012-000,Sheriff,,BOT,Other Write-Ins,3,0,0,0,3
+Garrett,012-000,Board of Education,1,NON,Matthew A. Paugh,200,0,0,0,200
+Garrett,012-000,Board of Education,1,NON,Other Write-Ins,1,0,0,0,1
+Garrett,012-000,Board of Education,2,NON,Rodney B. Glotfelty,160,0,0,0,160
+Garrett,012-000,Board of Education,2,NON,Nathan M. Sorber,59,0,0,0,59
+Garrett,012-000,Board of Education,2,NON,Other Write-Ins,0,0,0,0,0
+Garrett,012-000,Board of Education,3,NON,Fred Gregg,122,0,0,0,122
+Garrett,012-000,Board of Education,3,NON,Monica L. Rinker,96,0,0,0,96
+Garrett,012-000,Board of Education,3,NON,Other Write-Ins,0,0,0,0,0
+Garrett,013-000,Governor / Lt. Governor,,REP,Larry Hogan,150,0,0,0,150
+Garrett,013-000,Governor / Lt. Governor,,DEM,Ben Jealous,14,0,0,0,14
+Garrett,013-000,Governor / Lt. Governor,,LIB,Shawn Quinn,0,0,0,0,0
+Garrett,013-000,Governor / Lt. Governor,,GRN,Ian Schlakman,0,0,0,0,0
+Garrett,013-000,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,013-000,Comptroller,,REP,Anjali Reed Phukan,107,0,0,0,107
+Garrett,013-000,Comptroller,,DEM,Peter Franchot,48,0,0,0,48
+Garrett,013-000,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,013-000,Attorney General,,REP,Craig Wolf,130,0,0,0,130
+Garrett,013-000,Attorney General,,DEM,Brian E. Frosh,30,0,0,0,30
+Garrett,013-000,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,013-000,U.S. Senator,,REP,Tony Campbell,123,0,0,0,123
+Garrett,013-000,U.S. Senator,,DEM,Ben Cardin,34,0,0,0,34
+Garrett,013-000,U.S. Senator,,LIB,Arvin Vohra,0,0,0,0,0
+Garrett,013-000,U.S. Senator,,UNF,Neal Simon,5,0,0,0,5
+Garrett,013-000,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Garrett,013-000,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Garrett,013-000,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Garrett,013-000,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,013-000,Representative in Congress,6,REP,Amie Hoeber,130,0,0,0,130
+Garrett,013-000,Representative in Congress,6,DEM,David Trone,29,0,0,0,29
+Garrett,013-000,Representative in Congress,6,LIB,Kevin T. Caldwell,0,0,0,0,0
+Garrett,013-000,Representative in Congress,6,GRN,George Gluck,1,0,0,0,1
+Garrett,013-000,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,013-000,State Senator,1,REP,George C. Edwards,159,0,0,0,159
+Garrett,013-000,State Senator,1,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,013-000,House of Delegates,01A,REP,Wendell R. Beitzel,126,0,0,0,126
+Garrett,013-000,House of Delegates,01A,DEM,Michael Dreisbach,34,0,0,0,34
+Garrett,013-000,House of Delegates,01A,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,013-000,County Commissioner,1,REP,S. Larry Tichnell,124,0,0,0,124
+Garrett,013-000,County Commissioner,1,DEM,Judy A. Carbone,36,0,0,0,36
+Garrett,013-000,County Commissioner,1,BOT,Other Write-Ins,2,0,0,0,2
+Garrett,013-000,County Commissioner,2,REP,Paul C. Edwards,149,0,0,0,149
+Garrett,013-000,County Commissioner,2,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,013-000,County Commissioner,3,REP,"Jim Hinebaugh, Jr.",116,0,0,0,116
+Garrett,013-000,County Commissioner,3,REP,Bob Gatto,42,0,0,0,42
+Garrett,013-000,County Commissioner,3,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,013-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,135,0,0,0,135
+Garrett,013-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,10,0,0,0,10
+Garrett,013-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,128,0,0,0,128
+Garrett,013-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,13,0,0,0,13
+Garrett,013-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,127,0,0,0,127
+Garrett,013-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,13,0,0,0,13
+Garrett,013-000,State's Attorney,,REP,Lisa Thayer Welch,140,0,0,0,140
+Garrett,013-000,State's Attorney,,BOT,Other Write-Ins,4,0,0,0,4
+Garrett,013-000,Clerk Circuit Court,,REP,Timothy W. Miller,150,0,0,0,150
+Garrett,013-000,Clerk Circuit Court,,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,013-000,Register of Wills,,REP,Rita L. Watson,158,0,0,0,158
+Garrett,013-000,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,013-000,Judge Orphans Court,,REP,Dan Duggan,109,0,0,0,109
+Garrett,013-000,Judge Orphans Court,,REP,Fred Sanders,101,0,0,0,101
+Garrett,013-000,Judge Orphans Court,,REP,Jack Rush Turney,94,0,0,0,94
+Garrett,013-000,Judge Orphans Court,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,013-000,Sheriff,,REP,Robert E. Corley,149,0,0,0,149
+Garrett,013-000,Sheriff,,BOT,Other Write-Ins,4,0,0,0,4
+Garrett,013-000,Board of Education,1,NON,Matthew A. Paugh,156,0,0,0,156
+Garrett,013-000,Board of Education,1,NON,Other Write-Ins,0,0,0,0,0
+Garrett,013-000,Board of Education,2,NON,Rodney B. Glotfelty,121,0,0,0,121
+Garrett,013-000,Board of Education,2,NON,Nathan M. Sorber,32,0,0,0,32
+Garrett,013-000,Board of Education,2,NON,Other Write-Ins,0,0,0,0,0
+Garrett,013-000,Board of Education,3,NON,Fred Gregg,74,0,0,0,74
+Garrett,013-000,Board of Education,3,NON,Monica L. Rinker,78,0,0,0,78
+Garrett,013-000,Board of Education,3,NON,Other Write-Ins,0,0,0,0,0
+Garrett,014-001,Governor / Lt. Governor,,REP,Larry Hogan,525,0,0,0,525
+Garrett,014-001,Governor / Lt. Governor,,DEM,Ben Jealous,66,0,0,0,66
+Garrett,014-001,Governor / Lt. Governor,,LIB,Shawn Quinn,2,0,0,0,2
+Garrett,014-001,Governor / Lt. Governor,,GRN,Ian Schlakman,6,0,0,0,6
+Garrett,014-001,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,014-001,Comptroller,,REP,Anjali Reed Phukan,380,0,0,0,380
+Garrett,014-001,Comptroller,,DEM,Peter Franchot,190,0,0,0,190
+Garrett,014-001,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,014-001,Attorney General,,REP,Craig Wolf,478,0,0,0,478
+Garrett,014-001,Attorney General,,DEM,Brian E. Frosh,110,0,0,0,110
+Garrett,014-001,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,014-001,U.S. Senator,,REP,Tony Campbell,454,0,0,0,454
+Garrett,014-001,U.S. Senator,,DEM,Ben Cardin,128,0,0,0,128
+Garrett,014-001,U.S. Senator,,LIB,Arvin Vohra,4,0,0,0,4
+Garrett,014-001,U.S. Senator,,UNF,Neal Simon,7,0,0,0,7
+Garrett,014-001,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Garrett,014-001,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Garrett,014-001,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Garrett,014-001,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,014-001,Representative in Congress,6,REP,Amie Hoeber,473,0,0,0,473
+Garrett,014-001,Representative in Congress,6,DEM,David Trone,107,0,0,0,107
+Garrett,014-001,Representative in Congress,6,LIB,Kevin T. Caldwell,9,0,0,0,9
+Garrett,014-001,Representative in Congress,6,GRN,George Gluck,4,0,0,0,4
+Garrett,014-001,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,014-001,State Senator,1,REP,George C. Edwards,526,0,0,0,526
+Garrett,014-001,State Senator,1,BOT,Other Write-Ins,4,0,0,0,4
+Garrett,014-001,House of Delegates,01A,REP,Wendell R. Beitzel,447,0,0,0,447
+Garrett,014-001,House of Delegates,01A,DEM,Michael Dreisbach,141,0,0,0,141
+Garrett,014-001,House of Delegates,01A,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,014-001,County Commissioner,1,REP,S. Larry Tichnell,433,0,0,0,433
+Garrett,014-001,County Commissioner,1,DEM,Judy A. Carbone,162,0,0,0,162
+Garrett,014-001,County Commissioner,1,BOT,Other Write-Ins,2,0,0,0,2
+Garrett,014-001,County Commissioner,2,REP,Paul C. Edwards,507,0,0,0,507
+Garrett,014-001,County Commissioner,2,BOT,Other Write-Ins,8,0,0,0,8
+Garrett,014-001,County Commissioner,3,REP,"Jim Hinebaugh, Jr.",419,0,0,0,419
+Garrett,014-001,County Commissioner,3,REP,Bob Gatto,109,0,0,0,109
+Garrett,014-001,County Commissioner,3,BOT,Other Write-Ins,2,0,0,0,2
+Garrett,014-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,458,0,0,0,458
+Garrett,014-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,34,0,0,0,34
+Garrett,014-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,440,0,0,0,440
+Garrett,014-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,35,0,0,0,35
+Garrett,014-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,428,0,0,0,428
+Garrett,014-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,44,0,0,0,44
+Garrett,014-001,State's Attorney,,REP,Lisa Thayer Welch,492,0,0,0,492
+Garrett,014-001,State's Attorney,,BOT,Other Write-Ins,3,0,0,0,3
+Garrett,014-001,Clerk Circuit Court,,REP,Timothy W. Miller,526,0,0,0,526
+Garrett,014-001,Clerk Circuit Court,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,014-001,Register of Wills,,REP,Rita L. Watson,532,0,0,0,532
+Garrett,014-001,Register of Wills,,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,014-001,Judge Orphans Court,,REP,Dan Duggan,416,0,0,0,416
+Garrett,014-001,Judge Orphans Court,,REP,Fred Sanders,320,0,0,0,320
+Garrett,014-001,Judge Orphans Court,,REP,Jack Rush Turney,344,0,0,0,344
+Garrett,014-001,Judge Orphans Court,,BOT,Other Write-Ins,4,0,0,0,4
+Garrett,014-001,Sheriff,,REP,Robert E. Corley,516,0,0,0,516
+Garrett,014-001,Sheriff,,BOT,Other Write-Ins,6,0,0,0,6
+Garrett,014-001,Board of Education,1,NON,Matthew A. Paugh,479,0,0,0,479
+Garrett,014-001,Board of Education,1,NON,Other Write-Ins,0,0,0,0,0
+Garrett,014-001,Board of Education,2,NON,Rodney B. Glotfelty,386,0,0,0,386
+Garrett,014-001,Board of Education,2,NON,Nathan M. Sorber,117,0,0,0,117
+Garrett,014-001,Board of Education,2,NON,Other Write-Ins,0,0,0,0,0
+Garrett,014-001,Board of Education,3,NON,Fred Gregg,252,0,0,0,252
+Garrett,014-001,Board of Education,3,NON,Monica L. Rinker,299,0,0,0,299
+Garrett,014-001,Board of Education,3,NON,Other Write-Ins,0,0,0,0,0
+Garrett,014-002,Governor / Lt. Governor,,REP,Larry Hogan,313,0,0,0,313
+Garrett,014-002,Governor / Lt. Governor,,DEM,Ben Jealous,19,0,0,0,19
+Garrett,014-002,Governor / Lt. Governor,,LIB,Shawn Quinn,4,0,0,0,4
+Garrett,014-002,Governor / Lt. Governor,,GRN,Ian Schlakman,0,0,0,0,0
+Garrett,014-002,Governor / Lt. Governor,,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,014-002,Comptroller,,REP,Anjali Reed Phukan,222,0,0,0,222
+Garrett,014-002,Comptroller,,DEM,Peter Franchot,83,0,0,0,83
+Garrett,014-002,Comptroller,,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,014-002,Attorney General,,REP,Craig Wolf,294,0,0,0,294
+Garrett,014-002,Attorney General,,DEM,Brian E. Frosh,31,0,0,0,31
+Garrett,014-002,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,014-002,U.S. Senator,,REP,Tony Campbell,271,0,0,0,271
+Garrett,014-002,U.S. Senator,,DEM,Ben Cardin,48,0,0,0,48
+Garrett,014-002,U.S. Senator,,LIB,Arvin Vohra,5,0,0,0,5
+Garrett,014-002,U.S. Senator,,UNF,Neal Simon,6,0,0,0,6
+Garrett,014-002,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Garrett,014-002,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Garrett,014-002,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Garrett,014-002,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,014-002,Representative in Congress,6,REP,Amie Hoeber,280,0,0,0,280
+Garrett,014-002,Representative in Congress,6,DEM,David Trone,34,0,0,0,34
+Garrett,014-002,Representative in Congress,6,LIB,Kevin T. Caldwell,11,0,0,0,11
+Garrett,014-002,Representative in Congress,6,GRN,George Gluck,1,0,0,0,1
+Garrett,014-002,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,014-002,State Senator,1,REP,George C. Edwards,303,0,0,0,303
+Garrett,014-002,State Senator,1,BOT,Other Write-Ins,4,0,0,0,4
+Garrett,014-002,House of Delegates,01A,REP,Wendell R. Beitzel,289,0,0,0,289
+Garrett,014-002,House of Delegates,01A,DEM,Michael Dreisbach,43,0,0,0,43
+Garrett,014-002,House of Delegates,01A,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,014-002,County Commissioner,1,REP,S. Larry Tichnell,256,0,0,0,256
+Garrett,014-002,County Commissioner,1,DEM,Judy A. Carbone,75,0,0,0,75
+Garrett,014-002,County Commissioner,1,BOT,Other Write-Ins,2,0,0,0,2
+Garrett,014-002,County Commissioner,2,REP,Paul C. Edwards,288,0,0,0,288
+Garrett,014-002,County Commissioner,2,BOT,Other Write-Ins,6,0,0,0,6
+Garrett,014-002,County Commissioner,3,REP,"Jim Hinebaugh, Jr.",204,0,0,0,204
+Garrett,014-002,County Commissioner,3,REP,Bob Gatto,99,0,0,0,99
+Garrett,014-002,County Commissioner,3,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,014-002,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,244,0,0,0,244
+Garrett,014-002,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,32,0,0,0,32
+Garrett,014-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,236,0,0,0,236
+Garrett,014-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,30,0,0,0,30
+Garrett,014-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,234,0,0,0,234
+Garrett,014-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,33,0,0,0,33
+Garrett,014-002,State's Attorney,,REP,Lisa Thayer Welch,270,0,0,0,270
+Garrett,014-002,State's Attorney,,BOT,Other Write-Ins,5,0,0,0,5
+Garrett,014-002,Clerk Circuit Court,,REP,Timothy W. Miller,304,0,0,0,304
+Garrett,014-002,Clerk Circuit Court,,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,014-002,Register of Wills,,REP,Rita L. Watson,300,0,0,0,300
+Garrett,014-002,Register of Wills,,BOT,Other Write-Ins,2,0,0,0,2
+Garrett,014-002,Judge Orphans Court,,REP,Dan Duggan,224,0,0,0,224
+Garrett,014-002,Judge Orphans Court,,REP,Fred Sanders,183,0,0,0,183
+Garrett,014-002,Judge Orphans Court,,REP,Jack Rush Turney,184,0,0,0,184
+Garrett,014-002,Judge Orphans Court,,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,014-002,Sheriff,,REP,Robert E. Corley,297,0,0,0,297
+Garrett,014-002,Sheriff,,BOT,Other Write-Ins,5,0,0,0,5
+Garrett,014-002,Board of Education,1,NON,Matthew A. Paugh,268,0,0,0,268
+Garrett,014-002,Board of Education,1,NON,Other Write-Ins,1,0,0,0,1
+Garrett,014-002,Board of Education,2,NON,Rodney B. Glotfelty,226,0,0,0,226
+Garrett,014-002,Board of Education,2,NON,Nathan M. Sorber,53,0,0,0,53
+Garrett,014-002,Board of Education,2,NON,Other Write-Ins,0,0,0,0,0
+Garrett,014-002,Board of Education,3,NON,Fred Gregg,126,0,0,0,126
+Garrett,014-002,Board of Education,3,NON,Monica L. Rinker,191,0,0,0,191
+Garrett,014-002,Board of Education,3,NON,Other Write-Ins,0,0,0,0,0
+Garrett,015-000,Governor / Lt. Governor,,REP,Larry Hogan,180,0,0,0,180
+Garrett,015-000,Governor / Lt. Governor,,DEM,Ben Jealous,23,0,0,0,23
+Garrett,015-000,Governor / Lt. Governor,,LIB,Shawn Quinn,1,0,0,0,1
+Garrett,015-000,Governor / Lt. Governor,,GRN,Ian Schlakman,1,0,0,0,1
+Garrett,015-000,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,015-000,Comptroller,,REP,Anjali Reed Phukan,114,0,0,0,114
+Garrett,015-000,Comptroller,,DEM,Peter Franchot,78,0,0,0,78
+Garrett,015-000,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,015-000,Attorney General,,REP,Craig Wolf,163,0,0,0,163
+Garrett,015-000,Attorney General,,DEM,Brian E. Frosh,39,0,0,0,39
+Garrett,015-000,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,015-000,U.S. Senator,,REP,Tony Campbell,143,0,0,0,143
+Garrett,015-000,U.S. Senator,,DEM,Ben Cardin,55,0,0,0,55
+Garrett,015-000,U.S. Senator,,LIB,Arvin Vohra,1,0,0,0,1
+Garrett,015-000,U.S. Senator,,UNF,Neal Simon,5,0,0,0,5
+Garrett,015-000,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Garrett,015-000,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Garrett,015-000,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Garrett,015-000,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,015-000,Representative in Congress,6,REP,Amie Hoeber,148,0,0,0,148
+Garrett,015-000,Representative in Congress,6,DEM,David Trone,50,0,0,0,50
+Garrett,015-000,Representative in Congress,6,LIB,Kevin T. Caldwell,3,0,0,0,3
+Garrett,015-000,Representative in Congress,6,GRN,George Gluck,1,0,0,0,1
+Garrett,015-000,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,015-000,State Senator,1,REP,George C. Edwards,186,0,0,0,186
+Garrett,015-000,State Senator,1,BOT,Other Write-Ins,6,0,0,0,6
+Garrett,015-000,House of Delegates,01A,REP,Wendell R. Beitzel,169,0,0,0,169
+Garrett,015-000,House of Delegates,01A,DEM,Michael Dreisbach,34,0,0,0,34
+Garrett,015-000,House of Delegates,01A,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,015-000,County Commissioner,1,REP,S. Larry Tichnell,152,0,0,0,152
+Garrett,015-000,County Commissioner,1,DEM,Judy A. Carbone,49,0,0,0,49
+Garrett,015-000,County Commissioner,1,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,015-000,County Commissioner,2,REP,Paul C. Edwards,182,0,0,0,182
+Garrett,015-000,County Commissioner,2,BOT,Other Write-Ins,4,0,0,0,4
+Garrett,015-000,County Commissioner,3,REP,"Jim Hinebaugh, Jr.",166,0,0,0,166
+Garrett,015-000,County Commissioner,3,REP,Bob Gatto,13,0,0,0,13
+Garrett,015-000,County Commissioner,3,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,015-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,168,0,0,0,168
+Garrett,015-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,9,0,0,0,9
+Garrett,015-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,152,0,0,0,152
+Garrett,015-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,9,0,0,0,9
+Garrett,015-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,148,0,0,0,148
+Garrett,015-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,8,0,0,0,8
+Garrett,015-000,State's Attorney,,REP,Lisa Thayer Welch,178,0,0,0,178
+Garrett,015-000,State's Attorney,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,015-000,Clerk Circuit Court,,REP,Timothy W. Miller,178,0,0,0,178
+Garrett,015-000,Clerk Circuit Court,,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,015-000,Register of Wills,,REP,Rita L. Watson,183,0,0,0,183
+Garrett,015-000,Register of Wills,,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,015-000,Judge Orphans Court,,REP,Dan Duggan,123,0,0,0,123
+Garrett,015-000,Judge Orphans Court,,REP,Fred Sanders,106,0,0,0,106
+Garrett,015-000,Judge Orphans Court,,REP,Jack Rush Turney,107,0,0,0,107
+Garrett,015-000,Judge Orphans Court,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,015-000,Sheriff,,REP,Robert E. Corley,182,0,0,0,182
+Garrett,015-000,Sheriff,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,015-000,Board of Education,1,NON,Matthew A. Paugh,133,0,0,0,133
+Garrett,015-000,Board of Education,1,NON,Other Write-Ins,1,0,0,0,1
+Garrett,015-000,Board of Education,2,NON,Rodney B. Glotfelty,120,0,0,0,120
+Garrett,015-000,Board of Education,2,NON,Nathan M. Sorber,36,0,0,0,36
+Garrett,015-000,Board of Education,2,NON,Other Write-Ins,0,0,0,0,0
+Garrett,015-000,Board of Education,3,NON,Fred Gregg,82,0,0,0,82
+Garrett,015-000,Board of Education,3,NON,Monica L. Rinker,71,0,0,0,71
+Garrett,015-000,Board of Education,3,NON,Other Write-Ins,0,0,0,0,0
+Garrett,016-000,Governor / Lt. Governor,,REP,Larry Hogan,615,0,0,0,615
+Garrett,016-000,Governor / Lt. Governor,,DEM,Ben Jealous,79,0,0,0,79
+Garrett,016-000,Governor / Lt. Governor,,LIB,Shawn Quinn,7,0,0,0,7
+Garrett,016-000,Governor / Lt. Governor,,GRN,Ian Schlakman,5,0,0,0,5
+Garrett,016-000,Governor / Lt. Governor,,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,016-000,Comptroller,,REP,Anjali Reed Phukan,468,0,0,0,468
+Garrett,016-000,Comptroller,,DEM,Peter Franchot,214,0,0,0,214
+Garrett,016-000,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,016-000,Attorney General,,REP,Craig Wolf,574,0,0,0,574
+Garrett,016-000,Attorney General,,DEM,Brian E. Frosh,124,0,0,0,124
+Garrett,016-000,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,016-000,U.S. Senator,,REP,Tony Campbell,537,0,0,0,537
+Garrett,016-000,U.S. Senator,,DEM,Ben Cardin,143,0,0,0,143
+Garrett,016-000,U.S. Senator,,LIB,Arvin Vohra,7,0,0,0,7
+Garrett,016-000,U.S. Senator,,UNF,Neal Simon,15,0,0,0,15
+Garrett,016-000,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Garrett,016-000,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Garrett,016-000,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Garrett,016-000,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,016-000,Representative in Congress,6,REP,Amie Hoeber,554,0,0,0,554
+Garrett,016-000,Representative in Congress,6,DEM,David Trone,129,0,0,0,129
+Garrett,016-000,Representative in Congress,6,LIB,Kevin T. Caldwell,10,0,0,0,10
+Garrett,016-000,Representative in Congress,6,GRN,George Gluck,9,0,0,0,9
+Garrett,016-000,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,016-000,State Senator,1,REP,George C. Edwards,641,0,0,0,641
+Garrett,016-000,State Senator,1,BOT,Other Write-Ins,5,0,0,0,5
+Garrett,016-000,House of Delegates,01A,REP,Wendell R. Beitzel,565,0,0,0,565
+Garrett,016-000,House of Delegates,01A,DEM,Michael Dreisbach,137,0,0,0,137
+Garrett,016-000,House of Delegates,01A,BOT,Other Write-Ins,1,0,0,0,1
+Garrett,016-000,County Commissioner,1,REP,S. Larry Tichnell,550,0,0,0,550
+Garrett,016-000,County Commissioner,1,DEM,Judy A. Carbone,149,0,0,0,149
+Garrett,016-000,County Commissioner,1,BOT,Other Write-Ins,8,0,0,0,8
+Garrett,016-000,County Commissioner,2,REP,Paul C. Edwards,628,0,0,0,628
+Garrett,016-000,County Commissioner,2,BOT,Other Write-Ins,13,0,0,0,13
+Garrett,016-000,County Commissioner,3,REP,"Jim Hinebaugh, Jr.",519,0,0,0,519
+Garrett,016-000,County Commissioner,3,REP,Bob Gatto,121,0,0,0,121
+Garrett,016-000,County Commissioner,3,BOT,Other Write-Ins,8,0,0,0,8
+Garrett,016-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,579,0,0,0,579
+Garrett,016-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,53,0,0,0,53
+Garrett,016-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,564,0,0,0,564
+Garrett,016-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,55,0,0,0,55
+Garrett,016-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,560,0,0,0,560
+Garrett,016-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,57,0,0,0,57
+Garrett,016-000,State's Attorney,,REP,Lisa Thayer Welch,590,0,0,0,590
+Garrett,016-000,State's Attorney,,BOT,Other Write-Ins,11,0,0,0,11
+Garrett,016-000,Clerk Circuit Court,,REP,Timothy W. Miller,643,0,0,0,643
+Garrett,016-000,Clerk Circuit Court,,BOT,Other Write-Ins,0,0,0,0,0
+Garrett,016-000,Register of Wills,,REP,Rita L. Watson,643,0,0,0,643
+Garrett,016-000,Register of Wills,,BOT,Other Write-Ins,2,0,0,0,2
+Garrett,016-000,Judge Orphans Court,,REP,Dan Duggan,505,0,0,0,505
+Garrett,016-000,Judge Orphans Court,,REP,Fred Sanders,407,0,0,0,407
+Garrett,016-000,Judge Orphans Court,,REP,Jack Rush Turney,431,0,0,0,431
+Garrett,016-000,Judge Orphans Court,,BOT,Other Write-Ins,2,0,0,0,2
+Garrett,016-000,Sheriff,,REP,Robert E. Corley,643,0,0,0,643
+Garrett,016-000,Sheriff,,BOT,Other Write-Ins,7,0,0,0,7
+Garrett,016-000,Board of Education,1,NON,Matthew A. Paugh,603,0,0,0,603
+Garrett,016-000,Board of Education,1,NON,Other Write-Ins,2,0,0,0,2
+Garrett,016-000,Board of Education,2,NON,Rodney B. Glotfelty,486,0,0,0,486
+Garrett,016-000,Board of Education,2,NON,Nathan M. Sorber,138,0,0,0,138
+Garrett,016-000,Board of Education,2,NON,Other Write-Ins,4,0,0,0,4
+Garrett,016-000,Board of Education,3,NON,Fred Gregg,317,0,0,0,317
+Garrett,016-000,Board of Education,3,NON,Monica L. Rinker,357,0,0,0,357
+Garrett,016-000,Board of Education,3,NON,Other Write-Ins,1,0,0,0,1
+Garrett,001-000,Ballot Question 1,,,Yes,399,0,0,0,399
+Garrett,001-000,Ballot Question 1,,,No,74,0,0,0,74
+Garrett,001-000,Ballot Question 2,,,Yes,237,0,0,0,237
+Garrett,001-000,Ballot Question 2,,,No,251,0,0,0,251
+Garrett,002-000,Ballot Question 1,,,Yes,449,0,0,0,449
+Garrett,002-000,Ballot Question 1,,,No,57,0,0,0,57
+Garrett,002-000,Ballot Question 2,,,Yes,245,0,0,0,245
+Garrett,002-000,Ballot Question 2,,,No,276,0,0,0,276
+Garrett,003-001,Ballot Question 1,,,Yes,480,0,0,0,480
+Garrett,003-001,Ballot Question 1,,,No,87,0,0,0,87
+Garrett,003-001,Ballot Question 2,,,Yes,280,0,0,0,280
+Garrett,003-001,Ballot Question 2,,,No,305,0,0,0,305
+Garrett,003-002,Ballot Question 1,,,Yes,153,0,0,0,153
+Garrett,003-002,Ballot Question 1,,,No,32,0,0,0,32
+Garrett,003-002,Ballot Question 2,,,Yes,93,0,0,0,93
+Garrett,003-002,Ballot Question 2,,,No,98,0,0,0,98
+Garrett,004-000,Ballot Question 1,,,Yes,170,0,0,0,170
+Garrett,004-000,Ballot Question 1,,,No,28,0,0,0,28
+Garrett,004-000,Ballot Question 2,,,Yes,92,0,0,0,92
+Garrett,004-000,Ballot Question 2,,,No,109,0,0,0,109
+Garrett,005-000,Ballot Question 1,,,Yes,478,0,0,0,478
+Garrett,005-000,Ballot Question 1,,,No,69,0,0,0,69
+Garrett,005-000,Ballot Question 2,,,Yes,267,0,0,0,267
+Garrett,005-000,Ballot Question 2,,,No,294,0,0,0,294
+Garrett,006-000,Ballot Question 1,,,Yes,470,0,0,0,470
+Garrett,006-000,Ballot Question 1,,,No,81,0,0,0,81
+Garrett,006-000,Ballot Question 2,,,Yes,279,0,0,0,279
+Garrett,006-000,Ballot Question 2,,,No,282,0,0,0,282
+Garrett,007-000,Ballot Question 1,,,Yes,347,0,0,0,347
+Garrett,007-000,Ballot Question 1,,,No,52,0,0,0,52
+Garrett,007-000,Ballot Question 2,,,Yes,206,0,0,0,206
+Garrett,007-000,Ballot Question 2,,,No,201,0,0,0,201
+Garrett,008-001,Ballot Question 1,,,Yes,147,0,0,0,147
+Garrett,008-001,Ballot Question 1,,,No,23,0,0,0,23
+Garrett,008-001,Ballot Question 2,,,Yes,75,0,0,0,75
+Garrett,008-001,Ballot Question 2,,,No,95,0,0,0,95
+Garrett,008-002,Ballot Question 1,,,Yes,181,0,0,0,181
+Garrett,008-002,Ballot Question 1,,,No,25,0,0,0,25
+Garrett,008-002,Ballot Question 2,,,Yes,82,0,0,0,82
+Garrett,008-002,Ballot Question 2,,,No,121,0,0,0,121
+Garrett,009-000,Ballot Question 1,,,Yes,336,0,0,0,336
+Garrett,009-000,Ballot Question 1,,,No,38,0,0,0,38
+Garrett,009-000,Ballot Question 2,,,Yes,189,0,0,0,189
+Garrett,009-000,Ballot Question 2,,,No,186,0,0,0,186
+Garrett,010-000,Ballot Question 1,,,Yes,377,0,0,0,377
+Garrett,010-000,Ballot Question 1,,,No,72,0,0,0,72
+Garrett,010-000,Ballot Question 2,,,Yes,202,0,0,0,202
+Garrett,010-000,Ballot Question 2,,,No,253,0,0,0,253
+Garrett,011-000,Ballot Question 1,,,Yes,38,0,0,0,38
+Garrett,011-000,Ballot Question 1,,,No,3,0,0,0,3
+Garrett,011-000,Ballot Question 2,,,Yes,23,0,0,0,23
+Garrett,011-000,Ballot Question 2,,,No,17,0,0,0,17
+Garrett,012-000,Ballot Question 1,,,Yes,174,0,0,0,174
+Garrett,012-000,Ballot Question 1,,,No,46,0,0,0,46
+Garrett,012-000,Ballot Question 2,,,Yes,89,0,0,0,89
+Garrett,012-000,Ballot Question 2,,,No,140,0,0,0,140
+Garrett,013-000,Ballot Question 1,,,Yes,138,0,0,0,138
+Garrett,013-000,Ballot Question 1,,,No,9,0,0,0,9
+Garrett,013-000,Ballot Question 2,,,Yes,78,0,0,0,78
+Garrett,013-000,Ballot Question 2,,,No,68,0,0,0,68
+Garrett,014-001,Ballot Question 1,,,Yes,455,0,0,0,455
+Garrett,014-001,Ballot Question 1,,,No,72,0,0,0,72
+Garrett,014-001,Ballot Question 2,,,Yes,253,0,0,0,253
+Garrett,014-001,Ballot Question 2,,,No,283,0,0,0,283
+Garrett,014-002,Ballot Question 1,,,Yes,262,0,0,0,262
+Garrett,014-002,Ballot Question 1,,,No,33,0,0,0,33
+Garrett,014-002,Ballot Question 2,,,Yes,140,0,0,0,140
+Garrett,014-002,Ballot Question 2,,,No,158,0,0,0,158
+Garrett,015-000,Ballot Question 1,,,Yes,165,0,0,0,165
+Garrett,015-000,Ballot Question 1,,,No,20,0,0,0,20
+Garrett,015-000,Ballot Question 2,,,Yes,91,0,0,0,91
+Garrett,015-000,Ballot Question 2,,,No,96,0,0,0,96
+Garrett,016-000,Ballot Question 1,,,Yes,569,0,0,0,569
+Garrett,016-000,Ballot Question 1,,,No,82,0,0,0,82
+Garrett,016-000,Ballot Question 2,,,Yes,318,0,0,0,318
+Garrett,016-000,Ballot Question 2,,,No,345,0,0,0,345

@@ -1,0 +1,691 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Kent,001-001,Governor / Lt. Governor,,REP,Larry Hogan,420,0,0,0,420
+Kent,001-001,Governor / Lt. Governor,,DEM,Ben Jealous,107,0,0,0,107
+Kent,001-001,Governor / Lt. Governor,,LIB,Shawn Quinn,4,0,0,0,4
+Kent,001-001,Governor / Lt. Governor,,GRN,Ian Schlakman,4,0,0,0,4
+Kent,001-001,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,001-001,Comptroller,,REP,Anjali Reed Phukan,238,0,0,0,238
+Kent,001-001,Comptroller,,DEM,Peter Franchot,287,0,0,0,287
+Kent,001-001,Comptroller,,BOT,Other Write-Ins,2,0,0,0,2
+Kent,001-001,Attorney General,,REP,Craig Wolf,329,0,0,0,329
+Kent,001-001,Attorney General,,DEM,Brian E. Frosh,198,0,0,0,198
+Kent,001-001,Attorney General,,BOT,Other Write-Ins,1,0,0,0,1
+Kent,001-001,U.S. Senator,,REP,Tony Campbell,283,0,0,0,283
+Kent,001-001,U.S. Senator,,DEM,Ben Cardin,217,0,0,0,217
+Kent,001-001,U.S. Senator,,LIB,Arvin Vohra,8,0,0,0,8
+Kent,001-001,U.S. Senator,,UNF,Neal Simon,21,0,0,0,21
+Kent,001-001,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Kent,001-001,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Kent,001-001,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Kent,001-001,U.S. Senator,,BOT,Other Write-Ins,1,0,0,0,1
+Kent,001-001,Representative in Congress,1,REP,Andy Harris,317,0,0,0,317
+Kent,001-001,Representative in Congress,1,DEM,Jesse Colvin,198,0,0,0,198
+Kent,001-001,Representative in Congress,1,LIB,Jenica Martin,17,0,0,0,17
+Kent,001-001,Representative in Congress,1,BOT,Other Write-Ins,1,0,0,0,1
+Kent,001-001,State Senator,36,REP,"Stephen S. Hershey, Jr.",361,0,0,0,361
+Kent,001-001,State Senator,36,DEM,Heather Lynette Sinclair,164,0,0,0,164
+Kent,001-001,State Senator,36,BOT,Other Write-Ins,0,0,0,0,0
+Kent,001-001,House of Delegates,36,REP,Jeff Ghrist,265,0,0,0,265
+Kent,001-001,House of Delegates,36,DEM,Keirien Taylor,110,0,0,0,110
+Kent,001-001,House of Delegates,36,DEM,Michael Ian Welker,116,0,0,0,116
+Kent,001-001,House of Delegates,36,REP,Jay A. Jacobs,395,0,0,0,395
+Kent,001-001,House of Delegates,36,REP,Steven James Arentz,287,0,0,0,287
+Kent,001-001,House of Delegates,36,DEM,Crystal Woodward,151,0,0,0,151
+Kent,001-001,House of Delegates,36,BOT,Other Write-Ins,0,0,0,0,0
+Kent,001-001,County Commissioner,,REP,Bob Jacob,314,0,0,0,314
+Kent,001-001,County Commissioner,,REP,Tom Mason,310,0,0,0,310
+Kent,001-001,County Commissioner,,REP,William Short,244,0,0,0,244
+Kent,001-001,County Commissioner,,DEM,Ron Fithian,185,0,0,0,185
+Kent,001-001,County Commissioner,,DEM,William Pickrum,163,0,0,0,163
+Kent,001-001,County Commissioner,,DEM,Thomas F. Timberman,161,0,0,0,161
+Kent,001-001,County Commissioner,,BOT,Other Write-Ins,6,0,0,0,6
+Kent,001-001,Judge of the Circuit Court,2,BOT,Harris Murphy,433,0,0,0,433
+Kent,001-001,Judge of the Circuit Court,2,BOT,Other Write-Ins,3,0,0,0,3
+Kent,001-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,378,0,0,0,378
+Kent,001-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,55,0,0,0,55
+Kent,001-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,365,0,0,0,365
+Kent,001-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,62,0,0,0,62
+Kent,001-001,State's Attorney,,REP,Robert H. Strong,304,0,0,0,304
+Kent,001-001,State's Attorney,,DEM,Bryan DiGregory,225,0,0,0,225
+Kent,001-001,State's Attorney,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,001-001,Clerk Circuit Court,,DEM,Mark L. Mumford,429,0,0,0,429
+Kent,001-001,Clerk Circuit Court,,BOT,Other Write-Ins,5,0,0,0,5
+Kent,001-001,Register of Wills,,DEM,Kristi Osborn,392,0,0,0,392
+Kent,001-001,Register of Wills,,BOT,Other Write-Ins,5,0,0,0,5
+Kent,001-001,Judge Orphans Court,,REP,Elizabeth Betty Carroll,332,0,0,0,332
+Kent,001-001,Judge Orphans Court,,REP,Amy L. Nickerson,319,0,0,0,319
+Kent,001-001,Judge Orphans Court,,DEM,"Elroy G. Boyer, Jr.",205,0,0,0,205
+Kent,001-001,Judge Orphans Court,,DEM,Allan Schauber,207,0,0,0,207
+Kent,001-001,Judge Orphans Court,,BOT,Other Write-Ins,5,0,0,0,5
+Kent,001-001,Sheriff,,REP,John F. Price,412,0,0,0,412
+Kent,001-001,Sheriff,,BOT,Other Write-Ins,21,0,0,0,21
+Kent,001-001,Board of Education,,NON,Wendy Costa,219,0,0,0,219
+Kent,001-001,Board of Education,,NON,Nivek M. Johnson,209,0,0,0,209
+Kent,001-001,Board of Education,,NON,Trish McGee,319,0,0,0,319
+Kent,001-001,Board of Education,,NON,Francoise Sullivan,187,0,0,0,187
+Kent,001-001,Board of Education,,NON,Other Write-Ins,9,0,0,0,9
+Kent,001-002,Governor / Lt. Governor,,REP,Larry Hogan,617,0,0,0,617
+Kent,001-002,Governor / Lt. Governor,,DEM,Ben Jealous,133,0,0,0,133
+Kent,001-002,Governor / Lt. Governor,,LIB,Shawn Quinn,4,0,0,0,4
+Kent,001-002,Governor / Lt. Governor,,GRN,Ian Schlakman,6,0,0,0,6
+Kent,001-002,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,001-002,Comptroller,,REP,Anjali Reed Phukan,309,0,0,0,309
+Kent,001-002,Comptroller,,DEM,Peter Franchot,423,0,0,0,423
+Kent,001-002,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,001-002,Attorney General,,REP,Craig Wolf,456,0,0,0,456
+Kent,001-002,Attorney General,,DEM,Brian E. Frosh,280,0,0,0,280
+Kent,001-002,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,001-002,U.S. Senator,,REP,Tony Campbell,406,0,0,0,406
+Kent,001-002,U.S. Senator,,DEM,Ben Cardin,287,0,0,0,287
+Kent,001-002,U.S. Senator,,LIB,Arvin Vohra,9,0,0,0,9
+Kent,001-002,U.S. Senator,,UNF,Neal Simon,41,0,0,0,41
+Kent,001-002,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Kent,001-002,U.S. Senator,,UNF,Michael B. Puskar,1,0,0,0,1
+Kent,001-002,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Kent,001-002,U.S. Senator,,BOT,Other Write-Ins,1,0,0,0,1
+Kent,001-002,Representative in Congress,1,REP,Andy Harris,443,0,0,0,443
+Kent,001-002,Representative in Congress,1,DEM,Jesse Colvin,294,0,0,0,294
+Kent,001-002,Representative in Congress,1,LIB,Jenica Martin,15,0,0,0,15
+Kent,001-002,Representative in Congress,1,BOT,Other Write-Ins,1,0,0,0,1
+Kent,001-002,State Senator,36,REP,"Stephen S. Hershey, Jr.",504,0,0,0,504
+Kent,001-002,State Senator,36,DEM,Heather Lynette Sinclair,227,0,0,0,227
+Kent,001-002,State Senator,36,BOT,Other Write-Ins,1,0,0,0,1
+Kent,001-002,House of Delegates,36,REP,Jeff Ghrist,379,0,0,0,379
+Kent,001-002,House of Delegates,36,DEM,Keirien Taylor,148,0,0,0,148
+Kent,001-002,House of Delegates,36,DEM,Michael Ian Welker,193,0,0,0,193
+Kent,001-002,House of Delegates,36,REP,Jay A. Jacobs,571,0,0,0,571
+Kent,001-002,House of Delegates,36,REP,Steven James Arentz,402,0,0,0,402
+Kent,001-002,House of Delegates,36,DEM,Crystal Woodward,202,0,0,0,202
+Kent,001-002,House of Delegates,36,BOT,Other Write-Ins,0,0,0,0,0
+Kent,001-002,County Commissioner,,REP,Bob Jacob,468,0,0,0,468
+Kent,001-002,County Commissioner,,REP,Tom Mason,444,0,0,0,444
+Kent,001-002,County Commissioner,,REP,William Short,383,0,0,0,383
+Kent,001-002,County Commissioner,,DEM,Ron Fithian,231,0,0,0,231
+Kent,001-002,County Commissioner,,DEM,William Pickrum,231,0,0,0,231
+Kent,001-002,County Commissioner,,DEM,Thomas F. Timberman,233,0,0,0,233
+Kent,001-002,County Commissioner,,BOT,Other Write-Ins,1,0,0,0,1
+Kent,001-002,Judge of the Circuit Court,2,BOT,Harris Murphy,583,0,0,0,583
+Kent,001-002,Judge of the Circuit Court,2,BOT,Other Write-Ins,5,0,0,0,5
+Kent,001-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,545,0,0,0,545
+Kent,001-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,65,0,0,0,65
+Kent,001-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,531,0,0,0,531
+Kent,001-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,69,0,0,0,69
+Kent,001-002,State's Attorney,,REP,Robert H. Strong,420,0,0,0,420
+Kent,001-002,State's Attorney,,DEM,Bryan DiGregory,315,0,0,0,315
+Kent,001-002,State's Attorney,,BOT,Other Write-Ins,2,0,0,0,2
+Kent,001-002,Clerk Circuit Court,,DEM,Mark L. Mumford,613,0,0,0,613
+Kent,001-002,Clerk Circuit Court,,BOT,Other Write-Ins,10,0,0,0,10
+Kent,001-002,Register of Wills,,DEM,Kristi Osborn,545,0,0,0,545
+Kent,001-002,Register of Wills,,BOT,Other Write-Ins,8,0,0,0,8
+Kent,001-002,Judge Orphans Court,,REP,Elizabeth Betty Carroll,500,0,0,0,500
+Kent,001-002,Judge Orphans Court,,REP,Amy L. Nickerson,432,0,0,0,432
+Kent,001-002,Judge Orphans Court,,DEM,"Elroy G. Boyer, Jr.",272,0,0,0,272
+Kent,001-002,Judge Orphans Court,,DEM,Allan Schauber,295,0,0,0,295
+Kent,001-002,Judge Orphans Court,,BOT,Other Write-Ins,5,0,0,0,5
+Kent,001-002,Sheriff,,REP,John F. Price,586,0,0,0,586
+Kent,001-002,Sheriff,,BOT,Other Write-Ins,18,0,0,0,18
+Kent,001-002,Board of Education,,NON,Wendy Costa,340,0,0,0,340
+Kent,001-002,Board of Education,,NON,Nivek M. Johnson,257,0,0,0,257
+Kent,001-002,Board of Education,,NON,Trish McGee,507,0,0,0,507
+Kent,001-002,Board of Education,,NON,Francoise Sullivan,273,0,0,0,273
+Kent,001-002,Board of Education,,NON,Other Write-Ins,6,0,0,0,6
+Kent,002-001,Governor / Lt. Governor,,REP,Larry Hogan,502,0,0,0,502
+Kent,002-001,Governor / Lt. Governor,,DEM,Ben Jealous,86,0,0,0,86
+Kent,002-001,Governor / Lt. Governor,,LIB,Shawn Quinn,2,0,0,0,2
+Kent,002-001,Governor / Lt. Governor,,GRN,Ian Schlakman,4,0,0,0,4
+Kent,002-001,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,002-001,Comptroller,,REP,Anjali Reed Phukan,230,0,0,0,230
+Kent,002-001,Comptroller,,DEM,Peter Franchot,345,0,0,0,345
+Kent,002-001,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,002-001,Attorney General,,REP,Craig Wolf,353,0,0,0,353
+Kent,002-001,Attorney General,,DEM,Brian E. Frosh,221,0,0,0,221
+Kent,002-001,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,002-001,U.S. Senator,,REP,Tony Campbell,300,0,0,0,300
+Kent,002-001,U.S. Senator,,DEM,Ben Cardin,242,0,0,0,242
+Kent,002-001,U.S. Senator,,LIB,Arvin Vohra,4,0,0,0,4
+Kent,002-001,U.S. Senator,,UNF,Neal Simon,36,0,0,0,36
+Kent,002-001,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Kent,002-001,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Kent,002-001,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Kent,002-001,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,002-001,Representative in Congress,1,REP,Andy Harris,341,0,0,0,341
+Kent,002-001,Representative in Congress,1,DEM,Jesse Colvin,246,0,0,0,246
+Kent,002-001,Representative in Congress,1,LIB,Jenica Martin,6,0,0,0,6
+Kent,002-001,Representative in Congress,1,BOT,Other Write-Ins,0,0,0,0,0
+Kent,002-001,State Senator,36,REP,"Stephen S. Hershey, Jr.",408,0,0,0,408
+Kent,002-001,State Senator,36,DEM,Heather Lynette Sinclair,168,0,0,0,168
+Kent,002-001,State Senator,36,BOT,Other Write-Ins,0,0,0,0,0
+Kent,002-001,House of Delegates,36,REP,Jeff Ghrist,288,0,0,0,288
+Kent,002-001,House of Delegates,36,DEM,Keirien Taylor,103,0,0,0,103
+Kent,002-001,House of Delegates,36,DEM,Michael Ian Welker,107,0,0,0,107
+Kent,002-001,House of Delegates,36,REP,Jay A. Jacobs,467,0,0,0,467
+Kent,002-001,House of Delegates,36,REP,Steven James Arentz,328,0,0,0,328
+Kent,002-001,House of Delegates,36,DEM,Crystal Woodward,144,0,0,0,144
+Kent,002-001,House of Delegates,36,BOT,Other Write-Ins,0,0,0,0,0
+Kent,002-001,County Commissioner,,REP,Bob Jacob,322,0,0,0,322
+Kent,002-001,County Commissioner,,REP,Tom Mason,336,0,0,0,336
+Kent,002-001,County Commissioner,,REP,William Short,329,0,0,0,329
+Kent,002-001,County Commissioner,,DEM,Ron Fithian,191,0,0,0,191
+Kent,002-001,County Commissioner,,DEM,William Pickrum,184,0,0,0,184
+Kent,002-001,County Commissioner,,DEM,Thomas F. Timberman,132,0,0,0,132
+Kent,002-001,County Commissioner,,BOT,Other Write-Ins,2,0,0,0,2
+Kent,002-001,Judge of the Circuit Court,2,BOT,Harris Murphy,466,0,0,0,466
+Kent,002-001,Judge of the Circuit Court,2,BOT,Other Write-Ins,3,0,0,0,3
+Kent,002-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,402,0,0,0,402
+Kent,002-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,69,0,0,0,69
+Kent,002-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,394,0,0,0,394
+Kent,002-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,63,0,0,0,63
+Kent,002-001,State's Attorney,,REP,Robert H. Strong,299,0,0,0,299
+Kent,002-001,State's Attorney,,DEM,Bryan DiGregory,279,0,0,0,279
+Kent,002-001,State's Attorney,,BOT,Other Write-Ins,1,0,0,0,1
+Kent,002-001,Clerk Circuit Court,,DEM,Mark L. Mumford,507,0,0,0,507
+Kent,002-001,Clerk Circuit Court,,BOT,Other Write-Ins,3,0,0,0,3
+Kent,002-001,Register of Wills,,DEM,Kristi Osborn,457,0,0,0,457
+Kent,002-001,Register of Wills,,BOT,Other Write-Ins,3,0,0,0,3
+Kent,002-001,Judge Orphans Court,,REP,Elizabeth Betty Carroll,349,0,0,0,349
+Kent,002-001,Judge Orphans Court,,REP,Amy L. Nickerson,368,0,0,0,368
+Kent,002-001,Judge Orphans Court,,DEM,"Elroy G. Boyer, Jr.",216,0,0,0,216
+Kent,002-001,Judge Orphans Court,,DEM,Allan Schauber,247,0,0,0,247
+Kent,002-001,Judge Orphans Court,,BOT,Other Write-Ins,1,0,0,0,1
+Kent,002-001,Sheriff,,REP,John F. Price,471,0,0,0,471
+Kent,002-001,Sheriff,,BOT,Other Write-Ins,14,0,0,0,14
+Kent,002-001,Board of Education,,NON,Wendy Costa,236,0,0,0,236
+Kent,002-001,Board of Education,,NON,Nivek M. Johnson,209,0,0,0,209
+Kent,002-001,Board of Education,,NON,Trish McGee,380,0,0,0,380
+Kent,002-001,Board of Education,,NON,Francoise Sullivan,215,0,0,0,215
+Kent,002-001,Board of Education,,NON,Other Write-Ins,2,0,0,0,2
+Kent,003-001,Governor / Lt. Governor,,REP,Larry Hogan,494,0,0,0,494
+Kent,003-001,Governor / Lt. Governor,,DEM,Ben Jealous,135,0,0,0,135
+Kent,003-001,Governor / Lt. Governor,,LIB,Shawn Quinn,1,0,0,0,1
+Kent,003-001,Governor / Lt. Governor,,GRN,Ian Schlakman,4,0,0,0,4
+Kent,003-001,Governor / Lt. Governor,,BOT,Other Write-Ins,1,0,0,0,1
+Kent,003-001,Comptroller,,REP,Anjali Reed Phukan,216,0,0,0,216
+Kent,003-001,Comptroller,,DEM,Peter Franchot,398,0,0,0,398
+Kent,003-001,Comptroller,,BOT,Other Write-Ins,1,0,0,0,1
+Kent,003-001,Attorney General,,REP,Craig Wolf,341,0,0,0,341
+Kent,003-001,Attorney General,,DEM,Brian E. Frosh,272,0,0,0,272
+Kent,003-001,Attorney General,,BOT,Other Write-Ins,1,0,0,0,1
+Kent,003-001,U.S. Senator,,REP,Tony Campbell,296,0,0,0,296
+Kent,003-001,U.S. Senator,,DEM,Ben Cardin,285,0,0,0,285
+Kent,003-001,U.S. Senator,,LIB,Arvin Vohra,8,0,0,0,8
+Kent,003-001,U.S. Senator,,UNF,Neal Simon,30,0,0,0,30
+Kent,003-001,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Kent,003-001,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Kent,003-001,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Kent,003-001,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,003-001,Representative in Congress,1,REP,Andy Harris,312,0,0,0,312
+Kent,003-001,Representative in Congress,1,DEM,Jesse Colvin,304,0,0,0,304
+Kent,003-001,Representative in Congress,1,LIB,Jenica Martin,16,0,0,0,16
+Kent,003-001,Representative in Congress,1,BOT,Other Write-Ins,0,0,0,0,0
+Kent,003-001,State Senator,36,REP,"Stephen S. Hershey, Jr.",398,0,0,0,398
+Kent,003-001,State Senator,36,DEM,Heather Lynette Sinclair,217,0,0,0,217
+Kent,003-001,State Senator,36,BOT,Other Write-Ins,0,0,0,0,0
+Kent,003-001,House of Delegates,36,REP,Jeff Ghrist,290,0,0,0,290
+Kent,003-001,House of Delegates,36,DEM,Keirien Taylor,128,0,0,0,128
+Kent,003-001,House of Delegates,36,DEM,Michael Ian Welker,125,0,0,0,125
+Kent,003-001,House of Delegates,36,REP,Jay A. Jacobs,482,0,0,0,482
+Kent,003-001,House of Delegates,36,REP,Steven James Arentz,310,0,0,0,310
+Kent,003-001,House of Delegates,36,DEM,Crystal Woodward,176,0,0,0,176
+Kent,003-001,House of Delegates,36,BOT,Other Write-Ins,0,0,0,0,0
+Kent,003-001,County Commissioner,,REP,Bob Jacob,341,0,0,0,341
+Kent,003-001,County Commissioner,,REP,Tom Mason,361,0,0,0,361
+Kent,003-001,County Commissioner,,REP,William Short,282,0,0,0,282
+Kent,003-001,County Commissioner,,DEM,Ron Fithian,211,0,0,0,211
+Kent,003-001,County Commissioner,,DEM,William Pickrum,211,0,0,0,211
+Kent,003-001,County Commissioner,,DEM,Thomas F. Timberman,200,0,0,0,200
+Kent,003-001,County Commissioner,,BOT,Other Write-Ins,1,0,0,0,1
+Kent,003-001,Judge of the Circuit Court,2,BOT,Harris Murphy,492,0,0,0,492
+Kent,003-001,Judge of the Circuit Court,2,BOT,Other Write-Ins,5,0,0,0,5
+Kent,003-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,418,0,0,0,418
+Kent,003-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,84,0,0,0,84
+Kent,003-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,419,0,0,0,419
+Kent,003-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,75,0,0,0,75
+Kent,003-001,State's Attorney,,REP,Robert H. Strong,268,0,0,0,268
+Kent,003-001,State's Attorney,,DEM,Bryan DiGregory,352,0,0,0,352
+Kent,003-001,State's Attorney,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,003-001,Clerk Circuit Court,,DEM,Mark L. Mumford,539,0,0,0,539
+Kent,003-001,Clerk Circuit Court,,BOT,Other Write-Ins,4,0,0,0,4
+Kent,003-001,Register of Wills,,DEM,Kristi Osborn,503,0,0,0,503
+Kent,003-001,Register of Wills,,BOT,Other Write-Ins,2,0,0,0,2
+Kent,003-001,Judge Orphans Court,,REP,Elizabeth Betty Carroll,316,0,0,0,316
+Kent,003-001,Judge Orphans Court,,REP,Amy L. Nickerson,346,0,0,0,346
+Kent,003-001,Judge Orphans Court,,DEM,"Elroy G. Boyer, Jr.",285,0,0,0,285
+Kent,003-001,Judge Orphans Court,,DEM,Allan Schauber,283,0,0,0,283
+Kent,003-001,Judge Orphans Court,,BOT,Other Write-Ins,3,0,0,0,3
+Kent,003-001,Sheriff,,REP,John F. Price,476,0,0,0,476
+Kent,003-001,Sheriff,,BOT,Other Write-Ins,12,0,0,0,12
+Kent,003-001,Board of Education,,NON,Wendy Costa,234,0,0,0,234
+Kent,003-001,Board of Education,,NON,Nivek M. Johnson,278,0,0,0,278
+Kent,003-001,Board of Education,,NON,Trish McGee,440,0,0,0,440
+Kent,003-001,Board of Education,,NON,Francoise Sullivan,235,0,0,0,235
+Kent,003-001,Board of Education,,NON,Other Write-Ins,8,0,0,0,8
+Kent,003-002,Governor / Lt. Governor,,REP,Larry Hogan,208,0,0,0,208
+Kent,003-002,Governor / Lt. Governor,,DEM,Ben Jealous,65,0,0,0,65
+Kent,003-002,Governor / Lt. Governor,,LIB,Shawn Quinn,1,0,0,0,1
+Kent,003-002,Governor / Lt. Governor,,GRN,Ian Schlakman,3,0,0,0,3
+Kent,003-002,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,003-002,Comptroller,,REP,Anjali Reed Phukan,85,0,0,0,85
+Kent,003-002,Comptroller,,DEM,Peter Franchot,183,0,0,0,183
+Kent,003-002,Comptroller,,BOT,Other Write-Ins,1,0,0,0,1
+Kent,003-002,Attorney General,,REP,Craig Wolf,121,0,0,0,121
+Kent,003-002,Attorney General,,DEM,Brian E. Frosh,145,0,0,0,145
+Kent,003-002,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,003-002,U.S. Senator,,REP,Tony Campbell,97,0,0,0,97
+Kent,003-002,U.S. Senator,,DEM,Ben Cardin,155,0,0,0,155
+Kent,003-002,U.S. Senator,,LIB,Arvin Vohra,2,0,0,0,2
+Kent,003-002,U.S. Senator,,UNF,Neal Simon,16,0,0,0,16
+Kent,003-002,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Kent,003-002,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Kent,003-002,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Kent,003-002,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,003-002,Representative in Congress,1,REP,Andy Harris,112,0,0,0,112
+Kent,003-002,Representative in Congress,1,DEM,Jesse Colvin,160,0,0,0,160
+Kent,003-002,Representative in Congress,1,LIB,Jenica Martin,3,0,0,0,3
+Kent,003-002,Representative in Congress,1,BOT,Other Write-Ins,0,0,0,0,0
+Kent,003-002,State Senator,36,REP,"Stephen S. Hershey, Jr.",140,0,0,0,140
+Kent,003-002,State Senator,36,DEM,Heather Lynette Sinclair,129,0,0,0,129
+Kent,003-002,State Senator,36,BOT,Other Write-Ins,1,0,0,0,1
+Kent,003-002,House of Delegates,36,REP,Jeff Ghrist,108,0,0,0,108
+Kent,003-002,House of Delegates,36,DEM,Keirien Taylor,78,0,0,0,78
+Kent,003-002,House of Delegates,36,DEM,Michael Ian Welker,75,0,0,0,75
+Kent,003-002,House of Delegates,36,REP,Jay A. Jacobs,197,0,0,0,197
+Kent,003-002,House of Delegates,36,REP,Steven James Arentz,116,0,0,0,116
+Kent,003-002,House of Delegates,36,DEM,Crystal Woodward,96,0,0,0,96
+Kent,003-002,House of Delegates,36,BOT,Other Write-Ins,1,0,0,0,1
+Kent,003-002,County Commissioner,,REP,Bob Jacob,116,0,0,0,116
+Kent,003-002,County Commissioner,,REP,Tom Mason,101,0,0,0,101
+Kent,003-002,County Commissioner,,REP,William Short,127,0,0,0,127
+Kent,003-002,County Commissioner,,DEM,Ron Fithian,115,0,0,0,115
+Kent,003-002,County Commissioner,,DEM,William Pickrum,133,0,0,0,133
+Kent,003-002,County Commissioner,,DEM,Thomas F. Timberman,111,0,0,0,111
+Kent,003-002,County Commissioner,,BOT,Other Write-Ins,4,0,0,0,4
+Kent,003-002,Judge of the Circuit Court,2,BOT,Harris Murphy,216,0,0,0,216
+Kent,003-002,Judge of the Circuit Court,2,BOT,Other Write-Ins,3,0,0,0,3
+Kent,003-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,199,0,0,0,199
+Kent,003-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,32,0,0,0,32
+Kent,003-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,196,0,0,0,196
+Kent,003-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,33,0,0,0,33
+Kent,003-002,State's Attorney,,REP,Robert H. Strong,115,0,0,0,115
+Kent,003-002,State's Attorney,,DEM,Bryan DiGregory,163,0,0,0,163
+Kent,003-002,State's Attorney,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,003-002,Clerk Circuit Court,,DEM,Mark L. Mumford,253,0,0,0,253
+Kent,003-002,Clerk Circuit Court,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,003-002,Register of Wills,,DEM,Kristi Osborn,235,0,0,0,235
+Kent,003-002,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,003-002,Judge Orphans Court,,REP,Elizabeth Betty Carroll,140,0,0,0,140
+Kent,003-002,Judge Orphans Court,,REP,Amy L. Nickerson,142,0,0,0,142
+Kent,003-002,Judge Orphans Court,,DEM,"Elroy G. Boyer, Jr.",127,0,0,0,127
+Kent,003-002,Judge Orphans Court,,DEM,Allan Schauber,147,0,0,0,147
+Kent,003-002,Judge Orphans Court,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,003-002,Sheriff,,REP,John F. Price,227,0,0,0,227
+Kent,003-002,Sheriff,,BOT,Other Write-Ins,3,0,0,0,3
+Kent,003-002,Board of Education,,NON,Wendy Costa,125,0,0,0,125
+Kent,003-002,Board of Education,,NON,Nivek M. Johnson,119,0,0,0,119
+Kent,003-002,Board of Education,,NON,Trish McGee,174,0,0,0,174
+Kent,003-002,Board of Education,,NON,Francoise Sullivan,127,0,0,0,127
+Kent,003-002,Board of Education,,NON,Other Write-Ins,9,0,0,0,9
+Kent,004-001,Governor / Lt. Governor,,REP,Larry Hogan,336,0,0,0,336
+Kent,004-001,Governor / Lt. Governor,,DEM,Ben Jealous,135,0,0,0,135
+Kent,004-001,Governor / Lt. Governor,,LIB,Shawn Quinn,6,0,0,0,6
+Kent,004-001,Governor / Lt. Governor,,GRN,Ian Schlakman,2,0,0,0,2
+Kent,004-001,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,004-001,Comptroller,,REP,Anjali Reed Phukan,111,0,0,0,111
+Kent,004-001,Comptroller,,DEM,Peter Franchot,353,0,0,0,353
+Kent,004-001,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,004-001,Attorney General,,REP,Craig Wolf,190,0,0,0,190
+Kent,004-001,Attorney General,,DEM,Brian E. Frosh,273,0,0,0,273
+Kent,004-001,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,004-001,U.S. Senator,,REP,Tony Campbell,155,0,0,0,155
+Kent,004-001,U.S. Senator,,DEM,Ben Cardin,292,0,0,0,292
+Kent,004-001,U.S. Senator,,LIB,Arvin Vohra,8,0,0,0,8
+Kent,004-001,U.S. Senator,,UNF,Neal Simon,18,0,0,0,18
+Kent,004-001,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Kent,004-001,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Kent,004-001,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Kent,004-001,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,004-001,Representative in Congress,1,REP,Andy Harris,169,0,0,0,169
+Kent,004-001,Representative in Congress,1,DEM,Jesse Colvin,301,0,0,0,301
+Kent,004-001,Representative in Congress,1,LIB,Jenica Martin,4,0,0,0,4
+Kent,004-001,Representative in Congress,1,BOT,Other Write-Ins,0,0,0,0,0
+Kent,004-001,State Senator,36,REP,"Stephen S. Hershey, Jr.",233,0,0,0,233
+Kent,004-001,State Senator,36,DEM,Heather Lynette Sinclair,228,0,0,0,228
+Kent,004-001,State Senator,36,BOT,Other Write-Ins,0,0,0,0,0
+Kent,004-001,House of Delegates,36,REP,Jeff Ghrist,161,0,0,0,161
+Kent,004-001,House of Delegates,36,DEM,Keirien Taylor,167,0,0,0,167
+Kent,004-001,House of Delegates,36,DEM,Michael Ian Welker,160,0,0,0,160
+Kent,004-001,House of Delegates,36,REP,Jay A. Jacobs,299,0,0,0,299
+Kent,004-001,House of Delegates,36,REP,Steven James Arentz,180,0,0,0,180
+Kent,004-001,House of Delegates,36,DEM,Crystal Woodward,204,0,0,0,204
+Kent,004-001,House of Delegates,36,BOT,Other Write-Ins,0,0,0,0,0
+Kent,004-001,County Commissioner,,REP,Bob Jacob,198,0,0,0,198
+Kent,004-001,County Commissioner,,REP,Tom Mason,183,0,0,0,183
+Kent,004-001,County Commissioner,,REP,William Short,184,0,0,0,184
+Kent,004-001,County Commissioner,,DEM,Ron Fithian,227,0,0,0,227
+Kent,004-001,County Commissioner,,DEM,William Pickrum,218,0,0,0,218
+Kent,004-001,County Commissioner,,DEM,Thomas F. Timberman,198,0,0,0,198
+Kent,004-001,County Commissioner,,BOT,Other Write-Ins,1,0,0,0,1
+Kent,004-001,Judge of the Circuit Court,2,BOT,Harris Murphy,368,0,0,0,368
+Kent,004-001,Judge of the Circuit Court,2,BOT,Other Write-Ins,2,0,0,0,2
+Kent,004-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,334,0,0,0,334
+Kent,004-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,38,0,0,0,38
+Kent,004-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,319,0,0,0,319
+Kent,004-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,40,0,0,0,40
+Kent,004-001,State's Attorney,,REP,Robert H. Strong,147,0,0,0,147
+Kent,004-001,State's Attorney,,DEM,Bryan DiGregory,317,0,0,0,317
+Kent,004-001,State's Attorney,,BOT,Other Write-Ins,1,0,0,0,1
+Kent,004-001,Clerk Circuit Court,,DEM,Mark L. Mumford,415,0,0,0,415
+Kent,004-001,Clerk Circuit Court,,BOT,Other Write-Ins,2,0,0,0,2
+Kent,004-001,Register of Wills,,DEM,Kristi Osborn,381,0,0,0,381
+Kent,004-001,Register of Wills,,BOT,Other Write-Ins,3,0,0,0,3
+Kent,004-001,Judge Orphans Court,,REP,Elizabeth Betty Carroll,219,0,0,0,219
+Kent,004-001,Judge Orphans Court,,REP,Amy L. Nickerson,211,0,0,0,211
+Kent,004-001,Judge Orphans Court,,DEM,"Elroy G. Boyer, Jr.",270,0,0,0,270
+Kent,004-001,Judge Orphans Court,,DEM,Allan Schauber,252,0,0,0,252
+Kent,004-001,Judge Orphans Court,,BOT,Other Write-Ins,3,0,0,0,3
+Kent,004-001,Sheriff,,REP,John F. Price,317,0,0,0,317
+Kent,004-001,Sheriff,,BOT,Other Write-Ins,8,0,0,0,8
+Kent,004-001,Board of Education,,NON,Wendy Costa,173,0,0,0,173
+Kent,004-001,Board of Education,,NON,Nivek M. Johnson,199,0,0,0,199
+Kent,004-001,Board of Education,,NON,Trish McGee,316,0,0,0,316
+Kent,004-001,Board of Education,,NON,Francoise Sullivan,183,0,0,0,183
+Kent,004-001,Board of Education,,NON,Other Write-Ins,5,0,0,0,5
+Kent,004-002,Governor / Lt. Governor,,REP,Larry Hogan,231,0,0,0,231
+Kent,004-002,Governor / Lt. Governor,,DEM,Ben Jealous,142,0,0,0,142
+Kent,004-002,Governor / Lt. Governor,,LIB,Shawn Quinn,2,0,0,0,2
+Kent,004-002,Governor / Lt. Governor,,GRN,Ian Schlakman,4,0,0,0,4
+Kent,004-002,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,004-002,Comptroller,,REP,Anjali Reed Phukan,97,0,0,0,97
+Kent,004-002,Comptroller,,DEM,Peter Franchot,272,0,0,0,272
+Kent,004-002,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,004-002,Attorney General,,REP,Craig Wolf,150,0,0,0,150
+Kent,004-002,Attorney General,,DEM,Brian E. Frosh,224,0,0,0,224
+Kent,004-002,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,004-002,U.S. Senator,,REP,Tony Campbell,128,0,0,0,128
+Kent,004-002,U.S. Senator,,DEM,Ben Cardin,230,0,0,0,230
+Kent,004-002,U.S. Senator,,LIB,Arvin Vohra,5,0,0,0,5
+Kent,004-002,U.S. Senator,,UNF,Neal Simon,11,0,0,0,11
+Kent,004-002,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Kent,004-002,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Kent,004-002,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Kent,004-002,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,004-002,Representative in Congress,1,REP,Andy Harris,143,0,0,0,143
+Kent,004-002,Representative in Congress,1,DEM,Jesse Colvin,233,0,0,0,233
+Kent,004-002,Representative in Congress,1,LIB,Jenica Martin,4,0,0,0,4
+Kent,004-002,Representative in Congress,1,BOT,Other Write-Ins,0,0,0,0,0
+Kent,004-002,State Senator,36,REP,"Stephen S. Hershey, Jr.",157,0,0,0,157
+Kent,004-002,State Senator,36,DEM,Heather Lynette Sinclair,213,0,0,0,213
+Kent,004-002,State Senator,36,BOT,Other Write-Ins,0,0,0,0,0
+Kent,004-002,House of Delegates,36,REP,Jeff Ghrist,128,0,0,0,128
+Kent,004-002,House of Delegates,36,DEM,Keirien Taylor,139,0,0,0,139
+Kent,004-002,House of Delegates,36,DEM,Michael Ian Welker,131,0,0,0,131
+Kent,004-002,House of Delegates,36,REP,Jay A. Jacobs,207,0,0,0,207
+Kent,004-002,House of Delegates,36,REP,Steven James Arentz,148,0,0,0,148
+Kent,004-002,House of Delegates,36,DEM,Crystal Woodward,172,0,0,0,172
+Kent,004-002,House of Delegates,36,BOT,Other Write-Ins,0,0,0,0,0
+Kent,004-002,County Commissioner,,REP,Bob Jacob,144,0,0,0,144
+Kent,004-002,County Commissioner,,REP,Tom Mason,129,0,0,0,129
+Kent,004-002,County Commissioner,,REP,William Short,137,0,0,0,137
+Kent,004-002,County Commissioner,,DEM,Ron Fithian,168,0,0,0,168
+Kent,004-002,County Commissioner,,DEM,William Pickrum,187,0,0,0,187
+Kent,004-002,County Commissioner,,DEM,Thomas F. Timberman,154,0,0,0,154
+Kent,004-002,County Commissioner,,BOT,Other Write-Ins,4,0,0,0,4
+Kent,004-002,Judge of the Circuit Court,2,BOT,Harris Murphy,304,0,0,0,304
+Kent,004-002,Judge of the Circuit Court,2,BOT,Other Write-Ins,4,0,0,0,4
+Kent,004-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,246,0,0,0,246
+Kent,004-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,58,0,0,0,58
+Kent,004-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,249,0,0,0,249
+Kent,004-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,52,0,0,0,52
+Kent,004-002,State's Attorney,,REP,Robert H. Strong,123,0,0,0,123
+Kent,004-002,State's Attorney,,DEM,Bryan DiGregory,243,0,0,0,243
+Kent,004-002,State's Attorney,,BOT,Other Write-Ins,2,0,0,0,2
+Kent,004-002,Clerk Circuit Court,,DEM,Mark L. Mumford,332,0,0,0,332
+Kent,004-002,Clerk Circuit Court,,BOT,Other Write-Ins,4,0,0,0,4
+Kent,004-002,Register of Wills,,DEM,Kristi Osborn,306,0,0,0,306
+Kent,004-002,Register of Wills,,BOT,Other Write-Ins,4,0,0,0,4
+Kent,004-002,Judge Orphans Court,,REP,Elizabeth Betty Carroll,151,0,0,0,151
+Kent,004-002,Judge Orphans Court,,REP,Amy L. Nickerson,167,0,0,0,167
+Kent,004-002,Judge Orphans Court,,DEM,"Elroy G. Boyer, Jr.",206,0,0,0,206
+Kent,004-002,Judge Orphans Court,,DEM,Allan Schauber,179,0,0,0,179
+Kent,004-002,Judge Orphans Court,,BOT,Other Write-Ins,5,0,0,0,5
+Kent,004-002,Sheriff,,REP,John F. Price,260,0,0,0,260
+Kent,004-002,Sheriff,,BOT,Other Write-Ins,11,0,0,0,11
+Kent,004-002,Board of Education,,NON,Wendy Costa,133,0,0,0,133
+Kent,004-002,Board of Education,,NON,Nivek M. Johnson,171,0,0,0,171
+Kent,004-002,Board of Education,,NON,Trish McGee,231,0,0,0,231
+Kent,004-002,Board of Education,,NON,Francoise Sullivan,143,0,0,0,143
+Kent,004-002,Board of Education,,NON,Other Write-Ins,3,0,0,0,3
+Kent,005-001,Governor / Lt. Governor,,REP,Larry Hogan,695,0,0,0,695
+Kent,005-001,Governor / Lt. Governor,,DEM,Ben Jealous,138,0,0,0,138
+Kent,005-001,Governor / Lt. Governor,,LIB,Shawn Quinn,6,0,0,0,6
+Kent,005-001,Governor / Lt. Governor,,GRN,Ian Schlakman,1,0,0,0,1
+Kent,005-001,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,005-001,Comptroller,,REP,Anjali Reed Phukan,279,0,0,0,279
+Kent,005-001,Comptroller,,DEM,Peter Franchot,512,0,0,0,512
+Kent,005-001,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,005-001,Attorney General,,REP,Craig Wolf,475,0,0,0,475
+Kent,005-001,Attorney General,,DEM,Brian E. Frosh,329,0,0,0,329
+Kent,005-001,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,005-001,U.S. Senator,,REP,Tony Campbell,420,0,0,0,420
+Kent,005-001,U.S. Senator,,DEM,Ben Cardin,363,0,0,0,363
+Kent,005-001,U.S. Senator,,LIB,Arvin Vohra,7,0,0,0,7
+Kent,005-001,U.S. Senator,,UNF,Neal Simon,35,0,0,0,35
+Kent,005-001,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Kent,005-001,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Kent,005-001,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Kent,005-001,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,005-001,Representative in Congress,1,REP,Andy Harris,467,0,0,0,467
+Kent,005-001,Representative in Congress,1,DEM,Jesse Colvin,351,0,0,0,351
+Kent,005-001,Representative in Congress,1,LIB,Jenica Martin,10,0,0,0,10
+Kent,005-001,Representative in Congress,1,BOT,Other Write-Ins,0,0,0,0,0
+Kent,005-001,State Senator,36,REP,"Stephen S. Hershey, Jr.",544,0,0,0,544
+Kent,005-001,State Senator,36,DEM,Heather Lynette Sinclair,255,0,0,0,255
+Kent,005-001,State Senator,36,BOT,Other Write-Ins,0,0,0,0,0
+Kent,005-001,House of Delegates,36,REP,Jeff Ghrist,348,0,0,0,348
+Kent,005-001,House of Delegates,36,DEM,Keirien Taylor,150,0,0,0,150
+Kent,005-001,House of Delegates,36,DEM,Michael Ian Welker,151,0,0,0,151
+Kent,005-001,House of Delegates,36,REP,Jay A. Jacobs,675,0,0,0,675
+Kent,005-001,House of Delegates,36,REP,Steven James Arentz,378,0,0,0,378
+Kent,005-001,House of Delegates,36,DEM,Crystal Woodward,188,0,0,0,188
+Kent,005-001,House of Delegates,36,BOT,Other Write-Ins,0,0,0,0,0
+Kent,005-001,County Commissioner,,REP,Bob Jacob,411,0,0,0,411
+Kent,005-001,County Commissioner,,REP,Tom Mason,309,0,0,0,309
+Kent,005-001,County Commissioner,,REP,William Short,318,0,0,0,318
+Kent,005-001,County Commissioner,,DEM,Ron Fithian,503,0,0,0,503
+Kent,005-001,County Commissioner,,DEM,William Pickrum,254,0,0,0,254
+Kent,005-001,County Commissioner,,DEM,Thomas F. Timberman,225,0,0,0,225
+Kent,005-001,County Commissioner,,BOT,Other Write-Ins,3,0,0,0,3
+Kent,005-001,Judge of the Circuit Court,2,BOT,Harris Murphy,652,0,0,0,652
+Kent,005-001,Judge of the Circuit Court,2,BOT,Other Write-Ins,4,0,0,0,4
+Kent,005-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,586,0,0,0,586
+Kent,005-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,68,0,0,0,68
+Kent,005-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,560,0,0,0,560
+Kent,005-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,73,0,0,0,73
+Kent,005-001,State's Attorney,,REP,Robert H. Strong,422,0,0,0,422
+Kent,005-001,State's Attorney,,DEM,Bryan DiGregory,411,0,0,0,411
+Kent,005-001,State's Attorney,,BOT,Other Write-Ins,3,0,0,0,3
+Kent,005-001,Clerk Circuit Court,,DEM,Mark L. Mumford,739,0,0,0,739
+Kent,005-001,Clerk Circuit Court,,BOT,Other Write-Ins,4,0,0,0,4
+Kent,005-001,Register of Wills,,DEM,Kristi Osborn,693,0,0,0,693
+Kent,005-001,Register of Wills,,BOT,Other Write-Ins,2,0,0,0,2
+Kent,005-001,Judge Orphans Court,,REP,Elizabeth Betty Carroll,396,0,0,0,396
+Kent,005-001,Judge Orphans Court,,REP,Amy L. Nickerson,514,0,0,0,514
+Kent,005-001,Judge Orphans Court,,DEM,"Elroy G. Boyer, Jr.",399,0,0,0,399
+Kent,005-001,Judge Orphans Court,,DEM,Allan Schauber,320,0,0,0,320
+Kent,005-001,Judge Orphans Court,,BOT,Other Write-Ins,2,0,0,0,2
+Kent,005-001,Sheriff,,REP,John F. Price,659,0,0,0,659
+Kent,005-001,Sheriff,,BOT,Other Write-Ins,21,0,0,0,21
+Kent,005-001,Board of Education,,NON,Wendy Costa,305,0,0,0,305
+Kent,005-001,Board of Education,,NON,Nivek M. Johnson,274,0,0,0,274
+Kent,005-001,Board of Education,,NON,Trish McGee,544,0,0,0,544
+Kent,005-001,Board of Education,,NON,Francoise Sullivan,261,0,0,0,261
+Kent,005-001,Board of Education,,NON,Other Write-Ins,9,0,0,0,9
+Kent,006-001,Governor / Lt. Governor,,REP,Larry Hogan,364,0,0,0,364
+Kent,006-001,Governor / Lt. Governor,,DEM,Ben Jealous,82,0,0,0,82
+Kent,006-001,Governor / Lt. Governor,,LIB,Shawn Quinn,2,0,0,0,2
+Kent,006-001,Governor / Lt. Governor,,GRN,Ian Schlakman,5,0,0,0,5
+Kent,006-001,Governor / Lt. Governor,,BOT,Other Write-Ins,1,0,0,0,1
+Kent,006-001,Comptroller,,REP,Anjali Reed Phukan,144,0,0,0,144
+Kent,006-001,Comptroller,,DEM,Peter Franchot,295,0,0,0,295
+Kent,006-001,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,006-001,Attorney General,,REP,Craig Wolf,261,0,0,0,261
+Kent,006-001,Attorney General,,DEM,Brian E. Frosh,181,0,0,0,181
+Kent,006-001,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,006-001,U.S. Senator,,REP,Tony Campbell,224,0,0,0,224
+Kent,006-001,U.S. Senator,,DEM,Ben Cardin,184,0,0,0,184
+Kent,006-001,U.S. Senator,,LIB,Arvin Vohra,6,0,0,0,6
+Kent,006-001,U.S. Senator,,UNF,Neal Simon,32,0,0,0,32
+Kent,006-001,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Kent,006-001,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Kent,006-001,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Kent,006-001,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,006-001,Representative in Congress,1,REP,Andy Harris,241,0,0,0,241
+Kent,006-001,Representative in Congress,1,DEM,Jesse Colvin,195,0,0,0,195
+Kent,006-001,Representative in Congress,1,LIB,Jenica Martin,12,0,0,0,12
+Kent,006-001,Representative in Congress,1,BOT,Other Write-Ins,2,0,0,0,2
+Kent,006-001,State Senator,36,REP,"Stephen S. Hershey, Jr.",291,0,0,0,291
+Kent,006-001,State Senator,36,DEM,Heather Lynette Sinclair,145,0,0,0,145
+Kent,006-001,State Senator,36,BOT,Other Write-Ins,0,0,0,0,0
+Kent,006-001,House of Delegates,36,REP,Jeff Ghrist,207,0,0,0,207
+Kent,006-001,House of Delegates,36,DEM,Keirien Taylor,85,0,0,0,85
+Kent,006-001,House of Delegates,36,DEM,Michael Ian Welker,92,0,0,0,92
+Kent,006-001,House of Delegates,36,REP,Jay A. Jacobs,346,0,0,0,346
+Kent,006-001,House of Delegates,36,REP,Steven James Arentz,225,0,0,0,225
+Kent,006-001,House of Delegates,36,DEM,Crystal Woodward,123,0,0,0,123
+Kent,006-001,House of Delegates,36,BOT,Other Write-Ins,0,0,0,0,0
+Kent,006-001,County Commissioner,,REP,Bob Jacob,235,0,0,0,235
+Kent,006-001,County Commissioner,,REP,Tom Mason,234,0,0,0,234
+Kent,006-001,County Commissioner,,REP,William Short,188,0,0,0,188
+Kent,006-001,County Commissioner,,DEM,Ron Fithian,180,0,0,0,180
+Kent,006-001,County Commissioner,,DEM,William Pickrum,142,0,0,0,142
+Kent,006-001,County Commissioner,,DEM,Thomas F. Timberman,120,0,0,0,120
+Kent,006-001,County Commissioner,,BOT,Other Write-Ins,5,0,0,0,5
+Kent,006-001,Judge of the Circuit Court,2,BOT,Harris Murphy,356,0,0,0,356
+Kent,006-001,Judge of the Circuit Court,2,BOT,Other Write-Ins,1,0,0,0,1
+Kent,006-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,314,0,0,0,314
+Kent,006-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,50,0,0,0,50
+Kent,006-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,306,0,0,0,306
+Kent,006-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,51,0,0,0,51
+Kent,006-001,State's Attorney,,REP,Robert H. Strong,199,0,0,0,199
+Kent,006-001,State's Attorney,,DEM,Bryan DiGregory,240,0,0,0,240
+Kent,006-001,State's Attorney,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,006-001,Clerk Circuit Court,,DEM,Mark L. Mumford,392,0,0,0,392
+Kent,006-001,Clerk Circuit Court,,BOT,Other Write-Ins,7,0,0,0,7
+Kent,006-001,Register of Wills,,DEM,Kristi Osborn,362,0,0,0,362
+Kent,006-001,Register of Wills,,BOT,Other Write-Ins,3,0,0,0,3
+Kent,006-001,Judge Orphans Court,,REP,Elizabeth Betty Carroll,214,0,0,0,214
+Kent,006-001,Judge Orphans Court,,REP,Amy L. Nickerson,251,0,0,0,251
+Kent,006-001,Judge Orphans Court,,DEM,"Elroy G. Boyer, Jr.",218,0,0,0,218
+Kent,006-001,Judge Orphans Court,,DEM,Allan Schauber,189,0,0,0,189
+Kent,006-001,Judge Orphans Court,,BOT,Other Write-Ins,3,0,0,0,3
+Kent,006-001,Sheriff,,REP,John F. Price,356,0,0,0,356
+Kent,006-001,Sheriff,,BOT,Other Write-Ins,9,0,0,0,9
+Kent,006-001,Board of Education,,NON,Wendy Costa,168,0,0,0,168
+Kent,006-001,Board of Education,,NON,Nivek M. Johnson,188,0,0,0,188
+Kent,006-001,Board of Education,,NON,Trish McGee,311,0,0,0,311
+Kent,006-001,Board of Education,,NON,Francoise Sullivan,179,0,0,0,179
+Kent,006-001,Board of Education,,NON,Other Write-Ins,3,0,0,0,3
+Kent,007-001,Governor / Lt. Governor,,REP,Larry Hogan,199,0,0,0,199
+Kent,007-001,Governor / Lt. Governor,,DEM,Ben Jealous,95,0,0,0,95
+Kent,007-001,Governor / Lt. Governor,,LIB,Shawn Quinn,0,0,0,0,0
+Kent,007-001,Governor / Lt. Governor,,GRN,Ian Schlakman,1,0,0,0,1
+Kent,007-001,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,007-001,Comptroller,,REP,Anjali Reed Phukan,89,0,0,0,89
+Kent,007-001,Comptroller,,DEM,Peter Franchot,200,0,0,0,200
+Kent,007-001,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,007-001,Attorney General,,REP,Craig Wolf,130,0,0,0,130
+Kent,007-001,Attorney General,,DEM,Brian E. Frosh,153,0,0,0,153
+Kent,007-001,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,007-001,U.S. Senator,,REP,Tony Campbell,120,0,0,0,120
+Kent,007-001,U.S. Senator,,DEM,Ben Cardin,158,0,0,0,158
+Kent,007-001,U.S. Senator,,LIB,Arvin Vohra,2,0,0,0,2
+Kent,007-001,U.S. Senator,,UNF,Neal Simon,10,0,0,0,10
+Kent,007-001,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Kent,007-001,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Kent,007-001,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Kent,007-001,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,007-001,Representative in Congress,1,REP,Andy Harris,128,0,0,0,128
+Kent,007-001,Representative in Congress,1,DEM,Jesse Colvin,162,0,0,0,162
+Kent,007-001,Representative in Congress,1,LIB,Jenica Martin,4,0,0,0,4
+Kent,007-001,Representative in Congress,1,BOT,Other Write-Ins,0,0,0,0,0
+Kent,007-001,State Senator,36,REP,"Stephen S. Hershey, Jr.",142,0,0,0,142
+Kent,007-001,State Senator,36,DEM,Heather Lynette Sinclair,141,0,0,0,141
+Kent,007-001,State Senator,36,BOT,Other Write-Ins,2,0,0,0,2
+Kent,007-001,House of Delegates,36,REP,Jeff Ghrist,103,0,0,0,103
+Kent,007-001,House of Delegates,36,DEM,Keirien Taylor,87,0,0,0,87
+Kent,007-001,House of Delegates,36,DEM,Michael Ian Welker,80,0,0,0,80
+Kent,007-001,House of Delegates,36,REP,Jay A. Jacobs,189,0,0,0,189
+Kent,007-001,House of Delegates,36,REP,Steven James Arentz,113,0,0,0,113
+Kent,007-001,House of Delegates,36,DEM,Crystal Woodward,103,0,0,0,103
+Kent,007-001,House of Delegates,36,BOT,Other Write-Ins,2,0,0,0,2
+Kent,007-001,County Commissioner,,REP,Bob Jacob,114,0,0,0,114
+Kent,007-001,County Commissioner,,REP,Tom Mason,123,0,0,0,123
+Kent,007-001,County Commissioner,,REP,William Short,122,0,0,0,122
+Kent,007-001,County Commissioner,,DEM,Ron Fithian,126,0,0,0,126
+Kent,007-001,County Commissioner,,DEM,William Pickrum,138,0,0,0,138
+Kent,007-001,County Commissioner,,DEM,Thomas F. Timberman,104,0,0,0,104
+Kent,007-001,County Commissioner,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,007-001,Judge of the Circuit Court,2,BOT,Harris Murphy,235,0,0,0,235
+Kent,007-001,Judge of the Circuit Court,2,BOT,Other Write-Ins,2,0,0,0,2
+Kent,007-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,206,0,0,0,206
+Kent,007-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,26,0,0,0,26
+Kent,007-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,197,0,0,0,197
+Kent,007-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,23,0,0,0,23
+Kent,007-001,State's Attorney,,REP,Robert H. Strong,112,0,0,0,112
+Kent,007-001,State's Attorney,,DEM,Bryan DiGregory,178,0,0,0,178
+Kent,007-001,State's Attorney,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,007-001,Clerk Circuit Court,,DEM,Mark L. Mumford,255,0,0,0,255
+Kent,007-001,Clerk Circuit Court,,BOT,Other Write-Ins,5,0,0,0,5
+Kent,007-001,Register of Wills,,DEM,Kristi Osborn,240,0,0,0,240
+Kent,007-001,Register of Wills,,BOT,Other Write-Ins,2,0,0,0,2
+Kent,007-001,Judge Orphans Court,,REP,Elizabeth Betty Carroll,138,0,0,0,138
+Kent,007-001,Judge Orphans Court,,REP,Amy L. Nickerson,132,0,0,0,132
+Kent,007-001,Judge Orphans Court,,DEM,"Elroy G. Boyer, Jr.",162,0,0,0,162
+Kent,007-001,Judge Orphans Court,,DEM,Allan Schauber,147,0,0,0,147
+Kent,007-001,Judge Orphans Court,,BOT,Other Write-Ins,0,0,0,0,0
+Kent,007-001,Sheriff,,REP,John F. Price,214,0,0,0,214
+Kent,007-001,Sheriff,,BOT,Other Write-Ins,6,0,0,0,6
+Kent,007-001,Board of Education,,NON,Wendy Costa,120,0,0,0,120
+Kent,007-001,Board of Education,,NON,Nivek M. Johnson,117,0,0,0,117
+Kent,007-001,Board of Education,,NON,Trish McGee,197,0,0,0,197
+Kent,007-001,Board of Education,,NON,Francoise Sullivan,100,0,0,0,100
+Kent,007-001,Board of Education,,NON,Other Write-Ins,3,0,0,0,3
+Kent,001-001,Ballot Question 1,,,Yes,417,0,0,0,417
+Kent,001-001,Ballot Question 1,,,No,61,0,0,0,61
+Kent,001-001,Ballot Question 2,,,Yes,262,0,0,0,262
+Kent,001-001,Ballot Question 2,,,No,223,0,0,0,223
+Kent,001-002,Ballot Question 1,,,Yes,595,0,0,0,595
+Kent,001-002,Ballot Question 1,,,No,84,0,0,0,84
+Kent,001-002,Ballot Question 2,,,Yes,336,0,0,0,336
+Kent,001-002,Ballot Question 2,,,No,346,0,0,0,346
+Kent,002-001,Ballot Question 1,,,Yes,448,0,0,0,448
+Kent,002-001,Ballot Question 1,,,No,90,0,0,0,90
+Kent,002-001,Ballot Question 2,,,Yes,256,0,0,0,256
+Kent,002-001,Ballot Question 2,,,No,294,0,0,0,294
+Kent,003-001,Ballot Question 1,,,Yes,484,0,0,0,484
+Kent,003-001,Ballot Question 1,,,No,74,0,0,0,74
+Kent,003-001,Ballot Question 2,,,Yes,290,0,0,0,290
+Kent,003-001,Ballot Question 2,,,No,278,0,0,0,278
+Kent,003-002,Ballot Question 1,,,Yes,210,0,0,0,210
+Kent,003-002,Ballot Question 1,,,No,40,0,0,0,40
+Kent,003-002,Ballot Question 2,,,Yes,146,0,0,0,146
+Kent,003-002,Ballot Question 2,,,No,106,0,0,0,106
+Kent,004-001,Ballot Question 1,,,Yes,381,0,0,0,381
+Kent,004-001,Ballot Question 1,,,No,52,0,0,0,52
+Kent,004-001,Ballot Question 2,,,Yes,271,0,0,0,271
+Kent,004-001,Ballot Question 2,,,No,166,0,0,0,166
+Kent,004-002,Ballot Question 1,,,Yes,307,0,0,0,307
+Kent,004-002,Ballot Question 1,,,No,32,0,0,0,32
+Kent,004-002,Ballot Question 2,,,Yes,213,0,0,0,213
+Kent,004-002,Ballot Question 2,,,No,135,0,0,0,135
+Kent,005-001,Ballot Question 1,,,Yes,655,0,0,0,655
+Kent,005-001,Ballot Question 1,,,No,100,0,0,0,100
+Kent,005-001,Ballot Question 2,,,Yes,385,0,0,0,385
+Kent,005-001,Ballot Question 2,,,No,378,0,0,0,378
+Kent,006-001,Ballot Question 1,,,Yes,360,0,0,0,360
+Kent,006-001,Ballot Question 1,,,No,57,0,0,0,57
+Kent,006-001,Ballot Question 2,,,Yes,214,0,0,0,214
+Kent,006-001,Ballot Question 2,,,No,208,0,0,0,208
+Kent,007-001,Ballot Question 1,,,Yes,221,0,0,0,221
+Kent,007-001,Ballot Question 1,,,No,38,0,0,0,38
+Kent,007-001,Ballot Question 2,,,Yes,157,0,0,0,157
+Kent,007-001,Ballot Question 2,,,No,108,0,0,0,108

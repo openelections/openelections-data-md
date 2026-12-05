@@ -1,0 +1,516 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Caroline,001-001,Governor / Lt. Governor,,REP,Larry Hogan,522,0,0,0,522
+Caroline,001-001,Governor / Lt. Governor,,DEM,Ben Jealous,64,0,0,0,64
+Caroline,001-001,Governor / Lt. Governor,,LIB,Shawn Quinn,6,0,0,0,6
+Caroline,001-001,Governor / Lt. Governor,,GRN,Ian Schlakman,0,0,0,0,0
+Caroline,001-001,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,001-001,Comptroller,,REP,Anjali Reed Phukan,327,0,0,0,327
+Caroline,001-001,Comptroller,,DEM,Peter Franchot,243,0,0,0,243
+Caroline,001-001,Comptroller,,BOT,Other Write-Ins,2,0,0,0,2
+Caroline,001-001,Attorney General,,REP,Craig Wolf,443,0,0,0,443
+Caroline,001-001,Attorney General,,DEM,Brian E. Frosh,134,0,0,0,134
+Caroline,001-001,Attorney General,,BOT,Other Write-Ins,1,0,0,0,1
+Caroline,001-001,U.S. Senator,,REP,Tony Campbell,405,0,0,0,405
+Caroline,001-001,U.S. Senator,,DEM,Ben Cardin,151,0,0,0,151
+Caroline,001-001,U.S. Senator,,LIB,Arvin Vohra,5,0,0,0,5
+Caroline,001-001,U.S. Senator,,UNF,Neal Simon,20,0,0,0,20
+Caroline,001-001,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Caroline,001-001,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Caroline,001-001,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Caroline,001-001,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,001-001,Representative in Congress,1,REP,Andy Harris,456,0,0,0,456
+Caroline,001-001,Representative in Congress,1,DEM,Jesse Colvin,123,0,0,0,123
+Caroline,001-001,Representative in Congress,1,LIB,Jenica Martin,6,0,0,0,6
+Caroline,001-001,Representative in Congress,1,BOT,Other Write-Ins,1,0,0,0,1
+Caroline,001-001,State Senator,36,REP,"Stephen S. Hershey, Jr.",465,0,0,0,465
+Caroline,001-001,State Senator,36,DEM,Heather Lynette Sinclair,111,0,0,0,111
+Caroline,001-001,State Senator,36,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,001-001,House of Delegates,36,REP,Jeff Ghrist,468,0,0,0,468
+Caroline,001-001,House of Delegates,36,DEM,Keirien Taylor,114,0,0,0,114
+Caroline,001-001,House of Delegates,36,DEM,Michael Ian Welker,53,0,0,0,53
+Caroline,001-001,House of Delegates,36,REP,Jay A. Jacobs,312,0,0,0,312
+Caroline,001-001,House of Delegates,36,REP,Steven James Arentz,327,0,0,0,327
+Caroline,001-001,House of Delegates,36,DEM,Crystal Woodward,83,0,0,0,83
+Caroline,001-001,House of Delegates,36,BOT,Other Write-Ins,1,0,0,0,1
+Caroline,001-001,County Commissioner,,REP,Daniel Franklin,307,0,0,0,307
+Caroline,001-001,County Commissioner,,REP,"Wilbur Levengood, Jr.",374,0,0,0,374
+Caroline,001-001,County Commissioner,,REP,Larry C. Porter,361,0,0,0,361
+Caroline,001-001,County Commissioner,,DEM,Nevin Crouse,114,0,0,0,114
+Caroline,001-001,County Commissioner,,REP,Frank Bartz,87,0,0,0,87
+Caroline,001-001,County Commissioner,,BOT,Other Write-Ins,7,0,0,0,7
+Caroline,001-001,Judge of the Circuit Court,2,BOT,Dennis Farina,246,0,0,0,246
+Caroline,001-001,Judge of the Circuit Court,2,BOT,Jonathan G. Newell,289,0,0,0,289
+Caroline,001-001,Judge of the Circuit Court,2,BOT,Other Write-Ins,1,0,0,0,1
+Caroline,001-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,427,0,0,0,427
+Caroline,001-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,51,0,0,0,51
+Caroline,001-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,403,0,0,0,403
+Caroline,001-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,61,0,0,0,61
+Caroline,001-001,State's Attorney,,REP,Joe Riley,506,0,0,0,506
+Caroline,001-001,State's Attorney,,BOT,Other Write-Ins,7,0,0,0,7
+Caroline,001-001,Clerk Circuit Court,,REP,Terry Lord,466,0,0,0,466
+Caroline,001-001,Clerk Circuit Court,,DEM,Missy Gallagher,106,0,0,0,106
+Caroline,001-001,Clerk Circuit Court,,BOT,Other Write-Ins,1,0,0,0,1
+Caroline,001-001,Register of Wills,,REP,Jim Phelps,508,0,0,0,508
+Caroline,001-001,Register of Wills,,BOT,Other Write-Ins,2,0,0,0,2
+Caroline,001-001,Judge Orphans Court,,REP,Ellery Adams,294,0,0,0,294
+Caroline,001-001,Judge Orphans Court,,REP,Ron Fearins,294,0,0,0,294
+Caroline,001-001,Judge Orphans Court,,REP,Jeff Porter,429,0,0,0,429
+Caroline,001-001,Judge Orphans Court,,BOT,Other Write-Ins,2,0,0,0,2
+Caroline,001-001,Sheriff,,REP,Randy Bounds,367,0,0,0,367
+Caroline,001-001,Sheriff,,DEM,Steven Paul Biddle,197,0,0,0,197
+Caroline,001-001,Sheriff,,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,002-001,Governor / Lt. Governor,,REP,Larry Hogan,1214,0,0,0,1214
+Caroline,002-001,Governor / Lt. Governor,,DEM,Ben Jealous,152,0,0,0,152
+Caroline,002-001,Governor / Lt. Governor,,LIB,Shawn Quinn,9,0,0,0,9
+Caroline,002-001,Governor / Lt. Governor,,GRN,Ian Schlakman,2,0,0,0,2
+Caroline,002-001,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,002-001,Comptroller,,REP,Anjali Reed Phukan,684,0,0,0,684
+Caroline,002-001,Comptroller,,DEM,Peter Franchot,618,0,0,0,618
+Caroline,002-001,Comptroller,,BOT,Other Write-Ins,1,0,0,0,1
+Caroline,002-001,Attorney General,,REP,Craig Wolf,950,0,0,0,950
+Caroline,002-001,Attorney General,,DEM,Brian E. Frosh,360,0,0,0,360
+Caroline,002-001,Attorney General,,BOT,Other Write-Ins,1,0,0,0,1
+Caroline,002-001,U.S. Senator,,REP,Tony Campbell,862,0,0,0,862
+Caroline,002-001,U.S. Senator,,DEM,Ben Cardin,413,0,0,0,413
+Caroline,002-001,U.S. Senator,,LIB,Arvin Vohra,9,0,0,0,9
+Caroline,002-001,U.S. Senator,,UNF,Neal Simon,39,0,0,0,39
+Caroline,002-001,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Caroline,002-001,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Caroline,002-001,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Caroline,002-001,U.S. Senator,,BOT,Other Write-Ins,1,0,0,0,1
+Caroline,002-001,Representative in Congress,1,REP,Andy Harris,980,0,0,0,980
+Caroline,002-001,Representative in Congress,1,DEM,Jesse Colvin,356,0,0,0,356
+Caroline,002-001,Representative in Congress,1,LIB,Jenica Martin,18,0,0,0,18
+Caroline,002-001,Representative in Congress,1,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,002-001,State Senator,36,REP,"Stephen S. Hershey, Jr.",988,0,0,0,988
+Caroline,002-001,State Senator,36,DEM,Heather Lynette Sinclair,326,0,0,0,326
+Caroline,002-001,State Senator,36,BOT,Other Write-Ins,1,0,0,0,1
+Caroline,002-001,House of Delegates,36,REP,Jeff Ghrist,1053,0,0,0,1053
+Caroline,002-001,House of Delegates,36,DEM,Keirien Taylor,325,0,0,0,325
+Caroline,002-001,House of Delegates,36,DEM,Michael Ian Welker,164,0,0,0,164
+Caroline,002-001,House of Delegates,36,REP,Jay A. Jacobs,732,0,0,0,732
+Caroline,002-001,House of Delegates,36,REP,Steven James Arentz,772,0,0,0,772
+Caroline,002-001,House of Delegates,36,DEM,Crystal Woodward,259,0,0,0,259
+Caroline,002-001,House of Delegates,36,BOT,Other Write-Ins,4,0,0,0,4
+Caroline,002-001,County Commissioner,,REP,Daniel Franklin,776,0,0,0,776
+Caroline,002-001,County Commissioner,,REP,"Wilbur Levengood, Jr.",815,0,0,0,815
+Caroline,002-001,County Commissioner,,REP,Larry C. Porter,904,0,0,0,904
+Caroline,002-001,County Commissioner,,DEM,Nevin Crouse,286,0,0,0,286
+Caroline,002-001,County Commissioner,,REP,Frank Bartz,145,0,0,0,145
+Caroline,002-001,County Commissioner,,BOT,Other Write-Ins,11,0,0,0,11
+Caroline,002-001,Judge of the Circuit Court,2,BOT,Dennis Farina,577,0,0,0,577
+Caroline,002-001,Judge of the Circuit Court,2,BOT,Jonathan G. Newell,699,0,0,0,699
+Caroline,002-001,Judge of the Circuit Court,2,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,002-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,911,0,0,0,911
+Caroline,002-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,137,0,0,0,137
+Caroline,002-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,880,0,0,0,880
+Caroline,002-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,141,0,0,0,141
+Caroline,002-001,State's Attorney,,REP,Joe Riley,1109,0,0,0,1109
+Caroline,002-001,State's Attorney,,BOT,Other Write-Ins,18,0,0,0,18
+Caroline,002-001,Clerk Circuit Court,,REP,Terry Lord,999,0,0,0,999
+Caroline,002-001,Clerk Circuit Court,,DEM,Missy Gallagher,315,0,0,0,315
+Caroline,002-001,Clerk Circuit Court,,BOT,Other Write-Ins,2,0,0,0,2
+Caroline,002-001,Register of Wills,,REP,Jim Phelps,1114,0,0,0,1114
+Caroline,002-001,Register of Wills,,BOT,Other Write-Ins,11,0,0,0,11
+Caroline,002-001,Judge Orphans Court,,REP,Ellery Adams,726,0,0,0,726
+Caroline,002-001,Judge Orphans Court,,REP,Ron Fearins,709,0,0,0,709
+Caroline,002-001,Judge Orphans Court,,REP,Jeff Porter,975,0,0,0,975
+Caroline,002-001,Judge Orphans Court,,BOT,Other Write-Ins,23,0,0,0,23
+Caroline,002-001,Sheriff,,REP,Randy Bounds,752,0,0,0,752
+Caroline,002-001,Sheriff,,DEM,Steven Paul Biddle,581,0,0,0,581
+Caroline,002-001,Sheriff,,BOT,Other Write-Ins,2,0,0,0,2
+Caroline,003-001,Governor / Lt. Governor,,REP,Larry Hogan,1103,0,0,0,1103
+Caroline,003-001,Governor / Lt. Governor,,DEM,Ben Jealous,278,0,0,0,278
+Caroline,003-001,Governor / Lt. Governor,,LIB,Shawn Quinn,9,0,0,0,9
+Caroline,003-001,Governor / Lt. Governor,,GRN,Ian Schlakman,4,0,0,0,4
+Caroline,003-001,Governor / Lt. Governor,,BOT,Other Write-Ins,1,0,0,0,1
+Caroline,003-001,Comptroller,,REP,Anjali Reed Phukan,584,0,0,0,584
+Caroline,003-001,Comptroller,,DEM,Peter Franchot,764,0,0,0,764
+Caroline,003-001,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,003-001,Attorney General,,REP,Craig Wolf,813,0,0,0,813
+Caroline,003-001,Attorney General,,DEM,Brian E. Frosh,538,0,0,0,538
+Caroline,003-001,Attorney General,,BOT,Other Write-Ins,1,0,0,0,1
+Caroline,003-001,U.S. Senator,,REP,Tony Campbell,726,0,0,0,726
+Caroline,003-001,U.S. Senator,,DEM,Ben Cardin,578,0,0,0,578
+Caroline,003-001,U.S. Senator,,LIB,Arvin Vohra,12,0,0,0,12
+Caroline,003-001,U.S. Senator,,UNF,Neal Simon,56,0,0,0,56
+Caroline,003-001,U.S. Senator,,DEM,Lih Young,2,0,0,0,2
+Caroline,003-001,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Caroline,003-001,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Caroline,003-001,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,003-001,Representative in Congress,1,REP,Andy Harris,814,0,0,0,814
+Caroline,003-001,Representative in Congress,1,DEM,Jesse Colvin,532,0,0,0,532
+Caroline,003-001,Representative in Congress,1,LIB,Jenica Martin,32,0,0,0,32
+Caroline,003-001,Representative in Congress,1,BOT,Other Write-Ins,1,0,0,0,1
+Caroline,003-001,State Senator,36,REP,"Stephen S. Hershey, Jr.",856,0,0,0,856
+Caroline,003-001,State Senator,36,DEM,Heather Lynette Sinclair,485,0,0,0,485
+Caroline,003-001,State Senator,36,BOT,Other Write-Ins,1,0,0,0,1
+Caroline,003-001,House of Delegates,36,REP,Jeff Ghrist,921,0,0,0,921
+Caroline,003-001,House of Delegates,36,DEM,Keirien Taylor,460,0,0,0,460
+Caroline,003-001,House of Delegates,36,DEM,Michael Ian Welker,282,0,0,0,282
+Caroline,003-001,House of Delegates,36,REP,Jay A. Jacobs,638,0,0,0,638
+Caroline,003-001,House of Delegates,36,REP,Steven James Arentz,677,0,0,0,677
+Caroline,003-001,House of Delegates,36,DEM,Crystal Woodward,375,0,0,0,375
+Caroline,003-001,House of Delegates,36,BOT,Other Write-Ins,2,0,0,0,2
+Caroline,003-001,County Commissioner,,REP,Daniel Franklin,715,0,0,0,715
+Caroline,003-001,County Commissioner,,REP,"Wilbur Levengood, Jr.",631,0,0,0,631
+Caroline,003-001,County Commissioner,,REP,Larry C. Porter,812,0,0,0,812
+Caroline,003-001,County Commissioner,,DEM,Nevin Crouse,464,0,0,0,464
+Caroline,003-001,County Commissioner,,REP,Frank Bartz,126,0,0,0,126
+Caroline,003-001,County Commissioner,,BOT,Other Write-Ins,14,0,0,0,14
+Caroline,003-001,Judge of the Circuit Court,2,BOT,Dennis Farina,614,0,0,0,614
+Caroline,003-001,Judge of the Circuit Court,2,BOT,Jonathan G. Newell,712,0,0,0,712
+Caroline,003-001,Judge of the Circuit Court,2,BOT,Other Write-Ins,1,0,0,0,1
+Caroline,003-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,991,0,0,0,991
+Caroline,003-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,170,0,0,0,170
+Caroline,003-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,965,0,0,0,965
+Caroline,003-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,175,0,0,0,175
+Caroline,003-001,State's Attorney,,REP,Joe Riley,1092,0,0,0,1092
+Caroline,003-001,State's Attorney,,BOT,Other Write-Ins,33,0,0,0,33
+Caroline,003-001,Clerk Circuit Court,,REP,Terry Lord,907,0,0,0,907
+Caroline,003-001,Clerk Circuit Court,,DEM,Missy Gallagher,452,0,0,0,452
+Caroline,003-001,Clerk Circuit Court,,BOT,Other Write-Ins,3,0,0,0,3
+Caroline,003-001,Register of Wills,,REP,Jim Phelps,1117,0,0,0,1117
+Caroline,003-001,Register of Wills,,BOT,Other Write-Ins,22,0,0,0,22
+Caroline,003-001,Judge Orphans Court,,REP,Ellery Adams,705,0,0,0,705
+Caroline,003-001,Judge Orphans Court,,REP,Ron Fearins,659,0,0,0,659
+Caroline,003-001,Judge Orphans Court,,REP,Jeff Porter,921,0,0,0,921
+Caroline,003-001,Judge Orphans Court,,BOT,Other Write-Ins,31,0,0,0,31
+Caroline,003-001,Sheriff,,REP,Randy Bounds,865,0,0,0,865
+Caroline,003-001,Sheriff,,DEM,Steven Paul Biddle,489,0,0,0,489
+Caroline,003-001,Sheriff,,BOT,Other Write-Ins,2,0,0,0,2
+Caroline,004-001,Governor / Lt. Governor,,REP,Larry Hogan,1038,0,0,0,1038
+Caroline,004-001,Governor / Lt. Governor,,DEM,Ben Jealous,198,0,0,0,198
+Caroline,004-001,Governor / Lt. Governor,,LIB,Shawn Quinn,6,0,0,0,6
+Caroline,004-001,Governor / Lt. Governor,,GRN,Ian Schlakman,6,0,0,0,6
+Caroline,004-001,Governor / Lt. Governor,,BOT,Other Write-Ins,1,0,0,0,1
+Caroline,004-001,Comptroller,,REP,Anjali Reed Phukan,480,0,0,0,480
+Caroline,004-001,Comptroller,,DEM,Peter Franchot,724,0,0,0,724
+Caroline,004-001,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,004-001,Attorney General,,REP,Craig Wolf,822,0,0,0,822
+Caroline,004-001,Attorney General,,DEM,Brian E. Frosh,387,0,0,0,387
+Caroline,004-001,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,004-001,U.S. Senator,,REP,Tony Campbell,730,0,0,0,730
+Caroline,004-001,U.S. Senator,,DEM,Ben Cardin,440,0,0,0,440
+Caroline,004-001,U.S. Senator,,LIB,Arvin Vohra,17,0,0,0,17
+Caroline,004-001,U.S. Senator,,UNF,Neal Simon,41,0,0,0,41
+Caroline,004-001,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Caroline,004-001,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Caroline,004-001,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Caroline,004-001,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,004-001,Representative in Congress,1,REP,Andy Harris,831,0,0,0,831
+Caroline,004-001,Representative in Congress,1,DEM,Jesse Colvin,379,0,0,0,379
+Caroline,004-001,Representative in Congress,1,LIB,Jenica Martin,28,0,0,0,28
+Caroline,004-001,Representative in Congress,1,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,004-001,State Senator,37,REP,Adelaide Addie Eckardt,926,0,0,0,926
+Caroline,004-001,State Senator,37,DEM,Holly Wright,309,0,0,0,309
+Caroline,004-001,State Senator,37,BOT,Other Write-Ins,3,0,0,0,3
+Caroline,004-001,House of Delegates,37B,REP,Christopher T. Adams,703,0,0,0,703
+Caroline,004-001,House of Delegates,37B,REP,Johnny Mautz,908,0,0,0,908
+Caroline,004-001,House of Delegates,37B,DEM,Dan O'Hare,321,0,0,0,321
+Caroline,004-001,House of Delegates,37B,BOT,Other Write-Ins,6,0,0,0,6
+Caroline,004-001,County Commissioner,,REP,Daniel Franklin,731,0,0,0,731
+Caroline,004-001,County Commissioner,,REP,"Wilbur Levengood, Jr.",720,0,0,0,720
+Caroline,004-001,County Commissioner,,REP,Larry C. Porter,785,0,0,0,785
+Caroline,004-001,County Commissioner,,DEM,Nevin Crouse,377,0,0,0,377
+Caroline,004-001,County Commissioner,,REP,Frank Bartz,37,0,0,0,37
+Caroline,004-001,County Commissioner,,BOT,Other Write-Ins,12,0,0,0,12
+Caroline,004-001,Judge of the Circuit Court,2,BOT,Dennis Farina,449,0,0,0,449
+Caroline,004-001,Judge of the Circuit Court,2,BOT,Jonathan G. Newell,735,0,0,0,735
+Caroline,004-001,Judge of the Circuit Court,2,BOT,Other Write-Ins,2,0,0,0,2
+Caroline,004-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,933,0,0,0,933
+Caroline,004-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,121,0,0,0,121
+Caroline,004-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,922,0,0,0,922
+Caroline,004-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,114,0,0,0,114
+Caroline,004-001,State's Attorney,,REP,Joe Riley,1034,0,0,0,1034
+Caroline,004-001,State's Attorney,,BOT,Other Write-Ins,25,0,0,0,25
+Caroline,004-001,Clerk Circuit Court,,REP,Terry Lord,897,0,0,0,897
+Caroline,004-001,Clerk Circuit Court,,DEM,Missy Gallagher,318,0,0,0,318
+Caroline,004-001,Clerk Circuit Court,,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,004-001,Register of Wills,,REP,Jim Phelps,1057,0,0,0,1057
+Caroline,004-001,Register of Wills,,BOT,Other Write-Ins,19,0,0,0,19
+Caroline,004-001,Judge Orphans Court,,REP,Ellery Adams,768,0,0,0,768
+Caroline,004-001,Judge Orphans Court,,REP,Ron Fearins,826,0,0,0,826
+Caroline,004-001,Judge Orphans Court,,REP,Jeff Porter,790,0,0,0,790
+Caroline,004-001,Judge Orphans Court,,BOT,Other Write-Ins,22,0,0,0,22
+Caroline,004-001,Sheriff,,REP,Randy Bounds,896,0,0,0,896
+Caroline,004-001,Sheriff,,DEM,Steven Paul Biddle,317,0,0,0,317
+Caroline,004-001,Sheriff,,BOT,Other Write-Ins,1,0,0,0,1
+Caroline,004-001,Board of Education,3,NON,"James Allan Newcomb, Jr.",797,0,0,0,797
+Caroline,004-001,Board of Education,3,NON,Sherone E. Thompson,294,0,0,0,294
+Caroline,004-001,Board of Education,3,NON,Other Write-Ins,3,0,0,0,3
+Caroline,005-001,Governor / Lt. Governor,,REP,Larry Hogan,818,0,0,0,818
+Caroline,005-001,Governor / Lt. Governor,,DEM,Ben Jealous,246,0,0,0,246
+Caroline,005-001,Governor / Lt. Governor,,LIB,Shawn Quinn,5,0,0,0,5
+Caroline,005-001,Governor / Lt. Governor,,GRN,Ian Schlakman,2,0,0,0,2
+Caroline,005-001,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,005-001,Comptroller,,REP,Anjali Reed Phukan,399,0,0,0,399
+Caroline,005-001,Comptroller,,DEM,Peter Franchot,642,0,0,0,642
+Caroline,005-001,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,005-001,Attorney General,,REP,Craig Wolf,612,0,0,0,612
+Caroline,005-001,Attorney General,,DEM,Brian E. Frosh,446,0,0,0,446
+Caroline,005-001,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,005-001,U.S. Senator,,REP,Tony Campbell,550,0,0,0,550
+Caroline,005-001,U.S. Senator,,DEM,Ben Cardin,493,0,0,0,493
+Caroline,005-001,U.S. Senator,,LIB,Arvin Vohra,9,0,0,0,9
+Caroline,005-001,U.S. Senator,,UNF,Neal Simon,20,0,0,0,20
+Caroline,005-001,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Caroline,005-001,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Caroline,005-001,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Caroline,005-001,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,005-001,Representative in Congress,1,REP,Andy Harris,665,0,0,0,665
+Caroline,005-001,Representative in Congress,1,DEM,Jesse Colvin,407,0,0,0,407
+Caroline,005-001,Representative in Congress,1,LIB,Jenica Martin,13,0,0,0,13
+Caroline,005-001,Representative in Congress,1,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,005-001,State Senator,37,REP,Adelaide Addie Eckardt,702,0,0,0,702
+Caroline,005-001,State Senator,37,DEM,Holly Wright,369,0,0,0,369
+Caroline,005-001,State Senator,37,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,005-001,House of Delegates,37B,REP,Christopher T. Adams,563,0,0,0,563
+Caroline,005-001,House of Delegates,37B,REP,Johnny Mautz,679,0,0,0,679
+Caroline,005-001,House of Delegates,37B,DEM,Dan O'Hare,387,0,0,0,387
+Caroline,005-001,House of Delegates,37B,BOT,Other Write-Ins,1,0,0,0,1
+Caroline,005-001,County Commissioner,,REP,Daniel Franklin,593,0,0,0,593
+Caroline,005-001,County Commissioner,,REP,"Wilbur Levengood, Jr.",570,0,0,0,570
+Caroline,005-001,County Commissioner,,REP,Larry C. Porter,624,0,0,0,624
+Caroline,005-001,County Commissioner,,DEM,Nevin Crouse,412,0,0,0,412
+Caroline,005-001,County Commissioner,,REP,Frank Bartz,26,0,0,0,26
+Caroline,005-001,County Commissioner,,BOT,Other Write-Ins,7,0,0,0,7
+Caroline,005-001,Judge of the Circuit Court,2,BOT,Dennis Farina,427,0,0,0,427
+Caroline,005-001,Judge of the Circuit Court,2,BOT,Jonathan G. Newell,581,0,0,0,581
+Caroline,005-001,Judge of the Circuit Court,2,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,005-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,768,0,0,0,768
+Caroline,005-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,122,0,0,0,122
+Caroline,005-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,744,0,0,0,744
+Caroline,005-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,130,0,0,0,130
+Caroline,005-001,State's Attorney,,REP,Joe Riley,819,0,0,0,819
+Caroline,005-001,State's Attorney,,BOT,Other Write-Ins,21,0,0,0,21
+Caroline,005-001,Clerk Circuit Court,,REP,Terry Lord,666,0,0,0,666
+Caroline,005-001,Clerk Circuit Court,,DEM,Missy Gallagher,392,0,0,0,392
+Caroline,005-001,Clerk Circuit Court,,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,005-001,Register of Wills,,REP,Jim Phelps,868,0,0,0,868
+Caroline,005-001,Register of Wills,,BOT,Other Write-Ins,12,0,0,0,12
+Caroline,005-001,Judge Orphans Court,,REP,Ellery Adams,598,0,0,0,598
+Caroline,005-001,Judge Orphans Court,,REP,Ron Fearins,650,0,0,0,650
+Caroline,005-001,Judge Orphans Court,,REP,Jeff Porter,653,0,0,0,653
+Caroline,005-001,Judge Orphans Court,,BOT,Other Write-Ins,12,0,0,0,12
+Caroline,005-001,Sheriff,,REP,Randy Bounds,650,0,0,0,650
+Caroline,005-001,Sheriff,,DEM,Steven Paul Biddle,412,0,0,0,412
+Caroline,005-001,Sheriff,,BOT,Other Write-Ins,2,0,0,0,2
+Caroline,005-001,Board of Education,3,NON,"James Allan Newcomb, Jr.",614,0,0,0,614
+Caroline,005-001,Board of Education,3,NON,Sherone E. Thompson,339,0,0,0,339
+Caroline,005-001,Board of Education,3,NON,Other Write-Ins,2,0,0,0,2
+Caroline,006-001,Governor / Lt. Governor,,REP,Larry Hogan,515,0,0,0,515
+Caroline,006-001,Governor / Lt. Governor,,DEM,Ben Jealous,74,0,0,0,74
+Caroline,006-001,Governor / Lt. Governor,,LIB,Shawn Quinn,8,0,0,0,8
+Caroline,006-001,Governor / Lt. Governor,,GRN,Ian Schlakman,1,0,0,0,1
+Caroline,006-001,Governor / Lt. Governor,,BOT,Other Write-Ins,1,0,0,0,1
+Caroline,006-001,Comptroller,,REP,Anjali Reed Phukan,266,0,0,0,266
+Caroline,006-001,Comptroller,,DEM,Peter Franchot,308,0,0,0,308
+Caroline,006-001,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,006-001,Attorney General,,REP,Craig Wolf,401,0,0,0,401
+Caroline,006-001,Attorney General,,DEM,Brian E. Frosh,182,0,0,0,182
+Caroline,006-001,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,006-001,U.S. Senator,,REP,Tony Campbell,367,0,0,0,367
+Caroline,006-001,U.S. Senator,,DEM,Ben Cardin,189,0,0,0,189
+Caroline,006-001,U.S. Senator,,LIB,Arvin Vohra,7,0,0,0,7
+Caroline,006-001,U.S. Senator,,UNF,Neal Simon,30,0,0,0,30
+Caroline,006-001,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Caroline,006-001,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Caroline,006-001,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Caroline,006-001,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,006-001,Representative in Congress,1,REP,Andy Harris,396,0,0,0,396
+Caroline,006-001,Representative in Congress,1,DEM,Jesse Colvin,187,0,0,0,187
+Caroline,006-001,Representative in Congress,1,LIB,Jenica Martin,13,0,0,0,13
+Caroline,006-001,Representative in Congress,1,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,006-001,State Senator,36,REP,"Stephen S. Hershey, Jr.",421,0,0,0,421
+Caroline,006-001,State Senator,36,DEM,Heather Lynette Sinclair,157,0,0,0,157
+Caroline,006-001,State Senator,36,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,006-001,House of Delegates,36,REP,Jeff Ghrist,445,0,0,0,445
+Caroline,006-001,House of Delegates,36,DEM,Keirien Taylor,148,0,0,0,148
+Caroline,006-001,House of Delegates,36,DEM,Michael Ian Welker,101,0,0,0,101
+Caroline,006-001,House of Delegates,36,REP,Jay A. Jacobs,343,0,0,0,343
+Caroline,006-001,House of Delegates,36,REP,Steven James Arentz,354,0,0,0,354
+Caroline,006-001,House of Delegates,36,DEM,Crystal Woodward,133,0,0,0,133
+Caroline,006-001,House of Delegates,36,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,006-001,County Commissioner,,REP,Daniel Franklin,330,0,0,0,330
+Caroline,006-001,County Commissioner,,REP,"Wilbur Levengood, Jr.",327,0,0,0,327
+Caroline,006-001,County Commissioner,,REP,Larry C. Porter,415,0,0,0,415
+Caroline,006-001,County Commissioner,,DEM,Nevin Crouse,165,0,0,0,165
+Caroline,006-001,County Commissioner,,REP,Frank Bartz,50,0,0,0,50
+Caroline,006-001,County Commissioner,,BOT,Other Write-Ins,3,0,0,0,3
+Caroline,006-001,Judge of the Circuit Court,2,BOT,Dennis Farina,241,0,0,0,241
+Caroline,006-001,Judge of the Circuit Court,2,BOT,Jonathan G. Newell,316,0,0,0,316
+Caroline,006-001,Judge of the Circuit Court,2,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,006-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,424,0,0,0,424
+Caroline,006-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,64,0,0,0,64
+Caroline,006-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,418,0,0,0,418
+Caroline,006-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,64,0,0,0,64
+Caroline,006-001,State's Attorney,,REP,Joe Riley,490,0,0,0,490
+Caroline,006-001,State's Attorney,,BOT,Other Write-Ins,6,0,0,0,6
+Caroline,006-001,Clerk Circuit Court,,REP,Terry Lord,438,0,0,0,438
+Caroline,006-001,Clerk Circuit Court,,DEM,Missy Gallagher,135,0,0,0,135
+Caroline,006-001,Clerk Circuit Court,,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,006-001,Register of Wills,,REP,Jim Phelps,498,0,0,0,498
+Caroline,006-001,Register of Wills,,BOT,Other Write-Ins,4,0,0,0,4
+Caroline,006-001,Judge Orphans Court,,REP,Ellery Adams,337,0,0,0,337
+Caroline,006-001,Judge Orphans Court,,REP,Ron Fearins,354,0,0,0,354
+Caroline,006-001,Judge Orphans Court,,REP,Jeff Porter,413,0,0,0,413
+Caroline,006-001,Judge Orphans Court,,BOT,Other Write-Ins,3,0,0,0,3
+Caroline,006-001,Sheriff,,REP,Randy Bounds,399,0,0,0,399
+Caroline,006-001,Sheriff,,DEM,Steven Paul Biddle,179,0,0,0,179
+Caroline,006-001,Sheriff,,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,007-001,Governor / Lt. Governor,,REP,Larry Hogan,872,0,0,0,872
+Caroline,007-001,Governor / Lt. Governor,,DEM,Ben Jealous,197,0,0,0,197
+Caroline,007-001,Governor / Lt. Governor,,LIB,Shawn Quinn,9,0,0,0,9
+Caroline,007-001,Governor / Lt. Governor,,GRN,Ian Schlakman,3,0,0,0,3
+Caroline,007-001,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,007-001,Comptroller,,REP,Anjali Reed Phukan,471,0,0,0,471
+Caroline,007-001,Comptroller,,DEM,Peter Franchot,568,0,0,0,568
+Caroline,007-001,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,007-001,Attorney General,,REP,Craig Wolf,687,0,0,0,687
+Caroline,007-001,Attorney General,,DEM,Brian E. Frosh,363,0,0,0,363
+Caroline,007-001,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,007-001,U.S. Senator,,REP,Tony Campbell,615,0,0,0,615
+Caroline,007-001,U.S. Senator,,DEM,Ben Cardin,402,0,0,0,402
+Caroline,007-001,U.S. Senator,,LIB,Arvin Vohra,7,0,0,0,7
+Caroline,007-001,U.S. Senator,,UNF,Neal Simon,35,0,0,0,35
+Caroline,007-001,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Caroline,007-001,U.S. Senator,,UNF,Michael B. Puskar,3,0,0,0,3
+Caroline,007-001,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Caroline,007-001,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,007-001,Representative in Congress,1,REP,Andy Harris,686,0,0,0,686
+Caroline,007-001,Representative in Congress,1,DEM,Jesse Colvin,373,0,0,0,373
+Caroline,007-001,Representative in Congress,1,LIB,Jenica Martin,19,0,0,0,19
+Caroline,007-001,Representative in Congress,1,BOT,Other Write-Ins,1,0,0,0,1
+Caroline,007-001,State Senator,36,REP,"Stephen S. Hershey, Jr.",719,0,0,0,719
+Caroline,007-001,State Senator,36,DEM,Heather Lynette Sinclair,330,0,0,0,330
+Caroline,007-001,State Senator,36,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,007-001,House of Delegates,36,REP,Jeff Ghrist,743,0,0,0,743
+Caroline,007-001,House of Delegates,36,DEM,Keirien Taylor,320,0,0,0,320
+Caroline,007-001,House of Delegates,36,DEM,Michael Ian Welker,192,0,0,0,192
+Caroline,007-001,House of Delegates,36,REP,Jay A. Jacobs,515,0,0,0,515
+Caroline,007-001,House of Delegates,36,REP,Steven James Arentz,566,0,0,0,566
+Caroline,007-001,House of Delegates,36,DEM,Crystal Woodward,260,0,0,0,260
+Caroline,007-001,House of Delegates,36,BOT,Other Write-Ins,1,0,0,0,1
+Caroline,007-001,County Commissioner,,REP,Daniel Franklin,595,0,0,0,595
+Caroline,007-001,County Commissioner,,REP,"Wilbur Levengood, Jr.",564,0,0,0,564
+Caroline,007-001,County Commissioner,,REP,Larry C. Porter,655,0,0,0,655
+Caroline,007-001,County Commissioner,,DEM,Nevin Crouse,325,0,0,0,325
+Caroline,007-001,County Commissioner,,REP,Frank Bartz,80,0,0,0,80
+Caroline,007-001,County Commissioner,,BOT,Other Write-Ins,6,0,0,0,6
+Caroline,007-001,Judge of the Circuit Court,2,BOT,Dennis Farina,411,0,0,0,411
+Caroline,007-001,Judge of the Circuit Court,2,BOT,Jonathan G. Newell,579,0,0,0,579
+Caroline,007-001,Judge of the Circuit Court,2,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,007-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,778,0,0,0,778
+Caroline,007-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,110,0,0,0,110
+Caroline,007-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,757,0,0,0,757
+Caroline,007-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,110,0,0,0,110
+Caroline,007-001,State's Attorney,,REP,Joe Riley,879,0,0,0,879
+Caroline,007-001,State's Attorney,,BOT,Other Write-Ins,14,0,0,0,14
+Caroline,007-001,Clerk Circuit Court,,REP,Terry Lord,705,0,0,0,705
+Caroline,007-001,Clerk Circuit Court,,DEM,Missy Gallagher,343,0,0,0,343
+Caroline,007-001,Clerk Circuit Court,,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,007-001,Register of Wills,,REP,Jim Phelps,871,0,0,0,871
+Caroline,007-001,Register of Wills,,BOT,Other Write-Ins,10,0,0,0,10
+Caroline,007-001,Judge Orphans Court,,REP,Ellery Adams,608,0,0,0,608
+Caroline,007-001,Judge Orphans Court,,REP,Ron Fearins,546,0,0,0,546
+Caroline,007-001,Judge Orphans Court,,REP,Jeff Porter,733,0,0,0,733
+Caroline,007-001,Judge Orphans Court,,BOT,Other Write-Ins,15,0,0,0,15
+Caroline,007-001,Sheriff,,REP,Randy Bounds,646,0,0,0,646
+Caroline,007-001,Sheriff,,DEM,Steven Paul Biddle,400,0,0,0,400
+Caroline,007-001,Sheriff,,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,008-001,Governor / Lt. Governor,,REP,Larry Hogan,540,0,0,0,540
+Caroline,008-001,Governor / Lt. Governor,,DEM,Ben Jealous,72,0,0,0,72
+Caroline,008-001,Governor / Lt. Governor,,LIB,Shawn Quinn,6,0,0,0,6
+Caroline,008-001,Governor / Lt. Governor,,GRN,Ian Schlakman,0,0,0,0,0
+Caroline,008-001,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,008-001,Comptroller,,REP,Anjali Reed Phukan,287,0,0,0,287
+Caroline,008-001,Comptroller,,DEM,Peter Franchot,304,0,0,0,304
+Caroline,008-001,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,008-001,Attorney General,,REP,Craig Wolf,449,0,0,0,449
+Caroline,008-001,Attorney General,,DEM,Brian E. Frosh,151,0,0,0,151
+Caroline,008-001,Attorney General,,BOT,Other Write-Ins,1,0,0,0,1
+Caroline,008-001,U.S. Senator,,REP,Tony Campbell,396,0,0,0,396
+Caroline,008-001,U.S. Senator,,DEM,Ben Cardin,177,0,0,0,177
+Caroline,008-001,U.S. Senator,,LIB,Arvin Vohra,8,0,0,0,8
+Caroline,008-001,U.S. Senator,,UNF,Neal Simon,27,0,0,0,27
+Caroline,008-001,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Caroline,008-001,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Caroline,008-001,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Caroline,008-001,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,008-001,Representative in Congress,1,REP,Andy Harris,457,0,0,0,457
+Caroline,008-001,Representative in Congress,1,DEM,Jesse Colvin,150,0,0,0,150
+Caroline,008-001,Representative in Congress,1,LIB,Jenica Martin,9,0,0,0,9
+Caroline,008-001,Representative in Congress,1,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,008-001,State Senator,36,REP,"Stephen S. Hershey, Jr.",470,0,0,0,470
+Caroline,008-001,State Senator,36,DEM,Heather Lynette Sinclair,130,0,0,0,130
+Caroline,008-001,State Senator,36,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,008-001,House of Delegates,36,REP,Jeff Ghrist,474,0,0,0,474
+Caroline,008-001,House of Delegates,36,DEM,Keirien Taylor,141,0,0,0,141
+Caroline,008-001,House of Delegates,36,DEM,Michael Ian Welker,80,0,0,0,80
+Caroline,008-001,House of Delegates,36,REP,Jay A. Jacobs,355,0,0,0,355
+Caroline,008-001,House of Delegates,36,REP,Steven James Arentz,361,0,0,0,361
+Caroline,008-001,House of Delegates,36,DEM,Crystal Woodward,112,0,0,0,112
+Caroline,008-001,House of Delegates,36,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,008-001,County Commissioner,,REP,Daniel Franklin,392,0,0,0,392
+Caroline,008-001,County Commissioner,,REP,"Wilbur Levengood, Jr.",372,0,0,0,372
+Caroline,008-001,County Commissioner,,REP,Larry C. Porter,416,0,0,0,416
+Caroline,008-001,County Commissioner,,DEM,Nevin Crouse,125,0,0,0,125
+Caroline,008-001,County Commissioner,,REP,Frank Bartz,42,0,0,0,42
+Caroline,008-001,County Commissioner,,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,008-001,Judge of the Circuit Court,2,BOT,Dennis Farina,247,0,0,0,247
+Caroline,008-001,Judge of the Circuit Court,2,BOT,Jonathan G. Newell,334,0,0,0,334
+Caroline,008-001,Judge of the Circuit Court,2,BOT,Other Write-Ins,2,0,0,0,2
+Caroline,008-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,424,0,0,0,424
+Caroline,008-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,73,0,0,0,73
+Caroline,008-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,403,0,0,0,403
+Caroline,008-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,78,0,0,0,78
+Caroline,008-001,State's Attorney,,REP,Joe Riley,524,0,0,0,524
+Caroline,008-001,State's Attorney,,BOT,Other Write-Ins,5,0,0,0,5
+Caroline,008-001,Clerk Circuit Court,,REP,Terry Lord,475,0,0,0,475
+Caroline,008-001,Clerk Circuit Court,,DEM,Missy Gallagher,124,0,0,0,124
+Caroline,008-001,Clerk Circuit Court,,BOT,Other Write-Ins,1,0,0,0,1
+Caroline,008-001,Register of Wills,,REP,Jim Phelps,540,0,0,0,540
+Caroline,008-001,Register of Wills,,BOT,Other Write-Ins,3,0,0,0,3
+Caroline,008-001,Judge Orphans Court,,REP,Ellery Adams,330,0,0,0,330
+Caroline,008-001,Judge Orphans Court,,REP,Ron Fearins,394,0,0,0,394
+Caroline,008-001,Judge Orphans Court,,REP,Jeff Porter,418,0,0,0,418
+Caroline,008-001,Judge Orphans Court,,BOT,Other Write-Ins,2,0,0,0,2
+Caroline,008-001,Sheriff,,REP,Randy Bounds,433,0,0,0,433
+Caroline,008-001,Sheriff,,DEM,Steven Paul Biddle,160,0,0,0,160
+Caroline,008-001,Sheriff,,BOT,Other Write-Ins,0,0,0,0,0
+Caroline,008-001,Board of Education,3,NON,"James Allan Newcomb, Jr.",383,0,0,0,383
+Caroline,008-001,Board of Education,3,NON,Sherone E. Thompson,107,0,0,0,107
+Caroline,008-001,Board of Education,3,NON,Other Write-Ins,2,0,0,0,2
+Caroline,001-001,Ballot Question 1,,,Yes,444,0,0,0,444
+Caroline,001-001,Ballot Question 1,,,No,73,0,0,0,73
+Caroline,001-001,Ballot Question 2,,,Yes,228,0,0,0,228
+Caroline,001-001,Ballot Question 2,,,No,293,0,0,0,293
+Caroline,002-001,Ballot Question 1,,,Yes,947,0,0,0,947
+Caroline,002-001,Ballot Question 1,,,No,149,0,0,0,149
+Caroline,002-001,Ballot Question 2,,,Yes,513,0,0,0,513
+Caroline,002-001,Ballot Question 2,,,No,605,0,0,0,605
+Caroline,003-001,Ballot Question 1,,,Yes,1032,0,0,0,1032
+Caroline,003-001,Ballot Question 1,,,No,142,0,0,0,142
+Caroline,003-001,Ballot Question 2,,,Yes,680,0,0,0,680
+Caroline,003-001,Ballot Question 2,,,No,505,0,0,0,505
+Caroline,004-001,Ballot Question 1,,,Yes,882,0,0,0,882
+Caroline,004-001,Ballot Question 1,,,No,151,0,0,0,151
+Caroline,004-001,Ballot Question 2,,,Yes,507,0,0,0,507
+Caroline,004-001,Ballot Question 2,,,No,548,0,0,0,548
+Caroline,005-001,Ballot Question 1,,,Yes,735,0,0,0,735
+Caroline,005-001,Ballot Question 1,,,No,109,0,0,0,109
+Caroline,005-001,Ballot Question 2,,,Yes,477,0,0,0,477
+Caroline,005-001,Ballot Question 2,,,No,380,0,0,0,380
+Caroline,006-001,Ballot Question 1,,,Yes,408,0,0,0,408
+Caroline,006-001,Ballot Question 1,,,No,93,0,0,0,93
+Caroline,006-001,Ballot Question 2,,,Yes,223,0,0,0,223
+Caroline,006-001,Ballot Question 2,,,No,292,0,0,0,292
+Caroline,007-001,Ballot Question 1,,,Yes,766,0,0,0,766
+Caroline,007-001,Ballot Question 1,,,No,145,0,0,0,145
+Caroline,007-001,Ballot Question 2,,,Yes,484,0,0,0,484
+Caroline,007-001,Ballot Question 2,,,No,443,0,0,0,443
+Caroline,008-001,Ballot Question 1,,,Yes,415,0,0,0,415
+Caroline,008-001,Ballot Question 1,,,No,110,0,0,0,110
+Caroline,008-001,Ballot Question 2,,,Yes,249,0,0,0,249
+Caroline,008-001,Ballot Question 2,,,No,298,0,0,0,298

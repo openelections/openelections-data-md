@@ -1,0 +1,1703 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Calvert,001-001,Governor / Lt. Governor,,REP,Larry Hogan,998,0,0,0,998
+Calvert,001-001,Governor / Lt. Governor,,DEM,Ben Jealous,323,0,0,0,323
+Calvert,001-001,Governor / Lt. Governor,,LIB,Shawn Quinn,9,0,0,0,9
+Calvert,001-001,Governor / Lt. Governor,,GRN,Ian Schlakman,7,0,0,0,7
+Calvert,001-001,Governor / Lt. Governor,,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,001-001,Comptroller,,REP,Anjali Reed Phukan,581,0,0,0,581
+Calvert,001-001,Comptroller,,DEM,Peter Franchot,712,0,0,0,712
+Calvert,001-001,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,001-001,Attorney General,,REP,Craig Wolf,693,0,0,0,693
+Calvert,001-001,Attorney General,,DEM,Brian E. Frosh,617,0,0,0,617
+Calvert,001-001,Attorney General,,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,001-001,U.S. Senator,,REP,Tony Campbell,634,0,0,0,634
+Calvert,001-001,U.S. Senator,,DEM,Ben Cardin,630,0,0,0,630
+Calvert,001-001,U.S. Senator,,LIB,Arvin Vohra,14,0,0,0,14
+Calvert,001-001,U.S. Senator,,UNF,Neal Simon,49,0,0,0,49
+Calvert,001-001,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Calvert,001-001,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Calvert,001-001,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Calvert,001-001,U.S. Senator,,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,001-001,Representative in Congress,5,REP,"William A. Devine, III",611,0,0,0,611
+Calvert,001-001,Representative in Congress,5,DEM,Steny H. Hoyer,689,0,0,0,689
+Calvert,001-001,Representative in Congress,5,LIB,Jacob Pulcher,21,0,0,0,21
+Calvert,001-001,Representative in Congress,5,GRN,Patrick J. Elder,12,0,0,0,12
+Calvert,001-001,Representative in Congress,5,REP,Johnny Rice,1,0,0,0,1
+Calvert,001-001,Representative in Congress,5,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,001-001,State Senator,29,REP,Jack Bailey,714,0,0,0,714
+Calvert,001-001,State Senator,29,DEM,Thomas Brewer,597,0,0,0,597
+Calvert,001-001,State Senator,29,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,001-001,House of Delegates,29C,REP,Gerald W. Jerry Clark,721,0,0,0,721
+Calvert,001-001,House of Delegates,29C,DEM,Julia Margaret Nichols,595,0,0,0,595
+Calvert,001-001,House of Delegates,29C,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,001-001,Cty Commission at Large,,REP,Earl Buddy Hance,679,0,0,0,679
+Calvert,001-001,Cty Commission at Large,,REP,Steve Weems,609,0,0,0,609
+Calvert,001-001,Cty Commission at Large,,DEM,Matt Bennett,491,0,0,0,491
+Calvert,001-001,Cty Commission at Large,,DEM,Greg Brown,475,0,0,0,475
+Calvert,001-001,Cty Commission at Large,,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,001-001,County Commissioner,1,REP,Mike Hart,753,0,0,0,753
+Calvert,001-001,County Commissioner,1,DEM,Tricia V. Powell,562,0,0,0,562
+Calvert,001-001,County Commissioner,1,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,001-001,County Commissioner,2,REP,Thomas E. Tim Hutchins,672,0,0,0,672
+Calvert,001-001,County Commissioner,2,DEM,Susie Hance-Wells,639,0,0,0,639
+Calvert,001-001,County Commissioner,2,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,001-001,County Commissioner,3,REP,Kelly D. McConkey,699,0,0,0,699
+Calvert,001-001,County Commissioner,3,DEM,Holly Heintz Budd,601,0,0,0,601
+Calvert,001-001,County Commissioner,3,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,001-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,1001,0,0,0,1001
+Calvert,001-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,147,0,0,0,147
+Calvert,001-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,987,0,0,0,987
+Calvert,001-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,143,0,0,0,143
+Calvert,001-001,Treasurer,,REP,Nova Tracy-Soper,1072,0,0,0,1072
+Calvert,001-001,Treasurer,,BOT,Other Write-Ins,18,0,0,0,18
+Calvert,001-001,State's Attorney,,REP,Andrew S. Rappaport,1042,0,0,0,1042
+Calvert,001-001,State's Attorney,,BOT,Other Write-Ins,25,0,0,0,25
+Calvert,001-001,Clerk Circuit Court,,DEM,Kathy P. Smith,1017,0,0,0,1017
+Calvert,001-001,Clerk Circuit Court,,BOT,Other Write-Ins,17,0,0,0,17
+Calvert,001-001,Register of Wills,,REP,Mark S. Lynch,565,0,0,0,565
+Calvert,001-001,Register of Wills,,DEM,Margaret H. Phipps,726,0,0,0,726
+Calvert,001-001,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,001-001,Judge Orphans Court,,REP,Leslie M. Downs,654,0,0,0,654
+Calvert,001-001,Judge Orphans Court,,REP,Ted LeBlanc,609,0,0,0,609
+Calvert,001-001,Judge Orphans Court,,REP,Derek Sabedra,448,0,0,0,448
+Calvert,001-001,Judge Orphans Court,,DEM,Tammy Fowler,564,0,0,0,564
+Calvert,001-001,Judge Orphans Court,,DEM,Thomas M. Pelagatti,602,0,0,0,602
+Calvert,001-001,Judge Orphans Court,,BOT,Other Write-Ins,5,0,0,0,5
+Calvert,001-001,Sheriff,,REP,Mike Evans,783,0,0,0,783
+Calvert,001-001,Sheriff,,DEM,Michael A. Hawkins,510,0,0,0,510
+Calvert,001-001,Sheriff,,BOT,Other Write-Ins,10,0,0,0,10
+Calvert,001-001,Board of Education At Large,,NON,Pamela L. Cousins,851,0,0,0,851
+Calvert,001-001,Board of Education At Large,,NON,William J. Bill Phalen,763,0,0,0,763
+Calvert,001-001,Board of Education At Large,,NON,Other Write-Ins,15,0,0,0,15
+Calvert,001-002,Governor / Lt. Governor,,REP,Larry Hogan,750,0,0,0,750
+Calvert,001-002,Governor / Lt. Governor,,DEM,Ben Jealous,338,0,0,0,338
+Calvert,001-002,Governor / Lt. Governor,,LIB,Shawn Quinn,12,0,0,0,12
+Calvert,001-002,Governor / Lt. Governor,,GRN,Ian Schlakman,9,0,0,0,9
+Calvert,001-002,Governor / Lt. Governor,,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,001-002,Comptroller,,REP,Anjali Reed Phukan,445,0,0,0,445
+Calvert,001-002,Comptroller,,DEM,Peter Franchot,622,0,0,0,622
+Calvert,001-002,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,001-002,Attorney General,,REP,Craig Wolf,542,0,0,0,542
+Calvert,001-002,Attorney General,,DEM,Brian E. Frosh,551,0,0,0,551
+Calvert,001-002,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,001-002,U.S. Senator,,REP,Tony Campbell,489,0,0,0,489
+Calvert,001-002,U.S. Senator,,DEM,Ben Cardin,564,0,0,0,564
+Calvert,001-002,U.S. Senator,,LIB,Arvin Vohra,16,0,0,0,16
+Calvert,001-002,U.S. Senator,,UNF,Neal Simon,39,0,0,0,39
+Calvert,001-002,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Calvert,001-002,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Calvert,001-002,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Calvert,001-002,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,001-002,Representative in Congress,5,REP,"William A. Devine, III",461,0,0,0,461
+Calvert,001-002,Representative in Congress,5,DEM,Steny H. Hoyer,602,0,0,0,602
+Calvert,001-002,Representative in Congress,5,LIB,Jacob Pulcher,29,0,0,0,29
+Calvert,001-002,Representative in Congress,5,GRN,Patrick J. Elder,15,0,0,0,15
+Calvert,001-002,Representative in Congress,5,REP,Johnny Rice,0,0,0,0,0
+Calvert,001-002,Representative in Congress,5,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,001-002,State Senator,29,REP,Jack Bailey,543,0,0,0,543
+Calvert,001-002,State Senator,29,DEM,Thomas Brewer,547,0,0,0,547
+Calvert,001-002,State Senator,29,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,001-002,House of Delegates,29C,REP,Gerald W. Jerry Clark,532,0,0,0,532
+Calvert,001-002,House of Delegates,29C,DEM,Julia Margaret Nichols,566,0,0,0,566
+Calvert,001-002,House of Delegates,29C,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,001-002,Cty Commission at Large,,REP,Earl Buddy Hance,535,0,0,0,535
+Calvert,001-002,Cty Commission at Large,,REP,Steve Weems,489,0,0,0,489
+Calvert,001-002,Cty Commission at Large,,DEM,Matt Bennett,438,0,0,0,438
+Calvert,001-002,Cty Commission at Large,,DEM,Greg Brown,434,0,0,0,434
+Calvert,001-002,Cty Commission at Large,,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,001-002,County Commissioner,1,REP,Mike Hart,583,0,0,0,583
+Calvert,001-002,County Commissioner,1,DEM,Tricia V. Powell,513,0,0,0,513
+Calvert,001-002,County Commissioner,1,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,001-002,County Commissioner,2,REP,Thomas E. Tim Hutchins,508,0,0,0,508
+Calvert,001-002,County Commissioner,2,DEM,Susie Hance-Wells,588,0,0,0,588
+Calvert,001-002,County Commissioner,2,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,001-002,County Commissioner,3,REP,Kelly D. McConkey,571,0,0,0,571
+Calvert,001-002,County Commissioner,3,DEM,Holly Heintz Budd,518,0,0,0,518
+Calvert,001-002,County Commissioner,3,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,001-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,769,0,0,0,769
+Calvert,001-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,192,0,0,0,192
+Calvert,001-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,766,0,0,0,766
+Calvert,001-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,162,0,0,0,162
+Calvert,001-002,Treasurer,,REP,Nova Tracy-Soper,844,0,0,0,844
+Calvert,001-002,Treasurer,,BOT,Other Write-Ins,34,0,0,0,34
+Calvert,001-002,State's Attorney,,REP,Andrew S. Rappaport,806,0,0,0,806
+Calvert,001-002,State's Attorney,,BOT,Other Write-Ins,37,0,0,0,37
+Calvert,001-002,Clerk Circuit Court,,DEM,Kathy P. Smith,867,0,0,0,867
+Calvert,001-002,Clerk Circuit Court,,BOT,Other Write-Ins,25,0,0,0,25
+Calvert,001-002,Register of Wills,,REP,Mark S. Lynch,430,0,0,0,430
+Calvert,001-002,Register of Wills,,DEM,Margaret H. Phipps,656,0,0,0,656
+Calvert,001-002,Register of Wills,,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,001-002,Judge Orphans Court,,REP,Leslie M. Downs,533,0,0,0,533
+Calvert,001-002,Judge Orphans Court,,REP,Ted LeBlanc,476,0,0,0,476
+Calvert,001-002,Judge Orphans Court,,REP,Derek Sabedra,369,0,0,0,369
+Calvert,001-002,Judge Orphans Court,,DEM,Tammy Fowler,517,0,0,0,517
+Calvert,001-002,Judge Orphans Court,,DEM,Thomas M. Pelagatti,508,0,0,0,508
+Calvert,001-002,Judge Orphans Court,,BOT,Other Write-Ins,6,0,0,0,6
+Calvert,001-002,Sheriff,,REP,Mike Evans,537,0,0,0,537
+Calvert,001-002,Sheriff,,DEM,Michael A. Hawkins,545,0,0,0,545
+Calvert,001-002,Sheriff,,BOT,Other Write-Ins,24,0,0,0,24
+Calvert,001-002,Board of Education At Large,,NON,Pamela L. Cousins,726,0,0,0,726
+Calvert,001-002,Board of Education At Large,,NON,William J. Bill Phalen,537,0,0,0,537
+Calvert,001-002,Board of Education At Large,,NON,Other Write-Ins,24,0,0,0,24
+Calvert,001-003,Governor / Lt. Governor,,REP,Larry Hogan,842,0,0,0,842
+Calvert,001-003,Governor / Lt. Governor,,DEM,Ben Jealous,207,0,0,0,207
+Calvert,001-003,Governor / Lt. Governor,,LIB,Shawn Quinn,6,0,0,0,6
+Calvert,001-003,Governor / Lt. Governor,,GRN,Ian Schlakman,5,0,0,0,5
+Calvert,001-003,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,001-003,Comptroller,,REP,Anjali Reed Phukan,556,0,0,0,556
+Calvert,001-003,Comptroller,,DEM,Peter Franchot,466,0,0,0,466
+Calvert,001-003,Comptroller,,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,001-003,Attorney General,,REP,Craig Wolf,635,0,0,0,635
+Calvert,001-003,Attorney General,,DEM,Brian E. Frosh,392,0,0,0,392
+Calvert,001-003,Attorney General,,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,001-003,U.S. Senator,,REP,Tony Campbell,591,0,0,0,591
+Calvert,001-003,U.S. Senator,,DEM,Ben Cardin,409,0,0,0,409
+Calvert,001-003,U.S. Senator,,LIB,Arvin Vohra,9,0,0,0,9
+Calvert,001-003,U.S. Senator,,UNF,Neal Simon,41,0,0,0,41
+Calvert,001-003,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Calvert,001-003,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Calvert,001-003,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Calvert,001-003,U.S. Senator,,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,001-003,Representative in Congress,5,REP,"William A. Devine, III",555,0,0,0,555
+Calvert,001-003,Representative in Congress,5,DEM,Steny H. Hoyer,458,0,0,0,458
+Calvert,001-003,Representative in Congress,5,LIB,Jacob Pulcher,11,0,0,0,11
+Calvert,001-003,Representative in Congress,5,GRN,Patrick J. Elder,19,0,0,0,19
+Calvert,001-003,Representative in Congress,5,REP,Johnny Rice,2,0,0,0,2
+Calvert,001-003,Representative in Congress,5,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,001-003,State Senator,27,REP,Jesse Allen Peed,610,0,0,0,610
+Calvert,001-003,State Senator,27,DEM,"Thomas V. Mike Miller, Jr.",429,0,0,0,429
+Calvert,001-003,State Senator,27,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,001-003,House of Delegates,27C,REP,Mark N. Fisher,639,0,0,0,639
+Calvert,001-003,House of Delegates,27C,DEM,Jason T. Fowler,400,0,0,0,400
+Calvert,001-003,House of Delegates,27C,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,001-003,Cty Commission at Large,,REP,Earl Buddy Hance,630,0,0,0,630
+Calvert,001-003,Cty Commission at Large,,REP,Steve Weems,681,0,0,0,681
+Calvert,001-003,Cty Commission at Large,,DEM,Matt Bennett,275,0,0,0,275
+Calvert,001-003,Cty Commission at Large,,DEM,Greg Brown,276,0,0,0,276
+Calvert,001-003,Cty Commission at Large,,BOT,Other Write-Ins,4,0,0,0,4
+Calvert,001-003,County Commissioner,1,REP,Mike Hart,658,0,0,0,658
+Calvert,001-003,County Commissioner,1,DEM,Tricia V. Powell,374,0,0,0,374
+Calvert,001-003,County Commissioner,1,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,001-003,County Commissioner,2,REP,Thomas E. Tim Hutchins,622,0,0,0,622
+Calvert,001-003,County Commissioner,2,DEM,Susie Hance-Wells,417,0,0,0,417
+Calvert,001-003,County Commissioner,2,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,001-003,County Commissioner,3,REP,Kelly D. McConkey,652,0,0,0,652
+Calvert,001-003,County Commissioner,3,DEM,Holly Heintz Budd,375,0,0,0,375
+Calvert,001-003,County Commissioner,3,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,001-003,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,792,0,0,0,792
+Calvert,001-003,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,112,0,0,0,112
+Calvert,001-003,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,766,0,0,0,766
+Calvert,001-003,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,115,0,0,0,115
+Calvert,001-003,Treasurer,,REP,Nova Tracy-Soper,872,0,0,0,872
+Calvert,001-003,Treasurer,,BOT,Other Write-Ins,14,0,0,0,14
+Calvert,001-003,State's Attorney,,REP,Andrew S. Rappaport,867,0,0,0,867
+Calvert,001-003,State's Attorney,,BOT,Other Write-Ins,17,0,0,0,17
+Calvert,001-003,Clerk Circuit Court,,DEM,Kathy P. Smith,764,0,0,0,764
+Calvert,001-003,Clerk Circuit Court,,BOT,Other Write-Ins,19,0,0,0,19
+Calvert,001-003,Register of Wills,,REP,Mark S. Lynch,526,0,0,0,526
+Calvert,001-003,Register of Wills,,DEM,Margaret H. Phipps,490,0,0,0,490
+Calvert,001-003,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,001-003,Judge Orphans Court,,REP,Leslie M. Downs,577,0,0,0,577
+Calvert,001-003,Judge Orphans Court,,REP,Ted LeBlanc,546,0,0,0,546
+Calvert,001-003,Judge Orphans Court,,REP,Derek Sabedra,418,0,0,0,418
+Calvert,001-003,Judge Orphans Court,,DEM,Tammy Fowler,386,0,0,0,386
+Calvert,001-003,Judge Orphans Court,,DEM,Thomas M. Pelagatti,424,0,0,0,424
+Calvert,001-003,Judge Orphans Court,,BOT,Other Write-Ins,3,0,0,0,3
+Calvert,001-003,Sheriff,,REP,Mike Evans,627,0,0,0,627
+Calvert,001-003,Sheriff,,DEM,Michael A. Hawkins,373,0,0,0,373
+Calvert,001-003,Sheriff,,BOT,Other Write-Ins,19,0,0,0,19
+Calvert,001-003,Board of Education At Large,,NON,Pamela L. Cousins,661,0,0,0,661
+Calvert,001-003,Board of Education At Large,,NON,William J. Bill Phalen,549,0,0,0,549
+Calvert,001-003,Board of Education At Large,,NON,Other Write-Ins,13,0,0,0,13
+Calvert,001-004,Governor / Lt. Governor,,REP,Larry Hogan,918,0,0,0,918
+Calvert,001-004,Governor / Lt. Governor,,DEM,Ben Jealous,192,0,0,0,192
+Calvert,001-004,Governor / Lt. Governor,,LIB,Shawn Quinn,13,0,0,0,13
+Calvert,001-004,Governor / Lt. Governor,,GRN,Ian Schlakman,3,0,0,0,3
+Calvert,001-004,Governor / Lt. Governor,,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,001-004,Comptroller,,REP,Anjali Reed Phukan,580,0,0,0,580
+Calvert,001-004,Comptroller,,DEM,Peter Franchot,503,0,0,0,503
+Calvert,001-004,Comptroller,,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,001-004,Attorney General,,REP,Craig Wolf,720,0,0,0,720
+Calvert,001-004,Attorney General,,DEM,Brian E. Frosh,387,0,0,0,387
+Calvert,001-004,Attorney General,,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,001-004,U.S. Senator,,REP,Tony Campbell,668,0,0,0,668
+Calvert,001-004,U.S. Senator,,DEM,Ben Cardin,401,0,0,0,401
+Calvert,001-004,U.S. Senator,,LIB,Arvin Vohra,15,0,0,0,15
+Calvert,001-004,U.S. Senator,,UNF,Neal Simon,35,0,0,0,35
+Calvert,001-004,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Calvert,001-004,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Calvert,001-004,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Calvert,001-004,U.S. Senator,,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,001-004,Representative in Congress,5,REP,"William A. Devine, III",631,0,0,0,631
+Calvert,001-004,Representative in Congress,5,DEM,Steny H. Hoyer,430,0,0,0,430
+Calvert,001-004,Representative in Congress,5,LIB,Jacob Pulcher,28,0,0,0,28
+Calvert,001-004,Representative in Congress,5,GRN,Patrick J. Elder,21,0,0,0,21
+Calvert,001-004,Representative in Congress,5,REP,Johnny Rice,1,0,0,0,1
+Calvert,001-004,Representative in Congress,5,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,001-004,State Senator,27,REP,Jesse Allen Peed,650,0,0,0,650
+Calvert,001-004,State Senator,27,DEM,"Thomas V. Mike Miller, Jr.",468,0,0,0,468
+Calvert,001-004,State Senator,27,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,001-004,House of Delegates,27C,REP,Mark N. Fisher,717,0,0,0,717
+Calvert,001-004,House of Delegates,27C,DEM,Jason T. Fowler,400,0,0,0,400
+Calvert,001-004,House of Delegates,27C,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,001-004,Cty Commission at Large,,REP,Earl Buddy Hance,742,0,0,0,742
+Calvert,001-004,Cty Commission at Large,,REP,Steve Weems,677,0,0,0,677
+Calvert,001-004,Cty Commission at Large,,DEM,Matt Bennett,290,0,0,0,290
+Calvert,001-004,Cty Commission at Large,,DEM,Greg Brown,273,0,0,0,273
+Calvert,001-004,Cty Commission at Large,,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,001-004,County Commissioner,1,REP,Mike Hart,684,0,0,0,684
+Calvert,001-004,County Commissioner,1,DEM,Tricia V. Powell,423,0,0,0,423
+Calvert,001-004,County Commissioner,1,BOT,Other Write-Ins,5,0,0,0,5
+Calvert,001-004,County Commissioner,2,REP,Thomas E. Tim Hutchins,652,0,0,0,652
+Calvert,001-004,County Commissioner,2,DEM,Susie Hance-Wells,463,0,0,0,463
+Calvert,001-004,County Commissioner,2,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,001-004,County Commissioner,3,REP,Kelly D. McConkey,687,0,0,0,687
+Calvert,001-004,County Commissioner,3,DEM,Holly Heintz Budd,407,0,0,0,407
+Calvert,001-004,County Commissioner,3,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,001-004,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,767,0,0,0,767
+Calvert,001-004,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,133,0,0,0,133
+Calvert,001-004,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,743,0,0,0,743
+Calvert,001-004,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,128,0,0,0,128
+Calvert,001-004,Treasurer,,REP,Nova Tracy-Soper,923,0,0,0,923
+Calvert,001-004,Treasurer,,BOT,Other Write-Ins,15,0,0,0,15
+Calvert,001-004,State's Attorney,,REP,Andrew S. Rappaport,887,0,0,0,887
+Calvert,001-004,State's Attorney,,BOT,Other Write-Ins,21,0,0,0,21
+Calvert,001-004,Clerk Circuit Court,,DEM,Kathy P. Smith,761,0,0,0,761
+Calvert,001-004,Clerk Circuit Court,,BOT,Other Write-Ins,16,0,0,0,16
+Calvert,001-004,Register of Wills,,REP,Mark S. Lynch,557,0,0,0,557
+Calvert,001-004,Register of Wills,,DEM,Margaret H. Phipps,523,0,0,0,523
+Calvert,001-004,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,001-004,Judge Orphans Court,,REP,Leslie M. Downs,656,0,0,0,656
+Calvert,001-004,Judge Orphans Court,,REP,Ted LeBlanc,625,0,0,0,625
+Calvert,001-004,Judge Orphans Court,,REP,Derek Sabedra,458,0,0,0,458
+Calvert,001-004,Judge Orphans Court,,DEM,Tammy Fowler,348,0,0,0,348
+Calvert,001-004,Judge Orphans Court,,DEM,Thomas M. Pelagatti,405,0,0,0,405
+Calvert,001-004,Judge Orphans Court,,BOT,Other Write-Ins,4,0,0,0,4
+Calvert,001-004,Sheriff,,REP,Mike Evans,729,0,0,0,729
+Calvert,001-004,Sheriff,,DEM,Michael A. Hawkins,352,0,0,0,352
+Calvert,001-004,Sheriff,,BOT,Other Write-Ins,16,0,0,0,16
+Calvert,001-004,Board of Education At Large,,NON,Pamela L. Cousins,648,0,0,0,648
+Calvert,001-004,Board of Education At Large,,NON,William J. Bill Phalen,539,0,0,0,539
+Calvert,001-004,Board of Education At Large,,NON,Other Write-Ins,24,0,0,0,24
+Calvert,001-005,Governor / Lt. Governor,,REP,Larry Hogan,970,0,0,0,970
+Calvert,001-005,Governor / Lt. Governor,,DEM,Ben Jealous,338,0,0,0,338
+Calvert,001-005,Governor / Lt. Governor,,LIB,Shawn Quinn,14,0,0,0,14
+Calvert,001-005,Governor / Lt. Governor,,GRN,Ian Schlakman,13,0,0,0,13
+Calvert,001-005,Governor / Lt. Governor,,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,001-005,Comptroller,,REP,Anjali Reed Phukan,656,0,0,0,656
+Calvert,001-005,Comptroller,,DEM,Peter Franchot,639,0,0,0,639
+Calvert,001-005,Comptroller,,BOT,Other Write-Ins,6,0,0,0,6
+Calvert,001-005,Attorney General,,REP,Craig Wolf,758,0,0,0,758
+Calvert,001-005,Attorney General,,DEM,Brian E. Frosh,558,0,0,0,558
+Calvert,001-005,Attorney General,,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,001-005,U.S. Senator,,REP,Tony Campbell,693,0,0,0,693
+Calvert,001-005,U.S. Senator,,DEM,Ben Cardin,551,0,0,0,551
+Calvert,001-005,U.S. Senator,,LIB,Arvin Vohra,30,0,0,0,30
+Calvert,001-005,U.S. Senator,,UNF,Neal Simon,57,0,0,0,57
+Calvert,001-005,U.S. Senator,,DEM,Lih Young,1,0,0,0,1
+Calvert,001-005,U.S. Senator,,UNF,Michael B. Puskar,2,0,0,0,2
+Calvert,001-005,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Calvert,001-005,U.S. Senator,,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,001-005,Representative in Congress,5,REP,"William A. Devine, III",669,0,0,0,669
+Calvert,001-005,Representative in Congress,5,DEM,Steny H. Hoyer,602,0,0,0,602
+Calvert,001-005,Representative in Congress,5,LIB,Jacob Pulcher,37,0,0,0,37
+Calvert,001-005,Representative in Congress,5,GRN,Patrick J. Elder,28,0,0,0,28
+Calvert,001-005,Representative in Congress,5,REP,Johnny Rice,0,0,0,0,0
+Calvert,001-005,Representative in Congress,5,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,001-005,State Senator,29,REP,Jack Bailey,762,0,0,0,762
+Calvert,001-005,State Senator,29,DEM,Thomas Brewer,547,0,0,0,547
+Calvert,001-005,State Senator,29,BOT,Other Write-Ins,5,0,0,0,5
+Calvert,001-005,House of Delegates,29C,REP,Gerald W. Jerry Clark,733,0,0,0,733
+Calvert,001-005,House of Delegates,29C,DEM,Julia Margaret Nichols,580,0,0,0,580
+Calvert,001-005,House of Delegates,29C,BOT,Other Write-Ins,6,0,0,0,6
+Calvert,001-005,Cty Commission at Large,,REP,Earl Buddy Hance,719,0,0,0,719
+Calvert,001-005,Cty Commission at Large,,REP,Steve Weems,597,0,0,0,597
+Calvert,001-005,Cty Commission at Large,,DEM,Matt Bennett,483,0,0,0,483
+Calvert,001-005,Cty Commission at Large,,DEM,Greg Brown,437,0,0,0,437
+Calvert,001-005,Cty Commission at Large,,BOT,Other Write-Ins,4,0,0,0,4
+Calvert,001-005,County Commissioner,1,REP,Mike Hart,801,0,0,0,801
+Calvert,001-005,County Commissioner,1,DEM,Tricia V. Powell,529,0,0,0,529
+Calvert,001-005,County Commissioner,1,BOT,Other Write-Ins,5,0,0,0,5
+Calvert,001-005,County Commissioner,2,REP,Thomas E. Tim Hutchins,733,0,0,0,733
+Calvert,001-005,County Commissioner,2,DEM,Susie Hance-Wells,583,0,0,0,583
+Calvert,001-005,County Commissioner,2,BOT,Other Write-Ins,4,0,0,0,4
+Calvert,001-005,County Commissioner,3,REP,Kelly D. McConkey,782,0,0,0,782
+Calvert,001-005,County Commissioner,3,DEM,Holly Heintz Budd,528,0,0,0,528
+Calvert,001-005,County Commissioner,3,BOT,Other Write-Ins,4,0,0,0,4
+Calvert,001-005,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,974,0,0,0,974
+Calvert,001-005,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,181,0,0,0,181
+Calvert,001-005,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,971,0,0,0,971
+Calvert,001-005,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,169,0,0,0,169
+Calvert,001-005,Treasurer,,REP,Nova Tracy-Soper,1048,0,0,0,1048
+Calvert,001-005,Treasurer,,BOT,Other Write-Ins,38,0,0,0,38
+Calvert,001-005,State's Attorney,,REP,Andrew S. Rappaport,1040,0,0,0,1040
+Calvert,001-005,State's Attorney,,BOT,Other Write-Ins,35,0,0,0,35
+Calvert,001-005,Clerk Circuit Court,,DEM,Kathy P. Smith,972,0,0,0,972
+Calvert,001-005,Clerk Circuit Court,,BOT,Other Write-Ins,37,0,0,0,37
+Calvert,001-005,Register of Wills,,REP,Mark S. Lynch,654,0,0,0,654
+Calvert,001-005,Register of Wills,,DEM,Margaret H. Phipps,626,0,0,0,626
+Calvert,001-005,Register of Wills,,BOT,Other Write-Ins,3,0,0,0,3
+Calvert,001-005,Judge Orphans Court,,REP,Leslie M. Downs,699,0,0,0,699
+Calvert,001-005,Judge Orphans Court,,REP,Ted LeBlanc,638,0,0,0,638
+Calvert,001-005,Judge Orphans Court,,REP,Derek Sabedra,522,0,0,0,522
+Calvert,001-005,Judge Orphans Court,,DEM,Tammy Fowler,543,0,0,0,543
+Calvert,001-005,Judge Orphans Court,,DEM,Thomas M. Pelagatti,506,0,0,0,506
+Calvert,001-005,Judge Orphans Court,,BOT,Other Write-Ins,13,0,0,0,13
+Calvert,001-005,Sheriff,,REP,Mike Evans,743,0,0,0,743
+Calvert,001-005,Sheriff,,DEM,Michael A. Hawkins,538,0,0,0,538
+Calvert,001-005,Sheriff,,BOT,Other Write-Ins,24,0,0,0,24
+Calvert,001-005,Board of Education At Large,,NON,Pamela L. Cousins,853,0,0,0,853
+Calvert,001-005,Board of Education At Large,,NON,William J. Bill Phalen,676,0,0,0,676
+Calvert,001-005,Board of Education At Large,,NON,Other Write-Ins,23,0,0,0,23
+Calvert,001-006,Governor / Lt. Governor,,REP,Larry Hogan,861,0,0,0,861
+Calvert,001-006,Governor / Lt. Governor,,DEM,Ben Jealous,359,0,0,0,359
+Calvert,001-006,Governor / Lt. Governor,,LIB,Shawn Quinn,25,0,0,0,25
+Calvert,001-006,Governor / Lt. Governor,,GRN,Ian Schlakman,4,0,0,0,4
+Calvert,001-006,Governor / Lt. Governor,,BOT,Other Write-Ins,3,0,0,0,3
+Calvert,001-006,Comptroller,,REP,Anjali Reed Phukan,584,0,0,0,584
+Calvert,001-006,Comptroller,,DEM,Peter Franchot,623,0,0,0,623
+Calvert,001-006,Comptroller,,BOT,Other Write-Ins,3,0,0,0,3
+Calvert,001-006,Attorney General,,REP,Craig Wolf,683,0,0,0,683
+Calvert,001-006,Attorney General,,DEM,Brian E. Frosh,542,0,0,0,542
+Calvert,001-006,Attorney General,,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,001-006,U.S. Senator,,REP,Tony Campbell,620,0,0,0,620
+Calvert,001-006,U.S. Senator,,DEM,Ben Cardin,552,0,0,0,552
+Calvert,001-006,U.S. Senator,,LIB,Arvin Vohra,29,0,0,0,29
+Calvert,001-006,U.S. Senator,,UNF,Neal Simon,35,0,0,0,35
+Calvert,001-006,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Calvert,001-006,U.S. Senator,,UNF,Michael B. Puskar,1,0,0,0,1
+Calvert,001-006,U.S. Senator,,UNF,Edward Shlikas,1,0,0,0,1
+Calvert,001-006,U.S. Senator,,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,001-006,Representative in Congress,5,REP,"William A. Devine, III",577,0,0,0,577
+Calvert,001-006,Representative in Congress,5,DEM,Steny H. Hoyer,610,0,0,0,610
+Calvert,001-006,Representative in Congress,5,LIB,Jacob Pulcher,36,0,0,0,36
+Calvert,001-006,Representative in Congress,5,GRN,Patrick J. Elder,22,0,0,0,22
+Calvert,001-006,Representative in Congress,5,REP,Johnny Rice,0,0,0,0,0
+Calvert,001-006,Representative in Congress,5,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,001-006,State Senator,29,REP,Jack Bailey,676,0,0,0,676
+Calvert,001-006,State Senator,29,DEM,Thomas Brewer,553,0,0,0,553
+Calvert,001-006,State Senator,29,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,001-006,House of Delegates,29C,REP,Gerald W. Jerry Clark,628,0,0,0,628
+Calvert,001-006,House of Delegates,29C,DEM,Julia Margaret Nichols,603,0,0,0,603
+Calvert,001-006,House of Delegates,29C,BOT,Other Write-Ins,3,0,0,0,3
+Calvert,001-006,Cty Commission at Large,,REP,Earl Buddy Hance,610,0,0,0,610
+Calvert,001-006,Cty Commission at Large,,REP,Steve Weems,576,0,0,0,576
+Calvert,001-006,Cty Commission at Large,,DEM,Matt Bennett,465,0,0,0,465
+Calvert,001-006,Cty Commission at Large,,DEM,Greg Brown,444,0,0,0,444
+Calvert,001-006,Cty Commission at Large,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,001-006,County Commissioner,1,REP,Mike Hart,737,0,0,0,737
+Calvert,001-006,County Commissioner,1,DEM,Tricia V. Powell,513,0,0,0,513
+Calvert,001-006,County Commissioner,1,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,001-006,County Commissioner,2,REP,Thomas E. Tim Hutchins,662,0,0,0,662
+Calvert,001-006,County Commissioner,2,DEM,Susie Hance-Wells,571,0,0,0,571
+Calvert,001-006,County Commissioner,2,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,001-006,County Commissioner,3,REP,Kelly D. McConkey,693,0,0,0,693
+Calvert,001-006,County Commissioner,3,DEM,Holly Heintz Budd,539,0,0,0,539
+Calvert,001-006,County Commissioner,3,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,001-006,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,907,0,0,0,907
+Calvert,001-006,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,175,0,0,0,175
+Calvert,001-006,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,898,0,0,0,898
+Calvert,001-006,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,166,0,0,0,166
+Calvert,001-006,Treasurer,,REP,Nova Tracy-Soper,950,0,0,0,950
+Calvert,001-006,Treasurer,,BOT,Other Write-Ins,26,0,0,0,26
+Calvert,001-006,State's Attorney,,REP,Andrew S. Rappaport,935,0,0,0,935
+Calvert,001-006,State's Attorney,,BOT,Other Write-Ins,28,0,0,0,28
+Calvert,001-006,Clerk Circuit Court,,DEM,Kathy P. Smith,944,0,0,0,944
+Calvert,001-006,Clerk Circuit Court,,BOT,Other Write-Ins,36,0,0,0,36
+Calvert,001-006,Register of Wills,,REP,Mark S. Lynch,561,0,0,0,561
+Calvert,001-006,Register of Wills,,DEM,Margaret H. Phipps,647,0,0,0,647
+Calvert,001-006,Register of Wills,,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,001-006,Judge Orphans Court,,REP,Leslie M. Downs,601,0,0,0,601
+Calvert,001-006,Judge Orphans Court,,REP,Ted LeBlanc,565,0,0,0,565
+Calvert,001-006,Judge Orphans Court,,REP,Derek Sabedra,439,0,0,0,439
+Calvert,001-006,Judge Orphans Court,,DEM,Tammy Fowler,547,0,0,0,547
+Calvert,001-006,Judge Orphans Court,,DEM,Thomas M. Pelagatti,517,0,0,0,517
+Calvert,001-006,Judge Orphans Court,,BOT,Other Write-Ins,14,0,0,0,14
+Calvert,001-006,Sheriff,,REP,Mike Evans,644,0,0,0,644
+Calvert,001-006,Sheriff,,DEM,Michael A. Hawkins,560,0,0,0,560
+Calvert,001-006,Sheriff,,BOT,Other Write-Ins,18,0,0,0,18
+Calvert,001-006,Board of Education At Large,,NON,Pamela L. Cousins,802,0,0,0,802
+Calvert,001-006,Board of Education At Large,,NON,William J. Bill Phalen,621,0,0,0,621
+Calvert,001-006,Board of Education At Large,,NON,Other Write-Ins,20,0,0,0,20
+Calvert,001-007,Governor / Lt. Governor,,REP,Larry Hogan,1015,0,0,0,1015
+Calvert,001-007,Governor / Lt. Governor,,DEM,Ben Jealous,301,0,0,0,301
+Calvert,001-007,Governor / Lt. Governor,,LIB,Shawn Quinn,19,0,0,0,19
+Calvert,001-007,Governor / Lt. Governor,,GRN,Ian Schlakman,6,0,0,0,6
+Calvert,001-007,Governor / Lt. Governor,,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,001-007,Comptroller,,REP,Anjali Reed Phukan,620,0,0,0,620
+Calvert,001-007,Comptroller,,DEM,Peter Franchot,674,0,0,0,674
+Calvert,001-007,Comptroller,,BOT,Other Write-Ins,3,0,0,0,3
+Calvert,001-007,Attorney General,,REP,Craig Wolf,768,0,0,0,768
+Calvert,001-007,Attorney General,,DEM,Brian E. Frosh,557,0,0,0,557
+Calvert,001-007,Attorney General,,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,001-007,U.S. Senator,,REP,Tony Campbell,700,0,0,0,700
+Calvert,001-007,U.S. Senator,,DEM,Ben Cardin,578,0,0,0,578
+Calvert,001-007,U.S. Senator,,LIB,Arvin Vohra,17,0,0,0,17
+Calvert,001-007,U.S. Senator,,UNF,Neal Simon,46,0,0,0,46
+Calvert,001-007,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Calvert,001-007,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Calvert,001-007,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Calvert,001-007,U.S. Senator,,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,001-007,Representative in Congress,5,REP,"William A. Devine, III",684,0,0,0,684
+Calvert,001-007,Representative in Congress,5,DEM,Steny H. Hoyer,613,0,0,0,613
+Calvert,001-007,Representative in Congress,5,LIB,Jacob Pulcher,28,0,0,0,28
+Calvert,001-007,Representative in Congress,5,GRN,Patrick J. Elder,16,0,0,0,16
+Calvert,001-007,Representative in Congress,5,REP,Johnny Rice,2,0,0,0,2
+Calvert,001-007,Representative in Congress,5,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,001-007,State Senator,29,REP,Jack Bailey,780,0,0,0,780
+Calvert,001-007,State Senator,29,DEM,Thomas Brewer,549,0,0,0,549
+Calvert,001-007,State Senator,29,BOT,Other Write-Ins,4,0,0,0,4
+Calvert,001-007,House of Delegates,29C,REP,Gerald W. Jerry Clark,741,0,0,0,741
+Calvert,001-007,House of Delegates,29C,DEM,Julia Margaret Nichols,581,0,0,0,581
+Calvert,001-007,House of Delegates,29C,BOT,Other Write-Ins,4,0,0,0,4
+Calvert,001-007,Cty Commission at Large,,REP,Earl Buddy Hance,716,0,0,0,716
+Calvert,001-007,Cty Commission at Large,,REP,Steve Weems,635,0,0,0,635
+Calvert,001-007,Cty Commission at Large,,DEM,Matt Bennett,434,0,0,0,434
+Calvert,001-007,Cty Commission at Large,,DEM,Greg Brown,409,0,0,0,409
+Calvert,001-007,Cty Commission at Large,,BOT,Other Write-Ins,6,0,0,0,6
+Calvert,001-007,County Commissioner,1,REP,Mike Hart,871,0,0,0,871
+Calvert,001-007,County Commissioner,1,DEM,Tricia V. Powell,468,0,0,0,468
+Calvert,001-007,County Commissioner,1,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,001-007,County Commissioner,2,REP,Thomas E. Tim Hutchins,740,0,0,0,740
+Calvert,001-007,County Commissioner,2,DEM,Susie Hance-Wells,584,0,0,0,584
+Calvert,001-007,County Commissioner,2,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,001-007,County Commissioner,3,REP,Kelly D. McConkey,778,0,0,0,778
+Calvert,001-007,County Commissioner,3,DEM,Holly Heintz Budd,546,0,0,0,546
+Calvert,001-007,County Commissioner,3,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,001-007,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,991,0,0,0,991
+Calvert,001-007,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,195,0,0,0,195
+Calvert,001-007,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,985,0,0,0,985
+Calvert,001-007,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,169,0,0,0,169
+Calvert,001-007,Treasurer,,REP,Nova Tracy-Soper,1086,0,0,0,1086
+Calvert,001-007,Treasurer,,BOT,Other Write-Ins,23,0,0,0,23
+Calvert,001-007,State's Attorney,,REP,Andrew S. Rappaport,1071,0,0,0,1071
+Calvert,001-007,State's Attorney,,BOT,Other Write-Ins,26,0,0,0,26
+Calvert,001-007,Clerk Circuit Court,,DEM,Kathy P. Smith,1013,0,0,0,1013
+Calvert,001-007,Clerk Circuit Court,,BOT,Other Write-Ins,37,0,0,0,37
+Calvert,001-007,Register of Wills,,REP,Mark S. Lynch,631,0,0,0,631
+Calvert,001-007,Register of Wills,,DEM,Margaret H. Phipps,667,0,0,0,667
+Calvert,001-007,Register of Wills,,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,001-007,Judge Orphans Court,,REP,Leslie M. Downs,686,0,0,0,686
+Calvert,001-007,Judge Orphans Court,,REP,Ted LeBlanc,616,0,0,0,616
+Calvert,001-007,Judge Orphans Court,,REP,Derek Sabedra,471,0,0,0,471
+Calvert,001-007,Judge Orphans Court,,DEM,Tammy Fowler,524,0,0,0,524
+Calvert,001-007,Judge Orphans Court,,DEM,Thomas M. Pelagatti,543,0,0,0,543
+Calvert,001-007,Judge Orphans Court,,BOT,Other Write-Ins,5,0,0,0,5
+Calvert,001-007,Sheriff,,REP,Mike Evans,789,0,0,0,789
+Calvert,001-007,Sheriff,,DEM,Michael A. Hawkins,524,0,0,0,524
+Calvert,001-007,Sheriff,,BOT,Other Write-Ins,15,0,0,0,15
+Calvert,001-007,Board of Education At Large,,NON,Pamela L. Cousins,837,0,0,0,837
+Calvert,001-007,Board of Education At Large,,NON,William J. Bill Phalen,682,0,0,0,682
+Calvert,001-007,Board of Education At Large,,NON,Other Write-Ins,22,0,0,0,22
+Calvert,002-001,Governor / Lt. Governor,,REP,Larry Hogan,1010,0,0,0,1010
+Calvert,002-001,Governor / Lt. Governor,,DEM,Ben Jealous,268,0,0,0,268
+Calvert,002-001,Governor / Lt. Governor,,LIB,Shawn Quinn,9,0,0,0,9
+Calvert,002-001,Governor / Lt. Governor,,GRN,Ian Schlakman,1,0,0,0,1
+Calvert,002-001,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-001,Comptroller,,REP,Anjali Reed Phukan,631,0,0,0,631
+Calvert,002-001,Comptroller,,DEM,Peter Franchot,617,0,0,0,617
+Calvert,002-001,Comptroller,,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,002-001,Attorney General,,REP,Craig Wolf,769,0,0,0,769
+Calvert,002-001,Attorney General,,DEM,Brian E. Frosh,492,0,0,0,492
+Calvert,002-001,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-001,U.S. Senator,,REP,Tony Campbell,723,0,0,0,723
+Calvert,002-001,U.S. Senator,,DEM,Ben Cardin,504,0,0,0,504
+Calvert,002-001,U.S. Senator,,LIB,Arvin Vohra,16,0,0,0,16
+Calvert,002-001,U.S. Senator,,UNF,Neal Simon,40,0,0,0,40
+Calvert,002-001,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Calvert,002-001,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Calvert,002-001,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Calvert,002-001,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-001,Representative in Congress,5,REP,"William A. Devine, III",667,0,0,0,667
+Calvert,002-001,Representative in Congress,5,DEM,Steny H. Hoyer,582,0,0,0,582
+Calvert,002-001,Representative in Congress,5,LIB,Jacob Pulcher,16,0,0,0,16
+Calvert,002-001,Representative in Congress,5,GRN,Patrick J. Elder,10,0,0,0,10
+Calvert,002-001,Representative in Congress,5,REP,Johnny Rice,0,0,0,0,0
+Calvert,002-001,Representative in Congress,5,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-001,State Senator,27,REP,Jesse Allen Peed,698,0,0,0,698
+Calvert,002-001,State Senator,27,DEM,"Thomas V. Mike Miller, Jr.",575,0,0,0,575
+Calvert,002-001,State Senator,27,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,002-001,House of Delegates,27C,REP,Mark N. Fisher,778,0,0,0,778
+Calvert,002-001,House of Delegates,27C,DEM,Jason T. Fowler,506,0,0,0,506
+Calvert,002-001,House of Delegates,27C,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-001,Cty Commission at Large,,REP,Earl Buddy Hance,768,0,0,0,768
+Calvert,002-001,Cty Commission at Large,,REP,Steve Weems,728,0,0,0,728
+Calvert,002-001,Cty Commission at Large,,DEM,Matt Bennett,364,0,0,0,364
+Calvert,002-001,Cty Commission at Large,,DEM,Greg Brown,345,0,0,0,345
+Calvert,002-001,Cty Commission at Large,,BOT,Other Write-Ins,3,0,0,0,3
+Calvert,002-001,County Commissioner,1,REP,Mike Hart,772,0,0,0,772
+Calvert,002-001,County Commissioner,1,DEM,Tricia V. Powell,493,0,0,0,493
+Calvert,002-001,County Commissioner,1,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-001,County Commissioner,2,REP,Thomas E. Tim Hutchins,730,0,0,0,730
+Calvert,002-001,County Commissioner,2,DEM,Susie Hance-Wells,543,0,0,0,543
+Calvert,002-001,County Commissioner,2,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-001,County Commissioner,3,REP,Kelly D. McConkey,768,0,0,0,768
+Calvert,002-001,County Commissioner,3,DEM,Holly Heintz Budd,488,0,0,0,488
+Calvert,002-001,County Commissioner,3,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,002-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,949,0,0,0,949
+Calvert,002-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,142,0,0,0,142
+Calvert,002-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,924,0,0,0,924
+Calvert,002-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,136,0,0,0,136
+Calvert,002-001,Treasurer,,REP,Nova Tracy-Soper,1051,0,0,0,1051
+Calvert,002-001,Treasurer,,BOT,Other Write-Ins,21,0,0,0,21
+Calvert,002-001,State's Attorney,,REP,Andrew S. Rappaport,1027,0,0,0,1027
+Calvert,002-001,State's Attorney,,BOT,Other Write-Ins,20,0,0,0,20
+Calvert,002-001,Clerk Circuit Court,,DEM,Kathy P. Smith,950,0,0,0,950
+Calvert,002-001,Clerk Circuit Court,,BOT,Other Write-Ins,26,0,0,0,26
+Calvert,002-001,Register of Wills,,REP,Mark S. Lynch,626,0,0,0,626
+Calvert,002-001,Register of Wills,,DEM,Margaret H. Phipps,618,0,0,0,618
+Calvert,002-001,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-001,Judge Orphans Court,,REP,Leslie M. Downs,708,0,0,0,708
+Calvert,002-001,Judge Orphans Court,,REP,Ted LeBlanc,668,0,0,0,668
+Calvert,002-001,Judge Orphans Court,,REP,Derek Sabedra,497,0,0,0,497
+Calvert,002-001,Judge Orphans Court,,DEM,Tammy Fowler,457,0,0,0,457
+Calvert,002-001,Judge Orphans Court,,DEM,Thomas M. Pelagatti,491,0,0,0,491
+Calvert,002-001,Judge Orphans Court,,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,002-001,Sheriff,,REP,Mike Evans,775,0,0,0,775
+Calvert,002-001,Sheriff,,DEM,Michael A. Hawkins,461,0,0,0,461
+Calvert,002-001,Sheriff,,BOT,Other Write-Ins,27,0,0,0,27
+Calvert,002-001,Board of Education At Large,,NON,Pamela L. Cousins,814,0,0,0,814
+Calvert,002-001,Board of Education At Large,,NON,William J. Bill Phalen,638,0,0,0,638
+Calvert,002-001,Board of Education At Large,,NON,Other Write-Ins,23,0,0,0,23
+Calvert,002-002,Governor / Lt. Governor,,REP,Larry Hogan,916,0,0,0,916
+Calvert,002-002,Governor / Lt. Governor,,DEM,Ben Jealous,267,0,0,0,267
+Calvert,002-002,Governor / Lt. Governor,,LIB,Shawn Quinn,6,0,0,0,6
+Calvert,002-002,Governor / Lt. Governor,,GRN,Ian Schlakman,4,0,0,0,4
+Calvert,002-002,Governor / Lt. Governor,,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,002-002,Comptroller,,REP,Anjali Reed Phukan,570,0,0,0,570
+Calvert,002-002,Comptroller,,DEM,Peter Franchot,557,0,0,0,557
+Calvert,002-002,Comptroller,,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,002-002,Attorney General,,REP,Craig Wolf,691,0,0,0,691
+Calvert,002-002,Attorney General,,DEM,Brian E. Frosh,458,0,0,0,458
+Calvert,002-002,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-002,U.S. Senator,,REP,Tony Campbell,647,0,0,0,647
+Calvert,002-002,U.S. Senator,,DEM,Ben Cardin,476,0,0,0,476
+Calvert,002-002,U.S. Senator,,LIB,Arvin Vohra,8,0,0,0,8
+Calvert,002-002,U.S. Senator,,UNF,Neal Simon,38,0,0,0,38
+Calvert,002-002,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Calvert,002-002,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Calvert,002-002,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Calvert,002-002,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-002,Representative in Congress,5,REP,"William A. Devine, III",615,0,0,0,615
+Calvert,002-002,Representative in Congress,5,DEM,Steny H. Hoyer,541,0,0,0,541
+Calvert,002-002,Representative in Congress,5,LIB,Jacob Pulcher,16,0,0,0,16
+Calvert,002-002,Representative in Congress,5,GRN,Patrick J. Elder,13,0,0,0,13
+Calvert,002-002,Representative in Congress,5,REP,Johnny Rice,2,0,0,0,2
+Calvert,002-002,Representative in Congress,5,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-002,State Senator,27,REP,Jesse Allen Peed,628,0,0,0,628
+Calvert,002-002,State Senator,27,DEM,"Thomas V. Mike Miller, Jr.",548,0,0,0,548
+Calvert,002-002,State Senator,27,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,002-002,House of Delegates,27C,REP,Mark N. Fisher,712,0,0,0,712
+Calvert,002-002,House of Delegates,27C,DEM,Jason T. Fowler,472,0,0,0,472
+Calvert,002-002,House of Delegates,27C,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-002,Cty Commission at Large,,REP,Earl Buddy Hance,721,0,0,0,721
+Calvert,002-002,Cty Commission at Large,,REP,Steve Weems,636,0,0,0,636
+Calvert,002-002,Cty Commission at Large,,DEM,Matt Bennett,330,0,0,0,330
+Calvert,002-002,Cty Commission at Large,,DEM,Greg Brown,360,0,0,0,360
+Calvert,002-002,Cty Commission at Large,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-002,County Commissioner,1,REP,Mike Hart,671,0,0,0,671
+Calvert,002-002,County Commissioner,1,DEM,Tricia V. Powell,468,0,0,0,468
+Calvert,002-002,County Commissioner,1,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,002-002,County Commissioner,2,REP,Thomas E. Tim Hutchins,651,0,0,0,651
+Calvert,002-002,County Commissioner,2,DEM,Susie Hance-Wells,527,0,0,0,527
+Calvert,002-002,County Commissioner,2,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,002-002,County Commissioner,3,REP,Kelly D. McConkey,676,0,0,0,676
+Calvert,002-002,County Commissioner,3,DEM,Holly Heintz Budd,463,0,0,0,463
+Calvert,002-002,County Commissioner,3,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,002-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,794,0,0,0,794
+Calvert,002-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,156,0,0,0,156
+Calvert,002-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,762,0,0,0,762
+Calvert,002-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,141,0,0,0,141
+Calvert,002-002,Treasurer,,REP,Nova Tracy-Soper,935,0,0,0,935
+Calvert,002-002,Treasurer,,BOT,Other Write-Ins,12,0,0,0,12
+Calvert,002-002,State's Attorney,,REP,Andrew S. Rappaport,893,0,0,0,893
+Calvert,002-002,State's Attorney,,BOT,Other Write-Ins,15,0,0,0,15
+Calvert,002-002,Clerk Circuit Court,,DEM,Kathy P. Smith,853,0,0,0,853
+Calvert,002-002,Clerk Circuit Court,,BOT,Other Write-Ins,13,0,0,0,13
+Calvert,002-002,Register of Wills,,REP,Mark S. Lynch,498,0,0,0,498
+Calvert,002-002,Register of Wills,,DEM,Margaret H. Phipps,642,0,0,0,642
+Calvert,002-002,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-002,Judge Orphans Court,,REP,Leslie M. Downs,648,0,0,0,648
+Calvert,002-002,Judge Orphans Court,,REP,Ted LeBlanc,557,0,0,0,557
+Calvert,002-002,Judge Orphans Court,,REP,Derek Sabedra,414,0,0,0,414
+Calvert,002-002,Judge Orphans Court,,DEM,Tammy Fowler,413,0,0,0,413
+Calvert,002-002,Judge Orphans Court,,DEM,Thomas M. Pelagatti,488,0,0,0,488
+Calvert,002-002,Judge Orphans Court,,BOT,Other Write-Ins,3,0,0,0,3
+Calvert,002-002,Sheriff,,REP,Mike Evans,734,0,0,0,734
+Calvert,002-002,Sheriff,,DEM,Michael A. Hawkins,393,0,0,0,393
+Calvert,002-002,Sheriff,,BOT,Other Write-Ins,36,0,0,0,36
+Calvert,002-002,Board of Education At Large,,NON,Pamela L. Cousins,675,0,0,0,675
+Calvert,002-002,Board of Education At Large,,NON,William J. Bill Phalen,507,0,0,0,507
+Calvert,002-002,Board of Education At Large,,NON,Other Write-Ins,15,0,0,0,15
+Calvert,002-003,Governor / Lt. Governor,,REP,Larry Hogan,969,0,0,0,969
+Calvert,002-003,Governor / Lt. Governor,,DEM,Ben Jealous,146,0,0,0,146
+Calvert,002-003,Governor / Lt. Governor,,LIB,Shawn Quinn,8,0,0,0,8
+Calvert,002-003,Governor / Lt. Governor,,GRN,Ian Schlakman,2,0,0,0,2
+Calvert,002-003,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-003,Comptroller,,REP,Anjali Reed Phukan,594,0,0,0,594
+Calvert,002-003,Comptroller,,DEM,Peter Franchot,480,0,0,0,480
+Calvert,002-003,Comptroller,,BOT,Other Write-Ins,3,0,0,0,3
+Calvert,002-003,Attorney General,,REP,Craig Wolf,735,0,0,0,735
+Calvert,002-003,Attorney General,,DEM,Brian E. Frosh,355,0,0,0,355
+Calvert,002-003,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-003,U.S. Senator,,REP,Tony Campbell,685,0,0,0,685
+Calvert,002-003,U.S. Senator,,DEM,Ben Cardin,378,0,0,0,378
+Calvert,002-003,U.S. Senator,,LIB,Arvin Vohra,10,0,0,0,10
+Calvert,002-003,U.S. Senator,,UNF,Neal Simon,32,0,0,0,32
+Calvert,002-003,U.S. Senator,,DEM,Lih Young,1,0,0,0,1
+Calvert,002-003,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Calvert,002-003,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Calvert,002-003,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-003,Representative in Congress,5,REP,"William A. Devine, III",666,0,0,0,666
+Calvert,002-003,Representative in Congress,5,DEM,Steny H. Hoyer,423,0,0,0,423
+Calvert,002-003,Representative in Congress,5,LIB,Jacob Pulcher,10,0,0,0,10
+Calvert,002-003,Representative in Congress,5,GRN,Patrick J. Elder,11,0,0,0,11
+Calvert,002-003,Representative in Congress,5,REP,Johnny Rice,0,0,0,0,0
+Calvert,002-003,Representative in Congress,5,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-003,State Senator,27,REP,Jesse Allen Peed,664,0,0,0,664
+Calvert,002-003,State Senator,27,DEM,"Thomas V. Mike Miller, Jr.",448,0,0,0,448
+Calvert,002-003,State Senator,27,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-003,House of Delegates,27B,REP,Michael A. Thomas,776,0,0,0,776
+Calvert,002-003,House of Delegates,27B,DEM,Michael A. Jackson,328,0,0,0,328
+Calvert,002-003,House of Delegates,27B,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-003,Cty Commission at Large,,REP,Earl Buddy Hance,751,0,0,0,751
+Calvert,002-003,Cty Commission at Large,,REP,Steve Weems,543,0,0,0,543
+Calvert,002-003,Cty Commission at Large,,DEM,Matt Bennett,280,0,0,0,280
+Calvert,002-003,Cty Commission at Large,,DEM,Greg Brown,252,0,0,0,252
+Calvert,002-003,Cty Commission at Large,,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,002-003,County Commissioner,1,REP,Mike Hart,670,0,0,0,670
+Calvert,002-003,County Commissioner,1,DEM,Tricia V. Powell,411,0,0,0,411
+Calvert,002-003,County Commissioner,1,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-003,County Commissioner,2,REP,Thomas E. Tim Hutchins,626,0,0,0,626
+Calvert,002-003,County Commissioner,2,DEM,Susie Hance-Wells,470,0,0,0,470
+Calvert,002-003,County Commissioner,2,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-003,County Commissioner,3,REP,Kelly D. McConkey,676,0,0,0,676
+Calvert,002-003,County Commissioner,3,DEM,Holly Heintz Budd,411,0,0,0,411
+Calvert,002-003,County Commissioner,3,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,002-003,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,790,0,0,0,790
+Calvert,002-003,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,121,0,0,0,121
+Calvert,002-003,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,770,0,0,0,770
+Calvert,002-003,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,120,0,0,0,120
+Calvert,002-003,Treasurer,,REP,Nova Tracy-Soper,940,0,0,0,940
+Calvert,002-003,Treasurer,,BOT,Other Write-Ins,9,0,0,0,9
+Calvert,002-003,State's Attorney,,REP,Andrew S. Rappaport,931,0,0,0,931
+Calvert,002-003,State's Attorney,,BOT,Other Write-Ins,21,0,0,0,21
+Calvert,002-003,Clerk Circuit Court,,DEM,Kathy P. Smith,760,0,0,0,760
+Calvert,002-003,Clerk Circuit Court,,BOT,Other Write-Ins,33,0,0,0,33
+Calvert,002-003,Register of Wills,,REP,Mark S. Lynch,543,0,0,0,543
+Calvert,002-003,Register of Wills,,DEM,Margaret H. Phipps,519,0,0,0,519
+Calvert,002-003,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-003,Judge Orphans Court,,REP,Leslie M. Downs,660,0,0,0,660
+Calvert,002-003,Judge Orphans Court,,REP,Ted LeBlanc,567,0,0,0,567
+Calvert,002-003,Judge Orphans Court,,REP,Derek Sabedra,423,0,0,0,423
+Calvert,002-003,Judge Orphans Court,,DEM,Tammy Fowler,332,0,0,0,332
+Calvert,002-003,Judge Orphans Court,,DEM,Thomas M. Pelagatti,398,0,0,0,398
+Calvert,002-003,Judge Orphans Court,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-003,Sheriff,,REP,Mike Evans,739,0,0,0,739
+Calvert,002-003,Sheriff,,DEM,Michael A. Hawkins,316,0,0,0,316
+Calvert,002-003,Sheriff,,BOT,Other Write-Ins,21,0,0,0,21
+Calvert,002-003,Board of Education At Large,,NON,Pamela L. Cousins,644,0,0,0,644
+Calvert,002-003,Board of Education At Large,,NON,William J. Bill Phalen,600,0,0,0,600
+Calvert,002-003,Board of Education At Large,,NON,Other Write-Ins,17,0,0,0,17
+Calvert,002-004,Governor / Lt. Governor,,REP,Larry Hogan,824,0,0,0,824
+Calvert,002-004,Governor / Lt. Governor,,DEM,Ben Jealous,300,0,0,0,300
+Calvert,002-004,Governor / Lt. Governor,,LIB,Shawn Quinn,10,0,0,0,10
+Calvert,002-004,Governor / Lt. Governor,,GRN,Ian Schlakman,6,0,0,0,6
+Calvert,002-004,Governor / Lt. Governor,,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,002-004,Comptroller,,REP,Anjali Reed Phukan,525,0,0,0,525
+Calvert,002-004,Comptroller,,DEM,Peter Franchot,568,0,0,0,568
+Calvert,002-004,Comptroller,,BOT,Other Write-Ins,3,0,0,0,3
+Calvert,002-004,Attorney General,,REP,Craig Wolf,637,0,0,0,637
+Calvert,002-004,Attorney General,,DEM,Brian E. Frosh,472,0,0,0,472
+Calvert,002-004,Attorney General,,BOT,Other Write-Ins,3,0,0,0,3
+Calvert,002-004,U.S. Senator,,REP,Tony Campbell,582,0,0,0,582
+Calvert,002-004,U.S. Senator,,DEM,Ben Cardin,494,0,0,0,494
+Calvert,002-004,U.S. Senator,,LIB,Arvin Vohra,17,0,0,0,17
+Calvert,002-004,U.S. Senator,,UNF,Neal Simon,41,0,0,0,41
+Calvert,002-004,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Calvert,002-004,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Calvert,002-004,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Calvert,002-004,U.S. Senator,,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,002-004,Representative in Congress,5,REP,"William A. Devine, III",549,0,0,0,549
+Calvert,002-004,Representative in Congress,5,DEM,Steny H. Hoyer,541,0,0,0,541
+Calvert,002-004,Representative in Congress,5,LIB,Jacob Pulcher,22,0,0,0,22
+Calvert,002-004,Representative in Congress,5,GRN,Patrick J. Elder,19,0,0,0,19
+Calvert,002-004,Representative in Congress,5,REP,Johnny Rice,0,0,0,0,0
+Calvert,002-004,Representative in Congress,5,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,002-004,State Senator,27,REP,Jesse Allen Peed,570,0,0,0,570
+Calvert,002-004,State Senator,27,DEM,"Thomas V. Mike Miller, Jr.",553,0,0,0,553
+Calvert,002-004,State Senator,27,BOT,Other Write-Ins,3,0,0,0,3
+Calvert,002-004,House of Delegates,27C,REP,Mark N. Fisher,619,0,0,0,619
+Calvert,002-004,House of Delegates,27C,DEM,Jason T. Fowler,514,0,0,0,514
+Calvert,002-004,House of Delegates,27C,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,002-004,Cty Commission at Large,,REP,Earl Buddy Hance,598,0,0,0,598
+Calvert,002-004,Cty Commission at Large,,REP,Steve Weems,532,0,0,0,532
+Calvert,002-004,Cty Commission at Large,,DEM,Matt Bennett,392,0,0,0,392
+Calvert,002-004,Cty Commission at Large,,DEM,Greg Brown,375,0,0,0,375
+Calvert,002-004,Cty Commission at Large,,BOT,Other Write-Ins,7,0,0,0,7
+Calvert,002-004,County Commissioner,1,REP,Mike Hart,609,0,0,0,609
+Calvert,002-004,County Commissioner,1,DEM,Tricia V. Powell,507,0,0,0,507
+Calvert,002-004,County Commissioner,1,BOT,Other Write-Ins,3,0,0,0,3
+Calvert,002-004,County Commissioner,2,REP,Thomas E. Tim Hutchins,598,0,0,0,598
+Calvert,002-004,County Commissioner,2,DEM,Susie Hance-Wells,522,0,0,0,522
+Calvert,002-004,County Commissioner,2,BOT,Other Write-Ins,3,0,0,0,3
+Calvert,002-004,County Commissioner,3,REP,Kelly D. McConkey,621,0,0,0,621
+Calvert,002-004,County Commissioner,3,DEM,Holly Heintz Budd,489,0,0,0,489
+Calvert,002-004,County Commissioner,3,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,002-004,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,819,0,0,0,819
+Calvert,002-004,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,154,0,0,0,154
+Calvert,002-004,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,820,0,0,0,820
+Calvert,002-004,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,137,0,0,0,137
+Calvert,002-004,Treasurer,,REP,Nova Tracy-Soper,917,0,0,0,917
+Calvert,002-004,Treasurer,,BOT,Other Write-Ins,28,0,0,0,28
+Calvert,002-004,State's Attorney,,REP,Andrew S. Rappaport,891,0,0,0,891
+Calvert,002-004,State's Attorney,,BOT,Other Write-Ins,24,0,0,0,24
+Calvert,002-004,Clerk Circuit Court,,DEM,Kathy P. Smith,876,0,0,0,876
+Calvert,002-004,Clerk Circuit Court,,BOT,Other Write-Ins,24,0,0,0,24
+Calvert,002-004,Register of Wills,,REP,Mark S. Lynch,503,0,0,0,503
+Calvert,002-004,Register of Wills,,DEM,Margaret H. Phipps,599,0,0,0,599
+Calvert,002-004,Register of Wills,,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,002-004,Judge Orphans Court,,REP,Leslie M. Downs,604,0,0,0,604
+Calvert,002-004,Judge Orphans Court,,REP,Ted LeBlanc,516,0,0,0,516
+Calvert,002-004,Judge Orphans Court,,REP,Derek Sabedra,379,0,0,0,379
+Calvert,002-004,Judge Orphans Court,,DEM,Tammy Fowler,482,0,0,0,482
+Calvert,002-004,Judge Orphans Court,,DEM,Thomas M. Pelagatti,468,0,0,0,468
+Calvert,002-004,Judge Orphans Court,,BOT,Other Write-Ins,6,0,0,0,6
+Calvert,002-004,Sheriff,,REP,Mike Evans,644,0,0,0,644
+Calvert,002-004,Sheriff,,DEM,Michael A. Hawkins,464,0,0,0,464
+Calvert,002-004,Sheriff,,BOT,Other Write-Ins,16,0,0,0,16
+Calvert,002-004,Board of Education At Large,,NON,Pamela L. Cousins,714,0,0,0,714
+Calvert,002-004,Board of Education At Large,,NON,William J. Bill Phalen,558,0,0,0,558
+Calvert,002-004,Board of Education At Large,,NON,Other Write-Ins,15,0,0,0,15
+Calvert,002-005,Governor / Lt. Governor,,REP,Larry Hogan,1054,0,0,0,1054
+Calvert,002-005,Governor / Lt. Governor,,DEM,Ben Jealous,226,0,0,0,226
+Calvert,002-005,Governor / Lt. Governor,,LIB,Shawn Quinn,12,0,0,0,12
+Calvert,002-005,Governor / Lt. Governor,,GRN,Ian Schlakman,1,0,0,0,1
+Calvert,002-005,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-005,Comptroller,,REP,Anjali Reed Phukan,675,0,0,0,675
+Calvert,002-005,Comptroller,,DEM,Peter Franchot,582,0,0,0,582
+Calvert,002-005,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-005,Attorney General,,REP,Craig Wolf,827,0,0,0,827
+Calvert,002-005,Attorney General,,DEM,Brian E. Frosh,438,0,0,0,438
+Calvert,002-005,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-005,U.S. Senator,,REP,Tony Campbell,765,0,0,0,765
+Calvert,002-005,U.S. Senator,,DEM,Ben Cardin,474,0,0,0,474
+Calvert,002-005,U.S. Senator,,LIB,Arvin Vohra,14,0,0,0,14
+Calvert,002-005,U.S. Senator,,UNF,Neal Simon,39,0,0,0,39
+Calvert,002-005,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Calvert,002-005,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Calvert,002-005,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Calvert,002-005,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-005,Representative in Congress,5,REP,"William A. Devine, III",710,0,0,0,710
+Calvert,002-005,Representative in Congress,5,DEM,Steny H. Hoyer,543,0,0,0,543
+Calvert,002-005,Representative in Congress,5,LIB,Jacob Pulcher,20,0,0,0,20
+Calvert,002-005,Representative in Congress,5,GRN,Patrick J. Elder,18,0,0,0,18
+Calvert,002-005,Representative in Congress,5,REP,Johnny Rice,0,0,0,0,0
+Calvert,002-005,Representative in Congress,5,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,002-005,State Senator,27,REP,Jesse Allen Peed,739,0,0,0,739
+Calvert,002-005,State Senator,27,DEM,"Thomas V. Mike Miller, Jr.",545,0,0,0,545
+Calvert,002-005,State Senator,27,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-005,House of Delegates,27C,REP,Mark N. Fisher,853,0,0,0,853
+Calvert,002-005,House of Delegates,27C,DEM,Jason T. Fowler,433,0,0,0,433
+Calvert,002-005,House of Delegates,27C,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,002-005,Cty Commission at Large,,REP,Earl Buddy Hance,808,0,0,0,808
+Calvert,002-005,Cty Commission at Large,,REP,Steve Weems,600,0,0,0,600
+Calvert,002-005,Cty Commission at Large,,DEM,Matt Bennett,357,0,0,0,357
+Calvert,002-005,Cty Commission at Large,,DEM,Greg Brown,316,0,0,0,316
+Calvert,002-005,Cty Commission at Large,,BOT,Other Write-Ins,3,0,0,0,3
+Calvert,002-005,County Commissioner,1,REP,Mike Hart,778,0,0,0,778
+Calvert,002-005,County Commissioner,1,DEM,Tricia V. Powell,490,0,0,0,490
+Calvert,002-005,County Commissioner,1,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-005,County Commissioner,2,REP,Thomas E. Tim Hutchins,752,0,0,0,752
+Calvert,002-005,County Commissioner,2,DEM,Susie Hance-Wells,514,0,0,0,514
+Calvert,002-005,County Commissioner,2,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-005,County Commissioner,3,REP,Kelly D. McConkey,766,0,0,0,766
+Calvert,002-005,County Commissioner,3,DEM,Holly Heintz Budd,492,0,0,0,492
+Calvert,002-005,County Commissioner,3,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,002-005,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,978,0,0,0,978
+Calvert,002-005,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,143,0,0,0,143
+Calvert,002-005,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,962,0,0,0,962
+Calvert,002-005,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,134,0,0,0,134
+Calvert,002-005,Treasurer,,REP,Nova Tracy-Soper,1085,0,0,0,1085
+Calvert,002-005,Treasurer,,BOT,Other Write-Ins,14,0,0,0,14
+Calvert,002-005,State's Attorney,,REP,Andrew S. Rappaport,1082,0,0,0,1082
+Calvert,002-005,State's Attorney,,BOT,Other Write-Ins,12,0,0,0,12
+Calvert,002-005,Clerk Circuit Court,,DEM,Kathy P. Smith,951,0,0,0,951
+Calvert,002-005,Clerk Circuit Court,,BOT,Other Write-Ins,40,0,0,0,40
+Calvert,002-005,Register of Wills,,REP,Mark S. Lynch,622,0,0,0,622
+Calvert,002-005,Register of Wills,,DEM,Margaret H. Phipps,618,0,0,0,618
+Calvert,002-005,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-005,Judge Orphans Court,,REP,Leslie M. Downs,774,0,0,0,774
+Calvert,002-005,Judge Orphans Court,,REP,Ted LeBlanc,621,0,0,0,621
+Calvert,002-005,Judge Orphans Court,,REP,Derek Sabedra,489,0,0,0,489
+Calvert,002-005,Judge Orphans Court,,DEM,Tammy Fowler,429,0,0,0,429
+Calvert,002-005,Judge Orphans Court,,DEM,Thomas M. Pelagatti,433,0,0,0,433
+Calvert,002-005,Judge Orphans Court,,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,002-005,Sheriff,,REP,Mike Evans,843,0,0,0,843
+Calvert,002-005,Sheriff,,DEM,Michael A. Hawkins,399,0,0,0,399
+Calvert,002-005,Sheriff,,BOT,Other Write-Ins,16,0,0,0,16
+Calvert,002-005,Board of Education At Large,,NON,Pamela L. Cousins,828,0,0,0,828
+Calvert,002-005,Board of Education At Large,,NON,William J. Bill Phalen,648,0,0,0,648
+Calvert,002-005,Board of Education At Large,,NON,Other Write-Ins,26,0,0,0,26
+Calvert,002-006,Governor / Lt. Governor,,REP,Larry Hogan,846,0,0,0,846
+Calvert,002-006,Governor / Lt. Governor,,DEM,Ben Jealous,199,0,0,0,199
+Calvert,002-006,Governor / Lt. Governor,,LIB,Shawn Quinn,6,0,0,0,6
+Calvert,002-006,Governor / Lt. Governor,,GRN,Ian Schlakman,1,0,0,0,1
+Calvert,002-006,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-006,Comptroller,,REP,Anjali Reed Phukan,527,0,0,0,527
+Calvert,002-006,Comptroller,,DEM,Peter Franchot,492,0,0,0,492
+Calvert,002-006,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-006,Attorney General,,REP,Craig Wolf,627,0,0,0,627
+Calvert,002-006,Attorney General,,DEM,Brian E. Frosh,404,0,0,0,404
+Calvert,002-006,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-006,U.S. Senator,,REP,Tony Campbell,579,0,0,0,579
+Calvert,002-006,U.S. Senator,,DEM,Ben Cardin,434,0,0,0,434
+Calvert,002-006,U.S. Senator,,LIB,Arvin Vohra,11,0,0,0,11
+Calvert,002-006,U.S. Senator,,UNF,Neal Simon,25,0,0,0,25
+Calvert,002-006,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Calvert,002-006,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Calvert,002-006,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Calvert,002-006,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-006,Representative in Congress,5,REP,"William A. Devine, III",534,0,0,0,534
+Calvert,002-006,Representative in Congress,5,DEM,Steny H. Hoyer,481,0,0,0,481
+Calvert,002-006,Representative in Congress,5,LIB,Jacob Pulcher,14,0,0,0,14
+Calvert,002-006,Representative in Congress,5,GRN,Patrick J. Elder,14,0,0,0,14
+Calvert,002-006,Representative in Congress,5,REP,Johnny Rice,0,0,0,0,0
+Calvert,002-006,Representative in Congress,5,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,002-006,State Senator,27,REP,Jesse Allen Peed,553,0,0,0,553
+Calvert,002-006,State Senator,27,DEM,"Thomas V. Mike Miller, Jr.",494,0,0,0,494
+Calvert,002-006,State Senator,27,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-006,House of Delegates,27B,REP,Michael A. Thomas,655,0,0,0,655
+Calvert,002-006,House of Delegates,27B,DEM,Michael A. Jackson,387,0,0,0,387
+Calvert,002-006,House of Delegates,27B,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-006,Cty Commission at Large,,REP,Earl Buddy Hance,632,0,0,0,632
+Calvert,002-006,Cty Commission at Large,,REP,Steve Weems,485,0,0,0,485
+Calvert,002-006,Cty Commission at Large,,DEM,Matt Bennett,358,0,0,0,358
+Calvert,002-006,Cty Commission at Large,,DEM,Greg Brown,295,0,0,0,295
+Calvert,002-006,Cty Commission at Large,,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,002-006,County Commissioner,1,REP,Mike Hart,591,0,0,0,591
+Calvert,002-006,County Commissioner,1,DEM,Tricia V. Powell,437,0,0,0,437
+Calvert,002-006,County Commissioner,1,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,002-006,County Commissioner,2,REP,Thomas E. Tim Hutchins,568,0,0,0,568
+Calvert,002-006,County Commissioner,2,DEM,Susie Hance-Wells,468,0,0,0,468
+Calvert,002-006,County Commissioner,2,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,002-006,County Commissioner,3,REP,Kelly D. McConkey,589,0,0,0,589
+Calvert,002-006,County Commissioner,3,DEM,Holly Heintz Budd,436,0,0,0,436
+Calvert,002-006,County Commissioner,3,BOT,Other Write-Ins,3,0,0,0,3
+Calvert,002-006,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,789,0,0,0,789
+Calvert,002-006,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,106,0,0,0,106
+Calvert,002-006,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,771,0,0,0,771
+Calvert,002-006,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,108,0,0,0,108
+Calvert,002-006,Treasurer,,REP,Nova Tracy-Soper,873,0,0,0,873
+Calvert,002-006,Treasurer,,BOT,Other Write-Ins,16,0,0,0,16
+Calvert,002-006,State's Attorney,,REP,Andrew S. Rappaport,862,0,0,0,862
+Calvert,002-006,State's Attorney,,BOT,Other Write-Ins,16,0,0,0,16
+Calvert,002-006,Clerk Circuit Court,,DEM,Kathy P. Smith,775,0,0,0,775
+Calvert,002-006,Clerk Circuit Court,,BOT,Other Write-Ins,25,0,0,0,25
+Calvert,002-006,Register of Wills,,REP,Mark S. Lynch,489,0,0,0,489
+Calvert,002-006,Register of Wills,,DEM,Margaret H. Phipps,530,0,0,0,530
+Calvert,002-006,Register of Wills,,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,002-006,Judge Orphans Court,,REP,Leslie M. Downs,599,0,0,0,599
+Calvert,002-006,Judge Orphans Court,,REP,Ted LeBlanc,516,0,0,0,516
+Calvert,002-006,Judge Orphans Court,,REP,Derek Sabedra,383,0,0,0,383
+Calvert,002-006,Judge Orphans Court,,DEM,Tammy Fowler,391,0,0,0,391
+Calvert,002-006,Judge Orphans Court,,DEM,Thomas M. Pelagatti,419,0,0,0,419
+Calvert,002-006,Judge Orphans Court,,BOT,Other Write-Ins,5,0,0,0,5
+Calvert,002-006,Sheriff,,REP,Mike Evans,664,0,0,0,664
+Calvert,002-006,Sheriff,,DEM,Michael A. Hawkins,354,0,0,0,354
+Calvert,002-006,Sheriff,,BOT,Other Write-Ins,16,0,0,0,16
+Calvert,002-006,Board of Education At Large,,NON,Pamela L. Cousins,657,0,0,0,657
+Calvert,002-006,Board of Education At Large,,NON,William J. Bill Phalen,587,0,0,0,587
+Calvert,002-006,Board of Education At Large,,NON,Other Write-Ins,14,0,0,0,14
+Calvert,002-007,Governor / Lt. Governor,,REP,Larry Hogan,972,0,0,0,972
+Calvert,002-007,Governor / Lt. Governor,,DEM,Ben Jealous,151,0,0,0,151
+Calvert,002-007,Governor / Lt. Governor,,LIB,Shawn Quinn,4,0,0,0,4
+Calvert,002-007,Governor / Lt. Governor,,GRN,Ian Schlakman,2,0,0,0,2
+Calvert,002-007,Governor / Lt. Governor,,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,002-007,Comptroller,,REP,Anjali Reed Phukan,615,0,0,0,615
+Calvert,002-007,Comptroller,,DEM,Peter Franchot,470,0,0,0,470
+Calvert,002-007,Comptroller,,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,002-007,Attorney General,,REP,Craig Wolf,752,0,0,0,752
+Calvert,002-007,Attorney General,,DEM,Brian E. Frosh,361,0,0,0,361
+Calvert,002-007,Attorney General,,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,002-007,U.S. Senator,,REP,Tony Campbell,696,0,0,0,696
+Calvert,002-007,U.S. Senator,,DEM,Ben Cardin,379,0,0,0,379
+Calvert,002-007,U.S. Senator,,LIB,Arvin Vohra,14,0,0,0,14
+Calvert,002-007,U.S. Senator,,UNF,Neal Simon,38,0,0,0,38
+Calvert,002-007,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Calvert,002-007,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Calvert,002-007,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Calvert,002-007,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-007,Representative in Congress,5,REP,"William A. Devine, III",668,0,0,0,668
+Calvert,002-007,Representative in Congress,5,DEM,Steny H. Hoyer,418,0,0,0,418
+Calvert,002-007,Representative in Congress,5,LIB,Jacob Pulcher,27,0,0,0,27
+Calvert,002-007,Representative in Congress,5,GRN,Patrick J. Elder,23,0,0,0,23
+Calvert,002-007,Representative in Congress,5,REP,Johnny Rice,0,0,0,0,0
+Calvert,002-007,Representative in Congress,5,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-007,State Senator,27,REP,Jesse Allen Peed,681,0,0,0,681
+Calvert,002-007,State Senator,27,DEM,"Thomas V. Mike Miller, Jr.",439,0,0,0,439
+Calvert,002-007,State Senator,27,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-007,House of Delegates,27B,REP,Michael A. Thomas,777,0,0,0,777
+Calvert,002-007,House of Delegates,27B,DEM,Michael A. Jackson,335,0,0,0,335
+Calvert,002-007,House of Delegates,27B,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-007,Cty Commission at Large,,REP,Earl Buddy Hance,754,0,0,0,754
+Calvert,002-007,Cty Commission at Large,,REP,Steve Weems,554,0,0,0,554
+Calvert,002-007,Cty Commission at Large,,DEM,Matt Bennett,380,0,0,0,380
+Calvert,002-007,Cty Commission at Large,,DEM,Greg Brown,237,0,0,0,237
+Calvert,002-007,Cty Commission at Large,,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,002-007,County Commissioner,1,REP,Mike Hart,707,0,0,0,707
+Calvert,002-007,County Commissioner,1,DEM,Tricia V. Powell,385,0,0,0,385
+Calvert,002-007,County Commissioner,1,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-007,County Commissioner,2,REP,Thomas E. Tim Hutchins,671,0,0,0,671
+Calvert,002-007,County Commissioner,2,DEM,Susie Hance-Wells,433,0,0,0,433
+Calvert,002-007,County Commissioner,2,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-007,County Commissioner,3,REP,Kelly D. McConkey,667,0,0,0,667
+Calvert,002-007,County Commissioner,3,DEM,Holly Heintz Budd,428,0,0,0,428
+Calvert,002-007,County Commissioner,3,BOT,Other Write-Ins,3,0,0,0,3
+Calvert,002-007,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,831,0,0,0,831
+Calvert,002-007,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,109,0,0,0,109
+Calvert,002-007,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,825,0,0,0,825
+Calvert,002-007,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,94,0,0,0,94
+Calvert,002-007,Treasurer,,REP,Nova Tracy-Soper,953,0,0,0,953
+Calvert,002-007,Treasurer,,BOT,Other Write-Ins,15,0,0,0,15
+Calvert,002-007,State's Attorney,,REP,Andrew S. Rappaport,944,0,0,0,944
+Calvert,002-007,State's Attorney,,BOT,Other Write-Ins,17,0,0,0,17
+Calvert,002-007,Clerk Circuit Court,,DEM,Kathy P. Smith,754,0,0,0,754
+Calvert,002-007,Clerk Circuit Court,,BOT,Other Write-Ins,26,0,0,0,26
+Calvert,002-007,Register of Wills,,REP,Mark S. Lynch,528,0,0,0,528
+Calvert,002-007,Register of Wills,,DEM,Margaret H. Phipps,563,0,0,0,563
+Calvert,002-007,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-007,Judge Orphans Court,,REP,Leslie M. Downs,706,0,0,0,706
+Calvert,002-007,Judge Orphans Court,,REP,Ted LeBlanc,586,0,0,0,586
+Calvert,002-007,Judge Orphans Court,,REP,Derek Sabedra,459,0,0,0,459
+Calvert,002-007,Judge Orphans Court,,DEM,Tammy Fowler,356,0,0,0,356
+Calvert,002-007,Judge Orphans Court,,DEM,Thomas M. Pelagatti,380,0,0,0,380
+Calvert,002-007,Judge Orphans Court,,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,002-007,Sheriff,,REP,Mike Evans,774,0,0,0,774
+Calvert,002-007,Sheriff,,DEM,Michael A. Hawkins,301,0,0,0,301
+Calvert,002-007,Sheriff,,BOT,Other Write-Ins,17,0,0,0,17
+Calvert,002-007,Board of Education At Large,,NON,Pamela L. Cousins,626,0,0,0,626
+Calvert,002-007,Board of Education At Large,,NON,William J. Bill Phalen,619,0,0,0,619
+Calvert,002-007,Board of Education At Large,,NON,Other Write-Ins,17,0,0,0,17
+Calvert,002-008,Governor / Lt. Governor,,REP,Larry Hogan,994,0,0,0,994
+Calvert,002-008,Governor / Lt. Governor,,DEM,Ben Jealous,242,0,0,0,242
+Calvert,002-008,Governor / Lt. Governor,,LIB,Shawn Quinn,9,0,0,0,9
+Calvert,002-008,Governor / Lt. Governor,,GRN,Ian Schlakman,1,0,0,0,1
+Calvert,002-008,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-008,Comptroller,,REP,Anjali Reed Phukan,634,0,0,0,634
+Calvert,002-008,Comptroller,,DEM,Peter Franchot,559,0,0,0,559
+Calvert,002-008,Comptroller,,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,002-008,Attorney General,,REP,Craig Wolf,755,0,0,0,755
+Calvert,002-008,Attorney General,,DEM,Brian E. Frosh,463,0,0,0,463
+Calvert,002-008,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-008,U.S. Senator,,REP,Tony Campbell,693,0,0,0,693
+Calvert,002-008,U.S. Senator,,DEM,Ben Cardin,487,0,0,0,487
+Calvert,002-008,U.S. Senator,,LIB,Arvin Vohra,8,0,0,0,8
+Calvert,002-008,U.S. Senator,,UNF,Neal Simon,46,0,0,0,46
+Calvert,002-008,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Calvert,002-008,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Calvert,002-008,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Calvert,002-008,U.S. Senator,,BOT,Other Write-Ins,3,0,0,0,3
+Calvert,002-008,Representative in Congress,5,REP,"William A. Devine, III",664,0,0,0,664
+Calvert,002-008,Representative in Congress,5,DEM,Steny H. Hoyer,534,0,0,0,534
+Calvert,002-008,Representative in Congress,5,LIB,Jacob Pulcher,15,0,0,0,15
+Calvert,002-008,Representative in Congress,5,GRN,Patrick J. Elder,17,0,0,0,17
+Calvert,002-008,Representative in Congress,5,REP,Johnny Rice,2,0,0,0,2
+Calvert,002-008,Representative in Congress,5,BOT,Other Write-Ins,3,0,0,0,3
+Calvert,002-008,State Senator,27,REP,Jesse Allen Peed,688,0,0,0,688
+Calvert,002-008,State Senator,27,DEM,"Thomas V. Mike Miller, Jr.",548,0,0,0,548
+Calvert,002-008,State Senator,27,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,002-008,House of Delegates,27C,REP,Mark N. Fisher,754,0,0,0,754
+Calvert,002-008,House of Delegates,27C,DEM,Jason T. Fowler,491,0,0,0,491
+Calvert,002-008,House of Delegates,27C,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-008,Cty Commission at Large,,REP,Earl Buddy Hance,770,0,0,0,770
+Calvert,002-008,Cty Commission at Large,,REP,Steve Weems,675,0,0,0,675
+Calvert,002-008,Cty Commission at Large,,DEM,Matt Bennett,392,0,0,0,392
+Calvert,002-008,Cty Commission at Large,,DEM,Greg Brown,391,0,0,0,391
+Calvert,002-008,Cty Commission at Large,,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,002-008,County Commissioner,1,REP,Mike Hart,737,0,0,0,737
+Calvert,002-008,County Commissioner,1,DEM,Tricia V. Powell,469,0,0,0,469
+Calvert,002-008,County Commissioner,1,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,002-008,County Commissioner,2,REP,Thomas E. Tim Hutchins,713,0,0,0,713
+Calvert,002-008,County Commissioner,2,DEM,Susie Hance-Wells,511,0,0,0,511
+Calvert,002-008,County Commissioner,2,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-008,County Commissioner,3,REP,Kelly D. McConkey,741,0,0,0,741
+Calvert,002-008,County Commissioner,3,DEM,Holly Heintz Budd,470,0,0,0,470
+Calvert,002-008,County Commissioner,3,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,002-008,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,906,0,0,0,906
+Calvert,002-008,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,131,0,0,0,131
+Calvert,002-008,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,886,0,0,0,886
+Calvert,002-008,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,121,0,0,0,121
+Calvert,002-008,Treasurer,,REP,Nova Tracy-Soper,994,0,0,0,994
+Calvert,002-008,Treasurer,,BOT,Other Write-Ins,20,0,0,0,20
+Calvert,002-008,State's Attorney,,REP,Andrew S. Rappaport,986,0,0,0,986
+Calvert,002-008,State's Attorney,,BOT,Other Write-Ins,21,0,0,0,21
+Calvert,002-008,Clerk Circuit Court,,DEM,Kathy P. Smith,875,0,0,0,875
+Calvert,002-008,Clerk Circuit Court,,BOT,Other Write-Ins,26,0,0,0,26
+Calvert,002-008,Register of Wills,,REP,Mark S. Lynch,616,0,0,0,616
+Calvert,002-008,Register of Wills,,DEM,Margaret H. Phipps,580,0,0,0,580
+Calvert,002-008,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,002-008,Judge Orphans Court,,REP,Leslie M. Downs,713,0,0,0,713
+Calvert,002-008,Judge Orphans Court,,REP,Ted LeBlanc,621,0,0,0,621
+Calvert,002-008,Judge Orphans Court,,REP,Derek Sabedra,470,0,0,0,470
+Calvert,002-008,Judge Orphans Court,,DEM,Tammy Fowler,452,0,0,0,452
+Calvert,002-008,Judge Orphans Court,,DEM,Thomas M. Pelagatti,505,0,0,0,505
+Calvert,002-008,Judge Orphans Court,,BOT,Other Write-Ins,6,0,0,0,6
+Calvert,002-008,Sheriff,,REP,Mike Evans,751,0,0,0,751
+Calvert,002-008,Sheriff,,DEM,Michael A. Hawkins,420,0,0,0,420
+Calvert,002-008,Sheriff,,BOT,Other Write-Ins,35,0,0,0,35
+Calvert,002-008,Board of Education At Large,,NON,Pamela L. Cousins,763,0,0,0,763
+Calvert,002-008,Board of Education At Large,,NON,William J. Bill Phalen,622,0,0,0,622
+Calvert,002-008,Board of Education At Large,,NON,Other Write-Ins,22,0,0,0,22
+Calvert,003-001,Governor / Lt. Governor,,REP,Larry Hogan,773,0,0,0,773
+Calvert,003-001,Governor / Lt. Governor,,DEM,Ben Jealous,244,0,0,0,244
+Calvert,003-001,Governor / Lt. Governor,,LIB,Shawn Quinn,9,0,0,0,9
+Calvert,003-001,Governor / Lt. Governor,,GRN,Ian Schlakman,9,0,0,0,9
+Calvert,003-001,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,003-001,Comptroller,,REP,Anjali Reed Phukan,470,0,0,0,470
+Calvert,003-001,Comptroller,,DEM,Peter Franchot,531,0,0,0,531
+Calvert,003-001,Comptroller,,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,003-001,Attorney General,,REP,Craig Wolf,570,0,0,0,570
+Calvert,003-001,Attorney General,,DEM,Brian E. Frosh,446,0,0,0,446
+Calvert,003-001,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,003-001,U.S. Senator,,REP,Tony Campbell,504,0,0,0,504
+Calvert,003-001,U.S. Senator,,DEM,Ben Cardin,460,0,0,0,460
+Calvert,003-001,U.S. Senator,,LIB,Arvin Vohra,18,0,0,0,18
+Calvert,003-001,U.S. Senator,,UNF,Neal Simon,49,0,0,0,49
+Calvert,003-001,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Calvert,003-001,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Calvert,003-001,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Calvert,003-001,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,003-001,Representative in Congress,5,REP,"William A. Devine, III",488,0,0,0,488
+Calvert,003-001,Representative in Congress,5,DEM,Steny H. Hoyer,495,0,0,0,495
+Calvert,003-001,Representative in Congress,5,LIB,Jacob Pulcher,28,0,0,0,28
+Calvert,003-001,Representative in Congress,5,GRN,Patrick J. Elder,19,0,0,0,19
+Calvert,003-001,Representative in Congress,5,REP,Johnny Rice,1,0,0,0,1
+Calvert,003-001,Representative in Congress,5,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,003-001,State Senator,27,REP,Jesse Allen Peed,499,0,0,0,499
+Calvert,003-001,State Senator,27,DEM,"Thomas V. Mike Miller, Jr.",531,0,0,0,531
+Calvert,003-001,State Senator,27,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,003-001,House of Delegates,27C,REP,Mark N. Fisher,563,0,0,0,563
+Calvert,003-001,House of Delegates,27C,DEM,Jason T. Fowler,472,0,0,0,472
+Calvert,003-001,House of Delegates,27C,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,003-001,Cty Commission at Large,,REP,Earl Buddy Hance,560,0,0,0,560
+Calvert,003-001,Cty Commission at Large,,REP,Steve Weems,466,0,0,0,466
+Calvert,003-001,Cty Commission at Large,,DEM,Matt Bennett,411,0,0,0,411
+Calvert,003-001,Cty Commission at Large,,DEM,Greg Brown,338,0,0,0,338
+Calvert,003-001,Cty Commission at Large,,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,003-001,County Commissioner,1,REP,Mike Hart,569,0,0,0,569
+Calvert,003-001,County Commissioner,1,DEM,Tricia V. Powell,439,0,0,0,439
+Calvert,003-001,County Commissioner,1,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,003-001,County Commissioner,2,REP,Thomas E. Tim Hutchins,536,0,0,0,536
+Calvert,003-001,County Commissioner,2,DEM,Susie Hance-Wells,468,0,0,0,468
+Calvert,003-001,County Commissioner,2,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,003-001,County Commissioner,3,REP,Kelly D. McConkey,553,0,0,0,553
+Calvert,003-001,County Commissioner,3,DEM,Holly Heintz Budd,448,0,0,0,448
+Calvert,003-001,County Commissioner,3,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,003-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,741,0,0,0,741
+Calvert,003-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,128,0,0,0,128
+Calvert,003-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,722,0,0,0,722
+Calvert,003-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,125,0,0,0,125
+Calvert,003-001,Treasurer,,REP,Nova Tracy-Soper,812,0,0,0,812
+Calvert,003-001,Treasurer,,BOT,Other Write-Ins,22,0,0,0,22
+Calvert,003-001,State's Attorney,,REP,Andrew S. Rappaport,809,0,0,0,809
+Calvert,003-001,State's Attorney,,BOT,Other Write-Ins,24,0,0,0,24
+Calvert,003-001,Clerk Circuit Court,,DEM,Kathy P. Smith,781,0,0,0,781
+Calvert,003-001,Clerk Circuit Court,,BOT,Other Write-Ins,24,0,0,0,24
+Calvert,003-001,Register of Wills,,REP,Mark S. Lynch,455,0,0,0,455
+Calvert,003-001,Register of Wills,,DEM,Margaret H. Phipps,565,0,0,0,565
+Calvert,003-001,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,003-001,Judge Orphans Court,,REP,Leslie M. Downs,560,0,0,0,560
+Calvert,003-001,Judge Orphans Court,,REP,Ted LeBlanc,459,0,0,0,459
+Calvert,003-001,Judge Orphans Court,,REP,Derek Sabedra,370,0,0,0,370
+Calvert,003-001,Judge Orphans Court,,DEM,Tammy Fowler,452,0,0,0,452
+Calvert,003-001,Judge Orphans Court,,DEM,Thomas M. Pelagatti,451,0,0,0,451
+Calvert,003-001,Judge Orphans Court,,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,003-001,Sheriff,,REP,Mike Evans,583,0,0,0,583
+Calvert,003-001,Sheriff,,DEM,Michael A. Hawkins,401,0,0,0,401
+Calvert,003-001,Sheriff,,BOT,Other Write-Ins,18,0,0,0,18
+Calvert,003-001,Board of Education At Large,,NON,Pamela L. Cousins,661,0,0,0,661
+Calvert,003-001,Board of Education At Large,,NON,William J. Bill Phalen,548,0,0,0,548
+Calvert,003-001,Board of Education At Large,,NON,Other Write-Ins,6,0,0,0,6
+Calvert,003-002,Governor / Lt. Governor,,REP,Larry Hogan,836,0,0,0,836
+Calvert,003-002,Governor / Lt. Governor,,DEM,Ben Jealous,289,0,0,0,289
+Calvert,003-002,Governor / Lt. Governor,,LIB,Shawn Quinn,11,0,0,0,11
+Calvert,003-002,Governor / Lt. Governor,,GRN,Ian Schlakman,2,0,0,0,2
+Calvert,003-002,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,003-002,Comptroller,,REP,Anjali Reed Phukan,500,0,0,0,500
+Calvert,003-002,Comptroller,,DEM,Peter Franchot,592,0,0,0,592
+Calvert,003-002,Comptroller,,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,003-002,Attorney General,,REP,Craig Wolf,588,0,0,0,588
+Calvert,003-002,Attorney General,,DEM,Brian E. Frosh,524,0,0,0,524
+Calvert,003-002,Attorney General,,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,003-002,U.S. Senator,,REP,Tony Campbell,539,0,0,0,539
+Calvert,003-002,U.S. Senator,,DEM,Ben Cardin,543,0,0,0,543
+Calvert,003-002,U.S. Senator,,LIB,Arvin Vohra,16,0,0,0,16
+Calvert,003-002,U.S. Senator,,UNF,Neal Simon,33,0,0,0,33
+Calvert,003-002,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Calvert,003-002,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Calvert,003-002,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Calvert,003-002,U.S. Senator,,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,003-002,Representative in Congress,5,REP,"William A. Devine, III",518,0,0,0,518
+Calvert,003-002,Representative in Congress,5,DEM,Steny H. Hoyer,574,0,0,0,574
+Calvert,003-002,Representative in Congress,5,LIB,Jacob Pulcher,19,0,0,0,19
+Calvert,003-002,Representative in Congress,5,GRN,Patrick J. Elder,17,0,0,0,17
+Calvert,003-002,Representative in Congress,5,REP,Johnny Rice,1,0,0,0,1
+Calvert,003-002,Representative in Congress,5,BOT,Other Write-Ins,3,0,0,0,3
+Calvert,003-002,State Senator,27,REP,Jesse Allen Peed,524,0,0,0,524
+Calvert,003-002,State Senator,27,DEM,"Thomas V. Mike Miller, Jr.",607,0,0,0,607
+Calvert,003-002,State Senator,27,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,003-002,House of Delegates,27C,REP,Mark N. Fisher,569,0,0,0,569
+Calvert,003-002,House of Delegates,27C,DEM,Jason T. Fowler,554,0,0,0,554
+Calvert,003-002,House of Delegates,27C,BOT,Other Write-Ins,4,0,0,0,4
+Calvert,003-002,Cty Commission at Large,,REP,Earl Buddy Hance,596,0,0,0,596
+Calvert,003-002,Cty Commission at Large,,REP,Steve Weems,471,0,0,0,471
+Calvert,003-002,Cty Commission at Large,,DEM,Matt Bennett,452,0,0,0,452
+Calvert,003-002,Cty Commission at Large,,DEM,Greg Brown,412,0,0,0,412
+Calvert,003-002,Cty Commission at Large,,BOT,Other Write-Ins,4,0,0,0,4
+Calvert,003-002,County Commissioner,1,REP,Mike Hart,575,0,0,0,575
+Calvert,003-002,County Commissioner,1,DEM,Tricia V. Powell,533,0,0,0,533
+Calvert,003-002,County Commissioner,1,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,003-002,County Commissioner,2,REP,Thomas E. Tim Hutchins,537,0,0,0,537
+Calvert,003-002,County Commissioner,2,DEM,Susie Hance-Wells,569,0,0,0,569
+Calvert,003-002,County Commissioner,2,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,003-002,County Commissioner,3,REP,Kelly D. McConkey,593,0,0,0,593
+Calvert,003-002,County Commissioner,3,DEM,Holly Heintz Budd,519,0,0,0,519
+Calvert,003-002,County Commissioner,3,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,003-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,788,0,0,0,788
+Calvert,003-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,148,0,0,0,148
+Calvert,003-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,774,0,0,0,774
+Calvert,003-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,124,0,0,0,124
+Calvert,003-002,Treasurer,,REP,Nova Tracy-Soper,865,0,0,0,865
+Calvert,003-002,Treasurer,,BOT,Other Write-Ins,22,0,0,0,22
+Calvert,003-002,State's Attorney,,REP,Andrew S. Rappaport,855,0,0,0,855
+Calvert,003-002,State's Attorney,,BOT,Other Write-Ins,25,0,0,0,25
+Calvert,003-002,Clerk Circuit Court,,DEM,Kathy P. Smith,829,0,0,0,829
+Calvert,003-002,Clerk Circuit Court,,BOT,Other Write-Ins,23,0,0,0,23
+Calvert,003-002,Register of Wills,,REP,Mark S. Lynch,479,0,0,0,479
+Calvert,003-002,Register of Wills,,DEM,Margaret H. Phipps,610,0,0,0,610
+Calvert,003-002,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,003-002,Judge Orphans Court,,REP,Leslie M. Downs,577,0,0,0,577
+Calvert,003-002,Judge Orphans Court,,REP,Ted LeBlanc,479,0,0,0,479
+Calvert,003-002,Judge Orphans Court,,REP,Derek Sabedra,363,0,0,0,363
+Calvert,003-002,Judge Orphans Court,,DEM,Tammy Fowler,497,0,0,0,497
+Calvert,003-002,Judge Orphans Court,,DEM,Thomas M. Pelagatti,485,0,0,0,485
+Calvert,003-002,Judge Orphans Court,,BOT,Other Write-Ins,6,0,0,0,6
+Calvert,003-002,Sheriff,,REP,Mike Evans,598,0,0,0,598
+Calvert,003-002,Sheriff,,DEM,Michael A. Hawkins,485,0,0,0,485
+Calvert,003-002,Sheriff,,BOT,Other Write-Ins,18,0,0,0,18
+Calvert,003-002,Board of Education At Large,,NON,Pamela L. Cousins,666,0,0,0,666
+Calvert,003-002,Board of Education At Large,,NON,William J. Bill Phalen,521,0,0,0,521
+Calvert,003-002,Board of Education At Large,,NON,Other Write-Ins,19,0,0,0,19
+Calvert,003-003,Governor / Lt. Governor,,REP,Larry Hogan,980,0,0,0,980
+Calvert,003-003,Governor / Lt. Governor,,DEM,Ben Jealous,253,0,0,0,253
+Calvert,003-003,Governor / Lt. Governor,,LIB,Shawn Quinn,10,0,0,0,10
+Calvert,003-003,Governor / Lt. Governor,,GRN,Ian Schlakman,1,0,0,0,1
+Calvert,003-003,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,003-003,Comptroller,,REP,Anjali Reed Phukan,603,0,0,0,603
+Calvert,003-003,Comptroller,,DEM,Peter Franchot,597,0,0,0,597
+Calvert,003-003,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,003-003,Attorney General,,REP,Craig Wolf,703,0,0,0,703
+Calvert,003-003,Attorney General,,DEM,Brian E. Frosh,513,0,0,0,513
+Calvert,003-003,Attorney General,,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,003-003,U.S. Senator,,REP,Tony Campbell,640,0,0,0,640
+Calvert,003-003,U.S. Senator,,DEM,Ben Cardin,535,0,0,0,535
+Calvert,003-003,U.S. Senator,,LIB,Arvin Vohra,18,0,0,0,18
+Calvert,003-003,U.S. Senator,,UNF,Neal Simon,33,0,0,0,33
+Calvert,003-003,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Calvert,003-003,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Calvert,003-003,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Calvert,003-003,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,003-003,Representative in Congress,5,REP,"William A. Devine, III",608,0,0,0,608
+Calvert,003-003,Representative in Congress,5,DEM,Steny H. Hoyer,594,0,0,0,594
+Calvert,003-003,Representative in Congress,5,LIB,Jacob Pulcher,20,0,0,0,20
+Calvert,003-003,Representative in Congress,5,GRN,Patrick J. Elder,11,0,0,0,11
+Calvert,003-003,Representative in Congress,5,REP,Johnny Rice,0,0,0,0,0
+Calvert,003-003,Representative in Congress,5,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,003-003,State Senator,27,REP,Jesse Allen Peed,639,0,0,0,639
+Calvert,003-003,State Senator,27,DEM,"Thomas V. Mike Miller, Jr.",596,0,0,0,596
+Calvert,003-003,State Senator,27,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,003-003,House of Delegates,27B,REP,Michael A. Thomas,722,0,0,0,722
+Calvert,003-003,House of Delegates,27B,DEM,Michael A. Jackson,493,0,0,0,493
+Calvert,003-003,House of Delegates,27B,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,003-003,Cty Commission at Large,,REP,Earl Buddy Hance,691,0,0,0,691
+Calvert,003-003,Cty Commission at Large,,REP,Steve Weems,554,0,0,0,554
+Calvert,003-003,Cty Commission at Large,,DEM,Matt Bennett,496,0,0,0,496
+Calvert,003-003,Cty Commission at Large,,DEM,Greg Brown,372,0,0,0,372
+Calvert,003-003,Cty Commission at Large,,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,003-003,County Commissioner,1,REP,Mike Hart,679,0,0,0,679
+Calvert,003-003,County Commissioner,1,DEM,Tricia V. Powell,526,0,0,0,526
+Calvert,003-003,County Commissioner,1,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,003-003,County Commissioner,2,REP,Thomas E. Tim Hutchins,631,0,0,0,631
+Calvert,003-003,County Commissioner,2,DEM,Susie Hance-Wells,567,0,0,0,567
+Calvert,003-003,County Commissioner,2,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,003-003,County Commissioner,3,REP,Kelly D. McConkey,659,0,0,0,659
+Calvert,003-003,County Commissioner,3,DEM,Holly Heintz Budd,538,0,0,0,538
+Calvert,003-003,County Commissioner,3,BOT,Other Write-Ins,4,0,0,0,4
+Calvert,003-003,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,895,0,0,0,895
+Calvert,003-003,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,131,0,0,0,131
+Calvert,003-003,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,877,0,0,0,877
+Calvert,003-003,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,121,0,0,0,121
+Calvert,003-003,Treasurer,,REP,Nova Tracy-Soper,990,0,0,0,990
+Calvert,003-003,Treasurer,,BOT,Other Write-Ins,18,0,0,0,18
+Calvert,003-003,State's Attorney,,REP,Andrew S. Rappaport,959,0,0,0,959
+Calvert,003-003,State's Attorney,,BOT,Other Write-Ins,23,0,0,0,23
+Calvert,003-003,Clerk Circuit Court,,DEM,Kathy P. Smith,897,0,0,0,897
+Calvert,003-003,Clerk Circuit Court,,BOT,Other Write-Ins,32,0,0,0,32
+Calvert,003-003,Register of Wills,,REP,Mark S. Lynch,542,0,0,0,542
+Calvert,003-003,Register of Wills,,DEM,Margaret H. Phipps,632,0,0,0,632
+Calvert,003-003,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,003-003,Judge Orphans Court,,REP,Leslie M. Downs,681,0,0,0,681
+Calvert,003-003,Judge Orphans Court,,REP,Ted LeBlanc,577,0,0,0,577
+Calvert,003-003,Judge Orphans Court,,REP,Derek Sabedra,462,0,0,0,462
+Calvert,003-003,Judge Orphans Court,,DEM,Tammy Fowler,482,0,0,0,482
+Calvert,003-003,Judge Orphans Court,,DEM,Thomas M. Pelagatti,471,0,0,0,471
+Calvert,003-003,Judge Orphans Court,,BOT,Other Write-Ins,6,0,0,0,6
+Calvert,003-003,Sheriff,,REP,Mike Evans,758,0,0,0,758
+Calvert,003-003,Sheriff,,DEM,Michael A. Hawkins,452,0,0,0,452
+Calvert,003-003,Sheriff,,BOT,Other Write-Ins,13,0,0,0,13
+Calvert,003-003,Board of Education At Large,,NON,Pamela L. Cousins,791,0,0,0,791
+Calvert,003-003,Board of Education At Large,,NON,William J. Bill Phalen,648,0,0,0,648
+Calvert,003-003,Board of Education At Large,,NON,Other Write-Ins,18,0,0,0,18
+Calvert,003-004,Governor / Lt. Governor,,REP,Larry Hogan,1004,0,0,0,1004
+Calvert,003-004,Governor / Lt. Governor,,DEM,Ben Jealous,221,0,0,0,221
+Calvert,003-004,Governor / Lt. Governor,,LIB,Shawn Quinn,12,0,0,0,12
+Calvert,003-004,Governor / Lt. Governor,,GRN,Ian Schlakman,1,0,0,0,1
+Calvert,003-004,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,003-004,Comptroller,,REP,Anjali Reed Phukan,608,0,0,0,608
+Calvert,003-004,Comptroller,,DEM,Peter Franchot,582,0,0,0,582
+Calvert,003-004,Comptroller,,BOT,Other Write-Ins,3,0,0,0,3
+Calvert,003-004,Attorney General,,REP,Craig Wolf,746,0,0,0,746
+Calvert,003-004,Attorney General,,DEM,Brian E. Frosh,457,0,0,0,457
+Calvert,003-004,Attorney General,,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,003-004,U.S. Senator,,REP,Tony Campbell,678,0,0,0,678
+Calvert,003-004,U.S. Senator,,DEM,Ben Cardin,474,0,0,0,474
+Calvert,003-004,U.S. Senator,,LIB,Arvin Vohra,22,0,0,0,22
+Calvert,003-004,U.S. Senator,,UNF,Neal Simon,44,0,0,0,44
+Calvert,003-004,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Calvert,003-004,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Calvert,003-004,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Calvert,003-004,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,003-004,Representative in Congress,5,REP,"William A. Devine, III",650,0,0,0,650
+Calvert,003-004,Representative in Congress,5,DEM,Steny H. Hoyer,535,0,0,0,535
+Calvert,003-004,Representative in Congress,5,LIB,Jacob Pulcher,31,0,0,0,31
+Calvert,003-004,Representative in Congress,5,GRN,Patrick J. Elder,15,0,0,0,15
+Calvert,003-004,Representative in Congress,5,REP,Johnny Rice,1,0,0,0,1
+Calvert,003-004,Representative in Congress,5,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,003-004,State Senator,27,REP,Jesse Allen Peed,669,0,0,0,669
+Calvert,003-004,State Senator,27,DEM,"Thomas V. Mike Miller, Jr.",560,0,0,0,560
+Calvert,003-004,State Senator,27,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,003-004,House of Delegates,27C,REP,Mark N. Fisher,766,0,0,0,766
+Calvert,003-004,House of Delegates,27C,DEM,Jason T. Fowler,463,0,0,0,463
+Calvert,003-004,House of Delegates,27C,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,003-004,Cty Commission at Large,,REP,Earl Buddy Hance,735,0,0,0,735
+Calvert,003-004,Cty Commission at Large,,REP,Steve Weems,530,0,0,0,530
+Calvert,003-004,Cty Commission at Large,,DEM,Matt Bennett,432,0,0,0,432
+Calvert,003-004,Cty Commission at Large,,DEM,Greg Brown,327,0,0,0,327
+Calvert,003-004,Cty Commission at Large,,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,003-004,County Commissioner,1,REP,Mike Hart,733,0,0,0,733
+Calvert,003-004,County Commissioner,1,DEM,Tricia V. Powell,468,0,0,0,468
+Calvert,003-004,County Commissioner,1,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,003-004,County Commissioner,2,REP,Thomas E. Tim Hutchins,713,0,0,0,713
+Calvert,003-004,County Commissioner,2,DEM,Susie Hance-Wells,484,0,0,0,484
+Calvert,003-004,County Commissioner,2,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,003-004,County Commissioner,3,REP,Kelly D. McConkey,754,0,0,0,754
+Calvert,003-004,County Commissioner,3,DEM,Holly Heintz Budd,451,0,0,0,451
+Calvert,003-004,County Commissioner,3,BOT,Other Write-Ins,5,0,0,0,5
+Calvert,003-004,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,917,0,0,0,917
+Calvert,003-004,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,144,0,0,0,144
+Calvert,003-004,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,918,0,0,0,918
+Calvert,003-004,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,127,0,0,0,127
+Calvert,003-004,Treasurer,,REP,Nova Tracy-Soper,1016,0,0,0,1016
+Calvert,003-004,Treasurer,,BOT,Other Write-Ins,18,0,0,0,18
+Calvert,003-004,State's Attorney,,REP,Andrew S. Rappaport,1012,0,0,0,1012
+Calvert,003-004,State's Attorney,,BOT,Other Write-Ins,23,0,0,0,23
+Calvert,003-004,Clerk Circuit Court,,DEM,Kathy P. Smith,883,0,0,0,883
+Calvert,003-004,Clerk Circuit Court,,BOT,Other Write-Ins,33,0,0,0,33
+Calvert,003-004,Register of Wills,,REP,Mark S. Lynch,574,0,0,0,574
+Calvert,003-004,Register of Wills,,DEM,Margaret H. Phipps,616,0,0,0,616
+Calvert,003-004,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,003-004,Judge Orphans Court,,REP,Leslie M. Downs,702,0,0,0,702
+Calvert,003-004,Judge Orphans Court,,REP,Ted LeBlanc,585,0,0,0,585
+Calvert,003-004,Judge Orphans Court,,REP,Derek Sabedra,461,0,0,0,461
+Calvert,003-004,Judge Orphans Court,,DEM,Tammy Fowler,459,0,0,0,459
+Calvert,003-004,Judge Orphans Court,,DEM,Thomas M. Pelagatti,453,0,0,0,453
+Calvert,003-004,Judge Orphans Court,,BOT,Other Write-Ins,4,0,0,0,4
+Calvert,003-004,Sheriff,,REP,Mike Evans,752,0,0,0,752
+Calvert,003-004,Sheriff,,DEM,Michael A. Hawkins,415,0,0,0,415
+Calvert,003-004,Sheriff,,BOT,Other Write-Ins,29,0,0,0,29
+Calvert,003-004,Board of Education At Large,,NON,Pamela L. Cousins,730,0,0,0,730
+Calvert,003-004,Board of Education At Large,,NON,William J. Bill Phalen,681,0,0,0,681
+Calvert,003-004,Board of Education At Large,,NON,Other Write-Ins,14,0,0,0,14
+Calvert,003-005,Governor / Lt. Governor,,REP,Larry Hogan,982,0,0,0,982
+Calvert,003-005,Governor / Lt. Governor,,DEM,Ben Jealous,307,0,0,0,307
+Calvert,003-005,Governor / Lt. Governor,,LIB,Shawn Quinn,5,0,0,0,5
+Calvert,003-005,Governor / Lt. Governor,,GRN,Ian Schlakman,4,0,0,0,4
+Calvert,003-005,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,003-005,Comptroller,,REP,Anjali Reed Phukan,602,0,0,0,602
+Calvert,003-005,Comptroller,,DEM,Peter Franchot,658,0,0,0,658
+Calvert,003-005,Comptroller,,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,003-005,Attorney General,,REP,Craig Wolf,704,0,0,0,704
+Calvert,003-005,Attorney General,,DEM,Brian E. Frosh,557,0,0,0,557
+Calvert,003-005,Attorney General,,BOT,Other Write-Ins,4,0,0,0,4
+Calvert,003-005,U.S. Senator,,REP,Tony Campbell,653,0,0,0,653
+Calvert,003-005,U.S. Senator,,DEM,Ben Cardin,585,0,0,0,585
+Calvert,003-005,U.S. Senator,,LIB,Arvin Vohra,9,0,0,0,9
+Calvert,003-005,U.S. Senator,,UNF,Neal Simon,39,0,0,0,39
+Calvert,003-005,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Calvert,003-005,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Calvert,003-005,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Calvert,003-005,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,003-005,Representative in Congress,5,REP,"William A. Devine, III",632,0,0,0,632
+Calvert,003-005,Representative in Congress,5,DEM,Steny H. Hoyer,636,0,0,0,636
+Calvert,003-005,Representative in Congress,5,LIB,Jacob Pulcher,15,0,0,0,15
+Calvert,003-005,Representative in Congress,5,GRN,Patrick J. Elder,8,0,0,0,8
+Calvert,003-005,Representative in Congress,5,REP,Johnny Rice,0,0,0,0,0
+Calvert,003-005,Representative in Congress,5,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,003-005,State Senator,27,REP,Jesse Allen Peed,631,0,0,0,631
+Calvert,003-005,State Senator,27,DEM,"Thomas V. Mike Miller, Jr.",654,0,0,0,654
+Calvert,003-005,State Senator,27,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,003-005,House of Delegates,27B,REP,Michael A. Thomas,755,0,0,0,755
+Calvert,003-005,House of Delegates,27B,DEM,Michael A. Jackson,519,0,0,0,519
+Calvert,003-005,House of Delegates,27B,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,003-005,Cty Commission at Large,,REP,Earl Buddy Hance,699,0,0,0,699
+Calvert,003-005,Cty Commission at Large,,REP,Steve Weems,526,0,0,0,526
+Calvert,003-005,Cty Commission at Large,,DEM,Matt Bennett,496,0,0,0,496
+Calvert,003-005,Cty Commission at Large,,DEM,Greg Brown,415,0,0,0,415
+Calvert,003-005,Cty Commission at Large,,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,003-005,County Commissioner,1,REP,Mike Hart,692,0,0,0,692
+Calvert,003-005,County Commissioner,1,DEM,Tricia V. Powell,552,0,0,0,552
+Calvert,003-005,County Commissioner,1,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,003-005,County Commissioner,2,REP,Thomas E. Tim Hutchins,669,0,0,0,669
+Calvert,003-005,County Commissioner,2,DEM,Susie Hance-Wells,586,0,0,0,586
+Calvert,003-005,County Commissioner,2,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,003-005,County Commissioner,3,REP,Kelly D. McConkey,669,0,0,0,669
+Calvert,003-005,County Commissioner,3,DEM,Holly Heintz Budd,581,0,0,0,581
+Calvert,003-005,County Commissioner,3,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,003-005,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,973,0,0,0,973
+Calvert,003-005,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,136,0,0,0,136
+Calvert,003-005,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,948,0,0,0,948
+Calvert,003-005,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,129,0,0,0,129
+Calvert,003-005,Treasurer,,REP,Nova Tracy-Soper,1016,0,0,0,1016
+Calvert,003-005,Treasurer,,BOT,Other Write-Ins,24,0,0,0,24
+Calvert,003-005,State's Attorney,,REP,Andrew S. Rappaport,995,0,0,0,995
+Calvert,003-005,State's Attorney,,BOT,Other Write-Ins,28,0,0,0,28
+Calvert,003-005,Clerk Circuit Court,,DEM,Kathy P. Smith,948,0,0,0,948
+Calvert,003-005,Clerk Circuit Court,,BOT,Other Write-Ins,31,0,0,0,31
+Calvert,003-005,Register of Wills,,REP,Mark S. Lynch,561,0,0,0,561
+Calvert,003-005,Register of Wills,,DEM,Margaret H. Phipps,687,0,0,0,687
+Calvert,003-005,Register of Wills,,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,003-005,Judge Orphans Court,,REP,Leslie M. Downs,690,0,0,0,690
+Calvert,003-005,Judge Orphans Court,,REP,Ted LeBlanc,554,0,0,0,554
+Calvert,003-005,Judge Orphans Court,,REP,Derek Sabedra,432,0,0,0,432
+Calvert,003-005,Judge Orphans Court,,DEM,Tammy Fowler,545,0,0,0,545
+Calvert,003-005,Judge Orphans Court,,DEM,Thomas M. Pelagatti,507,0,0,0,507
+Calvert,003-005,Judge Orphans Court,,BOT,Other Write-Ins,8,0,0,0,8
+Calvert,003-005,Sheriff,,REP,Mike Evans,755,0,0,0,755
+Calvert,003-005,Sheriff,,DEM,Michael A. Hawkins,499,0,0,0,499
+Calvert,003-005,Sheriff,,BOT,Other Write-Ins,16,0,0,0,16
+Calvert,003-005,Board of Education At Large,,NON,Pamela L. Cousins,791,0,0,0,791
+Calvert,003-005,Board of Education At Large,,NON,William J. Bill Phalen,698,0,0,0,698
+Calvert,003-005,Board of Education At Large,,NON,Other Write-Ins,15,0,0,0,15
+Calvert,003-006,Governor / Lt. Governor,,REP,Larry Hogan,1087,0,0,0,1087
+Calvert,003-006,Governor / Lt. Governor,,DEM,Ben Jealous,200,0,0,0,200
+Calvert,003-006,Governor / Lt. Governor,,LIB,Shawn Quinn,11,0,0,0,11
+Calvert,003-006,Governor / Lt. Governor,,GRN,Ian Schlakman,4,0,0,0,4
+Calvert,003-006,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,003-006,Comptroller,,REP,Anjali Reed Phukan,691,0,0,0,691
+Calvert,003-006,Comptroller,,DEM,Peter Franchot,560,0,0,0,560
+Calvert,003-006,Comptroller,,BOT,Other Write-Ins,4,0,0,0,4
+Calvert,003-006,Attorney General,,REP,Craig Wolf,834,0,0,0,834
+Calvert,003-006,Attorney General,,DEM,Brian E. Frosh,437,0,0,0,437
+Calvert,003-006,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,003-006,U.S. Senator,,REP,Tony Campbell,777,0,0,0,777
+Calvert,003-006,U.S. Senator,,DEM,Ben Cardin,467,0,0,0,467
+Calvert,003-006,U.S. Senator,,LIB,Arvin Vohra,17,0,0,0,17
+Calvert,003-006,U.S. Senator,,UNF,Neal Simon,33,0,0,0,33
+Calvert,003-006,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Calvert,003-006,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Calvert,003-006,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Calvert,003-006,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,003-006,Representative in Congress,5,REP,"William A. Devine, III",754,0,0,0,754
+Calvert,003-006,Representative in Congress,5,DEM,Steny H. Hoyer,500,0,0,0,500
+Calvert,003-006,Representative in Congress,5,LIB,Jacob Pulcher,23,0,0,0,23
+Calvert,003-006,Representative in Congress,5,GRN,Patrick J. Elder,12,0,0,0,12
+Calvert,003-006,Representative in Congress,5,REP,Johnny Rice,1,0,0,0,1
+Calvert,003-006,Representative in Congress,5,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,003-006,State Senator,27,REP,Jesse Allen Peed,736,0,0,0,736
+Calvert,003-006,State Senator,27,DEM,"Thomas V. Mike Miller, Jr.",558,0,0,0,558
+Calvert,003-006,State Senator,27,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,003-006,House of Delegates,27B,REP,Michael A. Thomas,882,0,0,0,882
+Calvert,003-006,House of Delegates,27B,DEM,Michael A. Jackson,398,0,0,0,398
+Calvert,003-006,House of Delegates,27B,BOT,Other Write-Ins,3,0,0,0,3
+Calvert,003-006,Cty Commission at Large,,REP,Earl Buddy Hance,822,0,0,0,822
+Calvert,003-006,Cty Commission at Large,,REP,Steve Weems,540,0,0,0,540
+Calvert,003-006,Cty Commission at Large,,DEM,Matt Bennett,504,0,0,0,504
+Calvert,003-006,Cty Commission at Large,,DEM,Greg Brown,265,0,0,0,265
+Calvert,003-006,Cty Commission at Large,,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,003-006,County Commissioner,1,REP,Mike Hart,754,0,0,0,754
+Calvert,003-006,County Commissioner,1,DEM,Tricia V. Powell,495,0,0,0,495
+Calvert,003-006,County Commissioner,1,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,003-006,County Commissioner,2,REP,Thomas E. Tim Hutchins,699,0,0,0,699
+Calvert,003-006,County Commissioner,2,DEM,Susie Hance-Wells,548,0,0,0,548
+Calvert,003-006,County Commissioner,2,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,003-006,County Commissioner,3,REP,Kelly D. McConkey,666,0,0,0,666
+Calvert,003-006,County Commissioner,3,DEM,Holly Heintz Budd,582,0,0,0,582
+Calvert,003-006,County Commissioner,3,BOT,Other Write-Ins,4,0,0,0,4
+Calvert,003-006,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,935,0,0,0,935
+Calvert,003-006,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,127,0,0,0,127
+Calvert,003-006,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,912,0,0,0,912
+Calvert,003-006,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,117,0,0,0,117
+Calvert,003-006,Treasurer,,REP,Nova Tracy-Soper,1073,0,0,0,1073
+Calvert,003-006,Treasurer,,BOT,Other Write-Ins,17,0,0,0,17
+Calvert,003-006,State's Attorney,,REP,Andrew S. Rappaport,1056,0,0,0,1056
+Calvert,003-006,State's Attorney,,BOT,Other Write-Ins,22,0,0,0,22
+Calvert,003-006,Clerk Circuit Court,,DEM,Kathy P. Smith,888,0,0,0,888
+Calvert,003-006,Clerk Circuit Court,,BOT,Other Write-Ins,28,0,0,0,28
+Calvert,003-006,Register of Wills,,REP,Mark S. Lynch,614,0,0,0,614
+Calvert,003-006,Register of Wills,,DEM,Margaret H. Phipps,636,0,0,0,636
+Calvert,003-006,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,003-006,Judge Orphans Court,,REP,Leslie M. Downs,762,0,0,0,762
+Calvert,003-006,Judge Orphans Court,,REP,Ted LeBlanc,626,0,0,0,626
+Calvert,003-006,Judge Orphans Court,,REP,Derek Sabedra,504,0,0,0,504
+Calvert,003-006,Judge Orphans Court,,DEM,Tammy Fowler,450,0,0,0,450
+Calvert,003-006,Judge Orphans Court,,DEM,Thomas M. Pelagatti,423,0,0,0,423
+Calvert,003-006,Judge Orphans Court,,BOT,Other Write-Ins,6,0,0,0,6
+Calvert,003-006,Sheriff,,REP,Mike Evans,855,0,0,0,855
+Calvert,003-006,Sheriff,,DEM,Michael A. Hawkins,394,0,0,0,394
+Calvert,003-006,Sheriff,,BOT,Other Write-Ins,9,0,0,0,9
+Calvert,003-006,Board of Education At Large,,NON,Pamela L. Cousins,756,0,0,0,756
+Calvert,003-006,Board of Education At Large,,NON,William J. Bill Phalen,684,0,0,0,684
+Calvert,003-006,Board of Education At Large,,NON,Other Write-Ins,17,0,0,0,17
+Calvert,003-007,Governor / Lt. Governor,,REP,Larry Hogan,1142,0,0,0,1142
+Calvert,003-007,Governor / Lt. Governor,,DEM,Ben Jealous,216,0,0,0,216
+Calvert,003-007,Governor / Lt. Governor,,LIB,Shawn Quinn,7,0,0,0,7
+Calvert,003-007,Governor / Lt. Governor,,GRN,Ian Schlakman,6,0,0,0,6
+Calvert,003-007,Governor / Lt. Governor,,BOT,Other Write-Ins,4,0,0,0,4
+Calvert,003-007,Comptroller,,REP,Anjali Reed Phukan,720,0,0,0,720
+Calvert,003-007,Comptroller,,DEM,Peter Franchot,602,0,0,0,602
+Calvert,003-007,Comptroller,,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,003-007,Attorney General,,REP,Craig Wolf,866,0,0,0,866
+Calvert,003-007,Attorney General,,DEM,Brian E. Frosh,480,0,0,0,480
+Calvert,003-007,Attorney General,,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,003-007,U.S. Senator,,REP,Tony Campbell,800,0,0,0,800
+Calvert,003-007,U.S. Senator,,DEM,Ben Cardin,509,0,0,0,509
+Calvert,003-007,U.S. Senator,,LIB,Arvin Vohra,16,0,0,0,16
+Calvert,003-007,U.S. Senator,,UNF,Neal Simon,36,0,0,0,36
+Calvert,003-007,U.S. Senator,,DEM,Lih Young,1,0,0,0,1
+Calvert,003-007,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Calvert,003-007,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Calvert,003-007,U.S. Senator,,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,003-007,Representative in Congress,5,REP,"William A. Devine, III",755,0,0,0,755
+Calvert,003-007,Representative in Congress,5,DEM,Steny H. Hoyer,574,0,0,0,574
+Calvert,003-007,Representative in Congress,5,LIB,Jacob Pulcher,21,0,0,0,21
+Calvert,003-007,Representative in Congress,5,GRN,Patrick J. Elder,17,0,0,0,17
+Calvert,003-007,Representative in Congress,5,REP,Johnny Rice,0,0,0,0,0
+Calvert,003-007,Representative in Congress,5,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,003-007,State Senator,27,REP,Jesse Allen Peed,780,0,0,0,780
+Calvert,003-007,State Senator,27,DEM,"Thomas V. Mike Miller, Jr.",581,0,0,0,581
+Calvert,003-007,State Senator,27,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,003-007,House of Delegates,27B,REP,Michael A. Thomas,881,0,0,0,881
+Calvert,003-007,House of Delegates,27B,DEM,Michael A. Jackson,454,0,0,0,454
+Calvert,003-007,House of Delegates,27B,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,003-007,Cty Commission at Large,,REP,Earl Buddy Hance,821,0,0,0,821
+Calvert,003-007,Cty Commission at Large,,REP,Steve Weems,619,0,0,0,619
+Calvert,003-007,Cty Commission at Large,,DEM,Matt Bennett,526,0,0,0,526
+Calvert,003-007,Cty Commission at Large,,DEM,Greg Brown,347,0,0,0,347
+Calvert,003-007,Cty Commission at Large,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,003-007,County Commissioner,1,REP,Mike Hart,800,0,0,0,800
+Calvert,003-007,County Commissioner,1,DEM,Tricia V. Powell,523,0,0,0,523
+Calvert,003-007,County Commissioner,1,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,003-007,County Commissioner,2,REP,Thomas E. Tim Hutchins,782,0,0,0,782
+Calvert,003-007,County Commissioner,2,DEM,Susie Hance-Wells,543,0,0,0,543
+Calvert,003-007,County Commissioner,2,BOT,Other Write-Ins,3,0,0,0,3
+Calvert,003-007,County Commissioner,3,REP,Kelly D. McConkey,757,0,0,0,757
+Calvert,003-007,County Commissioner,3,DEM,Holly Heintz Budd,569,0,0,0,569
+Calvert,003-007,County Commissioner,3,BOT,Other Write-Ins,4,0,0,0,4
+Calvert,003-007,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,953,0,0,0,953
+Calvert,003-007,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,137,0,0,0,137
+Calvert,003-007,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,934,0,0,0,934
+Calvert,003-007,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,127,0,0,0,127
+Calvert,003-007,Treasurer,,REP,Nova Tracy-Soper,1087,0,0,0,1087
+Calvert,003-007,Treasurer,,BOT,Other Write-Ins,27,0,0,0,27
+Calvert,003-007,State's Attorney,,REP,Andrew S. Rappaport,1081,0,0,0,1081
+Calvert,003-007,State's Attorney,,BOT,Other Write-Ins,33,0,0,0,33
+Calvert,003-007,Clerk Circuit Court,,DEM,Kathy P. Smith,926,0,0,0,926
+Calvert,003-007,Clerk Circuit Court,,BOT,Other Write-Ins,28,0,0,0,28
+Calvert,003-007,Register of Wills,,REP,Mark S. Lynch,679,0,0,0,679
+Calvert,003-007,Register of Wills,,DEM,Margaret H. Phipps,634,0,0,0,634
+Calvert,003-007,Register of Wills,,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,003-007,Judge Orphans Court,,REP,Leslie M. Downs,795,0,0,0,795
+Calvert,003-007,Judge Orphans Court,,REP,Ted LeBlanc,680,0,0,0,680
+Calvert,003-007,Judge Orphans Court,,REP,Derek Sabedra,562,0,0,0,562
+Calvert,003-007,Judge Orphans Court,,DEM,Tammy Fowler,483,0,0,0,483
+Calvert,003-007,Judge Orphans Court,,DEM,Thomas M. Pelagatti,468,0,0,0,468
+Calvert,003-007,Judge Orphans Court,,BOT,Other Write-Ins,13,0,0,0,13
+Calvert,003-007,Sheriff,,REP,Mike Evans,918,0,0,0,918
+Calvert,003-007,Sheriff,,DEM,Michael A. Hawkins,399,0,0,0,399
+Calvert,003-007,Sheriff,,BOT,Other Write-Ins,13,0,0,0,13
+Calvert,003-007,Board of Education At Large,,NON,Pamela L. Cousins,773,0,0,0,773
+Calvert,003-007,Board of Education At Large,,NON,William J. Bill Phalen,703,0,0,0,703
+Calvert,003-007,Board of Education At Large,,NON,Other Write-Ins,21,0,0,0,21
+Calvert,003-008,Governor / Lt. Governor,,REP,Larry Hogan,1180,0,0,0,1180
+Calvert,003-008,Governor / Lt. Governor,,DEM,Ben Jealous,381,0,0,0,381
+Calvert,003-008,Governor / Lt. Governor,,LIB,Shawn Quinn,10,0,0,0,10
+Calvert,003-008,Governor / Lt. Governor,,GRN,Ian Schlakman,6,0,0,0,6
+Calvert,003-008,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,003-008,Comptroller,,REP,Anjali Reed Phukan,682,0,0,0,682
+Calvert,003-008,Comptroller,,DEM,Peter Franchot,840,0,0,0,840
+Calvert,003-008,Comptroller,,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,003-008,Attorney General,,REP,Craig Wolf,807,0,0,0,807
+Calvert,003-008,Attorney General,,DEM,Brian E. Frosh,737,0,0,0,737
+Calvert,003-008,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,003-008,U.S. Senator,,REP,Tony Campbell,723,0,0,0,723
+Calvert,003-008,U.S. Senator,,DEM,Ben Cardin,780,0,0,0,780
+Calvert,003-008,U.S. Senator,,LIB,Arvin Vohra,27,0,0,0,27
+Calvert,003-008,U.S. Senator,,UNF,Neal Simon,37,0,0,0,37
+Calvert,003-008,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Calvert,003-008,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Calvert,003-008,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Calvert,003-008,U.S. Senator,,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,003-008,Representative in Congress,5,REP,"William A. Devine, III",670,0,0,0,670
+Calvert,003-008,Representative in Congress,5,DEM,Steny H. Hoyer,842,0,0,0,842
+Calvert,003-008,Representative in Congress,5,LIB,Jacob Pulcher,36,0,0,0,36
+Calvert,003-008,Representative in Congress,5,GRN,Patrick J. Elder,18,0,0,0,18
+Calvert,003-008,Representative in Congress,5,REP,Johnny Rice,0,0,0,0,0
+Calvert,003-008,Representative in Congress,5,BOT,Other Write-Ins,3,0,0,0,3
+Calvert,003-008,State Senator,27,REP,Jesse Allen Peed,719,0,0,0,719
+Calvert,003-008,State Senator,27,DEM,"Thomas V. Mike Miller, Jr.",851,0,0,0,851
+Calvert,003-008,State Senator,27,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,003-008,House of Delegates,27C,REP,Mark N. Fisher,813,0,0,0,813
+Calvert,003-008,House of Delegates,27C,DEM,Jason T. Fowler,765,0,0,0,765
+Calvert,003-008,House of Delegates,27C,BOT,Other Write-Ins,0,0,0,0,0
+Calvert,003-008,Cty Commission at Large,,REP,Earl Buddy Hance,823,0,0,0,823
+Calvert,003-008,Cty Commission at Large,,REP,Steve Weems,625,0,0,0,625
+Calvert,003-008,Cty Commission at Large,,DEM,Matt Bennett,697,0,0,0,697
+Calvert,003-008,Cty Commission at Large,,DEM,Greg Brown,604,0,0,0,604
+Calvert,003-008,Cty Commission at Large,,BOT,Other Write-Ins,3,0,0,0,3
+Calvert,003-008,County Commissioner,1,REP,Mike Hart,777,0,0,0,777
+Calvert,003-008,County Commissioner,1,DEM,Tricia V. Powell,750,0,0,0,750
+Calvert,003-008,County Commissioner,1,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,003-008,County Commissioner,2,REP,Thomas E. Tim Hutchins,790,0,0,0,790
+Calvert,003-008,County Commissioner,2,DEM,Susie Hance-Wells,744,0,0,0,744
+Calvert,003-008,County Commissioner,2,BOT,Other Write-Ins,1,0,0,0,1
+Calvert,003-008,County Commissioner,3,REP,Kelly D. McConkey,841,0,0,0,841
+Calvert,003-008,County Commissioner,3,DEM,Holly Heintz Budd,700,0,0,0,700
+Calvert,003-008,County Commissioner,3,BOT,Other Write-Ins,2,0,0,0,2
+Calvert,003-008,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,1102,0,0,0,1102
+Calvert,003-008,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,220,0,0,0,220
+Calvert,003-008,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,1092,0,0,0,1092
+Calvert,003-008,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,203,0,0,0,203
+Calvert,003-008,Treasurer,,REP,Nova Tracy-Soper,1203,0,0,0,1203
+Calvert,003-008,Treasurer,,BOT,Other Write-Ins,40,0,0,0,40
+Calvert,003-008,State's Attorney,,REP,Andrew S. Rappaport,1216,0,0,0,1216
+Calvert,003-008,State's Attorney,,BOT,Other Write-Ins,41,0,0,0,41
+Calvert,003-008,Clerk Circuit Court,,DEM,Kathy P. Smith,1156,0,0,0,1156
+Calvert,003-008,Clerk Circuit Court,,BOT,Other Write-Ins,49,0,0,0,49
+Calvert,003-008,Register of Wills,,REP,Mark S. Lynch,695,0,0,0,695
+Calvert,003-008,Register of Wills,,DEM,Margaret H. Phipps,824,0,0,0,824
+Calvert,003-008,Register of Wills,,BOT,Other Write-Ins,3,0,0,0,3
+Calvert,003-008,Judge Orphans Court,,REP,Leslie M. Downs,840,0,0,0,840
+Calvert,003-008,Judge Orphans Court,,REP,Ted LeBlanc,659,0,0,0,659
+Calvert,003-008,Judge Orphans Court,,REP,Derek Sabedra,553,0,0,0,553
+Calvert,003-008,Judge Orphans Court,,DEM,Tammy Fowler,741,0,0,0,741
+Calvert,003-008,Judge Orphans Court,,DEM,Thomas M. Pelagatti,703,0,0,0,703
+Calvert,003-008,Judge Orphans Court,,BOT,Other Write-Ins,10,0,0,0,10
+Calvert,003-008,Sheriff,,REP,Mike Evans,943,0,0,0,943
+Calvert,003-008,Sheriff,,DEM,Michael A. Hawkins,580,0,0,0,580
+Calvert,003-008,Sheriff,,BOT,Other Write-Ins,22,0,0,0,22
+Calvert,003-008,Board of Education At Large,,NON,Pamela L. Cousins,1004,0,0,0,1004
+Calvert,003-008,Board of Education At Large,,NON,William J. Bill Phalen,798,0,0,0,798
+Calvert,003-008,Board of Education At Large,,NON,Other Write-Ins,19,0,0,0,19
+Calvert,001-001,Ballot Question 1,,,Yes,1060,0,0,0,1060
+Calvert,001-001,Ballot Question 1,,,No,178,0,0,0,178
+Calvert,001-001,Ballot Question 2,,,Yes,681,0,0,0,681
+Calvert,001-001,Ballot Question 2,,,No,575,0,0,0,575
+Calvert,001-002,Ballot Question 1,,,Yes,885,0,0,0,885
+Calvert,001-002,Ballot Question 1,,,No,111,0,0,0,111
+Calvert,001-002,Ballot Question 2,,,Yes,602,0,0,0,602
+Calvert,001-002,Ballot Question 2,,,No,404,0,0,0,404
+Calvert,001-003,Ballot Question 1,,,Yes,880,0,0,0,880
+Calvert,001-003,Ballot Question 1,,,No,96,0,0,0,96
+Calvert,001-003,Ballot Question 2,,,Yes,524,0,0,0,524
+Calvert,001-003,Ballot Question 2,,,No,458,0,0,0,458
+Calvert,001-004,Ballot Question 1,,,Yes,882,0,0,0,882
+Calvert,001-004,Ballot Question 1,,,No,133,0,0,0,133
+Calvert,001-004,Ballot Question 2,,,Yes,477,0,0,0,477
+Calvert,001-004,Ballot Question 2,,,No,543,0,0,0,543
+Calvert,001-005,Ballot Question 1,,,Yes,1105,0,0,0,1105
+Calvert,001-005,Ballot Question 1,,,No,140,0,0,0,140
+Calvert,001-005,Ballot Question 2,,,Yes,667,0,0,0,667
+Calvert,001-005,Ballot Question 2,,,No,590,0,0,0,590
+Calvert,001-006,Ballot Question 1,,,Yes,1048,0,0,0,1048
+Calvert,001-006,Ballot Question 1,,,No,118,0,0,0,118
+Calvert,001-006,Ballot Question 2,,,Yes,689,0,0,0,689
+Calvert,001-006,Ballot Question 2,,,No,491,0,0,0,491
+Calvert,001-007,Ballot Question 1,,,Yes,1123,0,0,0,1123
+Calvert,001-007,Ballot Question 1,,,No,144,0,0,0,144
+Calvert,001-007,Ballot Question 2,,,Yes,685,0,0,0,685
+Calvert,001-007,Ballot Question 2,,,No,578,0,0,0,578
+Calvert,002-001,Ballot Question 1,,,Yes,1060,0,0,0,1060
+Calvert,002-001,Ballot Question 1,,,No,131,0,0,0,131
+Calvert,002-001,Ballot Question 2,,,Yes,621,0,0,0,621
+Calvert,002-001,Ballot Question 2,,,No,578,0,0,0,578
+Calvert,002-002,Ballot Question 1,,,Yes,939,0,0,0,939
+Calvert,002-002,Ballot Question 1,,,No,115,0,0,0,115
+Calvert,002-002,Ballot Question 2,,,Yes,549,0,0,0,549
+Calvert,002-002,Ballot Question 2,,,No,515,0,0,0,515
+Calvert,002-003,Ballot Question 1,,,Yes,880,0,0,0,880
+Calvert,002-003,Ballot Question 1,,,No,144,0,0,0,144
+Calvert,002-003,Ballot Question 2,,,Yes,464,0,0,0,464
+Calvert,002-003,Ballot Question 2,,,No,578,0,0,0,578
+Calvert,002-004,Ballot Question 1,,,Yes,944,0,0,0,944
+Calvert,002-004,Ballot Question 1,,,No,105,0,0,0,105
+Calvert,002-004,Ballot Question 2,,,Yes,583,0,0,0,583
+Calvert,002-004,Ballot Question 2,,,No,478,0,0,0,478
+Calvert,002-005,Ballot Question 1,,,Yes,1110,0,0,0,1110
+Calvert,002-005,Ballot Question 1,,,No,112,0,0,0,112
+Calvert,002-005,Ballot Question 2,,,Yes,592,0,0,0,592
+Calvert,002-005,Ballot Question 2,,,No,644,0,0,0,644
+Calvert,002-006,Ballot Question 1,,,Yes,892,0,0,0,892
+Calvert,002-006,Ballot Question 1,,,No,107,0,0,0,107
+Calvert,002-006,Ballot Question 2,,,Yes,500,0,0,0,500
+Calvert,002-006,Ballot Question 2,,,No,502,0,0,0,502
+Calvert,002-007,Ballot Question 1,,,Yes,936,0,0,0,936
+Calvert,002-007,Ballot Question 1,,,No,119,0,0,0,119
+Calvert,002-007,Ballot Question 2,,,Yes,466,0,0,0,466
+Calvert,002-007,Ballot Question 2,,,No,604,0,0,0,604
+Calvert,002-008,Ballot Question 1,,,Yes,1007,0,0,0,1007
+Calvert,002-008,Ballot Question 1,,,No,123,0,0,0,123
+Calvert,002-008,Ballot Question 2,,,Yes,602,0,0,0,602
+Calvert,002-008,Ballot Question 2,,,No,542,0,0,0,542
+Calvert,003-001,Ballot Question 1,,,Yes,863,0,0,0,863
+Calvert,003-001,Ballot Question 1,,,No,93,0,0,0,93
+Calvert,003-001,Ballot Question 2,,,Yes,511,0,0,0,511
+Calvert,003-001,Ballot Question 2,,,No,456,0,0,0,456
+Calvert,003-002,Ballot Question 1,,,Yes,939,0,0,0,939
+Calvert,003-002,Ballot Question 1,,,No,98,0,0,0,98
+Calvert,003-002,Ballot Question 2,,,Yes,591,0,0,0,591
+Calvert,003-002,Ballot Question 2,,,No,447,0,0,0,447
+Calvert,003-003,Ballot Question 1,,,Yes,1015,0,0,0,1015
+Calvert,003-003,Ballot Question 1,,,No,105,0,0,0,105
+Calvert,003-003,Ballot Question 2,,,Yes,584,0,0,0,584
+Calvert,003-003,Ballot Question 2,,,No,558,0,0,0,558
+Calvert,003-004,Ballot Question 1,,,Yes,1042,0,0,0,1042
+Calvert,003-004,Ballot Question 1,,,No,119,0,0,0,119
+Calvert,003-004,Ballot Question 2,,,Yes,594,0,0,0,594
+Calvert,003-004,Ballot Question 2,,,No,568,0,0,0,568
+Calvert,003-005,Ballot Question 1,,,Yes,1095,0,0,0,1095
+Calvert,003-005,Ballot Question 1,,,No,110,0,0,0,110
+Calvert,003-005,Ballot Question 2,,,Yes,631,0,0,0,631
+Calvert,003-005,Ballot Question 2,,,No,567,0,0,0,567
+Calvert,003-006,Ballot Question 1,,,Yes,1060,0,0,0,1060
+Calvert,003-006,Ballot Question 1,,,No,121,0,0,0,121
+Calvert,003-006,Ballot Question 2,,,Yes,549,0,0,0,549
+Calvert,003-006,Ballot Question 2,,,No,643,0,0,0,643
+Calvert,003-007,Ballot Question 1,,,Yes,1097,0,0,0,1097
+Calvert,003-007,Ballot Question 1,,,No,157,0,0,0,157
+Calvert,003-007,Ballot Question 2,,,Yes,577,0,0,0,577
+Calvert,003-007,Ballot Question 2,,,No,674,0,0,0,674
+Calvert,003-008,Ballot Question 1,,,Yes,1396,0,0,0,1396
+Calvert,003-008,Ballot Question 1,,,No,110,0,0,0,110
+Calvert,003-008,Ballot Question 2,,,Yes,874,0,0,0,874
+Calvert,003-008,Ballot Question 2,,,No,633,0,0,0,633

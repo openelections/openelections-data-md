@@ -1,0 +1,2240 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Cecil,001-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,1052,124,107,15,806
+Cecil,001-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,676,99,231,14,332
+Cecil,001-001,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,44,3,11,1,29
+Cecil,001-001,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,9,3,2,0,4
+Cecil,001-001,Governor / Lt. Governor,,WCP,David Harding and Cathy White,17,0,2,0,15
+Cecil,001-001,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,2,1,0,0,1
+Cecil,001-001,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Cecil,001-001,Comptroller,,REP,Barry Glassman,1174,133,137,17,887
+Cecil,001-001,Comptroller,,DEM,Brooke Elizabeth Lierman,610,96,213,13,288
+Cecil,001-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Cecil,001-001,Attorney General,,REP,Michael Anthony Peroutka,1124,130,124,16,854
+Cecil,001-001,Attorney General,,DEM,Anthony G. Brown,655,99,227,14,315
+Cecil,001-001,Attorney General,,,Other Write-Ins,3,0,0,0,3
+Cecil,001-001,U.S. Senator,,REP,Chris Chaffee,1110,126,116,15,853
+Cecil,001-001,U.S. Senator,,DEM,Chris Van Hollen,685,103,237,15,330
+Cecil,001-001,U.S. Senator,,DEM,Scottie Griffin,2,0,1,0,1
+Cecil,001-001,U.S. Senator,,UNA,Andrew J. Wildman,1,1,0,0,0
+Cecil,001-001,U.S. Senator,,,Other Write-Ins,1,0,0,0,1
+Cecil,001-001,U.S. Congress,01,REP,Andy Harris,1025,115,113,15,782
+Cecil,001-001,U.S. Congress,01,DEM,Heather R. Mizeur,731,112,234,15,370
+Cecil,001-001,U.S. Congress,01,LIB,Daniel Frank Thibeault,47,4,5,0,38
+Cecil,001-001,U.S. Congress,01,,Other Write-Ins,1,0,0,0,1
+Cecil,001-001,State Senator,36,REP,"Stephen S. Hershey, Jr.",1308,154,182,18,954
+Cecil,001-001,State Senator,36,,Other Write-Ins,32,10,10,0,12
+Cecil,001-001,House of Delegates,36,REP,Steve Arentz,1241,153,165,18,905
+Cecil,001-001,House of Delegates,36,REP,Jeff Ghrist,1277,149,175,18,935
+Cecil,001-001,House of Delegates,36,REP,Jay A. Jacobs,1276,151,176,18,931
+Cecil,001-001,House of Delegates,36,,Other Write-Ins,66,17,23,0,26
+Cecil,001-001,County Council,002,REP,Rebecca Hamilton,1137,128,149,19,841
+Cecil,001-001,County Council,002,REP,Joyce Bowlsbey,205,40,50,1,114
+Cecil,001-001,County Council,002,,Other Write-Ins,35,8,8,0,19
+Cecil,001-001,County Council,003,REP,Al Miller,1295,153,186,19,937
+Cecil,001-001,County Council,003,,Other Write-Ins,35,10,7,0,18
+Cecil,001-001,County Council,004,REP,Donna R. Culberson,1098,123,144,18,813
+Cecil,001-001,County Council,004,UNA,Phyllis Kilby,252,44,62,1,145
+Cecil,001-001,County Council,004,,Other Write-Ins,26,6,7,0,13
+Cecil,001-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,1118,149,209,15,745
+Cecil,001-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,234,26,32,6,170
+Cecil,001-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,1103,147,208,17,731
+Cecil,001-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,239,26,34,4,175
+Cecil,001-001,State's Attorney,,REP,James Dellmyer,1304,152,195,19,938
+Cecil,001-001,State's Attorney,,,Other Write-Ins,22,6,6,0,10
+Cecil,001-001,Clerk Circuit Court,,REP,Charlene M. Notarcola,1302,153,195,19,935
+Cecil,001-001,Clerk Circuit Court,,,Other Write-Ins,14,3,5,0,6
+Cecil,001-001,Register of Wills,,REP,"""Lyn"" Allyn Nickle",1359,169,206,20,964
+Cecil,001-001,Register of Wills,,,Other Write-Ins,21,4,7,0,10
+Cecil,001-001,Judge Orphans' Court,,REP,Carolyn L. Crouch,1014,125,164,13,712
+Cecil,001-001,Judge Orphans' Court,,REP,Bill Harris,980,124,151,14,691
+Cecil,001-001,Judge Orphans' Court,,REP,Travis B. Ward,757,96,123,14,524
+Cecil,001-001,Judge Orphans' Court,,,Other Write-Ins,31,4,10,0,17
+Cecil,001-001,Sheriff,,REP,Scott A. Adams,1360,161,210,20,969
+Cecil,001-001,Sheriff,,,Other Write-Ins,37,6,7,0,24
+Cecil,001-001,Board of Education,003,NON,Joe C. Ferdinando,680,93,142,11,434
+Cecil,001-001,Board of Education,003,NON,Justin Vest,555,66,68,7,414
+Cecil,001-001,Board of Education,003,,Other Write-Ins,9,1,0,0,8
+Cecil,001-001,Board of Education,004,NON,Renee Dixon,878,107,134,14,623
+Cecil,001-001,Board of Education,004,NON,William H. Malesh,475,66,103,8,298
+Cecil,001-001,Board of Education,004,,Other Write-Ins,8,0,2,0,6
+Cecil,001-001,Board of Education,005,NON,Diana Hawley,842,110,164,14,554
+Cecil,001-001,Board of Education,005,NON,Russ Johnson,494,66,72,7,349
+Cecil,001-001,Board of Education,005,,Other Write-Ins,6,0,0,0,6
+Cecil,002-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,652,81,50,12,509
+Cecil,002-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,425,64,124,6,231
+Cecil,002-001,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,21,0,2,0,19
+Cecil,002-001,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,6,1,1,1,3
+Cecil,002-001,Governor / Lt. Governor,,WCP,David Harding and Cathy White,5,1,0,0,4
+Cecil,002-001,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,0,0,0,0,0
+Cecil,002-001,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Cecil,002-001,Comptroller,,REP,Barry Glassman,713,86,60,12,555
+Cecil,002-001,Comptroller,,DEM,Brooke Elizabeth Lierman,388,59,116,7,206
+Cecil,002-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Cecil,002-001,Attorney General,,REP,Michael Anthony Peroutka,671,85,51,12,523
+Cecil,002-001,Attorney General,,DEM,Anthony G. Brown,416,61,122,7,226
+Cecil,002-001,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Cecil,002-001,U.S. Senator,,REP,Chris Chaffee,679,84,52,12,531
+Cecil,002-001,U.S. Senator,,DEM,Chris Van Hollen,421,62,125,7,227
+Cecil,002-001,U.S. Senator,,DEM,Scottie Griffin,1,1,0,0,0
+Cecil,002-001,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Cecil,002-001,U.S. Senator,,,Other Write-Ins,0,0,0,0,0
+Cecil,002-001,U.S. Congress,01,REP,Andy Harris,639,75,51,11,502
+Cecil,002-001,U.S. Congress,01,DEM,Heather R. Mizeur,445,69,125,8,243
+Cecil,002-001,U.S. Congress,01,LIB,Daniel Frank Thibeault,20,1,1,0,18
+Cecil,002-001,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Cecil,002-001,State Senator,36,REP,"Stephen S. Hershey, Jr.",766,87,70,14,595
+Cecil,002-001,State Senator,36,,Other Write-Ins,17,3,4,0,10
+Cecil,002-001,House of Delegates,36,REP,Steve Arentz,718,90,63,11,554
+Cecil,002-001,House of Delegates,36,REP,Jeff Ghrist,761,92,69,13,587
+Cecil,002-001,House of Delegates,36,REP,Jay A. Jacobs,758,92,67,13,586
+Cecil,002-001,House of Delegates,36,,Other Write-Ins,30,3,9,0,18
+Cecil,002-001,County Council,002,REP,Rebecca Hamilton,661,76,54,9,522
+Cecil,002-001,County Council,002,REP,Joyce Bowlsbey,160,22,43,2,93
+Cecil,002-001,County Council,002,,Other Write-Ins,10,3,2,0,5
+Cecil,002-001,County Council,003,REP,Al Miller,780,98,79,11,592
+Cecil,002-001,County Council,003,,Other Write-Ins,14,2,4,0,8
+Cecil,002-001,County Council,004,REP,Donna R. Culberson,643,79,54,9,501
+Cecil,002-001,County Council,004,UNA,Phyllis Kilby,187,26,48,3,110
+Cecil,002-001,County Council,004,,Other Write-Ins,6,1,2,0,3
+Cecil,002-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,664,85,90,14,475
+Cecil,002-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,142,22,16,2,102
+Cecil,002-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,636,80,81,11,464
+Cecil,002-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,153,24,21,2,106
+Cecil,002-001,State's Attorney,,REP,James Dellmyer,762,92,78,14,578
+Cecil,002-001,State's Attorney,,,Other Write-Ins,15,4,3,0,8
+Cecil,002-001,Clerk Circuit Court,,REP,Charlene M. Notarcola,775,93,83,13,586
+Cecil,002-001,Clerk Circuit Court,,,Other Write-Ins,10,0,3,0,7
+Cecil,002-001,Register of Wills,,REP,"""Lyn"" Allyn Nickle",800,97,88,13,602
+Cecil,002-001,Register of Wills,,,Other Write-Ins,9,1,3,0,5
+Cecil,002-001,Judge Orphans' Court,,REP,Carolyn L. Crouch,619,78,61,9,471
+Cecil,002-001,Judge Orphans' Court,,REP,Bill Harris,547,70,55,4,418
+Cecil,002-001,Judge Orphans' Court,,REP,Travis B. Ward,445,55,47,3,340
+Cecil,002-001,Judge Orphans' Court,,,Other Write-Ins,14,0,4,0,10
+Cecil,002-001,Sheriff,,REP,Scott A. Adams,809,98,84,13,614
+Cecil,002-001,Sheriff,,,Other Write-Ins,12,2,2,0,8
+Cecil,002-001,Board of Education,003,NON,Joe C. Ferdinando,429,47,84,8,290
+Cecil,002-001,Board of Education,003,NON,Justin Vest,338,46,32,3,257
+Cecil,002-001,Board of Education,003,,Other Write-Ins,9,1,2,0,6
+Cecil,002-001,Board of Education,004,NON,Renee Dixon,492,62,53,8,369
+Cecil,002-001,Board of Education,004,NON,William H. Malesh,337,36,76,5,220
+Cecil,002-001,Board of Education,004,,Other Write-Ins,10,0,1,0,9
+Cecil,002-001,Board of Education,005,NON,Diana Hawley,521,65,94,9,353
+Cecil,002-001,Board of Education,005,NON,Russ Johnson,312,35,33,3,241
+Cecil,002-001,Board of Education,005,,Other Write-Ins,3,0,0,0,3
+Cecil,002-002,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,573,128,54,5,386
+Cecil,002-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,431,93,134,2,202
+Cecil,002-002,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,24,4,6,0,14
+Cecil,002-002,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,8,3,4,0,1
+Cecil,002-002,Governor / Lt. Governor,,WCP,David Harding and Cathy White,8,2,3,0,3
+Cecil,002-002,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,0,0,0,0,0
+Cecil,002-002,Governor / Lt. Governor,,,Other Write-Ins,1,0,0,0,1
+Cecil,002-002,Comptroller,,REP,Barry Glassman,652,148,70,5,429
+Cecil,002-002,Comptroller,,DEM,Brooke Elizabeth Lierman,385,82,130,2,171
+Cecil,002-002,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Cecil,002-002,Attorney General,,REP,Michael Anthony Peroutka,610,139,65,5,401
+Cecil,002-002,Attorney General,,DEM,Anthony G. Brown,425,90,138,2,195
+Cecil,002-002,Attorney General,,,Other Write-Ins,1,0,0,0,1
+Cecil,002-002,U.S. Senator,,REP,Chris Chaffee,612,138,64,5,405
+Cecil,002-002,U.S. Senator,,DEM,Chris Van Hollen,433,92,141,2,198
+Cecil,002-002,U.S. Senator,,DEM,Scottie Griffin,0,0,0,0,0
+Cecil,002-002,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Cecil,002-002,U.S. Senator,,,Other Write-Ins,0,0,0,0,0
+Cecil,002-002,U.S. Congress,01,REP,Andy Harris,585,131,60,5,389
+Cecil,002-002,U.S. Congress,01,DEM,Heather R. Mizeur,428,95,135,2,196
+Cecil,002-002,U.S. Congress,01,LIB,Daniel Frank Thibeault,29,5,8,0,16
+Cecil,002-002,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Cecil,002-002,State Senator,36,REP,"Stephen S. Hershey, Jr.",719,161,83,5,470
+Cecil,002-002,State Senator,36,,Other Write-Ins,27,5,4,2,16
+Cecil,002-002,House of Delegates,36,REP,Steve Arentz,674,153,73,6,442
+Cecil,002-002,House of Delegates,36,REP,Jeff Ghrist,694,157,76,5,456
+Cecil,002-002,House of Delegates,36,REP,Jay A. Jacobs,699,159,77,6,457
+Cecil,002-002,House of Delegates,36,,Other Write-Ins,54,8,9,4,33
+Cecil,002-002,County Council,002,REP,Rebecca Hamilton,632,142,67,6,417
+Cecil,002-002,County Council,002,REP,Joyce Bowlsbey,145,37,43,0,65
+Cecil,002-002,County Council,002,,Other Write-Ins,18,5,1,1,11
+Cecil,002-002,County Council,003,REP,Al Miller,740,171,98,6,465
+Cecil,002-002,County Council,003,,Other Write-Ins,16,2,1,1,12
+Cecil,002-002,County Council,004,REP,Donna R. Culberson,605,138,67,6,394
+Cecil,002-002,County Council,004,UNA,Phyllis Kilby,168,43,45,0,80
+Cecil,002-002,County Council,004,,Other Write-Ins,13,3,1,1,8
+Cecil,002-002,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,611,135,107,5,364
+Cecil,002-002,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,142,25,19,2,96
+Cecil,002-002,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,585,131,91,4,359
+Cecil,002-002,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,159,27,26,3,103
+Cecil,002-002,State's Attorney,,REP,James Dellmyer,735,166,94,6,469
+Cecil,002-002,State's Attorney,,,Other Write-Ins,15,2,4,1,8
+Cecil,002-002,Clerk Circuit Court,,REP,Charlene M. Notarcola,733,165,97,6,465
+Cecil,002-002,Clerk Circuit Court,,,Other Write-Ins,16,3,4,1,8
+Cecil,002-002,Register of Wills,,REP,"""Lyn"" Allyn Nickle",753,173,110,7,463
+Cecil,002-002,Register of Wills,,,Other Write-Ins,14,2,4,0,8
+Cecil,002-002,Judge Orphans' Court,,REP,Carolyn L. Crouch,579,130,73,5,371
+Cecil,002-002,Judge Orphans' Court,,REP,Bill Harris,511,119,62,4,326
+Cecil,002-002,Judge Orphans' Court,,REP,Travis B. Ward,433,108,54,4,267
+Cecil,002-002,Judge Orphans' Court,,,Other Write-Ins,28,4,7,3,14
+Cecil,002-002,Sheriff,,REP,Scott A. Adams,776,178,105,6,487
+Cecil,002-002,Sheriff,,,Other Write-Ins,19,3,6,1,9
+Cecil,002-002,Board of Education,003,NON,Joe C. Ferdinando,394,72,80,6,236
+Cecil,002-002,Board of Education,003,NON,Justin Vest,343,87,46,1,209
+Cecil,002-002,Board of Education,003,,Other Write-Ins,9,1,2,0,6
+Cecil,002-002,Board of Education,004,NON,Renee Dixon,468,91,76,3,298
+Cecil,002-002,Board of Education,004,NON,William H. Malesh,318,75,71,3,169
+Cecil,002-002,Board of Education,004,,Other Write-Ins,7,2,0,0,5
+Cecil,002-002,Board of Education,005,NON,Diana Hawley,513,96,107,2,308
+Cecil,002-002,Board of Education,005,NON,Russ Johnson,268,66,35,3,164
+Cecil,002-002,Board of Education,005,,Other Write-Ins,6,4,0,0,2
+Cecil,003-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,746,154,60,18,514
+Cecil,003-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,849,164,228,25,432
+Cecil,003-001,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,28,7,2,2,17
+Cecil,003-001,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,14,1,3,0,10
+Cecil,003-001,Governor / Lt. Governor,,WCP,David Harding and Cathy White,22,2,2,0,18
+Cecil,003-001,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,2,1,0,0,1
+Cecil,003-001,Governor / Lt. Governor,,,Other Write-Ins,3,1,1,0,1
+Cecil,003-001,Comptroller,,REP,Barry Glassman,831,171,82,18,560
+Cecil,003-001,Comptroller,,DEM,Brooke Elizabeth Lierman,813,158,209,26,420
+Cecil,003-001,Comptroller,,,Other Write-Ins,1,1,0,0,0
+Cecil,003-001,Attorney General,,REP,Michael Anthony Peroutka,777,161,62,17,537
+Cecil,003-001,Attorney General,,DEM,Anthony G. Brown,856,164,227,27,438
+Cecil,003-001,Attorney General,,,Other Write-Ins,3,1,1,0,1
+Cecil,003-001,U.S. Senator,,REP,Chris Chaffee,768,160,65,17,526
+Cecil,003-001,U.S. Senator,,DEM,Chris Van Hollen,883,165,232,27,459
+Cecil,003-001,U.S. Senator,,DEM,Scottie Griffin,4,2,0,0,2
+Cecil,003-001,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Cecil,003-001,U.S. Senator,,,Other Write-Ins,3,1,1,0,1
+Cecil,003-001,U.S. Congress,01,REP,Andy Harris,759,155,75,15,514
+Cecil,003-001,U.S. Congress,01,DEM,Heather R. Mizeur,847,166,218,27,436
+Cecil,003-001,U.S. Congress,01,LIB,Daniel Frank Thibeault,43,5,4,2,32
+Cecil,003-001,U.S. Congress,01,,Other Write-Ins,3,1,0,0,2
+Cecil,003-001,State Senator,36,REP,"Stephen S. Hershey, Jr.",1036,209,125,24,678
+Cecil,003-001,State Senator,36,,Other Write-Ins,69,12,21,2,34
+Cecil,003-001,House of Delegates,36,REP,Steve Arentz,977,195,112,24,646
+Cecil,003-001,House of Delegates,36,REP,Jeff Ghrist,1012,200,119,24,669
+Cecil,003-001,House of Delegates,36,REP,Jay A. Jacobs,1010,201,117,24,668
+Cecil,003-001,House of Delegates,36,,Other Write-Ins,159,19,55,4,81
+Cecil,003-001,County Council,002,REP,Rebecca Hamilton,897,176,100,23,598
+Cecil,003-001,County Council,002,REP,Joyce Bowlsbey,206,53,39,6,108
+Cecil,003-001,County Council,002,,Other Write-Ins,44,6,14,1,23
+Cecil,003-001,County Council,003,REP,Al Miller,1051,209,128,25,689
+Cecil,003-001,County Council,003,,Other Write-Ins,56,9,17,1,29
+Cecil,003-001,County Council,004,REP,Donna R. Culberson,863,167,102,20,574
+Cecil,003-001,County Council,004,UNA,Phyllis Kilby,241,60,54,7,120
+Cecil,003-001,County Council,004,,Other Write-Ins,47,8,13,1,25
+Cecil,003-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,1016,210,180,24,602
+Cecil,003-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,242,48,29,11,154
+Cecil,003-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,997,203,171,28,595
+Cecil,003-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,245,51,28,8,158
+Cecil,003-001,State's Attorney,,REP,James Dellmyer,1036,210,129,27,670
+Cecil,003-001,State's Attorney,,,Other Write-Ins,50,6,17,1,26
+Cecil,003-001,Clerk Circuit Court,,REP,Charlene M. Notarcola,1050,216,133,26,675
+Cecil,003-001,Clerk Circuit Court,,,Other Write-Ins,44,5,16,1,22
+Cecil,003-001,Register of Wills,,REP,"""Lyn"" Allyn Nickle",1100,228,143,27,702
+Cecil,003-001,Register of Wills,,,Other Write-Ins,52,4,18,1,29
+Cecil,003-001,Judge Orphans' Court,,REP,Carolyn L. Crouch,847,172,114,22,539
+Cecil,003-001,Judge Orphans' Court,,REP,Bill Harris,729,159,90,17,463
+Cecil,003-001,Judge Orphans' Court,,REP,Travis B. Ward,627,144,72,14,397
+Cecil,003-001,Judge Orphans' Court,,,Other Write-Ins,84,11,32,1,40
+Cecil,003-001,Sheriff,,REP,Scott A. Adams,1094,219,154,27,694
+Cecil,003-001,Sheriff,,,Other Write-Ins,46,5,17,1,23
+Cecil,003-001,Board of Education,003,NON,Joe C. Ferdinando,655,106,121,17,411
+Cecil,003-001,Board of Education,003,NON,Justin Vest,496,120,57,12,307
+Cecil,003-001,Board of Education,003,,Other Write-Ins,26,4,6,1,15
+Cecil,003-001,Board of Education,004,NON,Renee Dixon,825,174,116,23,512
+Cecil,003-001,Board of Education,004,NON,William H. Malesh,466,83,100,9,274
+Cecil,003-001,Board of Education,004,,Other Write-Ins,27,4,4,1,18
+Cecil,003-001,Board of Education,005,NON,Diana Hawley,809,140,157,18,494
+Cecil,003-001,Board of Education,005,NON,Russ Johnson,441,111,49,12,269
+Cecil,003-001,Board of Education,005,,Other Write-Ins,20,3,5,1,11
+Cecil,003-002,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,865,231,74,16,544
+Cecil,003-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,685,145,188,20,332
+Cecil,003-002,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,22,3,0,1,18
+Cecil,003-002,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,8,1,0,0,7
+Cecil,003-002,Governor / Lt. Governor,,WCP,David Harding and Cathy White,28,5,4,1,18
+Cecil,003-002,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,1,0,0,0,1
+Cecil,003-002,Governor / Lt. Governor,,,Other Write-Ins,2,0,1,0,1
+Cecil,003-002,Comptroller,,REP,Barry Glassman,946,247,101,21,577
+Cecil,003-002,Comptroller,,DEM,Brooke Elizabeth Lierman,640,134,160,16,330
+Cecil,003-002,Comptroller,,,Other Write-Ins,1,0,0,0,1
+Cecil,003-002,Attorney General,,REP,Michael Anthony Peroutka,900,240,80,18,562
+Cecil,003-002,Attorney General,,DEM,Anthony G. Brown,680,141,179,19,341
+Cecil,003-002,Attorney General,,,Other Write-Ins,2,0,1,0,1
+Cecil,003-002,U.S. Senator,,REP,Chris Chaffee,894,239,75,15,565
+Cecil,003-002,U.S. Senator,,DEM,Chris Van Hollen,698,143,189,21,345
+Cecil,003-002,U.S. Senator,,DEM,Scottie Griffin,1,0,0,0,1
+Cecil,003-002,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Cecil,003-002,U.S. Senator,,,Other Write-Ins,3,0,0,0,3
+Cecil,003-002,U.S. Congress,01,REP,Andy Harris,853,227,79,17,530
+Cecil,003-002,U.S. Congress,01,DEM,Heather R. Mizeur,705,146,183,20,356
+Cecil,003-002,U.S. Congress,01,LIB,Daniel Frank Thibeault,36,8,3,0,25
+Cecil,003-002,U.S. Congress,01,,Other Write-Ins,4,0,1,0,3
+Cecil,003-002,State Senator,36,REP,"Stephen S. Hershey, Jr.",1080,282,117,23,658
+Cecil,003-002,State Senator,36,,Other Write-Ins,58,11,8,1,38
+Cecil,003-002,House of Delegates,36,REP,Steve Arentz,1009,265,98,21,625
+Cecil,003-002,House of Delegates,36,REP,Jeff Ghrist,1050,275,107,23,645
+Cecil,003-002,House of Delegates,36,REP,Jay A. Jacobs,1041,271,104,22,644
+Cecil,003-002,House of Delegates,36,,Other Write-Ins,101,11,20,3,67
+Cecil,003-002,County Council,002,REP,Rebecca Hamilton,938,241,93,21,583
+Cecil,003-002,County Council,002,REP,Joyce Bowlsbey,241,53,57,2,129
+Cecil,003-002,County Council,002,,Other Write-Ins,33,7,6,1,19
+Cecil,003-002,County Council,003,REP,Al Miller,1124,281,132,23,688
+Cecil,003-002,County Council,003,,Other Write-Ins,39,5,7,1,26
+Cecil,003-002,County Council,004,REP,Donna R. Culberson,910,237,87,19,567
+Cecil,003-002,County Council,004,UNA,Phyllis Kilby,274,64,65,4,141
+Cecil,003-002,County Council,004,,Other Write-Ins,31,4,6,1,20
+Cecil,003-002,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,918,232,138,18,530
+Cecil,003-002,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,263,60,29,6,168
+Cecil,003-002,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,901,236,136,20,509
+Cecil,003-002,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,266,54,32,5,175
+Cecil,003-002,State's Attorney,,REP,James Dellmyer,1099,283,134,23,659
+Cecil,003-002,State's Attorney,,,Other Write-Ins,31,3,4,1,23
+Cecil,003-002,Clerk Circuit Court,,REP,Charlene M. Notarcola,1110,285,130,21,674
+Cecil,003-002,Clerk Circuit Court,,,Other Write-Ins,25,4,4,1,16
+Cecil,003-002,Register of Wills,,REP,"""Lyn"" Allyn Nickle",1150,295,153,22,680
+Cecil,003-002,Register of Wills,,,Other Write-Ins,35,7,5,1,22
+Cecil,003-002,Judge Orphans' Court,,REP,Carolyn L. Crouch,898,244,113,14,527
+Cecil,003-002,Judge Orphans' Court,,REP,Bill Harris,758,217,93,13,435
+Cecil,003-002,Judge Orphans' Court,,REP,Travis B. Ward,678,197,78,9,394
+Cecil,003-002,Judge Orphans' Court,,,Other Write-Ins,46,6,10,1,29
+Cecil,003-002,Sheriff,,REP,Scott A. Adams,1163,291,147,23,702
+Cecil,003-002,Sheriff,,,Other Write-Ins,31,5,5,1,20
+Cecil,003-002,Board of Education,003,NON,Joe C. Ferdinando,634,127,110,10,387
+Cecil,003-002,Board of Education,003,NON,Justin Vest,475,132,47,10,286
+Cecil,003-002,Board of Education,003,,Other Write-Ins,19,6,3,1,9
+Cecil,003-002,Board of Education,004,NON,Renee Dixon,763,199,92,14,458
+Cecil,003-002,Board of Education,004,NON,William H. Malesh,441,90,79,10,262
+Cecil,003-002,Board of Education,004,,Other Write-Ins,18,5,1,0,12
+Cecil,003-002,Board of Education,005,NON,Diana Hawley,728,153,125,10,440
+Cecil,003-002,Board of Education,005,NON,Russ Johnson,466,132,47,13,274
+Cecil,003-002,Board of Education,005,,Other Write-Ins,11,4,2,0,5
+Cecil,003-003,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,1132,296,106,22,708
+Cecil,003-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,855,197,218,31,409
+Cecil,003-003,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,26,2,2,0,22
+Cecil,003-003,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,14,3,1,1,9
+Cecil,003-003,Governor / Lt. Governor,,WCP,David Harding and Cathy White,33,4,6,0,23
+Cecil,003-003,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,0,0,0,0,0
+Cecil,003-003,Governor / Lt. Governor,,,Other Write-Ins,2,0,1,0,1
+Cecil,003-003,Comptroller,,REP,Barry Glassman,1241,327,115,25,774
+Cecil,003-003,Comptroller,,DEM,Brooke Elizabeth Lierman,801,173,213,30,385
+Cecil,003-003,Comptroller,,,Other Write-Ins,2,1,1,0,0
+Cecil,003-003,Attorney General,,REP,Michael Anthony Peroutka,1169,298,108,24,739
+Cecil,003-003,Attorney General,,DEM,Anthony G. Brown,862,195,221,31,415
+Cecil,003-003,Attorney General,,,Other Write-Ins,2,2,0,0,0
+Cecil,003-003,U.S. Senator,,REP,Chris Chaffee,1176,297,110,25,744
+Cecil,003-003,U.S. Senator,,DEM,Chris Van Hollen,871,202,224,30,415
+Cecil,003-003,U.S. Senator,,DEM,Scottie Griffin,0,0,0,0,0
+Cecil,003-003,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Cecil,003-003,U.S. Senator,,,Other Write-Ins,2,1,1,0,0
+Cecil,003-003,U.S. Congress,01,REP,Andy Harris,1123,279,110,24,710
+Cecil,003-003,U.S. Congress,01,DEM,Heather R. Mizeur,874,210,223,31,410
+Cecil,003-003,U.S. Congress,01,LIB,Daniel Frank Thibeault,56,11,4,0,41
+Cecil,003-003,U.S. Congress,01,,Other Write-Ins,1,0,0,0,1
+Cecil,003-003,State Senator,36,REP,"Stephen S. Hershey, Jr.",1412,351,157,28,876
+Cecil,003-003,State Senator,36,,Other Write-Ins,57,14,15,1,27
+Cecil,003-003,House of Delegates,36,REP,Steve Arentz,1332,325,148,24,835
+Cecil,003-003,House of Delegates,36,REP,Jeff Ghrist,1379,339,153,28,859
+Cecil,003-003,House of Delegates,36,REP,Jay A. Jacobs,1374,338,152,28,856
+Cecil,003-003,House of Delegates,36,,Other Write-Ins,115,19,26,1,69
+Cecil,003-003,County Council,002,REP,Rebecca Hamilton,1245,304,129,26,786
+Cecil,003-003,County Council,002,REP,Joyce Bowlsbey,241,74,54,3,110
+Cecil,003-003,County Council,002,,Other Write-Ins,35,8,8,2,17
+Cecil,003-003,County Council,003,REP,Al Miller,1430,358,171,26,875
+Cecil,003-003,County Council,003,,Other Write-Ins,47,9,10,2,26
+Cecil,003-003,County Council,004,REP,Donna R. Culberson,1215,288,129,26,772
+Cecil,003-003,County Council,004,UNA,Phyllis Kilby,277,89,65,3,120
+Cecil,003-003,County Council,004,,Other Write-Ins,30,7,5,1,17
+Cecil,003-003,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,1284,328,206,24,726
+Cecil,003-003,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,289,69,30,5,185
+Cecil,003-003,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,1216,305,182,22,707
+Cecil,003-003,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,332,84,44,8,196
+Cecil,003-003,State's Attorney,,REP,James Dellmyer,1421,360,162,28,871
+Cecil,003-003,State's Attorney,,,Other Write-Ins,35,6,7,1,21
+Cecil,003-003,Clerk Circuit Court,,REP,Charlene M. Notarcola,1428,363,170,30,865
+Cecil,003-003,Clerk Circuit Court,,,Other Write-Ins,34,7,7,0,20
+Cecil,003-003,Register of Wills,,REP,"""Lyn"" Allyn Nickle",1470,375,191,30,874
+Cecil,003-003,Register of Wills,,,Other Write-Ins,33,5,7,1,20
+Cecil,003-003,Judge Orphans' Court,,REP,Carolyn L. Crouch,1169,317,151,19,682
+Cecil,003-003,Judge Orphans' Court,,REP,Bill Harris,999,275,125,17,582
+Cecil,003-003,Judge Orphans' Court,,REP,Travis B. Ward,856,244,107,12,493
+Cecil,003-003,Judge Orphans' Court,,,Other Write-Ins,51,9,22,0,20
+Cecil,003-003,Sheriff,,REP,Scott A. Adams,1502,385,188,32,897
+Cecil,003-003,Sheriff,,,Other Write-Ins,37,5,8,0,24
+Cecil,003-003,Board of Education,003,NON,Joe C. Ferdinando,762,183,128,17,434
+Cecil,003-003,Board of Education,003,NON,Justin Vest,706,180,76,11,439
+Cecil,003-003,Board of Education,003,,Other Write-Ins,17,2,2,1,12
+Cecil,003-003,Board of Education,004,NON,Renee Dixon,1082,261,135,20,666
+Cecil,003-003,Board of Education,004,NON,William H. Malesh,514,133,97,13,271
+Cecil,003-003,Board of Education,004,,Other Write-Ins,23,1,1,1,20
+Cecil,003-003,Board of Education,005,NON,Diana Hawley,943,217,159,21,546
+Cecil,003-003,Board of Education,005,NON,Russ Johnson,639,170,71,10,388
+Cecil,003-003,Board of Education,005,,Other Write-Ins,15,2,2,1,10
+Cecil,003-004,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,557,95,45,12,405
+Cecil,003-004,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,312,64,85,4,159
+Cecil,003-004,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,19,1,3,0,15
+Cecil,003-004,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,8,2,2,1,3
+Cecil,003-004,Governor / Lt. Governor,,WCP,David Harding and Cathy White,6,0,0,2,4
+Cecil,003-004,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,0,0,0,0,0
+Cecil,003-004,Governor / Lt. Governor,,,Other Write-Ins,3,1,2,0,0
+Cecil,003-004,Comptroller,,REP,Barry Glassman,615,105,60,12,438
+Cecil,003-004,Comptroller,,DEM,Brooke Elizabeth Lierman,282,55,77,4,146
+Cecil,003-004,Comptroller,,,Other Write-Ins,1,0,0,0,1
+Cecil,003-004,Attorney General,,REP,Michael Anthony Peroutka,585,97,50,12,426
+Cecil,003-004,Attorney General,,DEM,Anthony G. Brown,309,63,82,4,160
+Cecil,003-004,Attorney General,,,Other Write-Ins,1,0,1,0,0
+Cecil,003-004,U.S. Senator,,REP,Chris Chaffee,578,91,51,14,422
+Cecil,003-004,U.S. Senator,,DEM,Chris Van Hollen,321,69,87,4,161
+Cecil,003-004,U.S. Senator,,DEM,Scottie Griffin,1,0,0,0,1
+Cecil,003-004,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Cecil,003-004,U.S. Senator,,,Other Write-Ins,1,0,0,0,1
+Cecil,003-004,U.S. Congress,01,REP,Andy Harris,554,91,56,14,393
+Cecil,003-004,U.S. Congress,01,DEM,Heather R. Mizeur,319,67,82,4,166
+Cecil,003-004,U.S. Congress,01,LIB,Daniel Frank Thibeault,25,3,0,0,22
+Cecil,003-004,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Cecil,003-004,State Senator,36,REP,"Stephen S. Hershey, Jr.",668,112,74,11,471
+Cecil,003-004,State Senator,36,,Other Write-Ins,16,2,4,0,10
+Cecil,003-004,House of Delegates,36,REP,Steve Arentz,619,102,62,10,445
+Cecil,003-004,House of Delegates,36,REP,Jeff Ghrist,635,106,62,9,458
+Cecil,003-004,House of Delegates,36,REP,Jay A. Jacobs,634,107,61,10,456
+Cecil,003-004,House of Delegates,36,,Other Write-Ins,30,0,10,0,20
+Cecil,003-004,County Council,002,REP,Rebecca Hamilton,539,82,54,11,392
+Cecil,003-004,County Council,002,REP,Joyce Bowlsbey,169,40,32,1,96
+Cecil,003-004,County Council,002,,Other Write-Ins,15,1,5,0,9
+Cecil,003-004,County Council,003,REP,Al Miller,680,121,80,13,466
+Cecil,003-004,County Council,003,,Other Write-Ins,12,2,5,0,5
+Cecil,003-004,County Council,004,REP,Donna R. Culberson,531,84,50,12,385
+Cecil,003-004,County Council,004,UNA,Phyllis Kilby,179,39,37,1,102
+Cecil,003-004,County Council,004,,Other Write-Ins,11,1,5,0,5
+Cecil,003-004,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,566,100,87,8,371
+Cecil,003-004,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,109,23,10,4,72
+Cecil,003-004,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,539,101,75,9,354
+Cecil,003-004,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,118,19,18,2,79
+Cecil,003-004,State's Attorney,,REP,James Dellmyer,661,118,72,13,458
+Cecil,003-004,State's Attorney,,,Other Write-Ins,11,0,4,0,7
+Cecil,003-004,Clerk Circuit Court,,REP,Charlene M. Notarcola,658,116,72,13,457
+Cecil,003-004,Clerk Circuit Court,,,Other Write-Ins,9,0,4,0,5
+Cecil,003-004,Register of Wills,,REP,"""Lyn"" Allyn Nickle",686,125,75,14,472
+Cecil,003-004,Register of Wills,,,Other Write-Ins,11,0,4,0,7
+Cecil,003-004,Judge Orphans' Court,,REP,Carolyn L. Crouch,549,105,64,9,371
+Cecil,003-004,Judge Orphans' Court,,REP,Bill Harris,471,88,56,7,320
+Cecil,003-004,Judge Orphans' Court,,REP,Travis B. Ward,416,82,52,5,277
+Cecil,003-004,Judge Orphans' Court,,,Other Write-Ins,15,0,4,0,11
+Cecil,003-004,Sheriff,,REP,Scott A. Adams,707,126,84,15,482
+Cecil,003-004,Sheriff,,,Other Write-Ins,14,3,4,0,7
+Cecil,003-004,Board of Education,003,NON,Joe C. Ferdinando,375,57,61,7,250
+Cecil,003-004,Board of Education,003,NON,Justin Vest,260,49,32,3,176
+Cecil,003-004,Board of Education,003,,Other Write-Ins,9,0,2,1,6
+Cecil,003-004,Board of Education,004,NON,Renee Dixon,395,66,45,8,276
+Cecil,003-004,Board of Education,004,NON,William H. Malesh,288,52,58,4,174
+Cecil,003-004,Board of Education,004,,Other Write-Ins,8,2,1,0,5
+Cecil,003-004,Board of Education,005,NON,Diana Hawley,434,81,78,9,266
+Cecil,003-004,Board of Education,005,NON,Russ Johnson,252,40,28,2,182
+Cecil,003-004,Board of Education,005,,Other Write-Ins,5,0,0,0,5
+Cecil,003-005,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,143,19,14,0,110
+Cecil,003-005,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,53,13,10,0,30
+Cecil,003-005,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,3,0,0,0,3
+Cecil,003-005,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,0,0,0,0,0
+Cecil,003-005,Governor / Lt. Governor,,WCP,David Harding and Cathy White,1,0,0,0,1
+Cecil,003-005,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,0,0,0,0,0
+Cecil,003-005,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Cecil,003-005,Comptroller,,REP,Barry Glassman,155,23,14,0,118
+Cecil,003-005,Comptroller,,DEM,Brooke Elizabeth Lierman,45,9,10,0,26
+Cecil,003-005,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Cecil,003-005,Attorney General,,REP,Michael Anthony Peroutka,145,19,13,0,113
+Cecil,003-005,Attorney General,,DEM,Anthony G. Brown,50,11,10,0,29
+Cecil,003-005,Attorney General,,,Other Write-Ins,1,0,1,0,0
+Cecil,003-005,U.S. Senator,,REP,Chris Chaffee,146,18,14,0,114
+Cecil,003-005,U.S. Senator,,DEM,Chris Van Hollen,51,13,10,0,28
+Cecil,003-005,U.S. Senator,,DEM,Scottie Griffin,0,0,0,0,0
+Cecil,003-005,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Cecil,003-005,U.S. Senator,,,Other Write-Ins,0,0,0,0,0
+Cecil,003-005,U.S. Congress,01,REP,Andy Harris,141,20,13,0,108
+Cecil,003-005,U.S. Congress,01,DEM,Heather R. Mizeur,56,12,10,0,34
+Cecil,003-005,U.S. Congress,01,LIB,Daniel Frank Thibeault,2,0,0,0,2
+Cecil,003-005,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Cecil,003-005,State Senator,35,REP,Jason C. Gallion,160,22,15,0,123
+Cecil,003-005,State Senator,35,,Other Write-Ins,6,1,1,0,4
+Cecil,003-005,House of Delegates,35B,REP,Kevin Bailey Hornberger,161,21,15,0,125
+Cecil,003-005,House of Delegates,35B,,Other Write-Ins,10,4,1,0,5
+Cecil,003-005,County Council,002,REP,Rebecca Hamilton,151,21,14,0,116
+Cecil,003-005,County Council,002,REP,Joyce Bowlsbey,20,4,5,0,11
+Cecil,003-005,County Council,002,,Other Write-Ins,5,1,1,0,3
+Cecil,003-005,County Council,003,REP,Al Miller,178,27,19,0,132
+Cecil,003-005,County Council,003,,Other Write-Ins,5,1,1,0,3
+Cecil,003-005,County Council,004,REP,Donna R. Culberson,137,19,11,0,107
+Cecil,003-005,County Council,004,UNA,Phyllis Kilby,32,8,7,0,17
+Cecil,003-005,County Council,004,,Other Write-Ins,5,1,1,0,3
+Cecil,003-005,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,105,21,9,0,75
+Cecil,003-005,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,39,2,3,0,34
+Cecil,003-005,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,113,20,12,0,81
+Cecil,003-005,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,34,3,0,0,31
+Cecil,003-005,State's Attorney,,REP,James Dellmyer,162,24,15,0,123
+Cecil,003-005,State's Attorney,,,Other Write-Ins,5,2,0,0,3
+Cecil,003-005,Clerk Circuit Court,,REP,Charlene M. Notarcola,155,24,14,0,117
+Cecil,003-005,Clerk Circuit Court,,,Other Write-Ins,4,1,0,0,3
+Cecil,003-005,Register of Wills,,REP,"""Lyn"" Allyn Nickle",156,25,14,0,117
+Cecil,003-005,Register of Wills,,,Other Write-Ins,4,2,0,0,2
+Cecil,003-005,Judge Orphans' Court,,REP,Carolyn L. Crouch,124,21,11,0,92
+Cecil,003-005,Judge Orphans' Court,,REP,Bill Harris,110,19,11,0,80
+Cecil,003-005,Judge Orphans' Court,,REP,Travis B. Ward,94,16,11,0,67
+Cecil,003-005,Judge Orphans' Court,,,Other Write-Ins,4,1,0,0,3
+Cecil,003-005,Sheriff,,REP,Scott A. Adams,164,26,14,0,124
+Cecil,003-005,Sheriff,,,Other Write-Ins,4,1,0,0,3
+Cecil,003-005,Board of Education,003,NON,Joe C. Ferdinando,74,6,12,0,56
+Cecil,003-005,Board of Education,003,NON,Justin Vest,70,17,3,0,50
+Cecil,003-005,Board of Education,003,,Other Write-Ins,1,0,0,0,1
+Cecil,003-005,Board of Education,004,NON,Renee Dixon,96,15,11,0,70
+Cecil,003-005,Board of Education,004,NON,William H. Malesh,47,8,6,0,33
+Cecil,003-005,Board of Education,004,,Other Write-Ins,3,1,0,0,2
+Cecil,003-005,Board of Education,005,NON,Diana Hawley,94,12,10,0,72
+Cecil,003-005,Board of Education,005,NON,Russ Johnson,54,12,5,0,37
+Cecil,003-005,Board of Education,005,,Other Write-Ins,1,0,0,0,1
+Cecil,004-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,847,162,67,20,598
+Cecil,004-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,696,131,250,15,300
+Cecil,004-001,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,33,4,9,2,18
+Cecil,004-001,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,10,3,1,0,6
+Cecil,004-001,Governor / Lt. Governor,,WCP,David Harding and Cathy White,10,0,1,3,6
+Cecil,004-001,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,0,0,0,0,0
+Cecil,004-001,Governor / Lt. Governor,,,Other Write-Ins,5,0,3,0,2
+Cecil,004-001,Comptroller,,REP,Barry Glassman,953,174,97,24,658
+Cecil,004-001,Comptroller,,DEM,Brooke Elizabeth Lierman,627,122,230,16,259
+Cecil,004-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Cecil,004-001,Attorney General,,REP,Michael Anthony Peroutka,897,169,77,23,628
+Cecil,004-001,Attorney General,,DEM,Anthony G. Brown,683,129,250,17,287
+Cecil,004-001,Attorney General,,,Other Write-Ins,2,0,0,0,2
+Cecil,004-001,U.S. Senator,,REP,Chris Chaffee,892,172,76,24,620
+Cecil,004-001,U.S. Senator,,DEM,Chris Van Hollen,696,126,255,15,300
+Cecil,004-001,U.S. Senator,,DEM,Scottie Griffin,0,0,0,0,0
+Cecil,004-001,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Cecil,004-001,U.S. Senator,,,Other Write-Ins,2,0,0,0,2
+Cecil,004-001,U.S. Congress,01,REP,Andy Harris,868,156,79,20,613
+Cecil,004-001,U.S. Congress,01,DEM,Heather R. Mizeur,696,136,248,17,295
+Cecil,004-001,U.S. Congress,01,LIB,Daniel Frank Thibeault,29,3,4,3,19
+Cecil,004-001,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Cecil,004-001,State Senator,36,REP,"Stephen S. Hershey, Jr.",1030,193,121,18,698
+Cecil,004-001,State Senator,36,,Other Write-Ins,49,12,15,2,20
+Cecil,004-001,House of Delegates,36,REP,Steve Arentz,975,185,106,19,665
+Cecil,004-001,House of Delegates,36,REP,Jeff Ghrist,995,189,108,18,680
+Cecil,004-001,House of Delegates,36,REP,Jay A. Jacobs,995,189,110,18,678
+Cecil,004-001,House of Delegates,36,,Other Write-Ins,84,8,34,4,38
+Cecil,004-001,County Council,002,REP,Rebecca Hamilton,882,164,86,23,609
+Cecil,004-001,County Council,002,REP,Joyce Bowlsbey,350,72,108,4,166
+Cecil,004-001,County Council,002,,Other Write-Ins,25,3,10,2,10
+Cecil,004-001,County Council,003,REP,Al Miller,1123,209,158,26,730
+Cecil,004-001,County Council,003,,Other Write-Ins,43,10,11,1,21
+Cecil,004-001,County Council,004,REP,Donna R. Culberson,840,158,80,24,578
+Cecil,004-001,County Council,004,UNA,Phyllis Kilby,426,90,130,4,202
+Cecil,004-001,County Council,004,,Other Write-Ins,23,2,8,1,12
+Cecil,004-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,946,185,194,18,549
+Cecil,004-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,195,43,24,4,124
+Cecil,004-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,916,180,175,17,544
+Cecil,004-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,215,41,36,7,131
+Cecil,004-001,State's Attorney,,REP,James Dellmyer,1055,198,141,25,691
+Cecil,004-001,State's Attorney,,,Other Write-Ins,27,4,10,1,12
+Cecil,004-001,Clerk Circuit Court,,REP,Charlene M. Notarcola,1069,194,149,26,700
+Cecil,004-001,Clerk Circuit Court,,,Other Write-Ins,22,3,8,1,10
+Cecil,004-001,Register of Wills,,REP,"""Lyn"" Allyn Nickle",1115,209,170,26,710
+Cecil,004-001,Register of Wills,,,Other Write-Ins,23,2,8,1,12
+Cecil,004-001,Judge Orphans' Court,,REP,Carolyn L. Crouch,903,178,130,15,580
+Cecil,004-001,Judge Orphans' Court,,REP,Bill Harris,777,156,107,13,501
+Cecil,004-001,Judge Orphans' Court,,REP,Travis B. Ward,680,143,101,8,428
+Cecil,004-001,Judge Orphans' Court,,,Other Write-Ins,31,5,13,1,12
+Cecil,004-001,Sheriff,,REP,Scott A. Adams,1143,210,175,26,732
+Cecil,004-001,Sheriff,,,Other Write-Ins,22,2,8,1,11
+Cecil,004-001,Board of Education,003,NON,Joe C. Ferdinando,636,118,159,13,346
+Cecil,004-001,Board of Education,003,NON,Justin Vest,498,89,51,9,349
+Cecil,004-001,Board of Education,003,,Other Write-Ins,17,2,3,0,12
+Cecil,004-001,Board of Education,004,NON,Renee Dixon,681,123,89,16,453
+Cecil,004-001,Board of Education,004,NON,William H. Malesh,520,94,141,9,276
+Cecil,004-001,Board of Education,004,,Other Write-Ins,24,2,2,2,18
+Cecil,004-001,Board of Education,005,NON,Diana Hawley,749,135,189,16,409
+Cecil,004-001,Board of Education,005,NON,Russ Johnson,438,77,43,9,309
+Cecil,004-001,Board of Education,005,,Other Write-Ins,7,0,1,0,6
+Cecil,004-002,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,347,59,39,9,240
+Cecil,004-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,469,78,135,10,246
+Cecil,004-002,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,10,2,1,1,6
+Cecil,004-002,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,7,1,2,1,3
+Cecil,004-002,Governor / Lt. Governor,,WCP,David Harding and Cathy White,16,1,5,0,10
+Cecil,004-002,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,0,0,0,0,0
+Cecil,004-002,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Cecil,004-002,Comptroller,,REP,Barry Glassman,375,67,48,9,251
+Cecil,004-002,Comptroller,,DEM,Brooke Elizabeth Lierman,461,69,133,11,248
+Cecil,004-002,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Cecil,004-002,Attorney General,,REP,Michael Anthony Peroutka,359,61,41,11,246
+Cecil,004-002,Attorney General,,DEM,Anthony G. Brown,485,80,142,10,253
+Cecil,004-002,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Cecil,004-002,U.S. Senator,,REP,Chris Chaffee,353,60,39,10,244
+Cecil,004-002,U.S. Senator,,DEM,Chris Van Hollen,493,82,143,11,257
+Cecil,004-002,U.S. Senator,,DEM,Scottie Griffin,0,0,0,0,0
+Cecil,004-002,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Cecil,004-002,U.S. Senator,,,Other Write-Ins,1,0,1,0,0
+Cecil,004-002,U.S. Congress,01,REP,Andy Harris,343,57,44,9,233
+Cecil,004-002,U.S. Congress,01,DEM,Heather R. Mizeur,482,81,136,10,255
+Cecil,004-002,U.S. Congress,01,LIB,Daniel Frank Thibeault,22,2,4,1,15
+Cecil,004-002,U.S. Congress,01,,Other Write-Ins,1,0,0,0,1
+Cecil,004-002,State Senator,36,REP,"Stephen S. Hershey, Jr.",482,83,77,10,312
+Cecil,004-002,State Senator,36,,Other Write-Ins,37,5,8,1,23
+Cecil,004-002,House of Delegates,36,REP,Steve Arentz,453,78,72,10,293
+Cecil,004-002,House of Delegates,36,REP,Jeff Ghrist,464,79,73,10,302
+Cecil,004-002,House of Delegates,36,REP,Jay A. Jacobs,459,80,71,10,298
+Cecil,004-002,House of Delegates,36,,Other Write-Ins,92,12,22,3,55
+Cecil,004-002,County Council,002,REP,Rebecca Hamilton,443,72,72,12,287
+Cecil,004-002,County Council,002,REP,Joyce Bowlsbey,84,20,17,1,46
+Cecil,004-002,County Council,002,,Other Write-Ins,24,4,5,1,14
+Cecil,004-002,County Council,003,REP,Al Miller,495,82,80,13,320
+Cecil,004-002,County Council,003,,Other Write-Ins,22,4,6,1,11
+Cecil,004-002,County Council,004,REP,Donna R. Culberson,421,66,67,12,276
+Cecil,004-002,County Council,004,UNA,Phyllis Kilby,115,24,24,1,66
+Cecil,004-002,County Council,004,,Other Write-Ins,23,4,5,1,13
+Cecil,004-002,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,527,95,115,12,305
+Cecil,004-002,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,127,24,22,5,76
+Cecil,004-002,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,512,95,108,11,298
+Cecil,004-002,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,135,25,23,6,81
+Cecil,004-002,State's Attorney,,REP,James Dellmyer,491,81,83,12,315
+Cecil,004-002,State's Attorney,,,Other Write-Ins,31,5,8,1,17
+Cecil,004-002,Clerk Circuit Court,,REP,Charlene M. Notarcola,498,84,86,12,316
+Cecil,004-002,Clerk Circuit Court,,,Other Write-Ins,19,4,5,1,9
+Cecil,004-002,Register of Wills,,REP,"""Lyn"" Allyn Nickle",505,83,89,12,321
+Cecil,004-002,Register of Wills,,,Other Write-Ins,20,4,6,1,9
+Cecil,004-002,Judge Orphans' Court,,REP,Carolyn L. Crouch,437,75,79,8,275
+Cecil,004-002,Judge Orphans' Court,,REP,Bill Harris,366,68,50,7,241
+Cecil,004-002,Judge Orphans' Court,,REP,Travis B. Ward,334,66,50,7,211
+Cecil,004-002,Judge Orphans' Court,,,Other Write-Ins,46,10,15,1,20
+Cecil,004-002,Sheriff,,REP,Scott A. Adams,508,82,95,12,319
+Cecil,004-002,Sheriff,,,Other Write-Ins,27,5,5,1,16
+Cecil,004-002,Board of Education,003,NON,Joe C. Ferdinando,355,58,82,8,207
+Cecil,004-002,Board of Education,003,NON,Justin Vest,235,42,42,7,144
+Cecil,004-002,Board of Education,003,,Other Write-Ins,10,2,0,1,7
+Cecil,004-002,Board of Education,004,NON,Renee Dixon,392,69,75,11,237
+Cecil,004-002,Board of Education,004,NON,William H. Malesh,252,45,63,6,138
+Cecil,004-002,Board of Education,004,,Other Write-Ins,10,2,3,1,4
+Cecil,004-002,Board of Education,005,NON,Diana Hawley,432,72,103,12,245
+Cecil,004-002,Board of Education,005,NON,Russ Johnson,209,41,32,6,130
+Cecil,004-002,Board of Education,005,,Other Write-Ins,7,1,1,1,4
+Cecil,004-003,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,435,88,44,1,302
+Cecil,004-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,249,40,68,2,139
+Cecil,004-003,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,8,1,0,0,7
+Cecil,004-003,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,3,0,3,0,0
+Cecil,004-003,Governor / Lt. Governor,,WCP,David Harding and Cathy White,3,1,0,0,2
+Cecil,004-003,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,0,0,0,0,0
+Cecil,004-003,Governor / Lt. Governor,,,Other Write-Ins,1,0,1,0,0
+Cecil,004-003,Comptroller,,REP,Barry Glassman,468,99,53,1,315
+Cecil,004-003,Comptroller,,DEM,Brooke Elizabeth Lierman,216,32,60,2,122
+Cecil,004-003,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Cecil,004-003,Attorney General,,REP,Michael Anthony Peroutka,434,91,42,1,300
+Cecil,004-003,Attorney General,,DEM,Anthony G. Brown,243,38,71,2,132
+Cecil,004-003,Attorney General,,,Other Write-Ins,2,0,0,0,2
+Cecil,004-003,U.S. Senator,,REP,Chris Chaffee,439,90,40,1,308
+Cecil,004-003,U.S. Senator,,DEM,Chris Van Hollen,255,41,75,2,137
+Cecil,004-003,U.S. Senator,,DEM,Scottie Griffin,0,0,0,0,0
+Cecil,004-003,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Cecil,004-003,U.S. Senator,,,Other Write-Ins,1,0,0,0,1
+Cecil,004-003,U.S. Congress,01,REP,Andy Harris,428,85,41,1,301
+Cecil,004-003,U.S. Congress,01,DEM,Heather R. Mizeur,254,42,72,2,138
+Cecil,004-003,U.S. Congress,01,LIB,Daniel Frank Thibeault,12,2,2,0,8
+Cecil,004-003,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Cecil,004-003,State Senator,35,REP,Jason C. Gallion,514,103,62,1,348
+Cecil,004-003,State Senator,35,,Other Write-Ins,15,3,3,0,9
+Cecil,004-003,House of Delegates,35B,REP,Kevin Bailey Hornberger,478,87,54,1,336
+Cecil,004-003,House of Delegates,35B,,Other Write-Ins,28,7,7,0,14
+Cecil,004-003,County Council,002,REP,Rebecca Hamilton,432,75,53,1,303
+Cecil,004-003,County Council,002,REP,Joyce Bowlsbey,123,35,18,1,69
+Cecil,004-003,County Council,002,,Other Write-Ins,21,2,5,0,14
+Cecil,004-003,County Council,003,REP,Al Miller,538,106,68,2,362
+Cecil,004-003,County Council,003,,Other Write-Ins,18,1,3,0,14
+Cecil,004-003,County Council,004,REP,Donna R. Culberson,404,71,51,1,281
+Cecil,004-003,County Council,004,UNA,Phyllis Kilby,173,41,31,1,100
+Cecil,004-003,County Council,004,,Other Write-Ins,16,2,3,0,11
+Cecil,004-003,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,439,85,73,2,279
+Cecil,004-003,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,74,14,11,0,49
+Cecil,004-003,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,420,78,70,2,270
+Cecil,004-003,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,83,16,12,0,55
+Cecil,004-003,State's Attorney,,REP,James Dellmyer,514,103,64,1,346
+Cecil,004-003,State's Attorney,,,Other Write-Ins,12,1,3,0,8
+Cecil,004-003,Clerk Circuit Court,,REP,Charlene M. Notarcola,509,103,60,1,345
+Cecil,004-003,Clerk Circuit Court,,,Other Write-Ins,11,2,3,0,6
+Cecil,004-003,Register of Wills,,REP,"""Lyn"" Allyn Nickle",529,105,69,1,354
+Cecil,004-003,Register of Wills,,,Other Write-Ins,11,2,3,0,6
+Cecil,004-003,Judge Orphans' Court,,REP,Carolyn L. Crouch,427,94,58,1,274
+Cecil,004-003,Judge Orphans' Court,,REP,Bill Harris,396,96,44,1,255
+Cecil,004-003,Judge Orphans' Court,,REP,Travis B. Ward,335,85,41,1,208
+Cecil,004-003,Judge Orphans' Court,,,Other Write-Ins,20,3,6,0,11
+Cecil,004-003,Sheriff,,REP,Scott A. Adams,561,108,79,1,373
+Cecil,004-003,Sheriff,,,Other Write-Ins,9,2,1,0,6
+Cecil,004-003,Board of Education,003,NON,Joe C. Ferdinando,294,52,45,1,196
+Cecil,004-003,Board of Education,003,NON,Justin Vest,221,43,29,1,148
+Cecil,004-003,Board of Education,003,,Other Write-Ins,5,1,1,0,3
+Cecil,004-003,Board of Education,004,NON,Renee Dixon,323,60,39,1,223
+Cecil,004-003,Board of Education,004,NON,William H. Malesh,204,44,39,1,120
+Cecil,004-003,Board of Education,004,,Other Write-Ins,9,2,1,0,6
+Cecil,004-003,Board of Education,005,NON,Diana Hawley,312,52,56,1,203
+Cecil,004-003,Board of Education,005,NON,Russ Johnson,215,51,19,1,144
+Cecil,004-003,Board of Education,005,,Other Write-Ins,7,1,2,0,4
+Cecil,005-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,283,72,35,5,171
+Cecil,005-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,127,37,42,6,42
+Cecil,005-001,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,6,2,1,0,3
+Cecil,005-001,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,1,0,0,1,0
+Cecil,005-001,Governor / Lt. Governor,,WCP,David Harding and Cathy White,11,3,4,0,4
+Cecil,005-001,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,2,0,0,0,2
+Cecil,005-001,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Cecil,005-001,Comptroller,,REP,Barry Glassman,305,81,45,5,174
+Cecil,005-001,Comptroller,,DEM,Brooke Elizabeth Lierman,119,31,38,7,43
+Cecil,005-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Cecil,005-001,Attorney General,,REP,Michael Anthony Peroutka,301,81,39,6,175
+Cecil,005-001,Attorney General,,DEM,Anthony G. Brown,124,32,42,6,44
+Cecil,005-001,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Cecil,005-001,U.S. Senator,,REP,Chris Chaffee,301,81,40,5,175
+Cecil,005-001,U.S. Senator,,DEM,Chris Van Hollen,127,32,44,6,45
+Cecil,005-001,U.S. Senator,,DEM,Scottie Griffin,0,0,0,0,0
+Cecil,005-001,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Cecil,005-001,U.S. Senator,,,Other Write-Ins,0,0,0,0,0
+Cecil,005-001,U.S. Congress,01,REP,Andy Harris,282,75,38,5,164
+Cecil,005-001,U.S. Congress,01,DEM,Heather R. Mizeur,136,37,44,6,49
+Cecil,005-001,U.S. Congress,01,LIB,Daniel Frank Thibeault,10,1,1,1,7
+Cecil,005-001,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Cecil,005-001,State Senator,36,REP,"Stephen S. Hershey, Jr.",327,92,49,5,181
+Cecil,005-001,State Senator,36,,Other Write-Ins,3,1,0,0,2
+Cecil,005-001,House of Delegates,36,REP,Steve Arentz,314,83,46,4,181
+Cecil,005-001,House of Delegates,36,REP,Jeff Ghrist,324,87,49,4,184
+Cecil,005-001,House of Delegates,36,REP,Jay A. Jacobs,319,85,50,4,180
+Cecil,005-001,House of Delegates,36,,Other Write-Ins,6,0,0,0,6
+Cecil,005-001,County Council,002,REP,Rebecca Hamilton,300,77,45,6,172
+Cecil,005-001,County Council,002,REP,Joyce Bowlsbey,42,13,10,2,17
+Cecil,005-001,County Council,002,,Other Write-Ins,6,2,0,1,3
+Cecil,005-001,County Council,003,REP,Al Miller,328,85,50,8,185
+Cecil,005-001,County Council,003,,Other Write-Ins,6,0,0,1,5
+Cecil,005-001,County Council,004,REP,Donna R. Culberson,297,75,44,6,172
+Cecil,005-001,County Council,004,UNA,Phyllis Kilby,52,15,15,2,20
+Cecil,005-001,County Council,004,,Other Write-Ins,5,1,0,1,3
+Cecil,005-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,270,68,53,9,140
+Cecil,005-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,58,17,8,0,33
+Cecil,005-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,249,63,47,9,130
+Cecil,005-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,73,19,11,0,43
+Cecil,005-001,State's Attorney,,REP,James Dellmyer,336,93,50,8,185
+Cecil,005-001,State's Attorney,,,Other Write-Ins,1,0,0,0,1
+Cecil,005-001,Clerk Circuit Court,,REP,Charlene M. Notarcola,333,88,51,8,186
+Cecil,005-001,Clerk Circuit Court,,,Other Write-Ins,0,0,0,0,0
+Cecil,005-001,Register of Wills,,REP,"""Lyn"" Allyn Nickle",350,96,58,8,188
+Cecil,005-001,Register of Wills,,,Other Write-Ins,4,1,0,0,3
+Cecil,005-001,Judge Orphans' Court,,REP,Carolyn L. Crouch,286,86,46,5,149
+Cecil,005-001,Judge Orphans' Court,,REP,Bill Harris,236,73,37,4,122
+Cecil,005-001,Judge Orphans' Court,,REP,Travis B. Ward,199,65,31,3,100
+Cecil,005-001,Judge Orphans' Court,,,Other Write-Ins,4,1,0,0,3
+Cecil,005-001,Sheriff,,REP,Scott A. Adams,355,99,53,7,196
+Cecil,005-001,Sheriff,,,Other Write-Ins,6,0,3,0,3
+Cecil,005-001,Board of Education,003,NON,Joe C. Ferdinando,156,40,27,6,83
+Cecil,005-001,Board of Education,003,NON,Justin Vest,149,33,25,4,87
+Cecil,005-001,Board of Education,003,,Other Write-Ins,0,0,0,0,0
+Cecil,005-001,Board of Education,004,NON,Renee Dixon,222,63,33,4,122
+Cecil,005-001,Board of Education,004,NON,William H. Malesh,118,25,30,7,56
+Cecil,005-001,Board of Education,004,,Other Write-Ins,4,0,0,0,4
+Cecil,005-001,Board of Education,005,NON,Diana Hawley,209,52,40,8,109
+Cecil,005-001,Board of Education,005,NON,Russ Johnson,134,40,19,3,72
+Cecil,005-001,Board of Education,005,,Other Write-Ins,1,0,0,0,1
+Cecil,005-002,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,791,139,68,15,569
+Cecil,005-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,580,89,191,21,279
+Cecil,005-002,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,25,3,6,0,16
+Cecil,005-002,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,9,1,4,0,4
+Cecil,005-002,Governor / Lt. Governor,,WCP,David Harding and Cathy White,27,2,5,0,20
+Cecil,005-002,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,2,0,0,0,2
+Cecil,005-002,Governor / Lt. Governor,,,Other Write-Ins,3,2,1,0,0
+Cecil,005-002,Comptroller,,REP,Barry Glassman,896,157,89,15,635
+Cecil,005-002,Comptroller,,DEM,Brooke Elizabeth Lierman,524,77,181,20,246
+Cecil,005-002,Comptroller,,,Other Write-Ins,3,0,0,0,3
+Cecil,005-002,Attorney General,,REP,Michael Anthony Peroutka,838,148,74,14,602
+Cecil,005-002,Attorney General,,DEM,Anthony G. Brown,577,86,192,21,278
+Cecil,005-002,Attorney General,,,Other Write-Ins,2,0,1,0,1
+Cecil,005-002,U.S. Senator,,REP,Chris Chaffee,821,147,73,14,587
+Cecil,005-002,U.S. Senator,,DEM,Chris Van Hollen,609,90,203,22,294
+Cecil,005-002,U.S. Senator,,DEM,Scottie Griffin,2,0,0,0,2
+Cecil,005-002,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Cecil,005-002,U.S. Senator,,,Other Write-Ins,2,0,0,0,2
+Cecil,005-002,U.S. Congress,01,REP,Andy Harris,790,138,70,12,570
+Cecil,005-002,U.S. Congress,01,DEM,Heather R. Mizeur,590,91,196,22,281
+Cecil,005-002,U.S. Congress,01,LIB,Daniel Frank Thibeault,41,5,8,0,28
+Cecil,005-002,U.S. Congress,01,,Other Write-Ins,2,0,1,0,1
+Cecil,005-002,State Senator,35,REP,Jason C. Gallion,1001,168,116,20,697
+Cecil,005-002,State Senator,35,,Other Write-Ins,49,6,18,3,22
+Cecil,005-002,House of Delegates,35B,REP,Kevin Bailey Hornberger,959,158,111,18,672
+Cecil,005-002,House of Delegates,35B,,Other Write-Ins,60,9,14,4,33
+Cecil,005-002,County Council,002,REP,Rebecca Hamilton,915,148,107,17,643
+Cecil,005-002,County Council,002,REP,Joyce Bowlsbey,174,33,54,8,79
+Cecil,005-002,County Council,002,,Other Write-Ins,39,6,13,1,19
+Cecil,005-002,County Council,003,REP,Al Miller,1044,176,137,22,709
+Cecil,005-002,County Council,003,,Other Write-Ins,53,7,17,3,26
+Cecil,005-002,County Council,004,REP,Donna R. Culberson,884,142,106,14,622
+Cecil,005-002,County Council,004,UNA,Phyllis Kilby,219,39,63,11,106
+Cecil,005-002,County Council,004,,Other Write-Ins,32,4,7,0,21
+Cecil,005-002,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,904,158,152,16,578
+Cecil,005-002,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,226,35,28,8,155
+Cecil,005-002,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,878,153,136,16,573
+Cecil,005-002,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,228,35,34,9,150
+Cecil,005-002,State's Attorney,,REP,James Dellmyer,1006,168,123,20,695
+Cecil,005-002,State's Attorney,,,Other Write-Ins,39,5,9,3,22
+Cecil,005-002,Clerk Circuit Court,,REP,Charlene M. Notarcola,1033,172,128,21,712
+Cecil,005-002,Clerk Circuit Court,,,Other Write-Ins,29,3,8,3,15
+Cecil,005-002,Register of Wills,,REP,"""Lyn"" Allyn Nickle",1065,182,145,19,719
+Cecil,005-002,Register of Wills,,,Other Write-Ins,31,3,7,3,18
+Cecil,005-002,Judge Orphans' Court,,REP,Carolyn L. Crouch,865,159,117,17,572
+Cecil,005-002,Judge Orphans' Court,,REP,Bill Harris,669,123,86,8,452
+Cecil,005-002,Judge Orphans' Court,,REP,Travis B. Ward,609,106,85,9,409
+Cecil,005-002,Judge Orphans' Court,,,Other Write-Ins,39,3,9,5,22
+Cecil,005-002,Sheriff,,REP,Scott A. Adams,1039,171,142,18,708
+Cecil,005-002,Sheriff,,,Other Write-Ins,41,7,6,4,24
+Cecil,005-002,Board of Education,003,NON,Joe C. Ferdinando,573,86,114,16,357
+Cecil,005-002,Board of Education,003,NON,Justin Vest,497,86,66,9,336
+Cecil,005-002,Board of Education,003,,Other Write-Ins,8,0,3,1,4
+Cecil,005-002,Board of Education,004,NON,Renee Dixon,727,123,97,12,495
+Cecil,005-002,Board of Education,004,NON,William H. Malesh,393,57,104,13,219
+Cecil,005-002,Board of Education,004,,Other Write-Ins,10,0,3,0,7
+Cecil,005-002,Board of Education,005,NON,Diana Hawley,725,117,149,16,443
+Cecil,005-002,Board of Education,005,NON,Russ Johnson,371,58,45,7,261
+Cecil,005-002,Board of Education,005,,Other Write-Ins,9,1,2,0,6
+Cecil,005-003,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,1603,330,172,22,1079
+Cecil,005-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,923,204,301,16,402
+Cecil,005-003,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,61,9,10,2,40
+Cecil,005-003,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,18,2,5,0,11
+Cecil,005-003,Governor / Lt. Governor,,WCP,David Harding and Cathy White,17,2,1,0,14
+Cecil,005-003,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,1,1,0,0,0
+Cecil,005-003,Governor / Lt. Governor,,,Other Write-Ins,8,1,3,0,4
+Cecil,005-003,Comptroller,,REP,Barry Glassman,1821,374,221,27,1199
+Cecil,005-003,Comptroller,,DEM,Brooke Elizabeth Lierman,781,171,260,13,337
+Cecil,005-003,Comptroller,,,Other Write-Ins,2,0,1,0,1
+Cecil,005-003,Attorney General,,REP,Michael Anthony Peroutka,1685,353,182,23,1127
+Cecil,005-003,Attorney General,,DEM,Anthony G. Brown,900,194,299,16,391
+Cecil,005-003,Attorney General,,,Other Write-Ins,3,0,1,0,2
+Cecil,005-003,U.S. Senator,,REP,Chris Chaffee,1688,346,184,25,1133
+Cecil,005-003,U.S. Senator,,DEM,Chris Van Hollen,935,203,306,15,411
+Cecil,005-003,U.S. Senator,,DEM,Scottie Griffin,0,0,0,0,0
+Cecil,005-003,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Cecil,005-003,U.S. Senator,,,Other Write-Ins,1,0,0,0,1
+Cecil,005-003,U.S. Congress,01,REP,Andy Harris,1573,320,170,24,1059
+Cecil,005-003,U.S. Congress,01,DEM,Heather R. Mizeur,982,223,312,16,431
+Cecil,005-003,U.S. Congress,01,LIB,Daniel Frank Thibeault,73,7,12,1,53
+Cecil,005-003,U.S. Congress,01,,Other Write-Ins,1,0,0,0,1
+Cecil,005-003,State Senator,36,REP,"Stephen S. Hershey, Jr.",1941,405,253,21,1262
+Cecil,005-003,State Senator,36,,Other Write-Ins,54,14,10,0,30
+Cecil,005-003,House of Delegates,36,REP,Steve Arentz,1844,383,217,20,1224
+Cecil,005-003,House of Delegates,36,REP,Jeff Ghrist,1889,391,236,20,1242
+Cecil,005-003,House of Delegates,36,REP,Jay A. Jacobs,1882,387,232,20,1243
+Cecil,005-003,House of Delegates,36,,Other Write-Ins,102,25,21,0,56
+Cecil,005-003,County Council,002,REP,Rebecca Hamilton,1638,337,183,23,1095
+Cecil,005-003,County Council,002,REP,Joyce Bowlsbey,434,114,104,6,210
+Cecil,005-003,County Council,002,,Other Write-Ins,31,7,5,0,19
+Cecil,005-003,County Council,003,REP,Al Miller,1978,410,271,25,1272
+Cecil,005-003,County Council,003,,Other Write-Ins,46,10,7,1,28
+Cecil,005-003,County Council,004,REP,Donna R. Culberson,1596,335,172,20,1069
+Cecil,005-003,County Council,004,UNA,Phyllis Kilby,500,121,129,9,241
+Cecil,005-003,County Council,004,,Other Write-Ins,28,4,5,0,19
+Cecil,005-003,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,1595,344,248,19,984
+Cecil,005-003,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,377,61,56,7,253
+Cecil,005-003,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,1566,339,249,20,958
+Cecil,005-003,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,403,65,56,8,274
+Cecil,005-003,State's Attorney,,REP,James Dellmyer,1932,400,253,27,1252
+Cecil,005-003,State's Attorney,,,Other Write-Ins,30,4,8,0,18
+Cecil,005-003,Clerk Circuit Court,,REP,Charlene M. Notarcola,1947,405,255,26,1261
+Cecil,005-003,Clerk Circuit Court,,,Other Write-Ins,17,2,4,0,11
+Cecil,005-003,Register of Wills,,REP,"""Lyn"" Allyn Nickle",2050,431,290,25,1304
+Cecil,005-003,Register of Wills,,,Other Write-Ins,20,3,5,0,12
+Cecil,005-003,Judge Orphans' Court,,REP,Carolyn L. Crouch,1681,385,245,21,1030
+Cecil,005-003,Judge Orphans' Court,,REP,Bill Harris,1412,322,193,17,880
+Cecil,005-003,Judge Orphans' Court,,REP,Travis B. Ward,1249,304,183,15,747
+Cecil,005-003,Judge Orphans' Court,,,Other Write-Ins,32,4,9,0,19
+Cecil,005-003,Sheriff,,REP,Scott A. Adams,2054,441,282,26,1305
+Cecil,005-003,Sheriff,,,Other Write-Ins,34,6,10,0,18
+Cecil,005-003,Board of Education,003,NON,Joe C. Ferdinando,1003,212,207,19,565
+Cecil,005-003,Board of Education,003,NON,Justin Vest,875,193,88,9,585
+Cecil,005-003,Board of Education,003,,Other Write-Ins,25,4,1,0,20
+Cecil,005-003,Board of Education,004,NON,Renee Dixon,1276,279,163,21,813
+Cecil,005-003,Board of Education,004,NON,William H. Malesh,784,162,178,8,436
+Cecil,005-003,Board of Education,004,,Other Write-Ins,42,4,4,0,34
+Cecil,005-003,Board of Education,005,NON,Diana Hawley,1328,280,280,19,749
+Cecil,005-003,Board of Education,005,NON,Russ Johnson,846,181,86,12,567
+Cecil,005-003,Board of Education,005,,Other Write-Ins,19,1,0,0,18
+Cecil,005-004,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,732,138,64,16,514
+Cecil,005-004,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,674,133,166,23,352
+Cecil,005-004,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,25,4,1,1,19
+Cecil,005-004,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,12,1,2,0,9
+Cecil,005-004,Governor / Lt. Governor,,WCP,David Harding and Cathy White,22,2,4,2,14
+Cecil,005-004,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,1,0,0,0,1
+Cecil,005-004,Governor / Lt. Governor,,,Other Write-Ins,6,0,1,0,5
+Cecil,005-004,Comptroller,,REP,Barry Glassman,863,163,88,21,591
+Cecil,005-004,Comptroller,,DEM,Brooke Elizabeth Lierman,592,112,146,19,315
+Cecil,005-004,Comptroller,,,Other Write-Ins,3,0,0,0,3
+Cecil,005-004,Attorney General,,REP,Michael Anthony Peroutka,791,148,72,16,555
+Cecil,005-004,Attorney General,,DEM,Anthony G. Brown,668,125,164,24,355
+Cecil,005-004,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Cecil,005-004,U.S. Senator,,REP,Chris Chaffee,805,148,72,15,570
+Cecil,005-004,U.S. Senator,,DEM,Chris Van Hollen,661,128,165,26,342
+Cecil,005-004,U.S. Senator,,DEM,Scottie Griffin,1,0,1,0,0
+Cecil,005-004,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Cecil,005-004,U.S. Senator,,,Other Write-Ins,3,2,1,0,0
+Cecil,005-004,U.S. Congress,01,REP,Andy Harris,733,140,69,16,508
+Cecil,005-004,U.S. Congress,01,DEM,Heather R. Mizeur,681,126,167,22,366
+Cecil,005-004,U.S. Congress,01,LIB,Daniel Frank Thibeault,44,8,4,2,30
+Cecil,005-004,U.S. Congress,01,,Other Write-Ins,1,1,0,0,0
+Cecil,005-004,State Senator,35,REP,Jason C. Gallion,1004,191,115,19,679
+Cecil,005-004,State Senator,35,,Other Write-Ins,68,8,15,2,43
+Cecil,005-004,House of Delegates,35B,REP,Kevin Bailey Hornberger,965,176,113,17,659
+Cecil,005-004,House of Delegates,35B,,Other Write-Ins,66,9,17,2,38
+Cecil,005-004,County Council,002,REP,Rebecca Hamilton,897,158,100,18,621
+Cecil,005-004,County Council,002,REP,Joyce Bowlsbey,236,60,55,10,111
+Cecil,005-004,County Council,002,,Other Write-Ins,49,6,9,2,32
+Cecil,005-004,County Council,003,REP,Al Miller,1075,207,131,26,711
+Cecil,005-004,County Council,003,,Other Write-Ins,59,8,11,1,39
+Cecil,005-004,County Council,004,REP,Donna R. Culberson,860,148,94,18,600
+Cecil,005-004,County Council,004,UNA,Phyllis Kilby,285,77,67,11,130
+Cecil,005-004,County Council,004,,Other Write-Ins,39,7,8,0,24
+Cecil,005-004,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,927,185,136,23,583
+Cecil,005-004,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,257,47,33,4,173
+Cecil,005-004,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,902,183,130,19,570
+Cecil,005-004,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,247,43,34,6,164
+Cecil,005-004,State's Attorney,,REP,James Dellmyer,1035,199,120,20,696
+Cecil,005-004,State's Attorney,,,Other Write-Ins,44,6,10,0,28
+Cecil,005-004,Clerk Circuit Court,,REP,Charlene M. Notarcola,1045,205,125,24,691
+Cecil,005-004,Clerk Circuit Court,,,Other Write-Ins,37,4,8,0,25
+Cecil,005-004,Register of Wills,,REP,"""Lyn"" Allyn Nickle",1094,212,147,26,709
+Cecil,005-004,Register of Wills,,,Other Write-Ins,42,4,9,0,29
+Cecil,005-004,Judge Orphans' Court,,REP,Carolyn L. Crouch,905,178,116,18,593
+Cecil,005-004,Judge Orphans' Court,,REP,Bill Harris,753,143,88,14,508
+Cecil,005-004,Judge Orphans' Court,,REP,Travis B. Ward,693,137,82,10,464
+Cecil,005-004,Judge Orphans' Court,,,Other Write-Ins,59,5,11,0,43
+Cecil,005-004,Sheriff,,REP,Scott A. Adams,1109,215,142,26,726
+Cecil,005-004,Sheriff,,,Other Write-Ins,45,6,10,0,29
+Cecil,005-004,Board of Education,003,NON,Joe C. Ferdinando,633,117,111,15,390
+Cecil,005-004,Board of Education,003,NON,Justin Vest,487,89,53,11,334
+Cecil,005-004,Board of Education,003,,Other Write-Ins,23,1,7,0,15
+Cecil,005-004,Board of Education,004,NON,Renee Dixon,745,128,102,15,500
+Cecil,005-004,Board of Education,004,NON,William H. Malesh,416,88,76,11,241
+Cecil,005-004,Board of Education,004,,Other Write-Ins,33,2,5,1,25
+Cecil,005-004,Board of Education,005,NON,Diana Hawley,779,132,139,18,490
+Cecil,005-004,Board of Education,005,NON,Russ Johnson,398,85,41,10,262
+Cecil,005-004,Board of Education,005,,Other Write-Ins,10,0,4,0,6
+Cecil,005-005,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,1229,265,94,10,860
+Cecil,005-005,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,570,100,165,19,286
+Cecil,005-005,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,27,1,6,1,19
+Cecil,005-005,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,13,1,2,1,9
+Cecil,005-005,Governor / Lt. Governor,,WCP,David Harding and Cathy White,12,6,0,1,5
+Cecil,005-005,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,1,0,0,0,1
+Cecil,005-005,Governor / Lt. Governor,,,Other Write-Ins,2,0,0,0,2
+Cecil,005-005,Comptroller,,REP,Barry Glassman,1320,281,116,11,912
+Cecil,005-005,Comptroller,,DEM,Brooke Elizabeth Lierman,522,91,153,19,259
+Cecil,005-005,Comptroller,,,Other Write-Ins,1,1,0,0,0
+Cecil,005-005,Attorney General,,REP,Michael Anthony Peroutka,1267,265,105,11,886
+Cecil,005-005,Attorney General,,DEM,Anthony G. Brown,559,103,159,19,278
+Cecil,005-005,Attorney General,,,Other Write-Ins,2,0,0,0,2
+Cecil,005-005,U.S. Senator,,REP,Chris Chaffee,1259,267,97,13,882
+Cecil,005-005,U.S. Senator,,DEM,Chris Van Hollen,578,105,172,18,283
+Cecil,005-005,U.S. Senator,,DEM,Scottie Griffin,4,0,0,0,4
+Cecil,005-005,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Cecil,005-005,U.S. Senator,,,Other Write-Ins,1,0,0,0,1
+Cecil,005-005,U.S. Congress,01,REP,Andy Harris,1203,261,88,10,844
+Cecil,005-005,U.S. Congress,01,DEM,Heather R. Mizeur,600,107,177,19,297
+Cecil,005-005,U.S. Congress,01,LIB,Daniel Frank Thibeault,46,6,4,2,34
+Cecil,005-005,U.S. Congress,01,,Other Write-Ins,1,0,0,0,1
+Cecil,005-005,State Senator,35,REP,Jason C. Gallion,1433,295,150,15,973
+Cecil,005-005,State Senator,35,,Other Write-Ins,46,4,12,3,27
+Cecil,005-005,House of Delegates,35B,REP,Kevin Bailey Hornberger,1369,279,140,14,936
+Cecil,005-005,House of Delegates,35B,,Other Write-Ins,59,9,19,1,30
+Cecil,005-005,County Council,002,REP,Rebecca Hamilton,1322,268,137,13,904
+Cecil,005-005,County Council,002,REP,Joyce Bowlsbey,183,41,42,3,97
+Cecil,005-005,County Council,002,,Other Write-Ins,35,5,10,1,19
+Cecil,005-005,County Council,003,REP,Al Miller,1454,295,171,15,973
+Cecil,005-005,County Council,003,,Other Write-Ins,48,7,11,1,29
+Cecil,005-005,County Council,004,REP,Donna R. Culberson,1291,262,136,13,880
+Cecil,005-005,County Council,004,UNA,Phyllis Kilby,251,55,56,4,136
+Cecil,005-005,County Council,004,,Other Write-Ins,20,3,4,1,12
+Cecil,005-005,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,1148,241,156,18,733
+Cecil,005-005,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,299,61,30,6,202
+Cecil,005-005,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,1142,237,150,19,736
+Cecil,005-005,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,298,60,34,5,199
+Cecil,005-005,State's Attorney,,REP,James Dellmyer,1413,298,152,14,949
+Cecil,005-005,State's Attorney,,,Other Write-Ins,32,4,6,1,21
+Cecil,005-005,Clerk Circuit Court,,REP,Charlene M. Notarcola,1416,296,154,15,951
+Cecil,005-005,Clerk Circuit Court,,,Other Write-Ins,26,4,5,1,16
+Cecil,005-005,Register of Wills,,REP,"""Lyn"" Allyn Nickle",1458,306,167,15,970
+Cecil,005-005,Register of Wills,,,Other Write-Ins,24,3,6,1,14
+Cecil,005-005,Judge Orphans' Court,,REP,Carolyn L. Crouch,1188,273,126,15,774
+Cecil,005-005,Judge Orphans' Court,,REP,Bill Harris,967,219,110,6,632
+Cecil,005-005,Judge Orphans' Court,,REP,Travis B. Ward,877,208,98,6,565
+Cecil,005-005,Judge Orphans' Court,,,Other Write-Ins,30,5,5,3,17
+Cecil,005-005,Sheriff,,REP,Scott A. Adams,1474,303,176,17,978
+Cecil,005-005,Sheriff,,,Other Write-Ins,36,5,7,1,23
+Cecil,005-005,Board of Education,003,NON,Joe C. Ferdinando,706,132,107,15,452
+Cecil,005-005,Board of Education,003,NON,Justin Vest,676,161,72,6,437
+Cecil,005-005,Board of Education,003,,Other Write-Ins,22,3,1,1,17
+Cecil,005-005,Board of Education,004,NON,Renee Dixon,952,222,99,15,616
+Cecil,005-005,Board of Education,004,NON,William H. Malesh,480,87,92,7,294
+Cecil,005-005,Board of Education,004,,Other Write-Ins,20,4,0,0,16
+Cecil,005-005,Board of Education,005,NON,Diana Hawley,904,201,139,15,549
+Cecil,005-005,Board of Education,005,NON,Russ Johnson,536,113,47,6,370
+Cecil,005-005,Board of Education,005,,Other Write-Ins,16,2,2,0,12
+Cecil,005-006,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,252,64,32,4,152
+Cecil,005-006,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,179,36,64,7,72
+Cecil,005-006,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,9,0,5,0,4
+Cecil,005-006,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,1,0,0,0,1
+Cecil,005-006,Governor / Lt. Governor,,WCP,David Harding and Cathy White,6,3,0,0,3
+Cecil,005-006,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,0,0,0,0,0
+Cecil,005-006,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Cecil,005-006,Comptroller,,REP,Barry Glassman,266,66,41,5,154
+Cecil,005-006,Comptroller,,DEM,Brooke Elizabeth Lierman,177,37,59,6,75
+Cecil,005-006,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Cecil,005-006,Attorney General,,REP,Michael Anthony Peroutka,253,64,33,5,151
+Cecil,005-006,Attorney General,,DEM,Anthony G. Brown,189,38,67,6,78
+Cecil,005-006,Attorney General,,,Other Write-Ins,1,0,0,0,1
+Cecil,005-006,U.S. Senator,,REP,Chris Chaffee,249,62,32,5,150
+Cecil,005-006,U.S. Senator,,DEM,Chris Van Hollen,194,40,68,6,80
+Cecil,005-006,U.S. Senator,,DEM,Scottie Griffin,0,0,0,0,0
+Cecil,005-006,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Cecil,005-006,U.S. Senator,,,Other Write-Ins,0,0,0,0,0
+Cecil,005-006,U.S. Congress,01,REP,Andy Harris,237,59,32,4,142
+Cecil,005-006,U.S. Congress,01,DEM,Heather R. Mizeur,187,38,65,7,77
+Cecil,005-006,U.S. Congress,01,LIB,Daniel Frank Thibeault,19,6,4,0,9
+Cecil,005-006,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Cecil,005-006,State Senator,36,REP,"Stephen S. Hershey, Jr.",289,73,45,4,167
+Cecil,005-006,State Senator,36,,Other Write-Ins,22,3,4,2,13
+Cecil,005-006,House of Delegates,36,REP,Steve Arentz,277,68,43,4,162
+Cecil,005-006,House of Delegates,36,REP,Jeff Ghrist,278,69,44,4,161
+Cecil,005-006,House of Delegates,36,REP,Jay A. Jacobs,278,66,44,4,164
+Cecil,005-006,House of Delegates,36,,Other Write-Ins,52,6,12,5,29
+Cecil,005-006,County Council,002,REP,Rebecca Hamilton,243,62,39,3,139
+Cecil,005-006,County Council,002,REP,Joyce Bowlsbey,78,17,28,1,32
+Cecil,005-006,County Council,002,,Other Write-Ins,18,2,5,1,10
+Cecil,005-006,County Council,003,REP,Al Miller,298,75,52,4,167
+Cecil,005-006,County Council,003,,Other Write-Ins,17,3,3,1,10
+Cecil,005-006,County Council,004,REP,Donna R. Culberson,231,60,36,3,132
+Cecil,005-006,County Council,004,UNA,Phyllis Kilby,93,21,32,2,38
+Cecil,005-006,County Council,004,,Other Write-Ins,18,3,4,0,11
+Cecil,005-006,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,281,69,59,5,148
+Cecil,005-006,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,68,15,10,3,40
+Cecil,005-006,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,266,67,54,5,140
+Cecil,005-006,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,74,16,14,3,41
+Cecil,005-006,State's Attorney,,REP,James Dellmyer,288,76,44,5,163
+Cecil,005-006,State's Attorney,,,Other Write-Ins,14,2,4,1,7
+Cecil,005-006,Clerk Circuit Court,,REP,Charlene M. Notarcola,294,79,49,5,161
+Cecil,005-006,Clerk Circuit Court,,,Other Write-Ins,14,1,4,1,8
+Cecil,005-006,Register of Wills,,REP,"""Lyn"" Allyn Nickle",315,80,61,4,170
+Cecil,005-006,Register of Wills,,,Other Write-Ins,13,2,3,1,7
+Cecil,005-006,Judge Orphans' Court,,REP,Carolyn L. Crouch,253,66,48,5,134
+Cecil,005-006,Judge Orphans' Court,,REP,Bill Harris,199,51,37,2,109
+Cecil,005-006,Judge Orphans' Court,,REP,Travis B. Ward,181,52,36,2,91
+Cecil,005-006,Judge Orphans' Court,,,Other Write-Ins,25,3,2,3,17
+Cecil,005-006,Sheriff,,REP,Scott A. Adams,304,80,54,6,164
+Cecil,005-006,Sheriff,,,Other Write-Ins,18,1,5,1,11
+Cecil,005-006,Board of Education,003,NON,Joe C. Ferdinando,182,37,44,4,97
+Cecil,005-006,Board of Education,003,NON,Justin Vest,143,33,24,5,81
+Cecil,005-006,Board of Education,003,,Other Write-Ins,9,2,2,0,5
+Cecil,005-006,Board of Education,004,NON,Renee Dixon,208,45,33,7,123
+Cecil,005-006,Board of Education,004,NON,William H. Malesh,136,29,42,2,63
+Cecil,005-006,Board of Education,004,,Other Write-Ins,8,1,2,0,5
+Cecil,005-006,Board of Education,005,NON,Diana Hawley,222,41,60,5,116
+Cecil,005-006,Board of Education,005,NON,Russ Johnson,131,34,17,4,76
+Cecil,005-006,Board of Education,005,,Other Write-Ins,3,0,2,0,1
+Cecil,006-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,1284,205,94,13,972
+Cecil,006-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,501,86,177,9,229
+Cecil,006-001,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,23,6,5,0,12
+Cecil,006-001,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,12,3,3,0,6
+Cecil,006-001,Governor / Lt. Governor,,WCP,David Harding and Cathy White,21,4,6,2,9
+Cecil,006-001,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,0,0,0,0,0
+Cecil,006-001,Governor / Lt. Governor,,,Other Write-Ins,1,0,1,0,0
+Cecil,006-001,Comptroller,,REP,Barry Glassman,1390,225,129,14,1022
+Cecil,006-001,Comptroller,,DEM,Brooke Elizabeth Lierman,442,77,151,8,206
+Cecil,006-001,Comptroller,,,Other Write-Ins,1,0,0,0,1
+Cecil,006-001,Attorney General,,REP,Michael Anthony Peroutka,1329,217,110,14,988
+Cecil,006-001,Attorney General,,DEM,Anthony G. Brown,489,82,166,9,232
+Cecil,006-001,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Cecil,006-001,U.S. Senator,,REP,Chris Chaffee,1335,216,110,14,995
+Cecil,006-001,U.S. Senator,,DEM,Chris Van Hollen,494,84,166,10,234
+Cecil,006-001,U.S. Senator,,DEM,Scottie Griffin,1,0,1,0,0
+Cecil,006-001,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Cecil,006-001,U.S. Senator,,,Other Write-Ins,1,0,0,0,1
+Cecil,006-001,U.S. Congress,01,REP,Andy Harris,1285,204,104,14,963
+Cecil,006-001,U.S. Congress,01,DEM,Heather R. Mizeur,508,91,175,8,234
+Cecil,006-001,U.S. Congress,01,LIB,Daniel Frank Thibeault,37,5,5,0,27
+Cecil,006-001,U.S. Congress,01,,Other Write-Ins,1,1,0,0,0
+Cecil,006-001,State Senator,35,REP,Jason C. Gallion,1503,244,160,16,1083
+Cecil,006-001,State Senator,35,,Other Write-Ins,23,7,4,0,12
+Cecil,006-001,House of Delegates,35B,REP,Kevin Bailey Hornberger,1413,228,150,15,1020
+Cecil,006-001,House of Delegates,35B,,Other Write-Ins,42,10,6,0,26
+Cecil,006-001,County Council,002,REP,Rebecca Hamilton,1329,212,130,16,971
+Cecil,006-001,County Council,002,REP,Joyce Bowlsbey,241,42,61,5,133
+Cecil,006-001,County Council,002,,Other Write-Ins,28,7,5,0,16
+Cecil,006-001,County Council,003,REP,Al Miller,1543,254,186,17,1086
+Cecil,006-001,County Council,003,,Other Write-Ins,35,8,7,1,19
+Cecil,006-001,County Council,004,REP,Donna R. Culberson,1260,200,122,14,924
+Cecil,006-001,County Council,004,UNA,Phyllis Kilby,353,60,87,6,200
+Cecil,006-001,County Council,004,,Other Write-Ins,23,6,5,0,12
+Cecil,006-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,1196,211,144,16,825
+Cecil,006-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,248,35,42,3,168
+Cecil,006-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,1142,201,138,13,790
+Cecil,006-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,278,41,42,4,191
+Cecil,006-001,State's Attorney,,REP,James Dellmyer,1483,248,158,16,1061
+Cecil,006-001,State's Attorney,,,Other Write-Ins,15,5,3,0,7
+Cecil,006-001,Clerk Circuit Court,,REP,Charlene M. Notarcola,1480,249,162,16,1053
+Cecil,006-001,Clerk Circuit Court,,,Other Write-Ins,11,3,3,0,5
+Cecil,006-001,Register of Wills,,REP,"""Lyn"" Allyn Nickle",1522,253,176,17,1076
+Cecil,006-001,Register of Wills,,,Other Write-Ins,12,5,3,0,4
+Cecil,006-001,Judge Orphans' Court,,REP,Carolyn L. Crouch,1175,207,140,12,816
+Cecil,006-001,Judge Orphans' Court,,REP,Bill Harris,1029,191,121,10,707
+Cecil,006-001,Judge Orphans' Court,,REP,Travis B. Ward,914,178,103,11,622
+Cecil,006-001,Judge Orphans' Court,,,Other Write-Ins,20,5,4,0,11
+Cecil,006-001,Sheriff,,REP,Scott A. Adams,1566,269,188,18,1091
+Cecil,006-001,Sheriff,,,Other Write-Ins,19,3,2,0,14
+Cecil,006-001,Board of Education,003,NON,Joe C. Ferdinando,844,128,135,8,573
+Cecil,006-001,Board of Education,003,NON,Justin Vest,603,108,56,5,434
+Cecil,006-001,Board of Education,003,,Other Write-Ins,20,3,2,1,14
+Cecil,006-001,Board of Education,004,NON,Renee Dixon,925,156,104,8,657
+Cecil,006-001,Board of Education,004,NON,William H. Malesh,551,83,112,6,350
+Cecil,006-001,Board of Education,004,,Other Write-Ins,31,6,3,1,21
+Cecil,006-001,Board of Education,005,NON,Diana Hawley,933,141,153,15,624
+Cecil,006-001,Board of Education,005,NON,Russ Johnson,548,104,52,3,389
+Cecil,006-001,Board of Education,005,,Other Write-Ins,16,3,2,0,11
+Cecil,006-002,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,990,181,75,10,724
+Cecil,006-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,331,55,125,5,146
+Cecil,006-002,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,19,1,1,1,16
+Cecil,006-002,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,3,1,1,0,1
+Cecil,006-002,Governor / Lt. Governor,,WCP,David Harding and Cathy White,18,5,1,0,12
+Cecil,006-002,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,4,0,0,0,4
+Cecil,006-002,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Cecil,006-002,Comptroller,,REP,Barry Glassman,1073,198,88,11,776
+Cecil,006-002,Comptroller,,DEM,Brooke Elizabeth Lierman,280,40,111,6,123
+Cecil,006-002,Comptroller,,,Other Write-Ins,2,1,0,0,1
+Cecil,006-002,Attorney General,,REP,Michael Anthony Peroutka,1024,181,78,11,754
+Cecil,006-002,Attorney General,,DEM,Anthony G. Brown,329,58,124,6,141
+Cecil,006-002,Attorney General,,,Other Write-Ins,1,0,0,0,1
+Cecil,006-002,U.S. Senator,,REP,Chris Chaffee,1024,181,80,11,752
+Cecil,006-002,U.S. Senator,,DEM,Chris Van Hollen,337,60,124,6,147
+Cecil,006-002,U.S. Senator,,DEM,Scottie Griffin,0,0,0,0,0
+Cecil,006-002,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Cecil,006-002,U.S. Senator,,,Other Write-Ins,1,0,0,0,1
+Cecil,006-002,U.S. Congress,01,REP,Andy Harris,961,172,76,11,702
+Cecil,006-002,U.S. Congress,01,DEM,Heather R. Mizeur,354,63,122,5,164
+Cecil,006-002,U.S. Congress,01,LIB,Daniel Frank Thibeault,39,5,3,1,30
+Cecil,006-002,U.S. Congress,01,,Other Write-Ins,1,0,0,0,1
+Cecil,006-002,State Senator,35,REP,Jason C. Gallion,1135,210,115,12,798
+Cecil,006-002,State Senator,35,,Other Write-Ins,15,1,3,1,10
+Cecil,006-002,House of Delegates,35B,REP,Kevin Bailey Hornberger,1064,196,99,13,756
+Cecil,006-002,House of Delegates,35B,,Other Write-Ins,33,6,8,1,18
+Cecil,006-002,County Council,002,REP,Rebecca Hamilton,1029,186,98,12,733
+Cecil,006-002,County Council,002,REP,Joyce Bowlsbey,147,28,45,1,73
+Cecil,006-002,County Council,002,,Other Write-Ins,21,3,3,1,14
+Cecil,006-002,County Council,003,REP,Al Miller,1147,206,127,12,802
+Cecil,006-002,County Council,003,,Other Write-Ins,23,2,4,2,15
+Cecil,006-002,County Council,004,REP,Donna R. Culberson,954,174,85,11,684
+Cecil,006-002,County Council,004,UNA,Phyllis Kilby,264,54,74,2,134
+Cecil,006-002,County Council,004,,Other Write-Ins,14,1,4,1,8
+Cecil,006-002,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,913,186,116,11,600
+Cecil,006-002,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,167,17,25,3,122
+Cecil,006-002,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,888,180,110,9,589
+Cecil,006-002,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,166,24,23,4,115
+Cecil,006-002,State's Attorney,,REP,James Dellmyer,1128,213,110,13,792
+Cecil,006-002,State's Attorney,,,Other Write-Ins,8,0,3,1,4
+Cecil,006-002,Clerk Circuit Court,,REP,Charlene M. Notarcola,1152,217,118,13,804
+Cecil,006-002,Clerk Circuit Court,,,Other Write-Ins,8,0,3,1,4
+Cecil,006-002,Register of Wills,,REP,"""Lyn"" Allyn Nickle",1159,215,120,12,812
+Cecil,006-002,Register of Wills,,,Other Write-Ins,10,0,3,1,6
+Cecil,006-002,Judge Orphans' Court,,REP,Carolyn L. Crouch,903,176,98,10,619
+Cecil,006-002,Judge Orphans' Court,,REP,Bill Harris,777,164,79,5,529
+Cecil,006-002,Judge Orphans' Court,,REP,Travis B. Ward,713,154,80,2,477
+Cecil,006-002,Judge Orphans' Court,,,Other Write-Ins,20,0,8,3,9
+Cecil,006-002,Sheriff,,REP,Scott A. Adams,1169,219,123,13,814
+Cecil,006-002,Sheriff,,,Other Write-Ins,17,0,3,1,13
+Cecil,006-002,Board of Education,003,NON,Joe C. Ferdinando,553,103,84,8,358
+Cecil,006-002,Board of Education,003,NON,Justin Vest,495,81,51,4,359
+Cecil,006-002,Board of Education,003,,Other Write-Ins,7,2,1,1,3
+Cecil,006-002,Board of Education,004,NON,Renee Dixon,675,128,67,6,474
+Cecil,006-002,Board of Education,004,NON,William H. Malesh,399,66,77,7,249
+Cecil,006-002,Board of Education,004,,Other Write-Ins,16,3,1,1,11
+Cecil,006-002,Board of Education,005,NON,Diana Hawley,638,115,107,7,409
+Cecil,006-002,Board of Education,005,NON,Russ Johnson,414,80,28,4,302
+Cecil,006-002,Board of Education,005,,Other Write-Ins,3,0,0,1,2
+Cecil,006-003,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,337,61,22,1,253
+Cecil,006-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,112,24,46,1,41
+Cecil,006-003,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,5,1,1,0,3
+Cecil,006-003,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,2,0,0,0,2
+Cecil,006-003,Governor / Lt. Governor,,WCP,David Harding and Cathy White,6,0,0,0,6
+Cecil,006-003,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,0,0,0,0,0
+Cecil,006-003,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Cecil,006-003,Comptroller,,REP,Barry Glassman,352,64,25,1,262
+Cecil,006-003,Comptroller,,DEM,Brooke Elizabeth Lierman,105,22,43,1,39
+Cecil,006-003,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Cecil,006-003,Attorney General,,REP,Michael Anthony Peroutka,356,69,27,1,259
+Cecil,006-003,Attorney General,,DEM,Anthony G. Brown,103,17,41,1,44
+Cecil,006-003,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Cecil,006-003,U.S. Senator,,REP,Chris Chaffee,347,65,24,1,257
+Cecil,006-003,U.S. Senator,,DEM,Chris Van Hollen,115,21,46,1,47
+Cecil,006-003,U.S. Senator,,DEM,Scottie Griffin,0,0,0,0,0
+Cecil,006-003,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Cecil,006-003,U.S. Senator,,,Other Write-Ins,0,0,0,0,0
+Cecil,006-003,U.S. Congress,01,REP,Andy Harris,330,57,23,1,249
+Cecil,006-003,U.S. Congress,01,DEM,Heather R. Mizeur,124,26,46,1,51
+Cecil,006-003,U.S. Congress,01,LIB,Daniel Frank Thibeault,9,2,1,0,6
+Cecil,006-003,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Cecil,006-003,State Senator,35,REP,Jason C. Gallion,379,74,31,2,272
+Cecil,006-003,State Senator,35,,Other Write-Ins,5,0,0,0,5
+Cecil,006-003,House of Delegates,35B,REP,Kevin Bailey Hornberger,359,65,30,2,262
+Cecil,006-003,House of Delegates,35B,,Other Write-Ins,6,0,1,0,5
+Cecil,006-003,County Council,002,REP,Rebecca Hamilton,358,64,29,2,263
+Cecil,006-003,County Council,002,REP,Joyce Bowlsbey,45,14,12,0,19
+Cecil,006-003,County Council,002,,Other Write-Ins,5,2,1,0,2
+Cecil,006-003,County Council,003,REP,Al Miller,382,79,39,2,262
+Cecil,006-003,County Council,003,,Other Write-Ins,7,0,2,0,5
+Cecil,006-003,County Council,004,REP,Donna R. Culberson,338,60,27,2,249
+Cecil,006-003,County Council,004,UNA,Phyllis Kilby,72,19,22,0,31
+Cecil,006-003,County Council,004,,Other Write-Ins,3,1,0,0,2
+Cecil,006-003,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,286,55,41,2,188
+Cecil,006-003,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,78,14,11,0,53
+Cecil,006-003,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,277,49,40,2,186
+Cecil,006-003,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,79,18,9,0,52
+Cecil,006-003,State's Attorney,,REP,James Dellmyer,370,72,31,2,265
+Cecil,006-003,State's Attorney,,,Other Write-Ins,2,0,0,0,2
+Cecil,006-003,Clerk Circuit Court,,REP,Charlene M. Notarcola,373,73,34,2,264
+Cecil,006-003,Clerk Circuit Court,,,Other Write-Ins,2,0,0,0,2
+Cecil,006-003,Register of Wills,,REP,"""Lyn"" Allyn Nickle",385,77,42,2,264
+Cecil,006-003,Register of Wills,,,Other Write-Ins,1,0,0,0,1
+Cecil,006-003,Judge Orphans' Court,,REP,Carolyn L. Crouch,307,64,30,1,212
+Cecil,006-003,Judge Orphans' Court,,REP,Bill Harris,266,59,29,1,177
+Cecil,006-003,Judge Orphans' Court,,REP,Travis B. Ward,237,54,28,1,154
+Cecil,006-003,Judge Orphans' Court,,,Other Write-Ins,3,0,0,0,3
+Cecil,006-003,Sheriff,,REP,Scott A. Adams,396,77,45,2,272
+Cecil,006-003,Sheriff,,,Other Write-Ins,7,1,0,0,6
+Cecil,006-003,Board of Education,003,NON,Joe C. Ferdinando,172,34,33,2,103
+Cecil,006-003,Board of Education,003,NON,Justin Vest,199,33,23,0,143
+Cecil,006-003,Board of Education,003,,Other Write-Ins,1,0,0,0,1
+Cecil,006-003,Board of Education,004,NON,Renee Dixon,255,45,36,1,173
+Cecil,006-003,Board of Education,004,NON,William H. Malesh,126,24,22,0,80
+Cecil,006-003,Board of Education,004,,Other Write-Ins,9,2,2,0,5
+Cecil,006-003,Board of Education,005,NON,Diana Hawley,226,43,46,2,135
+Cecil,006-003,Board of Education,005,NON,Russ Johnson,155,25,14,0,116
+Cecil,006-003,Board of Education,005,,Other Write-Ins,0,0,0,0,0
+Cecil,006-004,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,169,23,11,4,131
+Cecil,006-004,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,77,21,33,0,23
+Cecil,006-004,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,5,1,2,0,2
+Cecil,006-004,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,1,1,0,0,0
+Cecil,006-004,Governor / Lt. Governor,,WCP,David Harding and Cathy White,0,0,0,0,0
+Cecil,006-004,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,2,0,0,0,2
+Cecil,006-004,Governor / Lt. Governor,,,Other Write-Ins,1,0,1,0,0
+Cecil,006-004,Comptroller,,REP,Barry Glassman,192,36,15,4,137
+Cecil,006-004,Comptroller,,DEM,Brooke Elizabeth Lierman,62,11,30,0,21
+Cecil,006-004,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Cecil,006-004,Attorney General,,REP,Michael Anthony Peroutka,181,28,15,4,134
+Cecil,006-004,Attorney General,,DEM,Anthony G. Brown,68,15,32,0,21
+Cecil,006-004,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Cecil,006-004,U.S. Senator,,REP,Chris Chaffee,181,28,16,4,133
+Cecil,006-004,U.S. Senator,,DEM,Chris Van Hollen,73,18,31,0,24
+Cecil,006-004,U.S. Senator,,DEM,Scottie Griffin,0,0,0,0,0
+Cecil,006-004,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Cecil,006-004,U.S. Senator,,,Other Write-Ins,0,0,0,0,0
+Cecil,006-004,U.S. Congress,01,REP,Andy Harris,169,25,13,4,127
+Cecil,006-004,U.S. Congress,01,DEM,Heather R. Mizeur,76,19,31,0,26
+Cecil,006-004,U.S. Congress,01,LIB,Daniel Frank Thibeault,7,1,2,0,4
+Cecil,006-004,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Cecil,006-004,State Senator,35,REP,Jason C. Gallion,210,37,25,4,144
+Cecil,006-004,State Senator,35,,Other Write-Ins,1,0,0,0,1
+Cecil,006-004,House of Delegates,35A,REP,Mike Griffith,170,30,15,3,122
+Cecil,006-004,House of Delegates,35A,REP,Teresa Reilly,138,28,17,2,91
+Cecil,006-004,House of Delegates,35A,,Other Write-Ins,2,0,0,0,2
+Cecil,006-004,County Council,002,REP,Rebecca Hamilton,179,26,18,4,131
+Cecil,006-004,County Council,002,REP,Joyce Bowlsbey,30,13,8,0,9
+Cecil,006-004,County Council,002,,Other Write-Ins,4,0,0,0,4
+Cecil,006-004,County Council,003,REP,Al Miller,212,37,27,4,144
+Cecil,006-004,County Council,003,,Other Write-Ins,4,1,0,0,3
+Cecil,006-004,County Council,004,REP,Donna R. Culberson,168,24,17,4,123
+Cecil,006-004,County Council,004,UNA,Phyllis Kilby,52,19,11,0,22
+Cecil,006-004,County Council,004,,Other Write-Ins,2,0,0,0,2
+Cecil,006-004,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,161,30,23,2,106
+Cecil,006-004,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,36,7,4,0,25
+Cecil,006-004,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,149,26,21,2,100
+Cecil,006-004,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,43,10,5,0,28
+Cecil,006-004,State's Attorney,,REP,James Dellmyer,204,36,21,4,143
+Cecil,006-004,State's Attorney,,,Other Write-Ins,0,0,0,0,0
+Cecil,006-004,Clerk Circuit Court,,REP,Charlene M. Notarcola,207,37,25,4,141
+Cecil,006-004,Clerk Circuit Court,,,Other Write-Ins,0,0,0,0,0
+Cecil,006-004,Register of Wills,,REP,"""Lyn"" Allyn Nickle",209,38,25,4,142
+Cecil,006-004,Register of Wills,,,Other Write-Ins,0,0,0,0,0
+Cecil,006-004,Judge Orphans' Court,,REP,Carolyn L. Crouch,174,30,23,3,118
+Cecil,006-004,Judge Orphans' Court,,REP,Bill Harris,147,29,15,3,100
+Cecil,006-004,Judge Orphans' Court,,REP,Travis B. Ward,133,27,15,3,88
+Cecil,006-004,Judge Orphans' Court,,,Other Write-Ins,0,0,0,0,0
+Cecil,006-004,Sheriff,,REP,Scott A. Adams,211,39,27,4,141
+Cecil,006-004,Sheriff,,,Other Write-Ins,2,0,1,0,1
+Cecil,006-004,Board of Education,003,NON,Joe C. Ferdinando,102,21,20,2,59
+Cecil,006-004,Board of Education,003,NON,Justin Vest,85,14,12,0,59
+Cecil,006-004,Board of Education,003,,Other Write-Ins,1,0,0,0,1
+Cecil,006-004,Board of Education,004,NON,Renee Dixon,107,19,18,1,69
+Cecil,006-004,Board of Education,004,NON,William H. Malesh,77,17,12,1,47
+Cecil,006-004,Board of Education,004,,Other Write-Ins,2,0,0,1,1
+Cecil,006-004,Board of Education,005,NON,Diana Hawley,112,24,21,1,66
+Cecil,006-004,Board of Education,005,NON,Russ Johnson,73,11,9,1,52
+Cecil,006-004,Board of Education,005,,Other Write-Ins,0,0,0,0,0
+Cecil,007-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,1116,211,96,22,787
+Cecil,007-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,534,70,184,7,273
+Cecil,007-001,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,34,5,11,0,18
+Cecil,007-001,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,7,0,3,0,4
+Cecil,007-001,Governor / Lt. Governor,,WCP,David Harding and Cathy White,24,2,6,1,15
+Cecil,007-001,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,1,0,0,0,1
+Cecil,007-001,Governor / Lt. Governor,,,Other Write-Ins,8,2,4,0,2
+Cecil,007-001,Comptroller,,REP,Barry Glassman,1244,228,131,23,862
+Cecil,007-001,Comptroller,,DEM,Brooke Elizabeth Lierman,472,63,167,7,235
+Cecil,007-001,Comptroller,,,Other Write-Ins,3,1,1,0,1
+Cecil,007-001,Attorney General,,REP,Michael Anthony Peroutka,1187,215,111,23,838
+Cecil,007-001,Attorney General,,DEM,Anthony G. Brown,528,73,190,7,258
+Cecil,007-001,Attorney General,,,Other Write-Ins,3,1,1,0,1
+Cecil,007-001,U.S. Senator,,REP,Chris Chaffee,1177,214,109,23,831
+Cecil,007-001,U.S. Senator,,DEM,Chris Van Hollen,533,72,187,7,267
+Cecil,007-001,U.S. Senator,,DEM,Scottie Griffin,1,0,0,0,1
+Cecil,007-001,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Cecil,007-001,U.S. Senator,,,Other Write-Ins,4,2,0,0,2
+Cecil,007-001,U.S. Congress,01,REP,Andy Harris,1112,204,108,22,778
+Cecil,007-001,U.S. Congress,01,DEM,Heather R. Mizeur,564,80,187,7,290
+Cecil,007-001,U.S. Congress,01,LIB,Daniel Frank Thibeault,50,6,10,1,33
+Cecil,007-001,U.S. Congress,01,,Other Write-Ins,2,1,0,0,1
+Cecil,007-001,State Senator,35,REP,Jason C. Gallion,1330,232,153,21,924
+Cecil,007-001,State Senator,35,,Other Write-Ins,41,10,6,1,24
+Cecil,007-001,House of Delegates,35B,REP,Kevin Bailey Hornberger,1277,217,152,21,887
+Cecil,007-001,House of Delegates,35B,,Other Write-Ins,55,12,10,1,32
+Cecil,007-001,County Council,002,REP,Rebecca Hamilton,1253,219,144,24,866
+Cecil,007-001,County Council,002,REP,Joyce Bowlsbey,146,28,36,2,80
+Cecil,007-001,County Council,002,,Other Write-Ins,32,4,9,1,18
+Cecil,007-001,County Council,003,REP,Al Miller,1369,237,180,23,929
+Cecil,007-001,County Council,003,,Other Write-Ins,38,10,5,3,20
+Cecil,007-001,County Council,004,REP,Donna R. Culberson,1190,214,131,23,822
+Cecil,007-001,County Council,004,UNA,Phyllis Kilby,258,49,68,3,138
+Cecil,007-001,County Council,004,,Other Write-Ins,27,3,8,1,15
+Cecil,007-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,1158,197,182,17,762
+Cecil,007-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,257,43,31,6,177
+Cecil,007-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,1114,193,169,14,738
+Cecil,007-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,281,44,39,7,191
+Cecil,007-001,State's Attorney,,REP,James Dellmyer,1345,240,165,22,918
+Cecil,007-001,State's Attorney,,,Other Write-Ins,22,4,1,1,16
+Cecil,007-001,Clerk Circuit Court,,REP,Charlene M. Notarcola,1360,239,171,22,928
+Cecil,007-001,Clerk Circuit Court,,,Other Write-Ins,23,5,3,1,14
+Cecil,007-001,Register of Wills,,REP,"""Lyn"" Allyn Nickle",1380,241,177,24,938
+Cecil,007-001,Register of Wills,,,Other Write-Ins,15,1,3,1,10
+Cecil,007-001,Judge Orphans' Court,,REP,Carolyn L. Crouch,1125,206,144,19,756
+Cecil,007-001,Judge Orphans' Court,,REP,Bill Harris,927,184,109,12,622
+Cecil,007-001,Judge Orphans' Court,,REP,Travis B. Ward,848,177,113,11,547
+Cecil,007-001,Judge Orphans' Court,,,Other Write-Ins,30,8,2,1,19
+Cecil,007-001,Sheriff,,REP,Scott A. Adams,1405,251,184,25,945
+Cecil,007-001,Sheriff,,,Other Write-Ins,24,3,5,1,15
+Cecil,007-001,Board of Education,003,NON,Joe C. Ferdinando,621,111,131,10,369
+Cecil,007-001,Board of Education,003,NON,Justin Vest,744,107,83,16,538
+Cecil,007-001,Board of Education,003,,Other Write-Ins,10,4,2,1,3
+Cecil,007-001,Board of Education,004,NON,Renee Dixon,964,153,129,20,662
+Cecil,007-001,Board of Education,004,NON,William H. Malesh,476,78,106,6,286
+Cecil,007-001,Board of Education,004,,Other Write-Ins,18,8,1,1,8
+Cecil,007-001,Board of Education,005,NON,Diana Hawley,786,136,166,13,471
+Cecil,007-001,Board of Education,005,NON,Russ Johnson,606,92,58,14,442
+Cecil,007-001,Board of Education,005,,Other Write-Ins,6,4,1,0,1
+Cecil,007-002,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,953,103,72,13,765
+Cecil,007-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,726,93,216,21,396
+Cecil,007-002,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,30,1,3,0,26
+Cecil,007-002,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,5,0,1,1,3
+Cecil,007-002,Governor / Lt. Governor,,WCP,David Harding and Cathy White,16,2,2,1,11
+Cecil,007-002,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,0,0,0,0,0
+Cecil,007-002,Governor / Lt. Governor,,,Other Write-Ins,3,0,1,1,1
+Cecil,007-002,Comptroller,,REP,Barry Glassman,1090,117,98,16,859
+Cecil,007-002,Comptroller,,DEM,Brooke Elizabeth Lierman,642,82,197,20,343
+Cecil,007-002,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Cecil,007-002,Attorney General,,REP,Michael Anthony Peroutka,999,106,78,16,799
+Cecil,007-002,Attorney General,,DEM,Anthony G. Brown,716,92,218,18,388
+Cecil,007-002,Attorney General,,,Other Write-Ins,2,0,1,0,1
+Cecil,007-002,U.S. Senator,,REP,Chris Chaffee,1001,107,79,14,801
+Cecil,007-002,U.S. Senator,,DEM,Chris Van Hollen,724,93,218,22,391
+Cecil,007-002,U.S. Senator,,DEM,Scottie Griffin,1,0,0,0,1
+Cecil,007-002,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Cecil,007-002,U.S. Senator,,,Other Write-Ins,3,1,1,0,1
+Cecil,007-002,U.S. Congress,01,REP,Andy Harris,930,96,70,12,752
+Cecil,007-002,U.S. Congress,01,DEM,Heather R. Mizeur,741,96,220,20,405
+Cecil,007-002,U.S. Congress,01,LIB,Daniel Frank Thibeault,60,6,7,1,46
+Cecil,007-002,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Cecil,007-002,State Senator,35,REP,Jason C. Gallion,1234,138,130,22,944
+Cecil,007-002,State Senator,35,,Other Write-Ins,55,8,12,1,34
+Cecil,007-002,House of Delegates,35B,REP,Kevin Bailey Hornberger,1181,123,119,18,921
+Cecil,007-002,House of Delegates,35B,,Other Write-Ins,67,6,19,4,38
+Cecil,007-002,County Council,002,REP,Rebecca Hamilton,1110,114,107,20,869
+Cecil,007-002,County Council,002,REP,Joyce Bowlsbey,217,40,48,4,125
+Cecil,007-002,County Council,002,,Other Write-Ins,43,5,11,1,26
+Cecil,007-002,County Council,003,REP,Al Miller,1305,147,156,26,976
+Cecil,007-002,County Council,003,,Other Write-Ins,47,6,8,2,31
+Cecil,007-002,County Council,004,REP,Donna R. Culberson,1084,110,107,18,849
+Cecil,007-002,County Council,004,UNA,Phyllis Kilby,284,52,68,8,156
+Cecil,007-002,County Council,004,,Other Write-Ins,28,2,7,0,19
+Cecil,007-002,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,1105,134,170,22,779
+Cecil,007-002,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,276,34,39,2,201
+Cecil,007-002,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,1078,133,163,23,759
+Cecil,007-002,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,294,32,46,2,214
+Cecil,007-002,State's Attorney,,REP,James Dellmyer,1244,143,139,23,939
+Cecil,007-002,State's Attorney,,,Other Write-Ins,38,5,7,1,25
+Cecil,007-002,Clerk Circuit Court,,REP,Charlene M. Notarcola,1300,154,154,24,968
+Cecil,007-002,Clerk Circuit Court,,,Other Write-Ins,35,3,7,1,24
+Cecil,007-002,Register of Wills,,REP,"""Lyn"" Allyn Nickle",1313,153,162,23,975
+Cecil,007-002,Register of Wills,,,Other Write-Ins,37,5,10,1,21
+Cecil,007-002,Judge Orphans' Court,,REP,Carolyn L. Crouch,1054,130,124,21,779
+Cecil,007-002,Judge Orphans' Court,,REP,Bill Harris,825,108,103,13,601
+Cecil,007-002,Judge Orphans' Court,,REP,Travis B. Ward,736,96,96,11,533
+Cecil,007-002,Judge Orphans' Court,,,Other Write-Ins,72,10,25,2,35
+Cecil,007-002,Sheriff,,REP,Scott A. Adams,1295,150,154,25,966
+Cecil,007-002,Sheriff,,,Other Write-Ins,46,5,9,1,31
+Cecil,007-002,Board of Education,003,NON,Joe C. Ferdinando,731,94,117,15,505
+Cecil,007-002,Board of Education,003,NON,Justin Vest,583,65,80,8,430
+Cecil,007-002,Board of Education,003,,Other Write-Ins,18,3,6,0,9
+Cecil,007-002,Board of Education,004,NON,Renee Dixon,734,89,93,14,538
+Cecil,007-002,Board of Education,004,NON,William H. Malesh,667,82,138,13,434
+Cecil,007-002,Board of Education,004,,Other Write-Ins,24,1,2,0,21
+Cecil,007-002,Board of Education,005,NON,Diana Hawley,929,109,158,14,648
+Cecil,007-002,Board of Education,005,NON,Russ Johnson,420,53,49,8,310
+Cecil,007-002,Board of Education,005,,Other Write-Ins,12,1,4,0,7
+Cecil,007-003,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,174,34,16,3,121
+Cecil,007-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,47,11,18,1,17
+Cecil,007-003,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,4,1,0,0,3
+Cecil,007-003,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,0,0,0,0,0
+Cecil,007-003,Governor / Lt. Governor,,WCP,David Harding and Cathy White,4,0,0,0,4
+Cecil,007-003,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,0,0,0,0,0
+Cecil,007-003,Governor / Lt. Governor,,,Other Write-Ins,2,2,0,0,0
+Cecil,007-003,Comptroller,,REP,Barry Glassman,188,41,18,2,127
+Cecil,007-003,Comptroller,,DEM,Brooke Elizabeth Lierman,41,7,14,2,18
+Cecil,007-003,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Cecil,007-003,Attorney General,,REP,Michael Anthony Peroutka,180,37,17,2,124
+Cecil,007-003,Attorney General,,DEM,Anthony G. Brown,50,11,16,2,21
+Cecil,007-003,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Cecil,007-003,U.S. Senator,,REP,Chris Chaffee,181,39,16,2,124
+Cecil,007-003,U.S. Senator,,DEM,Chris Van Hollen,48,9,18,1,20
+Cecil,007-003,U.S. Senator,,DEM,Scottie Griffin,0,0,0,0,0
+Cecil,007-003,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Cecil,007-003,U.S. Senator,,,Other Write-Ins,0,0,0,0,0
+Cecil,007-003,U.S. Congress,01,REP,Andy Harris,174,37,14,2,121
+Cecil,007-003,U.S. Congress,01,DEM,Heather R. Mizeur,49,11,18,2,18
+Cecil,007-003,U.S. Congress,01,LIB,Daniel Frank Thibeault,6,0,1,0,5
+Cecil,007-003,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Cecil,007-003,State Senator,35,REP,Jason C. Gallion,189,41,19,2,127
+Cecil,007-003,State Senator,35,,Other Write-Ins,4,1,1,0,2
+Cecil,007-003,House of Delegates,35A,REP,Mike Griffith,163,37,17,0,109
+Cecil,007-003,House of Delegates,35A,REP,Teresa Reilly,113,28,15,1,69
+Cecil,007-003,House of Delegates,35A,,Other Write-Ins,5,2,2,0,1
+Cecil,007-003,County Council,002,REP,Rebecca Hamilton,184,41,18,2,123
+Cecil,007-003,County Council,002,REP,Joyce Bowlsbey,12,2,3,0,7
+Cecil,007-003,County Council,002,,Other Write-Ins,4,1,1,0,2
+Cecil,007-003,County Council,003,REP,Al Miller,195,41,19,3,132
+Cecil,007-003,County Council,003,,Other Write-Ins,3,1,1,0,1
+Cecil,007-003,County Council,004,REP,Donna R. Culberson,177,38,16,2,121
+Cecil,007-003,County Council,004,UNA,Phyllis Kilby,26,5,8,0,13
+Cecil,007-003,County Council,004,,Other Write-Ins,3,2,0,0,1
+Cecil,007-003,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,151,36,17,3,95
+Cecil,007-003,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,37,1,6,1,29
+Cecil,007-003,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,144,34,16,3,91
+Cecil,007-003,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,41,2,8,1,30
+Cecil,007-003,State's Attorney,,REP,James Dellmyer,188,41,19,2,126
+Cecil,007-003,State's Attorney,,,Other Write-Ins,1,0,1,0,0
+Cecil,007-003,Clerk Circuit Court,,REP,Charlene M. Notarcola,190,41,19,2,128
+Cecil,007-003,Clerk Circuit Court,,,Other Write-Ins,1,0,1,0,0
+Cecil,007-003,Register of Wills,,REP,"""Lyn"" Allyn Nickle",192,42,18,2,130
+Cecil,007-003,Register of Wills,,,Other Write-Ins,1,0,1,0,0
+Cecil,007-003,Judge Orphans' Court,,REP,Carolyn L. Crouch,158,39,17,2,100
+Cecil,007-003,Judge Orphans' Court,,REP,Bill Harris,129,34,15,1,79
+Cecil,007-003,Judge Orphans' Court,,REP,Travis B. Ward,131,32,13,2,84
+Cecil,007-003,Judge Orphans' Court,,,Other Write-Ins,3,0,3,0,0
+Cecil,007-003,Sheriff,,REP,Scott A. Adams,198,43,19,3,133
+Cecil,007-003,Sheriff,,,Other Write-Ins,2,0,1,0,1
+Cecil,007-003,Board of Education,003,NON,Joe C. Ferdinando,66,18,10,0,38
+Cecil,007-003,Board of Education,003,NON,Justin Vest,123,23,9,4,87
+Cecil,007-003,Board of Education,003,,Other Write-Ins,2,0,2,0,0
+Cecil,007-003,Board of Education,004,NON,Renee Dixon,146,37,12,2,95
+Cecil,007-003,Board of Education,004,NON,William H. Malesh,51,7,10,1,33
+Cecil,007-003,Board of Education,004,,Other Write-Ins,2,0,2,0,0
+Cecil,007-003,Board of Education,005,NON,Diana Hawley,96,23,13,1,59
+Cecil,007-003,Board of Education,005,NON,Russ Johnson,92,17,7,2,66
+Cecil,007-003,Board of Education,005,,Other Write-Ins,3,0,2,0,1
+Cecil,007-004,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,91,34,6,2,49
+Cecil,007-004,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,51,14,17,2,18
+Cecil,007-004,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,4,2,2,0,0
+Cecil,007-004,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,1,0,1,0,0
+Cecil,007-004,Governor / Lt. Governor,,WCP,David Harding and Cathy White,0,0,0,0,0
+Cecil,007-004,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,0,0,0,0,0
+Cecil,007-004,Governor / Lt. Governor,,,Other Write-Ins,0,0,0,0,0
+Cecil,007-004,Comptroller,,REP,Barry Glassman,107,34,19,2,52
+Cecil,007-004,Comptroller,,DEM,Brooke Elizabeth Lierman,38,14,8,2,14
+Cecil,007-004,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Cecil,007-004,Attorney General,,REP,Michael Anthony Peroutka,92,34,10,2,46
+Cecil,007-004,Attorney General,,DEM,Anthony G. Brown,49,12,17,2,18
+Cecil,007-004,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Cecil,007-004,U.S. Senator,,REP,Chris Chaffee,94,34,11,2,47
+Cecil,007-004,U.S. Senator,,DEM,Chris Van Hollen,54,16,16,2,20
+Cecil,007-004,U.S. Senator,,DEM,Scottie Griffin,0,0,0,0,0
+Cecil,007-004,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Cecil,007-004,U.S. Senator,,,Other Write-Ins,0,0,0,0,0
+Cecil,007-004,U.S. Congress,01,REP,Andy Harris,92,33,11,1,47
+Cecil,007-004,U.S. Congress,01,DEM,Heather R. Mizeur,49,14,13,3,19
+Cecil,007-004,U.S. Congress,01,LIB,Daniel Frank Thibeault,7,4,3,0,0
+Cecil,007-004,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Cecil,007-004,State Senator,35,REP,Jason C. Gallion,118,39,24,2,53
+Cecil,007-004,State Senator,35,,Other Write-Ins,0,0,0,0,0
+Cecil,007-004,House of Delegates,35B,REP,Kevin Bailey Hornberger,110,39,21,1,49
+Cecil,007-004,House of Delegates,35B,,Other Write-Ins,1,0,1,0,0
+Cecil,007-004,County Council,002,REP,Rebecca Hamilton,112,36,22,2,52
+Cecil,007-004,County Council,002,REP,Joyce Bowlsbey,10,5,2,1,2
+Cecil,007-004,County Council,002,,Other Write-Ins,0,0,0,0,0
+Cecil,007-004,County Council,003,REP,Al Miller,120,37,25,3,55
+Cecil,007-004,County Council,003,,Other Write-Ins,2,2,0,0,0
+Cecil,007-004,County Council,004,REP,Donna R. Culberson,108,36,21,1,50
+Cecil,007-004,County Council,004,UNA,Phyllis Kilby,21,8,5,2,6
+Cecil,007-004,County Council,004,,Other Write-Ins,0,0,0,0,0
+Cecil,007-004,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,88,29,21,2,36
+Cecil,007-004,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,24,8,3,0,13
+Cecil,007-004,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,87,28,22,2,35
+Cecil,007-004,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,24,8,2,0,14
+Cecil,007-004,State's Attorney,,REP,James Dellmyer,119,41,24,1,53
+Cecil,007-004,State's Attorney,,,Other Write-Ins,0,0,0,0,0
+Cecil,007-004,Clerk Circuit Court,,REP,Charlene M. Notarcola,122,40,23,2,57
+Cecil,007-004,Clerk Circuit Court,,,Other Write-Ins,0,0,0,0,0
+Cecil,007-004,Register of Wills,,REP,"""Lyn"" Allyn Nickle",124,41,26,2,55
+Cecil,007-004,Register of Wills,,,Other Write-Ins,0,0,0,0,0
+Cecil,007-004,Judge Orphans' Court,,REP,Carolyn L. Crouch,108,38,21,2,47
+Cecil,007-004,Judge Orphans' Court,,REP,Bill Harris,82,29,16,2,35
+Cecil,007-004,Judge Orphans' Court,,REP,Travis B. Ward,80,26,15,2,37
+Cecil,007-004,Judge Orphans' Court,,,Other Write-Ins,2,1,0,0,1
+Cecil,007-004,Sheriff,,REP,Scott A. Adams,127,43,24,2,58
+Cecil,007-004,Sheriff,,,Other Write-Ins,0,0,0,0,0
+Cecil,007-004,Board of Education,003,NON,Joe C. Ferdinando,53,13,15,1,24
+Cecil,007-004,Board of Education,003,NON,Justin Vest,53,23,8,1,21
+Cecil,007-004,Board of Education,003,,Other Write-Ins,2,0,0,0,2
+Cecil,007-004,Board of Education,004,NON,Renee Dixon,78,29,15,0,34
+Cecil,007-004,Board of Education,004,NON,William H. Malesh,40,10,9,3,18
+Cecil,007-004,Board of Education,004,,Other Write-Ins,1,0,0,0,1
+Cecil,007-004,Board of Education,005,NON,Diana Hawley,76,29,16,1,30
+Cecil,007-004,Board of Education,005,NON,Russ Johnson,38,10,8,2,18
+Cecil,007-004,Board of Education,005,,Other Write-Ins,1,0,0,0,1
+Cecil,008-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,1074,125,70,11,868
+Cecil,008-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,302,35,103,8,156
+Cecil,008-001,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,18,1,2,1,14
+Cecil,008-001,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,7,1,0,0,6
+Cecil,008-001,Governor / Lt. Governor,,WCP,David Harding and Cathy White,14,3,1,0,10
+Cecil,008-001,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,0,0,0,0,0
+Cecil,008-001,Governor / Lt. Governor,,,Other Write-Ins,1,0,0,0,1
+Cecil,008-001,Comptroller,,REP,Barry Glassman,1138,134,85,11,908
+Cecil,008-001,Comptroller,,DEM,Brooke Elizabeth Lierman,260,29,93,8,130
+Cecil,008-001,Comptroller,,,Other Write-Ins,3,0,1,0,2
+Cecil,008-001,Attorney General,,REP,Michael Anthony Peroutka,1094,127,75,11,881
+Cecil,008-001,Attorney General,,DEM,Anthony G. Brown,297,38,99,8,152
+Cecil,008-001,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Cecil,008-001,U.S. Senator,,REP,Chris Chaffee,1107,125,83,10,889
+Cecil,008-001,U.S. Senator,,DEM,Chris Van Hollen,294,37,93,8,156
+Cecil,008-001,U.S. Senator,,DEM,Scottie Griffin,0,0,0,0,0
+Cecil,008-001,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Cecil,008-001,U.S. Senator,,,Other Write-Ins,0,0,0,0,0
+Cecil,008-001,U.S. Congress,01,REP,Andy Harris,1050,117,73,10,850
+Cecil,008-001,U.S. Congress,01,DEM,Heather R. Mizeur,302,41,103,8,150
+Cecil,008-001,U.S. Congress,01,LIB,Daniel Frank Thibeault,48,5,3,2,38
+Cecil,008-001,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Cecil,008-001,State Senator,35,REP,Jason C. Gallion,1177,137,96,13,931
+Cecil,008-001,State Senator,35,,Other Write-Ins,17,3,2,0,12
+Cecil,008-001,House of Delegates,35A,REP,Mike Griffith,1011,120,82,8,801
+Cecil,008-001,House of Delegates,35A,REP,Teresa Reilly,763,107,85,7,564
+Cecil,008-001,House of Delegates,35A,,Other Write-Ins,16,3,1,0,12
+Cecil,008-001,County Council,002,REP,Rebecca Hamilton,1122,130,95,12,885
+Cecil,008-001,County Council,002,REP,Joyce Bowlsbey,64,6,17,1,40
+Cecil,008-001,County Council,002,,Other Write-Ins,12,3,3,0,6
+Cecil,008-001,County Council,003,REP,Al Miller,1152,145,95,12,900
+Cecil,008-001,County Council,003,,Other Write-Ins,13,1,1,0,11
+Cecil,008-001,County Council,004,REP,Donna R. Culberson,1065,128,87,10,840
+Cecil,008-001,County Council,004,UNA,Phyllis Kilby,122,13,31,5,73
+Cecil,008-001,County Council,004,,Other Write-Ins,7,3,0,0,4
+Cecil,008-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,914,122,97,9,686
+Cecil,008-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,177,20,24,3,130
+Cecil,008-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,863,118,93,9,643
+Cecil,008-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,196,20,24,3,149
+Cecil,008-001,State's Attorney,,REP,James Dellmyer,1158,139,96,11,912
+Cecil,008-001,State's Attorney,,,Other Write-Ins,12,2,2,0,8
+Cecil,008-001,Clerk Circuit Court,,REP,Charlene M. Notarcola,1153,138,96,11,908
+Cecil,008-001,Clerk Circuit Court,,,Other Write-Ins,4,1,0,0,3
+Cecil,008-001,Register of Wills,,REP,"""Lyn"" Allyn Nickle",1173,145,100,12,916
+Cecil,008-001,Register of Wills,,,Other Write-Ins,6,1,0,1,4
+Cecil,008-001,Judge Orphans' Court,,REP,Carolyn L. Crouch,926,119,83,9,715
+Cecil,008-001,Judge Orphans' Court,,REP,Bill Harris,820,117,71,6,626
+Cecil,008-001,Judge Orphans' Court,,REP,Travis B. Ward,745,102,70,6,567
+Cecil,008-001,Judge Orphans' Court,,,Other Write-Ins,8,3,3,0,2
+Cecil,008-001,Sheriff,,REP,Scott A. Adams,1171,141,96,14,920
+Cecil,008-001,Sheriff,,,Other Write-Ins,15,2,0,0,13
+Cecil,008-001,Board of Education,003,NON,Joe C. Ferdinando,457,54,56,8,339
+Cecil,008-001,Board of Education,003,NON,Justin Vest,494,68,46,5,375
+Cecil,008-001,Board of Education,003,,Other Write-Ins,9,1,0,0,8
+Cecil,008-001,Board of Education,004,NON,Renee Dixon,727,103,70,10,544
+Cecil,008-001,Board of Education,004,NON,William H. Malesh,249,24,40,3,182
+Cecil,008-001,Board of Education,004,,Other Write-Ins,15,3,1,0,11
+Cecil,008-001,Board of Education,005,NON,Diana Hawley,553,87,82,10,374
+Cecil,008-001,Board of Education,005,NON,Russ Johnson,409,44,25,4,336
+Cecil,008-001,Board of Education,005,,Other Write-Ins,5,1,0,0,4
+Cecil,009-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,841,202,98,12,529
+Cecil,009-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,312,101,85,5,121
+Cecil,009-001,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,13,5,3,0,5
+Cecil,009-001,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,10,3,1,1,5
+Cecil,009-001,Governor / Lt. Governor,,WCP,David Harding and Cathy White,8,1,1,0,6
+Cecil,009-001,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,2,0,0,0,2
+Cecil,009-001,Governor / Lt. Governor,,,Other Write-Ins,2,1,0,0,1
+Cecil,009-001,Comptroller,,REP,Barry Glassman,906,226,113,14,553
+Cecil,009-001,Comptroller,,DEM,Brooke Elizabeth Lierman,262,84,72,3,103
+Cecil,009-001,Comptroller,,,Other Write-Ins,1,0,0,0,1
+Cecil,009-001,Attorney General,,REP,Michael Anthony Peroutka,864,213,105,13,533
+Cecil,009-001,Attorney General,,DEM,Anthony G. Brown,298,94,79,4,121
+Cecil,009-001,Attorney General,,,Other Write-Ins,2,0,0,0,2
+Cecil,009-001,U.S. Senator,,REP,Chris Chaffee,868,217,106,12,533
+Cecil,009-001,U.S. Senator,,DEM,Chris Van Hollen,307,94,78,6,129
+Cecil,009-001,U.S. Senator,,DEM,Scottie Griffin,1,1,0,0,0
+Cecil,009-001,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Cecil,009-001,U.S. Senator,,,Other Write-Ins,3,0,2,0,1
+Cecil,009-001,U.S. Congress,01,REP,Andy Harris,840,210,98,12,520
+Cecil,009-001,U.S. Congress,01,DEM,Heather R. Mizeur,316,102,86,5,123
+Cecil,009-001,U.S. Congress,01,LIB,Daniel Frank Thibeault,23,3,1,1,18
+Cecil,009-001,U.S. Congress,01,,Other Write-Ins,3,0,1,0,2
+Cecil,009-001,State Senator,35,REP,Jason C. Gallion,964,247,128,14,575
+Cecil,009-001,State Senator,35,,Other Write-Ins,25,8,6,0,11
+Cecil,009-001,House of Delegates,35B,REP,Kevin Bailey Hornberger,877,219,113,15,530
+Cecil,009-001,House of Delegates,35B,,Other Write-Ins,45,15,9,0,21
+Cecil,009-001,County Council,002,REP,Rebecca Hamilton,837,206,110,14,507
+Cecil,009-001,County Council,002,REP,Joyce Bowlsbey,174,61,37,1,75
+Cecil,009-001,County Council,002,,Other Write-Ins,21,8,3,0,10
+Cecil,009-001,County Council,003,REP,Al Miller,1005,261,150,17,577
+Cecil,009-001,County Council,003,,Other Write-Ins,27,8,3,0,16
+Cecil,009-001,County Council,004,REP,Donna R. Culberson,785,196,95,11,483
+Cecil,009-001,County Council,004,UNA,Phyllis Kilby,250,87,59,4,100
+Cecil,009-001,County Council,004,,Other Write-Ins,17,8,2,0,7
+Cecil,009-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,779,222,105,11,441
+Cecil,009-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,144,36,26,0,82
+Cecil,009-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,751,214,109,10,418
+Cecil,009-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,151,39,19,0,93
+Cecil,009-001,State's Attorney,,REP,James Dellmyer,956,247,131,14,564
+Cecil,009-001,State's Attorney,,,Other Write-Ins,17,4,3,0,10
+Cecil,009-001,Clerk Circuit Court,,REP,Charlene M. Notarcola,959,251,127,13,568
+Cecil,009-001,Clerk Circuit Court,,,Other Write-Ins,14,5,4,0,5
+Cecil,009-001,Register of Wills,,REP,"""Lyn"" Allyn Nickle",980,267,136,14,563
+Cecil,009-001,Register of Wills,,,Other Write-Ins,19,3,4,0,12
+Cecil,009-001,Judge Orphans' Court,,REP,Carolyn L. Crouch,803,225,111,7,460
+Cecil,009-001,Judge Orphans' Court,,REP,Bill Harris,721,213,100,10,398
+Cecil,009-001,Judge Orphans' Court,,REP,Travis B. Ward,660,201,90,4,365
+Cecil,009-001,Judge Orphans' Court,,,Other Write-Ins,16,6,4,0,6
+Cecil,009-001,Sheriff,,REP,Scott A. Adams,1020,273,141,14,592
+Cecil,009-001,Sheriff,,,Other Write-Ins,21,5,3,0,13
+Cecil,009-001,Board of Education,003,NON,Joe C. Ferdinando,442,119,82,5,236
+Cecil,009-001,Board of Education,003,NON,Justin Vest,459,130,44,7,278
+Cecil,009-001,Board of Education,003,,Other Write-Ins,13,4,3,1,5
+Cecil,009-001,Board of Education,004,NON,Renee Dixon,610,167,73,8,362
+Cecil,009-001,Board of Education,004,NON,William H. Malesh,307,89,61,2,155
+Cecil,009-001,Board of Education,004,,Other Write-Ins,13,6,1,1,5
+Cecil,009-001,Board of Education,005,NON,Diana Hawley,480,137,91,5,247
+Cecil,009-001,Board of Education,005,NON,Russ Johnson,432,117,44,5,266
+Cecil,009-001,Board of Education,005,,Other Write-Ins,9,2,3,0,4
+Cecil,009-002,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,605,142,62,10,391
+Cecil,009-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,246,62,80,2,102
+Cecil,009-002,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,16,1,3,0,12
+Cecil,009-002,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,10,2,3,0,5
+Cecil,009-002,Governor / Lt. Governor,,WCP,David Harding and Cathy White,10,5,1,0,4
+Cecil,009-002,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,0,0,0,0,0
+Cecil,009-002,Governor / Lt. Governor,,,Other Write-Ins,1,0,0,0,1
+Cecil,009-002,Comptroller,,REP,Barry Glassman,653,157,73,9,414
+Cecil,009-002,Comptroller,,DEM,Brooke Elizabeth Lierman,224,51,75,3,95
+Cecil,009-002,Comptroller,,,Other Write-Ins,1,0,0,0,1
+Cecil,009-002,Attorney General,,REP,Michael Anthony Peroutka,638,152,70,9,407
+Cecil,009-002,Attorney General,,DEM,Anthony G. Brown,236,55,76,3,102
+Cecil,009-002,Attorney General,,,Other Write-Ins,2,0,1,0,1
+Cecil,009-002,U.S. Senator,,REP,Chris Chaffee,640,146,70,8,416
+Cecil,009-002,U.S. Senator,,DEM,Chris Van Hollen,242,63,79,3,97
+Cecil,009-002,U.S. Senator,,DEM,Scottie Griffin,1,1,0,0,0
+Cecil,009-002,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Cecil,009-002,U.S. Senator,,,Other Write-Ins,1,0,1,0,0
+Cecil,009-002,U.S. Congress,01,REP,Andy Harris,599,139,67,9,384
+Cecil,009-002,U.S. Congress,01,DEM,Heather R. Mizeur,253,66,80,2,105
+Cecil,009-002,U.S. Congress,01,LIB,Daniel Frank Thibeault,32,3,4,1,24
+Cecil,009-002,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Cecil,009-002,State Senator,35,REP,Jason C. Gallion,694,167,85,10,432
+Cecil,009-002,State Senator,35,,Other Write-Ins,26,11,6,0,9
+Cecil,009-002,House of Delegates,35B,REP,Kevin Bailey Hornberger,654,159,79,10,406
+Cecil,009-002,House of Delegates,35B,,Other Write-Ins,31,11,4,0,16
+Cecil,009-002,County Council,002,REP,Rebecca Hamilton,624,148,70,9,397
+Cecil,009-002,County Council,002,REP,Joyce Bowlsbey,123,33,32,2,56
+Cecil,009-002,County Council,002,,Other Write-Ins,15,4,2,0,9
+Cecil,009-002,County Council,003,REP,Al Miller,730,178,98,11,443
+Cecil,009-002,County Council,003,,Other Write-Ins,17,5,3,0,9
+Cecil,009-002,County Council,004,REP,Donna R. Culberson,587,141,69,9,368
+Cecil,009-002,County Council,004,UNA,Phyllis Kilby,173,48,40,2,83
+Cecil,009-002,County Council,004,,Other Write-Ins,10,2,3,0,5
+Cecil,009-002,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,579,146,82,9,342
+Cecil,009-002,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,118,28,19,1,70
+Cecil,009-002,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,570,146,85,8,331
+Cecil,009-002,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,115,25,17,1,72
+Cecil,009-002,State's Attorney,,REP,James Dellmyer,704,172,87,10,435
+Cecil,009-002,State's Attorney,,,Other Write-Ins,14,4,5,0,5
+Cecil,009-002,Clerk Circuit Court,,REP,Charlene M. Notarcola,696,173,83,10,430
+Cecil,009-002,Clerk Circuit Court,,,Other Write-Ins,11,4,2,0,5
+Cecil,009-002,Register of Wills,,REP,"""Lyn"" Allyn Nickle",714,178,94,11,431
+Cecil,009-002,Register of Wills,,,Other Write-Ins,13,5,2,0,6
+Cecil,009-002,Judge Orphans' Court,,REP,Carolyn L. Crouch,570,155,75,7,333
+Cecil,009-002,Judge Orphans' Court,,REP,Bill Harris,502,137,71,9,285
+Cecil,009-002,Judge Orphans' Court,,REP,Travis B. Ward,452,127,66,5,254
+Cecil,009-002,Judge Orphans' Court,,,Other Write-Ins,11,4,3,0,4
+Cecil,009-002,Sheriff,,REP,Scott A. Adams,752,182,107,11,452
+Cecil,009-002,Sheriff,,,Other Write-Ins,14,4,2,1,7
+Cecil,009-002,Board of Education,003,NON,Joe C. Ferdinando,358,84,55,7,212
+Cecil,009-002,Board of Education,003,NON,Justin Vest,336,85,50,5,196
+Cecil,009-002,Board of Education,003,,Other Write-Ins,5,1,0,0,4
+Cecil,009-002,Board of Education,004,NON,Renee Dixon,452,128,49,7,268
+Cecil,009-002,Board of Education,004,NON,William H. Malesh,256,47,54,5,150
+Cecil,009-002,Board of Education,004,,Other Write-Ins,13,4,1,0,8
+Cecil,009-002,Board of Education,005,NON,Diana Hawley,442,102,83,8,249
+Cecil,009-002,Board of Education,005,NON,Russ Johnson,270,75,26,4,165
+Cecil,009-002,Board of Education,005,,Other Write-Ins,3,0,0,0,3
+Cecil,001-001,Ballot Question 1,,,Yes,1042,135,223,19,665
+Cecil,001-001,Ballot Question 1,,,No,505,68,82,6,349
+Cecil,001-001,Ballot Question 2,,,Yes,1418,184,302,26,906
+Cecil,001-001,Ballot Question 2,,,No,207,23,21,2,161
+Cecil,001-001,Ballot Question 3,,,Yes,946,116,209,20,601
+Cecil,001-001,Ballot Question 3,,,No,638,84,109,6,439
+Cecil,001-001,Ballot Question 4,,,Yes,1111,135,225,21,730
+Cecil,001-001,Ballot Question 4,,,No,622,87,106,9,420
+Cecil,001-001,Ballot Question 5,,,Yes,817,105,153,15,544
+Cecil,001-001,Ballot Question 5,,,No,470,65,67,3,335
+Cecil,001-001,Ballot Question A,,,Yes,1351,175,270,22,884
+Cecil,001-001,Ballot Question A,,,No,216,27,40,5,144
+Cecil,001-001,Ballot Question B,,,Yes,1235,167,257,24,787
+Cecil,001-001,Ballot Question B,,,No,291,31,41,4,215
+Cecil,001-001,Ballot Question C,,,Yes,1354,175,276,25,878
+Cecil,001-001,Ballot Question C,,,No,213,25,35,2,151
+Cecil,001-001,Ballot Question D,,,Yes,1187,160,238,21,768
+Cecil,001-001,Ballot Question D,,,No,361,38,68,5,250
+Cecil,001-001,Ballot Question E,,,Yes,1396,184,292,24,896
+Cecil,001-001,Ballot Question E,,,No,189,18,24,4,143
+Cecil,002-001,Ballot Question 1,,,Yes,639,96,124,10,409
+Cecil,002-001,Ballot Question 1,,,No,300,33,19,6,242
+Cecil,002-001,Ballot Question 2,,,Yes,886,115,152,16,603
+Cecil,002-001,Ballot Question 2,,,No,106,20,5,2,79
+Cecil,002-001,Ballot Question 3,,,Yes,578,81,109,11,377
+Cecil,002-001,Ballot Question 3,,,No,380,47,39,7,287
+Cecil,002-001,Ballot Question 4,,,Yes,668,74,117,15,462
+Cecil,002-001,Ballot Question 4,,,No,380,69,52,3,256
+Cecil,002-001,Ballot Question 5,,,Yes,478,68,82,5,323
+Cecil,002-001,Ballot Question 5,,,No,278,32,16,7,223
+Cecil,002-001,Ballot Question A,,,Yes,821,114,138,14,555
+Cecil,002-001,Ballot Question A,,,No,135,17,17,3,98
+Cecil,002-001,Ballot Question B,,,Yes,769,112,140,14,503
+Cecil,002-001,Ballot Question B,,,No,156,19,9,2,126
+Cecil,002-001,Ballot Question C,,,Yes,818,108,143,15,552
+Cecil,002-001,Ballot Question C,,,No,147,22,14,2,109
+Cecil,002-001,Ballot Question D,,,Yes,732,104,134,13,481
+Cecil,002-001,Ballot Question D,,,No,227,27,25,2,173
+Cecil,002-001,Ballot Question E,,,Yes,859,122,147,15,575
+Cecil,002-001,Ballot Question E,,,No,122,12,14,3,93
+Cecil,002-002,Ballot Question 1,,,Yes,604,133,121,3,347
+Cecil,002-002,Ballot Question 1,,,No,278,61,41,2,174
+Cecil,002-002,Ballot Question 2,,,Yes,812,175,166,5,466
+Cecil,002-002,Ballot Question 2,,,No,117,28,15,1,73
+Cecil,002-002,Ballot Question 3,,,Yes,549,130,102,3,314
+Cecil,002-002,Ballot Question 3,,,No,361,72,68,3,218
+Cecil,002-002,Ballot Question 4,,,Yes,662,125,152,5,380
+Cecil,002-002,Ballot Question 4,,,No,337,96,41,1,199
+Cecil,002-002,Ballot Question 5,,,Yes,454,99,83,2,270
+Cecil,002-002,Ballot Question 5,,,No,282,57,41,3,181
+Cecil,002-002,Ballot Question A,,,Yes,745,163,148,5,429
+Cecil,002-002,Ballot Question A,,,No,153,39,27,1,86
+Cecil,002-002,Ballot Question B,,,Yes,697,155,145,5,392
+Cecil,002-002,Ballot Question B,,,No,175,39,29,1,106
+Cecil,002-002,Ballot Question C,,,Yes,749,170,140,5,434
+Cecil,002-002,Ballot Question C,,,No,150,30,32,1,87
+Cecil,002-002,Ballot Question D,,,Yes,679,144,144,4,387
+Cecil,002-002,Ballot Question D,,,No,209,56,29,2,122
+Cecil,002-002,Ballot Question E,,,Yes,810,174,174,5,457
+Cecil,002-002,Ballot Question E,,,No,109,29,11,1,68
+Cecil,003-001,Ballot Question 1,,,Yes,1009,208,176,31,594
+Cecil,003-001,Ballot Question 1,,,No,415,81,73,10,251
+Cecil,003-001,Ballot Question 2,,,Yes,1336,280,249,39,768
+Cecil,003-001,Ballot Question 2,,,No,171,29,18,3,121
+Cecil,003-001,Ballot Question 3,,,Yes,809,168,145,22,474
+Cecil,003-001,Ballot Question 3,,,No,669,134,113,19,403
+Cecil,003-001,Ballot Question 4,,,Yes,1058,191,198,32,637
+Cecil,003-001,Ballot Question 4,,,No,516,126,83,9,298
+Cecil,003-001,Ballot Question 5,,,Yes,820,155,145,23,497
+Cecil,003-001,Ballot Question 5,,,No,411,92,48,12,259
+Cecil,003-001,Ballot Question A,,,Yes,1223,252,229,29,713
+Cecil,003-001,Ballot Question A,,,No,220,46,30,8,136
+Cecil,003-001,Ballot Question B,,,Yes,1161,248,210,29,674
+Cecil,003-001,Ballot Question B,,,No,245,45,38,8,154
+Cecil,003-001,Ballot Question C,,,Yes,1223,260,223,29,711
+Cecil,003-001,Ballot Question C,,,No,232,43,36,7,146
+Cecil,003-001,Ballot Question D,,,Yes,1168,237,220,33,678
+Cecil,003-001,Ballot Question D,,,No,269,59,34,5,171
+Cecil,003-001,Ballot Question E,,,Yes,1287,262,248,30,747
+Cecil,003-001,Ballot Question E,,,No,190,40,19,7,124
+Cecil,003-002,Ballot Question 1,,,Yes,920,221,149,23,527
+Cecil,003-002,Ballot Question 1,,,No,423,94,61,4,264
+Cecil,003-002,Ballot Question 2,,,Yes,1245,287,223,27,708
+Cecil,003-002,Ballot Question 2,,,No,178,42,18,2,116
+Cecil,003-002,Ballot Question 3,,,Yes,755,198,128,15,414
+Cecil,003-002,Ballot Question 3,,,No,638,122,104,13,399
+Cecil,003-002,Ballot Question 4,,,Yes,952,209,144,28,571
+Cecil,003-002,Ballot Question 4,,,No,552,145,91,7,309
+Cecil,003-002,Ballot Question 5,,,Yes,676,167,96,19,394
+Cecil,003-002,Ballot Question 5,,,No,439,102,46,8,283
+Cecil,003-002,Ballot Question A,,,Yes,1135,273,183,25,654
+Cecil,003-002,Ballot Question A,,,No,223,49,27,4,143
+Cecil,003-002,Ballot Question B,,,Yes,1060,259,171,22,608
+Cecil,003-002,Ballot Question B,,,No,250,55,26,7,162
+Cecil,003-002,Ballot Question C,,,Yes,1107,275,168,25,639
+Cecil,003-002,Ballot Question C,,,No,247,50,36,3,158
+Cecil,003-002,Ballot Question D,,,Yes,1024,242,160,26,596
+Cecil,003-002,Ballot Question D,,,No,321,77,46,4,194
+Cecil,003-002,Ballot Question E,,,Yes,1194,283,199,26,686
+Cecil,003-002,Ballot Question E,,,No,186,44,17,3,122
+Cecil,003-003,Ballot Question 1,,,Yes,1262,285,215,31,731
+Cecil,003-003,Ballot Question 1,,,No,530,146,67,11,306
+Cecil,003-003,Ballot Question 2,,,Yes,1614,390,274,39,911
+Cecil,003-003,Ballot Question 2,,,No,248,64,26,5,153
+Cecil,003-003,Ballot Question 3,,,Yes,1011,251,174,21,565
+Cecil,003-003,Ballot Question 3,,,No,810,185,117,24,484
+Cecil,003-003,Ballot Question 4,,,Yes,1277,254,212,43,768
+Cecil,003-003,Ballot Question 4,,,No,694,216,104,8,366
+Cecil,003-003,Ballot Question 5,,,Yes,970,206,156,22,586
+Cecil,003-003,Ballot Question 5,,,No,569,162,73,10,324
+Cecil,003-003,Ballot Question A,,,Yes,1455,347,236,34,838
+Cecil,003-003,Ballot Question A,,,No,321,83,50,4,184
+Cecil,003-003,Ballot Question B,,,Yes,1362,318,234,29,781
+Cecil,003-003,Ballot Question B,,,No,372,98,53,6,215
+Cecil,003-003,Ballot Question C,,,Yes,1486,354,242,32,858
+Cecil,003-003,Ballot Question C,,,No,304,70,49,5,180
+Cecil,003-003,Ballot Question D,,,Yes,1366,322,228,37,779
+Cecil,003-003,Ballot Question D,,,No,405,107,59,4,235
+Cecil,003-003,Ballot Question E,,,Yes,1560,373,268,37,882
+Cecil,003-003,Ballot Question E,,,No,257,65,28,7,157
+Cecil,003-004,Ballot Question 1,,,Yes,537,92,84,9,352
+Cecil,003-004,Ballot Question 1,,,No,248,48,28,8,164
+Cecil,003-004,Ballot Question 2,,,Yes,704,126,107,16,455
+Cecil,003-004,Ballot Question 2,,,No,112,20,11,1,80
+Cecil,003-004,Ballot Question 3,,,Yes,441,82,71,5,283
+Cecil,003-004,Ballot Question 3,,,No,364,64,53,10,237
+Cecil,003-004,Ballot Question 4,,,Yes,518,72,82,8,356
+Cecil,003-004,Ballot Question 4,,,No,352,79,46,10,217
+Cecil,003-004,Ballot Question 5,,,Yes,402,71,62,6,263
+Cecil,003-004,Ballot Question 5,,,No,238,40,24,3,171
+Cecil,003-004,Ballot Question A,,,Yes,612,112,96,7,397
+Cecil,003-004,Ballot Question A,,,No,155,25,26,4,100
+Cecil,003-004,Ballot Question B,,,Yes,606,105,101,8,392
+Cecil,003-004,Ballot Question B,,,No,157,33,17,3,104
+Cecil,003-004,Ballot Question C,,,Yes,621,117,101,8,395
+Cecil,003-004,Ballot Question C,,,No,152,25,22,2,103
+Cecil,003-004,Ballot Question D,,,Yes,561,93,90,9,369
+Cecil,003-004,Ballot Question D,,,No,201,44,28,3,126
+Cecil,003-004,Ballot Question E,,,Yes,668,119,114,10,425
+Cecil,003-004,Ballot Question E,,,No,124,25,9,3,87
+Cecil,003-005,Ballot Question 1,,,Yes,88,14,11,0,63
+Cecil,003-005,Ballot Question 1,,,No,77,12,7,0,58
+Cecil,003-005,Ballot Question 2,,,Yes,143,24,15,0,104
+Cecil,003-005,Ballot Question 2,,,No,33,3,4,0,26
+Cecil,003-005,Ballot Question 3,,,Yes,81,13,10,0,58
+Cecil,003-005,Ballot Question 3,,,No,90,14,8,0,68
+Cecil,003-005,Ballot Question 4,,,Yes,116,17,11,0,88
+Cecil,003-005,Ballot Question 4,,,No,71,11,10,0,50
+Cecil,003-005,Ballot Question 5,,,Yes,77,15,6,0,56
+Cecil,003-005,Ballot Question 5,,,No,65,9,6,0,50
+Cecil,003-005,Ballot Question A,,,Yes,130,23,17,0,90
+Cecil,003-005,Ballot Question A,,,No,36,3,2,0,31
+Cecil,003-005,Ballot Question B,,,Yes,127,21,15,0,91
+Cecil,003-005,Ballot Question B,,,No,34,4,3,0,27
+Cecil,003-005,Ballot Question C,,,Yes,125,23,16,0,86
+Cecil,003-005,Ballot Question C,,,No,38,4,2,0,32
+Cecil,003-005,Ballot Question D,,,Yes,109,20,10,0,79
+Cecil,003-005,Ballot Question D,,,No,52,5,8,0,39
+Cecil,003-005,Ballot Question E,,,Yes,135,24,16,0,95
+Cecil,003-005,Ballot Question E,,,No,33,2,3,0,28
+Cecil,004-001,Ballot Question 1,,,Yes,1008,198,233,25,552
+Cecil,004-001,Ballot Question 1,,,No,378,70,49,11,248
+Cecil,004-001,Ballot Question 2,,,Yes,1281,244,287,33,717
+Cecil,004-001,Ballot Question 2,,,No,174,30,17,3,124
+Cecil,004-001,Ballot Question 3,,,Yes,852,177,196,17,462
+Cecil,004-001,Ballot Question 3,,,No,569,98,100,18,353
+Cecil,004-001,Ballot Question 4,,,Yes,1005,178,237,32,558
+Cecil,004-001,Ballot Question 4,,,No,541,111,79,6,345
+Cecil,004-001,Ballot Question 5,,,Yes,722,148,139,17,418
+Cecil,004-001,Ballot Question 5,,,No,396,62,67,12,255
+Cecil,004-001,Ballot Question A,,,Yes,1181,235,260,28,658
+Cecil,004-001,Ballot Question A,,,No,221,40,31,4,146
+Cecil,004-001,Ballot Question B,,,Yes,1103,213,252,24,614
+Cecil,004-001,Ballot Question B,,,No,241,54,24,7,156
+Cecil,004-001,Ballot Question C,,,Yes,1165,226,256,26,657
+Cecil,004-001,Ballot Question C,,,No,228,47,31,6,144
+Cecil,004-001,Ballot Question D,,,Yes,1066,213,244,28,581
+Cecil,004-001,Ballot Question D,,,No,301,54,45,4,198
+Cecil,004-001,Ballot Question E,,,Yes,1253,239,279,27,708
+Cecil,004-001,Ballot Question E,,,No,173,40,15,4,114
+Cecil,004-002,Ballot Question 1,,,Yes,548,90,129,16,313
+Cecil,004-002,Ballot Question 1,,,No,211,36,47,4,124
+Cecil,004-002,Ballot Question 2,,,Yes,720,124,155,19,422
+Cecil,004-002,Ballot Question 2,,,No,78,6,21,1,50
+Cecil,004-002,Ballot Question 3,,,Yes,430,77,101,11,241
+Cecil,004-002,Ballot Question 3,,,No,351,54,73,9,215
+Cecil,004-002,Ballot Question 4,,,Yes,564,80,128,15,341
+Cecil,004-002,Ballot Question 4,,,No,261,53,50,5,153
+Cecil,004-002,Ballot Question 5,,,Yes,414,60,84,11,259
+Cecil,004-002,Ballot Question 5,,,No,246,54,52,8,132
+Cecil,004-002,Ballot Question A,,,Yes,646,107,152,13,374
+Cecil,004-002,Ballot Question A,,,No,113,18,18,4,73
+Cecil,004-002,Ballot Question B,,,Yes,601,99,140,13,349
+Cecil,004-002,Ballot Question B,,,No,129,25,24,5,75
+Cecil,004-002,Ballot Question C,,,Yes,623,106,144,14,359
+Cecil,004-002,Ballot Question C,,,No,126,20,22,4,80
+Cecil,004-002,Ballot Question D,,,Yes,616,103,140,16,357
+Cecil,004-002,Ballot Question D,,,No,132,21,29,2,80
+Cecil,004-002,Ballot Question E,,,Yes,667,112,155,17,383
+Cecil,004-002,Ballot Question E,,,No,97,13,16,1,67
+Cecil,004-003,Ballot Question 1,,,Yes,415,80,63,3,269
+Cecil,004-003,Ballot Question 1,,,No,182,37,35,0,110
+Cecil,004-003,Ballot Question 2,,,Yes,555,113,96,2,344
+Cecil,004-003,Ballot Question 2,,,No,79,14,10,1,54
+Cecil,004-003,Ballot Question 3,,,Yes,366,69,69,1,227
+Cecil,004-003,Ballot Question 3,,,No,246,50,34,2,160
+Cecil,004-003,Ballot Question 4,,,Yes,383,60,67,3,253
+Cecil,004-003,Ballot Question 4,,,No,288,67,40,0,181
+Cecil,004-003,Ballot Question 5,,,Yes,329,49,57,3,220
+Cecil,004-003,Ballot Question 5,,,No,183,43,25,0,115
+Cecil,004-003,Ballot Question A,,,Yes,531,106,88,3,334
+Cecil,004-003,Ballot Question A,,,No,82,18,8,0,56
+Cecil,004-003,Ballot Question B,,,Yes,493,99,84,3,307
+Cecil,004-003,Ballot Question B,,,No,99,24,12,0,63
+Cecil,004-003,Ballot Question C,,,Yes,520,101,87,3,329
+Cecil,004-003,Ballot Question C,,,No,81,21,10,0,50
+Cecil,004-003,Ballot Question D,,,Yes,468,90,74,3,301
+Cecil,004-003,Ballot Question D,,,No,120,29,18,0,73
+Cecil,004-003,Ballot Question E,,,Yes,552,107,95,3,347
+Cecil,004-003,Ballot Question E,,,No,71,16,4,0,51
+Cecil,005-001,Ballot Question 1,,,Yes,230,58,46,8,118
+Cecil,005-001,Ballot Question 1,,,No,138,35,22,3,78
+Cecil,005-001,Ballot Question 2,,,Yes,332,84,67,9,172
+Cecil,005-001,Ballot Question 2,,,No,55,13,10,3,29
+Cecil,005-001,Ballot Question 3,,,Yes,199,50,40,8,101
+Cecil,005-001,Ballot Question 3,,,No,169,44,30,3,92
+Cecil,005-001,Ballot Question 4,,,Yes,220,44,48,10,118
+Cecil,005-001,Ballot Question 4,,,No,181,60,31,2,88
+Cecil,005-001,Ballot Question 5,,,Yes,189,54,27,8,100
+Cecil,005-001,Ballot Question 5,,,No,120,27,19,2,72
+Cecil,005-001,Ballot Question A,,,Yes,311,83,63,8,157
+Cecil,005-001,Ballot Question A,,,No,62,14,9,3,36
+Cecil,005-001,Ballot Question B,,,Yes,277,74,53,9,141
+Cecil,005-001,Ballot Question B,,,No,81,18,15,1,47
+Cecil,005-001,Ballot Question C,,,Yes,315,86,61,7,161
+Cecil,005-001,Ballot Question C,,,No,57,12,10,4,31
+Cecil,005-001,Ballot Question D,,,Yes,279,69,57,8,145
+Cecil,005-001,Ballot Question D,,,No,87,25,12,4,46
+Cecil,005-001,Ballot Question E,,,Yes,318,83,70,9,156
+Cecil,005-001,Ballot Question E,,,No,54,11,2,3,38
+Cecil,005-002,Ballot Question 1,,,Yes,911,151,177,24,559
+Cecil,005-002,Ballot Question 1,,,No,382,64,55,8,255
+Cecil,005-002,Ballot Question 2,,,Yes,1191,193,235,31,732
+Cecil,005-002,Ballot Question 2,,,No,165,31,16,3,115
+Cecil,005-002,Ballot Question 3,,,Yes,785,141,140,23,481
+Cecil,005-002,Ballot Question 3,,,No,538,75,105,10,348
+Cecil,005-002,Ballot Question 4,,,Yes,960,130,202,27,601
+Cecil,005-002,Ballot Question 4,,,No,435,94,66,9,266
+Cecil,005-002,Ballot Question 5,,,Yes,762,119,127,23,493
+Cecil,005-002,Ballot Question 5,,,No,398,72,61,6,259
+Cecil,005-002,Ballot Question A,,,Yes,1107,183,212,23,689
+Cecil,005-002,Ballot Question A,,,No,207,34,30,6,137
+Cecil,005-002,Ballot Question B,,,Yes,1062,168,207,26,661
+Cecil,005-002,Ballot Question B,,,No,210,43,28,3,136
+Cecil,005-002,Ballot Question C,,,Yes,1068,179,203,22,664
+Cecil,005-002,Ballot Question C,,,No,219,31,36,6,146
+Cecil,005-002,Ballot Question D,,,Yes,1025,170,201,24,630
+Cecil,005-002,Ballot Question D,,,No,253,37,36,6,174
+Cecil,005-002,Ballot Question E,,,Yes,1168,187,236,28,717
+Cecil,005-002,Ballot Question E,,,No,138,25,11,1,101
+Cecil,005-003,Ballot Question 1,,,Yes,1605,357,282,23,943
+Cecil,005-003,Ballot Question 1,,,No,685,135,112,9,429
+Cecil,005-003,Ballot Question 2,,,Yes,2153,456,420,31,1246
+Cecil,005-003,Ballot Question 2,,,No,275,61,26,5,183
+Cecil,005-003,Ballot Question 3,,,Yes,1430,317,293,17,803
+Cecil,005-003,Ballot Question 3,,,No,927,186,128,18,595
+Cecil,005-003,Ballot Question 4,,,Yes,1527,297,316,26,888
+Cecil,005-003,Ballot Question 4,,,No,1011,234,148,14,615
+Cecil,005-003,Ballot Question 5,,,Yes,1201,274,189,13,725
+Cecil,005-003,Ballot Question 5,,,No,701,145,89,14,453
+Cecil,005-003,Ballot Question A,,,Yes,1982,432,387,27,1136
+Cecil,005-003,Ballot Question A,,,No,350,68,45,7,230
+Cecil,005-003,Ballot Question B,,,Yes,1881,409,373,28,1071
+Cecil,005-003,Ballot Question B,,,No,403,76,49,6,272
+Cecil,005-003,Ballot Question C,,,Yes,1978,430,375,27,1146
+Cecil,005-003,Ballot Question C,,,No,352,73,52,8,219
+Cecil,005-003,Ballot Question D,,,Yes,1765,386,344,25,1010
+Cecil,005-003,Ballot Question D,,,No,556,114,85,9,348
+Cecil,005-003,Ballot Question E,,,Yes,2087,444,411,28,1204
+Cecil,005-003,Ballot Question E,,,No,287,59,26,9,193
+Cecil,005-004,Ballot Question 1,,,Yes,916,180,153,28,555
+Cecil,005-004,Ballot Question 1,,,No,406,75,56,7,268
+Cecil,005-004,Ballot Question 2,,,Yes,1211,229,206,33,743
+Cecil,005-004,Ballot Question 2,,,No,160,30,15,4,111
+Cecil,005-004,Ballot Question 3,,,Yes,757,141,120,24,472
+Cecil,005-004,Ballot Question 3,,,No,599,119,100,9,371
+Cecil,005-004,Ballot Question 4,,,Yes,919,168,158,26,567
+Cecil,005-004,Ballot Question 4,,,No,516,100,78,14,324
+Cecil,005-004,Ballot Question 5,,,Yes,755,142,111,23,479
+Cecil,005-004,Ballot Question 5,,,No,428,81,55,4,288
+Cecil,005-004,Ballot Question A,,,Yes,1115,210,176,31,698
+Cecil,005-004,Ballot Question A,,,No,217,49,31,4,133
+Cecil,005-004,Ballot Question B,,,Yes,1043,203,175,29,636
+Cecil,005-004,Ballot Question B,,,No,255,52,26,3,174
+Cecil,005-004,Ballot Question C,,,Yes,1087,203,170,26,688
+Cecil,005-004,Ballot Question C,,,No,226,54,32,6,134
+Cecil,005-004,Ballot Question D,,,Yes,1000,190,162,29,619
+Cecil,005-004,Ballot Question D,,,No,303,64,38,4,197
+Cecil,005-004,Ballot Question E,,,Yes,1168,225,200,28,715
+Cecil,005-004,Ballot Question E,,,No,176,35,15,5,121
+Cecil,005-005,Ballot Question 1,,,Yes,1032,205,166,17,644
+Cecil,005-005,Ballot Question 1,,,No,595,134,63,12,386
+Cecil,005-005,Ballot Question 2,,,Yes,1503,301,229,27,946
+Cecil,005-005,Ballot Question 2,,,No,225,55,18,2,150
+Cecil,005-005,Ballot Question 3,,,Yes,886,171,145,15,555
+Cecil,005-005,Ballot Question 3,,,No,786,173,90,12,511
+Cecil,005-005,Ballot Question 4,,,Yes,1104,182,177,25,720
+Cecil,005-005,Ballot Question 4,,,No,708,180,82,7,439
+Cecil,005-005,Ballot Question 5,,,Yes,877,166,134,15,562
+Cecil,005-005,Ballot Question 5,,,No,567,130,57,8,372
+Cecil,005-005,Ballot Question A,,,Yes,1373,281,208,24,860
+Cecil,005-005,Ballot Question A,,,No,280,62,30,5,183
+Cecil,005-005,Ballot Question B,,,Yes,1251,251,184,23,793
+Cecil,005-005,Ballot Question B,,,No,349,82,46,3,218
+Cecil,005-005,Ballot Question C,,,Yes,1338,278,206,22,832
+Cecil,005-005,Ballot Question C,,,No,293,60,33,5,195
+Cecil,005-005,Ballot Question D,,,Yes,1264,259,197,25,783
+Cecil,005-005,Ballot Question D,,,No,364,85,43,3,233
+Cecil,005-005,Ballot Question E,,,Yes,1476,300,219,24,933
+Cecil,005-005,Ballot Question E,,,No,196,43,25,3,125
+Cecil,005-006,Ballot Question 1,,,Yes,290,70,64,8,148
+Cecil,005-006,Ballot Question 1,,,No,105,22,23,2,58
+Cecil,005-006,Ballot Question 2,,,Yes,366,92,82,10,182
+Cecil,005-006,Ballot Question 2,,,No,40,5,8,0,27
+Cecil,005-006,Ballot Question 3,,,Yes,243,57,64,8,114
+Cecil,005-006,Ballot Question 3,,,No,156,34,26,2,94
+Cecil,005-006,Ballot Question 4,,,Yes,255,46,58,8,143
+Cecil,005-006,Ballot Question 4,,,No,183,57,39,2,85
+Cecil,005-006,Ballot Question 5,,,Yes,219,47,49,5,118
+Cecil,005-006,Ballot Question 5,,,No,115,32,15,3,65
+Cecil,005-006,Ballot Question A,,,Yes,343,82,81,7,173
+Cecil,005-006,Ballot Question A,,,No,58,12,10,2,34
+Cecil,005-006,Ballot Question B,,,Yes,321,73,74,7,167
+Cecil,005-006,Ballot Question B,,,No,69,17,12,2,38
+Cecil,005-006,Ballot Question C,,,Yes,339,79,80,7,173
+Cecil,005-006,Ballot Question C,,,No,60,15,11,3,31
+Cecil,005-006,Ballot Question D,,,Yes,302,75,67,8,152
+Cecil,005-006,Ballot Question D,,,No,89,19,19,2,49
+Cecil,005-006,Ballot Question E,,,Yes,354,83,85,9,177
+Cecil,005-006,Ballot Question E,,,No,50,12,7,1,30
+Cecil,006-001,Ballot Question 1,,,Yes,1078,187,165,17,709
+Cecil,006-001,Ballot Question 1,,,No,538,79,72,4,383
+Cecil,006-001,Ballot Question 2,,,Yes,1433,246,235,19,933
+Cecil,006-001,Ballot Question 2,,,No,266,35,25,0,206
+Cecil,006-001,Ballot Question 3,,,Yes,924,167,153,12,592
+Cecil,006-001,Ballot Question 3,,,No,728,104,96,9,519
+Cecil,006-001,Ballot Question 4,,,Yes,1022,138,179,21,684
+Cecil,006-001,Ballot Question 4,,,No,744,149,93,2,500
+Cecil,006-001,Ballot Question 5,,,Yes,864,156,116,14,578
+Cecil,006-001,Ballot Question 5,,,No,579,69,76,5,429
+Cecil,006-001,Ballot Question A,,,Yes,1383,236,229,18,900
+Cecil,006-001,Ballot Question A,,,No,275,39,24,3,209
+Cecil,006-001,Ballot Question B,,,Yes,1251,216,212,19,804
+Cecil,006-001,Ballot Question B,,,No,363,51,32,3,277
+Cecil,006-001,Ballot Question C,,,Yes,1346,235,217,18,876
+Cecil,006-001,Ballot Question C,,,No,290,38,32,4,216
+Cecil,006-001,Ballot Question D,,,Yes,1210,206,201,16,787
+Cecil,006-001,Ballot Question D,,,No,405,59,45,4,297
+Cecil,006-001,Ballot Question E,,,Yes,1408,243,234,20,911
+Cecil,006-001,Ballot Question E,,,No,252,32,22,1,197
+Cecil,006-002,Ballot Question 1,,,Yes,761,132,108,12,509
+Cecil,006-002,Ballot Question 1,,,No,441,90,61,4,286
+Cecil,006-002,Ballot Question 2,,,Yes,1091,201,178,12,700
+Cecil,006-002,Ballot Question 2,,,No,175,31,8,4,132
+Cecil,006-002,Ballot Question 3,,,Yes,674,137,93,9,435
+Cecil,006-002,Ballot Question 3,,,No,550,88,85,6,371
+Cecil,006-002,Ballot Question 4,,,Yes,739,110,138,12,479
+Cecil,006-002,Ballot Question 4,,,No,579,123,54,6,396
+Cecil,006-002,Ballot Question 5,,,Yes,626,132,64,14,416
+Cecil,006-002,Ballot Question 5,,,No,405,63,61,3,278
+Cecil,006-002,Ballot Question A,,,Yes,1007,198,155,13,641
+Cecil,006-002,Ballot Question A,,,No,224,32,23,4,165
+Cecil,006-002,Ballot Question B,,,Yes,924,180,148,15,581
+Cecil,006-002,Ballot Question B,,,No,264,46,28,2,188
+Cecil,006-002,Ballot Question C,,,Yes,1002,197,156,16,633
+Cecil,006-002,Ballot Question C,,,No,208,30,24,1,153
+Cecil,006-002,Ballot Question D,,,Yes,912,172,143,13,584
+Cecil,006-002,Ballot Question D,,,No,279,54,31,4,190
+Cecil,006-002,Ballot Question E,,,Yes,1054,206,162,16,670
+Cecil,006-002,Ballot Question E,,,No,181,26,20,1,134
+Cecil,006-003,Ballot Question 1,,,Yes,240,43,46,2,149
+Cecil,006-003,Ballot Question 1,,,No,177,33,14,0,130
+Cecil,006-003,Ballot Question 2,,,Yes,343,71,55,2,215
+Cecil,006-003,Ballot Question 2,,,No,89,10,9,0,70
+Cecil,006-003,Ballot Question 3,,,Yes,231,47,40,0,144
+Cecil,006-003,Ballot Question 3,,,No,185,33,23,1,128
+Cecil,006-003,Ballot Question 4,,,Yes,248,45,41,1,161
+Cecil,006-003,Ballot Question 4,,,No,195,39,24,0,132
+Cecil,006-003,Ballot Question 5,,,Yes,184,36,27,1,120
+Cecil,006-003,Ballot Question 5,,,No,177,29,19,0,129
+Cecil,006-003,Ballot Question A,,,Yes,313,63,51,1,198
+Cecil,006-003,Ballot Question A,,,No,96,13,13,0,70
+Cecil,006-003,Ballot Question B,,,Yes,295,61,52,0,182
+Cecil,006-003,Ballot Question B,,,No,111,14,12,1,84
+Cecil,006-003,Ballot Question C,,,Yes,305,62,51,1,191
+Cecil,006-003,Ballot Question C,,,No,97,12,13,0,72
+Cecil,006-003,Ballot Question D,,,Yes,298,59,51,1,187
+Cecil,006-003,Ballot Question D,,,No,112,18,12,0,82
+Cecil,006-003,Ballot Question E,,,Yes,343,65,59,1,218
+Cecil,006-003,Ballot Question E,,,No,79,12,5,0,62
+Cecil,006-004,Ballot Question 1,,,Yes,137,27,26,1,83
+Cecil,006-004,Ballot Question 1,,,No,86,14,13,1,58
+Cecil,006-004,Ballot Question 2,,,Yes,204,41,36,4,123
+Cecil,006-004,Ballot Question 2,,,No,33,3,5,0,25
+Cecil,006-004,Ballot Question 3,,,Yes,119,25,19,2,73
+Cecil,006-004,Ballot Question 3,,,No,108,16,21,2,69
+Cecil,006-004,Ballot Question 4,,,Yes,139,28,26,2,83
+Cecil,006-004,Ballot Question 4,,,No,106,19,18,2,67
+Cecil,006-004,Ballot Question 5,,,Yes,111,20,16,1,74
+Cecil,006-004,Ballot Question 5,,,No,82,13,13,1,55
+Cecil,006-004,Ballot Question A,,,Yes,189,38,34,4,113
+Cecil,006-004,Ballot Question A,,,No,32,3,3,0,26
+Cecil,006-004,Ballot Question B,,,Yes,172,34,35,4,99
+Cecil,006-004,Ballot Question B,,,No,46,6,3,0,37
+Cecil,006-004,Ballot Question C,,,Yes,190,39,34,4,113
+Cecil,006-004,Ballot Question C,,,No,29,2,5,0,22
+Cecil,006-004,Ballot Question D,,,Yes,178,32,37,2,107
+Cecil,006-004,Ballot Question D,,,No,38,6,2,1,29
+Cecil,006-004,Ballot Question E,,,Yes,185,35,38,4,108
+Cecil,006-004,Ballot Question E,,,No,35,4,2,0,29
+Cecil,007-001,Ballot Question 1,,,Yes,1031,175,195,15,646
+Cecil,007-001,Ballot Question 1,,,No,546,91,73,11,371
+Cecil,007-001,Ballot Question 2,,,Yes,1424,241,253,27,903
+Cecil,007-001,Ballot Question 2,,,No,209,31,28,2,148
+Cecil,007-001,Ballot Question 3,,,Yes,912,158,168,18,568
+Cecil,007-001,Ballot Question 3,,,No,677,103,109,10,455
+Cecil,007-001,Ballot Question 4,,,Yes,1015,150,207,19,639
+Cecil,007-001,Ballot Question 4,,,No,667,130,86,11,440
+Cecil,007-001,Ballot Question 5,,,Yes,902,155,154,16,577
+Cecil,007-001,Ballot Question 5,,,No,519,88,72,9,350
+Cecil,007-001,Ballot Question A,,,Yes,1351,230,250,20,851
+Cecil,007-001,Ballot Question A,,,No,234,31,23,6,174
+Cecil,007-001,Ballot Question B,,,Yes,1240,213,225,20,782
+Cecil,007-001,Ballot Question B,,,No,300,43,39,6,212
+Cecil,007-001,Ballot Question C,,,Yes,1306,220,241,21,824
+Cecil,007-001,Ballot Question C,,,No,261,39,32,5,185
+Cecil,007-001,Ballot Question D,,,Yes,1206,204,226,20,756
+Cecil,007-001,Ballot Question D,,,No,354,57,42,6,249
+Cecil,007-001,Ballot Question E,,,Yes,1365,234,254,25,852
+Cecil,007-001,Ballot Question E,,,No,220,31,23,3,163
+Cecil,007-002,Ballot Question 1,,,Yes,1087,130,187,24,746
+Cecil,007-002,Ballot Question 1,,,No,467,57,70,8,332
+Cecil,007-002,Ballot Question 2,,,Yes,1431,166,254,27,984
+Cecil,007-002,Ballot Question 2,,,No,181,21,22,5,133
+Cecil,007-002,Ballot Question 3,,,Yes,922,97,161,22,642
+Cecil,007-002,Ballot Question 3,,,No,659,86,108,10,455
+Cecil,007-002,Ballot Question 4,,,Yes,1060,112,211,29,708
+Cecil,007-002,Ballot Question 4,,,No,607,80,73,5,449
+Cecil,007-002,Ballot Question 5,,,Yes,903,98,155,22,628
+Cecil,007-002,Ballot Question 5,,,No,486,70,65,8,343
+Cecil,007-002,Ballot Question A,,,Yes,1331,152,230,28,921
+Cecil,007-002,Ballot Question A,,,No,237,36,32,2,167
+Cecil,007-002,Ballot Question B,,,Yes,1259,152,224,26,857
+Cecil,007-002,Ballot Question B,,,No,277,29,32,4,212
+Cecil,007-002,Ballot Question C,,,Yes,1302,146,228,26,902
+Cecil,007-002,Ballot Question C,,,No,246,38,32,4,172
+Cecil,007-002,Ballot Question D,,,Yes,1249,144,222,26,857
+Cecil,007-002,Ballot Question D,,,No,289,40,39,3,207
+Cecil,007-002,Ballot Question E,,,Yes,1388,168,251,28,941
+Cecil,007-002,Ballot Question E,,,No,185,18,17,1,149
+Cecil,007-003,Ballot Question 1,,,Yes,119,14,16,3,86
+Cecil,007-003,Ballot Question 1,,,No,90,30,12,0,48
+Cecil,007-003,Ballot Question 2,,,Yes,183,38,27,2,116
+Cecil,007-003,Ballot Question 2,,,No,30,5,4,1,20
+Cecil,007-003,Ballot Question 3,,,Yes,109,14,13,3,79
+Cecil,007-003,Ballot Question 3,,,No,94,25,16,0,53
+Cecil,007-003,Ballot Question 4,,,Yes,131,20,16,3,92
+Cecil,007-003,Ballot Question 4,,,No,90,24,14,0,52
+Cecil,007-003,Ballot Question 5,,,Yes,81,11,13,2,55
+Cecil,007-003,Ballot Question 5,,,No,103,23,14,1,65
+Cecil,007-003,Ballot Question A,,,Yes,164,32,25,2,105
+Cecil,007-003,Ballot Question A,,,No,41,10,5,1,25
+Cecil,007-003,Ballot Question B,,,Yes,134,20,22,2,90
+Cecil,007-003,Ballot Question B,,,No,59,18,7,1,33
+Cecil,007-003,Ballot Question C,,,Yes,164,33,25,1,105
+Cecil,007-003,Ballot Question C,,,No,34,7,4,1,22
+Cecil,007-003,Ballot Question D,,,Yes,135,28,20,1,86
+Cecil,007-003,Ballot Question D,,,No,63,12,10,1,40
+Cecil,007-003,Ballot Question E,,,Yes,167,36,24,0,107
+Cecil,007-003,Ballot Question E,,,No,39,6,5,2,26
+Cecil,007-004,Ballot Question 1,,,Yes,79,24,21,3,31
+Cecil,007-004,Ballot Question 1,,,No,49,18,6,1,24
+Cecil,007-004,Ballot Question 2,,,Yes,119,39,24,4,52
+Cecil,007-004,Ballot Question 2,,,No,18,6,3,0,9
+Cecil,007-004,Ballot Question 3,,,Yes,74,24,18,2,30
+Cecil,007-004,Ballot Question 3,,,No,56,19,9,2,26
+Cecil,007-004,Ballot Question 4,,,Yes,91,25,14,3,49
+Cecil,007-004,Ballot Question 4,,,No,53,21,13,1,18
+Cecil,007-004,Ballot Question 5,,,Yes,63,19,16,2,26
+Cecil,007-004,Ballot Question 5,,,No,42,13,7,0,22
+Cecil,007-004,Ballot Question A,,,Yes,111,35,23,3,50
+Cecil,007-004,Ballot Question A,,,No,21,9,4,1,7
+Cecil,007-004,Ballot Question B,,,Yes,103,35,23,2,43
+Cecil,007-004,Ballot Question B,,,No,29,12,4,2,11
+Cecil,007-004,Ballot Question C,,,Yes,105,31,23,3,48
+Cecil,007-004,Ballot Question C,,,No,24,11,4,1,8
+Cecil,007-004,Ballot Question D,,,Yes,92,27,19,4,42
+Cecil,007-004,Ballot Question D,,,No,36,16,8,0,12
+Cecil,007-004,Ballot Question E,,,Yes,114,37,24,4,49
+Cecil,007-004,Ballot Question E,,,No,18,8,3,0,7
+Cecil,008-001,Ballot Question 1,,,Yes,777,101,107,12,557
+Cecil,008-001,Ballot Question 1,,,No,443,47,49,2,345
+Cecil,008-001,Ballot Question 2,,,Yes,1118,138,165,13,802
+Cecil,008-001,Ballot Question 2,,,No,173,15,9,1,148
+Cecil,008-001,Ballot Question 3,,,Yes,710,99,90,11,510
+Cecil,008-001,Ballot Question 3,,,No,529,51,73,3,402
+Cecil,008-001,Ballot Question 4,,,Yes,735,64,101,12,558
+Cecil,008-001,Ballot Question 4,,,No,611,91,72,4,444
+Cecil,008-001,Ballot Question 5,,,Yes,602,73,72,7,450
+Cecil,008-001,Ballot Question 5,,,No,419,55,42,3,319
+Cecil,008-001,Ballot Question A,,,Yes,1053,132,146,11,764
+Cecil,008-001,Ballot Question A,,,No,176,12,19,5,140
+Cecil,008-001,Ballot Question B,,,Yes,910,115,128,14,653
+Cecil,008-001,Ballot Question B,,,No,258,27,21,1,209
+Cecil,008-001,Ballot Question C,,,Yes,1003,129,135,12,727
+Cecil,008-001,Ballot Question C,,,No,187,13,23,3,148
+Cecil,008-001,Ballot Question D,,,Yes,905,118,126,13,648
+Cecil,008-001,Ballot Question D,,,No,268,24,27,3,214
+Cecil,008-001,Ballot Question E,,,Yes,1037,125,148,13,751
+Cecil,008-001,Ballot Question E,,,No,173,19,14,2,138
+Cecil,009-001,Ballot Question 1,,,Yes,669,178,117,11,363
+Cecil,009-001,Ballot Question 1,,,No,377,105,45,3,224
+Cecil,009-001,Ballot Question 2,,,Yes,921,254,164,16,487
+Cecil,009-001,Ballot Question 2,,,No,169,41,12,1,115
+Cecil,009-001,Ballot Question 3,,,Yes,610,170,104,13,323
+Cecil,009-001,Ballot Question 3,,,No,458,118,66,3,271
+Cecil,009-001,Ballot Question 4,,,Yes,515,123,86,10,296
+Cecil,009-001,Ballot Question 4,,,No,631,183,93,7,348
+Cecil,009-001,Ballot Question 5,,,Yes,544,147,74,10,313
+Cecil,009-001,Ballot Question 5,,,No,340,98,40,3,199
+Cecil,009-001,Ballot Question A,,,Yes,896,250,148,15,483
+Cecil,009-001,Ballot Question A,,,No,171,43,14,1,113
+Cecil,009-001,Ballot Question B,,,Yes,792,223,130,14,425
+Cecil,009-001,Ballot Question B,,,No,237,61,26,2,148
+Cecil,009-001,Ballot Question C,,,Yes,865,235,147,16,467
+Cecil,009-001,Ballot Question C,,,No,186,52,16,0,118
+Cecil,009-001,Ballot Question D,,,Yes,759,205,128,13,413
+Cecil,009-001,Ballot Question D,,,No,275,75,31,3,166
+Cecil,009-001,Ballot Question E,,,Yes,910,258,147,16,489
+Cecil,009-001,Ballot Question E,,,No,148,33,16,0,99
+Cecil,009-002,Ballot Question 1,,,Yes,506,120,81,6,299
+Cecil,009-002,Ballot Question 1,,,No,274,67,44,4,159
+Cecil,009-002,Ballot Question 2,,,Yes,721,174,126,10,411
+Cecil,009-002,Ballot Question 2,,,No,107,22,10,1,74
+Cecil,009-002,Ballot Question 3,,,Yes,448,110,71,8,259
+Cecil,009-002,Ballot Question 3,,,No,342,81,52,2,207
+Cecil,009-002,Ballot Question 4,,,Yes,441,96,84,5,256
+Cecil,009-002,Ballot Question 4,,,No,418,104,64,6,244
+Cecil,009-002,Ballot Question 5,,,Yes,398,100,60,6,232
+Cecil,009-002,Ballot Question 5,,,No,278,68,39,3,168
+Cecil,009-002,Ballot Question A,,,Yes,660,166,108,9,377
+Cecil,009-002,Ballot Question A,,,No,121,24,12,1,84
+Cecil,009-002,Ballot Question B,,,Yes,596,144,106,8,338
+Cecil,009-002,Ballot Question B,,,No,163,40,14,1,108
+Cecil,009-002,Ballot Question C,,,Yes,631,162,108,9,352
+Cecil,009-002,Ballot Question C,,,No,141,27,14,1,99
+Cecil,009-002,Ballot Question D,,,Yes,558,136,95,8,319
+Cecil,009-002,Ballot Question D,,,No,208,51,25,2,130
+Cecil,009-002,Ballot Question E,,,Yes,683,164,118,9,392
+Cecil,009-002,Ballot Question E,,,No,106,27,7,1,71

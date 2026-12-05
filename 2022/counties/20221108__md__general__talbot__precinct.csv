@@ -1,0 +1,910 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Talbot,001-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,1176,447,201,17,511
+Talbot,001-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,1863,586,734,39,504
+Talbot,001-001,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,67,21,23,1,22
+Talbot,001-001,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,11,6,2,1,2
+Talbot,001-001,Governor / Lt. Governor,,WCP,David Harding and Cathy White,12,4,6,0,2
+Talbot,001-001,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,0,0,0,0,0
+Talbot,001-001,Governor / Lt. Governor,,,Other Write-Ins,6,2,2,0,2
+Talbot,001-001,Comptroller,,REP,Barry Glassman,1506,541,321,20,624
+Talbot,001-001,Comptroller,,DEM,Brooke Elizabeth Lierman,1607,520,633,34,420
+Talbot,001-001,Comptroller,,,Other Write-Ins,1,0,0,0,1
+Talbot,001-001,Attorney General,,REP,Michael Anthony Peroutka,1336,499,242,21,574
+Talbot,001-001,Attorney General,,DEM,Anthony G. Brown,1744,554,708,33,449
+Talbot,001-001,Attorney General,,,Other Write-Ins,5,2,0,0,3
+Talbot,001-001,U.S. Senator,,REP,Chris Chaffee,1325,488,243,17,577
+Talbot,001-001,U.S. Senator,,DEM,Chris Van Hollen,1806,577,724,34,471
+Talbot,001-001,U.S. Senator,,DEM,Scottie Griffin,0,0,0,0,0
+Talbot,001-001,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Talbot,001-001,U.S. Senator,,,Other Write-Ins,1,0,0,0,1
+Talbot,001-001,U.S. Congress,01,REP,Andy Harris,1248,478,227,12,531
+Talbot,001-001,U.S. Congress,01,DEM,Heather R. Mizeur,1850,584,731,36,499
+Talbot,001-001,U.S. Congress,01,LIB,Daniel Frank Thibeault,36,6,9,2,19
+Talbot,001-001,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Talbot,001-001,State Senator,37,REP,Johnny Mautz,1612,578,344,21,669
+Talbot,001-001,State Senator,37,DEM,Naomi Hyman,1516,489,619,30,378
+Talbot,001-001,State Senator,37,,Other Write-Ins,5,2,2,0,1
+Talbot,001-001,House of Delegates,37B,REP,Christopher T. Adams,1392,510,292,14,576
+Talbot,001-001,House of Delegates,37B,REP,Tom Hutchinson,1396,503,289,16,588
+Talbot,001-001,House of Delegates,37B,DEM,Susan E. Delean-Botkin,1712,542,682,34,454
+Talbot,001-001,House of Delegates,37B,,Other Write-Ins,10,4,2,1,3
+Talbot,001-001,County Council,,REP,"Chuck F. Callahan, III",1294,475,243,12,564
+Talbot,001-001,County Council,,REP,Lynn Leonhardt Mielke,1391,496,327,16,552
+Talbot,001-001,County Council,,REP,David Montgomery,1277,471,260,16,530
+Talbot,001-001,County Council,,REP,Dave Stepp,1201,454,206,14,527
+Talbot,001-001,County Council,,REP,Wade Strickland,1117,403,202,15,497
+Talbot,001-001,County Council,,DEM,Michele W. Dappert,1484,466,613,31,374
+Talbot,001-001,County Council,,DEM,Keasha N. Haythe,1591,512,628,32,419
+Talbot,001-001,County Council,,DEM,Phil Jackson,1524,480,628,36,380
+Talbot,001-001,County Council,,DEM,Scott Kane,1475,456,606,29,384
+Talbot,001-001,County Council,,DEM,Pete Lesher,1898,611,734,38,515
+Talbot,001-001,County Council,,,Other Write-Ins,7,4,1,0,2
+Talbot,001-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,2186,793,657,38,698
+Talbot,001-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,305,85,70,3,147
+Talbot,001-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,2078,758,619,35,666
+Talbot,001-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,334,87,84,6,157
+Talbot,001-001,State's Attorney,,REP,Joseph Coale,1331,473,274,15,569
+Talbot,001-001,State's Attorney,,DEM,Ellen Barry Grunden,1718,577,658,37,446
+Talbot,001-001,State's Attorney,,,Other Write-Ins,1,0,0,0,1
+Talbot,001-001,Clerk Circuit Court,,REP,Kathi Dulin Duvall,1735,654,374,23,684
+Talbot,001-001,Clerk Circuit Court,,DEM,Nicole Caudell,1328,401,560,29,338
+Talbot,001-001,Clerk Circuit Court,,,Other Write-Ins,0,0,0,0,0
+Talbot,001-001,Register of Wills,,DEM,"Patricia ""Patti"" E. Campen",2473,852,806,46,769
+Talbot,001-001,Register of Wills,,,Other Write-Ins,40,12,3,0,25
+Talbot,001-001,Judge Orphans' Court,,REP,Paul S. Carroll,1700,630,401,20,649
+Talbot,001-001,Judge Orphans' Court,,REP,Jack Hall,1368,494,320,15,539
+Talbot,001-001,Judge Orphans' Court,,REP,David J. Wheeler,1645,605,381,17,642
+Talbot,001-001,Judge Orphans' Court,,DEM,Philip Carey Foster,1659,543,639,35,442
+Talbot,001-001,Judge Orphans' Court,,,Other Write-Ins,16,7,3,3,3
+Talbot,001-001,Sheriff,,REP,Joe Gamble,2442,851,671,37,883
+Talbot,001-001,Sheriff,,,Other Write-Ins,39,14,12,1,12
+Talbot,001-001,Board of Education,001,NON,"Joe B. Mowery, Sr.",60,20,15,4,21
+Talbot,001-001,Board of Education,001,NON,Jymil S. Thompson,142,56,27,9,50
+Talbot,001-001,Board of Education,001,,Other Write-Ins,0,0,0,0,0
+Talbot,001-001,Board of Education,003,NON,Amy R. Dodson,528,186,186,7,149
+Talbot,001-001,Board of Education,003,NON,Donna Nizolek,422,175,104,3,140
+Talbot,001-001,Board of Education,003,,Other Write-Ins,0,0,0,0,0
+Talbot,001-002,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,1174,429,150,17,578
+Talbot,001-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,1863,592,608,46,617
+Talbot,001-002,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,47,10,9,1,27
+Talbot,001-002,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,5,2,0,0,3
+Talbot,001-002,Governor / Lt. Governor,,WCP,David Harding and Cathy White,24,7,6,0,11
+Talbot,001-002,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,2,0,1,0,1
+Talbot,001-002,Governor / Lt. Governor,,,Other Write-Ins,7,0,3,0,4
+Talbot,001-002,Comptroller,,REP,Barry Glassman,1395,494,219,20,662
+Talbot,001-002,Comptroller,,DEM,Brooke Elizabeth Lierman,1705,547,555,44,559
+Talbot,001-002,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Talbot,001-002,Attorney General,,REP,Michael Anthony Peroutka,1302,479,176,16,631
+Talbot,001-002,Attorney General,,DEM,Anthony G. Brown,1780,562,590,47,581
+Talbot,001-002,Attorney General,,,Other Write-Ins,1,0,1,0,0
+Talbot,001-002,U.S. Senator,,REP,Chris Chaffee,1273,460,173,17,623
+Talbot,001-002,U.S. Senator,,DEM,Chris Van Hollen,1850,582,615,47,606
+Talbot,001-002,U.S. Senator,,DEM,Scottie Griffin,0,0,0,0,0
+Talbot,001-002,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Talbot,001-002,U.S. Senator,,,Other Write-Ins,0,0,0,0,0
+Talbot,001-002,U.S. Congress,01,REP,Andy Harris,1204,436,162,18,588
+Talbot,001-002,U.S. Congress,01,DEM,Heather R. Mizeur,1873,593,618,45,617
+Talbot,001-002,U.S. Congress,01,LIB,Daniel Frank Thibeault,47,10,6,1,30
+Talbot,001-002,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Talbot,001-002,State Senator,37,REP,Johnny Mautz,1545,548,248,25,724
+Talbot,001-002,State Senator,37,DEM,Naomi Hyman,1570,495,526,39,510
+Talbot,001-002,State Senator,37,,Other Write-Ins,2,2,0,0,0
+Talbot,001-002,House of Delegates,37B,REP,Christopher T. Adams,1322,488,206,21,607
+Talbot,001-002,House of Delegates,37B,REP,Tom Hutchinson,1334,473,210,20,631
+Talbot,001-002,House of Delegates,37B,DEM,Susan E. Delean-Botkin,1768,567,571,43,587
+Talbot,001-002,House of Delegates,37B,,Other Write-Ins,24,11,6,0,7
+Talbot,001-002,County Council,,REP,"Chuck F. Callahan, III",1259,434,216,23,586
+Talbot,001-002,County Council,,REP,Lynn Leonhardt Mielke,1260,450,231,17,562
+Talbot,001-002,County Council,,REP,David Montgomery,1170,445,189,16,520
+Talbot,001-002,County Council,,REP,Dave Stepp,1213,448,173,18,574
+Talbot,001-002,County Council,,REP,Wade Strickland,1170,408,177,19,566
+Talbot,001-002,County Council,,DEM,Michele W. Dappert,1536,489,505,41,501
+Talbot,001-002,County Council,,DEM,Keasha N. Haythe,1624,516,520,40,548
+Talbot,001-002,County Council,,DEM,Phil Jackson,1504,480,499,37,488
+Talbot,001-002,County Council,,DEM,Scott Kane,1425,458,477,39,451
+Talbot,001-002,County Council,,DEM,Pete Lesher,1745,576,563,44,562
+Talbot,001-002,County Council,,,Other Write-Ins,8,3,1,0,4
+Talbot,001-002,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,2184,767,527,42,848
+Talbot,001-002,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,301,92,59,8,142
+Talbot,001-002,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,2085,740,487,40,818
+Talbot,001-002,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,339,99,81,11,148
+Talbot,001-002,State's Attorney,,REP,Joseph Coale,1311,467,186,21,637
+Talbot,001-002,State's Attorney,,DEM,Ellen Barry Grunden,1722,554,560,43,565
+Talbot,001-002,State's Attorney,,,Other Write-Ins,2,2,0,0,0
+Talbot,001-002,Clerk Circuit Court,,REP,Kathi Dulin Duvall,1589,566,287,22,714
+Talbot,001-002,Clerk Circuit Court,,DEM,Nicole Caudell,1455,459,458,42,496
+Talbot,001-002,Clerk Circuit Court,,,Other Write-Ins,0,0,0,0,0
+Talbot,001-002,Register of Wills,,DEM,"Patricia ""Patti"" E. Campen",2394,789,654,52,899
+Talbot,001-002,Register of Wills,,,Other Write-Ins,35,11,3,0,21
+Talbot,001-002,Judge Orphans' Court,,REP,Paul S. Carroll,1541,554,304,22,661
+Talbot,001-002,Judge Orphans' Court,,REP,Jack Hall,1277,477,235,21,544
+Talbot,001-002,Judge Orphans' Court,,REP,David J. Wheeler,1515,550,273,22,670
+Talbot,001-002,Judge Orphans' Court,,DEM,Philip Carey Foster,1709,547,526,46,590
+Talbot,001-002,Judge Orphans' Court,,,Other Write-Ins,27,14,5,0,8
+Talbot,001-002,Sheriff,,REP,Joe Gamble,2383,815,521,45,1002
+Talbot,001-002,Sheriff,,,Other Write-Ins,64,22,13,1,28
+Talbot,001-002,Board of Education,001,NON,"Joe B. Mowery, Sr.",90,20,14,1,55
+Talbot,001-002,Board of Education,001,NON,Jymil S. Thompson,172,64,46,5,57
+Talbot,001-002,Board of Education,001,,Other Write-Ins,0,0,0,0,0
+Talbot,001-002,Board of Education,003,NON,Amy R. Dodson,859,287,220,11,341
+Talbot,001-002,Board of Education,003,NON,Donna Nizolek,465,178,102,4,181
+Talbot,001-002,Board of Education,003,,Other Write-Ins,0,0,0,0,0
+Talbot,001-003,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,579,200,45,2,332
+Talbot,001-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,856,304,199,12,341
+Talbot,001-003,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,24,5,5,2,12
+Talbot,001-003,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,13,3,4,0,6
+Talbot,001-003,Governor / Lt. Governor,,WCP,David Harding and Cathy White,16,8,1,0,7
+Talbot,001-003,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,0,0,0,0,0
+Talbot,001-003,Governor / Lt. Governor,,,Other Write-Ins,3,1,0,0,2
+Talbot,001-003,Comptroller,,REP,Barry Glassman,675,231,68,2,374
+Talbot,001-003,Comptroller,,DEM,Brooke Elizabeth Lierman,790,289,180,13,308
+Talbot,001-003,Comptroller,,,Other Write-Ins,2,1,0,0,1
+Talbot,001-003,Attorney General,,REP,Michael Anthony Peroutka,608,217,45,2,344
+Talbot,001-003,Attorney General,,DEM,Anthony G. Brown,860,302,203,13,342
+Talbot,001-003,Attorney General,,,Other Write-Ins,1,1,0,0,0
+Talbot,001-003,U.S. Senator,,REP,Chris Chaffee,605,214,50,2,339
+Talbot,001-003,U.S. Senator,,DEM,Chris Van Hollen,871,311,198,13,349
+Talbot,001-003,U.S. Senator,,DEM,Scottie Griffin,0,0,0,0,0
+Talbot,001-003,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Talbot,001-003,U.S. Senator,,,Other Write-Ins,1,1,0,0,0
+Talbot,001-003,U.S. Congress,01,REP,Andy Harris,579,201,44,2,332
+Talbot,001-003,U.S. Congress,01,DEM,Heather R. Mizeur,863,312,204,13,334
+Talbot,001-003,U.S. Congress,01,LIB,Daniel Frank Thibeault,43,13,6,0,24
+Talbot,001-003,U.S. Congress,01,,Other Write-Ins,2,1,0,0,1
+Talbot,001-003,State Senator,37,REP,Johnny Mautz,748,264,79,4,401
+Talbot,001-003,State Senator,37,DEM,Naomi Hyman,740,260,173,11,296
+Talbot,001-003,State Senator,37,,Other Write-Ins,1,0,0,0,1
+Talbot,001-003,House of Delegates,37B,REP,Christopher T. Adams,631,241,55,0,335
+Talbot,001-003,House of Delegates,37B,REP,Tom Hutchinson,631,225,61,2,343
+Talbot,001-003,House of Delegates,37B,DEM,Susan E. Delean-Botkin,829,292,192,12,333
+Talbot,001-003,House of Delegates,37B,,Other Write-Ins,6,1,2,0,3
+Talbot,001-003,County Council,,REP,"Chuck F. Callahan, III",622,210,67,3,342
+Talbot,001-003,County Council,,REP,Lynn Leonhardt Mielke,583,198,63,1,321
+Talbot,001-003,County Council,,REP,David Montgomery,532,193,48,1,290
+Talbot,001-003,County Council,,REP,Dave Stepp,601,213,55,2,331
+Talbot,001-003,County Council,,REP,Wade Strickland,578,206,45,2,325
+Talbot,001-003,County Council,,DEM,Michele W. Dappert,720,265,164,10,281
+Talbot,001-003,County Council,,DEM,Keasha N. Haythe,779,272,177,9,321
+Talbot,001-003,County Council,,DEM,Phil Jackson,722,269,165,11,277
+Talbot,001-003,County Council,,DEM,Scott Kane,661,240,156,9,256
+Talbot,001-003,County Council,,DEM,Pete Lesher,789,281,186,12,310
+Talbot,001-003,County Council,,,Other Write-Ins,5,1,1,0,3
+Talbot,001-003,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,978,352,153,9,464
+Talbot,001-003,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,212,66,30,0,116
+Talbot,001-003,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,940,343,143,10,444
+Talbot,001-003,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,216,60,35,0,121
+Talbot,001-003,State's Attorney,,REP,Joseph Coale,625,221,53,2,349
+Talbot,001-003,State's Attorney,,DEM,Ellen Barry Grunden,832,298,192,12,330
+Talbot,001-003,State's Attorney,,,Other Write-Ins,0,0,0,0,0
+Talbot,001-003,Clerk Circuit Court,,REP,Kathi Dulin Duvall,778,289,79,3,407
+Talbot,001-003,Clerk Circuit Court,,DEM,Nicole Caudell,675,229,165,11,270
+Talbot,001-003,Clerk Circuit Court,,,Other Write-Ins,0,0,0,0,0
+Talbot,001-003,Register of Wills,,DEM,"Patricia ""Patti"" E. Campen",1193,426,222,14,531
+Talbot,001-003,Register of Wills,,,Other Write-Ins,21,6,0,0,15
+Talbot,001-003,Judge Orphans' Court,,REP,Paul S. Carroll,705,269,77,2,357
+Talbot,001-003,Judge Orphans' Court,,REP,Jack Hall,578,210,66,2,300
+Talbot,001-003,Judge Orphans' Court,,REP,David J. Wheeler,733,275,89,2,367
+Talbot,001-003,Judge Orphans' Court,,DEM,Philip Carey Foster,839,303,181,10,345
+Talbot,001-003,Judge Orphans' Court,,,Other Write-Ins,13,3,0,0,10
+Talbot,001-003,Sheriff,,REP,Joe Gamble,1137,408,159,7,563
+Talbot,001-003,Sheriff,,,Other Write-Ins,30,7,8,0,15
+Talbot,001-003,Board of Education,001,NON,"Joe B. Mowery, Sr.",254,93,30,1,130
+Talbot,001-003,Board of Education,001,NON,Jymil S. Thompson,327,111,71,1,144
+Talbot,001-003,Board of Education,001,,Other Write-Ins,1,0,0,0,1
+Talbot,001-005,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,1041,387,110,19,525
+Talbot,001-005,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,802,285,248,13,256
+Talbot,001-005,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,35,17,5,1,12
+Talbot,001-005,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,17,5,5,0,7
+Talbot,001-005,Governor / Lt. Governor,,WCP,David Harding and Cathy White,17,4,4,0,9
+Talbot,001-005,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,2,1,0,0,1
+Talbot,001-005,Governor / Lt. Governor,,,Other Write-Ins,5,2,1,0,2
+Talbot,001-005,Comptroller,,REP,Barry Glassman,1174,442,142,20,570
+Talbot,001-005,Comptroller,,DEM,Brooke Elizabeth Lierman,718,250,225,13,230
+Talbot,001-005,Comptroller,,,Other Write-Ins,4,4,0,0,0
+Talbot,001-005,Attorney General,,REP,Michael Anthony Peroutka,1118,429,122,19,548
+Talbot,001-005,Attorney General,,DEM,Anthony G. Brown,754,259,241,13,241
+Talbot,001-005,Attorney General,,,Other Write-Ins,4,4,0,0,0
+Talbot,001-005,U.S. Senator,,REP,Chris Chaffee,1094,423,117,17,537
+Talbot,001-005,U.S. Senator,,DEM,Chris Van Hollen,801,272,254,15,260
+Talbot,001-005,U.S. Senator,,DEM,Scottie Griffin,0,0,0,0,0
+Talbot,001-005,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Talbot,001-005,U.S. Senator,,,Other Write-Ins,1,1,0,0,0
+Talbot,001-005,U.S. Congress,01,REP,Andy Harris,1059,400,116,16,527
+Talbot,001-005,U.S. Congress,01,DEM,Heather R. Mizeur,828,292,253,15,268
+Talbot,001-005,U.S. Congress,01,LIB,Daniel Frank Thibeault,37,15,3,2,17
+Talbot,001-005,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Talbot,001-005,State Senator,37,REP,Johnny Mautz,1296,501,157,21,617
+Talbot,001-005,State Senator,37,DEM,Naomi Hyman,623,206,214,12,191
+Talbot,001-005,State Senator,37,,Other Write-Ins,1,0,0,0,1
+Talbot,001-005,House of Delegates,37B,REP,Christopher T. Adams,1064,415,135,16,498
+Talbot,001-005,House of Delegates,37B,REP,Tom Hutchinson,1100,441,133,17,509
+Talbot,001-005,House of Delegates,37B,DEM,Susan E. Delean-Botkin,760,257,239,14,250
+Talbot,001-005,House of Delegates,37B,,Other Write-Ins,10,4,2,0,4
+Talbot,001-005,County Council,,REP,"Chuck F. Callahan, III",1073,406,126,16,525
+Talbot,001-005,County Council,,REP,Lynn Leonhardt Mielke,995,393,129,12,461
+Talbot,001-005,County Council,,REP,David Montgomery,947,375,114,14,444
+Talbot,001-005,County Council,,REP,Dave Stepp,1034,409,106,16,503
+Talbot,001-005,County Council,,REP,Wade Strickland,996,381,111,15,489
+Talbot,001-005,County Council,,DEM,Michele W. Dappert,637,222,202,10,203
+Talbot,001-005,County Council,,DEM,Keasha N. Haythe,677,229,215,15,218
+Talbot,001-005,County Council,,DEM,Phil Jackson,657,221,213,11,212
+Talbot,001-005,County Council,,DEM,Scott Kane,609,205,205,11,188
+Talbot,001-005,County Council,,DEM,Pete Lesher,791,281,239,12,259
+Talbot,001-005,County Council,,,Other Write-Ins,13,5,2,0,6
+Talbot,001-005,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,1326,509,237,25,555
+Talbot,001-005,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,220,78,28,5,109
+Talbot,001-005,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,1256,477,229,23,527
+Talbot,001-005,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,248,89,34,5,120
+Talbot,001-005,State's Attorney,,REP,Joseph Coale,1113,427,120,19,547
+Talbot,001-005,State's Attorney,,DEM,Ellen Barry Grunden,748,258,237,11,242
+Talbot,001-005,State's Attorney,,,Other Write-Ins,1,1,0,0,0
+Talbot,001-005,Clerk Circuit Court,,REP,Kathi Dulin Duvall,1320,512,171,21,616
+Talbot,001-005,Clerk Circuit Court,,DEM,Nicole Caudell,552,184,183,11,174
+Talbot,001-005,Clerk Circuit Court,,,Other Write-Ins,0,0,0,0,0
+Talbot,001-005,Register of Wills,,DEM,"Patricia ""Patti"" E. Campen",1390,511,301,24,554
+Talbot,001-005,Register of Wills,,,Other Write-Ins,37,17,1,0,19
+Talbot,001-005,Judge Orphans' Court,,REP,Paul S. Carroll,1222,484,174,15,549
+Talbot,001-005,Judge Orphans' Court,,REP,Jack Hall,1025,414,139,15,457
+Talbot,001-005,Judge Orphans' Court,,REP,David J. Wheeler,1153,450,152,17,534
+Talbot,001-005,Judge Orphans' Court,,DEM,Philip Carey Foster,770,270,232,12,256
+Talbot,001-005,Judge Orphans' Court,,,Other Write-Ins,5,4,0,0,1
+Talbot,001-005,Sheriff,,REP,Joe Gamble,1622,586,279,29,728
+Talbot,001-005,Sheriff,,,Other Write-Ins,21,5,7,0,9
+Talbot,001-005,Board of Education,004,NON,Emily Jackson,209,70,34,8,97
+Talbot,001-005,Board of Education,004,NON,Todd E. Svehla,160,74,9,1,76
+Talbot,001-005,Board of Education,004,,Other Write-Ins,0,0,0,0,0
+Talbot,002-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,615,151,88,5,371
+Talbot,002-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,962,203,381,26,352
+Talbot,002-001,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,34,7,8,0,19
+Talbot,002-001,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,7,0,3,0,4
+Talbot,002-001,Governor / Lt. Governor,,WCP,David Harding and Cathy White,12,2,3,1,6
+Talbot,002-001,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,0,0,0,0,0
+Talbot,002-001,Governor / Lt. Governor,,,Other Write-Ins,2,1,1,0,0
+Talbot,002-001,Comptroller,,REP,Barry Glassman,768,182,133,6,447
+Talbot,002-001,Comptroller,,DEM,Brooke Elizabeth Lierman,843,185,342,26,290
+Talbot,002-001,Comptroller,,,Other Write-Ins,2,0,1,0,1
+Talbot,002-001,Attorney General,,REP,Michael Anthony Peroutka,695,167,104,7,417
+Talbot,002-001,Attorney General,,DEM,Anthony G. Brown,916,196,372,25,323
+Talbot,002-001,Attorney General,,,Other Write-Ins,1,0,1,0,0
+Talbot,002-001,U.S. Senator,,REP,Chris Chaffee,683,166,103,7,407
+Talbot,002-001,U.S. Senator,,DEM,Chris Van Hollen,954,202,382,25,345
+Talbot,002-001,U.S. Senator,,DEM,Scottie Griffin,0,0,0,0,0
+Talbot,002-001,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Talbot,002-001,U.S. Senator,,,Other Write-Ins,1,0,1,0,0
+Talbot,002-001,U.S. Congress,01,REP,Andy Harris,618,158,97,6,357
+Talbot,002-001,U.S. Congress,01,DEM,Heather R. Mizeur,977,205,384,24,364
+Talbot,002-001,U.S. Congress,01,LIB,Daniel Frank Thibeault,34,5,4,2,23
+Talbot,002-001,U.S. Congress,01,,Other Write-Ins,2,0,1,0,1
+Talbot,002-001,State Senator,37,REP,Johnny Mautz,905,211,169,12,513
+Talbot,002-001,State Senator,37,DEM,Naomi Hyman,742,158,319,20,245
+Talbot,002-001,State Senator,37,,Other Write-Ins,0,0,0,0,0
+Talbot,002-001,House of Delegates,37B,REP,Christopher T. Adams,718,176,137,6,399
+Talbot,002-001,House of Delegates,37B,REP,Tom Hutchinson,670,177,108,8,377
+Talbot,002-001,House of Delegates,37B,DEM,Susan E. Delean-Botkin,892,188,363,23,318
+Talbot,002-001,House of Delegates,37B,,Other Write-Ins,9,3,4,0,2
+Talbot,002-001,County Council,,REP,"Chuck F. Callahan, III",671,158,117,9,387
+Talbot,002-001,County Council,,REP,Lynn Leonhardt Mielke,692,174,127,6,385
+Talbot,002-001,County Council,,REP,David Montgomery,651,171,119,6,355
+Talbot,002-001,County Council,,REP,Dave Stepp,618,149,91,6,372
+Talbot,002-001,County Council,,REP,Wade Strickland,610,145,92,10,363
+Talbot,002-001,County Council,,DEM,Michele W. Dappert,763,168,314,20,261
+Talbot,002-001,County Council,,DEM,Keasha N. Haythe,826,175,332,20,299
+Talbot,002-001,County Council,,DEM,Phil Jackson,792,173,337,23,259
+Talbot,002-001,County Council,,DEM,Scott Kane,774,168,327,23,256
+Talbot,002-001,County Council,,DEM,Pete Lesher,967,215,379,23,350
+Talbot,002-001,County Council,,,Other Write-Ins,4,0,2,0,2
+Talbot,002-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,1126,277,312,25,512
+Talbot,002-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,170,33,37,2,98
+Talbot,002-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,1080,275,294,24,487
+Talbot,002-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,180,31,43,3,103
+Talbot,002-001,State's Attorney,,REP,Joseph Coale,746,178,127,7,434
+Talbot,002-001,State's Attorney,,DEM,Ellen Barry Grunden,855,187,345,25,298
+Talbot,002-001,State's Attorney,,,Other Write-Ins,0,0,0,0,0
+Talbot,002-001,Clerk Circuit Court,,REP,Kathi Dulin Duvall,871,214,173,11,473
+Talbot,002-001,Clerk Circuit Court,,DEM,Nicole Caudell,707,148,284,21,254
+Talbot,002-001,Clerk Circuit Court,,,Other Write-Ins,1,0,0,0,1
+Talbot,002-001,Register of Wills,,DEM,"Patricia ""Patti"" E. Campen",1236,278,407,27,524
+Talbot,002-001,Register of Wills,,,Other Write-Ins,28,5,5,0,18
+Talbot,002-001,Judge Orphans' Court,,REP,Paul S. Carroll,794,203,171,9,411
+Talbot,002-001,Judge Orphans' Court,,REP,Jack Hall,688,178,133,7,370
+Talbot,002-001,Judge Orphans' Court,,REP,David J. Wheeler,791,199,149,12,431
+Talbot,002-001,Judge Orphans' Court,,DEM,Philip Carey Foster,861,184,343,21,313
+Talbot,002-001,Judge Orphans' Court,,,Other Write-Ins,7,0,1,0,6
+Talbot,002-001,Sheriff,,REP,Joe Gamble,1224,279,311,21,613
+Talbot,002-001,Sheriff,,,Other Write-Ins,18,4,2,0,12
+Talbot,002-001,Board of Education,007,NON,Deborah Bridges,675,164,159,10,342
+Talbot,002-001,Board of Education,007,NON,Jay Hudson,641,143,198,10,290
+Talbot,002-001,Board of Education,007,,Other Write-Ins,6,1,3,0,2
+Talbot,002-002,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,203,64,21,1,117
+Talbot,002-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,195,57,80,9,49
+Talbot,002-002,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,11,5,2,1,3
+Talbot,002-002,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,4,1,0,0,3
+Talbot,002-002,Governor / Lt. Governor,,WCP,David Harding and Cathy White,2,1,0,0,1
+Talbot,002-002,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,1,0,0,0,1
+Talbot,002-002,Governor / Lt. Governor,,,Other Write-Ins,1,0,0,0,1
+Talbot,002-002,Comptroller,,REP,Barry Glassman,256,77,43,3,133
+Talbot,002-002,Comptroller,,DEM,Brooke Elizabeth Lierman,159,48,60,8,43
+Talbot,002-002,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Talbot,002-002,Attorney General,,REP,Michael Anthony Peroutka,224,70,24,2,128
+Talbot,002-002,Attorney General,,DEM,Anthony G. Brown,186,55,77,8,46
+Talbot,002-002,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Talbot,002-002,U.S. Senator,,REP,Chris Chaffee,225,69,27,2,127
+Talbot,002-002,U.S. Senator,,DEM,Chris Van Hollen,193,57,78,8,50
+Talbot,002-002,U.S. Senator,,DEM,Scottie Griffin,0,0,0,0,0
+Talbot,002-002,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Talbot,002-002,U.S. Senator,,,Other Write-Ins,0,0,0,0,0
+Talbot,002-002,U.S. Congress,01,REP,Andy Harris,207,65,22,2,118
+Talbot,002-002,U.S. Congress,01,DEM,Heather R. Mizeur,211,60,84,9,58
+Talbot,002-002,U.S. Congress,01,LIB,Daniel Frank Thibeault,4,2,1,0,1
+Talbot,002-002,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Talbot,002-002,State Senator,37,REP,Johnny Mautz,282,86,48,4,144
+Talbot,002-002,State Senator,37,DEM,Naomi Hyman,141,42,58,6,35
+Talbot,002-002,State Senator,37,,Other Write-Ins,0,0,0,0,0
+Talbot,002-002,House of Delegates,37B,REP,Christopher T. Adams,221,71,33,3,114
+Talbot,002-002,House of Delegates,37B,REP,Tom Hutchinson,242,80,42,3,117
+Talbot,002-002,House of Delegates,37B,DEM,Susan E. Delean-Botkin,176,54,69,9,44
+Talbot,002-002,House of Delegates,37B,,Other Write-Ins,1,0,0,0,1
+Talbot,002-002,County Council,,REP,"Chuck F. Callahan, III",227,69,39,4,115
+Talbot,002-002,County Council,,REP,Lynn Leonhardt Mielke,215,69,43,3,100
+Talbot,002-002,County Council,,REP,David Montgomery,212,73,32,2,105
+Talbot,002-002,County Council,,REP,Dave Stepp,198,66,27,2,103
+Talbot,002-002,County Council,,REP,Wade Strickland,202,65,26,2,109
+Talbot,002-002,County Council,,DEM,Michele W. Dappert,153,48,56,8,41
+Talbot,002-002,County Council,,DEM,Keasha N. Haythe,160,51,57,9,43
+Talbot,002-002,County Council,,DEM,Phil Jackson,143,40,57,8,38
+Talbot,002-002,County Council,,DEM,Scott Kane,151,47,57,9,38
+Talbot,002-002,County Council,,DEM,Pete Lesher,217,62,78,8,69
+Talbot,002-002,County Council,,,Other Write-Ins,1,0,1,0,0
+Talbot,002-002,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,304,104,72,11,117
+Talbot,002-002,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,30,8,3,0,19
+Talbot,002-002,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,277,96,64,9,108
+Talbot,002-002,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,44,11,7,2,24
+Talbot,002-002,State's Attorney,,REP,Joseph Coale,238,76,32,2,128
+Talbot,002-002,State's Attorney,,DEM,Ellen Barry Grunden,179,51,71,9,48
+Talbot,002-002,State's Attorney,,,Other Write-Ins,0,0,0,0,0
+Talbot,002-002,Clerk Circuit Court,,REP,Kathi Dulin Duvall,285,86,56,3,140
+Talbot,002-002,Clerk Circuit Court,,DEM,Nicole Caudell,128,40,43,8,37
+Talbot,002-002,Clerk Circuit Court,,,Other Write-Ins,0,0,0,0,0
+Talbot,002-002,Register of Wills,,DEM,"Patricia ""Patti"" E. Campen",323,95,92,11,125
+Talbot,002-002,Register of Wills,,,Other Write-Ins,3,1,0,0,2
+Talbot,002-002,Judge Orphans' Court,,REP,Paul S. Carroll,250,80,49,4,117
+Talbot,002-002,Judge Orphans' Court,,REP,Jack Hall,214,70,39,3,102
+Talbot,002-002,Judge Orphans' Court,,REP,David J. Wheeler,250,76,44,5,125
+Talbot,002-002,Judge Orphans' Court,,DEM,Philip Carey Foster,170,58,58,8,46
+Talbot,002-002,Judge Orphans' Court,,,Other Write-Ins,2,0,0,0,2
+Talbot,002-002,Sheriff,,REP,Joe Gamble,355,109,76,9,161
+Talbot,002-002,Sheriff,,,Other Write-Ins,2,1,0,0,1
+Talbot,002-002,Board of Education,007,NON,Deborah Bridges,222,78,39,2,103
+Talbot,002-002,Board of Education,007,NON,Jay Hudson,140,37,43,8,52
+Talbot,002-002,Board of Education,007,,Other Write-Ins,0,0,0,0,0
+Talbot,002-003,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,352,97,32,7,216
+Talbot,002-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,364,87,118,11,148
+Talbot,002-003,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,21,3,2,1,15
+Talbot,002-003,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,2,1,0,0,1
+Talbot,002-003,Governor / Lt. Governor,,WCP,David Harding and Cathy White,6,0,0,0,6
+Talbot,002-003,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,0,0,0,0,0
+Talbot,002-003,Governor / Lt. Governor,,,Other Write-Ins,4,1,2,0,1
+Talbot,002-003,Comptroller,,REP,Barry Glassman,438,117,46,8,267
+Talbot,002-003,Comptroller,,DEM,Brooke Elizabeth Lierman,299,73,107,11,108
+Talbot,002-003,Comptroller,,,Other Write-Ins,1,1,0,0,0
+Talbot,002-003,Attorney General,,REP,Michael Anthony Peroutka,398,107,40,9,242
+Talbot,002-003,Attorney General,,DEM,Anthony G. Brown,333,82,109,10,132
+Talbot,002-003,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Talbot,002-003,U.S. Senator,,REP,Chris Chaffee,394,106,38,9,241
+Talbot,002-003,U.S. Senator,,DEM,Chris Van Hollen,341,84,112,10,135
+Talbot,002-003,U.S. Senator,,DEM,Scottie Griffin,0,0,0,0,0
+Talbot,002-003,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Talbot,002-003,U.S. Senator,,,Other Write-Ins,1,0,1,0,0
+Talbot,002-003,U.S. Congress,01,REP,Andy Harris,380,104,41,8,227
+Talbot,002-003,U.S. Congress,01,DEM,Heather R. Mizeur,352,84,114,10,144
+Talbot,002-003,U.S. Congress,01,LIB,Daniel Frank Thibeault,17,4,0,1,12
+Talbot,002-003,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Talbot,002-003,State Senator,37,REP,Johnny Mautz,501,131,61,10,299
+Talbot,002-003,State Senator,37,DEM,Naomi Hyman,250,61,92,9,88
+Talbot,002-003,State Senator,37,,Other Write-Ins,1,0,0,0,1
+Talbot,002-003,House of Delegates,37B,REP,Christopher T. Adams,388,110,45,7,226
+Talbot,002-003,House of Delegates,37B,REP,Tom Hutchinson,422,116,51,7,248
+Talbot,002-003,House of Delegates,37B,DEM,Susan E. Delean-Botkin,325,78,108,11,128
+Talbot,002-003,House of Delegates,37B,,Other Write-Ins,2,1,0,0,1
+Talbot,002-003,County Council,,REP,"Chuck F. Callahan, III",377,90,39,8,240
+Talbot,002-003,County Council,,REP,Lynn Leonhardt Mielke,396,102,52,10,232
+Talbot,002-003,County Council,,REP,David Montgomery,367,102,37,8,220
+Talbot,002-003,County Council,,REP,Dave Stepp,361,95,33,7,226
+Talbot,002-003,County Council,,REP,Wade Strickland,356,89,41,7,219
+Talbot,002-003,County Council,,DEM,Michele W. Dappert,281,70,90,7,114
+Talbot,002-003,County Council,,DEM,Keasha N. Haythe,296,76,98,6,116
+Talbot,002-003,County Council,,DEM,Phil Jackson,277,70,88,5,114
+Talbot,002-003,County Council,,DEM,Scott Kane,259,70,88,7,94
+Talbot,002-003,County Council,,DEM,Pete Lesher,371,104,113,6,148
+Talbot,002-003,County Council,,,Other Write-Ins,0,0,0,0,0
+Talbot,002-003,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,543,149,105,13,276
+Talbot,002-003,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,60,10,10,0,40
+Talbot,002-003,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,508,141,96,12,259
+Talbot,002-003,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,83,15,17,1,50
+Talbot,002-003,State's Attorney,,REP,Joseph Coale,403,107,46,7,243
+Talbot,002-003,State's Attorney,,DEM,Ellen Barry Grunden,324,80,105,9,130
+Talbot,002-003,State's Attorney,,,Other Write-Ins,0,0,0,0,0
+Talbot,002-003,Clerk Circuit Court,,REP,Kathi Dulin Duvall,478,127,59,11,281
+Talbot,002-003,Clerk Circuit Court,,DEM,Nicole Caudell,246,61,88,5,92
+Talbot,002-003,Clerk Circuit Court,,,Other Write-Ins,0,0,0,0,0
+Talbot,002-003,Register of Wills,,DEM,"Patricia ""Patti"" E. Campen",550,148,128,12,262
+Talbot,002-003,Register of Wills,,,Other Write-Ins,10,4,1,0,5
+Talbot,002-003,Judge Orphans' Court,,REP,Paul S. Carroll,451,121,59,8,263
+Talbot,002-003,Judge Orphans' Court,,REP,Jack Hall,358,101,37,5,215
+Talbot,002-003,Judge Orphans' Court,,REP,David J. Wheeler,434,116,57,7,254
+Talbot,002-003,Judge Orphans' Court,,DEM,Philip Carey Foster,328,86,100,9,133
+Talbot,002-003,Judge Orphans' Court,,,Other Write-Ins,3,0,0,0,3
+Talbot,002-003,Sheriff,,REP,Joe Gamble,606,163,102,14,327
+Talbot,002-003,Sheriff,,,Other Write-Ins,13,2,4,0,7
+Talbot,003-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,751,162,71,13,505
+Talbot,003-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,595,147,184,10,254
+Talbot,003-001,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,28,3,3,0,22
+Talbot,003-001,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,4,0,1,0,3
+Talbot,003-001,Governor / Lt. Governor,,WCP,David Harding and Cathy White,12,4,3,0,5
+Talbot,003-001,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,1,0,0,0,1
+Talbot,003-001,Governor / Lt. Governor,,,Other Write-Ins,1,0,1,0,0
+Talbot,003-001,Comptroller,,REP,Barry Glassman,863,178,104,13,568
+Talbot,003-001,Comptroller,,DEM,Brooke Elizabeth Lierman,532,137,162,10,223
+Talbot,003-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Talbot,003-001,Attorney General,,REP,Michael Anthony Peroutka,812,165,90,12,545
+Talbot,003-001,Attorney General,,DEM,Anthony G. Brown,564,146,175,10,233
+Talbot,003-001,Attorney General,,,Other Write-Ins,4,0,1,0,3
+Talbot,003-001,U.S. Senator,,REP,Chris Chaffee,800,165,82,13,540
+Talbot,003-001,U.S. Senator,,DEM,Chris Van Hollen,590,150,185,9,246
+Talbot,003-001,U.S. Senator,,DEM,Scottie Griffin,0,0,0,0,0
+Talbot,003-001,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Talbot,003-001,U.S. Senator,,,Other Write-Ins,3,0,0,0,3
+Talbot,003-001,U.S. Congress,01,REP,Andy Harris,749,161,77,13,498
+Talbot,003-001,U.S. Congress,01,DEM,Heather R. Mizeur,620,155,179,10,276
+Talbot,003-001,U.S. Congress,01,LIB,Daniel Frank Thibeault,18,1,7,0,10
+Talbot,003-001,U.S. Congress,01,,Other Write-Ins,1,0,0,0,1
+Talbot,003-001,State Senator,37,REP,Johnny Mautz,925,188,123,17,597
+Talbot,003-001,State Senator,37,DEM,Naomi Hyman,471,128,145,6,192
+Talbot,003-001,State Senator,37,,Other Write-Ins,1,0,0,0,1
+Talbot,003-001,House of Delegates,37B,REP,Christopher T. Adams,759,164,107,13,475
+Talbot,003-001,House of Delegates,37B,REP,Tom Hutchinson,776,167,106,13,490
+Talbot,003-001,House of Delegates,37B,DEM,Susan E. Delean-Botkin,564,141,162,10,251
+Talbot,003-001,House of Delegates,37B,,Other Write-Ins,7,1,0,0,6
+Talbot,003-001,County Council,,REP,"Chuck F. Callahan, III",672,120,95,12,445
+Talbot,003-001,County Council,,REP,Lynn Leonhardt Mielke,738,162,112,11,453
+Talbot,003-001,County Council,,REP,David Montgomery,693,151,91,10,441
+Talbot,003-001,County Council,,REP,Dave Stepp,691,145,84,10,452
+Talbot,003-001,County Council,,REP,Wade Strickland,696,129,98,12,457
+Talbot,003-001,County Council,,DEM,Michele W. Dappert,481,131,125,9,216
+Talbot,003-001,County Council,,DEM,Keasha N. Haythe,520,136,140,10,234
+Talbot,003-001,County Council,,DEM,Phil Jackson,507,147,131,11,218
+Talbot,003-001,County Council,,DEM,Scott Kane,445,130,119,9,187
+Talbot,003-001,County Council,,DEM,Pete Lesher,615,172,155,10,278
+Talbot,003-001,County Council,,,Other Write-Ins,3,0,0,0,3
+Talbot,003-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,972,232,175,19,546
+Talbot,003-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,178,34,32,0,112
+Talbot,003-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,925,226,171,16,512
+Talbot,003-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,199,32,33,2,132
+Talbot,003-001,State's Attorney,,REP,Joseph Coale,770,157,85,10,518
+Talbot,003-001,State's Attorney,,DEM,Ellen Barry Grunden,600,155,175,11,259
+Talbot,003-001,State's Attorney,,,Other Write-Ins,1,0,0,0,1
+Talbot,003-001,Clerk Circuit Court,,REP,Kathi Dulin Duvall,942,195,138,13,596
+Talbot,003-001,Clerk Circuit Court,,DEM,Nicole Caudell,427,119,119,9,180
+Talbot,003-001,Clerk Circuit Court,,,Other Write-Ins,0,0,0,0,0
+Talbot,003-001,Register of Wills,,DEM,"Patricia ""Patti"" E. Campen",1022,243,225,15,539
+Talbot,003-001,Register of Wills,,,Other Write-Ins,32,2,2,3,25
+Talbot,003-001,Judge Orphans' Court,,REP,Paul S. Carroll,862,198,134,13,517
+Talbot,003-001,Judge Orphans' Court,,REP,Jack Hall,674,144,93,15,422
+Talbot,003-001,Judge Orphans' Court,,REP,David J. Wheeler,826,183,119,15,509
+Talbot,003-001,Judge Orphans' Court,,DEM,Philip Carey Foster,572,146,158,11,257
+Talbot,003-001,Judge Orphans' Court,,,Other Write-Ins,4,2,0,0,2
+Talbot,003-001,Sheriff,,REP,Joe Gamble,1198,267,199,20,712
+Talbot,003-001,Sheriff,,,Other Write-Ins,17,3,5,0,9
+Talbot,003-003,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,262,58,23,4,177
+Talbot,003-003,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,471,105,151,13,202
+Talbot,003-003,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,21,1,6,2,12
+Talbot,003-003,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,4,2,1,0,1
+Talbot,003-003,Governor / Lt. Governor,,WCP,David Harding and Cathy White,4,0,1,0,3
+Talbot,003-003,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,0,0,0,0,0
+Talbot,003-003,Governor / Lt. Governor,,,Other Write-Ins,5,1,2,0,2
+Talbot,003-003,Comptroller,,REP,Barry Glassman,360,78,43,4,235
+Talbot,003-003,Comptroller,,DEM,Brooke Elizabeth Lierman,404,90,139,14,161
+Talbot,003-003,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Talbot,003-003,Attorney General,,REP,Michael Anthony Peroutka,311,69,31,4,207
+Talbot,003-003,Attorney General,,DEM,Anthony G. Brown,445,96,150,14,185
+Talbot,003-003,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Talbot,003-003,U.S. Senator,,REP,Chris Chaffee,308,69,32,4,203
+Talbot,003-003,U.S. Senator,,DEM,Chris Van Hollen,460,99,153,15,193
+Talbot,003-003,U.S. Senator,,DEM,Scottie Griffin,0,0,0,0,0
+Talbot,003-003,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Talbot,003-003,U.S. Senator,,,Other Write-Ins,1,0,0,0,1
+Talbot,003-003,U.S. Congress,01,REP,Andy Harris,289,65,25,5,194
+Talbot,003-003,U.S. Congress,01,DEM,Heather R. Mizeur,465,101,154,13,197
+Talbot,003-003,U.S. Congress,01,LIB,Daniel Frank Thibeault,12,1,4,1,6
+Talbot,003-003,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Talbot,003-003,State Senator,37,REP,Johnny Mautz,410,84,62,7,257
+Talbot,003-003,State Senator,37,DEM,Naomi Hyman,362,84,124,12,142
+Talbot,003-003,State Senator,37,,Other Write-Ins,0,0,0,0,0
+Talbot,003-003,House of Delegates,37B,REP,Christopher T. Adams,289,71,31,4,183
+Talbot,003-003,House of Delegates,37B,REP,Tom Hutchinson,323,70,41,3,209
+Talbot,003-003,House of Delegates,37B,DEM,Susan E. Delean-Botkin,467,102,152,14,199
+Talbot,003-003,House of Delegates,37B,,Other Write-Ins,10,2,2,0,6
+Talbot,003-003,County Council,,REP,"Chuck F. Callahan, III",286,59,43,6,178
+Talbot,003-003,County Council,,REP,Lynn Leonhardt Mielke,354,72,58,6,218
+Talbot,003-003,County Council,,REP,David Montgomery,282,67,29,5,181
+Talbot,003-003,County Council,,REP,Dave Stepp,279,63,21,5,190
+Talbot,003-003,County Council,,REP,Wade Strickland,252,52,27,4,169
+Talbot,003-003,County Council,,DEM,Michele W. Dappert,389,93,125,11,160
+Talbot,003-003,County Council,,DEM,Keasha N. Haythe,379,83,122,12,162
+Talbot,003-003,County Council,,DEM,Phil Jackson,379,89,127,12,151
+Talbot,003-003,County Council,,DEM,Scott Kane,365,82,123,11,149
+Talbot,003-003,County Council,,DEM,Pete Lesher,503,117,155,14,217
+Talbot,003-003,County Council,,,Other Write-Ins,2,1,0,0,1
+Talbot,003-003,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,552,124,121,11,296
+Talbot,003-003,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,58,11,11,2,34
+Talbot,003-003,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,533,126,111,8,288
+Talbot,003-003,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,66,8,18,3,37
+Talbot,003-003,State's Attorney,,REP,Joseph Coale,320,71,35,4,210
+Talbot,003-003,State's Attorney,,DEM,Ellen Barry Grunden,428,94,146,13,175
+Talbot,003-003,State's Attorney,,,Other Write-Ins,1,0,0,0,1
+Talbot,003-003,Clerk Circuit Court,,REP,Kathi Dulin Duvall,417,94,64,6,253
+Talbot,003-003,Clerk Circuit Court,,DEM,Nicole Caudell,330,72,112,12,134
+Talbot,003-003,Clerk Circuit Court,,,Other Write-Ins,1,0,0,0,1
+Talbot,003-003,Register of Wills,,DEM,"Patricia ""Patti"" E. Campen",624,140,166,18,300
+Talbot,003-003,Register of Wills,,,Other Write-Ins,6,0,1,0,5
+Talbot,003-003,Judge Orphans' Court,,REP,Paul S. Carroll,379,93,51,5,230
+Talbot,003-003,Judge Orphans' Court,,REP,Jack Hall,305,73,35,4,193
+Talbot,003-003,Judge Orphans' Court,,REP,David J. Wheeler,397,98,63,5,231
+Talbot,003-003,Judge Orphans' Court,,DEM,Philip Carey Foster,421,91,142,13,175
+Talbot,003-003,Judge Orphans' Court,,,Other Write-Ins,8,2,3,0,3
+Talbot,003-003,Sheriff,,REP,Joe Gamble,603,135,117,13,338
+Talbot,003-003,Sheriff,,,Other Write-Ins,11,3,5,0,3
+Talbot,004-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,1309,343,115,9,842
+Talbot,004-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,626,190,167,10,259
+Talbot,004-001,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,23,10,1,1,11
+Talbot,004-001,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,12,1,5,0,6
+Talbot,004-001,Governor / Lt. Governor,,WCP,David Harding and Cathy White,17,2,3,0,12
+Talbot,004-001,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,0,0,0,0,0
+Talbot,004-001,Governor / Lt. Governor,,,Other Write-Ins,9,0,2,0,7
+Talbot,004-001,Comptroller,,REP,Barry Glassman,1422,377,138,11,896
+Talbot,004-001,Comptroller,,DEM,Brooke Elizabeth Lierman,554,167,152,9,226
+Talbot,004-001,Comptroller,,,Other Write-Ins,1,0,1,0,0
+Talbot,004-001,Attorney General,,REP,Michael Anthony Peroutka,1365,360,126,11,868
+Talbot,004-001,Attorney General,,DEM,Anthony G. Brown,602,182,163,9,248
+Talbot,004-001,Attorney General,,,Other Write-Ins,3,0,2,0,1
+Talbot,004-001,U.S. Senator,,REP,Chris Chaffee,1329,353,118,12,846
+Talbot,004-001,U.S. Senator,,DEM,Chris Van Hollen,647,188,172,8,279
+Talbot,004-001,U.S. Senator,,DEM,Scottie Griffin,2,1,0,0,1
+Talbot,004-001,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Talbot,004-001,U.S. Senator,,,Other Write-Ins,2,0,1,0,1
+Talbot,004-001,U.S. Congress,01,REP,Andy Harris,1291,343,118,12,818
+Talbot,004-001,U.S. Congress,01,DEM,Heather R. Mizeur,684,199,175,8,302
+Talbot,004-001,U.S. Congress,01,LIB,Daniel Frank Thibeault,23,9,2,0,12
+Talbot,004-001,U.S. Congress,01,,Other Write-Ins,4,0,1,0,3
+Talbot,004-001,State Senator,37,REP,Johnny Mautz,1519,399,154,12,954
+Talbot,004-001,State Senator,37,DEM,Naomi Hyman,486,150,138,8,190
+Talbot,004-001,State Senator,37,,Other Write-Ins,2,0,1,0,1
+Talbot,004-001,House of Delegates,37B,REP,Christopher T. Adams,1241,348,118,10,765
+Talbot,004-001,House of Delegates,37B,REP,Tom Hutchinson,1259,352,126,7,774
+Talbot,004-001,House of Delegates,37B,DEM,Susan E. Delean-Botkin,597,179,153,10,255
+Talbot,004-001,House of Delegates,37B,,Other Write-Ins,4,1,2,0,1
+Talbot,004-001,County Council,,REP,"Chuck F. Callahan, III",1317,358,137,11,811
+Talbot,004-001,County Council,,REP,Lynn Leonhardt Mielke,1219,330,133,9,747
+Talbot,004-001,County Council,,REP,David Montgomery,1149,301,122,8,718
+Talbot,004-001,County Council,,REP,Dave Stepp,1239,333,118,8,780
+Talbot,004-001,County Council,,REP,Wade Strickland,1233,335,122,8,768
+Talbot,004-001,County Council,,DEM,Michele W. Dappert,477,149,132,8,188
+Talbot,004-001,County Council,,DEM,Keasha N. Haythe,517,165,138,8,206
+Talbot,004-001,County Council,,DEM,Phil Jackson,545,165,138,10,232
+Talbot,004-001,County Council,,DEM,Scott Kane,436,137,123,7,169
+Talbot,004-001,County Council,,DEM,Pete Lesher,611,177,159,9,266
+Talbot,004-001,County Council,,,Other Write-Ins,7,0,1,0,6
+Talbot,004-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,1338,386,190,15,747
+Talbot,004-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,257,65,45,4,143
+Talbot,004-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,1269,381,179,15,694
+Talbot,004-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,279,56,51,4,168
+Talbot,004-001,State's Attorney,,REP,Joseph Coale,1349,358,134,9,848
+Talbot,004-001,State's Attorney,,DEM,Ellen Barry Grunden,608,181,150,8,269
+Talbot,004-001,State's Attorney,,,Other Write-Ins,2,0,1,0,1
+Talbot,004-001,Clerk Circuit Court,,REP,Kathi Dulin Duvall,1528,401,166,13,948
+Talbot,004-001,Clerk Circuit Court,,DEM,Nicole Caudell,433,141,121,7,164
+Talbot,004-001,Clerk Circuit Court,,,Other Write-Ins,1,0,1,0,0
+Talbot,004-001,Register of Wills,,DEM,"Patricia ""Patti"" E. Campen",1368,389,240,13,726
+Talbot,004-001,Register of Wills,,,Other Write-Ins,36,6,3,0,27
+Talbot,004-001,Judge Orphans' Court,,REP,Paul S. Carroll,1395,389,166,11,829
+Talbot,004-001,Judge Orphans' Court,,REP,Jack Hall,1138,321,120,7,690
+Talbot,004-001,Judge Orphans' Court,,REP,David J. Wheeler,1303,377,142,11,773
+Talbot,004-001,Judge Orphans' Court,,DEM,Philip Carey Foster,642,197,150,8,287
+Talbot,004-001,Judge Orphans' Court,,,Other Write-Ins,1,0,1,0,0
+Talbot,004-001,Sheriff,,REP,Joe Gamble,1777,484,230,14,1049
+Talbot,004-001,Sheriff,,,Other Write-Ins,15,2,5,0,8
+Talbot,004-001,Board of Education,004,NON,Emily Jackson,962,266,163,7,526
+Talbot,004-001,Board of Education,004,NON,Todd E. Svehla,679,197,73,4,405
+Talbot,004-001,Board of Education,004,,Other Write-Ins,11,1,3,0,7
+Talbot,005-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,201,21,11,6,163
+Talbot,005-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,277,58,85,7,127
+Talbot,005-001,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,11,1,2,0,8
+Talbot,005-001,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,4,0,1,0,3
+Talbot,005-001,Governor / Lt. Governor,,WCP,David Harding and Cathy White,7,1,0,0,6
+Talbot,005-001,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,0,0,0,0,0
+Talbot,005-001,Governor / Lt. Governor,,,Other Write-Ins,1,0,0,0,1
+Talbot,005-001,Comptroller,,REP,Barry Glassman,249,29,24,7,189
+Talbot,005-001,Comptroller,,DEM,Brooke Elizabeth Lierman,254,52,76,6,120
+Talbot,005-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Talbot,005-001,Attorney General,,REP,Michael Anthony Peroutka,233,26,19,6,182
+Talbot,005-001,Attorney General,,DEM,Anthony G. Brown,265,55,79,7,124
+Talbot,005-001,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Talbot,005-001,U.S. Senator,,REP,Chris Chaffee,230,27,18,6,179
+Talbot,005-001,U.S. Senator,,DEM,Chris Van Hollen,275,56,82,7,130
+Talbot,005-001,U.S. Senator,,DEM,Scottie Griffin,0,0,0,0,0
+Talbot,005-001,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Talbot,005-001,U.S. Senator,,,Other Write-Ins,0,0,0,0,0
+Talbot,005-001,U.S. Congress,01,REP,Andy Harris,216,25,14,7,170
+Talbot,005-001,U.S. Congress,01,DEM,Heather R. Mizeur,283,57,86,6,134
+Talbot,005-001,U.S. Congress,01,LIB,Daniel Frank Thibeault,8,0,1,0,7
+Talbot,005-001,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Talbot,005-001,State Senator,37,REP,Johnny Mautz,285,36,28,7,214
+Talbot,005-001,State Senator,37,DEM,Naomi Hyman,221,47,73,6,95
+Talbot,005-001,State Senator,37,,Other Write-Ins,1,0,0,0,1
+Talbot,005-001,House of Delegates,37B,REP,Christopher T. Adams,226,28,20,7,171
+Talbot,005-001,House of Delegates,37B,REP,Tom Hutchinson,226,22,24,4,176
+Talbot,005-001,House of Delegates,37B,DEM,Susan E. Delean-Botkin,263,54,81,7,121
+Talbot,005-001,House of Delegates,37B,,Other Write-Ins,3,0,1,0,2
+Talbot,005-001,County Council,,REP,"Chuck F. Callahan, III",217,26,15,6,170
+Talbot,005-001,County Council,,REP,Lynn Leonhardt Mielke,217,27,26,6,158
+Talbot,005-001,County Council,,REP,David Montgomery,212,25,22,6,159
+Talbot,005-001,County Council,,REP,Dave Stepp,209,26,18,5,160
+Talbot,005-001,County Council,,REP,Wade Strickland,205,24,16,5,160
+Talbot,005-001,County Council,,DEM,Michele W. Dappert,235,48,72,7,108
+Talbot,005-001,County Council,,DEM,Keasha N. Haythe,249,53,75,6,115
+Talbot,005-001,County Council,,DEM,Phil Jackson,253,49,78,7,119
+Talbot,005-001,County Council,,DEM,Scott Kane,240,47,75,6,112
+Talbot,005-001,County Council,,DEM,Pete Lesher,287,56,82,7,142
+Talbot,005-001,County Council,,,Other Write-Ins,0,0,0,0,0
+Talbot,005-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,350,56,54,11,229
+Talbot,005-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,48,5,9,1,33
+Talbot,005-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,331,52,49,11,219
+Talbot,005-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,59,5,13,1,40
+Talbot,005-001,State's Attorney,,REP,Joseph Coale,249,29,19,6,195
+Talbot,005-001,State's Attorney,,DEM,Ellen Barry Grunden,244,51,76,7,110
+Talbot,005-001,State's Attorney,,,Other Write-Ins,0,0,0,0,0
+Talbot,005-001,Clerk Circuit Court,,REP,Kathi Dulin Duvall,286,33,30,7,216
+Talbot,005-001,Clerk Circuit Court,,DEM,Nicole Caudell,214,47,69,6,92
+Talbot,005-001,Clerk Circuit Court,,,Other Write-Ins,0,0,0,0,0
+Talbot,005-001,Register of Wills,,DEM,"Patricia ""Patti"" E. Campen",394,63,90,11,230
+Talbot,005-001,Register of Wills,,,Other Write-Ins,1,0,0,0,1
+Talbot,005-001,Judge Orphans' Court,,REP,Paul S. Carroll,263,27,28,6,202
+Talbot,005-001,Judge Orphans' Court,,REP,Jack Hall,211,25,23,6,157
+Talbot,005-001,Judge Orphans' Court,,REP,David J. Wheeler,262,31,38,6,187
+Talbot,005-001,Judge Orphans' Court,,DEM,Philip Carey Foster,267,50,71,6,140
+Talbot,005-001,Judge Orphans' Court,,,Other Write-Ins,0,0,0,0,0
+Talbot,005-001,Sheriff,,REP,Joe Gamble,385,54,59,12,260
+Talbot,005-001,Sheriff,,,Other Write-Ins,16,2,6,0,8
+Talbot,005-001,Board of Education,007,NON,Deborah Bridges,241,22,31,6,182
+Talbot,005-001,Board of Education,007,NON,Jay Hudson,221,48,61,3,109
+Talbot,005-001,Board of Education,007,,Other Write-Ins,0,0,0,0,0
+Talbot,005-002,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,272,31,22,3,216
+Talbot,005-002,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,242,44,79,10,109
+Talbot,005-002,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,4,0,2,0,2
+Talbot,005-002,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,1,0,0,0,1
+Talbot,005-002,Governor / Lt. Governor,,WCP,David Harding and Cathy White,5,1,1,0,3
+Talbot,005-002,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,0,0,0,0,0
+Talbot,005-002,Governor / Lt. Governor,,,Other Write-Ins,1,0,0,0,1
+Talbot,005-002,Comptroller,,REP,Barry Glassman,318,38,38,5,237
+Talbot,005-002,Comptroller,,DEM,Brooke Elizabeth Lierman,200,36,65,7,92
+Talbot,005-002,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Talbot,005-002,Attorney General,,REP,Michael Anthony Peroutka,287,29,28,4,226
+Talbot,005-002,Attorney General,,DEM,Anthony G. Brown,232,45,76,9,102
+Talbot,005-002,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Talbot,005-002,U.S. Senator,,REP,Chris Chaffee,282,30,27,3,222
+Talbot,005-002,U.S. Senator,,DEM,Chris Van Hollen,240,46,77,10,107
+Talbot,005-002,U.S. Senator,,DEM,Scottie Griffin,0,0,0,0,0
+Talbot,005-002,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Talbot,005-002,U.S. Senator,,,Other Write-Ins,0,0,0,0,0
+Talbot,005-002,U.S. Congress,01,REP,Andy Harris,273,30,25,4,214
+Talbot,005-002,U.S. Congress,01,DEM,Heather R. Mizeur,242,45,79,9,109
+Talbot,005-002,U.S. Congress,01,LIB,Daniel Frank Thibeault,6,0,1,0,5
+Talbot,005-002,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Talbot,005-002,State Senator,37,REP,Johnny Mautz,362,43,46,6,267
+Talbot,005-002,State Senator,37,DEM,Naomi Hyman,163,32,60,7,64
+Talbot,005-002,State Senator,37,,Other Write-Ins,1,0,0,0,1
+Talbot,005-002,House of Delegates,37B,REP,Christopher T. Adams,272,31,34,6,201
+Talbot,005-002,House of Delegates,37B,REP,Tom Hutchinson,271,33,37,5,196
+Talbot,005-002,House of Delegates,37B,DEM,Susan E. Delean-Botkin,224,43,72,7,102
+Talbot,005-002,House of Delegates,37B,,Other Write-Ins,3,1,0,0,2
+Talbot,005-002,County Council,,REP,"Chuck F. Callahan, III",282,29,34,7,212
+Talbot,005-002,County Council,,REP,Lynn Leonhardt Mielke,262,23,38,4,197
+Talbot,005-002,County Council,,REP,David Montgomery,249,26,30,4,189
+Talbot,005-002,County Council,,REP,Dave Stepp,253,28,28,3,194
+Talbot,005-002,County Council,,REP,Wade Strickland,261,27,29,3,202
+Talbot,005-002,County Council,,DEM,Michele W. Dappert,198,41,60,9,88
+Talbot,005-002,County Council,,DEM,Keasha N. Haythe,196,38,64,9,85
+Talbot,005-002,County Council,,DEM,Phil Jackson,189,36,64,5,84
+Talbot,005-002,County Council,,DEM,Scott Kane,190,38,59,8,85
+Talbot,005-002,County Council,,DEM,Pete Lesher,234,47,73,9,105
+Talbot,005-002,County Council,,,Other Write-Ins,0,0,0,0,0
+Talbot,005-002,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,369,59,54,12,244
+Talbot,005-002,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,65,7,18,0,40
+Talbot,005-002,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,346,55,55,11,225
+Talbot,005-002,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,77,10,17,0,50
+Talbot,005-002,State's Attorney,,REP,Joseph Coale,300,34,36,6,224
+Talbot,005-002,State's Attorney,,DEM,Ellen Barry Grunden,214,39,69,7,99
+Talbot,005-002,State's Attorney,,,Other Write-Ins,0,0,0,0,0
+Talbot,005-002,Clerk Circuit Court,,REP,Kathi Dulin Duvall,336,40,44,6,246
+Talbot,005-002,Clerk Circuit Court,,DEM,Nicole Caudell,185,35,60,6,84
+Talbot,005-002,Clerk Circuit Court,,,Other Write-Ins,0,0,0,0,0
+Talbot,005-002,Register of Wills,,DEM,"Patricia ""Patti"" E. Campen",373,58,87,10,218
+Talbot,005-002,Register of Wills,,,Other Write-Ins,8,1,0,0,7
+Talbot,005-002,Judge Orphans' Court,,REP,Paul S. Carroll,294,32,38,6,218
+Talbot,005-002,Judge Orphans' Court,,REP,Jack Hall,243,26,32,3,182
+Talbot,005-002,Judge Orphans' Court,,REP,David J. Wheeler,283,30,35,5,213
+Talbot,005-002,Judge Orphans' Court,,DEM,Philip Carey Foster,228,45,72,8,103
+Talbot,005-002,Judge Orphans' Court,,,Other Write-Ins,4,0,0,0,4
+Talbot,005-002,Sheriff,,REP,Joe Gamble,435,60,73,12,290
+Talbot,005-002,Sheriff,,,Other Write-Ins,11,2,4,0,5
+Talbot,005-002,Board of Education,007,NON,Deborah Bridges,291,40,40,8,203
+Talbot,005-002,Board of Education,007,NON,Jay Hudson,178,33,46,3,96
+Talbot,005-002,Board of Education,007,,Other Write-Ins,4,0,1,0,3
+Talbot,001-001,Ballot Question 1,,,Yes,2185,736,701,59,689
+Talbot,001-001,Ballot Question 1,,,No,648,241,131,16,260
+Talbot,001-001,Ballot Question 2,,,Yes,2695,888,853,69,885
+Talbot,001-001,Ballot Question 2,,,No,269,115,41,7,106
+Talbot,001-001,Ballot Question 3,,,Yes,2025,680,634,52,659
+Talbot,001-001,Ballot Question 3,,,No,843,306,223,24,290
+Talbot,001-001,Ballot Question 4,,,Yes,1870,605,593,54,618
+Talbot,001-001,Ballot Question 4,,,No,1181,436,314,26,405
+Talbot,001-001,Ballot Question 5,,,Yes,1452,480,438,49,485
+Talbot,001-001,Ballot Question 5,,,No,848,330,185,16,317
+Talbot,001-001,Ballot Question A,,,Yes,1563,552,484,42,485
+Talbot,001-001,Ballot Question A,,,No,1396,466,396,31,503
+Talbot,001-001,Ballot Question B,,,Yes,1188,425,327,34,402
+Talbot,001-001,Ballot Question B,,,No,1679,571,523,33,552
+Talbot,001-002,Ballot Question 1,,,Yes,1984,663,515,36,770
+Talbot,001-002,Ballot Question 1,,,No,741,257,144,15,325
+Talbot,001-002,Ballot Question 2,,,Yes,2574,846,677,44,1007
+Talbot,001-002,Ballot Question 2,,,No,308,104,41,9,154
+Talbot,001-002,Ballot Question 3,,,Yes,1697,587,452,27,631
+Talbot,001-002,Ballot Question 3,,,No,1051,336,226,24,465
+Talbot,001-002,Ballot Question 4,,,Yes,1879,552,488,41,798
+Talbot,001-002,Ballot Question 4,,,No,1115,443,253,14,405
+Talbot,001-002,Ballot Question 5,,,Yes,1402,444,354,25,579
+Talbot,001-002,Ballot Question 5,,,No,885,327,168,19,371
+Talbot,001-002,Ballot Question A,,,Yes,1351,449,379,29,494
+Talbot,001-002,Ballot Question A,,,No,1501,504,325,23,649
+Talbot,001-002,Ballot Question B,,,Yes,1138,379,277,16,466
+Talbot,001-002,Ballot Question B,,,No,1650,557,401,34,658
+Talbot,001-003,Ballot Question 1,,,Yes,955,335,166,7,447
+Talbot,001-003,Ballot Question 1,,,No,367,130,57,3,177
+Talbot,001-003,Ballot Question 2,,,Yes,1226,428,220,9,569
+Talbot,001-003,Ballot Question 2,,,No,150,51,18,1,80
+Talbot,001-003,Ballot Question 3,,,Yes,783,278,139,6,360
+Talbot,001-003,Ballot Question 3,,,No,539,187,89,2,261
+Talbot,001-003,Ballot Question 4,,,Yes,984,335,181,9,459
+Talbot,001-003,Ballot Question 4,,,No,457,166,67,2,222
+Talbot,001-003,Ballot Question 5,,,Yes,696,246,115,5,330
+Talbot,001-003,Ballot Question 5,,,No,420,147,70,1,202
+Talbot,001-003,Ballot Question A,,,Yes,622,218,113,7,284
+Talbot,001-003,Ballot Question A,,,No,755,273,114,2,366
+Talbot,001-003,Ballot Question B,,,Yes,562,204,78,4,276
+Talbot,001-003,Ballot Question B,,,No,786,276,146,5,359
+Talbot,001-005,Ballot Question 1,,,Yes,1154,424,237,17,476
+Talbot,001-005,Ballot Question 1,,,No,535,197,81,7,250
+Talbot,001-005,Ballot Question 2,,,Yes,1559,571,320,26,642
+Talbot,001-005,Ballot Question 2,,,No,221,84,20,1,116
+Talbot,001-005,Ballot Question 3,,,Yes,987,376,204,13,394
+Talbot,001-005,Ballot Question 3,,,No,718,251,118,12,337
+Talbot,001-005,Ballot Question 4,,,Yes,1078,362,230,22,464
+Talbot,001-005,Ballot Question 4,,,No,770,311,125,6,328
+Talbot,001-005,Ballot Question 5,,,Yes,836,285,164,11,376
+Talbot,001-005,Ballot Question 5,,,No,587,234,73,10,270
+Talbot,001-005,Ballot Question A,,,Yes,693,235,145,13,300
+Talbot,001-005,Ballot Question A,,,No,1078,420,189,11,458
+Talbot,001-005,Ballot Question B,,,Yes,609,215,107,12,275
+Talbot,001-005,Ballot Question B,,,No,1118,428,212,12,466
+Talbot,002-001,Ballot Question 1,,,Yes,1085,244,347,24,470
+Talbot,002-001,Ballot Question 1,,,No,366,99,63,4,200
+Talbot,002-001,Ballot Question 2,,,Yes,1387,326,429,29,603
+Talbot,002-001,Ballot Question 2,,,No,160,36,26,1,97
+Talbot,002-001,Ballot Question 3,,,Yes,999,226,325,18,430
+Talbot,002-001,Ballot Question 3,,,No,477,120,105,10,242
+Talbot,002-001,Ballot Question 4,,,Yes,1041,220,325,24,472
+Talbot,002-001,Ballot Question 4,,,No,541,142,139,6,254
+Talbot,002-001,Ballot Question 5,,,Yes,766,169,223,19,355
+Talbot,002-001,Ballot Question 5,,,No,433,118,86,5,224
+Talbot,002-001,Ballot Question A,,,Yes,760,174,258,15,313
+Talbot,002-001,Ballot Question A,,,No,755,170,187,13,385
+Talbot,002-001,Ballot Question B,,,Yes,576,131,159,13,273
+Talbot,002-001,Ballot Question B,,,No,902,208,269,13,412
+Talbot,002-002,Ballot Question 1,,,Yes,271,91,74,9,97
+Talbot,002-002,Ballot Question 1,,,No,102,24,20,2,56
+Talbot,002-002,Ballot Question 2,,,Yes,361,112,99,10,140
+Talbot,002-002,Ballot Question 2,,,No,37,10,5,1,21
+Talbot,002-002,Ballot Question 3,,,Yes,227,76,63,9,79
+Talbot,002-002,Ballot Question 3,,,No,152,38,35,2,77
+Talbot,002-002,Ballot Question 4,,,Yes,240,64,73,9,94
+Talbot,002-002,Ballot Question 4,,,No,170,59,33,2,76
+Talbot,002-002,Ballot Question 5,,,Yes,204,66,48,8,82
+Talbot,002-002,Ballot Question 5,,,No,111,37,24,3,47
+Talbot,002-002,Ballot Question A,,,Yes,167,51,50,9,57
+Talbot,002-002,Ballot Question A,,,No,215,65,48,2,100
+Talbot,002-002,Ballot Question B,,,Yes,134,41,29,9,55
+Talbot,002-002,Ballot Question B,,,No,243,73,67,2,101
+Talbot,002-003,Ballot Question 1,,,Yes,468,123,105,8,232
+Talbot,002-003,Ballot Question 1,,,No,182,54,21,3,104
+Talbot,002-003,Ballot Question 2,,,Yes,602,158,133,13,298
+Talbot,002-003,Ballot Question 2,,,No,79,29,5,1,44
+Talbot,002-003,Ballot Question 3,,,Yes,434,120,100,6,208
+Talbot,002-003,Ballot Question 3,,,No,226,59,34,5,128
+Talbot,002-003,Ballot Question 4,,,Yes,433,99,100,10,224
+Talbot,002-003,Ballot Question 4,,,No,281,89,46,4,142
+Talbot,002-003,Ballot Question 5,,,Yes,350,96,82,4,168
+Talbot,002-003,Ballot Question 5,,,No,194,48,16,7,123
+Talbot,002-003,Ballot Question A,,,Yes,329,93,72,5,159
+Talbot,002-003,Ballot Question A,,,No,352,90,62,8,192
+Talbot,002-003,Ballot Question B,,,Yes,268,62,48,3,155
+Talbot,002-003,Ballot Question B,,,No,404,116,85,10,193
+Talbot,003-001,Ballot Question 1,,,Yes,830,185,164,12,469
+Talbot,003-001,Ballot Question 1,,,No,403,98,67,5,233
+Talbot,003-001,Ballot Question 2,,,Yes,1137,250,230,16,641
+Talbot,003-001,Ballot Question 2,,,No,148,47,14,1,86
+Talbot,003-001,Ballot Question 3,,,Yes,740,166,154,12,408
+Talbot,003-001,Ballot Question 3,,,No,506,119,83,5,299
+Talbot,003-001,Ballot Question 4,,,Yes,765,153,173,10,429
+Talbot,003-001,Ballot Question 4,,,No,576,149,84,7,336
+Talbot,003-001,Ballot Question 5,,,Yes,620,130,115,8,367
+Talbot,003-001,Ballot Question 5,,,No,451,117,66,6,262
+Talbot,003-001,Ballot Question A,,,Yes,526,126,93,9,298
+Talbot,003-001,Ballot Question A,,,No,766,170,149,7,440
+Talbot,003-001,Ballot Question B,,,Yes,476,113,70,6,287
+Talbot,003-001,Ballot Question B,,,No,780,177,166,10,427
+Talbot,003-003,Ballot Question 1,,,Yes,533,130,131,12,260
+Talbot,003-003,Ballot Question 1,,,No,143,23,34,0,86
+Talbot,003-003,Ballot Question 2,,,Yes,647,148,161,15,323
+Talbot,003-003,Ballot Question 2,,,No,64,10,15,0,39
+Talbot,003-003,Ballot Question 3,,,Yes,499,114,130,10,245
+Talbot,003-003,Ballot Question 3,,,No,198,42,36,5,115
+Talbot,003-003,Ballot Question 4,,,Yes,475,109,120,16,230
+Talbot,003-003,Ballot Question 4,,,No,266,53,61,1,151
+Talbot,003-003,Ballot Question 5,,,Yes,355,83,91,8,173
+Talbot,003-003,Ballot Question 5,,,No,219,51,34,2,132
+Talbot,003-003,Ballot Question A,,,Yes,393,85,102,8,198
+Talbot,003-003,Ballot Question A,,,No,310,71,66,6,167
+Talbot,003-003,Ballot Question B,,,Yes,283,67,58,5,153
+Talbot,003-003,Ballot Question B,,,No,400,86,103,8,203
+Talbot,004-001,Ballot Question 1,,,Yes,1123,312,168,8,635
+Talbot,004-001,Ballot Question 1,,,No,645,180,99,7,359
+Talbot,004-001,Ballot Question 2,,,Yes,1586,439,255,12,880
+Talbot,004-001,Ballot Question 2,,,No,251,72,22,3,154
+Talbot,004-001,Ballot Question 3,,,Yes,945,255,156,5,529
+Talbot,004-001,Ballot Question 3,,,No,838,237,119,10,472
+Talbot,004-001,Ballot Question 4,,,Yes,1037,280,171,9,577
+Talbot,004-001,Ballot Question 4,,,No,895,250,116,7,522
+Talbot,004-001,Ballot Question 5,,,Yes,770,210,117,5,438
+Talbot,004-001,Ballot Question 5,,,No,732,211,94,10,417
+Talbot,004-001,Ballot Question A,,,Yes,619,169,95,4,351
+Talbot,004-001,Ballot Question A,,,No,1227,350,179,11,687
+Talbot,004-001,Ballot Question B,,,Yes,583,155,71,7,350
+Talbot,004-001,Ballot Question B,,,No,1218,353,195,8,662
+Talbot,005-001,Ballot Question 1,,,Yes,326,61,64,10,191
+Talbot,005-001,Ballot Question 1,,,No,128,18,20,1,89
+Talbot,005-001,Ballot Question 2,,,Yes,412,76,81,9,246
+Talbot,005-001,Ballot Question 2,,,No,61,6,12,2,41
+Talbot,005-001,Ballot Question 3,,,Yes,281,51,58,9,163
+Talbot,005-001,Ballot Question 3,,,No,179,27,32,2,118
+Talbot,005-001,Ballot Question 4,,,Yes,312,55,70,5,182
+Talbot,005-001,Ballot Question 4,,,No,175,24,25,6,120
+Talbot,005-001,Ballot Question 5,,,Yes,218,36,37,9,136
+Talbot,005-001,Ballot Question 5,,,No,164,27,31,2,104
+Talbot,005-001,Ballot Question A,,,Yes,198,40,36,6,116
+Talbot,005-001,Ballot Question A,,,No,263,40,51,4,168
+Talbot,005-001,Ballot Question B,,,Yes,167,24,31,5,107
+Talbot,005-001,Ballot Question B,,,No,287,54,55,6,172
+Talbot,005-002,Ballot Question 1,,,Yes,308,51,59,10,188
+Talbot,005-002,Ballot Question 1,,,No,165,16,41,2,106
+Talbot,005-002,Ballot Question 2,,,Yes,420,64,91,11,254
+Talbot,005-002,Ballot Question 2,,,No,73,6,12,2,53
+Talbot,005-002,Ballot Question 3,,,Yes,292,48,69,9,166
+Talbot,005-002,Ballot Question 3,,,No,184,19,33,3,129
+Talbot,005-002,Ballot Question 4,,,Yes,345,52,83,7,203
+Talbot,005-002,Ballot Question 4,,,No,171,24,22,6,119
+Talbot,005-002,Ballot Question 5,,,Yes,238,36,49,7,146
+Talbot,005-002,Ballot Question 5,,,No,166,29,22,2,113
+Talbot,005-002,Ballot Question A,,,Yes,199,41,56,8,94
+Talbot,005-002,Ballot Question A,,,No,290,29,45,4,212
+Talbot,005-002,Ballot Question B,,,Yes,155,31,30,6,88
+Talbot,005-002,Ballot Question B,,,No,320,37,68,6,209

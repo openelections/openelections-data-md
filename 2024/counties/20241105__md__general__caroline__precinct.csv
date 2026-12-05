@@ -1,0 +1,469 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Caroline,001-001,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,205,40,63,9,93
+Caroline,001-001,President - Vice Pres,,REP,Donald J. Trump and JD Vance,834,183,53,34,564
+Caroline,001-001,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,9,0,3,0,6
+Caroline,001-001,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,6,2,1,0,3
+Caroline,001-001,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",17,7,2,1,7
+Caroline,001-001,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,,Other Write-Ins,4,0,2,1,1
+Caroline,001-001,U.S. Senator,,DEM,Angela Alsobrooks,154,31,53,7,63
+Caroline,001-001,U.S. Senator,,REP,Larry Hogan,843,191,64,32,556
+Caroline,001-001,U.S. Senator,,LIB,Mike Scott,58,9,3,4,42
+Caroline,001-001,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Caroline,001-001,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Caroline,001-001,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Caroline,001-001,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Caroline,001-001,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Caroline,001-001,U.S. Senator,,,Other Write-Ins,1,0,0,0,1
+Caroline,001-001,U.S. Congress,01,DEM,"Blane H. Miller, III",188,40,58,6,84
+Caroline,001-001,U.S. Congress,01,REP,Andy Harris,814,183,59,30,542
+Caroline,001-001,U.S. Congress,01,LIB,Joshua W. O'Brien,31,4,3,1,23
+Caroline,001-001,U.S. Congress,01,,Other Write-Ins,2,1,0,0,1
+Caroline,001-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,707,153,87,29,438
+Caroline,001-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,179,41,11,10,117
+Caroline,001-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,689,149,77,30,433
+Caroline,001-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,179,42,12,7,118
+Caroline,001-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,682,147,82,26,427
+Caroline,001-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,181,44,8,11,118
+Caroline,001-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,691,151,81,24,435
+Caroline,001-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,169,38,10,8,113
+Caroline,001-001,Board of Education,001,NON,Chrissy Bartz,846,182,95,26,543
+Caroline,001-001,Board of Education,001,,Other Write-Ins,14,4,2,1,7
+Caroline,002-001,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,719,200,192,13,314
+Caroline,002-001,President - Vice Pres,,REP,Donald J. Trump and JD Vance,2036,726,154,44,1112
+Caroline,002-001,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,13,2,1,0,10
+Caroline,002-001,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,13,5,1,1,6
+Caroline,002-001,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",27,6,1,0,20
+Caroline,002-001,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,,Other Write-Ins,7,2,1,0,4
+Caroline,002-001,U.S. Senator,,DEM,Angela Alsobrooks,534,143,148,9,234
+Caroline,002-001,U.S. Senator,,REP,Larry Hogan,2086,735,199,41,1111
+Caroline,002-001,U.S. Senator,,LIB,Mike Scott,146,42,8,4,92
+Caroline,002-001,U.S. Senator,,OTC,Patrick J. Burke,4,1,0,0,3
+Caroline,002-001,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Caroline,002-001,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Caroline,002-001,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Caroline,002-001,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Caroline,002-001,U.S. Senator,,,Other Write-Ins,11,6,0,1,4
+Caroline,002-001,U.S. Congress,01,DEM,"Blane H. Miller, III",638,182,171,10,275
+Caroline,002-001,U.S. Congress,01,REP,Andy Harris,2027,720,172,39,1096
+Caroline,002-001,U.S. Congress,01,LIB,Joshua W. O'Brien,67,12,4,2,49
+Caroline,002-001,U.S. Congress,01,,Other Write-Ins,8,1,1,0,6
+Caroline,002-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,1854,629,230,29,966
+Caroline,002-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,491,158,53,15,265
+Caroline,002-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,1840,628,227,27,958
+Caroline,002-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,473,151,47,16,259
+Caroline,002-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,1798,607,225,28,938
+Caroline,002-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,493,158,48,16,271
+Caroline,002-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,1843,628,236,29,950
+Caroline,002-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,465,148,40,13,264
+Caroline,002-001,Board of Education,001,NON,Chrissy Bartz,1618,479,188,27,924
+Caroline,002-001,Board of Education,001,,Other Write-Ins,26,12,1,2,11
+Caroline,002-001,Board of Education,002,NON,Stefanie D. Johnson,516,221,67,4,224
+Caroline,002-001,Board of Education,002,,Other Write-Ins,16,5,3,2,6
+Caroline,003-001,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,1323,487,329,22,485
+Caroline,003-001,President - Vice Pres,,REP,Donald J. Trump and JD Vance,2243,1060,191,42,950
+Caroline,003-001,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,18,8,2,2,6
+Caroline,003-001,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,22,7,2,0,13
+Caroline,003-001,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",39,16,2,0,21
+Caroline,003-001,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,1,1,0,0,0
+Caroline,003-001,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,1,0,0,0,1
+Caroline,003-001,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,1,1,0,0,0
+Caroline,003-001,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,UNA,Peter Sonski,1,1,0,0,0
+Caroline,003-001,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,,Other Write-Ins,12,1,1,1,9
+Caroline,003-001,U.S. Senator,,DEM,Angela Alsobrooks,1046,395,251,18,382
+Caroline,003-001,U.S. Senator,,REP,Larry Hogan,2403,1112,250,41,1000
+Caroline,003-001,U.S. Senator,,LIB,Mike Scott,143,51,12,4,76
+Caroline,003-001,U.S. Senator,,OTC,Patrick J. Burke,6,5,0,0,1
+Caroline,003-001,U.S. Senator,,UNA,Billy Bridges,1,0,0,0,1
+Caroline,003-001,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Caroline,003-001,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Caroline,003-001,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Caroline,003-001,U.S. Senator,,,Other Write-Ins,4,2,0,0,2
+Caroline,003-001,U.S. Congress,01,DEM,"Blane H. Miller, III",1171,447,290,20,414
+Caroline,003-001,U.S. Congress,01,REP,Andy Harris,2248,1064,198,35,951
+Caroline,003-001,U.S. Congress,01,LIB,Joshua W. O'Brien,125,37,13,2,73
+Caroline,003-001,U.S. Congress,01,,Other Write-Ins,4,0,0,1,3
+Caroline,003-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,2482,1074,358,28,1022
+Caroline,003-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,562,250,37,17,258
+Caroline,003-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,2433,1056,329,27,1021
+Caroline,003-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,562,251,50,18,243
+Caroline,003-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,2429,1053,343,28,1005
+Caroline,003-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,568,251,43,17,257
+Caroline,003-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,2475,1083,353,27,1012
+Caroline,003-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,559,234,43,18,264
+Caroline,003-001,Board of Education,002,NON,Stefanie D. Johnson,2736,1170,350,32,1184
+Caroline,003-001,Board of Education,002,,Other Write-Ins,62,30,3,0,29
+Caroline,004-001,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,662,190,167,16,289
+Caroline,004-001,President - Vice Pres,,REP,Donald J. Trump and JD Vance,1539,429,119,23,968
+Caroline,004-001,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,13,3,3,0,7
+Caroline,004-001,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,14,6,4,2,2
+Caroline,004-001,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",30,7,1,1,21
+Caroline,004-001,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,,Other Write-Ins,8,3,1,0,4
+Caroline,004-001,U.S. Senator,,DEM,Angela Alsobrooks,541,161,143,14,223
+Caroline,004-001,U.S. Senator,,REP,Larry Hogan,1609,447,148,24,990
+Caroline,004-001,U.S. Senator,,LIB,Mike Scott,102,28,5,3,66
+Caroline,004-001,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Caroline,004-001,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Caroline,004-001,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Caroline,004-001,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Caroline,004-001,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Caroline,004-001,U.S. Senator,,,Other Write-Ins,3,1,0,0,2
+Caroline,004-001,U.S. Congress,01,DEM,"Blane H. Miller, III",598,176,154,13,255
+Caroline,004-001,U.S. Congress,01,REP,Andy Harris,1567,440,121,25,981
+Caroline,004-001,U.S. Congress,01,LIB,Joshua W. O'Brien,58,16,8,1,33
+Caroline,004-001,U.S. Congress,01,,Other Write-Ins,2,0,0,0,2
+Caroline,004-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,1557,462,199,25,871
+Caroline,004-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,386,97,27,7,255
+Caroline,004-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,1547,450,189,22,886
+Caroline,004-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,380,106,30,10,234
+Caroline,004-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,1501,439,185,26,851
+Caroline,004-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,413,113,36,7,257
+Caroline,004-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,1589,468,194,23,904
+Caroline,004-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,359,93,32,8,226
+Caroline,005-001,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,694,135,154,28,377
+Caroline,005-001,President - Vice Pres,,REP,Donald J. Trump and JD Vance,1194,285,101,36,772
+Caroline,005-001,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,7,0,1,1,5
+Caroline,005-001,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,20,3,1,0,16
+Caroline,005-001,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",24,4,1,0,19
+Caroline,005-001,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,,Other Write-Ins,5,0,1,0,4
+Caroline,005-001,U.S. Senator,,DEM,Angela Alsobrooks,563,107,118,25,313
+Caroline,005-001,U.S. Senator,,REP,Larry Hogan,1259,293,134,35,797
+Caroline,005-001,U.S. Senator,,LIB,Mike Scott,96,15,6,3,72
+Caroline,005-001,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Caroline,005-001,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Caroline,005-001,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Caroline,005-001,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Caroline,005-001,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Caroline,005-001,U.S. Senator,,,Other Write-Ins,7,3,0,1,3
+Caroline,005-001,U.S. Congress,01,DEM,"Blane H. Miller, III",619,121,135,23,340
+Caroline,005-001,U.S. Congress,01,REP,Andy Harris,1219,284,119,31,785
+Caroline,005-001,U.S. Congress,01,LIB,Joshua W. O'Brien,54,8,4,1,41
+Caroline,005-001,U.S. Congress,01,,Other Write-Ins,4,1,0,0,3
+Caroline,005-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,1324,297,168,43,816
+Caroline,005-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,348,77,34,11,226
+Caroline,005-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,1291,290,165,34,802
+Caroline,005-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,360,76,33,19,232
+Caroline,005-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,1287,295,166,36,790
+Caroline,005-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,352,70,32,16,234
+Caroline,005-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,1309,309,170,31,799
+Caroline,005-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,337,62,32,17,226
+Caroline,006-001,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,322,105,95,4,118
+Caroline,006-001,President - Vice Pres,,REP,Donald J. Trump and JD Vance,886,400,61,15,410
+Caroline,006-001,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,10,5,2,0,3
+Caroline,006-001,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,6,0,2,0,4
+Caroline,006-001,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",14,10,1,0,3
+Caroline,006-001,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,,Other Write-Ins,4,1,3,0,0
+Caroline,006-001,U.S. Senator,,DEM,Angela Alsobrooks,238,78,72,4,84
+Caroline,006-001,U.S. Senator,,REP,Larry Hogan,931,423,87,11,410
+Caroline,006-001,U.S. Senator,,LIB,Mike Scott,57,15,4,2,36
+Caroline,006-001,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Caroline,006-001,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Caroline,006-001,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Caroline,006-001,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Caroline,006-001,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Caroline,006-001,U.S. Senator,,,Other Write-Ins,4,2,1,0,1
+Caroline,006-001,U.S. Congress,01,DEM,"Blane H. Miller, III",292,107,85,4,96
+Caroline,006-001,U.S. Congress,01,REP,Andy Harris,888,396,67,13,412
+Caroline,006-001,U.S. Congress,01,LIB,Joshua W. O'Brien,34,8,8,0,18
+Caroline,006-001,U.S. Congress,01,,Other Write-Ins,1,0,1,0,0
+Caroline,006-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,832,347,111,8,366
+Caroline,006-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,199,95,17,4,83
+Caroline,006-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,807,335,108,9,355
+Caroline,006-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,195,93,17,3,82
+Caroline,006-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,796,333,112,7,344
+Caroline,006-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,212,99,14,5,94
+Caroline,006-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,828,351,111,8,358
+Caroline,006-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,190,86,17,4,83
+Caroline,006-001,Board of Education,002,NON,Stefanie D. Johnson,921,391,109,7,414
+Caroline,006-001,Board of Education,002,,Other Write-Ins,16,9,2,0,5
+Caroline,007-001,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,645,190,152,29,274
+Caroline,007-001,President - Vice Pres,,REP,Donald J. Trump and JD Vance,1421,500,71,33,817
+Caroline,007-001,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,10,1,2,0,7
+Caroline,007-001,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,12,2,1,0,9
+Caroline,007-001,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",18,2,1,1,14
+Caroline,007-001,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,,Other Write-Ins,5,2,0,0,3
+Caroline,007-001,U.S. Senator,,DEM,Angela Alsobrooks,495,153,111,23,208
+Caroline,007-001,U.S. Senator,,REP,Larry Hogan,1484,494,102,36,852
+Caroline,007-001,U.S. Senator,,LIB,Mike Scott,90,30,7,3,50
+Caroline,007-001,U.S. Senator,,OTC,Patrick J. Burke,1,1,0,0,0
+Caroline,007-001,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Caroline,007-001,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Caroline,007-001,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Caroline,007-001,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Caroline,007-001,U.S. Senator,,,Other Write-Ins,5,4,0,0,1
+Caroline,007-001,U.S. Congress,01,DEM,"Blane H. Miller, III",574,174,134,25,241
+Caroline,007-001,U.S. Congress,01,REP,Andy Harris,1411,500,75,35,801
+Caroline,007-001,U.S. Congress,01,LIB,Joshua W. O'Brien,64,13,7,3,41
+Caroline,007-001,U.S. Congress,01,,Other Write-Ins,3,1,0,0,2
+Caroline,007-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,1485,492,160,50,783
+Caroline,007-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,318,105,20,6,187
+Caroline,007-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,1458,471,155,53,779
+Caroline,007-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,308,105,23,3,177
+Caroline,007-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,1424,462,153,49,760
+Caroline,007-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,331,109,23,7,192
+Caroline,007-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,1464,480,161,46,777
+Caroline,007-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,310,101,19,11,179
+Caroline,007-001,Board of Education,001,NON,Chrissy Bartz,1649,538,157,53,901
+Caroline,007-001,Board of Education,001,,Other Write-Ins,34,13,2,1,18
+Caroline,008-001,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,290,105,77,6,102
+Caroline,008-001,President - Vice Pres,,REP,Donald J. Trump and JD Vance,900,386,64,26,424
+Caroline,008-001,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,4,2,1,0,1
+Caroline,008-001,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,6,1,0,0,5
+Caroline,008-001,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",11,5,0,0,6
+Caroline,008-001,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,,Other Write-Ins,5,1,2,0,2
+Caroline,008-001,U.S. Senator,,DEM,Angela Alsobrooks,219,84,62,5,68
+Caroline,008-001,U.S. Senator,,REP,Larry Hogan,921,383,78,24,436
+Caroline,008-001,U.S. Senator,,LIB,Mike Scott,58,21,2,3,32
+Caroline,008-001,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Caroline,008-001,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Caroline,008-001,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Caroline,008-001,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Caroline,008-001,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Caroline,008-001,U.S. Senator,,,Other Write-Ins,6,1,0,0,5
+Caroline,008-001,U.S. Congress,01,DEM,"Blane H. Miller, III",261,97,71,6,87
+Caroline,008-001,U.S. Congress,01,REP,Andy Harris,908,390,64,24,430
+Caroline,008-001,U.S. Congress,01,LIB,Joshua W. O'Brien,37,11,2,2,22
+Caroline,008-001,U.S. Congress,01,,Other Write-Ins,1,0,0,0,1
+Caroline,008-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,813,328,94,22,369
+Caroline,008-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,225,99,16,4,106
+Caroline,008-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,789,311,93,17,368
+Caroline,008-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,225,106,14,5,100
+Caroline,008-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,760,301,94,18,347
+Caroline,008-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,249,113,12,4,120
+Caroline,008-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,810,322,97,19,372
+Caroline,008-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,221,102,13,4,102
+Caroline,001-001,Ballot Question 1,,,Yes,641,112,102,25,402
+Caroline,001-001,Ballot Question 1,,,No,376,111,19,14,232
+Caroline,002-001,Ballot Question 1,,,Yes,1557,440,249,36,832
+Caroline,002-001,Ballot Question 1,,,No,1103,462,87,17,537
+Caroline,003-001,Ballot Question 1,,,Yes,2183,817,389,41,936
+Caroline,003-001,Ballot Question 1,,,No,1300,695,94,18,493
+Caroline,004-001,Ballot Question 1,,,Yes,1241,330,217,28,666
+Caroline,004-001,Ballot Question 1,,,No,956,290,63,12,591
+Caroline,005-001,Ballot Question 1,,,Yes,1130,214,194,41,681
+Caroline,005-001,Ballot Question 1,,,No,741,196,53,17,475
+Caroline,006-001,Ballot Question 1,,,Yes,649,249,109,13,278
+Caroline,006-001,Ballot Question 1,,,No,539,254,41,4,240
+Caroline,007-001,Ballot Question 1,,,Yes,1251,363,167,39,682
+Caroline,007-001,Ballot Question 1,,,No,748,312,50,19,367
+Caroline,008-001,Ballot Question 1,,,Yes,648,225,109,18,296
+Caroline,008-001,Ballot Question 1,,,No,527,256,26,12,233

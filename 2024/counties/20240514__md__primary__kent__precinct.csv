@@ -1,0 +1,491 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Kent,001-001,President - Vice Pres,01,DEM,Joe Biden,54,11,19,6,18
+Kent,001-001,President - Vice Pres,01,DEM,Dean Phillips,0,0,0,0,0
+Kent,001-001,President - Vice Pres,01,DEM,Marianne Williamson,0,0,0,0,0
+Kent,001-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,11,1,2,0,8
+Kent,001-001,U.S. Senator,,DEM,Angela Alsobrooks,28,4,6,2,16
+Kent,001-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",2,2,0,0,0
+Kent,001-001,U.S. Senator,,DEM,Marcellus Crews,2,0,1,0,1
+Kent,001-001,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Kent,001-001,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Kent,001-001,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Kent,001-001,U.S. Senator,,DEM,Joseph Perez,1,0,0,1,0
+Kent,001-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Kent,001-001,U.S. Senator,,DEM,David J. Trone,31,6,13,3,9
+Kent,001-001,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Kent,001-001,U.S. Congress,01,DEM,"Blane H. Miller, III",32,6,11,4,11
+Kent,001-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,22,6,5,0,11
+Kent,001-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),47,10,16,5,16
+Kent,001-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),45,9,18,5,13
+Kent,001-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),10,3,2,2,3
+Kent,001-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),46,8,19,5,14
+Kent,001-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),9,2,1,0,6
+Kent,001-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),38,8,14,5,11
+Kent,001-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),43,7,17,3,16
+Kent,001-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),38,6,16,5,11
+Kent,001-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),6,1,1,0,4
+Kent,001-002,President - Vice Pres,01,DEM,Joe Biden,125,11,69,5,40
+Kent,001-002,President - Vice Pres,01,DEM,Dean Phillips,0,0,0,0,0
+Kent,001-002,President - Vice Pres,01,DEM,Marianne Williamson,2,0,1,0,1
+Kent,001-002,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,19,1,8,1,9
+Kent,001-002,U.S. Senator,,DEM,Angela Alsobrooks,44,2,18,2,22
+Kent,001-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",4,0,1,0,3
+Kent,001-002,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Kent,001-002,U.S. Senator,,DEM,Brian E. Frydenborg,2,0,1,0,1
+Kent,001-002,U.S. Senator,,DEM,Scottie J. Griffin,1,0,0,0,1
+Kent,001-002,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Kent,001-002,U.S. Senator,,DEM,Joseph Perez,1,0,0,0,1
+Kent,001-002,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Kent,001-002,U.S. Senator,,DEM,David J. Trone,92,9,57,5,21
+Kent,001-002,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Kent,001-002,U.S. Congress,01,DEM,"Blane H. Miller, III",86,8,48,3,27
+Kent,001-002,U.S. Congress,01,DEM,Blessing T. Oluwadare,38,3,18,2,15
+Kent,001-002,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),120,11,65,5,39
+Kent,001-002,Democratic Delegates,01,DEM,Matthew Cody (Biden),102,8,57,5,32
+Kent,001-002,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),21,3,10,0,8
+Kent,001-002,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),115,11,63,5,36
+Kent,001-002,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),12,1,5,0,6
+Kent,001-002,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),99,9,55,5,30
+Kent,001-002,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),113,9,61,5,38
+Kent,001-002,Democratic Delegates,01,DEM,Jared Schablein (Biden),103,9,58,5,31
+Kent,001-002,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),9,1,3,0,5
+Kent,002-001,President - Vice Pres,01,DEM,Joe Biden,111,20,50,5,36
+Kent,002-001,President - Vice Pres,01,DEM,Dean Phillips,2,0,2,0,0
+Kent,002-001,President - Vice Pres,01,DEM,Marianne Williamson,1,1,0,0,0
+Kent,002-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,13,3,4,1,5
+Kent,002-001,U.S. Senator,,DEM,Angela Alsobrooks,57,12,21,1,23
+Kent,002-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Kent,002-001,U.S. Senator,,DEM,Marcellus Crews,1,0,0,1,0
+Kent,002-001,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Kent,002-001,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Kent,002-001,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Kent,002-001,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Kent,002-001,U.S. Senator,,DEM,Steven Henry Seuferer,1,0,1,0,0
+Kent,002-001,U.S. Senator,,DEM,David J. Trone,65,12,35,4,14
+Kent,002-001,U.S. Senator,,DEM,Andrew Jaye Wildman,2,0,0,0,2
+Kent,002-001,U.S. Congress,01,DEM,"Blane H. Miller, III",63,13,29,1,20
+Kent,002-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,46,6,23,3,14
+Kent,002-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),107,23,46,4,34
+Kent,002-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),97,19,44,4,30
+Kent,002-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),20,4,7,0,9
+Kent,002-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),100,21,43,4,32
+Kent,002-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),12,2,3,0,7
+Kent,002-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),91,18,43,4,26
+Kent,002-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),101,19,49,5,28
+Kent,002-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),96,20,43,4,29
+Kent,002-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),11,2,4,0,5
+Kent,003-001,President - Vice Pres,01,DEM,Joe Biden,170,27,74,6,63
+Kent,003-001,President - Vice Pres,01,DEM,Dean Phillips,2,0,0,1,1
+Kent,003-001,President - Vice Pres,01,DEM,Marianne Williamson,1,0,1,0,0
+Kent,003-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,28,3,14,2,9
+Kent,003-001,U.S. Senator,,DEM,Angela Alsobrooks,99,13,40,3,43
+Kent,003-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",3,0,2,0,1
+Kent,003-001,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Kent,003-001,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,1,0,0
+Kent,003-001,U.S. Senator,,DEM,Scottie J. Griffin,2,1,1,0,0
+Kent,003-001,U.S. Senator,,DEM,Robert K. Houton,3,0,2,0,1
+Kent,003-001,U.S. Senator,,DEM,Joseph Perez,1,0,0,0,1
+Kent,003-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Kent,003-001,U.S. Senator,,DEM,David J. Trone,89,16,42,6,25
+Kent,003-001,U.S. Senator,,DEM,Andrew Jaye Wildman,2,0,1,0,1
+Kent,003-001,U.S. Congress,01,DEM,"Blane H. Miller, III",124,21,55,4,44
+Kent,003-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,53,6,21,3,23
+Kent,003-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),154,24,65,6,59
+Kent,003-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),128,18,59,5,46
+Kent,003-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),28,1,10,1,16
+Kent,003-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),144,23,66,5,50
+Kent,003-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),18,4,4,2,8
+Kent,003-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),126,20,53,4,49
+Kent,003-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),148,22,66,5,55
+Kent,003-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),118,18,53,5,42
+Kent,003-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),16,1,7,1,7
+Kent,003-002,President - Vice Pres,01,DEM,Joe Biden,66,13,21,0,32
+Kent,003-002,President - Vice Pres,01,DEM,Dean Phillips,1,0,0,0,1
+Kent,003-002,President - Vice Pres,01,DEM,Marianne Williamson,1,0,0,0,1
+Kent,003-002,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,11,0,7,0,4
+Kent,003-002,U.S. Senator,,DEM,Angela Alsobrooks,46,11,16,0,19
+Kent,003-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,0,0,1
+Kent,003-002,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Kent,003-002,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Kent,003-002,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Kent,003-002,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Kent,003-002,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Kent,003-002,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Kent,003-002,U.S. Senator,,DEM,David J. Trone,32,2,13,0,17
+Kent,003-002,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Kent,003-002,U.S. Congress,01,DEM,"Blane H. Miller, III",37,5,16,0,16
+Kent,003-002,U.S. Congress,01,DEM,Blessing T. Oluwadare,31,5,13,0,13
+Kent,003-002,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),63,9,25,0,29
+Kent,003-002,Democratic Delegates,01,DEM,Matthew Cody (Biden),52,7,21,0,24
+Kent,003-002,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),14,3,5,0,6
+Kent,003-002,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),58,8,25,0,25
+Kent,003-002,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),11,3,3,0,5
+Kent,003-002,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),49,7,22,0,20
+Kent,003-002,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),62,9,26,0,27
+Kent,003-002,Democratic Delegates,01,DEM,Jared Schablein (Biden),49,5,21,0,23
+Kent,003-002,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),6,1,3,0,2
+Kent,004-001,President - Vice Pres,01,DEM,Joe Biden,480,139,205,15,121
+Kent,004-001,President - Vice Pres,01,DEM,Dean Phillips,4,1,2,0,1
+Kent,004-001,President - Vice Pres,01,DEM,Marianne Williamson,5,1,4,0,0
+Kent,004-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,41,12,15,0,14
+Kent,004-001,U.S. Senator,,DEM,Angela Alsobrooks,260,74,102,8,76
+Kent,004-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,1,0,0,0
+Kent,004-001,U.S. Senator,,DEM,Marcellus Crews,1,0,1,0,0
+Kent,004-001,U.S. Senator,,DEM,Brian E. Frydenborg,4,2,0,0,2
+Kent,004-001,U.S. Senator,,DEM,Scottie J. Griffin,2,2,0,0,0
+Kent,004-001,U.S. Senator,,DEM,Robert K. Houton,1,0,0,0,1
+Kent,004-001,U.S. Senator,,DEM,Joseph Perez,3,0,2,0,1
+Kent,004-001,U.S. Senator,,DEM,Steven Henry Seuferer,1,0,0,0,1
+Kent,004-001,U.S. Senator,,DEM,David J. Trone,246,73,110,8,55
+Kent,004-001,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Kent,004-001,U.S. Congress,01,DEM,"Blane H. Miller, III",247,81,104,9,53
+Kent,004-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,178,53,56,3,66
+Kent,004-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),452,139,189,11,113
+Kent,004-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),404,124,172,9,99
+Kent,004-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),55,10,21,2,22
+Kent,004-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),431,130,190,11,100
+Kent,004-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),52,10,20,1,21
+Kent,004-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),374,118,165,9,82
+Kent,004-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),422,129,182,10,101
+Kent,004-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),367,111,164,9,83
+Kent,004-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),40,7,18,1,14
+Kent,004-002,President - Vice Pres,01,DEM,Joe Biden,246,81,111,5,49
+Kent,004-002,President - Vice Pres,01,DEM,Dean Phillips,2,0,1,0,1
+Kent,004-002,President - Vice Pres,01,DEM,Marianne Williamson,5,1,1,0,3
+Kent,004-002,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,24,5,9,0,10
+Kent,004-002,U.S. Senator,,DEM,Angela Alsobrooks,151,41,66,3,41
+Kent,004-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",3,2,1,0,0
+Kent,004-002,U.S. Senator,,DEM,Marcellus Crews,1,0,1,0,0
+Kent,004-002,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Kent,004-002,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Kent,004-002,U.S. Senator,,DEM,Robert K. Houton,2,0,2,0,0
+Kent,004-002,U.S. Senator,,DEM,Joseph Perez,2,2,0,0,0
+Kent,004-002,U.S. Senator,,DEM,Steven Henry Seuferer,2,1,0,0,1
+Kent,004-002,U.S. Senator,,DEM,David J. Trone,108,39,48,2,19
+Kent,004-002,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Kent,004-002,U.S. Congress,01,DEM,"Blane H. Miller, III",130,43,57,2,28
+Kent,004-002,U.S. Congress,01,DEM,Blessing T. Oluwadare,105,38,38,1,28
+Kent,004-002,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),229,76,103,5,45
+Kent,004-002,Democratic Delegates,01,DEM,Matthew Cody (Biden),201,67,89,5,40
+Kent,004-002,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),30,8,8,0,14
+Kent,004-002,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),214,74,94,4,42
+Kent,004-002,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),31,9,9,1,12
+Kent,004-002,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),191,64,85,5,37
+Kent,004-002,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),216,75,95,5,41
+Kent,004-002,Democratic Delegates,01,DEM,Jared Schablein (Biden),186,60,85,5,36
+Kent,004-002,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),27,6,10,0,11
+Kent,005-001,President - Vice Pres,01,DEM,Joe Biden,214,29,98,6,81
+Kent,005-001,President - Vice Pres,01,DEM,Dean Phillips,6,1,2,1,2
+Kent,005-001,President - Vice Pres,01,DEM,Marianne Williamson,5,0,1,0,4
+Kent,005-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,27,1,8,3,15
+Kent,005-001,U.S. Senator,,DEM,Angela Alsobrooks,100,18,37,6,39
+Kent,005-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",2,2,0,0,0
+Kent,005-001,U.S. Senator,,DEM,Marcellus Crews,1,0,0,0,1
+Kent,005-001,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,1,0,0
+Kent,005-001,U.S. Senator,,DEM,Scottie J. Griffin,3,1,1,0,1
+Kent,005-001,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Kent,005-001,U.S. Senator,,DEM,Joseph Perez,2,0,0,0,2
+Kent,005-001,U.S. Senator,,DEM,Steven Henry Seuferer,1,0,1,0,0
+Kent,005-001,U.S. Senator,,DEM,David J. Trone,133,9,65,3,56
+Kent,005-001,U.S. Senator,,DEM,Andrew Jaye Wildman,2,0,0,1,1
+Kent,005-001,U.S. Congress,01,DEM,"Blane H. Miller, III",136,14,57,6,59
+Kent,005-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,74,13,28,3,30
+Kent,005-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),194,24,91,3,76
+Kent,005-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),168,22,80,3,63
+Kent,005-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),44,3,15,3,23
+Kent,005-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),177,22,83,2,70
+Kent,005-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),31,2,9,3,17
+Kent,005-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),160,20,73,2,65
+Kent,005-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),172,21,81,3,67
+Kent,005-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),151,19,74,4,54
+Kent,005-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),27,4,6,3,14
+Kent,006-001,President - Vice Pres,01,DEM,Joe Biden,141,26,74,5,36
+Kent,006-001,President - Vice Pres,01,DEM,Dean Phillips,3,1,1,0,1
+Kent,006-001,President - Vice Pres,01,DEM,Marianne Williamson,5,0,1,0,4
+Kent,006-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,18,2,6,1,9
+Kent,006-001,U.S. Senator,,DEM,Angela Alsobrooks,69,14,31,2,22
+Kent,006-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",3,0,1,0,2
+Kent,006-001,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Kent,006-001,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,1,0,0
+Kent,006-001,U.S. Senator,,DEM,Scottie J. Griffin,2,0,0,0,2
+Kent,006-001,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Kent,006-001,U.S. Senator,,DEM,Joseph Perez,1,0,1,0,0
+Kent,006-001,U.S. Senator,,DEM,Steven Henry Seuferer,1,0,1,0,0
+Kent,006-001,U.S. Senator,,DEM,David J. Trone,87,15,46,4,22
+Kent,006-001,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,1,0,0
+Kent,006-001,U.S. Congress,01,DEM,"Blane H. Miller, III",95,14,49,4,28
+Kent,006-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,50,11,22,2,15
+Kent,006-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),134,24,71,5,34
+Kent,006-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),123,21,68,5,29
+Kent,006-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),25,2,9,1,13
+Kent,006-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),125,23,67,5,30
+Kent,006-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),16,2,7,1,6
+Kent,006-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),109,20,59,5,25
+Kent,006-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),118,20,63,5,30
+Kent,006-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),104,20,57,5,22
+Kent,006-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),10,2,4,1,3
+Kent,007-001,President - Vice Pres,01,DEM,Joe Biden,211,49,91,9,62
+Kent,007-001,President - Vice Pres,01,DEM,Dean Phillips,1,0,0,0,1
+Kent,007-001,President - Vice Pres,01,DEM,Marianne Williamson,4,0,2,0,2
+Kent,007-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,14,5,3,1,5
+Kent,007-001,U.S. Senator,,DEM,Angela Alsobrooks,113,28,42,5,38
+Kent,007-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Kent,007-001,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Kent,007-001,U.S. Senator,,DEM,Brian E. Frydenborg,2,0,1,0,1
+Kent,007-001,U.S. Senator,,DEM,Scottie J. Griffin,1,0,1,0,0
+Kent,007-001,U.S. Senator,,DEM,Robert K. Houton,1,0,1,0,0
+Kent,007-001,U.S. Senator,,DEM,Joseph Perez,1,0,0,1,0
+Kent,007-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Kent,007-001,U.S. Senator,,DEM,David J. Trone,108,24,50,3,31
+Kent,007-001,U.S. Senator,,DEM,Andrew Jaye Wildman,1,1,0,0,0
+Kent,007-001,U.S. Congress,01,DEM,"Blane H. Miller, III",112,26,54,2,30
+Kent,007-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,74,19,22,4,29
+Kent,007-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),198,43,88,7,60
+Kent,007-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),171,40,77,6,48
+Kent,007-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),18,3,6,0,9
+Kent,007-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),186,43,81,6,56
+Kent,007-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),12,2,4,0,6
+Kent,007-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),165,39,74,6,46
+Kent,007-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),191,41,85,5,60
+Kent,007-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),156,38,76,5,37
+Kent,007-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),8,2,1,0,5
+Kent,001-001,President - Vice Pres,01,REP,Nikki R. Haley,25,1,3,2,19
+Kent,001-001,President - Vice Pres,01,REP,Donald J. Trump,119,15,10,2,92
+Kent,001-001,U.S. Senator,,REP,Moe H. Barakat,2,0,0,0,2
+Kent,001-001,U.S. Senator,,REP,Chris Chaffee,4,0,1,1,2
+Kent,001-001,U.S. Senator,,REP,Robin Ficker,53,7,1,0,45
+Kent,001-001,U.S. Senator,,REP,Lorie R. Friend,2,0,0,0,2
+Kent,001-001,U.S. Senator,,REP,Larry Hogan,84,9,12,3,60
+Kent,001-001,U.S. Senator,,REP,John A. Myrick,1,0,0,0,1
+Kent,001-001,U.S. Senator,,REP,Laban Y. Seyoum,1,0,0,0,1
+Kent,001-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",28,3,2,1,22
+Kent,001-001,U.S. Congress,01,REP,Andy Harris,109,12,10,3,84
+Kent,001-001,U.S. Congress,01,REP,Michael Scott Lemon,10,1,2,0,7
+Kent,001-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),26,1,5,1,19
+Kent,001-001,REP Delegates,01,REP,Julie Giordano (Trump),110,15,9,2,84
+Kent,001-001,REP Delegates,01,REP,Danielle Hornberger (Trump),105,13,8,3,81
+Kent,001-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",30,2,6,2,20
+Kent,001-001,REP Delegates,01,REP,Nate Sansom (Haley),29,2,4,2,21
+Kent,001-001,REP Delegates,01,REP,Kathy Szeliga (Trump),107,13,6,2,86
+Kent,001-001,REP Alternates,01,REP,Lauren Arikan (Trump),111,14,8,2,87
+Kent,001-001,REP Alternates,01,REP,Casi Boyer (Haley),29,2,5,2,20
+Kent,001-001,REP Alternates,01,REP,Barry Donadio (Trump),108,12,8,2,86
+Kent,001-001,REP Alternates,01,REP,Jeffery McBride (Trump),107,13,9,1,84
+Kent,001-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),25,1,3,2,19
+Kent,001-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),23,1,3,3,16
+Kent,001-002,President - Vice Pres,01,REP,Nikki R. Haley,58,7,19,3,29
+Kent,001-002,President - Vice Pres,01,REP,Donald J. Trump,169,27,30,5,107
+Kent,001-002,U.S. Senator,,REP,Moe H. Barakat,1,0,0,0,1
+Kent,001-002,U.S. Senator,,REP,Chris Chaffee,7,0,4,0,3
+Kent,001-002,U.S. Senator,,REP,Robin Ficker,55,9,3,0,43
+Kent,001-002,U.S. Senator,,REP,Lorie R. Friend,4,0,1,1,2
+Kent,001-002,U.S. Senator,,REP,Larry Hogan,154,25,40,7,82
+Kent,001-002,U.S. Senator,,REP,John A. Myrick,5,0,1,0,4
+Kent,001-002,U.S. Senator,,REP,Laban Y. Seyoum,2,0,0,0,2
+Kent,001-002,U.S. Congress,01,REP,"Chris Bruneau, Sr.",39,5,9,2,23
+Kent,001-002,U.S. Congress,01,REP,Andy Harris,166,23,30,6,107
+Kent,001-002,U.S. Congress,01,REP,Michael Scott Lemon,20,5,8,0,7
+Kent,001-002,REP Delegates,01,REP,Pamela Joyce Craig (Haley),58,9,17,3,29
+Kent,001-002,REP Delegates,01,REP,Julie Giordano (Trump),155,23,30,4,98
+Kent,001-002,REP Delegates,01,REP,Danielle Hornberger (Trump),153,24,30,4,95
+Kent,001-002,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",53,6,17,2,28
+Kent,001-002,REP Delegates,01,REP,Nate Sansom (Haley),50,7,16,2,25
+Kent,001-002,REP Delegates,01,REP,Kathy Szeliga (Trump),151,26,27,3,95
+Kent,001-002,REP Alternates,01,REP,Lauren Arikan (Trump),150,26,26,3,95
+Kent,001-002,REP Alternates,01,REP,Casi Boyer (Haley),53,7,18,2,26
+Kent,001-002,REP Alternates,01,REP,Barry Donadio (Trump),151,25,27,4,95
+Kent,001-002,REP Alternates,01,REP,Jeffery McBride (Trump),151,23,28,4,96
+Kent,001-002,REP Alternates,01,REP,Lauren Paige Strauss (Haley),54,8,16,3,27
+Kent,001-002,REP Alternates,01,REP,Marsha W. Swezey (Haley),51,7,16,2,26
+Kent,002-001,President - Vice Pres,01,REP,Nikki R. Haley,33,6,7,2,18
+Kent,002-001,President - Vice Pres,01,REP,Donald J. Trump,181,32,29,4,116
+Kent,002-001,U.S. Senator,,REP,Moe H. Barakat,1,0,0,0,1
+Kent,002-001,U.S. Senator,,REP,Chris Chaffee,4,0,2,0,2
+Kent,002-001,U.S. Senator,,REP,Robin Ficker,65,15,11,1,38
+Kent,002-001,U.S. Senator,,REP,Lorie R. Friend,3,0,0,0,3
+Kent,002-001,U.S. Senator,,REP,Larry Hogan,144,23,24,5,92
+Kent,002-001,U.S. Senator,,REP,John A. Myrick,1,0,1,0,0
+Kent,002-001,U.S. Senator,,REP,Laban Y. Seyoum,1,0,0,0,1
+Kent,002-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",29,2,5,1,21
+Kent,002-001,U.S. Congress,01,REP,Andy Harris,177,33,30,5,109
+Kent,002-001,U.S. Congress,01,REP,Michael Scott Lemon,7,3,1,0,3
+Kent,002-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),37,6,7,2,22
+Kent,002-001,REP Delegates,01,REP,Julie Giordano (Trump),155,26,28,4,97
+Kent,002-001,REP Delegates,01,REP,Danielle Hornberger (Trump),156,28,27,4,97
+Kent,002-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",34,5,8,1,20
+Kent,002-001,REP Delegates,01,REP,Nate Sansom (Haley),31,4,7,2,18
+Kent,002-001,REP Delegates,01,REP,Kathy Szeliga (Trump),171,33,28,4,106
+Kent,002-001,REP Alternates,01,REP,Lauren Arikan (Trump),161,31,27,4,99
+Kent,002-001,REP Alternates,01,REP,Casi Boyer (Haley),35,7,8,1,19
+Kent,002-001,REP Alternates,01,REP,Barry Donadio (Trump),157,28,26,4,99
+Kent,002-001,REP Alternates,01,REP,Jeffery McBride (Trump),162,28,28,4,102
+Kent,002-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),35,7,6,1,21
+Kent,002-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),30,4,7,2,17
+Kent,003-001,President - Vice Pres,01,REP,Nikki R. Haley,45,10,19,1,15
+Kent,003-001,President - Vice Pres,01,REP,Donald J. Trump,163,28,28,6,101
+Kent,003-001,U.S. Senator,,REP,Moe H. Barakat,5,2,1,0,2
+Kent,003-001,U.S. Senator,,REP,Chris Chaffee,11,1,1,0,9
+Kent,003-001,U.S. Senator,,REP,Robin Ficker,47,13,4,2,28
+Kent,003-001,U.S. Senator,,REP,Lorie R. Friend,5,2,3,0,0
+Kent,003-001,U.S. Senator,,REP,Larry Hogan,142,19,40,5,78
+Kent,003-001,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Kent,003-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Kent,003-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",39,4,9,3,23
+Kent,003-001,U.S. Congress,01,REP,Andy Harris,157,32,34,3,88
+Kent,003-001,U.S. Congress,01,REP,Michael Scott Lemon,7,1,3,0,3
+Kent,003-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),43,9,20,0,14
+Kent,003-001,REP Delegates,01,REP,Julie Giordano (Trump),157,30,24,6,97
+Kent,003-001,REP Delegates,01,REP,Danielle Hornberger (Trump),151,27,27,4,93
+Kent,003-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",44,11,20,0,13
+Kent,003-001,REP Delegates,01,REP,Nate Sansom (Haley),35,8,18,1,8
+Kent,003-001,REP Delegates,01,REP,Kathy Szeliga (Trump),153,29,25,7,92
+Kent,003-001,REP Alternates,01,REP,Lauren Arikan (Trump),151,28,26,5,92
+Kent,003-001,REP Alternates,01,REP,Casi Boyer (Haley),40,10,19,0,11
+Kent,003-001,REP Alternates,01,REP,Barry Donadio (Trump),144,27,22,5,90
+Kent,003-001,REP Alternates,01,REP,Jeffery McBride (Trump),151,29,25,6,91
+Kent,003-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),41,9,19,0,13
+Kent,003-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),38,8,19,0,11
+Kent,003-002,President - Vice Pres,01,REP,Nikki R. Haley,16,2,1,0,13
+Kent,003-002,President - Vice Pres,01,REP,Donald J. Trump,42,0,5,0,37
+Kent,003-002,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Kent,003-002,U.S. Senator,,REP,Chris Chaffee,0,0,0,0,0
+Kent,003-002,U.S. Senator,,REP,Robin Ficker,13,0,0,0,13
+Kent,003-002,U.S. Senator,,REP,Lorie R. Friend,1,0,0,0,1
+Kent,003-002,U.S. Senator,,REP,Larry Hogan,43,2,7,0,34
+Kent,003-002,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Kent,003-002,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Kent,003-002,U.S. Congress,01,REP,"Chris Bruneau, Sr.",4,0,1,0,3
+Kent,003-002,U.S. Congress,01,REP,Andy Harris,45,2,6,0,37
+Kent,003-002,U.S. Congress,01,REP,Michael Scott Lemon,8,0,0,0,8
+Kent,003-002,REP Delegates,01,REP,Pamela Joyce Craig (Haley),16,2,2,0,12
+Kent,003-002,REP Delegates,01,REP,Julie Giordano (Trump),37,0,4,0,33
+Kent,003-002,REP Delegates,01,REP,Danielle Hornberger (Trump),35,0,4,0,31
+Kent,003-002,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",18,2,2,0,14
+Kent,003-002,REP Delegates,01,REP,Nate Sansom (Haley),17,2,2,0,13
+Kent,003-002,REP Delegates,01,REP,Kathy Szeliga (Trump),38,0,4,0,34
+Kent,003-002,REP Alternates,01,REP,Lauren Arikan (Trump),37,0,4,0,33
+Kent,003-002,REP Alternates,01,REP,Casi Boyer (Haley),16,2,2,0,12
+Kent,003-002,REP Alternates,01,REP,Barry Donadio (Trump),34,0,4,0,30
+Kent,003-002,REP Alternates,01,REP,Jeffery McBride (Trump),36,0,4,0,32
+Kent,003-002,REP Alternates,01,REP,Lauren Paige Strauss (Haley),16,2,2,0,12
+Kent,003-002,REP Alternates,01,REP,Marsha W. Swezey (Haley),16,2,2,0,12
+Kent,004-001,President - Vice Pres,01,REP,Nikki R. Haley,76,21,35,6,14
+Kent,004-001,President - Vice Pres,01,REP,Donald J. Trump,153,47,37,1,68
+Kent,004-001,U.S. Senator,,REP,Moe H. Barakat,2,0,1,0,1
+Kent,004-001,U.S. Senator,,REP,Chris Chaffee,5,1,1,1,2
+Kent,004-001,U.S. Senator,,REP,Robin Ficker,44,18,11,0,15
+Kent,004-001,U.S. Senator,,REP,Lorie R. Friend,4,0,2,0,2
+Kent,004-001,U.S. Senator,,REP,Larry Hogan,179,52,61,6,60
+Kent,004-001,U.S. Senator,,REP,John A. Myrick,3,2,0,0,1
+Kent,004-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Kent,004-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",34,17,7,0,10
+Kent,004-001,U.S. Congress,01,REP,Andy Harris,172,49,53,6,64
+Kent,004-001,U.S. Congress,01,REP,Michael Scott Lemon,18,5,10,0,3
+Kent,004-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),73,22,32,5,14
+Kent,004-001,REP Delegates,01,REP,Julie Giordano (Trump),137,46,32,1,58
+Kent,004-001,REP Delegates,01,REP,Danielle Hornberger (Trump),135,42,30,1,62
+Kent,004-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",69,19,33,4,13
+Kent,004-001,REP Delegates,01,REP,Nate Sansom (Haley),66,20,30,4,12
+Kent,004-001,REP Delegates,01,REP,Kathy Szeliga (Trump),136,43,33,1,59
+Kent,004-001,REP Alternates,01,REP,Lauren Arikan (Trump),132,43,30,1,58
+Kent,004-001,REP Alternates,01,REP,Casi Boyer (Haley),68,19,32,4,13
+Kent,004-001,REP Alternates,01,REP,Barry Donadio (Trump),135,44,32,1,58
+Kent,004-001,REP Alternates,01,REP,Jeffery McBride (Trump),133,44,31,1,57
+Kent,004-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),67,19,31,4,13
+Kent,004-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),63,19,27,5,12
+Kent,004-002,President - Vice Pres,01,REP,Nikki R. Haley,26,9,8,0,9
+Kent,004-002,President - Vice Pres,01,REP,Donald J. Trump,91,25,12,6,48
+Kent,004-002,U.S. Senator,,REP,Moe H. Barakat,1,1,0,0,0
+Kent,004-002,U.S. Senator,,REP,Chris Chaffee,4,1,1,1,1
+Kent,004-002,U.S. Senator,,REP,Robin Ficker,32,10,1,2,19
+Kent,004-002,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Kent,004-002,U.S. Senator,,REP,Larry Hogan,81,21,17,4,39
+Kent,004-002,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Kent,004-002,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Kent,004-002,U.S. Congress,01,REP,"Chris Bruneau, Sr.",19,5,3,1,10
+Kent,004-002,U.S. Congress,01,REP,Andy Harris,89,27,10,6,46
+Kent,004-002,U.S. Congress,01,REP,Michael Scott Lemon,8,3,4,0,1
+Kent,004-002,REP Delegates,01,REP,Pamela Joyce Craig (Haley),24,7,8,0,9
+Kent,004-002,REP Delegates,01,REP,Julie Giordano (Trump),87,25,10,6,46
+Kent,004-002,REP Delegates,01,REP,Danielle Hornberger (Trump),82,23,8,6,45
+Kent,004-002,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",25,9,9,0,7
+Kent,004-002,REP Delegates,01,REP,Nate Sansom (Haley),22,8,8,0,6
+Kent,004-002,REP Delegates,01,REP,Kathy Szeliga (Trump),91,26,11,7,47
+Kent,004-002,REP Alternates,01,REP,Lauren Arikan (Trump),86,25,8,6,47
+Kent,004-002,REP Alternates,01,REP,Casi Boyer (Haley),24,9,8,0,7
+Kent,004-002,REP Alternates,01,REP,Barry Donadio (Trump),83,24,9,6,44
+Kent,004-002,REP Alternates,01,REP,Jeffery McBride (Trump),87,23,12,6,46
+Kent,004-002,REP Alternates,01,REP,Lauren Paige Strauss (Haley),24,9,8,0,7
+Kent,004-002,REP Alternates,01,REP,Marsha W. Swezey (Haley),21,8,7,0,6
+Kent,005-001,President - Vice Pres,01,REP,Nikki R. Haley,59,10,15,1,33
+Kent,005-001,President - Vice Pres,01,REP,Donald J. Trump,249,18,36,4,191
+Kent,005-001,U.S. Senator,,REP,Moe H. Barakat,3,1,0,0,2
+Kent,005-001,U.S. Senator,,REP,Chris Chaffee,3,0,0,0,3
+Kent,005-001,U.S. Senator,,REP,Robin Ficker,89,9,8,3,69
+Kent,005-001,U.S. Senator,,REP,Lorie R. Friend,5,0,1,0,4
+Kent,005-001,U.S. Senator,,REP,Larry Hogan,205,19,43,1,142
+Kent,005-001,U.S. Senator,,REP,John A. Myrick,4,0,0,0,4
+Kent,005-001,U.S. Senator,,REP,Laban Y. Seyoum,2,0,0,0,2
+Kent,005-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",49,10,7,1,31
+Kent,005-001,U.S. Congress,01,REP,Andy Harris,238,15,37,3,183
+Kent,005-001,U.S. Congress,01,REP,Michael Scott Lemon,18,3,5,1,9
+Kent,005-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),56,10,14,1,31
+Kent,005-001,REP Delegates,01,REP,Julie Giordano (Trump),218,16,27,4,171
+Kent,005-001,REP Delegates,01,REP,Danielle Hornberger (Trump),204,16,26,3,159
+Kent,005-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",52,12,11,1,28
+Kent,005-001,REP Delegates,01,REP,Nate Sansom (Haley),51,11,11,1,28
+Kent,005-001,REP Delegates,01,REP,Kathy Szeliga (Trump),217,16,29,3,169
+Kent,005-001,REP Alternates,01,REP,Lauren Arikan (Trump),212,16,26,2,168
+Kent,005-001,REP Alternates,01,REP,Casi Boyer (Haley),53,9,14,1,29
+Kent,005-001,REP Alternates,01,REP,Barry Donadio (Trump),210,16,26,3,165
+Kent,005-001,REP Alternates,01,REP,Jeffery McBride (Trump),213,16,28,2,167
+Kent,005-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),56,11,15,1,29
+Kent,005-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),53,10,15,2,26
+Kent,006-001,President - Vice Pres,01,REP,Nikki R. Haley,34,3,10,1,20
+Kent,006-001,President - Vice Pres,01,REP,Donald J. Trump,137,20,24,7,86
+Kent,006-001,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Kent,006-001,U.S. Senator,,REP,Chris Chaffee,5,1,1,0,3
+Kent,006-001,U.S. Senator,,REP,Robin Ficker,57,13,5,2,37
+Kent,006-001,U.S. Senator,,REP,Lorie R. Friend,2,0,0,0,2
+Kent,006-001,U.S. Senator,,REP,Larry Hogan,105,9,28,6,62
+Kent,006-001,U.S. Senator,,REP,John A. Myrick,2,0,0,0,2
+Kent,006-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Kent,006-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",23,4,6,1,12
+Kent,006-001,U.S. Congress,01,REP,Andy Harris,125,16,21,6,82
+Kent,006-001,U.S. Congress,01,REP,Michael Scott Lemon,14,1,4,0,9
+Kent,006-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),32,3,10,1,18
+Kent,006-001,REP Delegates,01,REP,Julie Giordano (Trump),118,17,21,6,74
+Kent,006-001,REP Delegates,01,REP,Danielle Hornberger (Trump),115,15,17,6,77
+Kent,006-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",29,3,10,1,15
+Kent,006-001,REP Delegates,01,REP,Nate Sansom (Haley),30,3,11,1,15
+Kent,006-001,REP Delegates,01,REP,Kathy Szeliga (Trump),121,17,18,7,79
+Kent,006-001,REP Alternates,01,REP,Lauren Arikan (Trump),118,16,22,6,74
+Kent,006-001,REP Alternates,01,REP,Casi Boyer (Haley),32,4,10,0,18
+Kent,006-001,REP Alternates,01,REP,Barry Donadio (Trump),113,17,20,6,70
+Kent,006-001,REP Alternates,01,REP,Jeffery McBride (Trump),114,15,19,5,75
+Kent,006-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),31,3,11,1,16
+Kent,006-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),29,3,8,0,18
+Kent,007-001,President - Vice Pres,01,REP,Nikki R. Haley,39,14,10,2,13
+Kent,007-001,President - Vice Pres,01,REP,Donald J. Trump,95,33,15,3,44
+Kent,007-001,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Kent,007-001,U.S. Senator,,REP,Chris Chaffee,2,0,0,0,2
+Kent,007-001,U.S. Senator,,REP,Robin Ficker,28,7,2,0,19
+Kent,007-001,U.S. Senator,,REP,Lorie R. Friend,2,2,0,0,0
+Kent,007-001,U.S. Senator,,REP,Larry Hogan,100,37,23,3,37
+Kent,007-001,U.S. Senator,,REP,John A. Myrick,5,2,0,2,1
+Kent,007-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Kent,007-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",22,8,2,2,10
+Kent,007-001,U.S. Congress,01,REP,Andy Harris,104,38,20,3,43
+Kent,007-001,U.S. Congress,01,REP,Michael Scott Lemon,5,1,1,0,3
+Kent,007-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),39,13,10,2,14
+Kent,007-001,REP Delegates,01,REP,Julie Giordano (Trump),87,31,14,3,39
+Kent,007-001,REP Delegates,01,REP,Danielle Hornberger (Trump),84,31,14,3,36
+Kent,007-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",38,14,10,2,12
+Kent,007-001,REP Delegates,01,REP,Nate Sansom (Haley),38,14,10,2,12
+Kent,007-001,REP Delegates,01,REP,Kathy Szeliga (Trump),93,34,15,3,41
+Kent,007-001,REP Alternates,01,REP,Lauren Arikan (Trump),85,30,13,3,39
+Kent,007-001,REP Alternates,01,REP,Casi Boyer (Haley),40,14,9,2,15
+Kent,007-001,REP Alternates,01,REP,Barry Donadio (Trump),84,30,13,3,38
+Kent,007-001,REP Alternates,01,REP,Jeffery McBride (Trump),86,32,14,3,37
+Kent,007-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),39,14,10,2,13
+Kent,007-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),37,13,9,2,13

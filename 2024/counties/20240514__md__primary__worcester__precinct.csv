@@ -1,0 +1,987 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Worcester,001-001,President - Vice Pres,01,DEM,Joe Biden,317,8,170,8,131
+Worcester,001-001,President - Vice Pres,01,DEM,Dean Phillips,4,1,1,0,2
+Worcester,001-001,President - Vice Pres,01,DEM,Marianne Williamson,12,2,7,0,3
+Worcester,001-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,31,5,18,0,8
+Worcester,001-001,U.S. Senator,,DEM,Angela Alsobrooks,105,5,50,1,49
+Worcester,001-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",7,1,2,0,4
+Worcester,001-001,U.S. Senator,,DEM,Marcellus Crews,4,1,2,0,1
+Worcester,001-001,U.S. Senator,,DEM,Brian E. Frydenborg,3,0,3,0,0
+Worcester,001-001,U.S. Senator,,DEM,Scottie J. Griffin,7,0,4,1,2
+Worcester,001-001,U.S. Senator,,DEM,Robert K. Houton,2,0,1,0,1
+Worcester,001-001,U.S. Senator,,DEM,Joseph Perez,5,1,2,1,1
+Worcester,001-001,U.S. Senator,,DEM,Steven Henry Seuferer,2,0,1,0,1
+Worcester,001-001,U.S. Senator,,DEM,David J. Trone,208,8,115,4,81
+Worcester,001-001,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,0,0,1
+Worcester,001-001,U.S. Congress,01,DEM,"Blane H. Miller, III",170,7,100,3,60
+Worcester,001-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,134,8,58,3,65
+Worcester,001-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),297,11,161,7,118
+Worcester,001-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),253,8,147,4,94
+Worcester,001-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),35,4,17,0,14
+Worcester,001-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),263,9,149,4,101
+Worcester,001-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),27,4,13,0,10
+Worcester,001-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),231,7,137,4,83
+Worcester,001-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),291,8,165,5,113
+Worcester,001-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),230,8,137,3,82
+Worcester,001-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),23,3,13,0,7
+Worcester,001-002,President - Vice Pres,01,DEM,Joe Biden,73,3,40,4,26
+Worcester,001-002,President - Vice Pres,01,DEM,Dean Phillips,1,0,0,1,0
+Worcester,001-002,President - Vice Pres,01,DEM,Marianne Williamson,3,0,0,0,3
+Worcester,001-002,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,11,0,5,0,6
+Worcester,001-002,U.S. Senator,,DEM,Angela Alsobrooks,17,0,11,0,6
+Worcester,001-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",2,0,0,1,1
+Worcester,001-002,U.S. Senator,,DEM,Marcellus Crews,1,0,0,1,0
+Worcester,001-002,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Worcester,001-002,U.S. Senator,,DEM,Scottie J. Griffin,1,0,0,0,1
+Worcester,001-002,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Worcester,001-002,U.S. Senator,,DEM,Joseph Perez,1,0,0,0,1
+Worcester,001-002,U.S. Senator,,DEM,Steven Henry Seuferer,1,0,0,0,1
+Worcester,001-002,U.S. Senator,,DEM,David J. Trone,62,3,32,3,24
+Worcester,001-002,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,0,0,1
+Worcester,001-002,U.S. Congress,01,DEM,"Blane H. Miller, III",56,1,30,1,24
+Worcester,001-002,U.S. Congress,01,DEM,Blessing T. Oluwadare,19,0,10,1,8
+Worcester,001-002,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),73,0,41,4,28
+Worcester,001-002,Democratic Delegates,01,DEM,Matthew Cody (Biden),60,1,31,5,23
+Worcester,001-002,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),13,0,3,1,9
+Worcester,001-002,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),64,1,37,3,23
+Worcester,001-002,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),10,0,3,1,6
+Worcester,001-002,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),51,1,26,3,21
+Worcester,001-002,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),66,1,34,5,26
+Worcester,001-002,Democratic Delegates,01,DEM,Jared Schablein (Biden),56,2,30,3,21
+Worcester,001-002,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),9,0,1,1,7
+Worcester,002-001,President - Vice Pres,01,DEM,Joe Biden,78,9,28,4,37
+Worcester,002-001,President - Vice Pres,01,DEM,Dean Phillips,0,0,0,0,0
+Worcester,002-001,President - Vice Pres,01,DEM,Marianne Williamson,2,0,0,0,2
+Worcester,002-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,3,0,1,1,1
+Worcester,002-001,U.S. Senator,,DEM,Angela Alsobrooks,22,2,11,0,9
+Worcester,002-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",3,0,1,0,2
+Worcester,002-001,U.S. Senator,,DEM,Marcellus Crews,3,0,2,0,1
+Worcester,002-001,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Worcester,002-001,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Worcester,002-001,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Worcester,002-001,U.S. Senator,,DEM,Joseph Perez,1,0,0,1,0
+Worcester,002-001,U.S. Senator,,DEM,Steven Henry Seuferer,1,0,0,0,1
+Worcester,002-001,U.S. Senator,,DEM,David J. Trone,51,7,15,4,25
+Worcester,002-001,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Worcester,002-001,U.S. Congress,01,DEM,"Blane H. Miller, III",39,5,11,3,20
+Worcester,002-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,35,4,14,2,15
+Worcester,002-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),73,9,27,4,33
+Worcester,002-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),62,9,26,3,24
+Worcester,002-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),6,0,1,1,4
+Worcester,002-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),63,9,25,4,25
+Worcester,002-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),7,0,1,1,5
+Worcester,002-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),55,8,24,3,20
+Worcester,002-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),75,9,29,4,33
+Worcester,002-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),58,8,25,3,22
+Worcester,002-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),3,0,0,1,2
+Worcester,002-002,President - Vice Pres,01,DEM,Joe Biden,160,7,79,6,68
+Worcester,002-002,President - Vice Pres,01,DEM,Dean Phillips,3,0,1,0,2
+Worcester,002-002,President - Vice Pres,01,DEM,Marianne Williamson,0,0,0,0,0
+Worcester,002-002,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,10,1,3,1,5
+Worcester,002-002,U.S. Senator,,DEM,Angela Alsobrooks,42,0,16,3,23
+Worcester,002-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",7,1,6,0,0
+Worcester,002-002,U.S. Senator,,DEM,Marcellus Crews,1,0,1,0,0
+Worcester,002-002,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,1,0,0
+Worcester,002-002,U.S. Senator,,DEM,Scottie J. Griffin,5,0,3,0,2
+Worcester,002-002,U.S. Senator,,DEM,Robert K. Houton,1,0,1,0,0
+Worcester,002-002,U.S. Senator,,DEM,Joseph Perez,1,1,0,0,0
+Worcester,002-002,U.S. Senator,,DEM,Steven Henry Seuferer,1,0,0,0,1
+Worcester,002-002,U.S. Senator,,DEM,David J. Trone,98,4,42,3,49
+Worcester,002-002,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,0,1,0
+Worcester,002-002,U.S. Congress,01,DEM,"Blane H. Miller, III",70,3,34,3,30
+Worcester,002-002,U.S. Congress,01,DEM,Blessing T. Oluwadare,64,2,22,3,37
+Worcester,002-002,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),144,6,70,5,63
+Worcester,002-002,Democratic Delegates,01,DEM,Matthew Cody (Biden),121,5,62,5,49
+Worcester,002-002,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),13,0,5,1,7
+Worcester,002-002,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),119,5,57,5,52
+Worcester,002-002,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),9,0,2,1,6
+Worcester,002-002,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),111,5,55,6,45
+Worcester,002-002,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),147,6,75,5,61
+Worcester,002-002,Democratic Delegates,01,DEM,Jared Schablein (Biden),109,6,54,4,45
+Worcester,002-002,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),8,1,1,1,5
+Worcester,002-003,President - Vice Pres,01,DEM,Joe Biden,32,3,12,5,12
+Worcester,002-003,President - Vice Pres,01,DEM,Dean Phillips,0,0,0,0,0
+Worcester,002-003,President - Vice Pres,01,DEM,Marianne Williamson,2,1,0,0,1
+Worcester,002-003,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,3,1,1,0,1
+Worcester,002-003,U.S. Senator,,DEM,Angela Alsobrooks,12,3,4,1,4
+Worcester,002-003,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",2,0,0,1,1
+Worcester,002-003,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Worcester,002-003,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,1,0,0
+Worcester,002-003,U.S. Senator,,DEM,Scottie J. Griffin,1,0,1,0,0
+Worcester,002-003,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Worcester,002-003,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Worcester,002-003,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Worcester,002-003,U.S. Senator,,DEM,David J. Trone,20,2,5,3,10
+Worcester,002-003,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Worcester,002-003,U.S. Congress,01,DEM,"Blane H. Miller, III",20,3,9,1,7
+Worcester,002-003,U.S. Congress,01,DEM,Blessing T. Oluwadare,12,2,2,2,6
+Worcester,002-003,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),33,4,11,5,13
+Worcester,002-003,Democratic Delegates,01,DEM,Matthew Cody (Biden),29,5,8,5,11
+Worcester,002-003,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),4,1,0,0,3
+Worcester,002-003,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),28,4,7,5,12
+Worcester,002-003,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),4,1,1,0,2
+Worcester,002-003,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),28,4,8,5,11
+Worcester,002-003,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),29,4,8,5,12
+Worcester,002-003,Democratic Delegates,01,DEM,Jared Schablein (Biden),27,4,8,5,10
+Worcester,002-003,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),2,1,0,0,1
+Worcester,002-004,President - Vice Pres,01,DEM,Joe Biden,85,6,31,5,43
+Worcester,002-004,President - Vice Pres,01,DEM,Dean Phillips,1,0,0,0,1
+Worcester,002-004,President - Vice Pres,01,DEM,Marianne Williamson,0,0,0,0,0
+Worcester,002-004,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,4,1,1,0,2
+Worcester,002-004,U.S. Senator,,DEM,Angela Alsobrooks,19,2,4,2,11
+Worcester,002-004,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,1,0,0,0
+Worcester,002-004,U.S. Senator,,DEM,Marcellus Crews,1,0,0,0,1
+Worcester,002-004,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Worcester,002-004,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Worcester,002-004,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Worcester,002-004,U.S. Senator,,DEM,Joseph Perez,1,0,0,0,1
+Worcester,002-004,U.S. Senator,,DEM,Steven Henry Seuferer,1,1,0,0,0
+Worcester,002-004,U.S. Senator,,DEM,David J. Trone,63,3,25,3,32
+Worcester,002-004,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Worcester,002-004,U.S. Congress,01,DEM,"Blane H. Miller, III",41,3,14,5,19
+Worcester,002-004,U.S. Congress,01,DEM,Blessing T. Oluwadare,39,4,14,0,21
+Worcester,002-004,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),78,7,30,5,36
+Worcester,002-004,Democratic Delegates,01,DEM,Matthew Cody (Biden),52,3,19,5,25
+Worcester,002-004,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),10,2,2,1,5
+Worcester,002-004,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),51,4,20,4,23
+Worcester,002-004,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),11,2,1,1,7
+Worcester,002-004,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),38,2,15,2,19
+Worcester,002-004,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),76,5,27,5,39
+Worcester,002-004,Democratic Delegates,01,DEM,Jared Schablein (Biden),46,4,20,3,19
+Worcester,002-004,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),6,1,1,0,4
+Worcester,002-005,President - Vice Pres,01,DEM,Joe Biden,187,23,58,6,100
+Worcester,002-005,President - Vice Pres,01,DEM,Dean Phillips,2,0,1,0,1
+Worcester,002-005,President - Vice Pres,01,DEM,Marianne Williamson,3,0,3,0,0
+Worcester,002-005,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,10,2,1,1,6
+Worcester,002-005,U.S. Senator,,DEM,Angela Alsobrooks,49,5,7,0,37
+Worcester,002-005,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",4,0,4,0,0
+Worcester,002-005,U.S. Senator,,DEM,Marcellus Crews,7,0,3,0,4
+Worcester,002-005,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,1,0,0
+Worcester,002-005,U.S. Senator,,DEM,Scottie J. Griffin,2,0,1,0,1
+Worcester,002-005,U.S. Senator,,DEM,Robert K. Houton,4,1,1,0,2
+Worcester,002-005,U.S. Senator,,DEM,Joseph Perez,3,1,1,0,1
+Worcester,002-005,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Worcester,002-005,U.S. Senator,,DEM,David J. Trone,123,17,38,6,62
+Worcester,002-005,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Worcester,002-005,U.S. Congress,01,DEM,"Blane H. Miller, III",95,5,32,3,55
+Worcester,002-005,U.S. Congress,01,DEM,Blessing T. Oluwadare,86,19,21,1,45
+Worcester,002-005,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),174,21,57,7,89
+Worcester,002-005,Democratic Delegates,01,DEM,Matthew Cody (Biden),133,14,43,6,70
+Worcester,002-005,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),17,1,5,2,9
+Worcester,002-005,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),139,17,44,6,72
+Worcester,002-005,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),17,2,3,0,12
+Worcester,002-005,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),119,14,37,5,63
+Worcester,002-005,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),154,20,49,6,79
+Worcester,002-005,Democratic Delegates,01,DEM,Jared Schablein (Biden),112,16,37,6,53
+Worcester,002-005,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),12,1,3,0,8
+Worcester,003-001,President - Vice Pres,01,DEM,Joe Biden,239,19,135,10,75
+Worcester,003-001,President - Vice Pres,01,DEM,Dean Phillips,3,1,1,1,0
+Worcester,003-001,President - Vice Pres,01,DEM,Marianne Williamson,5,0,2,0,3
+Worcester,003-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,34,1,15,1,17
+Worcester,003-001,U.S. Senator,,DEM,Angela Alsobrooks,71,8,35,4,24
+Worcester,003-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",2,0,1,0,1
+Worcester,003-001,U.S. Senator,,DEM,Marcellus Crews,2,0,1,0,1
+Worcester,003-001,U.S. Senator,,DEM,Brian E. Frydenborg,3,0,3,0,0
+Worcester,003-001,U.S. Senator,,DEM,Scottie J. Griffin,4,0,0,0,4
+Worcester,003-001,U.S. Senator,,DEM,Robert K. Houton,1,0,1,0,0
+Worcester,003-001,U.S. Senator,,DEM,Joseph Perez,5,1,3,1,0
+Worcester,003-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Worcester,003-001,U.S. Senator,,DEM,David J. Trone,179,12,98,7,62
+Worcester,003-001,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,1,0,0
+Worcester,003-001,U.S. Congress,01,DEM,"Blane H. Miller, III",164,16,92,5,51
+Worcester,003-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,77,3,38,6,30
+Worcester,003-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),244,18,139,11,76
+Worcester,003-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),210,18,123,8,61
+Worcester,003-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),42,2,15,2,23
+Worcester,003-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),223,18,130,8,67
+Worcester,003-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),24,1,9,1,13
+Worcester,003-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),195,16,115,8,56
+Worcester,003-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),223,18,128,8,69
+Worcester,003-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),191,14,113,7,57
+Worcester,003-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),21,0,7,1,13
+Worcester,003-002,President - Vice Pres,01,DEM,Joe Biden,138,8,72,3,55
+Worcester,003-002,President - Vice Pres,01,DEM,Dean Phillips,3,2,0,0,1
+Worcester,003-002,President - Vice Pres,01,DEM,Marianne Williamson,6,0,3,1,2
+Worcester,003-002,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,21,3,8,1,9
+Worcester,003-002,U.S. Senator,,DEM,Angela Alsobrooks,40,4,19,0,17
+Worcester,003-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",3,1,1,0,1
+Worcester,003-002,U.S. Senator,,DEM,Marcellus Crews,1,0,0,0,1
+Worcester,003-002,U.S. Senator,,DEM,Brian E. Frydenborg,4,0,4,0,0
+Worcester,003-002,U.S. Senator,,DEM,Scottie J. Griffin,3,0,1,0,2
+Worcester,003-002,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Worcester,003-002,U.S. Senator,,DEM,Joseph Perez,2,0,0,0,2
+Worcester,003-002,U.S. Senator,,DEM,Steven Henry Seuferer,2,0,0,0,2
+Worcester,003-002,U.S. Senator,,DEM,David J. Trone,99,7,46,5,41
+Worcester,003-002,U.S. Senator,,DEM,Andrew Jaye Wildman,1,1,0,0,0
+Worcester,003-002,U.S. Congress,01,DEM,"Blane H. Miller, III",88,5,44,4,35
+Worcester,003-002,U.S. Congress,01,DEM,Blessing T. Oluwadare,53,7,23,0,23
+Worcester,003-002,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),141,10,72,4,55
+Worcester,003-002,Democratic Delegates,01,DEM,Matthew Cody (Biden),124,10,64,3,47
+Worcester,003-002,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),31,7,10,2,12
+Worcester,003-002,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),132,8,66,4,54
+Worcester,003-002,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),19,5,6,2,6
+Worcester,003-002,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),115,8,58,3,46
+Worcester,003-002,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),126,9,63,3,51
+Worcester,003-002,Democratic Delegates,01,DEM,Jared Schablein (Biden),113,7,58,3,45
+Worcester,003-002,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),15,5,5,2,3
+Worcester,003-003,President - Vice Pres,01,DEM,Joe Biden,11,0,2,3,6
+Worcester,003-003,President - Vice Pres,01,DEM,Dean Phillips,1,0,0,1,0
+Worcester,003-003,President - Vice Pres,01,DEM,Marianne Williamson,1,0,0,0,1
+Worcester,003-003,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,2,1,0,0,1
+Worcester,003-003,U.S. Senator,,DEM,Angela Alsobrooks,6,0,0,1,5
+Worcester,003-003,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",2,0,0,1,1
+Worcester,003-003,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Worcester,003-003,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Worcester,003-003,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Worcester,003-003,U.S. Senator,,DEM,Robert K. Houton,1,0,0,1,0
+Worcester,003-003,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Worcester,003-003,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Worcester,003-003,U.S. Senator,,DEM,David J. Trone,5,0,2,1,2
+Worcester,003-003,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Worcester,003-003,U.S. Congress,01,DEM,"Blane H. Miller, III",5,0,0,3,2
+Worcester,003-003,U.S. Congress,01,DEM,Blessing T. Oluwadare,9,0,2,1,6
+Worcester,003-003,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),13,0,1,4,8
+Worcester,003-003,Democratic Delegates,01,DEM,Matthew Cody (Biden),8,0,1,2,5
+Worcester,003-003,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),3,1,0,1,1
+Worcester,003-003,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),9,0,1,3,5
+Worcester,003-003,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),3,1,0,0,2
+Worcester,003-003,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),8,0,1,2,5
+Worcester,003-003,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),11,0,1,3,7
+Worcester,003-003,Democratic Delegates,01,DEM,Jared Schablein (Biden),7,1,1,2,3
+Worcester,003-003,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),1,1,0,0,0
+Worcester,004-001,President - Vice Pres,01,DEM,Joe Biden,122,6,56,7,53
+Worcester,004-001,President - Vice Pres,01,DEM,Dean Phillips,2,0,2,0,0
+Worcester,004-001,President - Vice Pres,01,DEM,Marianne Williamson,1,0,0,0,1
+Worcester,004-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,18,3,7,0,8
+Worcester,004-001,U.S. Senator,,DEM,Angela Alsobrooks,39,4,14,0,21
+Worcester,004-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Worcester,004-001,U.S. Senator,,DEM,Marcellus Crews,4,0,2,0,2
+Worcester,004-001,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Worcester,004-001,U.S. Senator,,DEM,Scottie J. Griffin,1,0,1,0,0
+Worcester,004-001,U.S. Senator,,DEM,Robert K. Houton,1,0,0,0,1
+Worcester,004-001,U.S. Senator,,DEM,Joseph Perez,2,0,2,0,0
+Worcester,004-001,U.S. Senator,,DEM,Steven Henry Seuferer,3,0,2,0,1
+Worcester,004-001,U.S. Senator,,DEM,David J. Trone,88,6,41,7,34
+Worcester,004-001,U.S. Senator,,DEM,Andrew Jaye Wildman,2,0,2,0,0
+Worcester,004-001,U.S. Congress,01,DEM,"Blane H. Miller, III",73,8,31,2,32
+Worcester,004-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,45,1,20,4,20
+Worcester,004-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),99,6,47,6,40
+Worcester,004-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),91,4,42,4,41
+Worcester,004-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),17,3,7,0,7
+Worcester,004-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),90,3,47,5,35
+Worcester,004-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),15,0,7,0,8
+Worcester,004-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),89,4,43,4,38
+Worcester,004-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),100,5,44,6,45
+Worcester,004-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),85,4,47,4,30
+Worcester,004-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),14,0,7,0,7
+Worcester,004-002,President - Vice Pres,01,DEM,Joe Biden,209,7,94,7,101
+Worcester,004-002,President - Vice Pres,01,DEM,Dean Phillips,3,0,1,0,2
+Worcester,004-002,President - Vice Pres,01,DEM,Marianne Williamson,13,1,3,1,8
+Worcester,004-002,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,32,1,12,1,18
+Worcester,004-002,U.S. Senator,,DEM,Angela Alsobrooks,58,2,25,1,30
+Worcester,004-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",8,1,6,0,1
+Worcester,004-002,U.S. Senator,,DEM,Marcellus Crews,2,0,0,1,1
+Worcester,004-002,U.S. Senator,,DEM,Brian E. Frydenborg,2,0,1,0,1
+Worcester,004-002,U.S. Senator,,DEM,Scottie J. Griffin,4,0,4,0,0
+Worcester,004-002,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Worcester,004-002,U.S. Senator,,DEM,Joseph Perez,3,0,2,0,1
+Worcester,004-002,U.S. Senator,,DEM,Steven Henry Seuferer,1,0,0,1,0
+Worcester,004-002,U.S. Senator,,DEM,David J. Trone,161,6,61,3,91
+Worcester,004-002,U.S. Senator,,DEM,Andrew Jaye Wildman,2,0,1,0,1
+Worcester,004-002,U.S. Congress,01,DEM,"Blane H. Miller, III",124,7,54,2,61
+Worcester,004-002,U.S. Congress,01,DEM,Blessing T. Oluwadare,90,1,33,4,52
+Worcester,004-002,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),207,8,92,6,101
+Worcester,004-002,Democratic Delegates,01,DEM,Matthew Cody (Biden),181,7,83,5,86
+Worcester,004-002,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),50,3,18,3,26
+Worcester,004-002,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),190,7,83,6,94
+Worcester,004-002,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),26,0,11,0,15
+Worcester,004-002,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),153,5,76,4,68
+Worcester,004-002,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),195,7,84,7,97
+Worcester,004-002,Democratic Delegates,01,DEM,Jared Schablein (Biden),163,3,79,5,76
+Worcester,004-002,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),21,0,7,1,13
+Worcester,004-003,President - Vice Pres,01,DEM,Joe Biden,16,3,4,3,6
+Worcester,004-003,President - Vice Pres,01,DEM,Dean Phillips,0,0,0,0,0
+Worcester,004-003,President - Vice Pres,01,DEM,Marianne Williamson,1,0,1,0,0
+Worcester,004-003,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,7,0,0,2,5
+Worcester,004-003,U.S. Senator,,DEM,Angela Alsobrooks,4,0,1,2,1
+Worcester,004-003,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",2,0,0,1,1
+Worcester,004-003,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Worcester,004-003,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Worcester,004-003,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Worcester,004-003,U.S. Senator,,DEM,Robert K. Houton,1,1,0,0,0
+Worcester,004-003,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Worcester,004-003,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Worcester,004-003,U.S. Senator,,DEM,David J. Trone,14,2,2,2,8
+Worcester,004-003,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Worcester,004-003,U.S. Congress,01,DEM,"Blane H. Miller, III",11,1,1,1,8
+Worcester,004-003,U.S. Congress,01,DEM,Blessing T. Oluwadare,9,1,2,3,3
+Worcester,004-003,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),18,3,4,2,9
+Worcester,004-003,Democratic Delegates,01,DEM,Matthew Cody (Biden),13,2,3,2,6
+Worcester,004-003,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),11,2,1,2,6
+Worcester,004-003,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),13,3,3,2,5
+Worcester,004-003,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),5,1,1,0,3
+Worcester,004-003,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),11,2,3,2,4
+Worcester,004-003,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),15,3,4,3,5
+Worcester,004-003,Democratic Delegates,01,DEM,Jared Schablein (Biden),11,1,4,1,5
+Worcester,004-003,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),5,1,1,0,3
+Worcester,004-004,President - Vice Pres,01,DEM,Joe Biden,63,8,32,5,18
+Worcester,004-004,President - Vice Pres,01,DEM,Dean Phillips,4,1,3,0,0
+Worcester,004-004,President - Vice Pres,01,DEM,Marianne Williamson,3,0,1,0,2
+Worcester,004-004,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,12,0,4,0,8
+Worcester,004-004,U.S. Senator,,DEM,Angela Alsobrooks,17,4,5,0,8
+Worcester,004-004,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",5,0,3,0,2
+Worcester,004-004,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Worcester,004-004,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Worcester,004-004,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Worcester,004-004,U.S. Senator,,DEM,Robert K. Houton,1,1,0,0,0
+Worcester,004-004,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Worcester,004-004,U.S. Senator,,DEM,Steven Henry Seuferer,4,0,4,0,0
+Worcester,004-004,U.S. Senator,,DEM,David J. Trone,49,4,24,5,16
+Worcester,004-004,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,1,0,0
+Worcester,004-004,U.S. Congress,01,DEM,"Blane H. Miller, III",38,4,17,0,17
+Worcester,004-004,U.S. Congress,01,DEM,Blessing T. Oluwadare,29,5,13,4,7
+Worcester,004-004,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),65,9,31,5,20
+Worcester,004-004,Democratic Delegates,01,DEM,Matthew Cody (Biden),48,7,23,4,14
+Worcester,004-004,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),15,1,5,0,9
+Worcester,004-004,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),54,8,27,5,14
+Worcester,004-004,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),11,1,6,0,4
+Worcester,004-004,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),42,7,20,5,10
+Worcester,004-004,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),57,8,28,5,16
+Worcester,004-004,Democratic Delegates,01,DEM,Jared Schablein (Biden),42,7,23,4,8
+Worcester,004-004,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),12,1,5,0,6
+Worcester,005-001,President - Vice Pres,01,DEM,Joe Biden,389,47,231,11,100
+Worcester,005-001,President - Vice Pres,01,DEM,Dean Phillips,5,1,4,0,0
+Worcester,005-001,President - Vice Pres,01,DEM,Marianne Williamson,7,0,4,0,3
+Worcester,005-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,31,2,16,1,12
+Worcester,005-001,U.S. Senator,,DEM,Angela Alsobrooks,109,15,62,4,28
+Worcester,005-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",4,0,3,0,1
+Worcester,005-001,U.S. Senator,,DEM,Marcellus Crews,2,0,1,0,1
+Worcester,005-001,U.S. Senator,,DEM,Brian E. Frydenborg,6,1,4,0,1
+Worcester,005-001,U.S. Senator,,DEM,Scottie J. Griffin,4,0,2,0,2
+Worcester,005-001,U.S. Senator,,DEM,Robert K. Houton,1,0,1,0,0
+Worcester,005-001,U.S. Senator,,DEM,Joseph Perez,2,0,0,0,2
+Worcester,005-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Worcester,005-001,U.S. Senator,,DEM,David J. Trone,286,34,163,8,81
+Worcester,005-001,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,1,0,0
+Worcester,005-001,U.S. Congress,01,DEM,"Blane H. Miller, III",252,34,137,8,73
+Worcester,005-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,106,14,61,2,29
+Worcester,005-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),366,42,215,10,99
+Worcester,005-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),328,43,196,8,81
+Worcester,005-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),45,3,27,0,15
+Worcester,005-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),339,41,204,9,85
+Worcester,005-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),18,1,10,0,7
+Worcester,005-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),305,42,175,7,81
+Worcester,005-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),343,44,206,9,84
+Worcester,005-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),314,41,190,7,76
+Worcester,005-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),23,3,14,0,6
+Worcester,005-002,President - Vice Pres,01,DEM,Joe Biden,308,37,142,5,124
+Worcester,005-002,President - Vice Pres,01,DEM,Dean Phillips,1,0,0,0,1
+Worcester,005-002,President - Vice Pres,01,DEM,Marianne Williamson,7,0,2,0,5
+Worcester,005-002,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,38,1,13,2,22
+Worcester,005-002,U.S. Senator,,DEM,Angela Alsobrooks,86,10,29,4,43
+Worcester,005-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",4,1,2,0,1
+Worcester,005-002,U.S. Senator,,DEM,Marcellus Crews,3,1,1,0,1
+Worcester,005-002,U.S. Senator,,DEM,Brian E. Frydenborg,2,0,0,0,2
+Worcester,005-002,U.S. Senator,,DEM,Scottie J. Griffin,5,1,1,1,2
+Worcester,005-002,U.S. Senator,,DEM,Robert K. Houton,2,0,1,0,1
+Worcester,005-002,U.S. Senator,,DEM,Joseph Perez,2,0,1,0,1
+Worcester,005-002,U.S. Senator,,DEM,Steven Henry Seuferer,2,0,1,0,1
+Worcester,005-002,U.S. Senator,,DEM,David J. Trone,233,24,111,1,97
+Worcester,005-002,U.S. Senator,,DEM,Andrew Jaye Wildman,3,1,0,0,2
+Worcester,005-002,U.S. Congress,01,DEM,"Blane H. Miller, III",209,20,94,3,92
+Worcester,005-002,U.S. Congress,01,DEM,Blessing T. Oluwadare,79,13,28,2,36
+Worcester,005-002,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),293,33,133,3,124
+Worcester,005-002,Democratic Delegates,01,DEM,Matthew Cody (Biden),261,33,120,4,104
+Worcester,005-002,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),40,2,13,1,24
+Worcester,005-002,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),282,31,130,3,118
+Worcester,005-002,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),24,1,7,1,15
+Worcester,005-002,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),251,28,120,3,100
+Worcester,005-002,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),271,29,127,4,111
+Worcester,005-002,Democratic Delegates,01,DEM,Jared Schablein (Biden),240,28,120,2,90
+Worcester,005-002,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),21,2,7,1,11
+Worcester,006-001,President - Vice Pres,01,DEM,Joe Biden,368,46,205,9,108
+Worcester,006-001,President - Vice Pres,01,DEM,Dean Phillips,8,1,3,0,4
+Worcester,006-001,President - Vice Pres,01,DEM,Marianne Williamson,9,1,2,1,5
+Worcester,006-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,35,2,15,2,16
+Worcester,006-001,U.S. Senator,,DEM,Angela Alsobrooks,99,7,54,4,34
+Worcester,006-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",2,0,1,0,1
+Worcester,006-001,U.S. Senator,,DEM,Marcellus Crews,1,0,1,0,0
+Worcester,006-001,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,1,0,0
+Worcester,006-001,U.S. Senator,,DEM,Scottie J. Griffin,7,1,3,0,3
+Worcester,006-001,U.S. Senator,,DEM,Robert K. Houton,2,0,1,0,1
+Worcester,006-001,U.S. Senator,,DEM,Joseph Perez,4,0,0,0,4
+Worcester,006-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Worcester,006-001,U.S. Senator,,DEM,David J. Trone,284,41,151,8,84
+Worcester,006-001,U.S. Senator,,DEM,Andrew Jaye Wildman,2,1,0,0,1
+Worcester,006-001,U.S. Congress,01,DEM,"Blane H. Miller, III",240,31,138,8,63
+Worcester,006-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,105,15,49,1,40
+Worcester,006-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),356,47,193,10,106
+Worcester,006-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),321,42,175,9,95
+Worcester,006-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),45,3,17,4,21
+Worcester,006-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),344,45,185,9,105
+Worcester,006-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),36,2,10,2,22
+Worcester,006-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),310,38,172,9,91
+Worcester,006-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),337,43,186,7,101
+Worcester,006-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),315,39,177,9,90
+Worcester,006-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),30,2,7,3,18
+Worcester,006-002,President - Vice Pres,01,DEM,Joe Biden,28,6,11,5,6
+Worcester,006-002,President - Vice Pres,01,DEM,Dean Phillips,0,0,0,0,0
+Worcester,006-002,President - Vice Pres,01,DEM,Marianne Williamson,0,0,0,0,0
+Worcester,006-002,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,2,1,0,0,1
+Worcester,006-002,U.S. Senator,,DEM,Angela Alsobrooks,7,2,1,3,1
+Worcester,006-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Worcester,006-002,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Worcester,006-002,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Worcester,006-002,U.S. Senator,,DEM,Scottie J. Griffin,1,0,0,0,1
+Worcester,006-002,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Worcester,006-002,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Worcester,006-002,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Worcester,006-002,U.S. Senator,,DEM,David J. Trone,22,5,10,2,5
+Worcester,006-002,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Worcester,006-002,U.S. Congress,01,DEM,"Blane H. Miller, III",25,5,11,4,5
+Worcester,006-002,U.S. Congress,01,DEM,Blessing T. Oluwadare,3,1,0,0,2
+Worcester,006-002,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),25,4,10,5,6
+Worcester,006-002,Democratic Delegates,01,DEM,Matthew Cody (Biden),24,4,11,4,5
+Worcester,006-002,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),6,2,2,0,2
+Worcester,006-002,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),25,4,10,5,6
+Worcester,006-002,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),3,2,0,0,1
+Worcester,006-002,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),22,3,10,4,5
+Worcester,006-002,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),25,4,10,5,6
+Worcester,006-002,Democratic Delegates,01,DEM,Jared Schablein (Biden),21,4,9,4,4
+Worcester,006-002,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),3,2,0,0,1
+Worcester,006-003,President - Vice Pres,01,DEM,Joe Biden,127,11,68,7,41
+Worcester,006-003,President - Vice Pres,01,DEM,Dean Phillips,1,0,0,0,1
+Worcester,006-003,President - Vice Pres,01,DEM,Marianne Williamson,4,0,0,1,3
+Worcester,006-003,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,17,0,6,0,11
+Worcester,006-003,U.S. Senator,,DEM,Angela Alsobrooks,34,2,18,0,14
+Worcester,006-003,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,1,0,0
+Worcester,006-003,U.S. Senator,,DEM,Marcellus Crews,4,0,2,0,2
+Worcester,006-003,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,1,0,0
+Worcester,006-003,U.S. Senator,,DEM,Scottie J. Griffin,3,0,2,1,0
+Worcester,006-003,U.S. Senator,,DEM,Robert K. Houton,2,0,1,0,1
+Worcester,006-003,U.S. Senator,,DEM,Joseph Perez,3,0,0,0,3
+Worcester,006-003,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Worcester,006-003,U.S. Senator,,DEM,David J. Trone,93,9,44,7,33
+Worcester,006-003,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,1,0,0
+Worcester,006-003,U.S. Congress,01,DEM,"Blane H. Miller, III",82,9,41,5,27
+Worcester,006-003,U.S. Congress,01,DEM,Blessing T. Oluwadare,46,1,21,3,21
+Worcester,006-003,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),124,10,65,8,41
+Worcester,006-003,Democratic Delegates,01,DEM,Matthew Cody (Biden),100,10,56,5,29
+Worcester,006-003,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),19,0,6,2,11
+Worcester,006-003,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),109,9,59,5,36
+Worcester,006-003,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),16,0,7,1,8
+Worcester,006-003,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),96,8,55,6,27
+Worcester,006-003,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),112,9,62,7,34
+Worcester,006-003,Democratic Delegates,01,DEM,Jared Schablein (Biden),91,8,51,6,26
+Worcester,006-003,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),9,0,2,0,7
+Worcester,007-001,President - Vice Pres,01,DEM,Joe Biden,452,64,283,8,97
+Worcester,007-001,President - Vice Pres,01,DEM,Dean Phillips,4,1,2,1,0
+Worcester,007-001,President - Vice Pres,01,DEM,Marianne Williamson,6,2,1,0,3
+Worcester,007-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,77,13,34,2,28
+Worcester,007-001,U.S. Senator,,DEM,Angela Alsobrooks,125,16,72,0,37
+Worcester,007-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",10,3,5,0,2
+Worcester,007-001,U.S. Senator,,DEM,Marcellus Crews,6,0,5,0,1
+Worcester,007-001,U.S. Senator,,DEM,Brian E. Frydenborg,4,0,3,0,1
+Worcester,007-001,U.S. Senator,,DEM,Scottie J. Griffin,8,1,6,0,1
+Worcester,007-001,U.S. Senator,,DEM,Robert K. Houton,4,0,2,0,2
+Worcester,007-001,U.S. Senator,,DEM,Joseph Perez,11,1,4,0,6
+Worcester,007-001,U.S. Senator,,DEM,Steven Henry Seuferer,4,1,0,0,3
+Worcester,007-001,U.S. Senator,,DEM,David J. Trone,328,57,195,9,67
+Worcester,007-001,U.S. Senator,,DEM,Andrew Jaye Wildman,5,0,4,0,1
+Worcester,007-001,U.S. Congress,01,DEM,"Blane H. Miller, III",330,59,193,2,76
+Worcester,007-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,120,13,64,4,39
+Worcester,007-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),427,63,256,8,100
+Worcester,007-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),397,60,239,6,92
+Worcester,007-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),81,16,34,3,28
+Worcester,007-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),411,63,248,5,95
+Worcester,007-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),62,10,28,3,21
+Worcester,007-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),380,60,230,4,86
+Worcester,007-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),406,62,251,7,86
+Worcester,007-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),380,62,231,6,81
+Worcester,007-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),55,12,26,2,15
+Worcester,001-001,President - Vice Pres,01,REP,Nikki R. Haley,62,2,24,0,36
+Worcester,001-001,President - Vice Pres,01,REP,Donald J. Trump,541,46,106,6,383
+Worcester,001-001,U.S. Senator,,REP,Moe H. Barakat,2,0,0,0,2
+Worcester,001-001,U.S. Senator,,REP,Chris Chaffee,34,6,4,1,23
+Worcester,001-001,U.S. Senator,,REP,Robin Ficker,319,19,34,0,266
+Worcester,001-001,U.S. Senator,,REP,Lorie R. Friend,18,0,9,0,9
+Worcester,001-001,U.S. Senator,,REP,Larry Hogan,226,20,85,5,116
+Worcester,001-001,U.S. Senator,,REP,John A. Myrick,10,1,3,0,6
+Worcester,001-001,U.S. Senator,,REP,Laban Y. Seyoum,2,2,0,0,0
+Worcester,001-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",69,7,19,0,43
+Worcester,001-001,U.S. Congress,01,REP,Andy Harris,505,39,104,6,356
+Worcester,001-001,U.S. Congress,01,REP,Michael Scott Lemon,25,2,5,0,18
+Worcester,001-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),67,1,27,1,38
+Worcester,001-001,REP Delegates,01,REP,Julie Giordano (Trump),492,39,97,6,350
+Worcester,001-001,REP Delegates,01,REP,Danielle Hornberger (Trump),473,40,87,6,340
+Worcester,001-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",73,4,26,0,43
+Worcester,001-001,REP Delegates,01,REP,Nate Sansom (Haley),66,1,25,0,40
+Worcester,001-001,REP Delegates,01,REP,Kathy Szeliga (Trump),464,36,90,5,333
+Worcester,001-001,REP Alternates,01,REP,Lauren Arikan (Trump),489,42,93,6,348
+Worcester,001-001,REP Alternates,01,REP,Casi Boyer (Haley),70,2,26,0,42
+Worcester,001-001,REP Alternates,01,REP,Barry Donadio (Trump),452,37,89,6,320
+Worcester,001-001,REP Alternates,01,REP,Jeffery McBride (Trump),475,38,93,6,338
+Worcester,001-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),71,2,26,0,43
+Worcester,001-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),58,1,24,0,33
+Worcester,001-002,President - Vice Pres,01,REP,Nikki R. Haley,21,2,5,2,12
+Worcester,001-002,President - Vice Pres,01,REP,Donald J. Trump,138,11,15,7,105
+Worcester,001-002,U.S. Senator,,REP,Moe H. Barakat,2,0,0,0,2
+Worcester,001-002,U.S. Senator,,REP,Chris Chaffee,10,0,2,0,8
+Worcester,001-002,U.S. Senator,,REP,Robin Ficker,81,11,7,1,62
+Worcester,001-002,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Worcester,001-002,U.S. Senator,,REP,Larry Hogan,65,2,11,7,45
+Worcester,001-002,U.S. Senator,,REP,John A. Myrick,1,0,0,1,0
+Worcester,001-002,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Worcester,001-002,U.S. Congress,01,REP,"Chris Bruneau, Sr.",26,3,3,1,19
+Worcester,001-002,U.S. Congress,01,REP,Andy Harris,124,10,16,6,92
+Worcester,001-002,U.S. Congress,01,REP,Michael Scott Lemon,6,0,0,2,4
+Worcester,001-002,REP Delegates,01,REP,Pamela Joyce Craig (Haley),18,2,3,1,12
+Worcester,001-002,REP Delegates,01,REP,Julie Giordano (Trump),122,11,13,4,94
+Worcester,001-002,REP Delegates,01,REP,Danielle Hornberger (Trump),109,11,10,5,83
+Worcester,001-002,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",17,1,5,1,10
+Worcester,001-002,REP Delegates,01,REP,Nate Sansom (Haley),16,2,2,2,10
+Worcester,001-002,REP Delegates,01,REP,Kathy Szeliga (Trump),102,10,11,4,77
+Worcester,001-002,REP Alternates,01,REP,Lauren Arikan (Trump),110,9,10,5,86
+Worcester,001-002,REP Alternates,01,REP,Casi Boyer (Haley),20,2,3,1,14
+Worcester,001-002,REP Alternates,01,REP,Barry Donadio (Trump),102,11,8,4,79
+Worcester,001-002,REP Alternates,01,REP,Jeffery McBride (Trump),105,11,9,4,81
+Worcester,001-002,REP Alternates,01,REP,Lauren Paige Strauss (Haley),20,2,3,1,14
+Worcester,001-002,REP Alternates,01,REP,Marsha W. Swezey (Haley),14,1,3,1,9
+Worcester,002-001,President - Vice Pres,01,REP,Nikki R. Haley,3,0,0,0,3
+Worcester,002-001,President - Vice Pres,01,REP,Donald J. Trump,43,4,4,5,30
+Worcester,002-001,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Worcester,002-001,U.S. Senator,,REP,Chris Chaffee,1,0,1,0,0
+Worcester,002-001,U.S. Senator,,REP,Robin Ficker,28,2,0,0,26
+Worcester,002-001,U.S. Senator,,REP,Lorie R. Friend,2,0,0,0,2
+Worcester,002-001,U.S. Senator,,REP,Larry Hogan,15,2,3,5,5
+Worcester,002-001,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Worcester,002-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Worcester,002-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",3,0,0,2,1
+Worcester,002-001,U.S. Congress,01,REP,Andy Harris,39,3,4,3,29
+Worcester,002-001,U.S. Congress,01,REP,Michael Scott Lemon,4,1,0,0,3
+Worcester,002-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),3,1,0,0,2
+Worcester,002-001,REP Delegates,01,REP,Julie Giordano (Trump),37,3,3,5,26
+Worcester,002-001,REP Delegates,01,REP,Danielle Hornberger (Trump),35,3,4,5,23
+Worcester,002-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",2,0,0,0,2
+Worcester,002-001,REP Delegates,01,REP,Nate Sansom (Haley),4,1,0,0,3
+Worcester,002-001,REP Delegates,01,REP,Kathy Szeliga (Trump),31,2,4,5,20
+Worcester,002-001,REP Alternates,01,REP,Lauren Arikan (Trump),35,3,3,5,24
+Worcester,002-001,REP Alternates,01,REP,Casi Boyer (Haley),2,0,0,0,2
+Worcester,002-001,REP Alternates,01,REP,Barry Donadio (Trump),33,3,3,5,22
+Worcester,002-001,REP Alternates,01,REP,Jeffery McBride (Trump),37,4,4,5,24
+Worcester,002-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),2,0,0,0,2
+Worcester,002-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),3,0,0,0,3
+Worcester,002-002,President - Vice Pres,01,REP,Nikki R. Haley,16,0,4,2,10
+Worcester,002-002,President - Vice Pres,01,REP,Donald J. Trump,87,6,7,5,69
+Worcester,002-002,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Worcester,002-002,U.S. Senator,,REP,Chris Chaffee,3,0,0,1,2
+Worcester,002-002,U.S. Senator,,REP,Robin Ficker,44,1,5,0,38
+Worcester,002-002,U.S. Senator,,REP,Lorie R. Friend,1,0,0,1,0
+Worcester,002-002,U.S. Senator,,REP,Larry Hogan,54,5,6,5,38
+Worcester,002-002,U.S. Senator,,REP,John A. Myrick,2,0,0,0,2
+Worcester,002-002,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Worcester,002-002,U.S. Congress,01,REP,"Chris Bruneau, Sr.",11,0,2,1,8
+Worcester,002-002,U.S. Congress,01,REP,Andy Harris,85,6,8,6,65
+Worcester,002-002,U.S. Congress,01,REP,Michael Scott Lemon,7,0,1,0,6
+Worcester,002-002,REP Delegates,01,REP,Pamela Joyce Craig (Haley),13,0,4,1,8
+Worcester,002-002,REP Delegates,01,REP,Julie Giordano (Trump),81,5,6,5,65
+Worcester,002-002,REP Delegates,01,REP,Danielle Hornberger (Trump),77,5,7,6,59
+Worcester,002-002,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",15,0,4,1,10
+Worcester,002-002,REP Delegates,01,REP,Nate Sansom (Haley),13,0,4,1,8
+Worcester,002-002,REP Delegates,01,REP,Kathy Szeliga (Trump),70,6,5,4,55
+Worcester,002-002,REP Alternates,01,REP,Lauren Arikan (Trump),78,6,7,6,59
+Worcester,002-002,REP Alternates,01,REP,Casi Boyer (Haley),13,0,4,1,8
+Worcester,002-002,REP Alternates,01,REP,Barry Donadio (Trump),72,5,7,5,55
+Worcester,002-002,REP Alternates,01,REP,Jeffery McBride (Trump),75,5,7,6,57
+Worcester,002-002,REP Alternates,01,REP,Lauren Paige Strauss (Haley),12,0,4,0,8
+Worcester,002-002,REP Alternates,01,REP,Marsha W. Swezey (Haley),12,0,4,1,7
+Worcester,002-003,President - Vice Pres,01,REP,Nikki R. Haley,11,2,1,2,6
+Worcester,002-003,President - Vice Pres,01,REP,Donald J. Trump,60,6,7,4,43
+Worcester,002-003,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Worcester,002-003,U.S. Senator,,REP,Chris Chaffee,1,1,0,0,0
+Worcester,002-003,U.S. Senator,,REP,Robin Ficker,38,3,2,2,31
+Worcester,002-003,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Worcester,002-003,U.S. Senator,,REP,Larry Hogan,32,4,7,3,18
+Worcester,002-003,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Worcester,002-003,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Worcester,002-003,U.S. Congress,01,REP,"Chris Bruneau, Sr.",4,1,0,0,3
+Worcester,002-003,U.S. Congress,01,REP,Andy Harris,63,7,8,6,42
+Worcester,002-003,U.S. Congress,01,REP,Michael Scott Lemon,1,0,1,0,0
+Worcester,002-003,REP Delegates,01,REP,Pamela Joyce Craig (Haley),11,2,2,1,6
+Worcester,002-003,REP Delegates,01,REP,Julie Giordano (Trump),52,7,5,4,36
+Worcester,002-003,REP Delegates,01,REP,Danielle Hornberger (Trump),51,6,6,4,35
+Worcester,002-003,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",9,2,1,1,5
+Worcester,002-003,REP Delegates,01,REP,Nate Sansom (Haley),7,1,1,0,5
+Worcester,002-003,REP Delegates,01,REP,Kathy Szeliga (Trump),50,6,6,4,34
+Worcester,002-003,REP Alternates,01,REP,Lauren Arikan (Trump),53,6,6,4,37
+Worcester,002-003,REP Alternates,01,REP,Casi Boyer (Haley),9,2,1,1,5
+Worcester,002-003,REP Alternates,01,REP,Barry Donadio (Trump),52,5,6,4,37
+Worcester,002-003,REP Alternates,01,REP,Jeffery McBride (Trump),49,5,6,4,34
+Worcester,002-003,REP Alternates,01,REP,Lauren Paige Strauss (Haley),11,3,1,1,6
+Worcester,002-003,REP Alternates,01,REP,Marsha W. Swezey (Haley),8,3,1,0,4
+Worcester,002-004,President - Vice Pres,01,REP,Nikki R. Haley,1,0,0,1,0
+Worcester,002-004,President - Vice Pres,01,REP,Donald J. Trump,26,7,2,4,13
+Worcester,002-004,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Worcester,002-004,U.S. Senator,,REP,Chris Chaffee,5,0,2,0,3
+Worcester,002-004,U.S. Senator,,REP,Robin Ficker,14,5,0,2,7
+Worcester,002-004,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Worcester,002-004,U.S. Senator,,REP,Larry Hogan,9,2,0,4,3
+Worcester,002-004,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Worcester,002-004,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Worcester,002-004,U.S. Congress,01,REP,"Chris Bruneau, Sr.",1,0,0,1,0
+Worcester,002-004,U.S. Congress,01,REP,Andy Harris,27,7,2,5,13
+Worcester,002-004,U.S. Congress,01,REP,Michael Scott Lemon,0,0,0,0,0
+Worcester,002-004,REP Delegates,01,REP,Pamela Joyce Craig (Haley),1,0,0,1,0
+Worcester,002-004,REP Delegates,01,REP,Julie Giordano (Trump),26,6,2,5,13
+Worcester,002-004,REP Delegates,01,REP,Danielle Hornberger (Trump),25,6,2,5,12
+Worcester,002-004,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",1,0,0,1,0
+Worcester,002-004,REP Delegates,01,REP,Nate Sansom (Haley),1,0,0,1,0
+Worcester,002-004,REP Delegates,01,REP,Kathy Szeliga (Trump),25,6,2,5,12
+Worcester,002-004,REP Alternates,01,REP,Lauren Arikan (Trump),25,6,2,5,12
+Worcester,002-004,REP Alternates,01,REP,Casi Boyer (Haley),1,0,0,1,0
+Worcester,002-004,REP Alternates,01,REP,Barry Donadio (Trump),24,6,2,5,11
+Worcester,002-004,REP Alternates,01,REP,Jeffery McBride (Trump),24,6,2,5,11
+Worcester,002-004,REP Alternates,01,REP,Lauren Paige Strauss (Haley),1,0,0,1,0
+Worcester,002-004,REP Alternates,01,REP,Marsha W. Swezey (Haley),1,0,0,1,0
+Worcester,002-005,President - Vice Pres,01,REP,Nikki R. Haley,9,4,4,1,0
+Worcester,002-005,President - Vice Pres,01,REP,Donald J. Trump,97,14,10,4,69
+Worcester,002-005,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Worcester,002-005,U.S. Senator,,REP,Chris Chaffee,7,0,1,1,5
+Worcester,002-005,U.S. Senator,,REP,Robin Ficker,52,8,2,2,40
+Worcester,002-005,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Worcester,002-005,U.S. Senator,,REP,Larry Hogan,50,10,13,3,24
+Worcester,002-005,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Worcester,002-005,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Worcester,002-005,U.S. Congress,01,REP,"Chris Bruneau, Sr.",15,3,3,1,8
+Worcester,002-005,U.S. Congress,01,REP,Andy Harris,89,14,11,5,59
+Worcester,002-005,U.S. Congress,01,REP,Michael Scott Lemon,3,1,1,0,1
+Worcester,002-005,REP Delegates,01,REP,Pamela Joyce Craig (Haley),11,5,4,0,2
+Worcester,002-005,REP Delegates,01,REP,Julie Giordano (Trump),84,11,7,3,63
+Worcester,002-005,REP Delegates,01,REP,Danielle Hornberger (Trump),69,11,6,4,48
+Worcester,002-005,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",11,6,4,0,1
+Worcester,002-005,REP Delegates,01,REP,Nate Sansom (Haley),12,6,5,0,1
+Worcester,002-005,REP Delegates,01,REP,Kathy Szeliga (Trump),72,12,6,2,52
+Worcester,002-005,REP Alternates,01,REP,Lauren Arikan (Trump),74,11,6,2,55
+Worcester,002-005,REP Alternates,01,REP,Casi Boyer (Haley),14,5,5,2,2
+Worcester,002-005,REP Alternates,01,REP,Barry Donadio (Trump),78,12,7,4,55
+Worcester,002-005,REP Alternates,01,REP,Jeffery McBride (Trump),80,13,7,5,55
+Worcester,002-005,REP Alternates,01,REP,Lauren Paige Strauss (Haley),12,5,4,0,3
+Worcester,002-005,REP Alternates,01,REP,Marsha W. Swezey (Haley),12,5,5,0,2
+Worcester,003-001,President - Vice Pres,01,REP,Nikki R. Haley,91,10,35,1,45
+Worcester,003-001,President - Vice Pres,01,REP,Donald J. Trump,592,88,101,11,392
+Worcester,003-001,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Worcester,003-001,U.S. Senator,,REP,Chris Chaffee,15,0,3,0,12
+Worcester,003-001,U.S. Senator,,REP,Robin Ficker,282,46,22,7,207
+Worcester,003-001,U.S. Senator,,REP,Lorie R. Friend,6,2,3,0,1
+Worcester,003-001,U.S. Senator,,REP,Larry Hogan,374,50,108,5,211
+Worcester,003-001,U.S. Senator,,REP,John A. Myrick,8,0,3,0,5
+Worcester,003-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Worcester,003-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",77,9,12,1,55
+Worcester,003-001,U.S. Congress,01,REP,Andy Harris,559,83,109,9,358
+Worcester,003-001,U.S. Congress,01,REP,Michael Scott Lemon,30,3,9,1,17
+Worcester,003-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),80,9,28,2,41
+Worcester,003-001,REP Delegates,01,REP,Julie Giordano (Trump),552,89,91,9,363
+Worcester,003-001,REP Delegates,01,REP,Danielle Hornberger (Trump),502,80,80,8,334
+Worcester,003-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",92,9,34,1,48
+Worcester,003-001,REP Delegates,01,REP,Nate Sansom (Haley),68,5,29,1,33
+Worcester,003-001,REP Delegates,01,REP,Kathy Szeliga (Trump),503,82,84,9,328
+Worcester,003-001,REP Alternates,01,REP,Lauren Arikan (Trump),527,82,86,9,350
+Worcester,003-001,REP Alternates,01,REP,Casi Boyer (Haley),70,9,27,2,32
+Worcester,003-001,REP Alternates,01,REP,Barry Donadio (Trump),499,80,80,10,329
+Worcester,003-001,REP Alternates,01,REP,Jeffery McBride (Trump),510,80,84,10,336
+Worcester,003-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),80,11,30,1,38
+Worcester,003-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),71,11,28,1,31
+Worcester,003-002,President - Vice Pres,01,REP,Nikki R. Haley,60,5,24,2,29
+Worcester,003-002,President - Vice Pres,01,REP,Donald J. Trump,281,40,67,3,171
+Worcester,003-002,U.S. Senator,,REP,Moe H. Barakat,1,0,0,0,1
+Worcester,003-002,U.S. Senator,,REP,Chris Chaffee,16,2,6,0,8
+Worcester,003-002,U.S. Senator,,REP,Robin Ficker,139,23,17,0,99
+Worcester,003-002,U.S. Senator,,REP,Lorie R. Friend,12,0,6,1,5
+Worcester,003-002,U.S. Senator,,REP,Larry Hogan,169,18,59,5,87
+Worcester,003-002,U.S. Senator,,REP,John A. Myrick,3,2,0,0,1
+Worcester,003-002,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Worcester,003-002,U.S. Congress,01,REP,"Chris Bruneau, Sr.",32,4,11,1,16
+Worcester,003-002,U.S. Congress,01,REP,Andy Harris,275,37,69,5,164
+Worcester,003-002,U.S. Congress,01,REP,Michael Scott Lemon,27,4,6,0,17
+Worcester,003-002,REP Delegates,01,REP,Pamela Joyce Craig (Haley),60,5,22,2,31
+Worcester,003-002,REP Delegates,01,REP,Julie Giordano (Trump),251,37,55,3,156
+Worcester,003-002,REP Delegates,01,REP,Danielle Hornberger (Trump),234,36,53,3,142
+Worcester,003-002,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",50,5,21,2,22
+Worcester,003-002,REP Delegates,01,REP,Nate Sansom (Haley),50,4,21,2,23
+Worcester,003-002,REP Delegates,01,REP,Kathy Szeliga (Trump),237,36,56,3,142
+Worcester,003-002,REP Alternates,01,REP,Lauren Arikan (Trump),235,35,48,3,149
+Worcester,003-002,REP Alternates,01,REP,Casi Boyer (Haley),58,3,25,2,28
+Worcester,003-002,REP Alternates,01,REP,Barry Donadio (Trump),224,35,48,3,138
+Worcester,003-002,REP Alternates,01,REP,Jeffery McBride (Trump),222,35,46,3,138
+Worcester,003-002,REP Alternates,01,REP,Lauren Paige Strauss (Haley),52,4,20,2,26
+Worcester,003-002,REP Alternates,01,REP,Marsha W. Swezey (Haley),49,5,20,2,22
+Worcester,003-003,President - Vice Pres,01,REP,Nikki R. Haley,5,1,1,0,3
+Worcester,003-003,President - Vice Pres,01,REP,Donald J. Trump,21,2,0,2,17
+Worcester,003-003,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Worcester,003-003,U.S. Senator,,REP,Chris Chaffee,1,1,0,0,0
+Worcester,003-003,U.S. Senator,,REP,Robin Ficker,15,1,0,1,13
+Worcester,003-003,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Worcester,003-003,U.S. Senator,,REP,Larry Hogan,10,1,1,1,7
+Worcester,003-003,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Worcester,003-003,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Worcester,003-003,U.S. Congress,01,REP,"Chris Bruneau, Sr.",6,1,1,0,4
+Worcester,003-003,U.S. Congress,01,REP,Andy Harris,16,1,0,2,13
+Worcester,003-003,U.S. Congress,01,REP,Michael Scott Lemon,1,0,0,0,1
+Worcester,003-003,REP Delegates,01,REP,Pamela Joyce Craig (Haley),5,1,1,0,3
+Worcester,003-003,REP Delegates,01,REP,Julie Giordano (Trump),19,2,0,1,16
+Worcester,003-003,REP Delegates,01,REP,Danielle Hornberger (Trump),18,2,0,1,15
+Worcester,003-003,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",5,1,1,1,2
+Worcester,003-003,REP Delegates,01,REP,Nate Sansom (Haley),5,1,1,1,2
+Worcester,003-003,REP Delegates,01,REP,Kathy Szeliga (Trump),19,2,0,2,15
+Worcester,003-003,REP Alternates,01,REP,Lauren Arikan (Trump),18,2,0,1,15
+Worcester,003-003,REP Alternates,01,REP,Casi Boyer (Haley),5,1,1,1,2
+Worcester,003-003,REP Alternates,01,REP,Barry Donadio (Trump),16,2,0,1,13
+Worcester,003-003,REP Alternates,01,REP,Jeffery McBride (Trump),17,2,0,1,14
+Worcester,003-003,REP Alternates,01,REP,Lauren Paige Strauss (Haley),6,1,1,1,3
+Worcester,003-003,REP Alternates,01,REP,Marsha W. Swezey (Haley),5,1,1,1,2
+Worcester,004-001,President - Vice Pres,01,REP,Nikki R. Haley,41,6,12,1,22
+Worcester,004-001,President - Vice Pres,01,REP,Donald J. Trump,213,17,48,6,142
+Worcester,004-001,U.S. Senator,,REP,Moe H. Barakat,1,0,0,0,1
+Worcester,004-001,U.S. Senator,,REP,Chris Chaffee,10,4,1,1,4
+Worcester,004-001,U.S. Senator,,REP,Robin Ficker,108,4,15,3,86
+Worcester,004-001,U.S. Senator,,REP,Lorie R. Friend,9,2,6,0,1
+Worcester,004-001,U.S. Senator,,REP,Larry Hogan,125,13,33,3,76
+Worcester,004-001,U.S. Senator,,REP,John A. Myrick,6,0,4,0,2
+Worcester,004-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Worcester,004-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",38,6,5,1,26
+Worcester,004-001,U.S. Congress,01,REP,Andy Harris,207,16,49,6,136
+Worcester,004-001,U.S. Congress,01,REP,Michael Scott Lemon,17,1,7,0,9
+Worcester,004-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),37,7,12,1,17
+Worcester,004-001,REP Delegates,01,REP,Julie Giordano (Trump),190,15,43,5,127
+Worcester,004-001,REP Delegates,01,REP,Danielle Hornberger (Trump),173,17,37,5,114
+Worcester,004-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",31,4,11,1,15
+Worcester,004-001,REP Delegates,01,REP,Nate Sansom (Haley),32,5,10,1,16
+Worcester,004-001,REP Delegates,01,REP,Kathy Szeliga (Trump),170,15,34,6,115
+Worcester,004-001,REP Alternates,01,REP,Lauren Arikan (Trump),175,18,37,6,114
+Worcester,004-001,REP Alternates,01,REP,Casi Boyer (Haley),40,6,12,1,21
+Worcester,004-001,REP Alternates,01,REP,Barry Donadio (Trump),171,14,37,5,115
+Worcester,004-001,REP Alternates,01,REP,Jeffery McBride (Trump),170,14,34,5,117
+Worcester,004-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),38,7,12,1,18
+Worcester,004-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),35,6,13,1,15
+Worcester,004-002,President - Vice Pres,01,REP,Nikki R. Haley,58,5,16,2,35
+Worcester,004-002,President - Vice Pres,01,REP,Donald J. Trump,273,31,49,4,189
+Worcester,004-002,U.S. Senator,,REP,Moe H. Barakat,1,0,1,0,0
+Worcester,004-002,U.S. Senator,,REP,Chris Chaffee,9,1,2,1,5
+Worcester,004-002,U.S. Senator,,REP,Robin Ficker,152,22,14,0,116
+Worcester,004-002,U.S. Senator,,REP,Lorie R. Friend,5,0,3,0,2
+Worcester,004-002,U.S. Senator,,REP,Larry Hogan,166,14,46,5,101
+Worcester,004-002,U.S. Senator,,REP,John A. Myrick,2,0,0,0,2
+Worcester,004-002,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Worcester,004-002,U.S. Congress,01,REP,"Chris Bruneau, Sr.",44,3,8,2,31
+Worcester,004-002,U.S. Congress,01,REP,Andy Harris,269,33,51,3,182
+Worcester,004-002,U.S. Congress,01,REP,Michael Scott Lemon,14,1,3,0,10
+Worcester,004-002,REP Delegates,01,REP,Pamela Joyce Craig (Haley),51,6,15,3,27
+Worcester,004-002,REP Delegates,01,REP,Julie Giordano (Trump),247,32,40,3,172
+Worcester,004-002,REP Delegates,01,REP,Danielle Hornberger (Trump),232,30,42,3,157
+Worcester,004-002,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",57,4,13,2,38
+Worcester,004-002,REP Delegates,01,REP,Nate Sansom (Haley),56,5,13,2,36
+Worcester,004-002,REP Delegates,01,REP,Kathy Szeliga (Trump),226,29,39,2,156
+Worcester,004-002,REP Alternates,01,REP,Lauren Arikan (Trump),241,31,42,2,166
+Worcester,004-002,REP Alternates,01,REP,Casi Boyer (Haley),52,4,12,2,34
+Worcester,004-002,REP Alternates,01,REP,Barry Donadio (Trump),223,28,39,2,154
+Worcester,004-002,REP Alternates,01,REP,Jeffery McBride (Trump),238,32,42,3,161
+Worcester,004-002,REP Alternates,01,REP,Lauren Paige Strauss (Haley),48,5,12,2,29
+Worcester,004-002,REP Alternates,01,REP,Marsha W. Swezey (Haley),43,3,12,2,26
+Worcester,004-003,President - Vice Pres,01,REP,Nikki R. Haley,7,0,0,2,5
+Worcester,004-003,President - Vice Pres,01,REP,Donald J. Trump,53,11,8,3,31
+Worcester,004-003,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Worcester,004-003,U.S. Senator,,REP,Chris Chaffee,3,0,2,0,1
+Worcester,004-003,U.S. Senator,,REP,Robin Ficker,33,6,5,0,22
+Worcester,004-003,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Worcester,004-003,U.S. Senator,,REP,Larry Hogan,23,5,1,5,12
+Worcester,004-003,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Worcester,004-003,U.S. Senator,,REP,Laban Y. Seyoum,1,0,0,0,1
+Worcester,004-003,U.S. Congress,01,REP,"Chris Bruneau, Sr.",7,0,1,0,6
+Worcester,004-003,U.S. Congress,01,REP,Andy Harris,51,11,7,4,29
+Worcester,004-003,U.S. Congress,01,REP,Michael Scott Lemon,1,0,0,0,1
+Worcester,004-003,REP Delegates,01,REP,Pamela Joyce Craig (Haley),6,0,0,2,4
+Worcester,004-003,REP Delegates,01,REP,Julie Giordano (Trump),47,9,7,3,28
+Worcester,004-003,REP Delegates,01,REP,Danielle Hornberger (Trump),36,9,5,2,20
+Worcester,004-003,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",6,0,0,2,4
+Worcester,004-003,REP Delegates,01,REP,Nate Sansom (Haley),5,0,0,2,3
+Worcester,004-003,REP Delegates,01,REP,Kathy Szeliga (Trump),42,10,6,2,24
+Worcester,004-003,REP Alternates,01,REP,Lauren Arikan (Trump),43,10,6,2,25
+Worcester,004-003,REP Alternates,01,REP,Casi Boyer (Haley),7,0,0,2,5
+Worcester,004-003,REP Alternates,01,REP,Barry Donadio (Trump),43,11,6,3,23
+Worcester,004-003,REP Alternates,01,REP,Jeffery McBride (Trump),39,9,5,2,23
+Worcester,004-003,REP Alternates,01,REP,Lauren Paige Strauss (Haley),6,0,0,2,4
+Worcester,004-003,REP Alternates,01,REP,Marsha W. Swezey (Haley),5,0,0,2,3
+Worcester,004-004,President - Vice Pres,01,REP,Nikki R. Haley,20,1,8,2,9
+Worcester,004-004,President - Vice Pres,01,REP,Donald J. Trump,182,12,19,3,148
+Worcester,004-004,U.S. Senator,,REP,Moe H. Barakat,3,0,2,0,1
+Worcester,004-004,U.S. Senator,,REP,Chris Chaffee,10,0,0,0,10
+Worcester,004-004,U.S. Senator,,REP,Robin Ficker,124,9,7,2,106
+Worcester,004-004,U.S. Senator,,REP,Lorie R. Friend,1,0,0,0,1
+Worcester,004-004,U.S. Senator,,REP,Larry Hogan,62,3,17,3,39
+Worcester,004-004,U.S. Senator,,REP,John A. Myrick,1,0,0,0,1
+Worcester,004-004,U.S. Senator,,REP,Laban Y. Seyoum,1,1,0,0,0
+Worcester,004-004,U.S. Congress,01,REP,"Chris Bruneau, Sr.",17,0,5,0,12
+Worcester,004-004,U.S. Congress,01,REP,Andy Harris,173,11,17,4,141
+Worcester,004-004,U.S. Congress,01,REP,Michael Scott Lemon,8,2,3,0,3
+Worcester,004-004,REP Delegates,01,REP,Pamela Joyce Craig (Haley),23,2,6,2,13
+Worcester,004-004,REP Delegates,01,REP,Julie Giordano (Trump),160,12,20,2,126
+Worcester,004-004,REP Delegates,01,REP,Danielle Hornberger (Trump),144,11,15,2,116
+Worcester,004-004,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",20,1,5,2,12
+Worcester,004-004,REP Delegates,01,REP,Nate Sansom (Haley),16,2,4,2,8
+Worcester,004-004,REP Delegates,01,REP,Kathy Szeliga (Trump),145,11,14,3,117
+Worcester,004-004,REP Alternates,01,REP,Lauren Arikan (Trump),159,12,18,3,126
+Worcester,004-004,REP Alternates,01,REP,Casi Boyer (Haley),17,1,5,1,10
+Worcester,004-004,REP Alternates,01,REP,Barry Donadio (Trump),144,10,14,2,118
+Worcester,004-004,REP Alternates,01,REP,Jeffery McBride (Trump),156,10,17,2,127
+Worcester,004-004,REP Alternates,01,REP,Lauren Paige Strauss (Haley),17,2,6,1,8
+Worcester,004-004,REP Alternates,01,REP,Marsha W. Swezey (Haley),17,2,4,2,9
+Worcester,005-001,President - Vice Pres,01,REP,Nikki R. Haley,121,16,54,1,50
+Worcester,005-001,President - Vice Pres,01,REP,Donald J. Trump,498,106,109,13,270
+Worcester,005-001,U.S. Senator,,REP,Moe H. Barakat,2,0,1,0,1
+Worcester,005-001,U.S. Senator,,REP,Chris Chaffee,16,4,2,0,10
+Worcester,005-001,U.S. Senator,,REP,Robin Ficker,211,52,22,0,137
+Worcester,005-001,U.S. Senator,,REP,Lorie R. Friend,6,2,2,0,2
+Worcester,005-001,U.S. Senator,,REP,Larry Hogan,390,61,143,14,172
+Worcester,005-001,U.S. Senator,,REP,John A. Myrick,3,1,2,0,0
+Worcester,005-001,U.S. Senator,,REP,Laban Y. Seyoum,1,0,0,0,1
+Worcester,005-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",105,16,22,2,65
+Worcester,005-001,U.S. Congress,01,REP,Andy Harris,473,99,118,12,244
+Worcester,005-001,U.S. Congress,01,REP,Michael Scott Lemon,24,3,13,0,8
+Worcester,005-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),116,13,50,2,51
+Worcester,005-001,REP Delegates,01,REP,Julie Giordano (Trump),440,92,97,11,240
+Worcester,005-001,REP Delegates,01,REP,Danielle Hornberger (Trump),417,88,87,10,232
+Worcester,005-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",116,12,50,1,53
+Worcester,005-001,REP Delegates,01,REP,Nate Sansom (Haley),99,13,42,1,43
+Worcester,005-001,REP Delegates,01,REP,Kathy Szeliga (Trump),421,92,92,9,228
+Worcester,005-001,REP Alternates,01,REP,Lauren Arikan (Trump),435,94,95,9,237
+Worcester,005-001,REP Alternates,01,REP,Casi Boyer (Haley),113,12,45,1,55
+Worcester,005-001,REP Alternates,01,REP,Barry Donadio (Trump),416,93,87,10,226
+Worcester,005-001,REP Alternates,01,REP,Jeffery McBride (Trump),411,90,82,10,229
+Worcester,005-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),104,11,45,1,47
+Worcester,005-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),105,9,50,1,45
+Worcester,005-002,President - Vice Pres,01,REP,Nikki R. Haley,86,12,29,1,44
+Worcester,005-002,President - Vice Pres,01,REP,Donald J. Trump,393,55,57,7,274
+Worcester,005-002,U.S. Senator,,REP,Moe H. Barakat,1,0,1,0,0
+Worcester,005-002,U.S. Senator,,REP,Chris Chaffee,25,1,4,2,18
+Worcester,005-002,U.S. Senator,,REP,Robin Ficker,181,23,12,3,143
+Worcester,005-002,U.S. Senator,,REP,Lorie R. Friend,9,2,2,0,5
+Worcester,005-002,U.S. Senator,,REP,Larry Hogan,264,39,66,4,155
+Worcester,005-002,U.S. Senator,,REP,John A. Myrick,2,1,1,0,0
+Worcester,005-002,U.S. Senator,,REP,Laban Y. Seyoum,4,1,1,0,2
+Worcester,005-002,U.S. Congress,01,REP,"Chris Bruneau, Sr.",68,9,13,2,44
+Worcester,005-002,U.S. Congress,01,REP,Andy Harris,375,50,63,5,257
+Worcester,005-002,U.S. Congress,01,REP,Michael Scott Lemon,31,6,10,1,14
+Worcester,005-002,REP Delegates,01,REP,Pamela Joyce Craig (Haley),78,10,24,1,43
+Worcester,005-002,REP Delegates,01,REP,Julie Giordano (Trump),352,52,49,8,243
+Worcester,005-002,REP Delegates,01,REP,Danielle Hornberger (Trump),334,51,43,6,234
+Worcester,005-002,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",74,10,24,1,39
+Worcester,005-002,REP Delegates,01,REP,Nate Sansom (Haley),71,10,23,1,37
+Worcester,005-002,REP Delegates,01,REP,Kathy Szeliga (Trump),315,49,44,6,216
+Worcester,005-002,REP Alternates,01,REP,Lauren Arikan (Trump),341,48,46,7,240
+Worcester,005-002,REP Alternates,01,REP,Casi Boyer (Haley),75,11,25,1,38
+Worcester,005-002,REP Alternates,01,REP,Barry Donadio (Trump),335,49,45,6,235
+Worcester,005-002,REP Alternates,01,REP,Jeffery McBride (Trump),329,49,47,6,227
+Worcester,005-002,REP Alternates,01,REP,Lauren Paige Strauss (Haley),74,12,24,1,37
+Worcester,005-002,REP Alternates,01,REP,Marsha W. Swezey (Haley),75,11,25,1,38
+Worcester,006-001,President - Vice Pres,01,REP,Nikki R. Haley,138,23,51,2,62
+Worcester,006-001,President - Vice Pres,01,REP,Donald J. Trump,614,104,151,6,353
+Worcester,006-001,U.S. Senator,,REP,Moe H. Barakat,2,0,0,0,2
+Worcester,006-001,U.S. Senator,,REP,Chris Chaffee,27,7,5,0,15
+Worcester,006-001,U.S. Senator,,REP,Robin Ficker,265,43,34,3,185
+Worcester,006-001,U.S. Senator,,REP,Lorie R. Friend,10,4,2,0,4
+Worcester,006-001,U.S. Senator,,REP,Larry Hogan,439,73,152,4,210
+Worcester,006-001,U.S. Senator,,REP,John A. Myrick,6,0,5,0,1
+Worcester,006-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Worcester,006-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",75,17,26,0,32
+Worcester,006-001,U.S. Congress,01,REP,Andy Harris,633,104,154,8,367
+Worcester,006-001,U.S. Congress,01,REP,Michael Scott Lemon,33,4,14,0,15
+Worcester,006-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),133,23,53,1,56
+Worcester,006-001,REP Delegates,01,REP,Julie Giordano (Trump),559,96,135,6,322
+Worcester,006-001,REP Delegates,01,REP,Danielle Hornberger (Trump),520,92,123,4,301
+Worcester,006-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",129,24,49,2,54
+Worcester,006-001,REP Delegates,01,REP,Nate Sansom (Haley),119,22,42,2,53
+Worcester,006-001,REP Delegates,01,REP,Kathy Szeliga (Trump),532,95,129,5,303
+Worcester,006-001,REP Alternates,01,REP,Lauren Arikan (Trump),544,95,131,4,314
+Worcester,006-001,REP Alternates,01,REP,Casi Boyer (Haley),125,27,46,2,50
+Worcester,006-001,REP Alternates,01,REP,Barry Donadio (Trump),522,93,128,4,297
+Worcester,006-001,REP Alternates,01,REP,Jeffery McBride (Trump),535,99,125,5,306
+Worcester,006-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),123,21,49,2,51
+Worcester,006-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),116,21,43,2,50
+Worcester,006-002,President - Vice Pres,01,REP,Nikki R. Haley,14,3,5,3,3
+Worcester,006-002,President - Vice Pres,01,REP,Donald J. Trump,52,9,6,2,35
+Worcester,006-002,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Worcester,006-002,U.S. Senator,,REP,Chris Chaffee,2,0,1,0,1
+Worcester,006-002,U.S. Senator,,REP,Robin Ficker,34,3,3,2,26
+Worcester,006-002,U.S. Senator,,REP,Lorie R. Friend,3,0,1,0,2
+Worcester,006-002,U.S. Senator,,REP,Larry Hogan,30,9,6,4,11
+Worcester,006-002,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Worcester,006-002,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Worcester,006-002,U.S. Congress,01,REP,"Chris Bruneau, Sr.",9,2,2,1,4
+Worcester,006-002,U.S. Congress,01,REP,Andy Harris,55,8,8,3,36
+Worcester,006-002,U.S. Congress,01,REP,Michael Scott Lemon,4,2,0,2,0
+Worcester,006-002,REP Delegates,01,REP,Pamela Joyce Craig (Haley),16,3,5,4,4
+Worcester,006-002,REP Delegates,01,REP,Julie Giordano (Trump),46,8,4,2,32
+Worcester,006-002,REP Delegates,01,REP,Danielle Hornberger (Trump),46,8,4,1,33
+Worcester,006-002,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",16,3,5,3,5
+Worcester,006-002,REP Delegates,01,REP,Nate Sansom (Haley),15,3,5,3,4
+Worcester,006-002,REP Delegates,01,REP,Kathy Szeliga (Trump),48,8,5,1,34
+Worcester,006-002,REP Alternates,01,REP,Lauren Arikan (Trump),46,8,4,2,32
+Worcester,006-002,REP Alternates,01,REP,Casi Boyer (Haley),15,3,5,4,3
+Worcester,006-002,REP Alternates,01,REP,Barry Donadio (Trump),47,8,4,1,34
+Worcester,006-002,REP Alternates,01,REP,Jeffery McBride (Trump),42,8,4,1,29
+Worcester,006-002,REP Alternates,01,REP,Lauren Paige Strauss (Haley),18,3,5,4,6
+Worcester,006-002,REP Alternates,01,REP,Marsha W. Swezey (Haley),15,3,5,4,3
+Worcester,006-003,President - Vice Pres,01,REP,Nikki R. Haley,50,6,13,4,27
+Worcester,006-003,President - Vice Pres,01,REP,Donald J. Trump,262,22,38,2,200
+Worcester,006-003,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Worcester,006-003,U.S. Senator,,REP,Chris Chaffee,8,0,2,0,6
+Worcester,006-003,U.S. Senator,,REP,Robin Ficker,137,12,14,1,110
+Worcester,006-003,U.S. Senator,,REP,Lorie R. Friend,3,0,1,0,2
+Worcester,006-003,U.S. Senator,,REP,Larry Hogan,169,16,36,5,112
+Worcester,006-003,U.S. Senator,,REP,John A. Myrick,3,0,2,0,1
+Worcester,006-003,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Worcester,006-003,U.S. Congress,01,REP,"Chris Bruneau, Sr.",53,11,7,2,33
+Worcester,006-003,U.S. Congress,01,REP,Andy Harris,237,15,43,2,177
+Worcester,006-003,U.S. Congress,01,REP,Michael Scott Lemon,15,1,2,1,11
+Worcester,006-003,REP Delegates,01,REP,Pamela Joyce Craig (Haley),44,5,10,4,25
+Worcester,006-003,REP Delegates,01,REP,Julie Giordano (Trump),240,21,31,1,187
+Worcester,006-003,REP Delegates,01,REP,Danielle Hornberger (Trump),212,20,25,1,166
+Worcester,006-003,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",45,4,11,3,27
+Worcester,006-003,REP Delegates,01,REP,Nate Sansom (Haley),38,4,10,3,21
+Worcester,006-003,REP Delegates,01,REP,Kathy Szeliga (Trump),214,18,32,1,163
+Worcester,006-003,REP Alternates,01,REP,Lauren Arikan (Trump),233,21,29,2,181
+Worcester,006-003,REP Alternates,01,REP,Casi Boyer (Haley),48,6,11,3,28
+Worcester,006-003,REP Alternates,01,REP,Barry Donadio (Trump),213,17,27,2,167
+Worcester,006-003,REP Alternates,01,REP,Jeffery McBride (Trump),212,17,26,1,168
+Worcester,006-003,REP Alternates,01,REP,Lauren Paige Strauss (Haley),50,7,11,3,29
+Worcester,006-003,REP Alternates,01,REP,Marsha W. Swezey (Haley),41,5,9,4,23
+Worcester,007-001,President - Vice Pres,01,REP,Nikki R. Haley,114,16,55,1,42
+Worcester,007-001,President - Vice Pres,01,REP,Donald J. Trump,757,146,203,10,398
+Worcester,007-001,U.S. Senator,,REP,Moe H. Barakat,1,0,1,0,0
+Worcester,007-001,U.S. Senator,,REP,Chris Chaffee,20,3,3,0,14
+Worcester,007-001,U.S. Senator,,REP,Robin Ficker,333,73,54,2,204
+Worcester,007-001,U.S. Senator,,REP,Lorie R. Friend,12,3,8,0,1
+Worcester,007-001,U.S. Senator,,REP,Larry Hogan,493,83,189,8,213
+Worcester,007-001,U.S. Senator,,REP,John A. Myrick,12,2,3,0,7
+Worcester,007-001,U.S. Senator,,REP,Laban Y. Seyoum,1,0,0,0,1
+Worcester,007-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",114,19,30,1,64
+Worcester,007-001,U.S. Congress,01,REP,Andy Harris,695,137,203,8,347
+Worcester,007-001,U.S. Congress,01,REP,Michael Scott Lemon,35,6,12,0,17
+Worcester,007-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),120,19,57,1,43
+Worcester,007-001,REP Delegates,01,REP,Julie Giordano (Trump),681,138,176,6,361
+Worcester,007-001,REP Delegates,01,REP,Danielle Hornberger (Trump),646,132,160,8,346
+Worcester,007-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",128,19,58,1,50
+Worcester,007-001,REP Delegates,01,REP,Nate Sansom (Haley),113,14,56,1,42
+Worcester,007-001,REP Delegates,01,REP,Kathy Szeliga (Trump),654,127,163,8,356
+Worcester,007-001,REP Alternates,01,REP,Lauren Arikan (Trump),676,138,162,9,367
+Worcester,007-001,REP Alternates,01,REP,Casi Boyer (Haley),117,18,54,1,44
+Worcester,007-001,REP Alternates,01,REP,Barry Donadio (Trump),641,131,159,6,345
+Worcester,007-001,REP Alternates,01,REP,Jeffery McBride (Trump),652,130,165,5,352
+Worcester,007-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),116,17,59,1,39
+Worcester,007-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),111,14,56,1,40
+Worcester,005-001,Board of Education,005,NPA,"John E. Huber, IV",154,28,71,5,50
+Worcester,005-001,Board of Education,005,NPA,Dorothy Shelton Leslie,437,71,135,14,217
+Worcester,005-001,Board of Education,005,NPA,Elena McComas,400,60,166,8,166
+Worcester,005-002,Board of Education,005,NPA,"John E. Huber, IV",136,12,42,4,78
+Worcester,005-002,Board of Education,005,NPA,Dorothy Shelton Leslie,310,40,70,5,195
+Worcester,005-002,Board of Education,005,NPA,Elena McComas,326,38,100,13,175

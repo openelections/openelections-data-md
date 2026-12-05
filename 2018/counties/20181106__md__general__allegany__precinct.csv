@@ -1,0 +1,2613 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Allegany,001-000,Governor / Lt. Governor,,REP,Larry Hogan,288,0,0,0,288
+Allegany,001-000,Governor / Lt. Governor,,DEM,Ben Jealous,23,0,0,0,23
+Allegany,001-000,Governor / Lt. Governor,,LIB,Shawn Quinn,4,0,0,0,4
+Allegany,001-000,Governor / Lt. Governor,,GRN,Ian Schlakman,1,0,0,0,1
+Allegany,001-000,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,001-000,Comptroller,,REP,Anjali Reed Phukan,199,0,0,0,199
+Allegany,001-000,Comptroller,,DEM,Peter Franchot,91,0,0,0,91
+Allegany,001-000,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,001-000,Attorney General,,REP,Craig Wolf,260,0,0,0,260
+Allegany,001-000,Attorney General,,DEM,Brian E. Frosh,46,0,0,0,46
+Allegany,001-000,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,001-000,U.S. Senator,,REP,Tony Campbell,246,0,0,0,246
+Allegany,001-000,U.S. Senator,,DEM,Ben Cardin,53,0,0,0,53
+Allegany,001-000,U.S. Senator,,LIB,Arvin Vohra,0,0,0,0,0
+Allegany,001-000,U.S. Senator,,UNF,Neal Simon,10,0,0,0,10
+Allegany,001-000,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Allegany,001-000,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Allegany,001-000,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Allegany,001-000,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,001-000,Representative in Congress,6,REP,Amie Hoeber,256,0,0,0,256
+Allegany,001-000,Representative in Congress,6,DEM,David Trone,49,0,0,0,49
+Allegany,001-000,Representative in Congress,6,LIB,Kevin T. Caldwell,4,0,0,0,4
+Allegany,001-000,Representative in Congress,6,GRN,George Gluck,1,0,0,0,1
+Allegany,001-000,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,001-000,State Senator,1,REP,George C. Edwards,281,0,0,0,281
+Allegany,001-000,State Senator,1,BOT,Other Write-Ins,2,0,0,0,2
+Allegany,001-000,House of Delegates,01C,REP,Mike McKay,282,0,0,0,282
+Allegany,001-000,House of Delegates,01C,GRN,Daniel DelMonte,21,0,0,0,21
+Allegany,001-000,House of Delegates,01C,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,001-000,County Commissioner,,REP,"Creade Brodie, Jr.",240,0,0,0,240
+Allegany,001-000,County Commissioner,,REP,Dave Caporale,216,0,0,0,216
+Allegany,001-000,County Commissioner,,REP,Jake Shade,192,0,0,0,192
+Allegany,001-000,County Commissioner,,DEM,Darrell Lee Powell,39,0,0,0,39
+Allegany,001-000,County Commissioner,,GRN,Michael Leptic,20,0,0,0,20
+Allegany,001-000,County Commissioner,,GRN,Steve Wollett,22,0,0,0,22
+Allegany,001-000,County Commissioner,,BOT,Other Write-Ins,10,0,0,0,10
+Allegany,001-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,246,0,0,0,246
+Allegany,001-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,28,0,0,0,28
+Allegany,001-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,231,0,0,0,231
+Allegany,001-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,33,0,0,0,33
+Allegany,001-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,234,0,0,0,234
+Allegany,001-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,26,0,0,0,26
+Allegany,001-000,State's Attorney,,REP,Michael O. Twigg,287,0,0,0,287
+Allegany,001-000,State's Attorney,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,001-000,Clerk Circuit Court,,REP,Dawne Lindsey,275,0,0,0,275
+Allegany,001-000,Clerk Circuit Court,,BOT,Other Write-Ins,2,0,0,0,2
+Allegany,001-000,Register of Wills,,REP,Mary Beth Pirolozzi,238,0,0,0,238
+Allegany,001-000,Register of Wills,,DEM,David A. Goad,61,0,0,0,61
+Allegany,001-000,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,001-000,Judge Orphans Court,,REP,Edward C. Crossland,212,0,0,0,212
+Allegany,001-000,Judge Orphans Court,,REP,Al Feldstein,173,0,0,0,173
+Allegany,001-000,Judge Orphans Court,,REP,Donna F. May,205,0,0,0,205
+Allegany,001-000,Judge Orphans Court,,BOT,Other Write-Ins,2,0,0,0,2
+Allegany,001-000,Sheriff,,REP,Craig Robertson,278,0,0,0,278
+Allegany,001-000,Sheriff,,BOT,Other Write-Ins,5,0,0,0,5
+Allegany,001-000,Board of Education,,NON,David A. Bohn,132,0,0,0,132
+Allegany,001-000,Board of Education,,NON,Bob Farrell,145,0,0,0,145
+Allegany,001-000,Board of Education,,NON,Wayne T. Foote,125,0,0,0,125
+Allegany,001-000,Board of Education,,NON,Debra Frank,80,0,0,0,80
+Allegany,001-000,Board of Education,,NON,Nicholas T. Hadley,39,0,0,0,39
+Allegany,001-000,Board of Education,,NON,Carmen B. Jackson,42,0,0,0,42
+Allegany,001-000,Board of Education,,NON,Terry Lynn Kasecamp,60,0,0,0,60
+Allegany,001-000,Board of Education,,NON,Jim Snake Robertson,64,0,0,0,64
+Allegany,001-000,Board of Education,,NON,Other Write-Ins,1,0,0,0,1
+Allegany,002-000,Governor / Lt. Governor,,REP,Larry Hogan,297,0,0,0,297
+Allegany,002-000,Governor / Lt. Governor,,DEM,Ben Jealous,22,0,0,0,22
+Allegany,002-000,Governor / Lt. Governor,,LIB,Shawn Quinn,3,0,0,0,3
+Allegany,002-000,Governor / Lt. Governor,,GRN,Ian Schlakman,0,0,0,0,0
+Allegany,002-000,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,002-000,Comptroller,,REP,Anjali Reed Phukan,208,0,0,0,208
+Allegany,002-000,Comptroller,,DEM,Peter Franchot,104,0,0,0,104
+Allegany,002-000,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,002-000,Attorney General,,REP,Craig Wolf,273,0,0,0,273
+Allegany,002-000,Attorney General,,DEM,Brian E. Frosh,51,0,0,0,51
+Allegany,002-000,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,002-000,U.S. Senator,,REP,Tony Campbell,237,0,0,0,237
+Allegany,002-000,U.S. Senator,,DEM,Ben Cardin,70,0,0,0,70
+Allegany,002-000,U.S. Senator,,LIB,Arvin Vohra,5,0,0,0,5
+Allegany,002-000,U.S. Senator,,UNF,Neal Simon,14,0,0,0,14
+Allegany,002-000,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Allegany,002-000,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Allegany,002-000,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Allegany,002-000,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,002-000,Representative in Congress,6,REP,Amie Hoeber,259,0,0,0,259
+Allegany,002-000,Representative in Congress,6,DEM,David Trone,56,0,0,0,56
+Allegany,002-000,Representative in Congress,6,LIB,Kevin T. Caldwell,8,0,0,0,8
+Allegany,002-000,Representative in Congress,6,GRN,George Gluck,3,0,0,0,3
+Allegany,002-000,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,002-000,State Senator,1,REP,George C. Edwards,297,0,0,0,297
+Allegany,002-000,State Senator,1,BOT,Other Write-Ins,2,0,0,0,2
+Allegany,002-000,House of Delegates,01C,REP,Mike McKay,277,0,0,0,277
+Allegany,002-000,House of Delegates,01C,GRN,Daniel DelMonte,29,0,0,0,29
+Allegany,002-000,House of Delegates,01C,BOT,Other Write-Ins,3,0,0,0,3
+Allegany,002-000,County Commissioner,,REP,"Creade Brodie, Jr.",232,0,0,0,232
+Allegany,002-000,County Commissioner,,REP,Dave Caporale,254,0,0,0,254
+Allegany,002-000,County Commissioner,,REP,Jake Shade,192,0,0,0,192
+Allegany,002-000,County Commissioner,,DEM,Darrell Lee Powell,46,0,0,0,46
+Allegany,002-000,County Commissioner,,GRN,Michael Leptic,34,0,0,0,34
+Allegany,002-000,County Commissioner,,GRN,Steve Wollett,35,0,0,0,35
+Allegany,002-000,County Commissioner,,BOT,Other Write-Ins,13,0,0,0,13
+Allegany,002-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,267,0,0,0,267
+Allegany,002-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,31,0,0,0,31
+Allegany,002-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,253,0,0,0,253
+Allegany,002-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,33,0,0,0,33
+Allegany,002-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,252,0,0,0,252
+Allegany,002-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,37,0,0,0,37
+Allegany,002-000,State's Attorney,,REP,Michael O. Twigg,307,0,0,0,307
+Allegany,002-000,State's Attorney,,BOT,Other Write-Ins,2,0,0,0,2
+Allegany,002-000,Clerk Circuit Court,,REP,Dawne Lindsey,300,0,0,0,300
+Allegany,002-000,Clerk Circuit Court,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,002-000,Register of Wills,,REP,Mary Beth Pirolozzi,250,0,0,0,250
+Allegany,002-000,Register of Wills,,DEM,David A. Goad,73,0,0,0,73
+Allegany,002-000,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,002-000,Judge Orphans Court,,REP,Edward C. Crossland,223,0,0,0,223
+Allegany,002-000,Judge Orphans Court,,REP,Al Feldstein,196,0,0,0,196
+Allegany,002-000,Judge Orphans Court,,REP,Donna F. May,234,0,0,0,234
+Allegany,002-000,Judge Orphans Court,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,002-000,Sheriff,,REP,Craig Robertson,299,0,0,0,299
+Allegany,002-000,Sheriff,,BOT,Other Write-Ins,5,0,0,0,5
+Allegany,002-000,Board of Education,,NON,David A. Bohn,145,0,0,0,145
+Allegany,002-000,Board of Education,,NON,Bob Farrell,163,0,0,0,163
+Allegany,002-000,Board of Education,,NON,Wayne T. Foote,155,0,0,0,155
+Allegany,002-000,Board of Education,,NON,Debra Frank,106,0,0,0,106
+Allegany,002-000,Board of Education,,NON,Nicholas T. Hadley,66,0,0,0,66
+Allegany,002-000,Board of Education,,NON,Carmen B. Jackson,47,0,0,0,47
+Allegany,002-000,Board of Education,,NON,Terry Lynn Kasecamp,85,0,0,0,85
+Allegany,002-000,Board of Education,,NON,Jim Snake Robertson,89,0,0,0,89
+Allegany,002-000,Board of Education,,NON,Other Write-Ins,0,0,0,0,0
+Allegany,003-000,Governor / Lt. Governor,,REP,Larry Hogan,295,0,0,0,295
+Allegany,003-000,Governor / Lt. Governor,,DEM,Ben Jealous,16,0,0,0,16
+Allegany,003-000,Governor / Lt. Governor,,LIB,Shawn Quinn,2,0,0,0,2
+Allegany,003-000,Governor / Lt. Governor,,GRN,Ian Schlakman,1,0,0,0,1
+Allegany,003-000,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,003-000,Comptroller,,REP,Anjali Reed Phukan,208,0,0,0,208
+Allegany,003-000,Comptroller,,DEM,Peter Franchot,92,0,0,0,92
+Allegany,003-000,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,003-000,Attorney General,,REP,Craig Wolf,269,0,0,0,269
+Allegany,003-000,Attorney General,,DEM,Brian E. Frosh,39,0,0,0,39
+Allegany,003-000,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,003-000,U.S. Senator,,REP,Tony Campbell,246,0,0,0,246
+Allegany,003-000,U.S. Senator,,DEM,Ben Cardin,49,0,0,0,49
+Allegany,003-000,U.S. Senator,,LIB,Arvin Vohra,2,0,0,0,2
+Allegany,003-000,U.S. Senator,,UNF,Neal Simon,15,0,0,0,15
+Allegany,003-000,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Allegany,003-000,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Allegany,003-000,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Allegany,003-000,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,003-000,Representative in Congress,6,REP,Amie Hoeber,251,0,0,0,251
+Allegany,003-000,Representative in Congress,6,DEM,David Trone,49,0,0,0,49
+Allegany,003-000,Representative in Congress,6,LIB,Kevin T. Caldwell,6,0,0,0,6
+Allegany,003-000,Representative in Congress,6,GRN,George Gluck,3,0,0,0,3
+Allegany,003-000,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,003-000,State Senator,1,REP,George C. Edwards,292,0,0,0,292
+Allegany,003-000,State Senator,1,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,003-000,House of Delegates,01C,REP,Mike McKay,274,0,0,0,274
+Allegany,003-000,House of Delegates,01C,GRN,Daniel DelMonte,29,0,0,0,29
+Allegany,003-000,House of Delegates,01C,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,003-000,County Commissioner,,REP,"Creade Brodie, Jr.",234,0,0,0,234
+Allegany,003-000,County Commissioner,,REP,Dave Caporale,252,0,0,0,252
+Allegany,003-000,County Commissioner,,REP,Jake Shade,212,0,0,0,212
+Allegany,003-000,County Commissioner,,DEM,Darrell Lee Powell,45,0,0,0,45
+Allegany,003-000,County Commissioner,,GRN,Michael Leptic,34,0,0,0,34
+Allegany,003-000,County Commissioner,,GRN,Steve Wollett,32,0,0,0,32
+Allegany,003-000,County Commissioner,,BOT,Other Write-Ins,3,0,0,0,3
+Allegany,003-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,251,0,0,0,251
+Allegany,003-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,38,0,0,0,38
+Allegany,003-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,243,0,0,0,243
+Allegany,003-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,34,0,0,0,34
+Allegany,003-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,238,0,0,0,238
+Allegany,003-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,34,0,0,0,34
+Allegany,003-000,State's Attorney,,REP,Michael O. Twigg,286,0,0,0,286
+Allegany,003-000,State's Attorney,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,003-000,Clerk Circuit Court,,REP,Dawne Lindsey,289,0,0,0,289
+Allegany,003-000,Clerk Circuit Court,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,003-000,Register of Wills,,REP,Mary Beth Pirolozzi,234,0,0,0,234
+Allegany,003-000,Register of Wills,,DEM,David A. Goad,73,0,0,0,73
+Allegany,003-000,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,003-000,Judge Orphans Court,,REP,Edward C. Crossland,203,0,0,0,203
+Allegany,003-000,Judge Orphans Court,,REP,Al Feldstein,188,0,0,0,188
+Allegany,003-000,Judge Orphans Court,,REP,Donna F. May,241,0,0,0,241
+Allegany,003-000,Judge Orphans Court,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,003-000,Sheriff,,REP,Craig Robertson,287,0,0,0,287
+Allegany,003-000,Sheriff,,BOT,Other Write-Ins,5,0,0,0,5
+Allegany,003-000,Board of Education,,NON,David A. Bohn,136,0,0,0,136
+Allegany,003-000,Board of Education,,NON,Bob Farrell,178,0,0,0,178
+Allegany,003-000,Board of Education,,NON,Wayne T. Foote,158,0,0,0,158
+Allegany,003-000,Board of Education,,NON,Debra Frank,102,0,0,0,102
+Allegany,003-000,Board of Education,,NON,Nicholas T. Hadley,57,0,0,0,57
+Allegany,003-000,Board of Education,,NON,Carmen B. Jackson,50,0,0,0,50
+Allegany,003-000,Board of Education,,NON,Terry Lynn Kasecamp,67,0,0,0,67
+Allegany,003-000,Board of Education,,NON,Jim Snake Robertson,67,0,0,0,67
+Allegany,003-000,Board of Education,,NON,Other Write-Ins,0,0,0,0,0
+Allegany,004-002,Governor / Lt. Governor,,REP,Larry Hogan,151,0,0,0,151
+Allegany,004-002,Governor / Lt. Governor,,DEM,Ben Jealous,42,0,0,0,42
+Allegany,004-002,Governor / Lt. Governor,,LIB,Shawn Quinn,3,0,0,0,3
+Allegany,004-002,Governor / Lt. Governor,,GRN,Ian Schlakman,5,0,0,0,5
+Allegany,004-002,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,004-002,Comptroller,,REP,Anjali Reed Phukan,95,0,0,0,95
+Allegany,004-002,Comptroller,,DEM,Peter Franchot,96,0,0,0,96
+Allegany,004-002,Comptroller,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,004-002,Attorney General,,REP,Craig Wolf,123,0,0,0,123
+Allegany,004-002,Attorney General,,DEM,Brian E. Frosh,72,0,0,0,72
+Allegany,004-002,Attorney General,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,004-002,U.S. Senator,,REP,Tony Campbell,103,0,0,0,103
+Allegany,004-002,U.S. Senator,,DEM,Ben Cardin,77,0,0,0,77
+Allegany,004-002,U.S. Senator,,LIB,Arvin Vohra,6,0,0,0,6
+Allegany,004-002,U.S. Senator,,UNF,Neal Simon,9,0,0,0,9
+Allegany,004-002,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Allegany,004-002,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Allegany,004-002,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Allegany,004-002,U.S. Senator,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,004-002,Representative in Congress,6,REP,Amie Hoeber,108,0,0,0,108
+Allegany,004-002,Representative in Congress,6,DEM,David Trone,74,0,0,0,74
+Allegany,004-002,Representative in Congress,6,LIB,Kevin T. Caldwell,9,0,0,0,9
+Allegany,004-002,Representative in Congress,6,GRN,George Gluck,5,0,0,0,5
+Allegany,004-002,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,004-002,State Senator,1,REP,George C. Edwards,158,0,0,0,158
+Allegany,004-002,State Senator,1,BOT,Other Write-Ins,8,0,0,0,8
+Allegany,004-002,House of Delegates,01C,REP,Mike McKay,139,0,0,0,139
+Allegany,004-002,House of Delegates,01C,GRN,Daniel DelMonte,46,0,0,0,46
+Allegany,004-002,House of Delegates,01C,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,004-002,County Commissioner,,REP,"Creade Brodie, Jr.",102,0,0,0,102
+Allegany,004-002,County Commissioner,,REP,Dave Caporale,138,0,0,0,138
+Allegany,004-002,County Commissioner,,REP,Jake Shade,103,0,0,0,103
+Allegany,004-002,County Commissioner,,DEM,Darrell Lee Powell,64,0,0,0,64
+Allegany,004-002,County Commissioner,,GRN,Michael Leptic,40,0,0,0,40
+Allegany,004-002,County Commissioner,,GRN,Steve Wollett,25,0,0,0,25
+Allegany,004-002,County Commissioner,,BOT,Other Write-Ins,4,0,0,0,4
+Allegany,004-002,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,154,0,0,0,154
+Allegany,004-002,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,31,0,0,0,31
+Allegany,004-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,143,0,0,0,143
+Allegany,004-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,36,0,0,0,36
+Allegany,004-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,146,0,0,0,146
+Allegany,004-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,31,0,0,0,31
+Allegany,004-002,State's Attorney,,REP,Michael O. Twigg,165,0,0,0,165
+Allegany,004-002,State's Attorney,,BOT,Other Write-Ins,5,0,0,0,5
+Allegany,004-002,Clerk Circuit Court,,REP,Dawne Lindsey,169,0,0,0,169
+Allegany,004-002,Clerk Circuit Court,,BOT,Other Write-Ins,3,0,0,0,3
+Allegany,004-002,Register of Wills,,REP,Mary Beth Pirolozzi,121,0,0,0,121
+Allegany,004-002,Register of Wills,,DEM,David A. Goad,73,0,0,0,73
+Allegany,004-002,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,004-002,Judge Orphans Court,,REP,Edward C. Crossland,108,0,0,0,108
+Allegany,004-002,Judge Orphans Court,,REP,Al Feldstein,111,0,0,0,111
+Allegany,004-002,Judge Orphans Court,,REP,Donna F. May,137,0,0,0,137
+Allegany,004-002,Judge Orphans Court,,BOT,Other Write-Ins,3,0,0,0,3
+Allegany,004-002,Sheriff,,REP,Craig Robertson,161,0,0,0,161
+Allegany,004-002,Sheriff,,BOT,Other Write-Ins,5,0,0,0,5
+Allegany,004-002,Board of Education,,NON,David A. Bohn,66,0,0,0,66
+Allegany,004-002,Board of Education,,NON,Bob Farrell,77,0,0,0,77
+Allegany,004-002,Board of Education,,NON,Wayne T. Foote,90,0,0,0,90
+Allegany,004-002,Board of Education,,NON,Debra Frank,87,0,0,0,87
+Allegany,004-002,Board of Education,,NON,Nicholas T. Hadley,42,0,0,0,42
+Allegany,004-002,Board of Education,,NON,Carmen B. Jackson,60,0,0,0,60
+Allegany,004-002,Board of Education,,NON,Terry Lynn Kasecamp,67,0,0,0,67
+Allegany,004-002,Board of Education,,NON,Jim Snake Robertson,43,0,0,0,43
+Allegany,004-002,Board of Education,,NON,Other Write-Ins,5,0,0,0,5
+Allegany,004-002,Mayor of Cumberland,CU,NON,Brian K. Grim,59,0,0,0,59
+Allegany,004-002,Mayor of Cumberland,CU,NON,Raymond Morriss,130,0,0,0,130
+Allegany,004-002,Council - City of Cumberland,CU,NON,Seth Bernard,99,0,0,0,99
+Allegany,004-002,Council - City of Cumberland,CU,NON,Richard J. Rock Cioni,85,0,0,0,85
+Allegany,004-002,Council - City of Cumberland,CU,NON,John Michael Fetchero,24,0,0,0,24
+Allegany,004-002,Council - City of Cumberland,CU,NON,Wayne A. Hedrick,63,0,0,0,63
+Allegany,004-002,Council - City of Cumberland,CU,NON,Buck Taylor,28,0,0,0,28
+Allegany,004-002,Council - City of Cumberland,CU,NON,"Sylvester Young, III",11,0,0,0,11
+Allegany,004-003,Governor / Lt. Governor,,REP,Larry Hogan,268,0,0,0,268
+Allegany,004-003,Governor / Lt. Governor,,DEM,Ben Jealous,67,0,0,0,67
+Allegany,004-003,Governor / Lt. Governor,,LIB,Shawn Quinn,6,0,0,0,6
+Allegany,004-003,Governor / Lt. Governor,,GRN,Ian Schlakman,3,0,0,0,3
+Allegany,004-003,Governor / Lt. Governor,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,004-003,Comptroller,,REP,Anjali Reed Phukan,144,0,0,0,144
+Allegany,004-003,Comptroller,,DEM,Peter Franchot,186,0,0,0,186
+Allegany,004-003,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,004-003,Attorney General,,REP,Craig Wolf,203,0,0,0,203
+Allegany,004-003,Attorney General,,DEM,Brian E. Frosh,135,0,0,0,135
+Allegany,004-003,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,004-003,U.S. Senator,,REP,Tony Campbell,178,0,0,0,178
+Allegany,004-003,U.S. Senator,,DEM,Ben Cardin,144,0,0,0,144
+Allegany,004-003,U.S. Senator,,LIB,Arvin Vohra,4,0,0,0,4
+Allegany,004-003,U.S. Senator,,UNF,Neal Simon,16,0,0,0,16
+Allegany,004-003,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Allegany,004-003,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Allegany,004-003,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Allegany,004-003,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,004-003,Representative in Congress,6,REP,Amie Hoeber,191,0,0,0,191
+Allegany,004-003,Representative in Congress,6,DEM,David Trone,142,0,0,0,142
+Allegany,004-003,Representative in Congress,6,LIB,Kevin T. Caldwell,2,0,0,0,2
+Allegany,004-003,Representative in Congress,6,GRN,George Gluck,5,0,0,0,5
+Allegany,004-003,Representative in Congress,6,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,004-003,State Senator,1,REP,George C. Edwards,294,0,0,0,294
+Allegany,004-003,State Senator,1,BOT,Other Write-Ins,5,0,0,0,5
+Allegany,004-003,House of Delegates,01C,REP,Mike McKay,248,0,0,0,248
+Allegany,004-003,House of Delegates,01C,GRN,Daniel DelMonte,80,0,0,0,80
+Allegany,004-003,House of Delegates,01C,BOT,Other Write-Ins,2,0,0,0,2
+Allegany,004-003,County Commissioner,,REP,"Creade Brodie, Jr.",178,0,0,0,178
+Allegany,004-003,County Commissioner,,REP,Dave Caporale,261,0,0,0,261
+Allegany,004-003,County Commissioner,,REP,Jake Shade,205,0,0,0,205
+Allegany,004-003,County Commissioner,,DEM,Darrell Lee Powell,111,0,0,0,111
+Allegany,004-003,County Commissioner,,GRN,Michael Leptic,55,0,0,0,55
+Allegany,004-003,County Commissioner,,GRN,Steve Wollett,31,0,0,0,31
+Allegany,004-003,County Commissioner,,BOT,Other Write-Ins,4,0,0,0,4
+Allegany,004-003,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,275,0,0,0,275
+Allegany,004-003,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,41,0,0,0,41
+Allegany,004-003,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,257,0,0,0,257
+Allegany,004-003,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,40,0,0,0,40
+Allegany,004-003,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,262,0,0,0,262
+Allegany,004-003,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,35,0,0,0,35
+Allegany,004-003,State's Attorney,,REP,Michael O. Twigg,298,0,0,0,298
+Allegany,004-003,State's Attorney,,BOT,Other Write-Ins,5,0,0,0,5
+Allegany,004-003,Clerk Circuit Court,,REP,Dawne Lindsey,293,0,0,0,293
+Allegany,004-003,Clerk Circuit Court,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,004-003,Register of Wills,,REP,Mary Beth Pirolozzi,204,0,0,0,204
+Allegany,004-003,Register of Wills,,DEM,David A. Goad,138,0,0,0,138
+Allegany,004-003,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,004-003,Judge Orphans Court,,REP,Edward C. Crossland,190,0,0,0,190
+Allegany,004-003,Judge Orphans Court,,REP,Al Feldstein,208,0,0,0,208
+Allegany,004-003,Judge Orphans Court,,REP,Donna F. May,238,0,0,0,238
+Allegany,004-003,Judge Orphans Court,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,004-003,Sheriff,,REP,Craig Robertson,304,0,0,0,304
+Allegany,004-003,Sheriff,,BOT,Other Write-Ins,4,0,0,0,4
+Allegany,004-003,Board of Education,,NON,David A. Bohn,155,0,0,0,155
+Allegany,004-003,Board of Education,,NON,Bob Farrell,159,0,0,0,159
+Allegany,004-003,Board of Education,,NON,Wayne T. Foote,176,0,0,0,176
+Allegany,004-003,Board of Education,,NON,Debra Frank,146,0,0,0,146
+Allegany,004-003,Board of Education,,NON,Nicholas T. Hadley,82,0,0,0,82
+Allegany,004-003,Board of Education,,NON,Carmen B. Jackson,91,0,0,0,91
+Allegany,004-003,Board of Education,,NON,Terry Lynn Kasecamp,101,0,0,0,101
+Allegany,004-003,Board of Education,,NON,Jim Snake Robertson,96,0,0,0,96
+Allegany,004-003,Board of Education,,NON,Other Write-Ins,1,0,0,0,1
+Allegany,004-003,Mayor of Cumberland,CU,NON,Brian K. Grim,107,0,0,0,107
+Allegany,004-003,Mayor of Cumberland,CU,NON,Raymond Morriss,217,0,0,0,217
+Allegany,004-003,Council - City of Cumberland,CU,NON,Seth Bernard,206,0,0,0,206
+Allegany,004-003,Council - City of Cumberland,CU,NON,Richard J. Rock Cioni,201,0,0,0,201
+Allegany,004-003,Council - City of Cumberland,CU,NON,John Michael Fetchero,53,0,0,0,53
+Allegany,004-003,Council - City of Cumberland,CU,NON,Wayne A. Hedrick,45,0,0,0,45
+Allegany,004-003,Council - City of Cumberland,CU,NON,Buck Taylor,54,0,0,0,54
+Allegany,004-003,Council - City of Cumberland,CU,NON,"Sylvester Young, III",28,0,0,0,28
+Allegany,004-004,Governor / Lt. Governor,,REP,Larry Hogan,468,0,0,0,468
+Allegany,004-004,Governor / Lt. Governor,,DEM,Ben Jealous,92,0,0,0,92
+Allegany,004-004,Governor / Lt. Governor,,LIB,Shawn Quinn,3,0,0,0,3
+Allegany,004-004,Governor / Lt. Governor,,GRN,Ian Schlakman,6,0,0,0,6
+Allegany,004-004,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,004-004,Comptroller,,REP,Anjali Reed Phukan,256,0,0,0,256
+Allegany,004-004,Comptroller,,DEM,Peter Franchot,279,0,0,0,279
+Allegany,004-004,Comptroller,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,004-004,Attorney General,,REP,Craig Wolf,366,0,0,0,366
+Allegany,004-004,Attorney General,,DEM,Brian E. Frosh,177,0,0,0,177
+Allegany,004-004,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,004-004,U.S. Senator,,REP,Tony Campbell,302,0,0,0,302
+Allegany,004-004,U.S. Senator,,DEM,Ben Cardin,234,0,0,0,234
+Allegany,004-004,U.S. Senator,,LIB,Arvin Vohra,4,0,0,0,4
+Allegany,004-004,U.S. Senator,,UNF,Neal Simon,16,0,0,0,16
+Allegany,004-004,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Allegany,004-004,U.S. Senator,,UNF,Michael B. Puskar,1,0,0,0,1
+Allegany,004-004,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Allegany,004-004,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,004-004,Representative in Congress,6,REP,Amie Hoeber,328,0,0,0,328
+Allegany,004-004,Representative in Congress,6,DEM,David Trone,199,0,0,0,199
+Allegany,004-004,Representative in Congress,6,LIB,Kevin T. Caldwell,10,0,0,0,10
+Allegany,004-004,Representative in Congress,6,GRN,George Gluck,17,0,0,0,17
+Allegany,004-004,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,004-004,State Senator,1,REP,George C. Edwards,489,0,0,0,489
+Allegany,004-004,State Senator,1,BOT,Other Write-Ins,11,0,0,0,11
+Allegany,004-004,House of Delegates,01C,REP,Mike McKay,413,0,0,0,413
+Allegany,004-004,House of Delegates,01C,GRN,Daniel DelMonte,118,0,0,0,118
+Allegany,004-004,House of Delegates,01C,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,004-004,County Commissioner,,REP,"Creade Brodie, Jr.",317,0,0,0,317
+Allegany,004-004,County Commissioner,,REP,Dave Caporale,455,0,0,0,455
+Allegany,004-004,County Commissioner,,REP,Jake Shade,365,0,0,0,365
+Allegany,004-004,County Commissioner,,DEM,Darrell Lee Powell,131,0,0,0,131
+Allegany,004-004,County Commissioner,,GRN,Michael Leptic,107,0,0,0,107
+Allegany,004-004,County Commissioner,,GRN,Steve Wollett,66,0,0,0,66
+Allegany,004-004,County Commissioner,,BOT,Other Write-Ins,4,0,0,0,4
+Allegany,004-004,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,476,0,0,0,476
+Allegany,004-004,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,41,0,0,0,41
+Allegany,004-004,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,425,0,0,0,425
+Allegany,004-004,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,46,0,0,0,46
+Allegany,004-004,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,414,0,0,0,414
+Allegany,004-004,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,49,0,0,0,49
+Allegany,004-004,State's Attorney,,REP,Michael O. Twigg,488,0,0,0,488
+Allegany,004-004,State's Attorney,,BOT,Other Write-Ins,10,0,0,0,10
+Allegany,004-004,Clerk Circuit Court,,REP,Dawne Lindsey,461,0,0,0,461
+Allegany,004-004,Clerk Circuit Court,,BOT,Other Write-Ins,8,0,0,0,8
+Allegany,004-004,Register of Wills,,REP,Mary Beth Pirolozzi,341,0,0,0,341
+Allegany,004-004,Register of Wills,,DEM,David A. Goad,219,0,0,0,219
+Allegany,004-004,Register of Wills,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,004-004,Judge Orphans Court,,REP,Edward C. Crossland,341,0,0,0,341
+Allegany,004-004,Judge Orphans Court,,REP,Al Feldstein,361,0,0,0,361
+Allegany,004-004,Judge Orphans Court,,REP,Donna F. May,372,0,0,0,372
+Allegany,004-004,Judge Orphans Court,,BOT,Other Write-Ins,12,0,0,0,12
+Allegany,004-004,Sheriff,,REP,Craig Robertson,477,0,0,0,477
+Allegany,004-004,Sheriff,,BOT,Other Write-Ins,8,0,0,0,8
+Allegany,004-004,Board of Education,,NON,David A. Bohn,227,0,0,0,227
+Allegany,004-004,Board of Education,,NON,Bob Farrell,250,0,0,0,250
+Allegany,004-004,Board of Education,,NON,Wayne T. Foote,277,0,0,0,277
+Allegany,004-004,Board of Education,,NON,Debra Frank,236,0,0,0,236
+Allegany,004-004,Board of Education,,NON,Nicholas T. Hadley,144,0,0,0,144
+Allegany,004-004,Board of Education,,NON,Carmen B. Jackson,139,0,0,0,139
+Allegany,004-004,Board of Education,,NON,Terry Lynn Kasecamp,155,0,0,0,155
+Allegany,004-004,Board of Education,,NON,Jim Snake Robertson,151,0,0,0,151
+Allegany,004-004,Board of Education,,NON,Other Write-Ins,4,0,0,0,4
+Allegany,004-004,Mayor of Cumberland,CU,NON,Brian K. Grim,188,0,0,0,188
+Allegany,004-004,Mayor of Cumberland,CU,NON,Raymond Morriss,316,0,0,0,316
+Allegany,004-004,Council - City of Cumberland,CU,NON,Seth Bernard,314,0,0,0,314
+Allegany,004-004,Council - City of Cumberland,CU,NON,Richard J. Rock Cioni,339,0,0,0,339
+Allegany,004-004,Council - City of Cumberland,CU,NON,John Michael Fetchero,96,0,0,0,96
+Allegany,004-004,Council - City of Cumberland,CU,NON,Wayne A. Hedrick,72,0,0,0,72
+Allegany,004-004,Council - City of Cumberland,CU,NON,Buck Taylor,49,0,0,0,49
+Allegany,004-004,Council - City of Cumberland,CU,NON,"Sylvester Young, III",23,0,0,0,23
+Allegany,004-005,Governor / Lt. Governor,,REP,Larry Hogan,228,0,0,0,228
+Allegany,004-005,Governor / Lt. Governor,,DEM,Ben Jealous,39,0,0,0,39
+Allegany,004-005,Governor / Lt. Governor,,LIB,Shawn Quinn,2,0,0,0,2
+Allegany,004-005,Governor / Lt. Governor,,GRN,Ian Schlakman,6,0,0,0,6
+Allegany,004-005,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,004-005,Comptroller,,REP,Anjali Reed Phukan,132,0,0,0,132
+Allegany,004-005,Comptroller,,DEM,Peter Franchot,128,0,0,0,128
+Allegany,004-005,Comptroller,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,004-005,Attorney General,,REP,Craig Wolf,179,0,0,0,179
+Allegany,004-005,Attorney General,,DEM,Brian E. Frosh,88,0,0,0,88
+Allegany,004-005,Attorney General,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,004-005,U.S. Senator,,REP,Tony Campbell,166,0,0,0,166
+Allegany,004-005,U.S. Senator,,DEM,Ben Cardin,97,0,0,0,97
+Allegany,004-005,U.S. Senator,,LIB,Arvin Vohra,2,0,0,0,2
+Allegany,004-005,U.S. Senator,,UNF,Neal Simon,5,0,0,0,5
+Allegany,004-005,U.S. Senator,,DEM,Lih Young,1,0,0,0,1
+Allegany,004-005,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Allegany,004-005,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Allegany,004-005,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,004-005,Representative in Congress,6,REP,Amie Hoeber,171,0,0,0,171
+Allegany,004-005,Representative in Congress,6,DEM,David Trone,91,0,0,0,91
+Allegany,004-005,Representative in Congress,6,LIB,Kevin T. Caldwell,8,0,0,0,8
+Allegany,004-005,Representative in Congress,6,GRN,George Gluck,4,0,0,0,4
+Allegany,004-005,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,004-005,State Senator,1,REP,George C. Edwards,229,0,0,0,229
+Allegany,004-005,State Senator,1,BOT,Other Write-Ins,5,0,0,0,5
+Allegany,004-005,House of Delegates,01C,REP,Mike McKay,198,0,0,0,198
+Allegany,004-005,House of Delegates,01C,GRN,Daniel DelMonte,63,0,0,0,63
+Allegany,004-005,House of Delegates,01C,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,004-005,County Commissioner,,REP,"Creade Brodie, Jr.",155,0,0,0,155
+Allegany,004-005,County Commissioner,,REP,Dave Caporale,211,0,0,0,211
+Allegany,004-005,County Commissioner,,REP,Jake Shade,143,0,0,0,143
+Allegany,004-005,County Commissioner,,DEM,Darrell Lee Powell,64,0,0,0,64
+Allegany,004-005,County Commissioner,,GRN,Michael Leptic,40,0,0,0,40
+Allegany,004-005,County Commissioner,,GRN,Steve Wollett,30,0,0,0,30
+Allegany,004-005,County Commissioner,,BOT,Other Write-Ins,2,0,0,0,2
+Allegany,004-005,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,232,0,0,0,232
+Allegany,004-005,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,26,0,0,0,26
+Allegany,004-005,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,213,0,0,0,213
+Allegany,004-005,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,30,0,0,0,30
+Allegany,004-005,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,212,0,0,0,212
+Allegany,004-005,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,28,0,0,0,28
+Allegany,004-005,State's Attorney,,REP,Michael O. Twigg,237,0,0,0,237
+Allegany,004-005,State's Attorney,,BOT,Other Write-Ins,6,0,0,0,6
+Allegany,004-005,Clerk Circuit Court,,REP,Dawne Lindsey,242,0,0,0,242
+Allegany,004-005,Clerk Circuit Court,,BOT,Other Write-Ins,4,0,0,0,4
+Allegany,004-005,Register of Wills,,REP,Mary Beth Pirolozzi,171,0,0,0,171
+Allegany,004-005,Register of Wills,,DEM,David A. Goad,102,0,0,0,102
+Allegany,004-005,Register of Wills,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,004-005,Judge Orphans Court,,REP,Edward C. Crossland,164,0,0,0,164
+Allegany,004-005,Judge Orphans Court,,REP,Al Feldstein,159,0,0,0,159
+Allegany,004-005,Judge Orphans Court,,REP,Donna F. May,187,0,0,0,187
+Allegany,004-005,Judge Orphans Court,,BOT,Other Write-Ins,5,0,0,0,5
+Allegany,004-005,Sheriff,,REP,Craig Robertson,239,0,0,0,239
+Allegany,004-005,Sheriff,,BOT,Other Write-Ins,6,0,0,0,6
+Allegany,004-005,Board of Education,,NON,David A. Bohn,108,0,0,0,108
+Allegany,004-005,Board of Education,,NON,Bob Farrell,98,0,0,0,98
+Allegany,004-005,Board of Education,,NON,Wayne T. Foote,132,0,0,0,132
+Allegany,004-005,Board of Education,,NON,Debra Frank,100,0,0,0,100
+Allegany,004-005,Board of Education,,NON,Nicholas T. Hadley,54,0,0,0,54
+Allegany,004-005,Board of Education,,NON,Carmen B. Jackson,57,0,0,0,57
+Allegany,004-005,Board of Education,,NON,Terry Lynn Kasecamp,73,0,0,0,73
+Allegany,004-005,Board of Education,,NON,Jim Snake Robertson,76,0,0,0,76
+Allegany,004-005,Board of Education,,NON,Other Write-Ins,1,0,0,0,1
+Allegany,004-005,Mayor of Cumberland,CU,NON,Brian K. Grim,109,0,0,0,109
+Allegany,004-005,Mayor of Cumberland,CU,NON,Raymond Morriss,153,0,0,0,153
+Allegany,004-005,Council - City of Cumberland,CU,NON,Seth Bernard,137,0,0,0,137
+Allegany,004-005,Council - City of Cumberland,CU,NON,Richard J. Rock Cioni,147,0,0,0,147
+Allegany,004-005,Council - City of Cumberland,CU,NON,John Michael Fetchero,42,0,0,0,42
+Allegany,004-005,Council - City of Cumberland,CU,NON,Wayne A. Hedrick,43,0,0,0,43
+Allegany,004-005,Council - City of Cumberland,CU,NON,Buck Taylor,56,0,0,0,56
+Allegany,004-005,Council - City of Cumberland,CU,NON,"Sylvester Young, III",6,0,0,0,6
+Allegany,004-008,Governor / Lt. Governor,,REP,Larry Hogan,370,0,0,0,370
+Allegany,004-008,Governor / Lt. Governor,,DEM,Ben Jealous,68,0,0,0,68
+Allegany,004-008,Governor / Lt. Governor,,LIB,Shawn Quinn,3,0,0,0,3
+Allegany,004-008,Governor / Lt. Governor,,GRN,Ian Schlakman,3,0,0,0,3
+Allegany,004-008,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,004-008,Comptroller,,REP,Anjali Reed Phukan,179,0,0,0,179
+Allegany,004-008,Comptroller,,DEM,Peter Franchot,244,0,0,0,244
+Allegany,004-008,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,004-008,Attorney General,,REP,Craig Wolf,278,0,0,0,278
+Allegany,004-008,Attorney General,,DEM,Brian E. Frosh,152,0,0,0,152
+Allegany,004-008,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,004-008,U.S. Senator,,REP,Tony Campbell,242,0,0,0,242
+Allegany,004-008,U.S. Senator,,DEM,Ben Cardin,186,0,0,0,186
+Allegany,004-008,U.S. Senator,,LIB,Arvin Vohra,3,0,0,0,3
+Allegany,004-008,U.S. Senator,,UNF,Neal Simon,7,0,0,0,7
+Allegany,004-008,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Allegany,004-008,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Allegany,004-008,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Allegany,004-008,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,004-008,Representative in Congress,6,REP,Amie Hoeber,256,0,0,0,256
+Allegany,004-008,Representative in Congress,6,DEM,David Trone,166,0,0,0,166
+Allegany,004-008,Representative in Congress,6,LIB,Kevin T. Caldwell,10,0,0,0,10
+Allegany,004-008,Representative in Congress,6,GRN,George Gluck,6,0,0,0,6
+Allegany,004-008,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,004-008,State Senator,1,REP,George C. Edwards,372,0,0,0,372
+Allegany,004-008,State Senator,1,BOT,Other Write-Ins,8,0,0,0,8
+Allegany,004-008,House of Delegates,01C,REP,Mike McKay,332,0,0,0,332
+Allegany,004-008,House of Delegates,01C,GRN,Daniel DelMonte,98,0,0,0,98
+Allegany,004-008,House of Delegates,01C,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,004-008,County Commissioner,,REP,"Creade Brodie, Jr.",246,0,0,0,246
+Allegany,004-008,County Commissioner,,REP,Dave Caporale,337,0,0,0,337
+Allegany,004-008,County Commissioner,,REP,Jake Shade,256,0,0,0,256
+Allegany,004-008,County Commissioner,,DEM,Darrell Lee Powell,109,0,0,0,109
+Allegany,004-008,County Commissioner,,GRN,Michael Leptic,75,0,0,0,75
+Allegany,004-008,County Commissioner,,GRN,Steve Wollett,46,0,0,0,46
+Allegany,004-008,County Commissioner,,BOT,Other Write-Ins,5,0,0,0,5
+Allegany,004-008,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,362,0,0,0,362
+Allegany,004-008,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,45,0,0,0,45
+Allegany,004-008,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,346,0,0,0,346
+Allegany,004-008,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,37,0,0,0,37
+Allegany,004-008,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,337,0,0,0,337
+Allegany,004-008,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,40,0,0,0,40
+Allegany,004-008,State's Attorney,,REP,Michael O. Twigg,378,0,0,0,378
+Allegany,004-008,State's Attorney,,BOT,Other Write-Ins,5,0,0,0,5
+Allegany,004-008,Clerk Circuit Court,,REP,Dawne Lindsey,390,0,0,0,390
+Allegany,004-008,Clerk Circuit Court,,BOT,Other Write-Ins,5,0,0,0,5
+Allegany,004-008,Register of Wills,,REP,Mary Beth Pirolozzi,265,0,0,0,265
+Allegany,004-008,Register of Wills,,DEM,David A. Goad,176,0,0,0,176
+Allegany,004-008,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,004-008,Judge Orphans Court,,REP,Edward C. Crossland,261,0,0,0,261
+Allegany,004-008,Judge Orphans Court,,REP,Al Feldstein,253,0,0,0,253
+Allegany,004-008,Judge Orphans Court,,REP,Donna F. May,273,0,0,0,273
+Allegany,004-008,Judge Orphans Court,,BOT,Other Write-Ins,11,0,0,0,11
+Allegany,004-008,Sheriff,,REP,Craig Robertson,386,0,0,0,386
+Allegany,004-008,Sheriff,,BOT,Other Write-Ins,7,0,0,0,7
+Allegany,004-008,Board of Education,,NON,David A. Bohn,170,0,0,0,170
+Allegany,004-008,Board of Education,,NON,Bob Farrell,166,0,0,0,166
+Allegany,004-008,Board of Education,,NON,Wayne T. Foote,204,0,0,0,204
+Allegany,004-008,Board of Education,,NON,Debra Frank,186,0,0,0,186
+Allegany,004-008,Board of Education,,NON,Nicholas T. Hadley,116,0,0,0,116
+Allegany,004-008,Board of Education,,NON,Carmen B. Jackson,129,0,0,0,129
+Allegany,004-008,Board of Education,,NON,Terry Lynn Kasecamp,132,0,0,0,132
+Allegany,004-008,Board of Education,,NON,Jim Snake Robertson,124,0,0,0,124
+Allegany,004-008,Board of Education,,NON,Other Write-Ins,2,0,0,0,2
+Allegany,004-008,Mayor of Cumberland,CU,NON,Brian K. Grim,151,0,0,0,151
+Allegany,004-008,Mayor of Cumberland,CU,NON,Raymond Morriss,272,0,0,0,272
+Allegany,004-008,Council - City of Cumberland,CU,NON,Seth Bernard,233,0,0,0,233
+Allegany,004-008,Council - City of Cumberland,CU,NON,Richard J. Rock Cioni,242,0,0,0,242
+Allegany,004-008,Council - City of Cumberland,CU,NON,John Michael Fetchero,73,0,0,0,73
+Allegany,004-008,Council - City of Cumberland,CU,NON,Wayne A. Hedrick,78,0,0,0,78
+Allegany,004-008,Council - City of Cumberland,CU,NON,Buck Taylor,67,0,0,0,67
+Allegany,004-008,Council - City of Cumberland,CU,NON,"Sylvester Young, III",19,0,0,0,19
+Allegany,005-004,Governor / Lt. Governor,,REP,Larry Hogan,333,0,0,0,333
+Allegany,005-004,Governor / Lt. Governor,,DEM,Ben Jealous,98,0,0,0,98
+Allegany,005-004,Governor / Lt. Governor,,LIB,Shawn Quinn,1,0,0,0,1
+Allegany,005-004,Governor / Lt. Governor,,GRN,Ian Schlakman,6,0,0,0,6
+Allegany,005-004,Governor / Lt. Governor,,BOT,Other Write-Ins,2,0,0,0,2
+Allegany,005-004,Comptroller,,REP,Anjali Reed Phukan,173,0,0,0,173
+Allegany,005-004,Comptroller,,DEM,Peter Franchot,246,0,0,0,246
+Allegany,005-004,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,005-004,Attorney General,,REP,Craig Wolf,262,0,0,0,262
+Allegany,005-004,Attorney General,,DEM,Brian E. Frosh,165,0,0,0,165
+Allegany,005-004,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,005-004,U.S. Senator,,REP,Tony Campbell,216,0,0,0,216
+Allegany,005-004,U.S. Senator,,DEM,Ben Cardin,193,0,0,0,193
+Allegany,005-004,U.S. Senator,,LIB,Arvin Vohra,7,0,0,0,7
+Allegany,005-004,U.S. Senator,,UNF,Neal Simon,14,0,0,0,14
+Allegany,005-004,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Allegany,005-004,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Allegany,005-004,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Allegany,005-004,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,005-004,Representative in Congress,6,REP,Amie Hoeber,238,0,0,0,238
+Allegany,005-004,Representative in Congress,6,DEM,David Trone,167,0,0,0,167
+Allegany,005-004,Representative in Congress,6,LIB,Kevin T. Caldwell,12,0,0,0,12
+Allegany,005-004,Representative in Congress,6,GRN,George Gluck,9,0,0,0,9
+Allegany,005-004,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,005-004,State Senator,1,REP,George C. Edwards,354,0,0,0,354
+Allegany,005-004,State Senator,1,BOT,Other Write-Ins,8,0,0,0,8
+Allegany,005-004,House of Delegates,01B,REP,Jason C. Buckel,238,0,0,0,238
+Allegany,005-004,House of Delegates,01B,DEM,Penny Lyn Walker,193,0,0,0,193
+Allegany,005-004,House of Delegates,01B,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,005-004,County Commissioner,,REP,"Creade Brodie, Jr.",223,0,0,0,223
+Allegany,005-004,County Commissioner,,REP,Dave Caporale,332,0,0,0,332
+Allegany,005-004,County Commissioner,,REP,Jake Shade,266,0,0,0,266
+Allegany,005-004,County Commissioner,,DEM,Darrell Lee Powell,124,0,0,0,124
+Allegany,005-004,County Commissioner,,GRN,Michael Leptic,87,0,0,0,87
+Allegany,005-004,County Commissioner,,GRN,Steve Wollett,59,0,0,0,59
+Allegany,005-004,County Commissioner,,BOT,Other Write-Ins,3,0,0,0,3
+Allegany,005-004,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,356,0,0,0,356
+Allegany,005-004,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,48,0,0,0,48
+Allegany,005-004,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,333,0,0,0,333
+Allegany,005-004,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,48,0,0,0,48
+Allegany,005-004,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,332,0,0,0,332
+Allegany,005-004,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,44,0,0,0,44
+Allegany,005-004,State's Attorney,,REP,Michael O. Twigg,368,0,0,0,368
+Allegany,005-004,State's Attorney,,BOT,Other Write-Ins,7,0,0,0,7
+Allegany,005-004,Clerk Circuit Court,,REP,Dawne Lindsey,371,0,0,0,371
+Allegany,005-004,Clerk Circuit Court,,BOT,Other Write-Ins,7,0,0,0,7
+Allegany,005-004,Register of Wills,,REP,Mary Beth Pirolozzi,289,0,0,0,289
+Allegany,005-004,Register of Wills,,DEM,David A. Goad,142,0,0,0,142
+Allegany,005-004,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,005-004,Judge Orphans Court,,REP,Edward C. Crossland,269,0,0,0,269
+Allegany,005-004,Judge Orphans Court,,REP,Al Feldstein,286,0,0,0,286
+Allegany,005-004,Judge Orphans Court,,REP,Donna F. May,288,0,0,0,288
+Allegany,005-004,Judge Orphans Court,,BOT,Other Write-Ins,6,0,0,0,6
+Allegany,005-004,Sheriff,,REP,Craig Robertson,363,0,0,0,363
+Allegany,005-004,Sheriff,,BOT,Other Write-Ins,9,0,0,0,9
+Allegany,005-004,Board of Education,,NON,David A. Bohn,160,0,0,0,160
+Allegany,005-004,Board of Education,,NON,Bob Farrell,166,0,0,0,166
+Allegany,005-004,Board of Education,,NON,Wayne T. Foote,174,0,0,0,174
+Allegany,005-004,Board of Education,,NON,Debra Frank,208,0,0,0,208
+Allegany,005-004,Board of Education,,NON,Nicholas T. Hadley,145,0,0,0,145
+Allegany,005-004,Board of Education,,NON,Carmen B. Jackson,129,0,0,0,129
+Allegany,005-004,Board of Education,,NON,Terry Lynn Kasecamp,131,0,0,0,131
+Allegany,005-004,Board of Education,,NON,Jim Snake Robertson,104,0,0,0,104
+Allegany,005-004,Board of Education,,NON,Other Write-Ins,1,0,0,0,1
+Allegany,005-004,Mayor of Cumberland,CU,NON,Brian K. Grim,125,0,0,0,125
+Allegany,005-004,Mayor of Cumberland,CU,NON,Raymond Morriss,252,0,0,0,252
+Allegany,005-004,Council - City of Cumberland,CU,NON,Seth Bernard,194,0,0,0,194
+Allegany,005-004,Council - City of Cumberland,CU,NON,Richard J. Rock Cioni,253,0,0,0,253
+Allegany,005-004,Council - City of Cumberland,CU,NON,John Michael Fetchero,76,0,0,0,76
+Allegany,005-004,Council - City of Cumberland,CU,NON,Wayne A. Hedrick,68,0,0,0,68
+Allegany,005-004,Council - City of Cumberland,CU,NON,Buck Taylor,72,0,0,0,72
+Allegany,005-004,Council - City of Cumberland,CU,NON,"Sylvester Young, III",15,0,0,0,15
+Allegany,005-006,Governor / Lt. Governor,,REP,Larry Hogan,173,0,0,0,173
+Allegany,005-006,Governor / Lt. Governor,,DEM,Ben Jealous,31,0,0,0,31
+Allegany,005-006,Governor / Lt. Governor,,LIB,Shawn Quinn,0,0,0,0,0
+Allegany,005-006,Governor / Lt. Governor,,GRN,Ian Schlakman,0,0,0,0,0
+Allegany,005-006,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,005-006,Comptroller,,REP,Anjali Reed Phukan,113,0,0,0,113
+Allegany,005-006,Comptroller,,DEM,Peter Franchot,90,0,0,0,90
+Allegany,005-006,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,005-006,Attorney General,,REP,Craig Wolf,152,0,0,0,152
+Allegany,005-006,Attorney General,,DEM,Brian E. Frosh,55,0,0,0,55
+Allegany,005-006,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,005-006,U.S. Senator,,REP,Tony Campbell,138,0,0,0,138
+Allegany,005-006,U.S. Senator,,DEM,Ben Cardin,64,0,0,0,64
+Allegany,005-006,U.S. Senator,,LIB,Arvin Vohra,1,0,0,0,1
+Allegany,005-006,U.S. Senator,,UNF,Neal Simon,4,0,0,0,4
+Allegany,005-006,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Allegany,005-006,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Allegany,005-006,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Allegany,005-006,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,005-006,Representative in Congress,6,REP,Amie Hoeber,145,0,0,0,145
+Allegany,005-006,Representative in Congress,6,DEM,David Trone,57,0,0,0,57
+Allegany,005-006,Representative in Congress,6,LIB,Kevin T. Caldwell,2,0,0,0,2
+Allegany,005-006,Representative in Congress,6,GRN,George Gluck,3,0,0,0,3
+Allegany,005-006,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,005-006,State Senator,1,REP,George C. Edwards,180,0,0,0,180
+Allegany,005-006,State Senator,1,BOT,Other Write-Ins,3,0,0,0,3
+Allegany,005-006,House of Delegates,01B,REP,Jason C. Buckel,141,0,0,0,141
+Allegany,005-006,House of Delegates,01B,DEM,Penny Lyn Walker,63,0,0,0,63
+Allegany,005-006,House of Delegates,01B,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,005-006,County Commissioner,,REP,"Creade Brodie, Jr.",137,0,0,0,137
+Allegany,005-006,County Commissioner,,REP,Dave Caporale,166,0,0,0,166
+Allegany,005-006,County Commissioner,,REP,Jake Shade,143,0,0,0,143
+Allegany,005-006,County Commissioner,,DEM,Darrell Lee Powell,39,0,0,0,39
+Allegany,005-006,County Commissioner,,GRN,Michael Leptic,28,0,0,0,28
+Allegany,005-006,County Commissioner,,GRN,Steve Wollett,21,0,0,0,21
+Allegany,005-006,County Commissioner,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,005-006,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,177,0,0,0,177
+Allegany,005-006,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,14,0,0,0,14
+Allegany,005-006,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,164,0,0,0,164
+Allegany,005-006,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,18,0,0,0,18
+Allegany,005-006,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,165,0,0,0,165
+Allegany,005-006,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,16,0,0,0,16
+Allegany,005-006,State's Attorney,,REP,Michael O. Twigg,183,0,0,0,183
+Allegany,005-006,State's Attorney,,BOT,Other Write-Ins,3,0,0,0,3
+Allegany,005-006,Clerk Circuit Court,,REP,Dawne Lindsey,188,0,0,0,188
+Allegany,005-006,Clerk Circuit Court,,BOT,Other Write-Ins,4,0,0,0,4
+Allegany,005-006,Register of Wills,,REP,Mary Beth Pirolozzi,138,0,0,0,138
+Allegany,005-006,Register of Wills,,DEM,David A. Goad,68,0,0,0,68
+Allegany,005-006,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,005-006,Judge Orphans Court,,REP,Edward C. Crossland,138,0,0,0,138
+Allegany,005-006,Judge Orphans Court,,REP,Al Feldstein,129,0,0,0,129
+Allegany,005-006,Judge Orphans Court,,REP,Donna F. May,150,0,0,0,150
+Allegany,005-006,Judge Orphans Court,,BOT,Other Write-Ins,2,0,0,0,2
+Allegany,005-006,Sheriff,,REP,Craig Robertson,186,0,0,0,186
+Allegany,005-006,Sheriff,,BOT,Other Write-Ins,4,0,0,0,4
+Allegany,005-006,Board of Education,,NON,David A. Bohn,112,0,0,0,112
+Allegany,005-006,Board of Education,,NON,Bob Farrell,117,0,0,0,117
+Allegany,005-006,Board of Education,,NON,Wayne T. Foote,117,0,0,0,117
+Allegany,005-006,Board of Education,,NON,Debra Frank,80,0,0,0,80
+Allegany,005-006,Board of Education,,NON,Nicholas T. Hadley,52,0,0,0,52
+Allegany,005-006,Board of Education,,NON,Carmen B. Jackson,46,0,0,0,46
+Allegany,005-006,Board of Education,,NON,Terry Lynn Kasecamp,51,0,0,0,51
+Allegany,005-006,Board of Education,,NON,Jim Snake Robertson,57,0,0,0,57
+Allegany,005-006,Board of Education,,NON,Other Write-Ins,0,0,0,0,0
+Allegany,006-001,Governor / Lt. Governor,,REP,Larry Hogan,357,0,0,0,357
+Allegany,006-001,Governor / Lt. Governor,,DEM,Ben Jealous,114,0,0,0,114
+Allegany,006-001,Governor / Lt. Governor,,LIB,Shawn Quinn,6,0,0,0,6
+Allegany,006-001,Governor / Lt. Governor,,GRN,Ian Schlakman,7,0,0,0,7
+Allegany,006-001,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,006-001,Comptroller,,REP,Anjali Reed Phukan,157,0,0,0,157
+Allegany,006-001,Comptroller,,DEM,Peter Franchot,306,0,0,0,306
+Allegany,006-001,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,006-001,Attorney General,,REP,Craig Wolf,264,0,0,0,264
+Allegany,006-001,Attorney General,,DEM,Brian E. Frosh,206,0,0,0,206
+Allegany,006-001,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,006-001,U.S. Senator,,REP,Tony Campbell,198,0,0,0,198
+Allegany,006-001,U.S. Senator,,DEM,Ben Cardin,251,0,0,0,251
+Allegany,006-001,U.S. Senator,,LIB,Arvin Vohra,9,0,0,0,9
+Allegany,006-001,U.S. Senator,,UNF,Neal Simon,22,0,0,0,22
+Allegany,006-001,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Allegany,006-001,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Allegany,006-001,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Allegany,006-001,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,006-001,Representative in Congress,6,REP,Amie Hoeber,236,0,0,0,236
+Allegany,006-001,Representative in Congress,6,DEM,David Trone,220,0,0,0,220
+Allegany,006-001,Representative in Congress,6,LIB,Kevin T. Caldwell,13,0,0,0,13
+Allegany,006-001,Representative in Congress,6,GRN,George Gluck,11,0,0,0,11
+Allegany,006-001,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,006-001,State Senator,1,REP,George C. Edwards,364,0,0,0,364
+Allegany,006-001,State Senator,1,BOT,Other Write-Ins,14,0,0,0,14
+Allegany,006-001,House of Delegates,01C,REP,Mike McKay,303,0,0,0,303
+Allegany,006-001,House of Delegates,01C,GRN,Daniel DelMonte,140,0,0,0,140
+Allegany,006-001,House of Delegates,01C,BOT,Other Write-Ins,3,0,0,0,3
+Allegany,006-001,County Commissioner,,REP,"Creade Brodie, Jr.",214,0,0,0,214
+Allegany,006-001,County Commissioner,,REP,Dave Caporale,331,0,0,0,331
+Allegany,006-001,County Commissioner,,REP,Jake Shade,279,0,0,0,279
+Allegany,006-001,County Commissioner,,DEM,Darrell Lee Powell,155,0,0,0,155
+Allegany,006-001,County Commissioner,,GRN,Michael Leptic,125,0,0,0,125
+Allegany,006-001,County Commissioner,,GRN,Steve Wollett,86,0,0,0,86
+Allegany,006-001,County Commissioner,,BOT,Other Write-Ins,5,0,0,0,5
+Allegany,006-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,393,0,0,0,393
+Allegany,006-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,41,0,0,0,41
+Allegany,006-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,342,0,0,0,342
+Allegany,006-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,53,0,0,0,53
+Allegany,006-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,339,0,0,0,339
+Allegany,006-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,51,0,0,0,51
+Allegany,006-001,State's Attorney,,REP,Michael O. Twigg,384,0,0,0,384
+Allegany,006-001,State's Attorney,,BOT,Other Write-Ins,5,0,0,0,5
+Allegany,006-001,Clerk Circuit Court,,REP,Dawne Lindsey,378,0,0,0,378
+Allegany,006-001,Clerk Circuit Court,,BOT,Other Write-Ins,6,0,0,0,6
+Allegany,006-001,Register of Wills,,REP,Mary Beth Pirolozzi,312,0,0,0,312
+Allegany,006-001,Register of Wills,,DEM,David A. Goad,159,0,0,0,159
+Allegany,006-001,Register of Wills,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,006-001,Judge Orphans Court,,REP,Edward C. Crossland,242,0,0,0,242
+Allegany,006-001,Judge Orphans Court,,REP,Al Feldstein,326,0,0,0,326
+Allegany,006-001,Judge Orphans Court,,REP,Donna F. May,278,0,0,0,278
+Allegany,006-001,Judge Orphans Court,,BOT,Other Write-Ins,7,0,0,0,7
+Allegany,006-001,Sheriff,,REP,Craig Robertson,372,0,0,0,372
+Allegany,006-001,Sheriff,,BOT,Other Write-Ins,7,0,0,0,7
+Allegany,006-001,Board of Education,,NON,David A. Bohn,130,0,0,0,130
+Allegany,006-001,Board of Education,,NON,Bob Farrell,133,0,0,0,133
+Allegany,006-001,Board of Education,,NON,Wayne T. Foote,125,0,0,0,125
+Allegany,006-001,Board of Education,,NON,Debra Frank,303,0,0,0,303
+Allegany,006-001,Board of Education,,NON,Nicholas T. Hadley,162,0,0,0,162
+Allegany,006-001,Board of Education,,NON,Carmen B. Jackson,206,0,0,0,206
+Allegany,006-001,Board of Education,,NON,Terry Lynn Kasecamp,167,0,0,0,167
+Allegany,006-001,Board of Education,,NON,Jim Snake Robertson,115,0,0,0,115
+Allegany,006-001,Board of Education,,NON,Other Write-Ins,7,0,0,0,7
+Allegany,006-001,Mayor of Cumberland,CU,NON,Brian K. Grim,119,0,0,0,119
+Allegany,006-001,Mayor of Cumberland,CU,NON,Raymond Morriss,329,0,0,0,329
+Allegany,006-001,Council - City of Cumberland,CU,NON,Seth Bernard,267,0,0,0,267
+Allegany,006-001,Council - City of Cumberland,CU,NON,Richard J. Rock Cioni,299,0,0,0,299
+Allegany,006-001,Council - City of Cumberland,CU,NON,John Michael Fetchero,128,0,0,0,128
+Allegany,006-001,Council - City of Cumberland,CU,NON,Wayne A. Hedrick,50,0,0,0,50
+Allegany,006-001,Council - City of Cumberland,CU,NON,Buck Taylor,37,0,0,0,37
+Allegany,006-001,Council - City of Cumberland,CU,NON,"Sylvester Young, III",17,0,0,0,17
+Allegany,006-003,Governor / Lt. Governor,,REP,Larry Hogan,171,0,0,0,171
+Allegany,006-003,Governor / Lt. Governor,,DEM,Ben Jealous,41,0,0,0,41
+Allegany,006-003,Governor / Lt. Governor,,LIB,Shawn Quinn,5,0,0,0,5
+Allegany,006-003,Governor / Lt. Governor,,GRN,Ian Schlakman,0,0,0,0,0
+Allegany,006-003,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,006-003,Comptroller,,REP,Anjali Reed Phukan,90,0,0,0,90
+Allegany,006-003,Comptroller,,DEM,Peter Franchot,118,0,0,0,118
+Allegany,006-003,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,006-003,Attorney General,,REP,Craig Wolf,132,0,0,0,132
+Allegany,006-003,Attorney General,,DEM,Brian E. Frosh,82,0,0,0,82
+Allegany,006-003,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,006-003,U.S. Senator,,REP,Tony Campbell,107,0,0,0,107
+Allegany,006-003,U.S. Senator,,DEM,Ben Cardin,95,0,0,0,95
+Allegany,006-003,U.S. Senator,,LIB,Arvin Vohra,4,0,0,0,4
+Allegany,006-003,U.S. Senator,,UNF,Neal Simon,7,0,0,0,7
+Allegany,006-003,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Allegany,006-003,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Allegany,006-003,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Allegany,006-003,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,006-003,Representative in Congress,6,REP,Amie Hoeber,114,0,0,0,114
+Allegany,006-003,Representative in Congress,6,DEM,David Trone,88,0,0,0,88
+Allegany,006-003,Representative in Congress,6,LIB,Kevin T. Caldwell,7,0,0,0,7
+Allegany,006-003,Representative in Congress,6,GRN,George Gluck,3,0,0,0,3
+Allegany,006-003,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,006-003,State Senator,1,REP,George C. Edwards,184,0,0,0,184
+Allegany,006-003,State Senator,1,BOT,Other Write-Ins,3,0,0,0,3
+Allegany,006-003,House of Delegates,01C,REP,Mike McKay,146,0,0,0,146
+Allegany,006-003,House of Delegates,01C,GRN,Daniel DelMonte,61,0,0,0,61
+Allegany,006-003,House of Delegates,01C,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,006-003,County Commissioner,,REP,"Creade Brodie, Jr.",105,0,0,0,105
+Allegany,006-003,County Commissioner,,REP,Dave Caporale,156,0,0,0,156
+Allegany,006-003,County Commissioner,,REP,Jake Shade,124,0,0,0,124
+Allegany,006-003,County Commissioner,,DEM,Darrell Lee Powell,69,0,0,0,69
+Allegany,006-003,County Commissioner,,GRN,Michael Leptic,51,0,0,0,51
+Allegany,006-003,County Commissioner,,GRN,Steve Wollett,35,0,0,0,35
+Allegany,006-003,County Commissioner,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,006-003,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,186,0,0,0,186
+Allegany,006-003,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,16,0,0,0,16
+Allegany,006-003,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,173,0,0,0,173
+Allegany,006-003,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,20,0,0,0,20
+Allegany,006-003,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,167,0,0,0,167
+Allegany,006-003,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,25,0,0,0,25
+Allegany,006-003,State's Attorney,,REP,Michael O. Twigg,191,0,0,0,191
+Allegany,006-003,State's Attorney,,BOT,Other Write-Ins,5,0,0,0,5
+Allegany,006-003,Clerk Circuit Court,,REP,Dawne Lindsey,186,0,0,0,186
+Allegany,006-003,Clerk Circuit Court,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,006-003,Register of Wills,,REP,Mary Beth Pirolozzi,139,0,0,0,139
+Allegany,006-003,Register of Wills,,DEM,David A. Goad,73,0,0,0,73
+Allegany,006-003,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,006-003,Judge Orphans Court,,REP,Edward C. Crossland,130,0,0,0,130
+Allegany,006-003,Judge Orphans Court,,REP,Al Feldstein,151,0,0,0,151
+Allegany,006-003,Judge Orphans Court,,REP,Donna F. May,136,0,0,0,136
+Allegany,006-003,Judge Orphans Court,,BOT,Other Write-Ins,7,0,0,0,7
+Allegany,006-003,Sheriff,,REP,Craig Robertson,196,0,0,0,196
+Allegany,006-003,Sheriff,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,006-003,Board of Education,,NON,David A. Bohn,63,0,0,0,63
+Allegany,006-003,Board of Education,,NON,Bob Farrell,76,0,0,0,76
+Allegany,006-003,Board of Education,,NON,Wayne T. Foote,67,0,0,0,67
+Allegany,006-003,Board of Education,,NON,Debra Frank,116,0,0,0,116
+Allegany,006-003,Board of Education,,NON,Nicholas T. Hadley,75,0,0,0,75
+Allegany,006-003,Board of Education,,NON,Carmen B. Jackson,83,0,0,0,83
+Allegany,006-003,Board of Education,,NON,Terry Lynn Kasecamp,75,0,0,0,75
+Allegany,006-003,Board of Education,,NON,Jim Snake Robertson,67,0,0,0,67
+Allegany,006-003,Board of Education,,NON,Other Write-Ins,1,0,0,0,1
+Allegany,006-003,Mayor of Cumberland,CU,NON,Brian K. Grim,80,0,0,0,80
+Allegany,006-003,Mayor of Cumberland,CU,NON,Raymond Morriss,128,0,0,0,128
+Allegany,006-003,Council - City of Cumberland,CU,NON,Seth Bernard,100,0,0,0,100
+Allegany,006-003,Council - City of Cumberland,CU,NON,Richard J. Rock Cioni,145,0,0,0,145
+Allegany,006-003,Council - City of Cumberland,CU,NON,John Michael Fetchero,39,0,0,0,39
+Allegany,006-003,Council - City of Cumberland,CU,NON,Wayne A. Hedrick,31,0,0,0,31
+Allegany,006-003,Council - City of Cumberland,CU,NON,Buck Taylor,45,0,0,0,45
+Allegany,006-003,Council - City of Cumberland,CU,NON,"Sylvester Young, III",4,0,0,0,4
+Allegany,006-005,Governor / Lt. Governor,,REP,Larry Hogan,322,0,0,0,322
+Allegany,006-005,Governor / Lt. Governor,,DEM,Ben Jealous,90,0,0,0,90
+Allegany,006-005,Governor / Lt. Governor,,LIB,Shawn Quinn,3,0,0,0,3
+Allegany,006-005,Governor / Lt. Governor,,GRN,Ian Schlakman,2,0,0,0,2
+Allegany,006-005,Governor / Lt. Governor,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,006-005,Comptroller,,REP,Anjali Reed Phukan,173,0,0,0,173
+Allegany,006-005,Comptroller,,DEM,Peter Franchot,230,0,0,0,230
+Allegany,006-005,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,006-005,Attorney General,,REP,Craig Wolf,247,0,0,0,247
+Allegany,006-005,Attorney General,,DEM,Brian E. Frosh,154,0,0,0,154
+Allegany,006-005,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,006-005,U.S. Senator,,REP,Tony Campbell,197,0,0,0,197
+Allegany,006-005,U.S. Senator,,DEM,Ben Cardin,186,0,0,0,186
+Allegany,006-005,U.S. Senator,,LIB,Arvin Vohra,5,0,0,0,5
+Allegany,006-005,U.S. Senator,,UNF,Neal Simon,16,0,0,0,16
+Allegany,006-005,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Allegany,006-005,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Allegany,006-005,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Allegany,006-005,U.S. Senator,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,006-005,Representative in Congress,6,REP,Amie Hoeber,233,0,0,0,233
+Allegany,006-005,Representative in Congress,6,DEM,David Trone,166,0,0,0,166
+Allegany,006-005,Representative in Congress,6,LIB,Kevin T. Caldwell,6,0,0,0,6
+Allegany,006-005,Representative in Congress,6,GRN,George Gluck,4,0,0,0,4
+Allegany,006-005,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,006-005,State Senator,1,REP,George C. Edwards,332,0,0,0,332
+Allegany,006-005,State Senator,1,BOT,Other Write-Ins,11,0,0,0,11
+Allegany,006-005,House of Delegates,01C,REP,Mike McKay,271,0,0,0,271
+Allegany,006-005,House of Delegates,01C,GRN,Daniel DelMonte,117,0,0,0,117
+Allegany,006-005,House of Delegates,01C,BOT,Other Write-Ins,3,0,0,0,3
+Allegany,006-005,County Commissioner,,REP,"Creade Brodie, Jr.",208,0,0,0,208
+Allegany,006-005,County Commissioner,,REP,Dave Caporale,291,0,0,0,291
+Allegany,006-005,County Commissioner,,REP,Jake Shade,277,0,0,0,277
+Allegany,006-005,County Commissioner,,DEM,Darrell Lee Powell,118,0,0,0,118
+Allegany,006-005,County Commissioner,,GRN,Michael Leptic,86,0,0,0,86
+Allegany,006-005,County Commissioner,,GRN,Steve Wollett,52,0,0,0,52
+Allegany,006-005,County Commissioner,,BOT,Other Write-Ins,2,0,0,0,2
+Allegany,006-005,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,354,0,0,0,354
+Allegany,006-005,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,32,0,0,0,32
+Allegany,006-005,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,305,0,0,0,305
+Allegany,006-005,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,39,0,0,0,39
+Allegany,006-005,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,302,0,0,0,302
+Allegany,006-005,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,38,0,0,0,38
+Allegany,006-005,State's Attorney,,REP,Michael O. Twigg,337,0,0,0,337
+Allegany,006-005,State's Attorney,,BOT,Other Write-Ins,9,0,0,0,9
+Allegany,006-005,Clerk Circuit Court,,REP,Dawne Lindsey,334,0,0,0,334
+Allegany,006-005,Clerk Circuit Court,,BOT,Other Write-Ins,10,0,0,0,10
+Allegany,006-005,Register of Wills,,REP,Mary Beth Pirolozzi,277,0,0,0,277
+Allegany,006-005,Register of Wills,,DEM,David A. Goad,130,0,0,0,130
+Allegany,006-005,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,006-005,Judge Orphans Court,,REP,Edward C. Crossland,251,0,0,0,251
+Allegany,006-005,Judge Orphans Court,,REP,Al Feldstein,260,0,0,0,260
+Allegany,006-005,Judge Orphans Court,,REP,Donna F. May,238,0,0,0,238
+Allegany,006-005,Judge Orphans Court,,BOT,Other Write-Ins,9,0,0,0,9
+Allegany,006-005,Sheriff,,REP,Craig Robertson,344,0,0,0,344
+Allegany,006-005,Sheriff,,BOT,Other Write-Ins,6,0,0,0,6
+Allegany,006-005,Board of Education,,NON,David A. Bohn,106,0,0,0,106
+Allegany,006-005,Board of Education,,NON,Bob Farrell,120,0,0,0,120
+Allegany,006-005,Board of Education,,NON,Wayne T. Foote,114,0,0,0,114
+Allegany,006-005,Board of Education,,NON,Debra Frank,276,0,0,0,276
+Allegany,006-005,Board of Education,,NON,Nicholas T. Hadley,153,0,0,0,153
+Allegany,006-005,Board of Education,,NON,Carmen B. Jackson,156,0,0,0,156
+Allegany,006-005,Board of Education,,NON,Terry Lynn Kasecamp,158,0,0,0,158
+Allegany,006-005,Board of Education,,NON,Jim Snake Robertson,98,0,0,0,98
+Allegany,006-005,Board of Education,,NON,Other Write-Ins,2,0,0,0,2
+Allegany,006-005,Mayor of Cumberland,CU,NON,Brian K. Grim,127,0,0,0,127
+Allegany,006-005,Mayor of Cumberland,CU,NON,Raymond Morriss,262,0,0,0,262
+Allegany,006-005,Council - City of Cumberland,CU,NON,Seth Bernard,203,0,0,0,203
+Allegany,006-005,Council - City of Cumberland,CU,NON,Richard J. Rock Cioni,262,0,0,0,262
+Allegany,006-005,Council - City of Cumberland,CU,NON,John Michael Fetchero,99,0,0,0,99
+Allegany,006-005,Council - City of Cumberland,CU,NON,Wayne A. Hedrick,47,0,0,0,47
+Allegany,006-005,Council - City of Cumberland,CU,NON,Buck Taylor,49,0,0,0,49
+Allegany,006-005,Council - City of Cumberland,CU,NON,"Sylvester Young, III",19,0,0,0,19
+Allegany,006-006,Governor / Lt. Governor,,REP,Larry Hogan,512,0,0,0,512
+Allegany,006-006,Governor / Lt. Governor,,DEM,Ben Jealous,87,0,0,0,87
+Allegany,006-006,Governor / Lt. Governor,,LIB,Shawn Quinn,6,0,0,0,6
+Allegany,006-006,Governor / Lt. Governor,,GRN,Ian Schlakman,4,0,0,0,4
+Allegany,006-006,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,006-006,Comptroller,,REP,Anjali Reed Phukan,295,0,0,0,295
+Allegany,006-006,Comptroller,,DEM,Peter Franchot,290,0,0,0,290
+Allegany,006-006,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,006-006,Attorney General,,REP,Craig Wolf,447,0,0,0,447
+Allegany,006-006,Attorney General,,DEM,Brian E. Frosh,159,0,0,0,159
+Allegany,006-006,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,006-006,U.S. Senator,,REP,Tony Campbell,395,0,0,0,395
+Allegany,006-006,U.S. Senator,,DEM,Ben Cardin,195,0,0,0,195
+Allegany,006-006,U.S. Senator,,LIB,Arvin Vohra,4,0,0,0,4
+Allegany,006-006,U.S. Senator,,UNF,Neal Simon,13,0,0,0,13
+Allegany,006-006,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Allegany,006-006,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Allegany,006-006,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Allegany,006-006,U.S. Senator,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,006-006,Representative in Congress,6,REP,Amie Hoeber,421,0,0,0,421
+Allegany,006-006,Representative in Congress,6,DEM,David Trone,172,0,0,0,172
+Allegany,006-006,Representative in Congress,6,LIB,Kevin T. Caldwell,5,0,0,0,5
+Allegany,006-006,Representative in Congress,6,GRN,George Gluck,8,0,0,0,8
+Allegany,006-006,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,006-006,State Senator,1,REP,George C. Edwards,537,0,0,0,537
+Allegany,006-006,State Senator,1,BOT,Other Write-Ins,9,0,0,0,9
+Allegany,006-006,House of Delegates,01B,REP,Jason C. Buckel,400,0,0,0,400
+Allegany,006-006,House of Delegates,01B,DEM,Penny Lyn Walker,208,0,0,0,208
+Allegany,006-006,House of Delegates,01B,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,006-006,County Commissioner,,REP,"Creade Brodie, Jr.",380,0,0,0,380
+Allegany,006-006,County Commissioner,,REP,Dave Caporale,473,0,0,0,473
+Allegany,006-006,County Commissioner,,REP,Jake Shade,388,0,0,0,388
+Allegany,006-006,County Commissioner,,DEM,Darrell Lee Powell,137,0,0,0,137
+Allegany,006-006,County Commissioner,,GRN,Michael Leptic,68,0,0,0,68
+Allegany,006-006,County Commissioner,,GRN,Steve Wollett,42,0,0,0,42
+Allegany,006-006,County Commissioner,,BOT,Other Write-Ins,3,0,0,0,3
+Allegany,006-006,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,523,0,0,0,523
+Allegany,006-006,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,51,0,0,0,51
+Allegany,006-006,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,479,0,0,0,479
+Allegany,006-006,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,60,0,0,0,60
+Allegany,006-006,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,480,0,0,0,480
+Allegany,006-006,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,55,0,0,0,55
+Allegany,006-006,State's Attorney,,REP,Michael O. Twigg,545,0,0,0,545
+Allegany,006-006,State's Attorney,,BOT,Other Write-Ins,6,0,0,0,6
+Allegany,006-006,Clerk Circuit Court,,REP,Dawne Lindsey,544,0,0,0,544
+Allegany,006-006,Clerk Circuit Court,,BOT,Other Write-Ins,5,0,0,0,5
+Allegany,006-006,Register of Wills,,REP,Mary Beth Pirolozzi,411,0,0,0,411
+Allegany,006-006,Register of Wills,,DEM,David A. Goad,198,0,0,0,198
+Allegany,006-006,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,006-006,Judge Orphans Court,,REP,Edward C. Crossland,410,0,0,0,410
+Allegany,006-006,Judge Orphans Court,,REP,Al Feldstein,380,0,0,0,380
+Allegany,006-006,Judge Orphans Court,,REP,Donna F. May,417,0,0,0,417
+Allegany,006-006,Judge Orphans Court,,BOT,Other Write-Ins,5,0,0,0,5
+Allegany,006-006,Sheriff,,REP,Craig Robertson,557,0,0,0,557
+Allegany,006-006,Sheriff,,BOT,Other Write-Ins,8,0,0,0,8
+Allegany,006-006,Board of Education,,NON,David A. Bohn,207,0,0,0,207
+Allegany,006-006,Board of Education,,NON,Bob Farrell,223,0,0,0,223
+Allegany,006-006,Board of Education,,NON,Wayne T. Foote,214,0,0,0,214
+Allegany,006-006,Board of Education,,NON,Debra Frank,278,0,0,0,278
+Allegany,006-006,Board of Education,,NON,Nicholas T. Hadley,186,0,0,0,186
+Allegany,006-006,Board of Education,,NON,Carmen B. Jackson,152,0,0,0,152
+Allegany,006-006,Board of Education,,NON,Terry Lynn Kasecamp,183,0,0,0,183
+Allegany,006-006,Board of Education,,NON,Jim Snake Robertson,191,0,0,0,191
+Allegany,006-006,Board of Education,,NON,Other Write-Ins,3,0,0,0,3
+Allegany,007-001,Governor / Lt. Governor,,REP,Larry Hogan,584,0,0,0,584
+Allegany,007-001,Governor / Lt. Governor,,DEM,Ben Jealous,92,0,0,0,92
+Allegany,007-001,Governor / Lt. Governor,,LIB,Shawn Quinn,6,0,0,0,6
+Allegany,007-001,Governor / Lt. Governor,,GRN,Ian Schlakman,1,0,0,0,1
+Allegany,007-001,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,007-001,Comptroller,,REP,Anjali Reed Phukan,350,0,0,0,350
+Allegany,007-001,Comptroller,,DEM,Peter Franchot,312,0,0,0,312
+Allegany,007-001,Comptroller,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,007-001,Attorney General,,REP,Craig Wolf,497,0,0,0,497
+Allegany,007-001,Attorney General,,DEM,Brian E. Frosh,177,0,0,0,177
+Allegany,007-001,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,007-001,U.S. Senator,,REP,Tony Campbell,438,0,0,0,438
+Allegany,007-001,U.S. Senator,,DEM,Ben Cardin,231,0,0,0,231
+Allegany,007-001,U.S. Senator,,LIB,Arvin Vohra,5,0,0,0,5
+Allegany,007-001,U.S. Senator,,UNF,Neal Simon,11,0,0,0,11
+Allegany,007-001,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Allegany,007-001,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Allegany,007-001,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Allegany,007-001,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,007-001,Representative in Congress,6,REP,Amie Hoeber,470,0,0,0,470
+Allegany,007-001,Representative in Congress,6,DEM,David Trone,198,0,0,0,198
+Allegany,007-001,Representative in Congress,6,LIB,Kevin T. Caldwell,13,0,0,0,13
+Allegany,007-001,Representative in Congress,6,GRN,George Gluck,4,0,0,0,4
+Allegany,007-001,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,007-001,State Senator,1,REP,George C. Edwards,618,0,0,0,618
+Allegany,007-001,State Senator,1,BOT,Other Write-Ins,11,0,0,0,11
+Allegany,007-001,House of Delegates,01B,REP,Jason C. Buckel,469,0,0,0,469
+Allegany,007-001,House of Delegates,01B,DEM,Penny Lyn Walker,218,0,0,0,218
+Allegany,007-001,House of Delegates,01B,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,007-001,County Commissioner,,REP,"Creade Brodie, Jr.",483,0,0,0,483
+Allegany,007-001,County Commissioner,,REP,Dave Caporale,523,0,0,0,523
+Allegany,007-001,County Commissioner,,REP,Jake Shade,452,0,0,0,452
+Allegany,007-001,County Commissioner,,DEM,Darrell Lee Powell,136,0,0,0,136
+Allegany,007-001,County Commissioner,,GRN,Michael Leptic,81,0,0,0,81
+Allegany,007-001,County Commissioner,,GRN,Steve Wollett,52,0,0,0,52
+Allegany,007-001,County Commissioner,,BOT,Other Write-Ins,2,0,0,0,2
+Allegany,007-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,601,0,0,0,601
+Allegany,007-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,39,0,0,0,39
+Allegany,007-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,555,0,0,0,555
+Allegany,007-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,42,0,0,0,42
+Allegany,007-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,546,0,0,0,546
+Allegany,007-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,46,0,0,0,46
+Allegany,007-001,State's Attorney,,REP,Michael O. Twigg,614,0,0,0,614
+Allegany,007-001,State's Attorney,,BOT,Other Write-Ins,10,0,0,0,10
+Allegany,007-001,Clerk Circuit Court,,REP,Dawne Lindsey,610,0,0,0,610
+Allegany,007-001,Clerk Circuit Court,,BOT,Other Write-Ins,10,0,0,0,10
+Allegany,007-001,Register of Wills,,REP,Mary Beth Pirolozzi,458,0,0,0,458
+Allegany,007-001,Register of Wills,,DEM,David A. Goad,219,0,0,0,219
+Allegany,007-001,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,007-001,Judge Orphans Court,,REP,Edward C. Crossland,441,0,0,0,441
+Allegany,007-001,Judge Orphans Court,,REP,Al Feldstein,448,0,0,0,448
+Allegany,007-001,Judge Orphans Court,,REP,Donna F. May,484,0,0,0,484
+Allegany,007-001,Judge Orphans Court,,BOT,Other Write-Ins,10,0,0,0,10
+Allegany,007-001,Sheriff,,REP,Craig Robertson,616,0,0,0,616
+Allegany,007-001,Sheriff,,BOT,Other Write-Ins,11,0,0,0,11
+Allegany,007-001,Board of Education,,NON,David A. Bohn,261,0,0,0,261
+Allegany,007-001,Board of Education,,NON,Bob Farrell,262,0,0,0,262
+Allegany,007-001,Board of Education,,NON,Wayne T. Foote,263,0,0,0,263
+Allegany,007-001,Board of Education,,NON,Debra Frank,318,0,0,0,318
+Allegany,007-001,Board of Education,,NON,Nicholas T. Hadley,217,0,0,0,217
+Allegany,007-001,Board of Education,,NON,Carmen B. Jackson,179,0,0,0,179
+Allegany,007-001,Board of Education,,NON,Terry Lynn Kasecamp,220,0,0,0,220
+Allegany,007-001,Board of Education,,NON,Jim Snake Robertson,246,0,0,0,246
+Allegany,007-001,Board of Education,,NON,Other Write-Ins,0,0,0,0,0
+Allegany,007-002,Governor / Lt. Governor,,REP,Larry Hogan,665,0,0,0,665
+Allegany,007-002,Governor / Lt. Governor,,DEM,Ben Jealous,83,0,0,0,83
+Allegany,007-002,Governor / Lt. Governor,,LIB,Shawn Quinn,6,0,0,0,6
+Allegany,007-002,Governor / Lt. Governor,,GRN,Ian Schlakman,0,0,0,0,0
+Allegany,007-002,Governor / Lt. Governor,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,007-002,Comptroller,,REP,Anjali Reed Phukan,392,0,0,0,392
+Allegany,007-002,Comptroller,,DEM,Peter Franchot,324,0,0,0,324
+Allegany,007-002,Comptroller,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,007-002,Attorney General,,REP,Craig Wolf,563,0,0,0,563
+Allegany,007-002,Attorney General,,DEM,Brian E. Frosh,177,0,0,0,177
+Allegany,007-002,Attorney General,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,007-002,U.S. Senator,,REP,Tony Campbell,484,0,0,0,484
+Allegany,007-002,U.S. Senator,,DEM,Ben Cardin,235,0,0,0,235
+Allegany,007-002,U.S. Senator,,LIB,Arvin Vohra,2,0,0,0,2
+Allegany,007-002,U.S. Senator,,UNF,Neal Simon,24,0,0,0,24
+Allegany,007-002,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Allegany,007-002,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Allegany,007-002,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Allegany,007-002,U.S. Senator,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,007-002,Representative in Congress,6,REP,Amie Hoeber,539,0,0,0,539
+Allegany,007-002,Representative in Congress,6,DEM,David Trone,199,0,0,0,199
+Allegany,007-002,Representative in Congress,6,LIB,Kevin T. Caldwell,10,0,0,0,10
+Allegany,007-002,Representative in Congress,6,GRN,George Gluck,1,0,0,0,1
+Allegany,007-002,Representative in Congress,6,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,007-002,State Senator,1,REP,George C. Edwards,684,0,0,0,684
+Allegany,007-002,State Senator,1,BOT,Other Write-Ins,7,0,0,0,7
+Allegany,007-002,House of Delegates,01A,REP,Wendell R. Beitzel,583,0,0,0,583
+Allegany,007-002,House of Delegates,01A,DEM,Michael Dreisbach,159,0,0,0,159
+Allegany,007-002,House of Delegates,01A,BOT,Other Write-Ins,2,0,0,0,2
+Allegany,007-002,County Commissioner,,REP,"Creade Brodie, Jr.",511,0,0,0,511
+Allegany,007-002,County Commissioner,,REP,Dave Caporale,603,0,0,0,603
+Allegany,007-002,County Commissioner,,REP,Jake Shade,550,0,0,0,550
+Allegany,007-002,County Commissioner,,DEM,Darrell Lee Powell,138,0,0,0,138
+Allegany,007-002,County Commissioner,,GRN,Michael Leptic,94,0,0,0,94
+Allegany,007-002,County Commissioner,,GRN,Steve Wollett,45,0,0,0,45
+Allegany,007-002,County Commissioner,,BOT,Other Write-Ins,3,0,0,0,3
+Allegany,007-002,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,648,0,0,0,648
+Allegany,007-002,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,58,0,0,0,58
+Allegany,007-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,574,0,0,0,574
+Allegany,007-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,71,0,0,0,71
+Allegany,007-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,577,0,0,0,577
+Allegany,007-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,63,0,0,0,63
+Allegany,007-002,State's Attorney,,REP,Michael O. Twigg,667,0,0,0,667
+Allegany,007-002,State's Attorney,,BOT,Other Write-Ins,9,0,0,0,9
+Allegany,007-002,Clerk Circuit Court,,REP,Dawne Lindsey,667,0,0,0,667
+Allegany,007-002,Clerk Circuit Court,,BOT,Other Write-Ins,6,0,0,0,6
+Allegany,007-002,Register of Wills,,REP,Mary Beth Pirolozzi,542,0,0,0,542
+Allegany,007-002,Register of Wills,,DEM,David A. Goad,196,0,0,0,196
+Allegany,007-002,Register of Wills,,BOT,Other Write-Ins,2,0,0,0,2
+Allegany,007-002,Judge Orphans Court,,REP,Edward C. Crossland,471,0,0,0,471
+Allegany,007-002,Judge Orphans Court,,REP,Al Feldstein,512,0,0,0,512
+Allegany,007-002,Judge Orphans Court,,REP,Donna F. May,531,0,0,0,531
+Allegany,007-002,Judge Orphans Court,,BOT,Other Write-Ins,9,0,0,0,9
+Allegany,007-002,Sheriff,,REP,Craig Robertson,688,0,0,0,688
+Allegany,007-002,Sheriff,,BOT,Other Write-Ins,9,0,0,0,9
+Allegany,007-002,Board of Education,,NON,David A. Bohn,292,0,0,0,292
+Allegany,007-002,Board of Education,,NON,Bob Farrell,291,0,0,0,291
+Allegany,007-002,Board of Education,,NON,Wayne T. Foote,317,0,0,0,317
+Allegany,007-002,Board of Education,,NON,Debra Frank,345,0,0,0,345
+Allegany,007-002,Board of Education,,NON,Nicholas T. Hadley,236,0,0,0,236
+Allegany,007-002,Board of Education,,NON,Carmen B. Jackson,173,0,0,0,173
+Allegany,007-002,Board of Education,,NON,Terry Lynn Kasecamp,203,0,0,0,203
+Allegany,007-002,Board of Education,,NON,Jim Snake Robertson,242,0,0,0,242
+Allegany,007-002,Board of Education,,NON,Other Write-Ins,1,0,0,0,1
+Allegany,008-000,Governor / Lt. Governor,,REP,Larry Hogan,829,0,0,0,829
+Allegany,008-000,Governor / Lt. Governor,,DEM,Ben Jealous,93,0,0,0,93
+Allegany,008-000,Governor / Lt. Governor,,LIB,Shawn Quinn,5,0,0,0,5
+Allegany,008-000,Governor / Lt. Governor,,GRN,Ian Schlakman,2,0,0,0,2
+Allegany,008-000,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,008-000,Comptroller,,REP,Anjali Reed Phukan,550,0,0,0,550
+Allegany,008-000,Comptroller,,DEM,Peter Franchot,335,0,0,0,335
+Allegany,008-000,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,008-000,Attorney General,,REP,Craig Wolf,716,0,0,0,716
+Allegany,008-000,Attorney General,,DEM,Brian E. Frosh,194,0,0,0,194
+Allegany,008-000,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,008-000,U.S. Senator,,REP,Tony Campbell,650,0,0,0,650
+Allegany,008-000,U.S. Senator,,DEM,Ben Cardin,248,0,0,0,248
+Allegany,008-000,U.S. Senator,,LIB,Arvin Vohra,5,0,0,0,5
+Allegany,008-000,U.S. Senator,,UNF,Neal Simon,19,0,0,0,19
+Allegany,008-000,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Allegany,008-000,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Allegany,008-000,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Allegany,008-000,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,008-000,Representative in Congress,6,REP,Amie Hoeber,686,0,0,0,686
+Allegany,008-000,Representative in Congress,6,DEM,David Trone,221,0,0,0,221
+Allegany,008-000,Representative in Congress,6,LIB,Kevin T. Caldwell,10,0,0,0,10
+Allegany,008-000,Representative in Congress,6,GRN,George Gluck,3,0,0,0,3
+Allegany,008-000,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,008-000,State Senator,1,REP,George C. Edwards,860,0,0,0,860
+Allegany,008-000,State Senator,1,BOT,Other Write-Ins,8,0,0,0,8
+Allegany,008-000,House of Delegates,01A,REP,Wendell R. Beitzel,762,0,0,0,762
+Allegany,008-000,House of Delegates,01A,DEM,Michael Dreisbach,163,0,0,0,163
+Allegany,008-000,House of Delegates,01A,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,008-000,County Commissioner,,REP,"Creade Brodie, Jr.",770,0,0,0,770
+Allegany,008-000,County Commissioner,,REP,Dave Caporale,648,0,0,0,648
+Allegany,008-000,County Commissioner,,REP,Jake Shade,611,0,0,0,611
+Allegany,008-000,County Commissioner,,DEM,Darrell Lee Powell,160,0,0,0,160
+Allegany,008-000,County Commissioner,,GRN,Michael Leptic,77,0,0,0,77
+Allegany,008-000,County Commissioner,,GRN,Steve Wollett,45,0,0,0,45
+Allegany,008-000,County Commissioner,,BOT,Other Write-Ins,9,0,0,0,9
+Allegany,008-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,809,0,0,0,809
+Allegany,008-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,60,0,0,0,60
+Allegany,008-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,749,0,0,0,749
+Allegany,008-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,65,0,0,0,65
+Allegany,008-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,726,0,0,0,726
+Allegany,008-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,75,0,0,0,75
+Allegany,008-000,State's Attorney,,REP,Michael O. Twigg,838,0,0,0,838
+Allegany,008-000,State's Attorney,,BOT,Other Write-Ins,8,0,0,0,8
+Allegany,008-000,Clerk Circuit Court,,REP,Dawne Lindsey,839,0,0,0,839
+Allegany,008-000,Clerk Circuit Court,,BOT,Other Write-Ins,5,0,0,0,5
+Allegany,008-000,Register of Wills,,REP,Mary Beth Pirolozzi,662,0,0,0,662
+Allegany,008-000,Register of Wills,,DEM,David A. Goad,251,0,0,0,251
+Allegany,008-000,Register of Wills,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,008-000,Judge Orphans Court,,REP,Edward C. Crossland,657,0,0,0,657
+Allegany,008-000,Judge Orphans Court,,REP,Al Feldstein,584,0,0,0,584
+Allegany,008-000,Judge Orphans Court,,REP,Donna F. May,619,0,0,0,619
+Allegany,008-000,Judge Orphans Court,,BOT,Other Write-Ins,8,0,0,0,8
+Allegany,008-000,Sheriff,,REP,Craig Robertson,845,0,0,0,845
+Allegany,008-000,Sheriff,,BOT,Other Write-Ins,7,0,0,0,7
+Allegany,008-000,Board of Education,,NON,David A. Bohn,376,0,0,0,376
+Allegany,008-000,Board of Education,,NON,Bob Farrell,435,0,0,0,435
+Allegany,008-000,Board of Education,,NON,Wayne T. Foote,437,0,0,0,437
+Allegany,008-000,Board of Education,,NON,Debra Frank,289,0,0,0,289
+Allegany,008-000,Board of Education,,NON,Nicholas T. Hadley,430,0,0,0,430
+Allegany,008-000,Board of Education,,NON,Carmen B. Jackson,180,0,0,0,180
+Allegany,008-000,Board of Education,,NON,Terry Lynn Kasecamp,194,0,0,0,194
+Allegany,008-000,Board of Education,,NON,Jim Snake Robertson,220,0,0,0,220
+Allegany,008-000,Board of Education,,NON,Other Write-Ins,3,0,0,0,3
+Allegany,009-000,Governor / Lt. Governor,,REP,Larry Hogan,349,0,0,0,349
+Allegany,009-000,Governor / Lt. Governor,,DEM,Ben Jealous,17,0,0,0,17
+Allegany,009-000,Governor / Lt. Governor,,LIB,Shawn Quinn,1,0,0,0,1
+Allegany,009-000,Governor / Lt. Governor,,GRN,Ian Schlakman,1,0,0,0,1
+Allegany,009-000,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,009-000,Comptroller,,REP,Anjali Reed Phukan,233,0,0,0,233
+Allegany,009-000,Comptroller,,DEM,Peter Franchot,117,0,0,0,117
+Allegany,009-000,Comptroller,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,009-000,Attorney General,,REP,Craig Wolf,322,0,0,0,322
+Allegany,009-000,Attorney General,,DEM,Brian E. Frosh,39,0,0,0,39
+Allegany,009-000,Attorney General,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,009-000,U.S. Senator,,REP,Tony Campbell,292,0,0,0,292
+Allegany,009-000,U.S. Senator,,DEM,Ben Cardin,64,0,0,0,64
+Allegany,009-000,U.S. Senator,,LIB,Arvin Vohra,1,0,0,0,1
+Allegany,009-000,U.S. Senator,,UNF,Neal Simon,6,0,0,0,6
+Allegany,009-000,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Allegany,009-000,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Allegany,009-000,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Allegany,009-000,U.S. Senator,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,009-000,Representative in Congress,6,REP,Amie Hoeber,293,0,0,0,293
+Allegany,009-000,Representative in Congress,6,DEM,David Trone,60,0,0,0,60
+Allegany,009-000,Representative in Congress,6,LIB,Kevin T. Caldwell,6,0,0,0,6
+Allegany,009-000,Representative in Congress,6,GRN,George Gluck,1,0,0,0,1
+Allegany,009-000,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,009-000,State Senator,1,REP,George C. Edwards,355,0,0,0,355
+Allegany,009-000,State Senator,1,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,009-000,House of Delegates,01A,REP,Wendell R. Beitzel,330,0,0,0,330
+Allegany,009-000,House of Delegates,01A,DEM,Michael Dreisbach,35,0,0,0,35
+Allegany,009-000,House of Delegates,01A,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,009-000,County Commissioner,,REP,"Creade Brodie, Jr.",320,0,0,0,320
+Allegany,009-000,County Commissioner,,REP,Dave Caporale,233,0,0,0,233
+Allegany,009-000,County Commissioner,,REP,Jake Shade,255,0,0,0,255
+Allegany,009-000,County Commissioner,,DEM,Darrell Lee Powell,38,0,0,0,38
+Allegany,009-000,County Commissioner,,GRN,Michael Leptic,35,0,0,0,35
+Allegany,009-000,County Commissioner,,GRN,Steve Wollett,22,0,0,0,22
+Allegany,009-000,County Commissioner,,BOT,Other Write-Ins,6,0,0,0,6
+Allegany,009-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,346,0,0,0,346
+Allegany,009-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,14,0,0,0,14
+Allegany,009-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,315,0,0,0,315
+Allegany,009-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,20,0,0,0,20
+Allegany,009-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,315,0,0,0,315
+Allegany,009-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,18,0,0,0,18
+Allegany,009-000,State's Attorney,,REP,Michael O. Twigg,351,0,0,0,351
+Allegany,009-000,State's Attorney,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,009-000,Clerk Circuit Court,,REP,Dawne Lindsey,356,0,0,0,356
+Allegany,009-000,Clerk Circuit Court,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,009-000,Register of Wills,,REP,Mary Beth Pirolozzi,287,0,0,0,287
+Allegany,009-000,Register of Wills,,DEM,David A. Goad,83,0,0,0,83
+Allegany,009-000,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,009-000,Judge Orphans Court,,REP,Edward C. Crossland,292,0,0,0,292
+Allegany,009-000,Judge Orphans Court,,REP,Al Feldstein,219,0,0,0,219
+Allegany,009-000,Judge Orphans Court,,REP,Donna F. May,243,0,0,0,243
+Allegany,009-000,Judge Orphans Court,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,009-000,Sheriff,,REP,Craig Robertson,353,0,0,0,353
+Allegany,009-000,Sheriff,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,009-000,Board of Education,,NON,David A. Bohn,122,0,0,0,122
+Allegany,009-000,Board of Education,,NON,Bob Farrell,142,0,0,0,142
+Allegany,009-000,Board of Education,,NON,Wayne T. Foote,212,0,0,0,212
+Allegany,009-000,Board of Education,,NON,Debra Frank,79,0,0,0,79
+Allegany,009-000,Board of Education,,NON,Nicholas T. Hadley,233,0,0,0,233
+Allegany,009-000,Board of Education,,NON,Carmen B. Jackson,73,0,0,0,73
+Allegany,009-000,Board of Education,,NON,Terry Lynn Kasecamp,77,0,0,0,77
+Allegany,009-000,Board of Education,,NON,Jim Snake Robertson,70,0,0,0,70
+Allegany,009-000,Board of Education,,NON,Other Write-Ins,4,0,0,0,4
+Allegany,010-000,Governor / Lt. Governor,,REP,Larry Hogan,548,0,0,0,548
+Allegany,010-000,Governor / Lt. Governor,,DEM,Ben Jealous,38,0,0,0,38
+Allegany,010-000,Governor / Lt. Governor,,LIB,Shawn Quinn,3,0,0,0,3
+Allegany,010-000,Governor / Lt. Governor,,GRN,Ian Schlakman,0,0,0,0,0
+Allegany,010-000,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,010-000,Comptroller,,REP,Anjali Reed Phukan,314,0,0,0,314
+Allegany,010-000,Comptroller,,DEM,Peter Franchot,218,0,0,0,218
+Allegany,010-000,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,010-000,Attorney General,,REP,Craig Wolf,476,0,0,0,476
+Allegany,010-000,Attorney General,,DEM,Brian E. Frosh,81,0,0,0,81
+Allegany,010-000,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,010-000,U.S. Senator,,REP,Tony Campbell,422,0,0,0,422
+Allegany,010-000,U.S. Senator,,DEM,Ben Cardin,125,0,0,0,125
+Allegany,010-000,U.S. Senator,,LIB,Arvin Vohra,3,0,0,0,3
+Allegany,010-000,U.S. Senator,,UNF,Neal Simon,15,0,0,0,15
+Allegany,010-000,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Allegany,010-000,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Allegany,010-000,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Allegany,010-000,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,010-000,Representative in Congress,6,REP,Amie Hoeber,462,0,0,0,462
+Allegany,010-000,Representative in Congress,6,DEM,David Trone,96,0,0,0,96
+Allegany,010-000,Representative in Congress,6,LIB,Kevin T. Caldwell,4,0,0,0,4
+Allegany,010-000,Representative in Congress,6,GRN,George Gluck,5,0,0,0,5
+Allegany,010-000,Representative in Congress,6,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,010-000,State Senator,1,REP,George C. Edwards,549,0,0,0,549
+Allegany,010-000,State Senator,1,BOT,Other Write-Ins,6,0,0,0,6
+Allegany,010-000,House of Delegates,01A,REP,Wendell R. Beitzel,509,0,0,0,509
+Allegany,010-000,House of Delegates,01A,DEM,Michael Dreisbach,75,0,0,0,75
+Allegany,010-000,House of Delegates,01A,BOT,Other Write-Ins,2,0,0,0,2
+Allegany,010-000,County Commissioner,,REP,"Creade Brodie, Jr.",513,0,0,0,513
+Allegany,010-000,County Commissioner,,REP,Dave Caporale,391,0,0,0,391
+Allegany,010-000,County Commissioner,,REP,Jake Shade,391,0,0,0,391
+Allegany,010-000,County Commissioner,,DEM,Darrell Lee Powell,56,0,0,0,56
+Allegany,010-000,County Commissioner,,GRN,Michael Leptic,53,0,0,0,53
+Allegany,010-000,County Commissioner,,GRN,Steve Wollett,20,0,0,0,20
+Allegany,010-000,County Commissioner,,BOT,Other Write-Ins,6,0,0,0,6
+Allegany,010-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,529,0,0,0,529
+Allegany,010-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,25,0,0,0,25
+Allegany,010-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,435,0,0,0,435
+Allegany,010-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,44,0,0,0,44
+Allegany,010-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,427,0,0,0,427
+Allegany,010-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,44,0,0,0,44
+Allegany,010-000,State's Attorney,,REP,Michael O. Twigg,516,0,0,0,516
+Allegany,010-000,State's Attorney,,BOT,Other Write-Ins,7,0,0,0,7
+Allegany,010-000,Clerk Circuit Court,,REP,Dawne Lindsey,545,0,0,0,545
+Allegany,010-000,Clerk Circuit Court,,BOT,Other Write-Ins,4,0,0,0,4
+Allegany,010-000,Register of Wills,,REP,Mary Beth Pirolozzi,431,0,0,0,431
+Allegany,010-000,Register of Wills,,DEM,David A. Goad,150,0,0,0,150
+Allegany,010-000,Register of Wills,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,010-000,Judge Orphans Court,,REP,Edward C. Crossland,408,0,0,0,408
+Allegany,010-000,Judge Orphans Court,,REP,Al Feldstein,328,0,0,0,328
+Allegany,010-000,Judge Orphans Court,,REP,Donna F. May,366,0,0,0,366
+Allegany,010-000,Judge Orphans Court,,BOT,Other Write-Ins,5,0,0,0,5
+Allegany,010-000,Sheriff,,REP,Craig Robertson,550,0,0,0,550
+Allegany,010-000,Sheriff,,BOT,Other Write-Ins,4,0,0,0,4
+Allegany,010-000,Board of Education,,NON,David A. Bohn,181,0,0,0,181
+Allegany,010-000,Board of Education,,NON,Bob Farrell,223,0,0,0,223
+Allegany,010-000,Board of Education,,NON,Wayne T. Foote,327,0,0,0,327
+Allegany,010-000,Board of Education,,NON,Debra Frank,123,0,0,0,123
+Allegany,010-000,Board of Education,,NON,Nicholas T. Hadley,450,0,0,0,450
+Allegany,010-000,Board of Education,,NON,Carmen B. Jackson,85,0,0,0,85
+Allegany,010-000,Board of Education,,NON,Terry Lynn Kasecamp,95,0,0,0,95
+Allegany,010-000,Board of Education,,NON,Jim Snake Robertson,111,0,0,0,111
+Allegany,010-000,Board of Education,,NON,Other Write-Ins,1,0,0,0,1
+Allegany,011-000,Governor / Lt. Governor,,REP,Larry Hogan,322,0,0,0,322
+Allegany,011-000,Governor / Lt. Governor,,DEM,Ben Jealous,112,0,0,0,112
+Allegany,011-000,Governor / Lt. Governor,,LIB,Shawn Quinn,1,0,0,0,1
+Allegany,011-000,Governor / Lt. Governor,,GRN,Ian Schlakman,2,0,0,0,2
+Allegany,011-000,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,011-000,Comptroller,,REP,Anjali Reed Phukan,157,0,0,0,157
+Allegany,011-000,Comptroller,,DEM,Peter Franchot,270,0,0,0,270
+Allegany,011-000,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,011-000,Attorney General,,REP,Craig Wolf,239,0,0,0,239
+Allegany,011-000,Attorney General,,DEM,Brian E. Frosh,192,0,0,0,192
+Allegany,011-000,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,011-000,U.S. Senator,,REP,Tony Campbell,203,0,0,0,203
+Allegany,011-000,U.S. Senator,,DEM,Ben Cardin,212,0,0,0,212
+Allegany,011-000,U.S. Senator,,LIB,Arvin Vohra,5,0,0,0,5
+Allegany,011-000,U.S. Senator,,UNF,Neal Simon,13,0,0,0,13
+Allegany,011-000,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Allegany,011-000,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Allegany,011-000,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Allegany,011-000,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,011-000,Representative in Congress,6,REP,Amie Hoeber,226,0,0,0,226
+Allegany,011-000,Representative in Congress,6,DEM,David Trone,197,0,0,0,197
+Allegany,011-000,Representative in Congress,6,LIB,Kevin T. Caldwell,10,0,0,0,10
+Allegany,011-000,Representative in Congress,6,GRN,George Gluck,3,0,0,0,3
+Allegany,011-000,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,011-000,State Senator,1,REP,George C. Edwards,342,0,0,0,342
+Allegany,011-000,State Senator,1,BOT,Other Write-Ins,11,0,0,0,11
+Allegany,011-000,House of Delegates,01B,REP,Jason C. Buckel,227,0,0,0,227
+Allegany,011-000,House of Delegates,01B,DEM,Penny Lyn Walker,215,0,0,0,215
+Allegany,011-000,House of Delegates,01B,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,011-000,County Commissioner,,REP,"Creade Brodie, Jr.",258,0,0,0,258
+Allegany,011-000,County Commissioner,,REP,Dave Caporale,264,0,0,0,264
+Allegany,011-000,County Commissioner,,REP,Jake Shade,241,0,0,0,241
+Allegany,011-000,County Commissioner,,DEM,Darrell Lee Powell,144,0,0,0,144
+Allegany,011-000,County Commissioner,,GRN,Michael Leptic,108,0,0,0,108
+Allegany,011-000,County Commissioner,,GRN,Steve Wollett,71,0,0,0,71
+Allegany,011-000,County Commissioner,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,011-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,361,0,0,0,361
+Allegany,011-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,34,0,0,0,34
+Allegany,011-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,322,0,0,0,322
+Allegany,011-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,34,0,0,0,34
+Allegany,011-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,317,0,0,0,317
+Allegany,011-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,31,0,0,0,31
+Allegany,011-000,State's Attorney,,REP,Michael O. Twigg,339,0,0,0,339
+Allegany,011-000,State's Attorney,,BOT,Other Write-Ins,10,0,0,0,10
+Allegany,011-000,Clerk Circuit Court,,REP,Dawne Lindsey,357,0,0,0,357
+Allegany,011-000,Clerk Circuit Court,,BOT,Other Write-Ins,8,0,0,0,8
+Allegany,011-000,Register of Wills,,REP,Mary Beth Pirolozzi,290,0,0,0,290
+Allegany,011-000,Register of Wills,,DEM,David A. Goad,145,0,0,0,145
+Allegany,011-000,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,011-000,Judge Orphans Court,,REP,Edward C. Crossland,252,0,0,0,252
+Allegany,011-000,Judge Orphans Court,,REP,Al Feldstein,258,0,0,0,258
+Allegany,011-000,Judge Orphans Court,,REP,Donna F. May,252,0,0,0,252
+Allegany,011-000,Judge Orphans Court,,BOT,Other Write-Ins,8,0,0,0,8
+Allegany,011-000,Sheriff,,REP,Craig Robertson,361,0,0,0,361
+Allegany,011-000,Sheriff,,BOT,Other Write-Ins,9,0,0,0,9
+Allegany,011-000,Board of Education,,NON,David A. Bohn,127,0,0,0,127
+Allegany,011-000,Board of Education,,NON,Bob Farrell,119,0,0,0,119
+Allegany,011-000,Board of Education,,NON,Wayne T. Foote,141,0,0,0,141
+Allegany,011-000,Board of Education,,NON,Debra Frank,195,0,0,0,195
+Allegany,011-000,Board of Education,,NON,Nicholas T. Hadley,148,0,0,0,148
+Allegany,011-000,Board of Education,,NON,Carmen B. Jackson,191,0,0,0,191
+Allegany,011-000,Board of Education,,NON,Terry Lynn Kasecamp,214,0,0,0,214
+Allegany,011-000,Board of Education,,NON,Jim Snake Robertson,104,0,0,0,104
+Allegany,011-000,Board of Education,,NON,Other Write-Ins,5,0,0,0,5
+Allegany,012-000,Governor / Lt. Governor,,REP,Larry Hogan,743,0,0,0,743
+Allegany,012-000,Governor / Lt. Governor,,DEM,Ben Jealous,201,0,0,0,201
+Allegany,012-000,Governor / Lt. Governor,,LIB,Shawn Quinn,6,0,0,0,6
+Allegany,012-000,Governor / Lt. Governor,,GRN,Ian Schlakman,10,0,0,0,10
+Allegany,012-000,Governor / Lt. Governor,,BOT,Other Write-Ins,2,0,0,0,2
+Allegany,012-000,Comptroller,,REP,Anjali Reed Phukan,395,0,0,0,395
+Allegany,012-000,Comptroller,,DEM,Peter Franchot,514,0,0,0,514
+Allegany,012-000,Comptroller,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,012-000,Attorney General,,REP,Craig Wolf,598,0,0,0,598
+Allegany,012-000,Attorney General,,DEM,Brian E. Frosh,332,0,0,0,332
+Allegany,012-000,Attorney General,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,012-000,U.S. Senator,,REP,Tony Campbell,509,0,0,0,509
+Allegany,012-000,U.S. Senator,,DEM,Ben Cardin,402,0,0,0,402
+Allegany,012-000,U.S. Senator,,LIB,Arvin Vohra,7,0,0,0,7
+Allegany,012-000,U.S. Senator,,UNF,Neal Simon,34,0,0,0,34
+Allegany,012-000,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Allegany,012-000,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Allegany,012-000,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Allegany,012-000,U.S. Senator,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,012-000,Representative in Congress,6,REP,Amie Hoeber,561,0,0,0,561
+Allegany,012-000,Representative in Congress,6,DEM,David Trone,345,0,0,0,345
+Allegany,012-000,Representative in Congress,6,LIB,Kevin T. Caldwell,23,0,0,0,23
+Allegany,012-000,Representative in Congress,6,GRN,George Gluck,16,0,0,0,16
+Allegany,012-000,Representative in Congress,6,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,012-000,State Senator,1,REP,George C. Edwards,775,0,0,0,775
+Allegany,012-000,State Senator,1,BOT,Other Write-Ins,22,0,0,0,22
+Allegany,012-000,House of Delegates,01B,REP,Jason C. Buckel,524,0,0,0,524
+Allegany,012-000,House of Delegates,01B,DEM,Penny Lyn Walker,427,0,0,0,427
+Allegany,012-000,House of Delegates,01B,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,012-000,County Commissioner,,REP,"Creade Brodie, Jr.",584,0,0,0,584
+Allegany,012-000,County Commissioner,,REP,Dave Caporale,605,0,0,0,605
+Allegany,012-000,County Commissioner,,REP,Jake Shade,544,0,0,0,544
+Allegany,012-000,County Commissioner,,DEM,Darrell Lee Powell,263,0,0,0,263
+Allegany,012-000,County Commissioner,,GRN,Michael Leptic,217,0,0,0,217
+Allegany,012-000,County Commissioner,,GRN,Steve Wollett,120,0,0,0,120
+Allegany,012-000,County Commissioner,,BOT,Other Write-Ins,5,0,0,0,5
+Allegany,012-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,774,0,0,0,774
+Allegany,012-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,80,0,0,0,80
+Allegany,012-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,727,0,0,0,727
+Allegany,012-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,81,0,0,0,81
+Allegany,012-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,702,0,0,0,702
+Allegany,012-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,83,0,0,0,83
+Allegany,012-000,State's Attorney,,REP,Michael O. Twigg,782,0,0,0,782
+Allegany,012-000,State's Attorney,,BOT,Other Write-Ins,18,0,0,0,18
+Allegany,012-000,Clerk Circuit Court,,REP,Dawne Lindsey,785,0,0,0,785
+Allegany,012-000,Clerk Circuit Court,,BOT,Other Write-Ins,15,0,0,0,15
+Allegany,012-000,Register of Wills,,REP,Mary Beth Pirolozzi,636,0,0,0,636
+Allegany,012-000,Register of Wills,,DEM,David A. Goad,293,0,0,0,293
+Allegany,012-000,Register of Wills,,BOT,Other Write-Ins,2,0,0,0,2
+Allegany,012-000,Judge Orphans Court,,REP,Edward C. Crossland,539,0,0,0,539
+Allegany,012-000,Judge Orphans Court,,REP,Al Feldstein,535,0,0,0,535
+Allegany,012-000,Judge Orphans Court,,REP,Donna F. May,585,0,0,0,585
+Allegany,012-000,Judge Orphans Court,,BOT,Other Write-Ins,28,0,0,0,28
+Allegany,012-000,Sheriff,,REP,Craig Robertson,788,0,0,0,788
+Allegany,012-000,Sheriff,,BOT,Other Write-Ins,17,0,0,0,17
+Allegany,012-000,Board of Education,,NON,David A. Bohn,303,0,0,0,303
+Allegany,012-000,Board of Education,,NON,Bob Farrell,308,0,0,0,308
+Allegany,012-000,Board of Education,,NON,Wayne T. Foote,295,0,0,0,295
+Allegany,012-000,Board of Education,,NON,Debra Frank,385,0,0,0,385
+Allegany,012-000,Board of Education,,NON,Nicholas T. Hadley,333,0,0,0,333
+Allegany,012-000,Board of Education,,NON,Carmen B. Jackson,368,0,0,0,368
+Allegany,012-000,Board of Education,,NON,Terry Lynn Kasecamp,402,0,0,0,402
+Allegany,012-000,Board of Education,,NON,Jim Snake Robertson,256,0,0,0,256
+Allegany,012-000,Board of Education,,NON,Other Write-Ins,8,0,0,0,8
+Allegany,013-000,Governor / Lt. Governor,,REP,Larry Hogan,579,0,0,0,579
+Allegany,013-000,Governor / Lt. Governor,,DEM,Ben Jealous,61,0,0,0,61
+Allegany,013-000,Governor / Lt. Governor,,LIB,Shawn Quinn,3,0,0,0,3
+Allegany,013-000,Governor / Lt. Governor,,GRN,Ian Schlakman,3,0,0,0,3
+Allegany,013-000,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,013-000,Comptroller,,REP,Anjali Reed Phukan,364,0,0,0,364
+Allegany,013-000,Comptroller,,DEM,Peter Franchot,247,0,0,0,247
+Allegany,013-000,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,013-000,Attorney General,,REP,Craig Wolf,501,0,0,0,501
+Allegany,013-000,Attorney General,,DEM,Brian E. Frosh,133,0,0,0,133
+Allegany,013-000,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,013-000,U.S. Senator,,REP,Tony Campbell,446,0,0,0,446
+Allegany,013-000,U.S. Senator,,DEM,Ben Cardin,165,0,0,0,165
+Allegany,013-000,U.S. Senator,,LIB,Arvin Vohra,6,0,0,0,6
+Allegany,013-000,U.S. Senator,,UNF,Neal Simon,29,0,0,0,29
+Allegany,013-000,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Allegany,013-000,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Allegany,013-000,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Allegany,013-000,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,013-000,Representative in Congress,6,REP,Amie Hoeber,484,0,0,0,484
+Allegany,013-000,Representative in Congress,6,DEM,David Trone,143,0,0,0,143
+Allegany,013-000,Representative in Congress,6,LIB,Kevin T. Caldwell,12,0,0,0,12
+Allegany,013-000,Representative in Congress,6,GRN,George Gluck,6,0,0,0,6
+Allegany,013-000,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,013-000,State Senator,1,REP,George C. Edwards,594,0,0,0,594
+Allegany,013-000,State Senator,1,BOT,Other Write-Ins,8,0,0,0,8
+Allegany,013-000,House of Delegates,01B,REP,Jason C. Buckel,430,0,0,0,430
+Allegany,013-000,House of Delegates,01B,DEM,Penny Lyn Walker,212,0,0,0,212
+Allegany,013-000,House of Delegates,01B,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,013-000,County Commissioner,,REP,"Creade Brodie, Jr.",496,0,0,0,496
+Allegany,013-000,County Commissioner,,REP,Dave Caporale,465,0,0,0,465
+Allegany,013-000,County Commissioner,,REP,Jake Shade,404,0,0,0,404
+Allegany,013-000,County Commissioner,,DEM,Darrell Lee Powell,97,0,0,0,97
+Allegany,013-000,County Commissioner,,GRN,Michael Leptic,96,0,0,0,96
+Allegany,013-000,County Commissioner,,GRN,Steve Wollett,54,0,0,0,54
+Allegany,013-000,County Commissioner,,BOT,Other Write-Ins,2,0,0,0,2
+Allegany,013-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,533,0,0,0,533
+Allegany,013-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,70,0,0,0,70
+Allegany,013-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,502,0,0,0,502
+Allegany,013-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,67,0,0,0,67
+Allegany,013-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,498,0,0,0,498
+Allegany,013-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,70,0,0,0,70
+Allegany,013-000,State's Attorney,,REP,Michael O. Twigg,587,0,0,0,587
+Allegany,013-000,State's Attorney,,BOT,Other Write-Ins,5,0,0,0,5
+Allegany,013-000,Clerk Circuit Court,,REP,Dawne Lindsey,605,0,0,0,605
+Allegany,013-000,Clerk Circuit Court,,BOT,Other Write-Ins,4,0,0,0,4
+Allegany,013-000,Register of Wills,,REP,Mary Beth Pirolozzi,458,0,0,0,458
+Allegany,013-000,Register of Wills,,DEM,David A. Goad,190,0,0,0,190
+Allegany,013-000,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,013-000,Judge Orphans Court,,REP,Edward C. Crossland,471,0,0,0,471
+Allegany,013-000,Judge Orphans Court,,REP,Al Feldstein,385,0,0,0,385
+Allegany,013-000,Judge Orphans Court,,REP,Donna F. May,422,0,0,0,422
+Allegany,013-000,Judge Orphans Court,,BOT,Other Write-Ins,3,0,0,0,3
+Allegany,013-000,Sheriff,,REP,Craig Robertson,594,0,0,0,594
+Allegany,013-000,Sheriff,,BOT,Other Write-Ins,4,0,0,0,4
+Allegany,013-000,Board of Education,,NON,David A. Bohn,353,0,0,0,353
+Allegany,013-000,Board of Education,,NON,Bob Farrell,333,0,0,0,333
+Allegany,013-000,Board of Education,,NON,Wayne T. Foote,298,0,0,0,298
+Allegany,013-000,Board of Education,,NON,Debra Frank,209,0,0,0,209
+Allegany,013-000,Board of Education,,NON,Nicholas T. Hadley,169,0,0,0,169
+Allegany,013-000,Board of Education,,NON,Carmen B. Jackson,134,0,0,0,134
+Allegany,013-000,Board of Education,,NON,Terry Lynn Kasecamp,199,0,0,0,199
+Allegany,013-000,Board of Education,,NON,Jim Snake Robertson,209,0,0,0,209
+Allegany,013-000,Board of Education,,NON,Other Write-Ins,1,0,0,0,1
+Allegany,014-000,Governor / Lt. Governor,,REP,Larry Hogan,91,0,0,0,91
+Allegany,014-000,Governor / Lt. Governor,,DEM,Ben Jealous,47,0,0,0,47
+Allegany,014-000,Governor / Lt. Governor,,LIB,Shawn Quinn,3,0,0,0,3
+Allegany,014-000,Governor / Lt. Governor,,GRN,Ian Schlakman,0,0,0,0,0
+Allegany,014-000,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,014-000,Comptroller,,REP,Anjali Reed Phukan,39,0,0,0,39
+Allegany,014-000,Comptroller,,DEM,Peter Franchot,94,0,0,0,94
+Allegany,014-000,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,014-000,Attorney General,,REP,Craig Wolf,62,0,0,0,62
+Allegany,014-000,Attorney General,,DEM,Brian E. Frosh,70,0,0,0,70
+Allegany,014-000,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,014-000,U.S. Senator,,REP,Tony Campbell,47,0,0,0,47
+Allegany,014-000,U.S. Senator,,DEM,Ben Cardin,78,0,0,0,78
+Allegany,014-000,U.S. Senator,,LIB,Arvin Vohra,2,0,0,0,2
+Allegany,014-000,U.S. Senator,,UNF,Neal Simon,5,0,0,0,5
+Allegany,014-000,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Allegany,014-000,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Allegany,014-000,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Allegany,014-000,U.S. Senator,,BOT,Other Write-Ins,2,0,0,0,2
+Allegany,014-000,Representative in Congress,6,REP,Amie Hoeber,53,0,0,0,53
+Allegany,014-000,Representative in Congress,6,DEM,David Trone,77,0,0,0,77
+Allegany,014-000,Representative in Congress,6,LIB,Kevin T. Caldwell,1,0,0,0,1
+Allegany,014-000,Representative in Congress,6,GRN,George Gluck,2,0,0,0,2
+Allegany,014-000,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,014-000,State Senator,1,REP,George C. Edwards,103,0,0,0,103
+Allegany,014-000,State Senator,1,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,014-000,House of Delegates,01B,REP,Jason C. Buckel,64,0,0,0,64
+Allegany,014-000,House of Delegates,01B,DEM,Penny Lyn Walker,74,0,0,0,74
+Allegany,014-000,House of Delegates,01B,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,014-000,County Commissioner,,REP,"Creade Brodie, Jr.",61,0,0,0,61
+Allegany,014-000,County Commissioner,,REP,Dave Caporale,87,0,0,0,87
+Allegany,014-000,County Commissioner,,REP,Jake Shade,71,0,0,0,71
+Allegany,014-000,County Commissioner,,DEM,Darrell Lee Powell,53,0,0,0,53
+Allegany,014-000,County Commissioner,,GRN,Michael Leptic,35,0,0,0,35
+Allegany,014-000,County Commissioner,,GRN,Steve Wollett,28,0,0,0,28
+Allegany,014-000,County Commissioner,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,014-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,112,0,0,0,112
+Allegany,014-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,9,0,0,0,9
+Allegany,014-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,93,0,0,0,93
+Allegany,014-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,13,0,0,0,13
+Allegany,014-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,95,0,0,0,95
+Allegany,014-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,13,0,0,0,13
+Allegany,014-000,State's Attorney,,REP,Michael O. Twigg,99,0,0,0,99
+Allegany,014-000,State's Attorney,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,014-000,Clerk Circuit Court,,REP,Dawne Lindsey,105,0,0,0,105
+Allegany,014-000,Clerk Circuit Court,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,014-000,Register of Wills,,REP,Mary Beth Pirolozzi,70,0,0,0,70
+Allegany,014-000,Register of Wills,,DEM,David A. Goad,69,0,0,0,69
+Allegany,014-000,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,014-000,Judge Orphans Court,,REP,Edward C. Crossland,70,0,0,0,70
+Allegany,014-000,Judge Orphans Court,,REP,Al Feldstein,85,0,0,0,85
+Allegany,014-000,Judge Orphans Court,,REP,Donna F. May,80,0,0,0,80
+Allegany,014-000,Judge Orphans Court,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,014-000,Sheriff,,REP,Craig Robertson,104,0,0,0,104
+Allegany,014-000,Sheriff,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,014-000,Board of Education,,NON,David A. Bohn,43,0,0,0,43
+Allegany,014-000,Board of Education,,NON,Bob Farrell,46,0,0,0,46
+Allegany,014-000,Board of Education,,NON,Wayne T. Foote,47,0,0,0,47
+Allegany,014-000,Board of Education,,NON,Debra Frank,76,0,0,0,76
+Allegany,014-000,Board of Education,,NON,Nicholas T. Hadley,42,0,0,0,42
+Allegany,014-000,Board of Education,,NON,Carmen B. Jackson,59,0,0,0,59
+Allegany,014-000,Board of Education,,NON,Terry Lynn Kasecamp,36,0,0,0,36
+Allegany,014-000,Board of Education,,NON,Jim Snake Robertson,26,0,0,0,26
+Allegany,014-000,Board of Education,,NON,Other Write-Ins,0,0,0,0,0
+Allegany,014-000,Mayor of Cumberland,CU,NON,Brian K. Grim,47,0,0,0,47
+Allegany,014-000,Mayor of Cumberland,CU,NON,Raymond Morriss,83,0,0,0,83
+Allegany,014-000,Council - City of Cumberland,CU,NON,Seth Bernard,61,0,0,0,61
+Allegany,014-000,Council - City of Cumberland,CU,NON,Richard J. Rock Cioni,91,0,0,0,91
+Allegany,014-000,Council - City of Cumberland,CU,NON,John Michael Fetchero,17,0,0,0,17
+Allegany,014-000,Council - City of Cumberland,CU,NON,Wayne A. Hedrick,27,0,0,0,27
+Allegany,014-000,Council - City of Cumberland,CU,NON,Buck Taylor,20,0,0,0,20
+Allegany,014-000,Council - City of Cumberland,CU,NON,"Sylvester Young, III",3,0,0,0,3
+Allegany,016-000,Governor / Lt. Governor,,REP,Larry Hogan,529,0,0,0,529
+Allegany,016-000,Governor / Lt. Governor,,DEM,Ben Jealous,56,0,0,0,56
+Allegany,016-000,Governor / Lt. Governor,,LIB,Shawn Quinn,4,0,0,0,4
+Allegany,016-000,Governor / Lt. Governor,,GRN,Ian Schlakman,2,0,0,0,2
+Allegany,016-000,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,016-000,Comptroller,,REP,Anjali Reed Phukan,354,0,0,0,354
+Allegany,016-000,Comptroller,,DEM,Peter Franchot,205,0,0,0,205
+Allegany,016-000,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,016-000,Attorney General,,REP,Craig Wolf,466,0,0,0,466
+Allegany,016-000,Attorney General,,DEM,Brian E. Frosh,117,0,0,0,117
+Allegany,016-000,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,016-000,U.S. Senator,,REP,Tony Campbell,426,0,0,0,426
+Allegany,016-000,U.S. Senator,,DEM,Ben Cardin,141,0,0,0,141
+Allegany,016-000,U.S. Senator,,LIB,Arvin Vohra,3,0,0,0,3
+Allegany,016-000,U.S. Senator,,UNF,Neal Simon,12,0,0,0,12
+Allegany,016-000,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Allegany,016-000,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Allegany,016-000,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Allegany,016-000,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,016-000,Representative in Congress,6,REP,Amie Hoeber,443,0,0,0,443
+Allegany,016-000,Representative in Congress,6,DEM,David Trone,128,0,0,0,128
+Allegany,016-000,Representative in Congress,6,LIB,Kevin T. Caldwell,9,0,0,0,9
+Allegany,016-000,Representative in Congress,6,GRN,George Gluck,5,0,0,0,5
+Allegany,016-000,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,016-000,State Senator,1,REP,George C. Edwards,530,0,0,0,530
+Allegany,016-000,State Senator,1,BOT,Other Write-Ins,6,0,0,0,6
+Allegany,016-000,House of Delegates,01C,REP,Mike McKay,498,0,0,0,498
+Allegany,016-000,House of Delegates,01C,GRN,Daniel DelMonte,74,0,0,0,74
+Allegany,016-000,House of Delegates,01C,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,016-000,County Commissioner,,REP,"Creade Brodie, Jr.",419,0,0,0,419
+Allegany,016-000,County Commissioner,,REP,Dave Caporale,479,0,0,0,479
+Allegany,016-000,County Commissioner,,REP,Jake Shade,406,0,0,0,406
+Allegany,016-000,County Commissioner,,DEM,Darrell Lee Powell,114,0,0,0,114
+Allegany,016-000,County Commissioner,,GRN,Michael Leptic,49,0,0,0,49
+Allegany,016-000,County Commissioner,,GRN,Steve Wollett,39,0,0,0,39
+Allegany,016-000,County Commissioner,,BOT,Other Write-Ins,13,0,0,0,13
+Allegany,016-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,492,0,0,0,492
+Allegany,016-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,53,0,0,0,53
+Allegany,016-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,460,0,0,0,460
+Allegany,016-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,54,0,0,0,54
+Allegany,016-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,447,0,0,0,447
+Allegany,016-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,66,0,0,0,66
+Allegany,016-000,State's Attorney,,REP,Michael O. Twigg,538,0,0,0,538
+Allegany,016-000,State's Attorney,,BOT,Other Write-Ins,6,0,0,0,6
+Allegany,016-000,Clerk Circuit Court,,REP,Dawne Lindsey,536,0,0,0,536
+Allegany,016-000,Clerk Circuit Court,,BOT,Other Write-Ins,3,0,0,0,3
+Allegany,016-000,Register of Wills,,REP,Mary Beth Pirolozzi,418,0,0,0,418
+Allegany,016-000,Register of Wills,,DEM,David A. Goad,166,0,0,0,166
+Allegany,016-000,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,016-000,Judge Orphans Court,,REP,Edward C. Crossland,430,0,0,0,430
+Allegany,016-000,Judge Orphans Court,,REP,Al Feldstein,385,0,0,0,385
+Allegany,016-000,Judge Orphans Court,,REP,Donna F. May,435,0,0,0,435
+Allegany,016-000,Judge Orphans Court,,BOT,Other Write-Ins,4,0,0,0,4
+Allegany,016-000,Sheriff,,REP,Craig Robertson,532,0,0,0,532
+Allegany,016-000,Sheriff,,BOT,Other Write-Ins,7,0,0,0,7
+Allegany,016-000,Board of Education,,NON,David A. Bohn,257,0,0,0,257
+Allegany,016-000,Board of Education,,NON,Bob Farrell,269,0,0,0,269
+Allegany,016-000,Board of Education,,NON,Wayne T. Foote,306,0,0,0,306
+Allegany,016-000,Board of Education,,NON,Debra Frank,213,0,0,0,213
+Allegany,016-000,Board of Education,,NON,Nicholas T. Hadley,137,0,0,0,137
+Allegany,016-000,Board of Education,,NON,Carmen B. Jackson,122,0,0,0,122
+Allegany,016-000,Board of Education,,NON,Terry Lynn Kasecamp,156,0,0,0,156
+Allegany,016-000,Board of Education,,NON,Jim Snake Robertson,170,0,0,0,170
+Allegany,016-000,Board of Education,,NON,Other Write-Ins,4,0,0,0,4
+Allegany,018-000,Governor / Lt. Governor,,REP,Larry Hogan,620,0,0,0,620
+Allegany,018-000,Governor / Lt. Governor,,DEM,Ben Jealous,43,0,0,0,43
+Allegany,018-000,Governor / Lt. Governor,,LIB,Shawn Quinn,2,0,0,0,2
+Allegany,018-000,Governor / Lt. Governor,,GRN,Ian Schlakman,1,0,0,0,1
+Allegany,018-000,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,018-000,Comptroller,,REP,Anjali Reed Phukan,387,0,0,0,387
+Allegany,018-000,Comptroller,,DEM,Peter Franchot,235,0,0,0,235
+Allegany,018-000,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,018-000,Attorney General,,REP,Craig Wolf,563,0,0,0,563
+Allegany,018-000,Attorney General,,DEM,Brian E. Frosh,82,0,0,0,82
+Allegany,018-000,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,018-000,U.S. Senator,,REP,Tony Campbell,473,0,0,0,473
+Allegany,018-000,U.S. Senator,,DEM,Ben Cardin,145,0,0,0,145
+Allegany,018-000,U.S. Senator,,LIB,Arvin Vohra,1,0,0,0,1
+Allegany,018-000,U.S. Senator,,UNF,Neal Simon,23,0,0,0,23
+Allegany,018-000,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Allegany,018-000,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Allegany,018-000,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Allegany,018-000,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,018-000,Representative in Congress,6,REP,Amie Hoeber,532,0,0,0,532
+Allegany,018-000,Representative in Congress,6,DEM,David Trone,112,0,0,0,112
+Allegany,018-000,Representative in Congress,6,LIB,Kevin T. Caldwell,6,0,0,0,6
+Allegany,018-000,Representative in Congress,6,GRN,George Gluck,4,0,0,0,4
+Allegany,018-000,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,018-000,State Senator,1,REP,George C. Edwards,636,0,0,0,636
+Allegany,018-000,State Senator,1,BOT,Other Write-Ins,8,0,0,0,8
+Allegany,018-000,House of Delegates,01B,REP,Jason C. Buckel,489,0,0,0,489
+Allegany,018-000,House of Delegates,01B,DEM,Penny Lyn Walker,179,0,0,0,179
+Allegany,018-000,House of Delegates,01B,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,018-000,County Commissioner,,REP,"Creade Brodie, Jr.",544,0,0,0,544
+Allegany,018-000,County Commissioner,,REP,Dave Caporale,468,0,0,0,468
+Allegany,018-000,County Commissioner,,REP,Jake Shade,442,0,0,0,442
+Allegany,018-000,County Commissioner,,DEM,Darrell Lee Powell,55,0,0,0,55
+Allegany,018-000,County Commissioner,,GRN,Michael Leptic,85,0,0,0,85
+Allegany,018-000,County Commissioner,,GRN,Steve Wollett,25,0,0,0,25
+Allegany,018-000,County Commissioner,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,018-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,571,0,0,0,571
+Allegany,018-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,37,0,0,0,37
+Allegany,018-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,525,0,0,0,525
+Allegany,018-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,36,0,0,0,36
+Allegany,018-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,507,0,0,0,507
+Allegany,018-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,39,0,0,0,39
+Allegany,018-000,State's Attorney,,REP,Michael O. Twigg,605,0,0,0,605
+Allegany,018-000,State's Attorney,,BOT,Other Write-Ins,3,0,0,0,3
+Allegany,018-000,Clerk Circuit Court,,REP,Dawne Lindsey,626,0,0,0,626
+Allegany,018-000,Clerk Circuit Court,,BOT,Other Write-Ins,3,0,0,0,3
+Allegany,018-000,Register of Wills,,REP,Mary Beth Pirolozzi,535,0,0,0,535
+Allegany,018-000,Register of Wills,,DEM,David A. Goad,127,0,0,0,127
+Allegany,018-000,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,018-000,Judge Orphans Court,,REP,Edward C. Crossland,476,0,0,0,476
+Allegany,018-000,Judge Orphans Court,,REP,Al Feldstein,352,0,0,0,352
+Allegany,018-000,Judge Orphans Court,,REP,Donna F. May,425,0,0,0,425
+Allegany,018-000,Judge Orphans Court,,BOT,Other Write-Ins,4,0,0,0,4
+Allegany,018-000,Sheriff,,REP,Craig Robertson,631,0,0,0,631
+Allegany,018-000,Sheriff,,BOT,Other Write-Ins,3,0,0,0,3
+Allegany,018-000,Board of Education,,NON,David A. Bohn,215,0,0,0,215
+Allegany,018-000,Board of Education,,NON,Bob Farrell,255,0,0,0,255
+Allegany,018-000,Board of Education,,NON,Wayne T. Foote,336,0,0,0,336
+Allegany,018-000,Board of Education,,NON,Debra Frank,182,0,0,0,182
+Allegany,018-000,Board of Education,,NON,Nicholas T. Hadley,335,0,0,0,335
+Allegany,018-000,Board of Education,,NON,Carmen B. Jackson,145,0,0,0,145
+Allegany,018-000,Board of Education,,NON,Terry Lynn Kasecamp,188,0,0,0,188
+Allegany,018-000,Board of Education,,NON,Jim Snake Robertson,207,0,0,0,207
+Allegany,018-000,Board of Education,,NON,Other Write-Ins,0,0,0,0,0
+Allegany,020-000,Governor / Lt. Governor,,REP,Larry Hogan,575,0,0,0,575
+Allegany,020-000,Governor / Lt. Governor,,DEM,Ben Jealous,44,0,0,0,44
+Allegany,020-000,Governor / Lt. Governor,,LIB,Shawn Quinn,4,0,0,0,4
+Allegany,020-000,Governor / Lt. Governor,,GRN,Ian Schlakman,2,0,0,0,2
+Allegany,020-000,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,020-000,Comptroller,,REP,Anjali Reed Phukan,388,0,0,0,388
+Allegany,020-000,Comptroller,,DEM,Peter Franchot,211,0,0,0,211
+Allegany,020-000,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,020-000,Attorney General,,REP,Craig Wolf,510,0,0,0,510
+Allegany,020-000,Attorney General,,DEM,Brian E. Frosh,109,0,0,0,109
+Allegany,020-000,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,020-000,U.S. Senator,,REP,Tony Campbell,464,0,0,0,464
+Allegany,020-000,U.S. Senator,,DEM,Ben Cardin,135,0,0,0,135
+Allegany,020-000,U.S. Senator,,LIB,Arvin Vohra,6,0,0,0,6
+Allegany,020-000,U.S. Senator,,UNF,Neal Simon,16,0,0,0,16
+Allegany,020-000,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Allegany,020-000,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Allegany,020-000,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Allegany,020-000,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,020-000,Representative in Congress,6,REP,Amie Hoeber,483,0,0,0,483
+Allegany,020-000,Representative in Congress,6,DEM,David Trone,129,0,0,0,129
+Allegany,020-000,Representative in Congress,6,LIB,Kevin T. Caldwell,6,0,0,0,6
+Allegany,020-000,Representative in Congress,6,GRN,George Gluck,6,0,0,0,6
+Allegany,020-000,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,020-000,State Senator,1,REP,George C. Edwards,574,0,0,0,574
+Allegany,020-000,State Senator,1,BOT,Other Write-Ins,3,0,0,0,3
+Allegany,020-000,House of Delegates,01B,REP,Jason C. Buckel,470,0,0,0,470
+Allegany,020-000,House of Delegates,01B,DEM,Penny Lyn Walker,150,0,0,0,150
+Allegany,020-000,House of Delegates,01B,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,020-000,County Commissioner,,REP,"Creade Brodie, Jr.",494,0,0,0,494
+Allegany,020-000,County Commissioner,,REP,Dave Caporale,515,0,0,0,515
+Allegany,020-000,County Commissioner,,REP,Jake Shade,469,0,0,0,469
+Allegany,020-000,County Commissioner,,DEM,Darrell Lee Powell,82,0,0,0,82
+Allegany,020-000,County Commissioner,,GRN,Michael Leptic,60,0,0,0,60
+Allegany,020-000,County Commissioner,,GRN,Steve Wollett,43,0,0,0,43
+Allegany,020-000,County Commissioner,,BOT,Other Write-Ins,2,0,0,0,2
+Allegany,020-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,556,0,0,0,556
+Allegany,020-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,27,0,0,0,27
+Allegany,020-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,510,0,0,0,510
+Allegany,020-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,36,0,0,0,36
+Allegany,020-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,498,0,0,0,498
+Allegany,020-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,36,0,0,0,36
+Allegany,020-000,State's Attorney,,REP,Michael O. Twigg,569,0,0,0,569
+Allegany,020-000,State's Attorney,,BOT,Other Write-Ins,5,0,0,0,5
+Allegany,020-000,Clerk Circuit Court,,REP,Dawne Lindsey,573,0,0,0,573
+Allegany,020-000,Clerk Circuit Court,,BOT,Other Write-Ins,4,0,0,0,4
+Allegany,020-000,Register of Wills,,REP,Mary Beth Pirolozzi,472,0,0,0,472
+Allegany,020-000,Register of Wills,,DEM,David A. Goad,153,0,0,0,153
+Allegany,020-000,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,020-000,Judge Orphans Court,,REP,Edward C. Crossland,447,0,0,0,447
+Allegany,020-000,Judge Orphans Court,,REP,Al Feldstein,439,0,0,0,439
+Allegany,020-000,Judge Orphans Court,,REP,Donna F. May,453,0,0,0,453
+Allegany,020-000,Judge Orphans Court,,BOT,Other Write-Ins,6,0,0,0,6
+Allegany,020-000,Sheriff,,REP,Craig Robertson,579,0,0,0,579
+Allegany,020-000,Sheriff,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,020-000,Board of Education,,NON,David A. Bohn,310,0,0,0,310
+Allegany,020-000,Board of Education,,NON,Bob Farrell,282,0,0,0,282
+Allegany,020-000,Board of Education,,NON,Wayne T. Foote,266,0,0,0,266
+Allegany,020-000,Board of Education,,NON,Debra Frank,271,0,0,0,271
+Allegany,020-000,Board of Education,,NON,Nicholas T. Hadley,160,0,0,0,160
+Allegany,020-000,Board of Education,,NON,Carmen B. Jackson,143,0,0,0,143
+Allegany,020-000,Board of Education,,NON,Terry Lynn Kasecamp,192,0,0,0,192
+Allegany,020-000,Board of Education,,NON,Jim Snake Robertson,188,0,0,0,188
+Allegany,020-000,Board of Education,,NON,Other Write-Ins,2,0,0,0,2
+Allegany,021-000,Governor / Lt. Governor,,REP,Larry Hogan,337,0,0,0,337
+Allegany,021-000,Governor / Lt. Governor,,DEM,Ben Jealous,34,0,0,0,34
+Allegany,021-000,Governor / Lt. Governor,,LIB,Shawn Quinn,2,0,0,0,2
+Allegany,021-000,Governor / Lt. Governor,,GRN,Ian Schlakman,1,0,0,0,1
+Allegany,021-000,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,021-000,Comptroller,,REP,Anjali Reed Phukan,215,0,0,0,215
+Allegany,021-000,Comptroller,,DEM,Peter Franchot,141,0,0,0,141
+Allegany,021-000,Comptroller,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,021-000,Attorney General,,REP,Craig Wolf,301,0,0,0,301
+Allegany,021-000,Attorney General,,DEM,Brian E. Frosh,74,0,0,0,74
+Allegany,021-000,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,021-000,U.S. Senator,,REP,Tony Campbell,277,0,0,0,277
+Allegany,021-000,U.S. Senator,,DEM,Ben Cardin,89,0,0,0,89
+Allegany,021-000,U.S. Senator,,LIB,Arvin Vohra,8,0,0,0,8
+Allegany,021-000,U.S. Senator,,UNF,Neal Simon,5,0,0,0,5
+Allegany,021-000,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Allegany,021-000,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Allegany,021-000,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Allegany,021-000,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,021-000,Representative in Congress,6,REP,Amie Hoeber,297,0,0,0,297
+Allegany,021-000,Representative in Congress,6,DEM,David Trone,75,0,0,0,75
+Allegany,021-000,Representative in Congress,6,LIB,Kevin T. Caldwell,7,0,0,0,7
+Allegany,021-000,Representative in Congress,6,GRN,George Gluck,2,0,0,0,2
+Allegany,021-000,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,021-000,State Senator,1,REP,George C. Edwards,348,0,0,0,348
+Allegany,021-000,State Senator,1,BOT,Other Write-Ins,2,0,0,0,2
+Allegany,021-000,House of Delegates,01B,REP,Jason C. Buckel,284,0,0,0,284
+Allegany,021-000,House of Delegates,01B,DEM,Penny Lyn Walker,92,0,0,0,92
+Allegany,021-000,House of Delegates,01B,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,021-000,County Commissioner,,REP,"Creade Brodie, Jr.",273,0,0,0,273
+Allegany,021-000,County Commissioner,,REP,Dave Caporale,303,0,0,0,303
+Allegany,021-000,County Commissioner,,REP,Jake Shade,259,0,0,0,259
+Allegany,021-000,County Commissioner,,DEM,Darrell Lee Powell,58,0,0,0,58
+Allegany,021-000,County Commissioner,,GRN,Michael Leptic,43,0,0,0,43
+Allegany,021-000,County Commissioner,,GRN,Steve Wollett,39,0,0,0,39
+Allegany,021-000,County Commissioner,,BOT,Other Write-Ins,6,0,0,0,6
+Allegany,021-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,324,0,0,0,324
+Allegany,021-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,27,0,0,0,27
+Allegany,021-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,298,0,0,0,298
+Allegany,021-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,26,0,0,0,26
+Allegany,021-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,287,0,0,0,287
+Allegany,021-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,33,0,0,0,33
+Allegany,021-000,State's Attorney,,REP,Michael O. Twigg,351,0,0,0,351
+Allegany,021-000,State's Attorney,,BOT,Other Write-Ins,3,0,0,0,3
+Allegany,021-000,Clerk Circuit Court,,REP,Dawne Lindsey,343,0,0,0,343
+Allegany,021-000,Clerk Circuit Court,,BOT,Other Write-Ins,2,0,0,0,2
+Allegany,021-000,Register of Wills,,REP,Mary Beth Pirolozzi,278,0,0,0,278
+Allegany,021-000,Register of Wills,,DEM,David A. Goad,100,0,0,0,100
+Allegany,021-000,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,021-000,Judge Orphans Court,,REP,Edward C. Crossland,262,0,0,0,262
+Allegany,021-000,Judge Orphans Court,,REP,Al Feldstein,253,0,0,0,253
+Allegany,021-000,Judge Orphans Court,,REP,Donna F. May,284,0,0,0,284
+Allegany,021-000,Judge Orphans Court,,BOT,Other Write-Ins,2,0,0,0,2
+Allegany,021-000,Sheriff,,REP,Craig Robertson,330,0,0,0,330
+Allegany,021-000,Sheriff,,BOT,Other Write-Ins,7,0,0,0,7
+Allegany,021-000,Board of Education,,NON,David A. Bohn,156,0,0,0,156
+Allegany,021-000,Board of Education,,NON,Bob Farrell,201,0,0,0,201
+Allegany,021-000,Board of Education,,NON,Wayne T. Foote,174,0,0,0,174
+Allegany,021-000,Board of Education,,NON,Debra Frank,143,0,0,0,143
+Allegany,021-000,Board of Education,,NON,Nicholas T. Hadley,89,0,0,0,89
+Allegany,021-000,Board of Education,,NON,Carmen B. Jackson,72,0,0,0,72
+Allegany,021-000,Board of Education,,NON,Terry Lynn Kasecamp,93,0,0,0,93
+Allegany,021-000,Board of Education,,NON,Jim Snake Robertson,98,0,0,0,98
+Allegany,021-000,Board of Education,,NON,Other Write-Ins,0,0,0,0,0
+Allegany,022-001,Governor / Lt. Governor,,REP,Larry Hogan,394,0,0,0,394
+Allegany,022-001,Governor / Lt. Governor,,DEM,Ben Jealous,95,0,0,0,95
+Allegany,022-001,Governor / Lt. Governor,,LIB,Shawn Quinn,7,0,0,0,7
+Allegany,022-001,Governor / Lt. Governor,,GRN,Ian Schlakman,8,0,0,0,8
+Allegany,022-001,Governor / Lt. Governor,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,022-001,Comptroller,,REP,Anjali Reed Phukan,225,0,0,0,225
+Allegany,022-001,Comptroller,,DEM,Peter Franchot,257,0,0,0,257
+Allegany,022-001,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,022-001,Attorney General,,REP,Craig Wolf,315,0,0,0,315
+Allegany,022-001,Attorney General,,DEM,Brian E. Frosh,179,0,0,0,179
+Allegany,022-001,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,022-001,U.S. Senator,,REP,Tony Campbell,269,0,0,0,269
+Allegany,022-001,U.S. Senator,,DEM,Ben Cardin,198,0,0,0,198
+Allegany,022-001,U.S. Senator,,LIB,Arvin Vohra,6,0,0,0,6
+Allegany,022-001,U.S. Senator,,UNF,Neal Simon,20,0,0,0,20
+Allegany,022-001,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Allegany,022-001,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Allegany,022-001,U.S. Senator,,UNF,Edward Shlikas,2,0,0,0,2
+Allegany,022-001,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,022-001,Representative in Congress,6,REP,Amie Hoeber,296,0,0,0,296
+Allegany,022-001,Representative in Congress,6,DEM,David Trone,186,0,0,0,186
+Allegany,022-001,Representative in Congress,6,LIB,Kevin T. Caldwell,9,0,0,0,9
+Allegany,022-001,Representative in Congress,6,GRN,George Gluck,5,0,0,0,5
+Allegany,022-001,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,022-001,State Senator,1,REP,George C. Edwards,416,0,0,0,416
+Allegany,022-001,State Senator,1,BOT,Other Write-Ins,6,0,0,0,6
+Allegany,022-001,House of Delegates,01C,REP,Mike McKay,351,0,0,0,351
+Allegany,022-001,House of Delegates,01C,GRN,Daniel DelMonte,115,0,0,0,115
+Allegany,022-001,House of Delegates,01C,BOT,Other Write-Ins,2,0,0,0,2
+Allegany,022-001,County Commissioner,,REP,"Creade Brodie, Jr.",273,0,0,0,273
+Allegany,022-001,County Commissioner,,REP,Dave Caporale,357,0,0,0,357
+Allegany,022-001,County Commissioner,,REP,Jake Shade,296,0,0,0,296
+Allegany,022-001,County Commissioner,,DEM,Darrell Lee Powell,153,0,0,0,153
+Allegany,022-001,County Commissioner,,GRN,Michael Leptic,100,0,0,0,100
+Allegany,022-001,County Commissioner,,GRN,Steve Wollett,73,0,0,0,73
+Allegany,022-001,County Commissioner,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,022-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,408,0,0,0,408
+Allegany,022-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,51,0,0,0,51
+Allegany,022-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,377,0,0,0,377
+Allegany,022-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,50,0,0,0,50
+Allegany,022-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,368,0,0,0,368
+Allegany,022-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,49,0,0,0,49
+Allegany,022-001,State's Attorney,,REP,Michael O. Twigg,421,0,0,0,421
+Allegany,022-001,State's Attorney,,BOT,Other Write-Ins,9,0,0,0,9
+Allegany,022-001,Clerk Circuit Court,,REP,Dawne Lindsey,428,0,0,0,428
+Allegany,022-001,Clerk Circuit Court,,BOT,Other Write-Ins,5,0,0,0,5
+Allegany,022-001,Register of Wills,,REP,Mary Beth Pirolozzi,316,0,0,0,316
+Allegany,022-001,Register of Wills,,DEM,David A. Goad,180,0,0,0,180
+Allegany,022-001,Register of Wills,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,022-001,Judge Orphans Court,,REP,Edward C. Crossland,288,0,0,0,288
+Allegany,022-001,Judge Orphans Court,,REP,Al Feldstein,299,0,0,0,299
+Allegany,022-001,Judge Orphans Court,,REP,Donna F. May,311,0,0,0,311
+Allegany,022-001,Judge Orphans Court,,BOT,Other Write-Ins,4,0,0,0,4
+Allegany,022-001,Sheriff,,REP,Craig Robertson,428,0,0,0,428
+Allegany,022-001,Sheriff,,BOT,Other Write-Ins,9,0,0,0,9
+Allegany,022-001,Board of Education,,NON,David A. Bohn,189,0,0,0,189
+Allegany,022-001,Board of Education,,NON,Bob Farrell,198,0,0,0,198
+Allegany,022-001,Board of Education,,NON,Wayne T. Foote,233,0,0,0,233
+Allegany,022-001,Board of Education,,NON,Debra Frank,223,0,0,0,223
+Allegany,022-001,Board of Education,,NON,Nicholas T. Hadley,135,0,0,0,135
+Allegany,022-001,Board of Education,,NON,Carmen B. Jackson,148,0,0,0,148
+Allegany,022-001,Board of Education,,NON,Terry Lynn Kasecamp,137,0,0,0,137
+Allegany,022-001,Board of Education,,NON,Jim Snake Robertson,135,0,0,0,135
+Allegany,022-001,Board of Education,,NON,Other Write-Ins,2,0,0,0,2
+Allegany,022-001,Mayor of Cumberland,CU,NON,Brian K. Grim,141,0,0,0,141
+Allegany,022-001,Mayor of Cumberland,CU,NON,Raymond Morriss,239,0,0,0,239
+Allegany,022-001,Council - City of Cumberland,CU,NON,Seth Bernard,199,0,0,0,199
+Allegany,022-001,Council - City of Cumberland,CU,NON,Richard J. Rock Cioni,230,0,0,0,230
+Allegany,022-001,Council - City of Cumberland,CU,NON,John Michael Fetchero,66,0,0,0,66
+Allegany,022-001,Council - City of Cumberland,CU,NON,Wayne A. Hedrick,67,0,0,0,67
+Allegany,022-001,Council - City of Cumberland,CU,NON,Buck Taylor,65,0,0,0,65
+Allegany,022-001,Council - City of Cumberland,CU,NON,"Sylvester Young, III",25,0,0,0,25
+Allegany,022-002,Governor / Lt. Governor,,REP,Larry Hogan,34,0,0,0,34
+Allegany,022-002,Governor / Lt. Governor,,DEM,Ben Jealous,7,0,0,0,7
+Allegany,022-002,Governor / Lt. Governor,,LIB,Shawn Quinn,0,0,0,0,0
+Allegany,022-002,Governor / Lt. Governor,,GRN,Ian Schlakman,0,0,0,0,0
+Allegany,022-002,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,022-002,Comptroller,,REP,Anjali Reed Phukan,21,0,0,0,21
+Allegany,022-002,Comptroller,,DEM,Peter Franchot,16,0,0,0,16
+Allegany,022-002,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,022-002,Attorney General,,REP,Craig Wolf,29,0,0,0,29
+Allegany,022-002,Attorney General,,DEM,Brian E. Frosh,11,0,0,0,11
+Allegany,022-002,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,022-002,U.S. Senator,,REP,Tony Campbell,27,0,0,0,27
+Allegany,022-002,U.S. Senator,,DEM,Ben Cardin,14,0,0,0,14
+Allegany,022-002,U.S. Senator,,LIB,Arvin Vohra,0,0,0,0,0
+Allegany,022-002,U.S. Senator,,UNF,Neal Simon,0,0,0,0,0
+Allegany,022-002,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Allegany,022-002,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Allegany,022-002,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Allegany,022-002,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,022-002,Representative in Congress,6,REP,Amie Hoeber,24,0,0,0,24
+Allegany,022-002,Representative in Congress,6,DEM,David Trone,15,0,0,0,15
+Allegany,022-002,Representative in Congress,6,LIB,Kevin T. Caldwell,1,0,0,0,1
+Allegany,022-002,Representative in Congress,6,GRN,George Gluck,0,0,0,0,0
+Allegany,022-002,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,022-002,State Senator,1,REP,George C. Edwards,35,0,0,0,35
+Allegany,022-002,State Senator,1,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,022-002,House of Delegates,01B,REP,Jason C. Buckel,28,0,0,0,28
+Allegany,022-002,House of Delegates,01B,DEM,Penny Lyn Walker,12,0,0,0,12
+Allegany,022-002,House of Delegates,01B,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,022-002,County Commissioner,,REP,"Creade Brodie, Jr.",28,0,0,0,28
+Allegany,022-002,County Commissioner,,REP,Dave Caporale,37,0,0,0,37
+Allegany,022-002,County Commissioner,,REP,Jake Shade,27,0,0,0,27
+Allegany,022-002,County Commissioner,,DEM,Darrell Lee Powell,7,0,0,0,7
+Allegany,022-002,County Commissioner,,GRN,Michael Leptic,2,0,0,0,2
+Allegany,022-002,County Commissioner,,GRN,Steve Wollett,2,0,0,0,2
+Allegany,022-002,County Commissioner,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,022-002,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,32,0,0,0,32
+Allegany,022-002,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,4,0,0,0,4
+Allegany,022-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,30,0,0,0,30
+Allegany,022-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,4,0,0,0,4
+Allegany,022-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,29,0,0,0,29
+Allegany,022-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,5,0,0,0,5
+Allegany,022-002,State's Attorney,,REP,Michael O. Twigg,32,0,0,0,32
+Allegany,022-002,State's Attorney,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,022-002,Clerk Circuit Court,,REP,Dawne Lindsey,35,0,0,0,35
+Allegany,022-002,Clerk Circuit Court,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,022-002,Register of Wills,,REP,Mary Beth Pirolozzi,18,0,0,0,18
+Allegany,022-002,Register of Wills,,DEM,David A. Goad,23,0,0,0,23
+Allegany,022-002,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,022-002,Judge Orphans Court,,REP,Edward C. Crossland,29,0,0,0,29
+Allegany,022-002,Judge Orphans Court,,REP,Al Feldstein,27,0,0,0,27
+Allegany,022-002,Judge Orphans Court,,REP,Donna F. May,31,0,0,0,31
+Allegany,022-002,Judge Orphans Court,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,022-002,Sheriff,,REP,Craig Robertson,36,0,0,0,36
+Allegany,022-002,Sheriff,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,022-002,Board of Education,,NON,David A. Bohn,17,0,0,0,17
+Allegany,022-002,Board of Education,,NON,Bob Farrell,24,0,0,0,24
+Allegany,022-002,Board of Education,,NON,Wayne T. Foote,19,0,0,0,19
+Allegany,022-002,Board of Education,,NON,Debra Frank,10,0,0,0,10
+Allegany,022-002,Board of Education,,NON,Nicholas T. Hadley,14,0,0,0,14
+Allegany,022-002,Board of Education,,NON,Carmen B. Jackson,7,0,0,0,7
+Allegany,022-002,Board of Education,,NON,Terry Lynn Kasecamp,11,0,0,0,11
+Allegany,022-002,Board of Education,,NON,Jim Snake Robertson,15,0,0,0,15
+Allegany,022-002,Board of Education,,NON,Other Write-Ins,0,0,0,0,0
+Allegany,023-000,Governor / Lt. Governor,,REP,Larry Hogan,603,0,0,0,603
+Allegany,023-000,Governor / Lt. Governor,,DEM,Ben Jealous,133,0,0,0,133
+Allegany,023-000,Governor / Lt. Governor,,LIB,Shawn Quinn,10,0,0,0,10
+Allegany,023-000,Governor / Lt. Governor,,GRN,Ian Schlakman,4,0,0,0,4
+Allegany,023-000,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,023-000,Comptroller,,REP,Anjali Reed Phukan,343,0,0,0,343
+Allegany,023-000,Comptroller,,DEM,Peter Franchot,385,0,0,0,385
+Allegany,023-000,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,023-000,Attorney General,,REP,Craig Wolf,501,0,0,0,501
+Allegany,023-000,Attorney General,,DEM,Brian E. Frosh,228,0,0,0,228
+Allegany,023-000,Attorney General,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,023-000,U.S. Senator,,REP,Tony Campbell,429,0,0,0,429
+Allegany,023-000,U.S. Senator,,DEM,Ben Cardin,281,0,0,0,281
+Allegany,023-000,U.S. Senator,,LIB,Arvin Vohra,9,0,0,0,9
+Allegany,023-000,U.S. Senator,,UNF,Neal Simon,25,0,0,0,25
+Allegany,023-000,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Allegany,023-000,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Allegany,023-000,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Allegany,023-000,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,023-000,Representative in Congress,6,REP,Amie Hoeber,458,0,0,0,458
+Allegany,023-000,Representative in Congress,6,DEM,David Trone,257,0,0,0,257
+Allegany,023-000,Representative in Congress,6,LIB,Kevin T. Caldwell,13,0,0,0,13
+Allegany,023-000,Representative in Congress,6,GRN,George Gluck,15,0,0,0,15
+Allegany,023-000,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,023-000,State Senator,1,REP,George C. Edwards,630,0,0,0,630
+Allegany,023-000,State Senator,1,BOT,Other Write-Ins,16,0,0,0,16
+Allegany,023-000,House of Delegates,01B,REP,Jason C. Buckel,458,0,0,0,458
+Allegany,023-000,House of Delegates,01B,DEM,Penny Lyn Walker,285,0,0,0,285
+Allegany,023-000,House of Delegates,01B,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,023-000,County Commissioner,,REP,"Creade Brodie, Jr.",402,0,0,0,402
+Allegany,023-000,County Commissioner,,REP,Dave Caporale,568,0,0,0,568
+Allegany,023-000,County Commissioner,,REP,Jake Shade,492,0,0,0,492
+Allegany,023-000,County Commissioner,,DEM,Darrell Lee Powell,201,0,0,0,201
+Allegany,023-000,County Commissioner,,GRN,Michael Leptic,124,0,0,0,124
+Allegany,023-000,County Commissioner,,GRN,Steve Wollett,75,0,0,0,75
+Allegany,023-000,County Commissioner,,BOT,Other Write-Ins,6,0,0,0,6
+Allegany,023-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,644,0,0,0,644
+Allegany,023-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,67,0,0,0,67
+Allegany,023-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,579,0,0,0,579
+Allegany,023-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,79,0,0,0,79
+Allegany,023-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,578,0,0,0,578
+Allegany,023-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,71,0,0,0,71
+Allegany,023-000,State's Attorney,,REP,Michael O. Twigg,625,0,0,0,625
+Allegany,023-000,State's Attorney,,BOT,Other Write-Ins,16,0,0,0,16
+Allegany,023-000,Clerk Circuit Court,,REP,Dawne Lindsey,645,0,0,0,645
+Allegany,023-000,Clerk Circuit Court,,BOT,Other Write-Ins,8,0,0,0,8
+Allegany,023-000,Register of Wills,,REP,Mary Beth Pirolozzi,503,0,0,0,503
+Allegany,023-000,Register of Wills,,DEM,David A. Goad,243,0,0,0,243
+Allegany,023-000,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,023-000,Judge Orphans Court,,REP,Edward C. Crossland,471,0,0,0,471
+Allegany,023-000,Judge Orphans Court,,REP,Al Feldstein,483,0,0,0,483
+Allegany,023-000,Judge Orphans Court,,REP,Donna F. May,502,0,0,0,502
+Allegany,023-000,Judge Orphans Court,,BOT,Other Write-Ins,8,0,0,0,8
+Allegany,023-000,Sheriff,,REP,Craig Robertson,637,0,0,0,637
+Allegany,023-000,Sheriff,,BOT,Other Write-Ins,14,0,0,0,14
+Allegany,023-000,Board of Education,,NON,David A. Bohn,267,0,0,0,267
+Allegany,023-000,Board of Education,,NON,Bob Farrell,288,0,0,0,288
+Allegany,023-000,Board of Education,,NON,Wayne T. Foote,308,0,0,0,308
+Allegany,023-000,Board of Education,,NON,Debra Frank,344,0,0,0,344
+Allegany,023-000,Board of Education,,NON,Nicholas T. Hadley,210,0,0,0,210
+Allegany,023-000,Board of Education,,NON,Carmen B. Jackson,246,0,0,0,246
+Allegany,023-000,Board of Education,,NON,Terry Lynn Kasecamp,234,0,0,0,234
+Allegany,023-000,Board of Education,,NON,Jim Snake Robertson,210,0,0,0,210
+Allegany,023-000,Board of Education,,NON,Other Write-Ins,5,0,0,0,5
+Allegany,023-000,Mayor of Cumberland,CU,NON,Brian K. Grim,233,0,0,0,233
+Allegany,023-000,Mayor of Cumberland,CU,NON,Raymond Morriss,451,0,0,0,451
+Allegany,023-000,Council - City of Cumberland,CU,NON,Seth Bernard,378,0,0,0,378
+Allegany,023-000,Council - City of Cumberland,CU,NON,Richard J. Rock Cioni,458,0,0,0,458
+Allegany,023-000,Council - City of Cumberland,CU,NON,John Michael Fetchero,117,0,0,0,117
+Allegany,023-000,Council - City of Cumberland,CU,NON,Wayne A. Hedrick,96,0,0,0,96
+Allegany,023-000,Council - City of Cumberland,CU,NON,Buck Taylor,143,0,0,0,143
+Allegany,023-000,Council - City of Cumberland,CU,NON,"Sylvester Young, III",29,0,0,0,29
+Allegany,024-000,Governor / Lt. Governor,,REP,Larry Hogan,509,0,0,0,509
+Allegany,024-000,Governor / Lt. Governor,,DEM,Ben Jealous,51,0,0,0,51
+Allegany,024-000,Governor / Lt. Governor,,LIB,Shawn Quinn,3,0,0,0,3
+Allegany,024-000,Governor / Lt. Governor,,GRN,Ian Schlakman,4,0,0,0,4
+Allegany,024-000,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,024-000,Comptroller,,REP,Anjali Reed Phukan,313,0,0,0,313
+Allegany,024-000,Comptroller,,DEM,Peter Franchot,221,0,0,0,221
+Allegany,024-000,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,024-000,Attorney General,,REP,Craig Wolf,437,0,0,0,437
+Allegany,024-000,Attorney General,,DEM,Brian E. Frosh,120,0,0,0,120
+Allegany,024-000,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,024-000,U.S. Senator,,REP,Tony Campbell,406,0,0,0,406
+Allegany,024-000,U.S. Senator,,DEM,Ben Cardin,138,0,0,0,138
+Allegany,024-000,U.S. Senator,,LIB,Arvin Vohra,3,0,0,0,3
+Allegany,024-000,U.S. Senator,,UNF,Neal Simon,19,0,0,0,19
+Allegany,024-000,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Allegany,024-000,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Allegany,024-000,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Allegany,024-000,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,024-000,Representative in Congress,6,REP,Amie Hoeber,414,0,0,0,414
+Allegany,024-000,Representative in Congress,6,DEM,David Trone,134,0,0,0,134
+Allegany,024-000,Representative in Congress,6,LIB,Kevin T. Caldwell,9,0,0,0,9
+Allegany,024-000,Representative in Congress,6,GRN,George Gluck,4,0,0,0,4
+Allegany,024-000,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,024-000,State Senator,1,REP,George C. Edwards,524,0,0,0,524
+Allegany,024-000,State Senator,1,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,024-000,House of Delegates,01B,REP,Jason C. Buckel,391,0,0,0,391
+Allegany,024-000,House of Delegates,01B,DEM,Penny Lyn Walker,172,0,0,0,172
+Allegany,024-000,House of Delegates,01B,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,024-000,County Commissioner,,REP,"Creade Brodie, Jr.",425,0,0,0,425
+Allegany,024-000,County Commissioner,,REP,Dave Caporale,399,0,0,0,399
+Allegany,024-000,County Commissioner,,REP,Jake Shade,382,0,0,0,382
+Allegany,024-000,County Commissioner,,DEM,Darrell Lee Powell,88,0,0,0,88
+Allegany,024-000,County Commissioner,,GRN,Michael Leptic,85,0,0,0,85
+Allegany,024-000,County Commissioner,,GRN,Steve Wollett,41,0,0,0,41
+Allegany,024-000,County Commissioner,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,024-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,493,0,0,0,493
+Allegany,024-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,41,0,0,0,41
+Allegany,024-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,443,0,0,0,443
+Allegany,024-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,39,0,0,0,39
+Allegany,024-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,437,0,0,0,437
+Allegany,024-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,36,0,0,0,36
+Allegany,024-000,State's Attorney,,REP,Michael O. Twigg,509,0,0,0,509
+Allegany,024-000,State's Attorney,,BOT,Other Write-Ins,3,0,0,0,3
+Allegany,024-000,Clerk Circuit Court,,REP,Dawne Lindsey,535,0,0,0,535
+Allegany,024-000,Clerk Circuit Court,,BOT,Other Write-Ins,2,0,0,0,2
+Allegany,024-000,Register of Wills,,REP,Mary Beth Pirolozzi,451,0,0,0,451
+Allegany,024-000,Register of Wills,,DEM,David A. Goad,119,0,0,0,119
+Allegany,024-000,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,024-000,Judge Orphans Court,,REP,Edward C. Crossland,395,0,0,0,395
+Allegany,024-000,Judge Orphans Court,,REP,Al Feldstein,366,0,0,0,366
+Allegany,024-000,Judge Orphans Court,,REP,Donna F. May,367,0,0,0,367
+Allegany,024-000,Judge Orphans Court,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,024-000,Sheriff,,REP,Craig Robertson,529,0,0,0,529
+Allegany,024-000,Sheriff,,BOT,Other Write-Ins,3,0,0,0,3
+Allegany,024-000,Board of Education,,NON,David A. Bohn,196,0,0,0,196
+Allegany,024-000,Board of Education,,NON,Bob Farrell,256,0,0,0,256
+Allegany,024-000,Board of Education,,NON,Wayne T. Foote,220,0,0,0,220
+Allegany,024-000,Board of Education,,NON,Debra Frank,193,0,0,0,193
+Allegany,024-000,Board of Education,,NON,Nicholas T. Hadley,213,0,0,0,213
+Allegany,024-000,Board of Education,,NON,Carmen B. Jackson,154,0,0,0,154
+Allegany,024-000,Board of Education,,NON,Terry Lynn Kasecamp,173,0,0,0,173
+Allegany,024-000,Board of Education,,NON,Jim Snake Robertson,160,0,0,0,160
+Allegany,024-000,Board of Education,,NON,Other Write-Ins,2,0,0,0,2
+Allegany,026-000,Governor / Lt. Governor,,REP,Larry Hogan,540,0,0,0,540
+Allegany,026-000,Governor / Lt. Governor,,DEM,Ben Jealous,242,0,0,0,242
+Allegany,026-000,Governor / Lt. Governor,,LIB,Shawn Quinn,10,0,0,0,10
+Allegany,026-000,Governor / Lt. Governor,,GRN,Ian Schlakman,4,0,0,0,4
+Allegany,026-000,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,026-000,Comptroller,,REP,Anjali Reed Phukan,301,0,0,0,301
+Allegany,026-000,Comptroller,,DEM,Peter Franchot,466,0,0,0,466
+Allegany,026-000,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,026-000,Attorney General,,REP,Craig Wolf,426,0,0,0,426
+Allegany,026-000,Attorney General,,DEM,Brian E. Frosh,354,0,0,0,354
+Allegany,026-000,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,026-000,U.S. Senator,,REP,Tony Campbell,368,0,0,0,368
+Allegany,026-000,U.S. Senator,,DEM,Ben Cardin,377,0,0,0,377
+Allegany,026-000,U.S. Senator,,LIB,Arvin Vohra,9,0,0,0,9
+Allegany,026-000,U.S. Senator,,UNF,Neal Simon,35,0,0,0,35
+Allegany,026-000,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Allegany,026-000,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Allegany,026-000,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Allegany,026-000,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,026-000,Representative in Congress,6,REP,Amie Hoeber,407,0,0,0,407
+Allegany,026-000,Representative in Congress,6,DEM,David Trone,359,0,0,0,359
+Allegany,026-000,Representative in Congress,6,LIB,Kevin T. Caldwell,17,0,0,0,17
+Allegany,026-000,Representative in Congress,6,GRN,George Gluck,9,0,0,0,9
+Allegany,026-000,Representative in Congress,6,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,026-000,State Senator,1,REP,George C. Edwards,606,0,0,0,606
+Allegany,026-000,State Senator,1,BOT,Other Write-Ins,25,0,0,0,25
+Allegany,026-000,House of Delegates,01B,REP,Jason C. Buckel,390,0,0,0,390
+Allegany,026-000,House of Delegates,01B,DEM,Penny Lyn Walker,408,0,0,0,408
+Allegany,026-000,House of Delegates,01B,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,026-000,County Commissioner,,REP,"Creade Brodie, Jr.",426,0,0,0,426
+Allegany,026-000,County Commissioner,,REP,Dave Caporale,433,0,0,0,433
+Allegany,026-000,County Commissioner,,REP,Jake Shade,385,0,0,0,385
+Allegany,026-000,County Commissioner,,DEM,Darrell Lee Powell,264,0,0,0,264
+Allegany,026-000,County Commissioner,,GRN,Michael Leptic,242,0,0,0,242
+Allegany,026-000,County Commissioner,,GRN,Steve Wollett,136,0,0,0,136
+Allegany,026-000,County Commissioner,,BOT,Other Write-Ins,6,0,0,0,6
+Allegany,026-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,621,0,0,0,621
+Allegany,026-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,80,0,0,0,80
+Allegany,026-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,558,0,0,0,558
+Allegany,026-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,77,0,0,0,77
+Allegany,026-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,551,0,0,0,551
+Allegany,026-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,76,0,0,0,76
+Allegany,026-000,State's Attorney,,REP,Michael O. Twigg,604,0,0,0,604
+Allegany,026-000,State's Attorney,,BOT,Other Write-Ins,18,0,0,0,18
+Allegany,026-000,Clerk Circuit Court,,REP,Dawne Lindsey,636,0,0,0,636
+Allegany,026-000,Clerk Circuit Court,,BOT,Other Write-Ins,13,0,0,0,13
+Allegany,026-000,Register of Wills,,REP,Mary Beth Pirolozzi,506,0,0,0,506
+Allegany,026-000,Register of Wills,,DEM,David A. Goad,287,0,0,0,287
+Allegany,026-000,Register of Wills,,BOT,Other Write-Ins,2,0,0,0,2
+Allegany,026-000,Judge Orphans Court,,REP,Edward C. Crossland,416,0,0,0,416
+Allegany,026-000,Judge Orphans Court,,REP,Al Feldstein,446,0,0,0,446
+Allegany,026-000,Judge Orphans Court,,REP,Donna F. May,471,0,0,0,471
+Allegany,026-000,Judge Orphans Court,,BOT,Other Write-Ins,11,0,0,0,11
+Allegany,026-000,Sheriff,,REP,Craig Robertson,638,0,0,0,638
+Allegany,026-000,Sheriff,,BOT,Other Write-Ins,12,0,0,0,12
+Allegany,026-000,Board of Education,,NON,David A. Bohn,206,0,0,0,206
+Allegany,026-000,Board of Education,,NON,Bob Farrell,214,0,0,0,214
+Allegany,026-000,Board of Education,,NON,Wayne T. Foote,215,0,0,0,215
+Allegany,026-000,Board of Education,,NON,Debra Frank,373,0,0,0,373
+Allegany,026-000,Board of Education,,NON,Nicholas T. Hadley,299,0,0,0,299
+Allegany,026-000,Board of Education,,NON,Carmen B. Jackson,360,0,0,0,360
+Allegany,026-000,Board of Education,,NON,Terry Lynn Kasecamp,410,0,0,0,410
+Allegany,026-000,Board of Education,,NON,Jim Snake Robertson,207,0,0,0,207
+Allegany,026-000,Board of Education,,NON,Other Write-Ins,5,0,0,0,5
+Allegany,029-001,Governor / Lt. Governor,,REP,Larry Hogan,750,0,0,0,750
+Allegany,029-001,Governor / Lt. Governor,,DEM,Ben Jealous,108,0,0,0,108
+Allegany,029-001,Governor / Lt. Governor,,LIB,Shawn Quinn,3,0,0,0,3
+Allegany,029-001,Governor / Lt. Governor,,GRN,Ian Schlakman,2,0,0,0,2
+Allegany,029-001,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,029-001,Comptroller,,REP,Anjali Reed Phukan,418,0,0,0,418
+Allegany,029-001,Comptroller,,DEM,Peter Franchot,398,0,0,0,398
+Allegany,029-001,Comptroller,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,029-001,Attorney General,,REP,Craig Wolf,605,0,0,0,605
+Allegany,029-001,Attorney General,,DEM,Brian E. Frosh,234,0,0,0,234
+Allegany,029-001,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,029-001,U.S. Senator,,REP,Tony Campbell,563,0,0,0,563
+Allegany,029-001,U.S. Senator,,DEM,Ben Cardin,277,0,0,0,277
+Allegany,029-001,U.S. Senator,,LIB,Arvin Vohra,6,0,0,0,6
+Allegany,029-001,U.S. Senator,,UNF,Neal Simon,13,0,0,0,13
+Allegany,029-001,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Allegany,029-001,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Allegany,029-001,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Allegany,029-001,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,029-001,Representative in Congress,6,REP,Amie Hoeber,572,0,0,0,572
+Allegany,029-001,Representative in Congress,6,DEM,David Trone,266,0,0,0,266
+Allegany,029-001,Representative in Congress,6,LIB,Kevin T. Caldwell,15,0,0,0,15
+Allegany,029-001,Representative in Congress,6,GRN,George Gluck,8,0,0,0,8
+Allegany,029-001,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,029-001,State Senator,1,REP,George C. Edwards,753,0,0,0,753
+Allegany,029-001,State Senator,1,BOT,Other Write-Ins,9,0,0,0,9
+Allegany,029-001,House of Delegates,01B,REP,Jason C. Buckel,594,0,0,0,594
+Allegany,029-001,House of Delegates,01B,DEM,Penny Lyn Walker,270,0,0,0,270
+Allegany,029-001,House of Delegates,01B,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,029-001,County Commissioner,,REP,"Creade Brodie, Jr.",573,0,0,0,573
+Allegany,029-001,County Commissioner,,REP,Dave Caporale,660,0,0,0,660
+Allegany,029-001,County Commissioner,,REP,Jake Shade,604,0,0,0,604
+Allegany,029-001,County Commissioner,,DEM,Darrell Lee Powell,177,0,0,0,177
+Allegany,029-001,County Commissioner,,GRN,Michael Leptic,98,0,0,0,98
+Allegany,029-001,County Commissioner,,GRN,Steve Wollett,61,0,0,0,61
+Allegany,029-001,County Commissioner,,BOT,Other Write-Ins,5,0,0,0,5
+Allegany,029-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,754,0,0,0,754
+Allegany,029-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,46,0,0,0,46
+Allegany,029-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,670,0,0,0,670
+Allegany,029-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,45,0,0,0,45
+Allegany,029-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,654,0,0,0,654
+Allegany,029-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,46,0,0,0,46
+Allegany,029-001,State's Attorney,,REP,Michael O. Twigg,747,0,0,0,747
+Allegany,029-001,State's Attorney,,BOT,Other Write-Ins,9,0,0,0,9
+Allegany,029-001,Clerk Circuit Court,,REP,Dawne Lindsey,747,0,0,0,747
+Allegany,029-001,Clerk Circuit Court,,BOT,Other Write-Ins,6,0,0,0,6
+Allegany,029-001,Register of Wills,,REP,Mary Beth Pirolozzi,612,0,0,0,612
+Allegany,029-001,Register of Wills,,DEM,David A. Goad,245,0,0,0,245
+Allegany,029-001,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,029-001,Judge Orphans Court,,REP,Edward C. Crossland,539,0,0,0,539
+Allegany,029-001,Judge Orphans Court,,REP,Al Feldstein,564,0,0,0,564
+Allegany,029-001,Judge Orphans Court,,REP,Donna F. May,546,0,0,0,546
+Allegany,029-001,Judge Orphans Court,,BOT,Other Write-Ins,7,0,0,0,7
+Allegany,029-001,Sheriff,,REP,Craig Robertson,751,0,0,0,751
+Allegany,029-001,Sheriff,,BOT,Other Write-Ins,10,0,0,0,10
+Allegany,029-001,Board of Education,,NON,David A. Bohn,314,0,0,0,314
+Allegany,029-001,Board of Education,,NON,Bob Farrell,323,0,0,0,323
+Allegany,029-001,Board of Education,,NON,Wayne T. Foote,318,0,0,0,318
+Allegany,029-001,Board of Education,,NON,Debra Frank,423,0,0,0,423
+Allegany,029-001,Board of Education,,NON,Nicholas T. Hadley,271,0,0,0,271
+Allegany,029-001,Board of Education,,NON,Carmen B. Jackson,261,0,0,0,261
+Allegany,029-001,Board of Education,,NON,Terry Lynn Kasecamp,293,0,0,0,293
+Allegany,029-001,Board of Education,,NON,Jim Snake Robertson,212,0,0,0,212
+Allegany,029-001,Board of Education,,NON,Other Write-Ins,6,0,0,0,6
+Allegany,029-002,Governor / Lt. Governor,,REP,Larry Hogan,699,0,0,0,699
+Allegany,029-002,Governor / Lt. Governor,,DEM,Ben Jealous,118,0,0,0,118
+Allegany,029-002,Governor / Lt. Governor,,LIB,Shawn Quinn,2,0,0,0,2
+Allegany,029-002,Governor / Lt. Governor,,GRN,Ian Schlakman,0,0,0,0,0
+Allegany,029-002,Governor / Lt. Governor,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,029-002,Comptroller,,REP,Anjali Reed Phukan,375,0,0,0,375
+Allegany,029-002,Comptroller,,DEM,Peter Franchot,405,0,0,0,405
+Allegany,029-002,Comptroller,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,029-002,Attorney General,,REP,Craig Wolf,560,0,0,0,560
+Allegany,029-002,Attorney General,,DEM,Brian E. Frosh,240,0,0,0,240
+Allegany,029-002,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,029-002,U.S. Senator,,REP,Tony Campbell,471,0,0,0,471
+Allegany,029-002,U.S. Senator,,DEM,Ben Cardin,303,0,0,0,303
+Allegany,029-002,U.S. Senator,,LIB,Arvin Vohra,7,0,0,0,7
+Allegany,029-002,U.S. Senator,,UNF,Neal Simon,36,0,0,0,36
+Allegany,029-002,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Allegany,029-002,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Allegany,029-002,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Allegany,029-002,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,029-002,Representative in Congress,6,REP,Amie Hoeber,526,0,0,0,526
+Allegany,029-002,Representative in Congress,6,DEM,David Trone,270,0,0,0,270
+Allegany,029-002,Representative in Congress,6,LIB,Kevin T. Caldwell,16,0,0,0,16
+Allegany,029-002,Representative in Congress,6,GRN,George Gluck,4,0,0,0,4
+Allegany,029-002,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,029-002,State Senator,1,REP,George C. Edwards,718,0,0,0,718
+Allegany,029-002,State Senator,1,BOT,Other Write-Ins,7,0,0,0,7
+Allegany,029-002,House of Delegates,01B,REP,Jason C. Buckel,526,0,0,0,526
+Allegany,029-002,House of Delegates,01B,DEM,Penny Lyn Walker,296,0,0,0,296
+Allegany,029-002,House of Delegates,01B,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,029-002,County Commissioner,,REP,"Creade Brodie, Jr.",520,0,0,0,520
+Allegany,029-002,County Commissioner,,REP,Dave Caporale,629,0,0,0,629
+Allegany,029-002,County Commissioner,,REP,Jake Shade,580,0,0,0,580
+Allegany,029-002,County Commissioner,,DEM,Darrell Lee Powell,180,0,0,0,180
+Allegany,029-002,County Commissioner,,GRN,Michael Leptic,103,0,0,0,103
+Allegany,029-002,County Commissioner,,GRN,Steve Wollett,73,0,0,0,73
+Allegany,029-002,County Commissioner,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,029-002,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,695,0,0,0,695
+Allegany,029-002,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,51,0,0,0,51
+Allegany,029-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,626,0,0,0,626
+Allegany,029-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,52,0,0,0,52
+Allegany,029-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,620,0,0,0,620
+Allegany,029-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,50,0,0,0,50
+Allegany,029-002,State's Attorney,,REP,Michael O. Twigg,718,0,0,0,718
+Allegany,029-002,State's Attorney,,BOT,Other Write-Ins,7,0,0,0,7
+Allegany,029-002,Clerk Circuit Court,,REP,Dawne Lindsey,706,0,0,0,706
+Allegany,029-002,Clerk Circuit Court,,BOT,Other Write-Ins,8,0,0,0,8
+Allegany,029-002,Register of Wills,,REP,Mary Beth Pirolozzi,602,0,0,0,602
+Allegany,029-002,Register of Wills,,DEM,David A. Goad,213,0,0,0,213
+Allegany,029-002,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,029-002,Judge Orphans Court,,REP,Edward C. Crossland,520,0,0,0,520
+Allegany,029-002,Judge Orphans Court,,REP,Al Feldstein,545,0,0,0,545
+Allegany,029-002,Judge Orphans Court,,REP,Donna F. May,524,0,0,0,524
+Allegany,029-002,Judge Orphans Court,,BOT,Other Write-Ins,11,0,0,0,11
+Allegany,029-002,Sheriff,,REP,Craig Robertson,709,0,0,0,709
+Allegany,029-002,Sheriff,,BOT,Other Write-Ins,21,0,0,0,21
+Allegany,029-002,Board of Education,,NON,David A. Bohn,286,0,0,0,286
+Allegany,029-002,Board of Education,,NON,Bob Farrell,290,0,0,0,290
+Allegany,029-002,Board of Education,,NON,Wayne T. Foote,293,0,0,0,293
+Allegany,029-002,Board of Education,,NON,Debra Frank,418,0,0,0,418
+Allegany,029-002,Board of Education,,NON,Nicholas T. Hadley,300,0,0,0,300
+Allegany,029-002,Board of Education,,NON,Carmen B. Jackson,263,0,0,0,263
+Allegany,029-002,Board of Education,,NON,Terry Lynn Kasecamp,322,0,0,0,322
+Allegany,029-002,Board of Education,,NON,Jim Snake Robertson,188,0,0,0,188
+Allegany,029-002,Board of Education,,NON,Other Write-Ins,6,0,0,0,6
+Allegany,029-003,Governor / Lt. Governor,,REP,Larry Hogan,467,0,0,0,467
+Allegany,029-003,Governor / Lt. Governor,,DEM,Ben Jealous,72,0,0,0,72
+Allegany,029-003,Governor / Lt. Governor,,LIB,Shawn Quinn,2,0,0,0,2
+Allegany,029-003,Governor / Lt. Governor,,GRN,Ian Schlakman,2,0,0,0,2
+Allegany,029-003,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,029-003,Comptroller,,REP,Anjali Reed Phukan,243,0,0,0,243
+Allegany,029-003,Comptroller,,DEM,Peter Franchot,273,0,0,0,273
+Allegany,029-003,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,029-003,Attorney General,,REP,Craig Wolf,377,0,0,0,377
+Allegany,029-003,Attorney General,,DEM,Brian E. Frosh,161,0,0,0,161
+Allegany,029-003,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,029-003,U.S. Senator,,REP,Tony Campbell,324,0,0,0,324
+Allegany,029-003,U.S. Senator,,DEM,Ben Cardin,203,0,0,0,203
+Allegany,029-003,U.S. Senator,,LIB,Arvin Vohra,3,0,0,0,3
+Allegany,029-003,U.S. Senator,,UNF,Neal Simon,13,0,0,0,13
+Allegany,029-003,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Allegany,029-003,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Allegany,029-003,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Allegany,029-003,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,029-003,Representative in Congress,6,REP,Amie Hoeber,344,0,0,0,344
+Allegany,029-003,Representative in Congress,6,DEM,David Trone,183,0,0,0,183
+Allegany,029-003,Representative in Congress,6,LIB,Kevin T. Caldwell,7,0,0,0,7
+Allegany,029-003,Representative in Congress,6,GRN,George Gluck,6,0,0,0,6
+Allegany,029-003,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,029-003,State Senator,1,REP,George C. Edwards,472,0,0,0,472
+Allegany,029-003,State Senator,1,BOT,Other Write-Ins,10,0,0,0,10
+Allegany,029-003,House of Delegates,01B,REP,Jason C. Buckel,353,0,0,0,353
+Allegany,029-003,House of Delegates,01B,DEM,Penny Lyn Walker,182,0,0,0,182
+Allegany,029-003,House of Delegates,01B,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,029-003,County Commissioner,,REP,"Creade Brodie, Jr.",361,0,0,0,361
+Allegany,029-003,County Commissioner,,REP,Dave Caporale,431,0,0,0,431
+Allegany,029-003,County Commissioner,,REP,Jake Shade,386,0,0,0,386
+Allegany,029-003,County Commissioner,,DEM,Darrell Lee Powell,119,0,0,0,119
+Allegany,029-003,County Commissioner,,GRN,Michael Leptic,72,0,0,0,72
+Allegany,029-003,County Commissioner,,GRN,Steve Wollett,33,0,0,0,33
+Allegany,029-003,County Commissioner,,BOT,Other Write-Ins,4,0,0,0,4
+Allegany,029-003,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,476,0,0,0,476
+Allegany,029-003,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,25,0,0,0,25
+Allegany,029-003,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,414,0,0,0,414
+Allegany,029-003,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,37,0,0,0,37
+Allegany,029-003,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,409,0,0,0,409
+Allegany,029-003,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,30,0,0,0,30
+Allegany,029-003,State's Attorney,,REP,Michael O. Twigg,477,0,0,0,477
+Allegany,029-003,State's Attorney,,BOT,Other Write-Ins,6,0,0,0,6
+Allegany,029-003,Clerk Circuit Court,,REP,Dawne Lindsey,479,0,0,0,479
+Allegany,029-003,Clerk Circuit Court,,BOT,Other Write-Ins,4,0,0,0,4
+Allegany,029-003,Register of Wills,,REP,Mary Beth Pirolozzi,392,0,0,0,392
+Allegany,029-003,Register of Wills,,DEM,David A. Goad,143,0,0,0,143
+Allegany,029-003,Register of Wills,,BOT,Other Write-Ins,3,0,0,0,3
+Allegany,029-003,Judge Orphans Court,,REP,Edward C. Crossland,352,0,0,0,352
+Allegany,029-003,Judge Orphans Court,,REP,Al Feldstein,367,0,0,0,367
+Allegany,029-003,Judge Orphans Court,,REP,Donna F. May,359,0,0,0,359
+Allegany,029-003,Judge Orphans Court,,BOT,Other Write-Ins,3,0,0,0,3
+Allegany,029-003,Sheriff,,REP,Craig Robertson,475,0,0,0,475
+Allegany,029-003,Sheriff,,BOT,Other Write-Ins,7,0,0,0,7
+Allegany,029-003,Board of Education,,NON,David A. Bohn,191,0,0,0,191
+Allegany,029-003,Board of Education,,NON,Bob Farrell,199,0,0,0,199
+Allegany,029-003,Board of Education,,NON,Wayne T. Foote,199,0,0,0,199
+Allegany,029-003,Board of Education,,NON,Debra Frank,277,0,0,0,277
+Allegany,029-003,Board of Education,,NON,Nicholas T. Hadley,183,0,0,0,183
+Allegany,029-003,Board of Education,,NON,Carmen B. Jackson,158,0,0,0,158
+Allegany,029-003,Board of Education,,NON,Terry Lynn Kasecamp,149,0,0,0,149
+Allegany,029-003,Board of Education,,NON,Jim Snake Robertson,160,0,0,0,160
+Allegany,029-003,Board of Education,,NON,Other Write-Ins,0,0,0,0,0
+Allegany,031-000,Governor / Lt. Governor,,REP,Larry Hogan,418,0,0,0,418
+Allegany,031-000,Governor / Lt. Governor,,DEM,Ben Jealous,54,0,0,0,54
+Allegany,031-000,Governor / Lt. Governor,,LIB,Shawn Quinn,2,0,0,0,2
+Allegany,031-000,Governor / Lt. Governor,,GRN,Ian Schlakman,3,0,0,0,3
+Allegany,031-000,Governor / Lt. Governor,,BOT,Other Write-Ins,3,0,0,0,3
+Allegany,031-000,Comptroller,,REP,Anjali Reed Phukan,287,0,0,0,287
+Allegany,031-000,Comptroller,,DEM,Peter Franchot,179,0,0,0,179
+Allegany,031-000,Comptroller,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,031-000,Attorney General,,REP,Craig Wolf,376,0,0,0,376
+Allegany,031-000,Attorney General,,DEM,Brian E. Frosh,93,0,0,0,93
+Allegany,031-000,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,031-000,U.S. Senator,,REP,Tony Campbell,348,0,0,0,348
+Allegany,031-000,U.S. Senator,,DEM,Ben Cardin,110,0,0,0,110
+Allegany,031-000,U.S. Senator,,LIB,Arvin Vohra,2,0,0,0,2
+Allegany,031-000,U.S. Senator,,UNF,Neal Simon,16,0,0,0,16
+Allegany,031-000,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Allegany,031-000,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Allegany,031-000,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Allegany,031-000,U.S. Senator,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,031-000,Representative in Congress,6,REP,Amie Hoeber,365,0,0,0,365
+Allegany,031-000,Representative in Congress,6,DEM,David Trone,104,0,0,0,104
+Allegany,031-000,Representative in Congress,6,LIB,Kevin T. Caldwell,3,0,0,0,3
+Allegany,031-000,Representative in Congress,6,GRN,George Gluck,2,0,0,0,2
+Allegany,031-000,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,031-000,State Senator,1,REP,George C. Edwards,433,0,0,0,433
+Allegany,031-000,State Senator,1,BOT,Other Write-Ins,3,0,0,0,3
+Allegany,031-000,House of Delegates,01A,REP,Wendell R. Beitzel,379,0,0,0,379
+Allegany,031-000,House of Delegates,01A,DEM,Michael Dreisbach,95,0,0,0,95
+Allegany,031-000,House of Delegates,01A,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,031-000,County Commissioner,,REP,"Creade Brodie, Jr.",349,0,0,0,349
+Allegany,031-000,County Commissioner,,REP,Dave Caporale,378,0,0,0,378
+Allegany,031-000,County Commissioner,,REP,Jake Shade,324,0,0,0,324
+Allegany,031-000,County Commissioner,,DEM,Darrell Lee Powell,74,0,0,0,74
+Allegany,031-000,County Commissioner,,GRN,Michael Leptic,51,0,0,0,51
+Allegany,031-000,County Commissioner,,GRN,Steve Wollett,32,0,0,0,32
+Allegany,031-000,County Commissioner,,BOT,Other Write-Ins,5,0,0,0,5
+Allegany,031-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,416,0,0,0,416
+Allegany,031-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,23,0,0,0,23
+Allegany,031-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,382,0,0,0,382
+Allegany,031-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,30,0,0,0,30
+Allegany,031-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,370,0,0,0,370
+Allegany,031-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,35,0,0,0,35
+Allegany,031-000,State's Attorney,,REP,Michael O. Twigg,431,0,0,0,431
+Allegany,031-000,State's Attorney,,BOT,Other Write-Ins,7,0,0,0,7
+Allegany,031-000,Clerk Circuit Court,,REP,Dawne Lindsey,431,0,0,0,431
+Allegany,031-000,Clerk Circuit Court,,BOT,Other Write-Ins,3,0,0,0,3
+Allegany,031-000,Register of Wills,,REP,Mary Beth Pirolozzi,349,0,0,0,349
+Allegany,031-000,Register of Wills,,DEM,David A. Goad,121,0,0,0,121
+Allegany,031-000,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,031-000,Judge Orphans Court,,REP,Edward C. Crossland,339,0,0,0,339
+Allegany,031-000,Judge Orphans Court,,REP,Al Feldstein,327,0,0,0,327
+Allegany,031-000,Judge Orphans Court,,REP,Donna F. May,348,0,0,0,348
+Allegany,031-000,Judge Orphans Court,,BOT,Other Write-Ins,4,0,0,0,4
+Allegany,031-000,Sheriff,,REP,Craig Robertson,428,0,0,0,428
+Allegany,031-000,Sheriff,,BOT,Other Write-Ins,10,0,0,0,10
+Allegany,031-000,Board of Education,,NON,David A. Bohn,165,0,0,0,165
+Allegany,031-000,Board of Education,,NON,Bob Farrell,178,0,0,0,178
+Allegany,031-000,Board of Education,,NON,Wayne T. Foote,173,0,0,0,173
+Allegany,031-000,Board of Education,,NON,Debra Frank,213,0,0,0,213
+Allegany,031-000,Board of Education,,NON,Nicholas T. Hadley,177,0,0,0,177
+Allegany,031-000,Board of Education,,NON,Carmen B. Jackson,117,0,0,0,117
+Allegany,031-000,Board of Education,,NON,Terry Lynn Kasecamp,137,0,0,0,137
+Allegany,031-000,Board of Education,,NON,Jim Snake Robertson,156,0,0,0,156
+Allegany,031-000,Board of Education,,NON,Other Write-Ins,14,0,0,0,14
+Allegany,034-000,Governor / Lt. Governor,,REP,Larry Hogan,575,0,0,0,575
+Allegany,034-000,Governor / Lt. Governor,,DEM,Ben Jealous,58,0,0,0,58
+Allegany,034-000,Governor / Lt. Governor,,LIB,Shawn Quinn,4,0,0,0,4
+Allegany,034-000,Governor / Lt. Governor,,GRN,Ian Schlakman,4,0,0,0,4
+Allegany,034-000,Governor / Lt. Governor,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,034-000,Comptroller,,REP,Anjali Reed Phukan,335,0,0,0,335
+Allegany,034-000,Comptroller,,DEM,Peter Franchot,277,0,0,0,277
+Allegany,034-000,Comptroller,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,034-000,Attorney General,,REP,Craig Wolf,454,0,0,0,454
+Allegany,034-000,Attorney General,,DEM,Brian E. Frosh,169,0,0,0,169
+Allegany,034-000,Attorney General,,BOT,Other Write-Ins,2,0,0,0,2
+Allegany,034-000,U.S. Senator,,REP,Tony Campbell,410,0,0,0,410
+Allegany,034-000,U.S. Senator,,DEM,Ben Cardin,200,0,0,0,200
+Allegany,034-000,U.S. Senator,,LIB,Arvin Vohra,3,0,0,0,3
+Allegany,034-000,U.S. Senator,,UNF,Neal Simon,21,0,0,0,21
+Allegany,034-000,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Allegany,034-000,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Allegany,034-000,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Allegany,034-000,U.S. Senator,,BOT,Other Write-Ins,1,0,0,0,1
+Allegany,034-000,Representative in Congress,6,REP,Amie Hoeber,441,0,0,0,441
+Allegany,034-000,Representative in Congress,6,DEM,David Trone,167,0,0,0,167
+Allegany,034-000,Representative in Congress,6,LIB,Kevin T. Caldwell,15,0,0,0,15
+Allegany,034-000,Representative in Congress,6,GRN,George Gluck,8,0,0,0,8
+Allegany,034-000,Representative in Congress,6,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,034-000,State Senator,1,REP,George C. Edwards,577,0,0,0,577
+Allegany,034-000,State Senator,1,BOT,Other Write-Ins,3,0,0,0,3
+Allegany,034-000,House of Delegates,01B,REP,Jason C. Buckel,435,0,0,0,435
+Allegany,034-000,House of Delegates,01B,DEM,Penny Lyn Walker,210,0,0,0,210
+Allegany,034-000,House of Delegates,01B,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,034-000,County Commissioner,,REP,"Creade Brodie, Jr.",439,0,0,0,439
+Allegany,034-000,County Commissioner,,REP,Dave Caporale,523,0,0,0,523
+Allegany,034-000,County Commissioner,,REP,Jake Shade,430,0,0,0,430
+Allegany,034-000,County Commissioner,,DEM,Darrell Lee Powell,122,0,0,0,122
+Allegany,034-000,County Commissioner,,GRN,Michael Leptic,72,0,0,0,72
+Allegany,034-000,County Commissioner,,GRN,Steve Wollett,48,0,0,0,48
+Allegany,034-000,County Commissioner,,BOT,Other Write-Ins,3,0,0,0,3
+Allegany,034-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,555,0,0,0,555
+Allegany,034-000,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,37,0,0,0,37
+Allegany,034-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,495,0,0,0,495
+Allegany,034-000,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,45,0,0,0,45
+Allegany,034-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,487,0,0,0,487
+Allegany,034-000,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,51,0,0,0,51
+Allegany,034-000,State's Attorney,,REP,Michael O. Twigg,573,0,0,0,573
+Allegany,034-000,State's Attorney,,BOT,Other Write-Ins,5,0,0,0,5
+Allegany,034-000,Clerk Circuit Court,,REP,Dawne Lindsey,571,0,0,0,571
+Allegany,034-000,Clerk Circuit Court,,BOT,Other Write-Ins,3,0,0,0,3
+Allegany,034-000,Register of Wills,,REP,Mary Beth Pirolozzi,446,0,0,0,446
+Allegany,034-000,Register of Wills,,DEM,David A. Goad,195,0,0,0,195
+Allegany,034-000,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Allegany,034-000,Judge Orphans Court,,REP,Edward C. Crossland,418,0,0,0,418
+Allegany,034-000,Judge Orphans Court,,REP,Al Feldstein,419,0,0,0,419
+Allegany,034-000,Judge Orphans Court,,REP,Donna F. May,435,0,0,0,435
+Allegany,034-000,Judge Orphans Court,,BOT,Other Write-Ins,2,0,0,0,2
+Allegany,034-000,Sheriff,,REP,Craig Robertson,574,0,0,0,574
+Allegany,034-000,Sheriff,,BOT,Other Write-Ins,6,0,0,0,6
+Allegany,034-000,Board of Education,,NON,David A. Bohn,298,0,0,0,298
+Allegany,034-000,Board of Education,,NON,Bob Farrell,300,0,0,0,300
+Allegany,034-000,Board of Education,,NON,Wayne T. Foote,338,0,0,0,338
+Allegany,034-000,Board of Education,,NON,Debra Frank,267,0,0,0,267
+Allegany,034-000,Board of Education,,NON,Nicholas T. Hadley,176,0,0,0,176
+Allegany,034-000,Board of Education,,NON,Carmen B. Jackson,152,0,0,0,152
+Allegany,034-000,Board of Education,,NON,Terry Lynn Kasecamp,164,0,0,0,164
+Allegany,034-000,Board of Education,,NON,Jim Snake Robertson,192,0,0,0,192
+Allegany,034-000,Board of Education,,NON,Other Write-Ins,0,0,0,0,0
+Allegany,001-000,Ballot Question 1,,,Yes,221,0,0,0,221
+Allegany,001-000,Ballot Question 1,,,No,31,0,0,0,31
+Allegany,001-000,Ballot Question 2,,,Yes,109,0,0,0,109
+Allegany,001-000,Ballot Question 2,,,No,144,0,0,0,144
+Allegany,002-000,Ballot Question 1,,,Yes,238,0,0,0,238
+Allegany,002-000,Ballot Question 1,,,No,39,0,0,0,39
+Allegany,002-000,Ballot Question 2,,,Yes,118,0,0,0,118
+Allegany,002-000,Ballot Question 2,,,No,161,0,0,0,161
+Allegany,003-000,Ballot Question 1,,,Yes,232,0,0,0,232
+Allegany,003-000,Ballot Question 1,,,No,34,0,0,0,34
+Allegany,003-000,Ballot Question 2,,,Yes,123,0,0,0,123
+Allegany,003-000,Ballot Question 2,,,No,151,0,0,0,151
+Allegany,004-002,Ballot Question 1,,,Yes,162,0,0,0,162
+Allegany,004-002,Ballot Question 1,,,No,17,0,0,0,17
+Allegany,004-002,Ballot Question 2,,,Yes,112,0,0,0,112
+Allegany,004-002,Ballot Question 2,,,No,65,0,0,0,65
+Allegany,004-003,Ballot Question 1,,,Yes,284,0,0,0,284
+Allegany,004-003,Ballot Question 1,,,No,22,0,0,0,22
+Allegany,004-003,Ballot Question 2,,,Yes,199,0,0,0,199
+Allegany,004-003,Ballot Question 2,,,No,109,0,0,0,109
+Allegany,004-004,Ballot Question 1,,,Yes,470,0,0,0,470
+Allegany,004-004,Ballot Question 1,,,No,45,0,0,0,45
+Allegany,004-004,Ballot Question 2,,,Yes,311,0,0,0,311
+Allegany,004-004,Ballot Question 2,,,No,199,0,0,0,199
+Allegany,004-005,Ballot Question 1,,,Yes,222,0,0,0,222
+Allegany,004-005,Ballot Question 1,,,No,25,0,0,0,25
+Allegany,004-005,Ballot Question 2,,,Yes,137,0,0,0,137
+Allegany,004-005,Ballot Question 2,,,No,106,0,0,0,106
+Allegany,004-008,Ballot Question 1,,,Yes,366,0,0,0,366
+Allegany,004-008,Ballot Question 1,,,No,40,0,0,0,40
+Allegany,004-008,Ballot Question 2,,,Yes,242,0,0,0,242
+Allegany,004-008,Ballot Question 2,,,No,164,0,0,0,164
+Allegany,005-004,Ballot Question 1,,,Yes,363,0,0,0,363
+Allegany,005-004,Ballot Question 1,,,No,35,0,0,0,35
+Allegany,005-004,Ballot Question 2,,,Yes,240,0,0,0,240
+Allegany,005-004,Ballot Question 2,,,No,160,0,0,0,160
+Allegany,005-006,Ballot Question 1,,,Yes,149,0,0,0,149
+Allegany,005-006,Ballot Question 1,,,No,18,0,0,0,18
+Allegany,005-006,Ballot Question 2,,,Yes,80,0,0,0,80
+Allegany,005-006,Ballot Question 2,,,No,94,0,0,0,94
+Allegany,006-001,Ballot Question 1,,,Yes,391,0,0,0,391
+Allegany,006-001,Ballot Question 1,,,No,47,0,0,0,47
+Allegany,006-001,Ballot Question 2,,,Yes,279,0,0,0,279
+Allegany,006-001,Ballot Question 2,,,No,165,0,0,0,165
+Allegany,006-003,Ballot Question 1,,,Yes,178,0,0,0,178
+Allegany,006-003,Ballot Question 1,,,No,20,0,0,0,20
+Allegany,006-003,Ballot Question 2,,,Yes,130,0,0,0,130
+Allegany,006-003,Ballot Question 2,,,No,77,0,0,0,77
+Allegany,006-005,Ballot Question 1,,,Yes,341,0,0,0,341
+Allegany,006-005,Ballot Question 1,,,No,44,0,0,0,44
+Allegany,006-005,Ballot Question 2,,,Yes,218,0,0,0,218
+Allegany,006-005,Ballot Question 2,,,No,172,0,0,0,172
+Allegany,006-006,Ballot Question 1,,,Yes,469,0,0,0,469
+Allegany,006-006,Ballot Question 1,,,No,60,0,0,0,60
+Allegany,006-006,Ballot Question 2,,,Yes,271,0,0,0,271
+Allegany,006-006,Ballot Question 2,,,No,257,0,0,0,257
+Allegany,007-001,Ballot Question 1,,,Yes,519,0,0,0,519
+Allegany,007-001,Ballot Question 1,,,No,72,0,0,0,72
+Allegany,007-001,Ballot Question 2,,,Yes,303,0,0,0,303
+Allegany,007-001,Ballot Question 2,,,No,301,0,0,0,301
+Allegany,007-002,Ballot Question 1,,,Yes,585,0,0,0,585
+Allegany,007-002,Ballot Question 1,,,No,67,0,0,0,67
+Allegany,007-002,Ballot Question 2,,,Yes,300,0,0,0,300
+Allegany,007-002,Ballot Question 2,,,No,357,0,0,0,357
+Allegany,008-000,Ballot Question 1,,,Yes,718,0,0,0,718
+Allegany,008-000,Ballot Question 1,,,No,77,0,0,0,77
+Allegany,008-000,Ballot Question 2,,,Yes,404,0,0,0,404
+Allegany,008-000,Ballot Question 2,,,No,386,0,0,0,386
+Allegany,009-000,Ballot Question 1,,,Yes,264,0,0,0,264
+Allegany,009-000,Ballot Question 1,,,No,31,0,0,0,31
+Allegany,009-000,Ballot Question 2,,,Yes,148,0,0,0,148
+Allegany,009-000,Ballot Question 2,,,No,154,0,0,0,154
+Allegany,010-000,Ballot Question 1,,,Yes,416,0,0,0,416
+Allegany,010-000,Ballot Question 1,,,No,57,0,0,0,57
+Allegany,010-000,Ballot Question 2,,,Yes,270,0,0,0,270
+Allegany,010-000,Ballot Question 2,,,No,205,0,0,0,205
+Allegany,011-000,Ballot Question 1,,,Yes,338,0,0,0,338
+Allegany,011-000,Ballot Question 1,,,No,49,0,0,0,49
+Allegany,011-000,Ballot Question 2,,,Yes,237,0,0,0,237
+Allegany,011-000,Ballot Question 2,,,No,158,0,0,0,158
+Allegany,012-000,Ballot Question 1,,,Yes,741,0,0,0,741
+Allegany,012-000,Ballot Question 1,,,No,84,0,0,0,84
+Allegany,012-000,Ballot Question 2,,,Yes,497,0,0,0,497
+Allegany,012-000,Ballot Question 2,,,No,330,0,0,0,330
+Allegany,013-000,Ballot Question 1,,,Yes,467,0,0,0,467
+Allegany,013-000,Ballot Question 1,,,No,86,0,0,0,86
+Allegany,013-000,Ballot Question 2,,,Yes,291,0,0,0,291
+Allegany,013-000,Ballot Question 2,,,No,268,0,0,0,268
+Allegany,014-000,Ballot Question 1,,,Yes,118,0,0,0,118
+Allegany,014-000,Ballot Question 1,,,No,13,0,0,0,13
+Allegany,014-000,Ballot Question 2,,,Yes,86,0,0,0,86
+Allegany,014-000,Ballot Question 2,,,No,40,0,0,0,40
+Allegany,016-000,Ballot Question 1,,,Yes,432,0,0,0,432
+Allegany,016-000,Ballot Question 1,,,No,63,0,0,0,63
+Allegany,016-000,Ballot Question 2,,,Yes,234,0,0,0,234
+Allegany,016-000,Ballot Question 2,,,No,266,0,0,0,266
+Allegany,018-000,Ballot Question 1,,,Yes,480,0,0,0,480
+Allegany,018-000,Ballot Question 1,,,No,64,0,0,0,64
+Allegany,018-000,Ballot Question 2,,,Yes,296,0,0,0,296
+Allegany,018-000,Ballot Question 2,,,No,239,0,0,0,239
+Allegany,020-000,Ballot Question 1,,,Yes,494,0,0,0,494
+Allegany,020-000,Ballot Question 1,,,No,50,0,0,0,50
+Allegany,020-000,Ballot Question 2,,,Yes,309,0,0,0,309
+Allegany,020-000,Ballot Question 2,,,No,235,0,0,0,235
+Allegany,021-000,Ballot Question 1,,,Yes,274,0,0,0,274
+Allegany,021-000,Ballot Question 1,,,No,49,0,0,0,49
+Allegany,021-000,Ballot Question 2,,,Yes,124,0,0,0,124
+Allegany,021-000,Ballot Question 2,,,No,198,0,0,0,198
+Allegany,022-001,Ballot Question 1,,,Yes,396,0,0,0,396
+Allegany,022-001,Ballot Question 1,,,No,48,0,0,0,48
+Allegany,022-001,Ballot Question 2,,,Yes,277,0,0,0,277
+Allegany,022-001,Ballot Question 2,,,No,176,0,0,0,176
+Allegany,022-002,Ballot Question 1,,,Yes,33,0,0,0,33
+Allegany,022-002,Ballot Question 1,,,No,3,0,0,0,3
+Allegany,022-002,Ballot Question 2,,,Yes,17,0,0,0,17
+Allegany,022-002,Ballot Question 2,,,No,19,0,0,0,19
+Allegany,023-000,Ballot Question 1,,,Yes,573,0,0,0,573
+Allegany,023-000,Ballot Question 1,,,No,73,0,0,0,73
+Allegany,023-000,Ballot Question 2,,,Yes,378,0,0,0,378
+Allegany,023-000,Ballot Question 2,,,No,290,0,0,0,290
+Allegany,024-000,Ballot Question 1,,,Yes,428,0,0,0,428
+Allegany,024-000,Ballot Question 1,,,No,52,0,0,0,52
+Allegany,024-000,Ballot Question 2,,,Yes,247,0,0,0,247
+Allegany,024-000,Ballot Question 2,,,No,242,0,0,0,242
+Allegany,026-000,Ballot Question 1,,,Yes,639,0,0,0,639
+Allegany,026-000,Ballot Question 1,,,No,66,0,0,0,66
+Allegany,026-000,Ballot Question 2,,,Yes,445,0,0,0,445
+Allegany,026-000,Ballot Question 2,,,No,266,0,0,0,266
+Allegany,029-001,Ballot Question 1,,,Yes,665,0,0,0,665
+Allegany,029-001,Ballot Question 1,,,No,88,0,0,0,88
+Allegany,029-001,Ballot Question 2,,,Yes,396,0,0,0,396
+Allegany,029-001,Ballot Question 2,,,No,362,0,0,0,362
+Allegany,029-002,Ballot Question 1,,,Yes,621,0,0,0,621
+Allegany,029-002,Ballot Question 1,,,No,98,0,0,0,98
+Allegany,029-002,Ballot Question 2,,,Yes,390,0,0,0,390
+Allegany,029-002,Ballot Question 2,,,No,331,0,0,0,331
+Allegany,029-003,Ballot Question 1,,,Yes,426,0,0,0,426
+Allegany,029-003,Ballot Question 1,,,No,40,0,0,0,40
+Allegany,029-003,Ballot Question 2,,,Yes,245,0,0,0,245
+Allegany,029-003,Ballot Question 2,,,No,227,0,0,0,227
+Allegany,031-000,Ballot Question 1,,,Yes,362,0,0,0,362
+Allegany,031-000,Ballot Question 1,,,No,57,0,0,0,57
+Allegany,031-000,Ballot Question 2,,,Yes,219,0,0,0,219
+Allegany,031-000,Ballot Question 2,,,No,204,0,0,0,204
+Allegany,034-000,Ballot Question 1,,,Yes,507,0,0,0,507
+Allegany,034-000,Ballot Question 1,,,No,65,0,0,0,65
+Allegany,034-000,Ballot Question 2,,,Yes,283,0,0,0,283
+Allegany,034-000,Ballot Question 2,,,No,279,0,0,0,279

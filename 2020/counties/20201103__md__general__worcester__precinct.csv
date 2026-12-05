@@ -1,0 +1,929 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Worcester,001-001,President - Vice Pres,,REP,Donald J. Trump,1682,340,260,127,955
+Worcester,001-001,President - Vice Pres,,DEM,Joe Biden,1374,218,554,99,503
+Worcester,001-001,President - Vice Pres,,LIB,Jo Jorgensen,45,8,11,4,22
+Worcester,001-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,8,0,4,0,4
+Worcester,001-001,President - Vice Pres,,BAR,Jerome M. Segal,4,0,2,0,2
+Worcester,001-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Worcester,001-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Worcester,001-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Worcester,001-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Worcester,001-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Worcester,001-001,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Worcester,001-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Worcester,001-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Worcester,001-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Worcester,001-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Worcester,001-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Worcester,001-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Worcester,001-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Worcester,001-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Worcester,001-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Worcester,001-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Worcester,001-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Worcester,001-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Worcester,001-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Worcester,001-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Worcester,001-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Worcester,001-001,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Worcester,001-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Worcester,001-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Worcester,001-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Worcester,001-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Worcester,001-001,President - Vice Pres,,BOT,Other Write-Ins,10,1,5,2,2
+Worcester,001-001,Representative in Congress,01,REP,Andy Harris,1773,359,314,97,1003
+Worcester,001-001,Representative in Congress,01,DEM,Mia Mason,1215,198,511,66,440
+Worcester,001-001,Representative in Congress,01,BOT,Other Write-Ins,5,0,2,0,3
+Worcester,001-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,2237,417,602,108,1110
+Worcester,001-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,410,84,97,30,199
+Worcester,001-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,2286,411,617,144,1114
+Worcester,001-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,406,89,83,39,195
+Worcester,001-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,2171,406,581,104,1080
+Worcester,001-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,455,90,114,30,221
+Worcester,001-002,President - Vice Pres,,REP,Donald J. Trump,437,142,83,4,208
+Worcester,001-002,President - Vice Pres,,DEM,Joe Biden,207,29,120,8,50
+Worcester,001-002,President - Vice Pres,,LIB,Jo Jorgensen,5,0,1,0,4
+Worcester,001-002,President - Vice Pres,,GRN,Howie Gresham Hawkins,1,0,0,0,1
+Worcester,001-002,President - Vice Pres,,BAR,Jerome M. Segal,0,0,0,0,0
+Worcester,001-002,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Worcester,001-002,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Worcester,001-002,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Worcester,001-002,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Worcester,001-002,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Worcester,001-002,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Worcester,001-002,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Worcester,001-002,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Worcester,001-002,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Worcester,001-002,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Worcester,001-002,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Worcester,001-002,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Worcester,001-002,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Worcester,001-002,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Worcester,001-002,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Worcester,001-002,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Worcester,001-002,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Worcester,001-002,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Worcester,001-002,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Worcester,001-002,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Worcester,001-002,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Worcester,001-002,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Worcester,001-002,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Worcester,001-002,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Worcester,001-002,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Worcester,001-002,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Worcester,001-002,President - Vice Pres,,BOT,Other Write-Ins,6,1,3,0,2
+Worcester,001-002,Representative in Congress,01,REP,Andy Harris,461,145,97,5,214
+Worcester,001-002,Representative in Congress,01,DEM,Mia Mason,182,26,106,7,43
+Worcester,001-002,Representative in Congress,01,BOT,Other Write-Ins,0,0,0,0,0
+Worcester,001-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,438,111,142,9,176
+Worcester,001-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,95,27,26,1,41
+Worcester,001-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,453,121,145,10,177
+Worcester,001-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,78,17,24,0,37
+Worcester,001-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,438,118,136,10,174
+Worcester,001-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,86,20,28,0,38
+Worcester,002-001,President - Vice Pres,,REP,Donald J. Trump,150,38,19,5,88
+Worcester,002-001,President - Vice Pres,,DEM,Joe Biden,211,37,86,9,79
+Worcester,002-001,President - Vice Pres,,LIB,Jo Jorgensen,3,1,2,0,0
+Worcester,002-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,1,0,1,0,0
+Worcester,002-001,President - Vice Pres,,BAR,Jerome M. Segal,0,0,0,0,0
+Worcester,002-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Worcester,002-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Worcester,002-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Worcester,002-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Worcester,002-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Worcester,002-001,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Worcester,002-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Worcester,002-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Worcester,002-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Worcester,002-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Worcester,002-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Worcester,002-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Worcester,002-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Worcester,002-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Worcester,002-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Worcester,002-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Worcester,002-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Worcester,002-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Worcester,002-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Worcester,002-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Worcester,002-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Worcester,002-001,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Worcester,002-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Worcester,002-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Worcester,002-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Worcester,002-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Worcester,002-001,President - Vice Pres,,BOT,Other Write-Ins,1,0,0,1,0
+Worcester,002-001,Representative in Congress,01,REP,Andy Harris,162,42,26,6,88
+Worcester,002-001,Representative in Congress,01,DEM,Mia Mason,193,34,76,10,73
+Worcester,002-001,Representative in Congress,01,BOT,Other Write-Ins,1,0,1,0,0
+Worcester,002-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,268,54,75,12,127
+Worcester,002-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,44,6,12,1,25
+Worcester,002-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,268,51,75,11,131
+Worcester,002-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,44,10,12,2,20
+Worcester,002-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,258,50,74,10,124
+Worcester,002-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,51,10,12,3,26
+Worcester,002-001,Board of Education,002,NON,Rodney K. Bailey,113,24,18,3,68
+Worcester,002-001,Board of Education,002,NON,"Donald C. Smack, Sr.",193,38,65,10,80
+Worcester,002-001,Board of Education,002,NON,Other Write-Ins,1,0,0,1,0
+Worcester,002-002,President - Vice Pres,,REP,Donald J. Trump,264,52,43,5,164
+Worcester,002-002,President - Vice Pres,,DEM,Joe Biden,619,101,228,26,264
+Worcester,002-002,President - Vice Pres,,LIB,Jo Jorgensen,9,2,2,0,5
+Worcester,002-002,President - Vice Pres,,GRN,Howie Gresham Hawkins,1,0,0,1,0
+Worcester,002-002,President - Vice Pres,,BAR,Jerome M. Segal,0,0,0,0,0
+Worcester,002-002,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Worcester,002-002,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Worcester,002-002,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Worcester,002-002,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Worcester,002-002,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Worcester,002-002,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Worcester,002-002,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Worcester,002-002,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Worcester,002-002,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Worcester,002-002,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Worcester,002-002,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Worcester,002-002,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Worcester,002-002,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Worcester,002-002,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Worcester,002-002,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Worcester,002-002,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Worcester,002-002,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Worcester,002-002,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Worcester,002-002,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Worcester,002-002,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Worcester,002-002,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Worcester,002-002,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Worcester,002-002,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Worcester,002-002,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Worcester,002-002,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Worcester,002-002,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Worcester,002-002,President - Vice Pres,,BOT,Other Write-Ins,3,0,2,0,1
+Worcester,002-002,Representative in Congress,01,REP,Andy Harris,316,59,63,7,187
+Worcester,002-002,Representative in Congress,01,DEM,Mia Mason,563,93,211,27,232
+Worcester,002-002,Representative in Congress,01,BOT,Other Write-Ins,1,0,1,0,0
+Worcester,002-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,626,104,194,26,302
+Worcester,002-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,130,30,35,4,61
+Worcester,002-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,607,101,196,22,288
+Worcester,002-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,136,32,28,7,69
+Worcester,002-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,605,105,190,23,287
+Worcester,002-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,135,29,33,6,67
+Worcester,002-002,Board of Education,002,NON,Rodney K. Bailey,261,37,77,12,135
+Worcester,002-002,Board of Education,002,NON,"Donald C. Smack, Sr.",503,98,146,20,239
+Worcester,002-002,Board of Education,002,NON,Other Write-Ins,12,4,6,1,1
+Worcester,002-003,President - Vice Pres,,REP,Donald J. Trump,277,128,39,6,104
+Worcester,002-003,President - Vice Pres,,DEM,Joe Biden,124,43,52,8,21
+Worcester,002-003,President - Vice Pres,,LIB,Jo Jorgensen,7,3,1,0,3
+Worcester,002-003,President - Vice Pres,,GRN,Howie Gresham Hawkins,0,0,0,0,0
+Worcester,002-003,President - Vice Pres,,BAR,Jerome M. Segal,1,0,0,0,1
+Worcester,002-003,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Worcester,002-003,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Worcester,002-003,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Worcester,002-003,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Worcester,002-003,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Worcester,002-003,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Worcester,002-003,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Worcester,002-003,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Worcester,002-003,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Worcester,002-003,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Worcester,002-003,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Worcester,002-003,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Worcester,002-003,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Worcester,002-003,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Worcester,002-003,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Worcester,002-003,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Worcester,002-003,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Worcester,002-003,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Worcester,002-003,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Worcester,002-003,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Worcester,002-003,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Worcester,002-003,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Worcester,002-003,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Worcester,002-003,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Worcester,002-003,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Worcester,002-003,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Worcester,002-003,President - Vice Pres,,BOT,Other Write-Ins,1,0,0,0,1
+Worcester,002-003,Representative in Congress,01,REP,Andy Harris,297,136,48,6,107
+Worcester,002-003,Representative in Congress,01,DEM,Mia Mason,108,39,43,6,20
+Worcester,002-003,Representative in Congress,01,BOT,Other Write-Ins,1,0,0,0,1
+Worcester,002-003,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,298,128,65,7,98
+Worcester,002-003,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,39,18,5,0,16
+Worcester,002-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,299,129,64,7,99
+Worcester,002-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,35,15,6,0,14
+Worcester,002-003,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,292,123,64,7,98
+Worcester,002-003,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,38,20,4,0,14
+Worcester,002-003,Board of Education,002,NON,Rodney K. Bailey,113,43,29,1,40
+Worcester,002-003,Board of Education,002,NON,"Donald C. Smack, Sr.",222,102,45,7,68
+Worcester,002-003,Board of Education,002,NON,Other Write-Ins,3,0,0,0,3
+Worcester,002-004,President - Vice Pres,,REP,Donald J. Trump,153,80,24,5,44
+Worcester,002-004,President - Vice Pres,,DEM,Joe Biden,274,114,91,17,52
+Worcester,002-004,President - Vice Pres,,LIB,Jo Jorgensen,5,1,1,0,3
+Worcester,002-004,President - Vice Pres,,GRN,Howie Gresham Hawkins,2,2,0,0,0
+Worcester,002-004,President - Vice Pres,,BAR,Jerome M. Segal,0,0,0,0,0
+Worcester,002-004,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Worcester,002-004,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Worcester,002-004,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Worcester,002-004,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Worcester,002-004,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Worcester,002-004,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Worcester,002-004,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Worcester,002-004,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Worcester,002-004,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Worcester,002-004,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Worcester,002-004,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Worcester,002-004,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Worcester,002-004,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Worcester,002-004,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Worcester,002-004,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Worcester,002-004,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Worcester,002-004,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Worcester,002-004,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Worcester,002-004,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Worcester,002-004,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Worcester,002-004,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Worcester,002-004,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Worcester,002-004,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Worcester,002-004,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Worcester,002-004,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Worcester,002-004,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Worcester,002-004,President - Vice Pres,,BOT,Other Write-Ins,0,0,0,0,0
+Worcester,002-004,Representative in Congress,01,REP,Andy Harris,184,88,32,8,56
+Worcester,002-004,Representative in Congress,01,DEM,Mia Mason,240,102,83,13,42
+Worcester,002-004,Representative in Congress,01,BOT,Other Write-Ins,1,1,0,0,0
+Worcester,002-004,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,317,144,76,15,82
+Worcester,002-004,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,50,22,15,4,9
+Worcester,002-004,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,319,147,77,14,81
+Worcester,002-004,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,50,19,16,5,10
+Worcester,002-004,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,305,137,74,15,79
+Worcester,002-004,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,56,26,15,4,11
+Worcester,002-004,Board of Education,002,NON,Rodney K. Bailey,150,67,42,6,35
+Worcester,002-004,Board of Education,002,NON,"Donald C. Smack, Sr.",249,109,65,15,60
+Worcester,002-004,Board of Education,002,NON,Other Write-Ins,2,2,0,0,0
+Worcester,002-005,President - Vice Pres,,REP,Donald J. Trump,475,245,45,22,163
+Worcester,002-005,President - Vice Pres,,DEM,Joe Biden,858,315,297,38,208
+Worcester,002-005,President - Vice Pres,,LIB,Jo Jorgensen,13,3,1,0,9
+Worcester,002-005,President - Vice Pres,,GRN,Howie Gresham Hawkins,4,2,1,0,1
+Worcester,002-005,President - Vice Pres,,BAR,Jerome M. Segal,0,0,0,0,0
+Worcester,002-005,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Worcester,002-005,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Worcester,002-005,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Worcester,002-005,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Worcester,002-005,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Worcester,002-005,President - Vice Pres,,OTH,Brian Carroll,1,1,0,0,0
+Worcester,002-005,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Worcester,002-005,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Worcester,002-005,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Worcester,002-005,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Worcester,002-005,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Worcester,002-005,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Worcester,002-005,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Worcester,002-005,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Worcester,002-005,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Worcester,002-005,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Worcester,002-005,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Worcester,002-005,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Worcester,002-005,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Worcester,002-005,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Worcester,002-005,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Worcester,002-005,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Worcester,002-005,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Worcester,002-005,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Worcester,002-005,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Worcester,002-005,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Worcester,002-005,President - Vice Pres,,BOT,Other Write-Ins,2,1,0,0,1
+Worcester,002-005,Representative in Congress,01,REP,Andy Harris,564,268,73,24,199
+Worcester,002-005,Representative in Congress,01,DEM,Mia Mason,755,288,262,35,170
+Worcester,002-005,Representative in Congress,01,BOT,Other Write-Ins,0,0,0,0,0
+Worcester,002-005,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,967,411,236,41,279
+Worcester,002-005,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,179,73,41,10,55
+Worcester,002-005,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,953,403,242,40,268
+Worcester,002-005,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,194,82,39,9,64
+Worcester,002-005,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,922,387,230,41,264
+Worcester,002-005,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,208,88,45,9,66
+Worcester,002-005,Board of Education,002,NON,Rodney K. Bailey,475,204,124,23,124
+Worcester,002-005,Board of Education,002,NON,"Donald C. Smack, Sr.",696,292,162,25,217
+Worcester,002-005,Board of Education,002,NON,Other Write-Ins,10,4,1,1,4
+Worcester,003-001,President - Vice Pres,,REP,Donald J. Trump,1787,1083,258,53,393
+Worcester,003-001,President - Vice Pres,,DEM,Joe Biden,798,299,392,32,75
+Worcester,003-001,President - Vice Pres,,LIB,Jo Jorgensen,32,16,8,0,8
+Worcester,003-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,5,2,2,0,1
+Worcester,003-001,President - Vice Pres,,BAR,Jerome M. Segal,2,1,1,0,0
+Worcester,003-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Worcester,003-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Worcester,003-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Worcester,003-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Worcester,003-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Worcester,003-001,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Worcester,003-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Worcester,003-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Worcester,003-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Worcester,003-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Worcester,003-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Worcester,003-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Worcester,003-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Worcester,003-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Worcester,003-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Worcester,003-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Worcester,003-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Worcester,003-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Worcester,003-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Worcester,003-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Worcester,003-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Worcester,003-001,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Worcester,003-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Worcester,003-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Worcester,003-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Worcester,003-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Worcester,003-001,President - Vice Pres,,BOT,Other Write-Ins,11,5,4,1,1
+Worcester,003-001,Representative in Congress,01,REP,Andy Harris,1859,1114,295,59,391
+Worcester,003-001,Representative in Congress,01,DEM,Mia Mason,705,261,341,24,79
+Worcester,003-001,Representative in Congress,01,BOT,Other Write-Ins,3,1,1,0,1
+Worcester,003-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,1874,1035,446,56,337
+Worcester,003-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,291,144,76,11,60
+Worcester,003-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1891,1047,452,55,337
+Worcester,003-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,247,115,63,12,57
+Worcester,003-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,1844,1024,435,55,330
+Worcester,003-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,279,132,76,11,60
+Worcester,003-001,Board of Education,003,NON,Jon Michael Andes,1613,894,356,43,320
+Worcester,003-001,Board of Education,003,NON,Angie Phukan Chatelle,585,290,186,24,85
+Worcester,003-001,Board of Education,003,NON,Other Write-Ins,8,5,1,0,2
+Worcester,003-002,President - Vice Pres,,REP,Donald J. Trump,954,554,194,16,190
+Worcester,003-002,President - Vice Pres,,DEM,Joe Biden,521,170,278,21,52
+Worcester,003-002,President - Vice Pres,,LIB,Jo Jorgensen,14,6,2,0,6
+Worcester,003-002,President - Vice Pres,,GRN,Howie Gresham Hawkins,5,1,2,1,1
+Worcester,003-002,President - Vice Pres,,BAR,Jerome M. Segal,1,0,0,0,1
+Worcester,003-002,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Worcester,003-002,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Worcester,003-002,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Worcester,003-002,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Worcester,003-002,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Worcester,003-002,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Worcester,003-002,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Worcester,003-002,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Worcester,003-002,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Worcester,003-002,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Worcester,003-002,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Worcester,003-002,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Worcester,003-002,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Worcester,003-002,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Worcester,003-002,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Worcester,003-002,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Worcester,003-002,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Worcester,003-002,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Worcester,003-002,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Worcester,003-002,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Worcester,003-002,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Worcester,003-002,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Worcester,003-002,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Worcester,003-002,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Worcester,003-002,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Worcester,003-002,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Worcester,003-002,President - Vice Pres,,BOT,Other Write-Ins,2,0,2,0,0
+Worcester,003-002,Representative in Congress,01,REP,Andy Harris,1015,576,220,20,199
+Worcester,003-002,Representative in Congress,01,DEM,Mia Mason,438,146,234,16,42
+Worcester,003-002,Representative in Congress,01,BOT,Other Write-Ins,2,2,0,0,0
+Worcester,003-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,1051,527,306,28,190
+Worcester,003-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,152,80,48,3,21
+Worcester,003-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1066,540,307,28,191
+Worcester,003-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,126,64,41,2,19
+Worcester,003-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,1055,528,309,29,189
+Worcester,003-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,128,69,36,2,21
+Worcester,003-002,Board of Education,003,NON,Jon Michael Andes,870,451,253,22,144
+Worcester,003-002,Board of Education,003,NON,Angie Phukan Chatelle,328,148,107,8,65
+Worcester,003-002,Board of Education,003,NON,Other Write-Ins,7,4,2,0,1
+Worcester,003-003,President - Vice Pres,,REP,Donald J. Trump,415,203,73,16,123
+Worcester,003-003,President - Vice Pres,,DEM,Joe Biden,416,145,195,14,62
+Worcester,003-003,President - Vice Pres,,LIB,Jo Jorgensen,7,3,0,0,4
+Worcester,003-003,President - Vice Pres,,GRN,Howie Gresham Hawkins,1,0,0,0,1
+Worcester,003-003,President - Vice Pres,,BAR,Jerome M. Segal,3,1,0,1,1
+Worcester,003-003,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Worcester,003-003,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Worcester,003-003,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Worcester,003-003,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Worcester,003-003,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Worcester,003-003,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Worcester,003-003,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Worcester,003-003,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Worcester,003-003,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Worcester,003-003,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Worcester,003-003,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Worcester,003-003,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Worcester,003-003,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Worcester,003-003,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Worcester,003-003,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Worcester,003-003,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Worcester,003-003,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Worcester,003-003,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Worcester,003-003,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Worcester,003-003,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Worcester,003-003,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Worcester,003-003,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Worcester,003-003,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Worcester,003-003,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Worcester,003-003,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Worcester,003-003,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Worcester,003-003,President - Vice Pres,,BOT,Other Write-Ins,8,1,2,1,4
+Worcester,003-003,Representative in Congress,01,REP,Andy Harris,455,216,86,17,136
+Worcester,003-003,Representative in Congress,01,DEM,Mia Mason,374,135,171,14,54
+Worcester,003-003,Representative in Congress,01,BOT,Other Write-Ins,0,0,0,0,0
+Worcester,003-003,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,592,247,190,18,137
+Worcester,003-003,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,84,37,19,4,24
+Worcester,003-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,587,244,192,17,134
+Worcester,003-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,92,40,22,5,25
+Worcester,003-003,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,582,242,188,18,134
+Worcester,003-003,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,96,42,25,4,25
+Worcester,003-003,Board of Education,003,NON,Jon Michael Andes,556,241,159,19,137
+Worcester,003-003,Board of Education,003,NON,Angie Phukan Chatelle,180,67,71,8,34
+Worcester,003-003,Board of Education,003,NON,Other Write-Ins,1,1,0,0,0
+Worcester,004-001,President - Vice Pres,,REP,Donald J. Trump,1316,364,230,24,698
+Worcester,004-001,President - Vice Pres,,DEM,Joe Biden,647,145,335,19,148
+Worcester,004-001,President - Vice Pres,,LIB,Jo Jorgensen,18,4,4,2,8
+Worcester,004-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,6,0,3,0,3
+Worcester,004-001,President - Vice Pres,,BAR,Jerome M. Segal,2,0,2,0,0
+Worcester,004-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Worcester,004-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Worcester,004-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Worcester,004-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Worcester,004-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Worcester,004-001,President - Vice Pres,,OTH,Brian Carroll,1,0,0,0,1
+Worcester,004-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Worcester,004-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Worcester,004-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Worcester,004-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Worcester,004-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Worcester,004-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Worcester,004-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Worcester,004-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Worcester,004-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Worcester,004-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Worcester,004-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Worcester,004-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Worcester,004-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Worcester,004-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Worcester,004-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Worcester,004-001,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Worcester,004-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Worcester,004-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Worcester,004-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Worcester,004-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Worcester,004-001,President - Vice Pres,,BOT,Other Write-Ins,3,1,0,0,2
+Worcester,004-001,Representative in Congress,01,REP,Andy Harris,1374,383,257,26,708
+Worcester,004-001,Representative in Congress,01,DEM,Mia Mason,588,129,310,15,134
+Worcester,004-001,Representative in Congress,01,BOT,Other Write-Ins,2,0,2,0,0
+Worcester,004-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,1384,376,370,24,614
+Worcester,004-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,248,66,67,6,109
+Worcester,004-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1399,371,388,22,618
+Worcester,004-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,232,66,55,8,103
+Worcester,004-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,1373,368,375,22,608
+Worcester,004-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,247,69,61,8,109
+Worcester,004-002,President - Vice Pres,,REP,Donald J. Trump,441,250,65,21,105
+Worcester,004-002,President - Vice Pres,,DEM,Joe Biden,231,91,94,8,38
+Worcester,004-002,President - Vice Pres,,LIB,Jo Jorgensen,9,4,5,0,0
+Worcester,004-002,President - Vice Pres,,GRN,Howie Gresham Hawkins,1,1,0,0,0
+Worcester,004-002,President - Vice Pres,,BAR,Jerome M. Segal,0,0,0,0,0
+Worcester,004-002,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Worcester,004-002,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Worcester,004-002,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Worcester,004-002,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Worcester,004-002,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Worcester,004-002,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Worcester,004-002,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Worcester,004-002,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Worcester,004-002,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Worcester,004-002,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Worcester,004-002,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Worcester,004-002,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Worcester,004-002,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Worcester,004-002,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Worcester,004-002,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Worcester,004-002,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Worcester,004-002,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Worcester,004-002,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Worcester,004-002,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Worcester,004-002,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Worcester,004-002,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Worcester,004-002,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Worcester,004-002,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Worcester,004-002,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Worcester,004-002,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Worcester,004-002,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Worcester,004-002,President - Vice Pres,,BOT,Other Write-Ins,3,0,2,0,1
+Worcester,004-002,Representative in Congress,01,REP,Andy Harris,461,257,80,20,104
+Worcester,004-002,Representative in Congress,01,DEM,Mia Mason,198,79,78,6,35
+Worcester,004-002,Representative in Congress,01,BOT,Other Write-Ins,2,0,1,0,1
+Worcester,004-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,491,251,120,18,102
+Worcester,004-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,65,35,11,2,17
+Worcester,004-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,499,258,121,20,100
+Worcester,004-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,60,28,11,2,19
+Worcester,004-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,490,256,114,17,103
+Worcester,004-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,66,29,16,5,16
+Worcester,004-003,President - Vice Pres,,REP,Donald J. Trump,216,116,27,6,67
+Worcester,004-003,President - Vice Pres,,DEM,Joe Biden,75,25,32,5,13
+Worcester,004-003,President - Vice Pres,,LIB,Jo Jorgensen,2,0,1,0,1
+Worcester,004-003,President - Vice Pres,,GRN,Howie Gresham Hawkins,3,1,0,0,2
+Worcester,004-003,President - Vice Pres,,BAR,Jerome M. Segal,0,0,0,0,0
+Worcester,004-003,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Worcester,004-003,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Worcester,004-003,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Worcester,004-003,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Worcester,004-003,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Worcester,004-003,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Worcester,004-003,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Worcester,004-003,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Worcester,004-003,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Worcester,004-003,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Worcester,004-003,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Worcester,004-003,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Worcester,004-003,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Worcester,004-003,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Worcester,004-003,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Worcester,004-003,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Worcester,004-003,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Worcester,004-003,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Worcester,004-003,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Worcester,004-003,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Worcester,004-003,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Worcester,004-003,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Worcester,004-003,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Worcester,004-003,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Worcester,004-003,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Worcester,004-003,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Worcester,004-003,President - Vice Pres,,BOT,Other Write-Ins,1,0,1,0,0
+Worcester,004-003,Representative in Congress,01,REP,Andy Harris,220,113,32,6,69
+Worcester,004-003,Representative in Congress,01,DEM,Mia Mason,71,26,28,4,13
+Worcester,004-003,Representative in Congress,01,BOT,Other Write-Ins,0,0,0,0,0
+Worcester,004-003,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,221,113,43,7,58
+Worcester,004-003,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,34,12,8,1,13
+Worcester,004-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,235,115,49,6,65
+Worcester,004-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,19,9,2,1,7
+Worcester,004-003,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,228,115,46,6,61
+Worcester,004-003,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,24,9,5,1,9
+Worcester,004-004,President - Vice Pres,,REP,Donald J. Trump,704,404,84,6,210
+Worcester,004-004,President - Vice Pres,,DEM,Joe Biden,375,146,149,12,68
+Worcester,004-004,President - Vice Pres,,LIB,Jo Jorgensen,10,6,0,0,4
+Worcester,004-004,President - Vice Pres,,GRN,Howie Gresham Hawkins,3,0,2,0,1
+Worcester,004-004,President - Vice Pres,,BAR,Jerome M. Segal,2,1,0,0,1
+Worcester,004-004,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Worcester,004-004,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Worcester,004-004,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Worcester,004-004,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Worcester,004-004,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Worcester,004-004,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Worcester,004-004,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Worcester,004-004,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Worcester,004-004,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Worcester,004-004,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Worcester,004-004,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Worcester,004-004,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Worcester,004-004,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Worcester,004-004,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Worcester,004-004,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Worcester,004-004,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Worcester,004-004,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Worcester,004-004,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Worcester,004-004,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Worcester,004-004,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Worcester,004-004,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Worcester,004-004,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Worcester,004-004,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Worcester,004-004,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Worcester,004-004,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Worcester,004-004,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Worcester,004-004,President - Vice Pres,,BOT,Other Write-Ins,3,2,1,0,0
+Worcester,004-004,Representative in Congress,01,REP,Andy Harris,737,416,102,6,213
+Worcester,004-004,Representative in Congress,01,DEM,Mia Mason,343,132,131,14,66
+Worcester,004-004,Representative in Congress,01,BOT,Other Write-Ins,3,1,2,0,0
+Worcester,004-004,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,789,421,160,16,192
+Worcester,004-004,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,160,75,40,1,44
+Worcester,004-004,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,781,421,155,13,192
+Worcester,004-004,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,157,67,45,4,41
+Worcester,004-004,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,775,410,158,14,193
+Worcester,004-004,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,167,79,44,3,41
+Worcester,005-001,President - Vice Pres,,REP,Donald J. Trump,1548,913,344,46,245
+Worcester,005-001,President - Vice Pres,,DEM,Joe Biden,1222,342,774,42,64
+Worcester,005-001,President - Vice Pres,,LIB,Jo Jorgensen,24,8,10,2,4
+Worcester,005-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,5,2,3,0,0
+Worcester,005-001,President - Vice Pres,,BAR,Jerome M. Segal,0,0,0,0,0
+Worcester,005-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Worcester,005-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Worcester,005-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Worcester,005-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Worcester,005-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Worcester,005-001,President - Vice Pres,,OTH,Brian Carroll,1,1,0,0,0
+Worcester,005-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Worcester,005-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Worcester,005-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Worcester,005-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Worcester,005-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Worcester,005-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Worcester,005-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Worcester,005-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Worcester,005-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Worcester,005-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Worcester,005-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Worcester,005-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Worcester,005-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Worcester,005-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Worcester,005-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Worcester,005-001,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Worcester,005-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Worcester,005-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Worcester,005-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Worcester,005-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Worcester,005-001,President - Vice Pres,,BOT,Other Write-Ins,9,2,6,1,0
+Worcester,005-001,Representative in Congress,01,REP,Andy Harris,1666,941,422,49,254
+Worcester,005-001,Representative in Congress,01,DEM,Mia Mason,1078,303,684,37,54
+Worcester,005-001,Representative in Congress,01,BOT,Other Write-Ins,2,0,2,0,0
+Worcester,005-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,1950,907,763,64,216
+Worcester,005-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,302,149,92,11,50
+Worcester,005-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1965,906,770,62,227
+Worcester,005-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,282,145,88,12,37
+Worcester,005-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,1943,897,765,60,221
+Worcester,005-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,287,147,86,12,42
+Worcester,005-001,Board of Education,005,NON,Elena McComas,2099,981,804,67,247
+Worcester,005-001,Board of Education,005,NON,Other Write-Ins,27,11,10,0,6
+Worcester,005-002,President - Vice Pres,,REP,Donald J. Trump,1483,894,279,45,265
+Worcester,005-002,President - Vice Pres,,DEM,Joe Biden,1071,332,615,46,78
+Worcester,005-002,President - Vice Pres,,LIB,Jo Jorgensen,31,8,17,1,5
+Worcester,005-002,President - Vice Pres,,GRN,Howie Gresham Hawkins,10,5,3,0,2
+Worcester,005-002,President - Vice Pres,,BAR,Jerome M. Segal,3,0,3,0,0
+Worcester,005-002,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Worcester,005-002,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Worcester,005-002,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Worcester,005-002,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Worcester,005-002,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Worcester,005-002,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Worcester,005-002,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Worcester,005-002,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Worcester,005-002,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Worcester,005-002,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Worcester,005-002,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Worcester,005-002,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Worcester,005-002,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Worcester,005-002,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Worcester,005-002,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Worcester,005-002,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Worcester,005-002,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Worcester,005-002,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Worcester,005-002,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Worcester,005-002,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Worcester,005-002,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Worcester,005-002,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Worcester,005-002,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Worcester,005-002,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Worcester,005-002,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Worcester,005-002,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Worcester,005-002,President - Vice Pres,,BOT,Other Write-Ins,12,6,5,0,1
+Worcester,005-002,Representative in Congress,01,REP,Andy Harris,1592,919,345,53,275
+Worcester,005-002,Representative in Congress,01,DEM,Mia Mason,955,306,541,39,69
+Worcester,005-002,Representative in Congress,01,BOT,Other Write-Ins,4,0,3,1,0
+Worcester,005-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,1873,913,637,67,256
+Worcester,005-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,291,137,96,11,47
+Worcester,005-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1897,921,645,66,265
+Worcester,005-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,259,122,89,11,37
+Worcester,005-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,1867,899,638,67,263
+Worcester,005-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,280,139,92,10,39
+Worcester,005-002,Board of Education,005,NON,Elena McComas,2021,993,670,76,282
+Worcester,005-002,Board of Education,005,NON,Other Write-Ins,23,9,6,1,7
+Worcester,006-001,President - Vice Pres,,REP,Donald J. Trump,1621,1007,322,47,245
+Worcester,006-001,President - Vice Pres,,DEM,Joe Biden,1066,305,654,38,69
+Worcester,006-001,President - Vice Pres,,LIB,Jo Jorgensen,15,7,6,1,1
+Worcester,006-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,7,0,4,0,3
+Worcester,006-001,President - Vice Pres,,BAR,Jerome M. Segal,1,0,0,1,0
+Worcester,006-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Worcester,006-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Worcester,006-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Worcester,006-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Worcester,006-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Worcester,006-001,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Worcester,006-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Worcester,006-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Worcester,006-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Worcester,006-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Worcester,006-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Worcester,006-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Worcester,006-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Worcester,006-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Worcester,006-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Worcester,006-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Worcester,006-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Worcester,006-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Worcester,006-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Worcester,006-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Worcester,006-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Worcester,006-001,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Worcester,006-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Worcester,006-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Worcester,006-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Worcester,006-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Worcester,006-001,President - Vice Pres,,BOT,Other Write-Ins,16,5,10,0,1
+Worcester,006-001,Representative in Congress,01,REP,Andy Harris,1742,1012,426,57,247
+Worcester,006-001,Representative in Congress,01,DEM,Mia Mason,921,292,537,31,61
+Worcester,006-001,Representative in Congress,01,BOT,Other Write-Ins,2,1,0,0,1
+Worcester,006-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,1886,913,679,65,229
+Worcester,006-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,368,181,120,11,56
+Worcester,006-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1901,921,684,66,230
+Worcester,006-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,340,171,110,9,50
+Worcester,006-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,1893,921,681,62,229
+Worcester,006-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,343,166,112,12,53
+Worcester,006-002,President - Vice Pres,,REP,Donald J. Trump,723,423,130,18,152
+Worcester,006-002,President - Vice Pres,,DEM,Joe Biden,275,89,152,9,25
+Worcester,006-002,President - Vice Pres,,LIB,Jo Jorgensen,21,5,12,0,4
+Worcester,006-002,President - Vice Pres,,GRN,Howie Gresham Hawkins,2,0,2,0,0
+Worcester,006-002,President - Vice Pres,,BAR,Jerome M. Segal,0,0,0,0,0
+Worcester,006-002,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Worcester,006-002,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Worcester,006-002,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Worcester,006-002,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Worcester,006-002,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Worcester,006-002,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Worcester,006-002,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Worcester,006-002,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Worcester,006-002,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Worcester,006-002,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Worcester,006-002,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Worcester,006-002,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Worcester,006-002,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Worcester,006-002,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Worcester,006-002,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Worcester,006-002,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Worcester,006-002,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Worcester,006-002,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Worcester,006-002,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Worcester,006-002,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Worcester,006-002,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Worcester,006-002,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Worcester,006-002,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Worcester,006-002,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Worcester,006-002,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Worcester,006-002,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Worcester,006-002,President - Vice Pres,,BOT,Other Write-Ins,4,3,1,0,0
+Worcester,006-002,Representative in Congress,01,REP,Andy Harris,753,434,145,19,155
+Worcester,006-002,Representative in Congress,01,DEM,Mia Mason,250,79,141,7,23
+Worcester,006-002,Representative in Congress,01,BOT,Other Write-Ins,1,1,0,0,0
+Worcester,006-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,701,370,191,15,125
+Worcester,006-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,134,67,32,5,30
+Worcester,006-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,716,376,194,16,130
+Worcester,006-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,111,57,27,4,23
+Worcester,006-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,721,374,195,17,135
+Worcester,006-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,111,62,26,3,20
+Worcester,006-003,President - Vice Pres,,REP,Donald J. Trump,1080,648,152,29,251
+Worcester,006-003,President - Vice Pres,,DEM,Joe Biden,478,165,238,19,56
+Worcester,006-003,President - Vice Pres,,LIB,Jo Jorgensen,11,2,2,1,6
+Worcester,006-003,President - Vice Pres,,GRN,Howie Gresham Hawkins,6,1,4,0,1
+Worcester,006-003,President - Vice Pres,,BAR,Jerome M. Segal,1,0,0,0,1
+Worcester,006-003,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Worcester,006-003,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Worcester,006-003,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Worcester,006-003,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Worcester,006-003,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Worcester,006-003,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Worcester,006-003,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Worcester,006-003,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Worcester,006-003,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Worcester,006-003,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Worcester,006-003,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Worcester,006-003,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Worcester,006-003,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Worcester,006-003,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Worcester,006-003,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Worcester,006-003,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Worcester,006-003,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Worcester,006-003,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Worcester,006-003,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Worcester,006-003,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Worcester,006-003,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Worcester,006-003,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Worcester,006-003,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Worcester,006-003,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Worcester,006-003,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Worcester,006-003,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Worcester,006-003,President - Vice Pres,,BOT,Other Write-Ins,5,2,2,0,1
+Worcester,006-003,Representative in Congress,01,REP,Andy Harris,1115,658,167,27,263
+Worcester,006-003,Representative in Congress,01,DEM,Mia Mason,430,144,219,19,48
+Worcester,006-003,Representative in Congress,01,BOT,Other Write-Ins,2,1,0,0,1
+Worcester,006-003,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,1115,588,264,31,232
+Worcester,006-003,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,196,106,41,4,45
+Worcester,006-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1131,596,266,33,236
+Worcester,006-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,172,96,36,2,38
+Worcester,006-003,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,1099,583,257,30,229
+Worcester,006-003,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,194,102,45,4,43
+Worcester,007-001,President - Vice Pres,,REP,Donald J. Trump,2845,1449,595,114,687
+Worcester,007-001,President - Vice Pres,,DEM,Joe Biden,1718,527,898,95,198
+Worcester,007-001,President - Vice Pres,,LIB,Jo Jorgensen,55,15,17,4,19
+Worcester,007-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,9,4,2,1,2
+Worcester,007-001,President - Vice Pres,,BAR,Jerome M. Segal,0,0,0,0,0
+Worcester,007-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Worcester,007-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Worcester,007-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Worcester,007-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Worcester,007-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Worcester,007-001,President - Vice Pres,,OTH,Brian Carroll,1,0,1,0,0
+Worcester,007-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Worcester,007-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Worcester,007-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Worcester,007-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Worcester,007-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Worcester,007-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Worcester,007-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Worcester,007-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Worcester,007-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Worcester,007-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Worcester,007-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Worcester,007-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Worcester,007-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Worcester,007-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Worcester,007-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Worcester,007-001,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Worcester,007-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Worcester,007-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Worcester,007-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Worcester,007-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Worcester,007-001,President - Vice Pres,,BOT,Other Write-Ins,20,4,8,0,8
+Worcester,007-001,Representative in Congress,01,REP,Andy Harris,3005,1477,705,120,703
+Worcester,007-001,Representative in Congress,01,DEM,Mia Mason,1532,475,786,83,188
+Worcester,007-001,Representative in Congress,01,BOT,Other Write-Ins,12,5,3,0,4
+Worcester,007-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,3125,1365,1009,142,609
+Worcester,007-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,627,283,194,26,124
+Worcester,007-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,3159,1395,1026,132,606
+Worcester,007-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,570,246,172,32,120
+Worcester,007-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,3100,1364,1006,127,603
+Worcester,007-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,607,272,181,35,119
+Worcester,001-001,Ballot Question 1,,,Yes,2025,339,574,138,974
+Worcester,001-001,Ballot Question 1,,,No,741,195,162,42,342
+Worcester,001-001,Ballot Question 2,,,Yes,2018,366,520,146,986
+Worcester,001-001,Ballot Question 2,,,No,824,173,244,44,363
+Worcester,001-002,Ballot Question 1,,,Yes,383,93,132,10,148
+Worcester,001-002,Ballot Question 1,,,No,200,64,51,1,84
+Worcester,001-002,Ballot Question 2,,,Yes,392,107,125,9,151
+Worcester,001-002,Ballot Question 2,,,No,219,58,67,3,91
+Worcester,002-001,Ballot Question 1,,,Yes,219,51,67,10,91
+Worcester,002-001,Ballot Question 1,,,No,91,16,19,5,51
+Worcester,002-001,Ballot Question 2,,,Yes,235,57,65,10,103
+Worcester,002-001,Ballot Question 2,,,No,90,16,26,7,41
+Worcester,002-002,Ballot Question 1,,,Yes,591,103,189,21,278
+Worcester,002-002,Ballot Question 1,,,No,192,38,57,6,91
+Worcester,002-002,Ballot Question 2,,,Yes,595,102,190,22,281
+Worcester,002-002,Ballot Question 2,,,No,212,45,67,6,94
+Worcester,002-003,Ballot Question 1,,,Yes,218,92,52,10,64
+Worcester,002-003,Ballot Question 1,,,No,146,68,30,3,45
+Worcester,002-003,Ballot Question 2,,,Yes,253,111,49,9,84
+Worcester,002-003,Ballot Question 2,,,No,125,50,41,3,31
+Worcester,002-004,Ballot Question 1,,,Yes,278,130,75,15,58
+Worcester,002-004,Ballot Question 1,,,No,110,49,28,5,28
+Worcester,002-004,Ballot Question 2,,,Yes,288,134,73,17,64
+Worcester,002-004,Ballot Question 2,,,No,111,45,38,4,24
+Worcester,002-005,Ballot Question 1,,,Yes,892,379,234,37,242
+Worcester,002-005,Ballot Question 1,,,No,304,141,65,13,85
+Worcester,002-005,Ballot Question 2,,,Yes,905,400,215,45,245
+Worcester,002-005,Ballot Question 2,,,No,328,134,96,7,91
+Worcester,003-001,Ballot Question 1,,,Yes,1492,746,423,51,272
+Worcester,003-001,Ballot Question 1,,,No,886,529,162,23,172
+Worcester,003-001,Ballot Question 2,,,Yes,1849,981,438,61,369
+Worcester,003-001,Ballot Question 2,,,No,605,335,171,15,84
+Worcester,003-002,Ballot Question 1,,,Yes,848,391,280,24,153
+Worcester,003-002,Ballot Question 1,,,No,492,282,127,9,74
+Worcester,003-002,Ballot Question 2,,,Yes,970,483,300,22,165
+Worcester,003-002,Ballot Question 2,,,No,419,208,130,12,69
+Worcester,003-003,Ballot Question 1,,,Yes,516,214,177,16,109
+Worcester,003-003,Ballot Question 1,,,No,223,101,54,11,57
+Worcester,003-003,Ballot Question 2,,,Yes,539,223,179,17,120
+Worcester,003-003,Ballot Question 2,,,No,237,106,67,10,54
+Worcester,004-001,Ballot Question 1,,,Yes,1251,305,408,21,517
+Worcester,004-001,Ballot Question 1,,,No,519,169,101,11,238
+Worcester,004-001,Ballot Question 2,,,Yes,1214,322,348,24,520
+Worcester,004-001,Ballot Question 2,,,No,599,156,176,10,257
+Worcester,004-002,Ballot Question 1,,,Yes,403,191,102,19,91
+Worcester,004-002,Ballot Question 1,,,No,195,123,37,3,32
+Worcester,004-002,Ballot Question 2,,,Yes,431,218,111,11,91
+Worcester,004-002,Ballot Question 2,,,No,199,110,40,11,38
+Worcester,004-003,Ballot Question 1,,,Yes,164,80,37,8,39
+Worcester,004-003,Ballot Question 1,,,No,100,50,19,1,30
+Worcester,004-003,Ballot Question 2,,,Yes,179,90,32,5,52
+Worcester,004-003,Ballot Question 2,,,No,91,44,24,4,19
+Worcester,004-004,Ballot Question 1,,,Yes,621,302,145,12,162
+Worcester,004-004,Ballot Question 1,,,No,372,223,62,2,85
+Worcester,004-004,Ballot Question 2,,,Yes,731,385,146,9,191
+Worcester,004-004,Ballot Question 2,,,No,292,147,71,7,67
+Worcester,005-001,Ballot Question 1,,,Yes,1663,646,798,52,167
+Worcester,005-001,Ballot Question 1,,,No,827,503,204,25,95
+Worcester,005-001,Ballot Question 2,,,Yes,1893,876,741,61,215
+Worcester,005-001,Ballot Question 2,,,No,686,299,311,18,58
+Worcester,005-002,Ballot Question 1,,,Yes,1527,664,602,51,210
+Worcester,005-002,Ballot Question 1,,,No,831,479,216,32,104
+Worcester,005-002,Ballot Question 2,,,Yes,1848,892,640,61,255
+Worcester,005-002,Ballot Question 2,,,No,587,282,213,24,68
+Worcester,006-001,Ballot Question 1,,,Yes,1580,662,658,60,200
+Worcester,006-001,Ballot Question 1,,,No,905,567,227,18,93
+Worcester,006-001,Ballot Question 2,,,Yes,1860,919,653,60,228
+Worcester,006-001,Ballot Question 2,,,No,711,340,277,21,73
+Worcester,006-002,Ballot Question 1,,,Yes,597,288,195,13,101
+Worcester,006-002,Ballot Question 1,,,No,341,203,70,7,61
+Worcester,006-002,Ballot Question 2,,,Yes,697,365,189,16,127
+Worcester,006-002,Ballot Question 2,,,No,267,136,84,7,40
+Worcester,006-003,Ballot Question 1,,,Yes,875,419,240,32,184
+Worcester,006-003,Ballot Question 1,,,No,574,344,114,10,106
+Worcester,006-003,Ballot Question 2,,,Yes,1062,554,269,28,211
+Worcester,006-003,Ballot Question 2,,,No,427,225,104,13,85
+Worcester,007-001,Ballot Question 1,,,Yes,2699,1105,909,133,552
+Worcester,007-001,Ballot Question 1,,,No,1454,703,427,47,277
+Worcester,007-001,Ballot Question 2,,,Yes,3174,1357,1008,146,663
+Worcester,007-001,Ballot Question 2,,,No,1154,510,405,39,200

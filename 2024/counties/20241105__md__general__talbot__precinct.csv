@@ -1,0 +1,748 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Talbot,001-001,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,2350,911,911,112,416
+Talbot,001-001,President - Vice Pres,,REP,Donald J. Trump and JD Vance,1502,806,291,45,360
+Talbot,001-001,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,26,14,5,0,7
+Talbot,001-001,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,23,8,3,1,11
+Talbot,001-001,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",29,13,5,3,8
+Talbot,001-001,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,,Other Write-Ins,37,15,10,3,9
+Talbot,001-001,U.S. Senator,,DEM,Angela Alsobrooks,1853,738,729,97,289
+Talbot,001-001,U.S. Senator,,REP,Larry Hogan,2052,999,487,61,505
+Talbot,001-001,U.S. Senator,,LIB,Mike Scott,63,29,10,4,20
+Talbot,001-001,U.S. Senator,,OTC,Patrick J. Burke,1,1,0,0,0
+Talbot,001-001,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Talbot,001-001,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Talbot,001-001,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Talbot,001-001,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Talbot,001-001,U.S. Senator,,,Other Write-Ins,3,3,0,0,0
+Talbot,001-001,U.S. Congress,01,DEM,"Blane H. Miller, III",2178,862,847,97,372
+Talbot,001-001,U.S. Congress,01,REP,Andy Harris,1658,868,340,49,401
+Talbot,001-001,U.S. Congress,01,LIB,Joshua W. O'Brien,56,23,14,3,16
+Talbot,001-001,U.S. Congress,01,,Other Write-Ins,6,2,2,1,1
+Talbot,001-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,2793,1264,871,106,552
+Talbot,001-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,517,279,79,24,135
+Talbot,001-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,2635,1187,823,107,518
+Talbot,001-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,619,317,111,29,162
+Talbot,001-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,2691,1195,860,109,527
+Talbot,001-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,556,305,82,24,145
+Talbot,001-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,2808,1264,896,102,546
+Talbot,001-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,571,293,101,23,154
+Talbot,001-001,Board of Education,002,NON,Candace N. Henry,417,174,144,17,82
+Talbot,001-001,Board of Education,002,NON,Ann C. O'Connor,256,112,47,9,88
+Talbot,001-001,Board of Education,002,,Other Write-Ins,6,3,3,0,0
+Talbot,001-001,Board of Education,005,NON,Anna Howie,194,75,65,15,39
+Talbot,001-001,Board of Education,005,NON,Karla Wieland-Cherry,170,103,34,4,29
+Talbot,001-001,Board of Education,005,,Other Write-Ins,2,1,0,0,1
+Talbot,001-001,Board of Education,006,NON,Kerry Gunshenan,329,184,58,11,76
+Talbot,001-001,Board of Education,006,NON,Cynthia Marrah Jurrius,434,207,159,11,57
+Talbot,001-001,Board of Education,006,,Other Write-Ins,3,1,1,0,1
+Talbot,001-002,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,2245,891,750,62,542
+Talbot,001-002,President - Vice Pres,,REP,Donald J. Trump and JD Vance,1778,898,229,49,602
+Talbot,001-002,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,15,3,5,1,6
+Talbot,001-002,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,28,7,8,0,13
+Talbot,001-002,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",33,14,6,0,13
+Talbot,001-002,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,1,0,0,0,1
+Talbot,001-002,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,3,1,1,0,1
+Talbot,001-002,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,,Other Write-Ins,22,6,3,1,12
+Talbot,001-002,U.S. Senator,,DEM,Angela Alsobrooks,1822,744,609,49,420
+Talbot,001-002,U.S. Senator,,REP,Larry Hogan,2194,1031,382,61,720
+Talbot,001-002,U.S. Senator,,LIB,Mike Scott,96,36,11,3,46
+Talbot,001-002,U.S. Senator,,OTC,Patrick J. Burke,1,1,0,0,0
+Talbot,001-002,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Talbot,001-002,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Talbot,001-002,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Talbot,001-002,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Talbot,001-002,U.S. Senator,,,Other Write-Ins,3,1,0,0,2
+Talbot,001-002,U.S. Congress,01,DEM,"Blane H. Miller, III",2054,833,691,53,477
+Talbot,001-002,U.S. Congress,01,REP,Andy Harris,1882,938,261,49,634
+Talbot,001-002,U.S. Congress,01,LIB,Joshua W. O'Brien,103,39,22,5,37
+Talbot,001-002,U.S. Congress,01,,Other Write-Ins,3,0,3,0,0
+Talbot,001-002,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,2932,1297,742,69,824
+Talbot,001-002,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,552,255,68,26,203
+Talbot,001-002,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,2775,1242,696,68,769
+Talbot,001-002,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,663,296,97,26,244
+Talbot,001-002,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,2806,1251,719,74,762
+Talbot,001-002,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,612,268,80,20,244
+Talbot,001-002,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,2916,1313,752,67,784
+Talbot,001-002,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,609,274,74,23,238
+Talbot,001-002,Board of Education,002,NON,Candace N. Henry,634,271,196,17,150
+Talbot,001-002,Board of Education,002,NON,Ann C. O'Connor,596,290,92,18,196
+Talbot,001-002,Board of Education,002,,Other Write-Ins,6,2,2,0,2
+Talbot,001-002,Board of Education,005,NON,Anna Howie,35,16,1,3,15
+Talbot,001-002,Board of Education,005,NON,Karla Wieland-Cherry,18,12,1,1,4
+Talbot,001-002,Board of Education,005,,Other Write-Ins,2,2,0,0,0
+Talbot,001-003,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,1158,508,241,35,374
+Talbot,001-003,President - Vice Pres,,REP,Donald J. Trump and JD Vance,935,468,78,21,368
+Talbot,001-003,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,7,3,0,1,3
+Talbot,001-003,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,17,4,1,0,12
+Talbot,001-003,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",24,6,4,0,14
+Talbot,001-003,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,,Other Write-Ins,15,6,3,0,6
+Talbot,001-003,U.S. Senator,,DEM,Angela Alsobrooks,960,420,198,28,314
+Talbot,001-003,U.S. Senator,,REP,Larry Hogan,1113,540,124,25,424
+Talbot,001-003,U.S. Senator,,LIB,Mike Scott,61,24,4,3,30
+Talbot,001-003,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Talbot,001-003,U.S. Senator,,UNA,Billy Bridges,1,0,1,0,0
+Talbot,001-003,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Talbot,001-003,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Talbot,001-003,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Talbot,001-003,U.S. Senator,,,Other Write-Ins,4,3,0,0,1
+Talbot,001-003,U.S. Congress,01,DEM,"Blane H. Miller, III",1093,480,232,34,347
+Talbot,001-003,U.S. Congress,01,REP,Andy Harris,946,467,82,21,376
+Talbot,001-003,U.S. Congress,01,LIB,Joshua W. O'Brien,56,20,5,1,30
+Talbot,001-003,U.S. Congress,01,,Other Write-Ins,8,3,3,0,2
+Talbot,001-003,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,1490,701,225,41,523
+Talbot,001-003,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,327,141,31,9,146
+Talbot,001-003,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,1417,657,219,40,501
+Talbot,001-003,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,364,162,32,9,161
+Talbot,001-003,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,1439,672,224,39,504
+Talbot,001-003,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,340,148,29,10,153
+Talbot,001-003,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,1495,709,232,39,515
+Talbot,001-003,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,359,150,32,12,165
+Talbot,001-003,Board of Education,002,NON,Candace N. Henry,237,94,43,9,91
+Talbot,001-003,Board of Education,002,NON,Ann C. O'Connor,430,206,54,3,167
+Talbot,001-003,Board of Education,002,,Other Write-Ins,3,1,1,0,1
+Talbot,001-003,Board of Education,006,NON,Kerry Gunshenan,137,67,11,6,53
+Talbot,001-003,Board of Education,006,NON,Cynthia Marrah Jurrius,206,99,50,2,55
+Talbot,001-003,Board of Education,006,,Other Write-Ins,6,0,1,0,5
+Talbot,001-005,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,983,403,320,41,219
+Talbot,001-005,President - Vice Pres,,REP,Donald J. Trump and JD Vance,1414,795,145,22,452
+Talbot,001-005,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,11,4,1,0,6
+Talbot,001-005,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,10,0,2,0,8
+Talbot,001-005,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",20,3,6,0,11
+Talbot,001-005,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,,Other Write-Ins,10,2,5,0,3
+Talbot,001-005,U.S. Senator,,DEM,Angela Alsobrooks,736,300,258,34,144
+Talbot,001-005,U.S. Senator,,REP,Larry Hogan,1629,859,214,28,528
+Talbot,001-005,U.S. Senator,,LIB,Mike Scott,68,35,7,2,24
+Talbot,001-005,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Talbot,001-005,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Talbot,001-005,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Talbot,001-005,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Talbot,001-005,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Talbot,001-005,U.S. Senator,,,Other Write-Ins,6,4,1,0,1
+Talbot,001-005,U.S. Congress,01,DEM,"Blane H. Miller, III",894,365,301,37,191
+Talbot,001-005,U.S. Congress,01,REP,Andy Harris,1458,805,162,22,469
+Talbot,001-005,U.S. Congress,01,LIB,Joshua W. O'Brien,66,28,10,2,26
+Talbot,001-005,U.S. Congress,01,,Other Write-Ins,4,1,1,0,2
+Talbot,001-005,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,1619,772,329,40,478
+Talbot,001-005,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,424,250,38,8,128
+Talbot,001-005,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,1549,738,311,35,465
+Talbot,001-005,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,449,265,44,12,128
+Talbot,001-005,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,1550,731,322,38,459
+Talbot,001-005,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,443,271,35,10,127
+Talbot,001-005,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,1670,818,337,38,477
+Talbot,001-005,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,406,236,42,11,117
+Talbot,001-005,Board of Education,002,NON,Candace N. Henry,201,93,40,9,59
+Talbot,001-005,Board of Education,002,NON,Ann C. O'Connor,396,218,33,3,142
+Talbot,001-005,Board of Education,002,,Other Write-Ins,5,5,0,0,0
+Talbot,001-005,Board of Education,006,NON,Kerry Gunshenan,495,268,74,7,146
+Talbot,001-005,Board of Education,006,NON,Cynthia Marrah Jurrius,445,194,139,8,104
+Talbot,001-005,Board of Education,006,,Other Write-Ins,7,3,2,0,2
+Talbot,002-001,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,1115,326,452,30,307
+Talbot,002-001,President - Vice Pres,,REP,Donald J. Trump and JD Vance,757,307,117,10,323
+Talbot,002-001,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,12,3,3,0,6
+Talbot,002-001,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,14,3,4,1,6
+Talbot,002-001,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",19,4,4,1,10
+Talbot,002-001,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,,Other Write-Ins,10,2,2,0,6
+Talbot,002-001,U.S. Senator,,DEM,Angela Alsobrooks,912,286,382,24,220
+Talbot,002-001,U.S. Senator,,REP,Larry Hogan,967,348,186,16,417
+Talbot,002-001,U.S. Senator,,LIB,Mike Scott,37,7,10,0,20
+Talbot,002-001,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Talbot,002-001,U.S. Senator,,UNA,Billy Bridges,1,0,1,0,0
+Talbot,002-001,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Talbot,002-001,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Talbot,002-001,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Talbot,002-001,U.S. Senator,,,Other Write-Ins,4,0,2,1,1
+Talbot,002-001,U.S. Congress,01,DEM,"Blane H. Miller, III",1044,315,423,26,280
+Talbot,002-001,U.S. Congress,01,REP,Andy Harris,803,312,138,12,341
+Talbot,002-001,U.S. Congress,01,LIB,Joshua W. O'Brien,40,9,11,1,19
+Talbot,002-001,U.S. Congress,01,,Other Write-Ins,1,1,0,0,0
+Talbot,002-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,1372,456,413,26,477
+Talbot,002-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,233,90,41,3,99
+Talbot,002-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,1298,430,394,24,450
+Talbot,002-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,266,101,50,5,110
+Talbot,002-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,1328,438,399,27,464
+Talbot,002-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,242,94,45,3,100
+Talbot,002-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,1348,451,406,23,468
+Talbot,002-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,262,103,55,8,96
+Talbot,002-001,Board of Education,006,NON,Kerry Gunshenan,49,22,8,1,18
+Talbot,002-001,Board of Education,006,NON,Cynthia Marrah Jurrius,64,16,25,6,17
+Talbot,002-001,Board of Education,006,,Other Write-Ins,4,1,2,0,1
+Talbot,002-002,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,237,91,103,3,40
+Talbot,002-002,President - Vice Pres,,REP,Donald J. Trump and JD Vance,271,104,34,7,126
+Talbot,002-002,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,4,1,2,0,1
+Talbot,002-002,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,2,0,0,0,2
+Talbot,002-002,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",4,1,1,0,2
+Talbot,002-002,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,,Other Write-Ins,9,3,1,0,5
+Talbot,002-002,U.S. Senator,,DEM,Angela Alsobrooks,179,70,75,4,30
+Talbot,002-002,U.S. Senator,,REP,Larry Hogan,331,124,64,6,137
+Talbot,002-002,U.S. Senator,,LIB,Mike Scott,13,4,2,0,7
+Talbot,002-002,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Talbot,002-002,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Talbot,002-002,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Talbot,002-002,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Talbot,002-002,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Talbot,002-002,U.S. Senator,,,Other Write-Ins,0,0,0,0,0
+Talbot,002-002,U.S. Congress,01,DEM,"Blane H. Miller, III",219,80,94,4,41
+Talbot,002-002,U.S. Congress,01,REP,Andy Harris,297,118,44,6,129
+Talbot,002-002,U.S. Congress,01,LIB,Joshua W. O'Brien,7,2,2,0,3
+Talbot,002-002,U.S. Congress,01,,Other Write-Ins,1,1,0,0,0
+Talbot,002-002,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,355,140,102,7,106
+Talbot,002-002,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,76,28,6,1,41
+Talbot,002-002,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,346,135,100,8,103
+Talbot,002-002,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,80,30,6,1,43
+Talbot,002-002,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,335,130,100,7,98
+Talbot,002-002,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,84,33,5,1,45
+Talbot,002-002,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,358,142,104,7,105
+Talbot,002-002,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,80,25,9,2,44
+Talbot,002-003,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,412,111,146,18,137
+Talbot,002-003,President - Vice Pres,,REP,Donald J. Trump and JD Vance,486,219,61,5,201
+Talbot,002-003,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,3,1,0,0,2
+Talbot,002-003,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,2,0,0,0,2
+Talbot,002-003,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",8,0,2,0,6
+Talbot,002-003,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,1,0,0,0,1
+Talbot,002-003,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,1,0,0,0,1
+Talbot,002-003,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,,Other Write-Ins,6,1,1,1,3
+Talbot,002-003,U.S. Senator,,DEM,Angela Alsobrooks,317,92,118,15,92
+Talbot,002-003,U.S. Senator,,REP,Larry Hogan,589,232,94,8,255
+Talbot,002-003,U.S. Senator,,LIB,Mike Scott,15,7,3,1,4
+Talbot,002-003,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Talbot,002-003,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Talbot,002-003,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Talbot,002-003,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Talbot,002-003,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Talbot,002-003,U.S. Senator,,,Other Write-Ins,2,1,1,0,0
+Talbot,002-003,U.S. Congress,01,DEM,"Blane H. Miller, III",362,98,137,15,112
+Talbot,002-003,U.S. Congress,01,REP,Andy Harris,523,222,73,8,220
+Talbot,002-003,U.S. Congress,01,LIB,Joshua W. O'Brien,19,6,3,1,9
+Talbot,002-003,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Talbot,002-003,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,631,222,151,19,239
+Talbot,002-003,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,138,60,23,3,52
+Talbot,002-003,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,598,208,148,16,226
+Talbot,002-003,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,151,69,22,5,55
+Talbot,002-003,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,610,211,152,16,231
+Talbot,002-003,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,139,62,21,5,51
+Talbot,002-003,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,630,228,156,18,228
+Talbot,002-003,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,141,56,21,4,60
+Talbot,002-003,Board of Education,006,NON,Kerry Gunshenan,373,171,41,7,154
+Talbot,002-003,Board of Education,006,NON,Cynthia Marrah Jurrius,374,113,104,14,143
+Talbot,002-003,Board of Education,006,,Other Write-Ins,10,3,3,1,3
+Talbot,003-001,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,794,233,228,26,307
+Talbot,003-001,President - Vice Pres,,REP,Donald J. Trump and JD Vance,1156,460,109,15,572
+Talbot,003-001,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,8,1,1,2,4
+Talbot,003-001,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,6,1,0,1,4
+Talbot,003-001,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",17,4,1,1,11
+Talbot,003-001,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,,Other Write-Ins,13,3,2,0,8
+Talbot,003-001,U.S. Senator,,DEM,Angela Alsobrooks,620,191,180,26,223
+Talbot,003-001,U.S. Senator,,REP,Larry Hogan,1313,494,153,18,648
+Talbot,003-001,U.S. Senator,,LIB,Mike Scott,54,19,2,0,33
+Talbot,003-001,U.S. Senator,,OTC,Patrick J. Burke,1,0,0,0,1
+Talbot,003-001,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Talbot,003-001,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Talbot,003-001,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Talbot,003-001,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Talbot,003-001,U.S. Senator,,,Other Write-Ins,1,0,0,0,1
+Talbot,003-001,U.S. Congress,01,DEM,"Blane H. Miller, III",706,219,202,26,259
+Talbot,003-001,U.S. Congress,01,REP,Andy Harris,1206,475,117,12,602
+Talbot,003-001,U.S. Congress,01,LIB,Joshua W. O'Brien,43,3,7,3,30
+Talbot,003-001,U.S. Congress,01,,Other Write-Ins,1,0,0,0,1
+Talbot,003-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,1342,468,224,24,626
+Talbot,003-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,323,139,29,7,148
+Talbot,003-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,1280,434,228,20,598
+Talbot,003-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,366,152,29,12,173
+Talbot,003-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,1287,441,227,22,597
+Talbot,003-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,340,145,23,9,163
+Talbot,003-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,1356,479,238,20,619
+Talbot,003-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,336,130,30,12,164
+Talbot,003-001,Board of Education,005,NON,Anna Howie,690,224,147,16,303
+Talbot,003-001,Board of Education,005,NON,Karla Wieland-Cherry,1060,397,122,12,529
+Talbot,003-001,Board of Education,005,,Other Write-Ins,13,4,2,0,7
+Talbot,003-003,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,507,109,188,12,198
+Talbot,003-003,President - Vice Pres,,REP,Donald J. Trump and JD Vance,338,142,47,5,144
+Talbot,003-003,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,5,0,2,0,3
+Talbot,003-003,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,3,1,1,0,1
+Talbot,003-003,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",4,0,1,0,3
+Talbot,003-003,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,UNA,Shondra Irving,1,0,0,0,1
+Talbot,003-003,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,,Other Write-Ins,10,2,3,0,5
+Talbot,003-003,U.S. Senator,,DEM,Angela Alsobrooks,382,81,140,10,151
+Talbot,003-003,U.S. Senator,,REP,Larry Hogan,481,173,100,8,200
+Talbot,003-003,U.S. Senator,,LIB,Mike Scott,15,3,2,0,10
+Talbot,003-003,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Talbot,003-003,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Talbot,003-003,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Talbot,003-003,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Talbot,003-003,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Talbot,003-003,U.S. Senator,,,Other Write-Ins,0,0,0,0,0
+Talbot,003-003,U.S. Congress,01,DEM,"Blane H. Miller, III",450,96,171,11,172
+Talbot,003-003,U.S. Congress,01,REP,Andy Harris,385,154,62,5,164
+Talbot,003-003,U.S. Congress,01,LIB,Joshua W. O'Brien,18,0,1,1,16
+Talbot,003-003,U.S. Congress,01,,Other Write-Ins,1,0,1,0,0
+Talbot,003-003,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,639,168,179,15,277
+Talbot,003-003,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,107,49,15,0,43
+Talbot,003-003,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,604,154,165,14,271
+Talbot,003-003,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,125,56,22,1,46
+Talbot,003-003,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,618,159,173,15,271
+Talbot,003-003,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,112,52,17,0,43
+Talbot,003-003,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,638,171,172,13,282
+Talbot,003-003,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,113,48,22,1,42
+Talbot,003-003,Board of Education,005,NON,Anna Howie,380,96,122,8,154
+Talbot,003-003,Board of Education,005,NON,Karla Wieland-Cherry,342,124,55,5,158
+Talbot,003-003,Board of Education,005,,Other Write-Ins,6,2,0,1,3
+Talbot,004-001,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,735,250,222,17,246
+Talbot,004-001,President - Vice Pres,,REP,Donald J. Trump and JD Vance,1816,763,158,34,861
+Talbot,004-001,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,12,8,2,0,2
+Talbot,004-001,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,7,3,1,0,3
+Talbot,004-001,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",31,10,6,1,14
+Talbot,004-001,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,1,1,0,0,0
+Talbot,004-001,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,UNA,Peter Sonski,1,0,0,0,1
+Talbot,004-001,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,,Other Write-Ins,11,1,5,0,5
+Talbot,004-001,U.S. Senator,,DEM,Angela Alsobrooks,529,195,153,12,169
+Talbot,004-001,U.S. Senator,,REP,Larry Hogan,1944,784,230,37,893
+Talbot,004-001,U.S. Senator,,LIB,Mike Scott,117,47,9,1,60
+Talbot,004-001,U.S. Senator,,OTC,Patrick J. Burke,2,2,0,0,0
+Talbot,004-001,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Talbot,004-001,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Talbot,004-001,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Talbot,004-001,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Talbot,004-001,U.S. Senator,,,Other Write-Ins,7,3,3,0,1
+Talbot,004-001,U.S. Congress,01,DEM,"Blane H. Miller, III",683,245,199,16,223
+Talbot,004-001,U.S. Congress,01,REP,Andy Harris,1822,759,178,34,851
+Talbot,004-001,U.S. Congress,01,LIB,Joshua W. O'Brien,61,19,9,1,32
+Talbot,004-001,U.S. Congress,01,,Other Write-Ins,4,1,2,0,1
+Talbot,004-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,1754,689,269,39,757
+Talbot,004-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,460,187,50,7,216
+Talbot,004-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,1704,657,260,39,748
+Talbot,004-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,472,204,51,7,210
+Talbot,004-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,1675,650,263,38,724
+Talbot,004-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,496,207,49,8,232
+Talbot,004-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,1797,693,281,38,785
+Talbot,004-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,465,199,55,8,203
+Talbot,005-001,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,330,90,105,15,120
+Talbot,005-001,President - Vice Pres,,REP,Donald J. Trump and JD Vance,284,95,18,8,163
+Talbot,005-001,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,4,1,0,0,3
+Talbot,005-001,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,2,0,0,0,2
+Talbot,005-001,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",3,0,0,0,3
+Talbot,005-001,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,,Other Write-Ins,4,2,1,0,1
+Talbot,005-001,U.S. Senator,,DEM,Angela Alsobrooks,275,84,87,11,93
+Talbot,005-001,U.S. Senator,,REP,Larry Hogan,337,99,36,12,190
+Talbot,005-001,U.S. Senator,,LIB,Mike Scott,11,2,1,0,8
+Talbot,005-001,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Talbot,005-001,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Talbot,005-001,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Talbot,005-001,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Talbot,005-001,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Talbot,005-001,U.S. Senator,,,Other Write-Ins,0,0,0,0,0
+Talbot,005-001,U.S. Congress,01,DEM,"Blane H. Miller, III",301,85,97,11,108
+Talbot,005-001,U.S. Congress,01,REP,Andy Harris,305,98,25,9,173
+Talbot,005-001,U.S. Congress,01,LIB,Joshua W. O'Brien,12,3,1,1,7
+Talbot,005-001,U.S. Congress,01,,Other Write-Ins,1,1,0,0,0
+Talbot,005-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,467,141,97,16,213
+Talbot,005-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,78,26,8,1,43
+Talbot,005-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,445,137,93,15,200
+Talbot,005-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,87,25,9,1,52
+Talbot,005-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,449,134,98,14,203
+Talbot,005-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,84,28,6,2,48
+Talbot,005-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,458,133,99,12,214
+Talbot,005-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,90,31,9,5,45
+Talbot,005-002,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,253,54,102,9,88
+Talbot,005-002,President - Vice Pres,,REP,Donald J. Trump and JD Vance,388,70,36,7,275
+Talbot,005-002,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,2,1,0,1,0
+Talbot,005-002,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,6,0,3,0,3
+Talbot,005-002,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",2,0,0,0,2
+Talbot,005-002,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,,Other Write-Ins,7,3,1,0,3
+Talbot,005-002,U.S. Senator,,DEM,Angela Alsobrooks,193,42,78,6,67
+Talbot,005-002,U.S. Senator,,REP,Larry Hogan,443,80,61,12,290
+Talbot,005-002,U.S. Senator,,LIB,Mike Scott,19,6,2,0,11
+Talbot,005-002,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Talbot,005-002,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Talbot,005-002,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Talbot,005-002,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Talbot,005-002,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Talbot,005-002,U.S. Senator,,,Other Write-Ins,2,0,0,0,2
+Talbot,005-002,U.S. Congress,01,DEM,"Blane H. Miller, III",227,53,90,8,76
+Talbot,005-002,U.S. Congress,01,REP,Andy Harris,409,73,46,7,283
+Talbot,005-002,U.S. Congress,01,LIB,Joshua W. O'Brien,14,2,4,3,5
+Talbot,005-002,U.S. Congress,01,,Other Write-Ins,2,0,0,0,2
+Talbot,005-002,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,425,78,92,15,240
+Talbot,005-002,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,125,32,21,2,70
+Talbot,005-002,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,436,83,95,16,242
+Talbot,005-002,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,113,28,17,1,67
+Talbot,005-002,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,425,76,94,16,239
+Talbot,005-002,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,116,35,16,1,64
+Talbot,005-002,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,438,77,96,15,250
+Talbot,005-002,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,120,37,17,2,64
+Talbot,001-001,Ballot Question 1,,,Yes,2788,1114,970,129,575
+Talbot,001-001,Ballot Question 1,,,No,1064,620,190,29,225
+Talbot,001-001,Ballot Question A,,,Yes,2225,986,732,85,422
+Talbot,001-001,Ballot Question A,,,No,1526,729,395,42,360
+Talbot,001-002,Ballot Question 1,,,Yes,2788,1117,812,77,782
+Talbot,001-002,Ballot Question 1,,,No,1228,660,166,28,374
+Talbot,001-002,Ballot Question A,,,Yes,2074,887,582,57,548
+Talbot,001-002,Ballot Question A,,,No,1790,837,352,39,562
+Talbot,001-003,Ballot Question 1,,,Yes,1472,653,258,41,520
+Talbot,001-003,Ballot Question 1,,,No,617,315,54,13,235
+Talbot,001-003,Ballot Question A,,,Yes,994,487,153,23,331
+Talbot,001-003,Ballot Question A,,,No,1010,449,138,29,394
+Talbot,001-005,Ballot Question 1,,,Yes,1477,640,380,37,420
+Talbot,001-005,Ballot Question 1,,,No,915,547,83,18,267
+Talbot,001-005,Ballot Question A,,,Yes,1051,497,236,33,285
+Talbot,001-005,Ballot Question A,,,No,1243,643,208,21,371
+Talbot,002-001,Ballot Question 1,,,Yes,1402,419,486,36,461
+Talbot,002-001,Ballot Question 1,,,No,468,214,75,3,176
+Talbot,002-001,Ballot Question A,,,Yes,1016,339,335,23,319
+Talbot,002-001,Ballot Question A,,,No,803,278,205,14,306
+Talbot,002-002,Ballot Question 1,,,Yes,333,109,119,6,99
+Talbot,002-002,Ballot Question 1,,,No,180,85,20,3,72
+Talbot,002-002,Ballot Question A,,,Yes,247,101,78,4,64
+Talbot,002-002,Ballot Question A,,,No,252,88,59,5,100
+Talbot,002-003,Ballot Question 1,,,Yes,608,186,172,23,227
+Talbot,002-003,Ballot Question 1,,,No,285,138,37,1,109
+Talbot,002-003,Ballot Question A,,,Yes,455,166,126,13,150
+Talbot,002-003,Ballot Question A,,,No,420,154,80,11,175
+Talbot,003-001,Ballot Question 1,,,Yes,1179,366,259,31,523
+Talbot,003-001,Ballot Question 1,,,No,744,314,68,7,355
+Talbot,003-001,Ballot Question A,,,Yes,842,290,167,22,363
+Talbot,003-001,Ballot Question A,,,No,1036,372,153,14,497
+Talbot,003-003,Ballot Question 1,,,Yes,617,131,211,14,261
+Talbot,003-003,Ballot Question 1,,,No,244,121,29,3,91
+Talbot,003-003,Ballot Question A,,,Yes,488,137,154,11,186
+Talbot,003-003,Ballot Question A,,,No,359,109,78,6,166
+Talbot,004-001,Ballot Question 1,,,Yes,1465,508,284,36,637
+Talbot,004-001,Ballot Question 1,,,No,1064,499,93,14,458
+Talbot,004-001,Ballot Question A,,,Yes,1001,372,178,26,425
+Talbot,004-001,Ballot Question A,,,No,1465,613,186,24,642
+Talbot,005-001,Ballot Question 1,,,Yes,440,126,108,17,189
+Talbot,005-001,Ballot Question 1,,,No,169,57,13,2,97
+Talbot,005-001,Ballot Question A,,,Yes,293,97,71,9,116
+Talbot,005-001,Ballot Question A,,,No,311,87,49,10,165
+Talbot,005-002,Ballot Question 1,,,Yes,423,70,119,9,225
+Talbot,005-002,Ballot Question 1,,,No,221,56,18,7,140
+Talbot,005-002,Ballot Question A,,,Yes,282,63,73,8,138
+Talbot,005-002,Ballot Question A,,,No,353,62,62,8,221

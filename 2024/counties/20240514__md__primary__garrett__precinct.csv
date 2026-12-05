@@ -1,0 +1,1350 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Garrett,001-000,President - Vice Pres,06,DEM,Joe Biden,106,17,62,5,22
+Garrett,001-000,President - Vice Pres,06,DEM,Dean Phillips,3,1,1,0,1
+Garrett,001-000,President - Vice Pres,06,DEM,Marianne Williamson,0,0,0,0,0
+Garrett,001-000,President - Vice Pres,06,DEM,Uncommitted to any Presidential Candidate,18,1,3,0,14
+Garrett,001-000,U.S. Senator,,DEM,Angela Alsobrooks,19,5,7,1,6
+Garrett,001-000,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Garrett,001-000,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Garrett,001-000,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,1,0,0
+Garrett,001-000,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Garrett,001-000,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Garrett,001-000,U.S. Senator,,DEM,Joseph Perez,3,0,0,0,3
+Garrett,001-000,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Garrett,001-000,U.S. Senator,,DEM,David J. Trone,103,15,58,4,26
+Garrett,001-000,U.S. Senator,,DEM,Andrew Jaye Wildman,2,0,0,0,2
+Garrett,001-000,U.S. Congress,06,DEM,Peter Choharis,1,1,0,0,0
+Garrett,001-000,U.S. Congress,06,DEM,George Gluck,0,0,0,0,0
+Garrett,001-000,U.S. Congress,06,DEM,Geoffrey Grammer,2,0,0,0,2
+Garrett,001-000,U.S. Congress,06,DEM,Ashwani Jain,3,0,2,0,1
+Garrett,001-000,U.S. Congress,06,DEM,Lesley J. Lopez,1,0,0,0,1
+Garrett,001-000,U.S. Congress,06,DEM,Tekesha A. Martinez,6,0,4,0,2
+Garrett,001-000,U.S. Congress,06,DEM,April McClain Delaney,61,14,31,3,13
+Garrett,001-000,U.S. Congress,06,DEM,"Stephen R. McDow, II",1,0,1,0,0
+Garrett,001-000,U.S. Congress,06,DEM,Mohammad S. Mozumder,0,0,0,0,0
+Garrett,001-000,U.S. Congress,06,DEM,Adrian Petrus,0,0,0,0,0
+Garrett,001-000,U.S. Congress,06,DEM,Joel Rubin,0,0,0,0,0
+Garrett,001-000,U.S. Congress,06,DEM,Laurie-Anne Sayles,2,0,2,0,0
+Garrett,001-000,U.S. Congress,06,DEM,Joe Vogel,43,5,23,1,14
+Garrett,001-000,U.S. Congress,06,DEM,Destiny Drake West,2,0,1,0,1
+Garrett,001-000,U.S. Congress,06,DEM,"Kiambo ""Bo"" White",2,0,0,0,2
+Garrett,001-000,U.S. Congress,06,DEM,Altimont Mark Wilks,1,0,0,1,0
+Garrett,001-000,Judge Circuit Court,Garrett County Circuit Court 04,DEM,Justin N. Gregory,101,16,52,3,30
+Garrett,001-000,Democratic Delegates,06,DEM,Ata W. Ahmad (Uncommitted),10,2,3,0,5
+Garrett,001-000,Democratic Delegates,06,DEM,Haroon Akhtar (Uncommitted),8,1,2,0,5
+Garrett,001-000,Democratic Delegates,06,DEM,Ovais H. Bajwa (Uncommitted),10,1,3,0,6
+Garrett,001-000,Democratic Delegates,06,DEM,Donna S. Edwards (Biden),110,18,63,5,24
+Garrett,001-000,Democratic Delegates,06,DEM,Jessica Fitzwater (Biden),106,18,60,5,23
+Garrett,001-000,Democratic Delegates,06,DEM,Brian K. Grim (Biden),93,17,54,4,18
+Garrett,001-000,Democratic Delegates,06,DEM,Djawa Hall (Biden),79,15,48,4,12
+Garrett,001-000,Democratic Delegates,06,DEM,Karen Lewis Young (Biden),101,17,57,4,23
+Garrett,001-000,Democratic Delegates,06,DEM,Syeda N. Mehmooda (Uncommitted),18,1,5,0,12
+Garrett,001-000,Democratic Delegates,06,DEM,Samreen Nizami (Uncommitted),18,2,5,0,11
+Garrett,001-000,Democratic Delegates,06,DEM,Akhtar Ahmad Sheikh (Uncommitted),8,0,2,0,6
+Garrett,001-000,Democratic Delegates,06,DEM,Thomas G. Slater (Biden),90,15,54,4,17
+Garrett,002-000,President - Vice Pres,06,DEM,Joe Biden,62,5,22,2,33
+Garrett,002-000,President - Vice Pres,06,DEM,Dean Phillips,3,0,0,1,2
+Garrett,002-000,President - Vice Pres,06,DEM,Marianne Williamson,1,0,0,0,1
+Garrett,002-000,President - Vice Pres,06,DEM,Uncommitted to any Presidential Candidate,16,0,5,2,9
+Garrett,002-000,U.S. Senator,,DEM,Angela Alsobrooks,10,1,3,1,5
+Garrett,002-000,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",2,0,0,0,2
+Garrett,002-000,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Garrett,002-000,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Garrett,002-000,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Garrett,002-000,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Garrett,002-000,U.S. Senator,,DEM,Joseph Perez,1,0,0,0,1
+Garrett,002-000,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Garrett,002-000,U.S. Senator,,DEM,David J. Trone,70,5,24,4,37
+Garrett,002-000,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Garrett,002-000,U.S. Congress,06,DEM,Peter Choharis,0,0,0,0,0
+Garrett,002-000,U.S. Congress,06,DEM,George Gluck,0,0,0,0,0
+Garrett,002-000,U.S. Congress,06,DEM,Geoffrey Grammer,3,0,2,0,1
+Garrett,002-000,U.S. Congress,06,DEM,Ashwani Jain,2,1,0,0,1
+Garrett,002-000,U.S. Congress,06,DEM,Lesley J. Lopez,2,0,0,0,2
+Garrett,002-000,U.S. Congress,06,DEM,Tekesha A. Martinez,3,0,1,0,2
+Garrett,002-000,U.S. Congress,06,DEM,April McClain Delaney,39,2,14,3,20
+Garrett,002-000,U.S. Congress,06,DEM,"Stephen R. McDow, II",1,0,0,1,0
+Garrett,002-000,U.S. Congress,06,DEM,Mohammad S. Mozumder,0,0,0,0,0
+Garrett,002-000,U.S. Congress,06,DEM,Adrian Petrus,0,0,0,0,0
+Garrett,002-000,U.S. Congress,06,DEM,Joel Rubin,0,0,0,0,0
+Garrett,002-000,U.S. Congress,06,DEM,Laurie-Anne Sayles,0,0,0,0,0
+Garrett,002-000,U.S. Congress,06,DEM,Joe Vogel,26,3,8,1,14
+Garrett,002-000,U.S. Congress,06,DEM,Destiny Drake West,0,0,0,0,0
+Garrett,002-000,U.S. Congress,06,DEM,"Kiambo ""Bo"" White",1,0,0,0,1
+Garrett,002-000,U.S. Congress,06,DEM,Altimont Mark Wilks,1,0,0,0,1
+Garrett,002-000,Judge Circuit Court,Garrett County Circuit Court 04,DEM,Justin N. Gregory,64,3,18,1,42
+Garrett,002-000,Democratic Delegates,06,DEM,Ata W. Ahmad (Uncommitted),3,0,1,0,2
+Garrett,002-000,Democratic Delegates,06,DEM,Haroon Akhtar (Uncommitted),5,0,1,0,4
+Garrett,002-000,Democratic Delegates,06,DEM,Ovais H. Bajwa (Uncommitted),3,0,0,0,3
+Garrett,002-000,Democratic Delegates,06,DEM,Donna S. Edwards (Biden),69,6,24,2,37
+Garrett,002-000,Democratic Delegates,06,DEM,Jessica Fitzwater (Biden),61,4,23,2,32
+Garrett,002-000,Democratic Delegates,06,DEM,Brian K. Grim (Biden),52,3,20,2,27
+Garrett,002-000,Democratic Delegates,06,DEM,Djawa Hall (Biden),45,4,19,2,20
+Garrett,002-000,Democratic Delegates,06,DEM,Karen Lewis Young (Biden),59,4,22,2,31
+Garrett,002-000,Democratic Delegates,06,DEM,Syeda N. Mehmooda (Uncommitted),12,1,2,1,8
+Garrett,002-000,Democratic Delegates,06,DEM,Samreen Nizami (Uncommitted),10,1,2,1,6
+Garrett,002-000,Democratic Delegates,06,DEM,Akhtar Ahmad Sheikh (Uncommitted),2,0,0,0,2
+Garrett,002-000,Democratic Delegates,06,DEM,Thomas G. Slater (Biden),50,4,19,2,25
+Garrett,003-001,President - Vice Pres,06,DEM,Joe Biden,69,10,31,5,23
+Garrett,003-001,President - Vice Pres,06,DEM,Dean Phillips,1,1,0,0,0
+Garrett,003-001,President - Vice Pres,06,DEM,Marianne Williamson,1,0,0,0,1
+Garrett,003-001,President - Vice Pres,06,DEM,Uncommitted to any Presidential Candidate,7,1,1,1,4
+Garrett,003-001,U.S. Senator,,DEM,Angela Alsobrooks,16,2,7,1,6
+Garrett,003-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,1,0,0
+Garrett,003-001,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Garrett,003-001,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,1,0,0
+Garrett,003-001,U.S. Senator,,DEM,Scottie J. Griffin,1,0,0,0,1
+Garrett,003-001,U.S. Senator,,DEM,Robert K. Houton,3,0,1,0,2
+Garrett,003-001,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Garrett,003-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Garrett,003-001,U.S. Senator,,DEM,David J. Trone,50,10,18,4,18
+Garrett,003-001,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,0,0,1
+Garrett,003-001,U.S. Congress,06,DEM,Peter Choharis,1,1,0,0,0
+Garrett,003-001,U.S. Congress,06,DEM,George Gluck,0,0,0,0,0
+Garrett,003-001,U.S. Congress,06,DEM,Geoffrey Grammer,2,0,1,0,1
+Garrett,003-001,U.S. Congress,06,DEM,Ashwani Jain,0,0,0,0,0
+Garrett,003-001,U.S. Congress,06,DEM,Lesley J. Lopez,4,0,3,0,1
+Garrett,003-001,U.S. Congress,06,DEM,Tekesha A. Martinez,2,0,2,0,0
+Garrett,003-001,U.S. Congress,06,DEM,April McClain Delaney,34,5,12,5,12
+Garrett,003-001,U.S. Congress,06,DEM,"Stephen R. McDow, II",1,0,1,0,0
+Garrett,003-001,U.S. Congress,06,DEM,Mohammad S. Mozumder,1,0,1,0,0
+Garrett,003-001,U.S. Congress,06,DEM,Adrian Petrus,0,0,0,0,0
+Garrett,003-001,U.S. Congress,06,DEM,Joel Rubin,1,1,0,0,0
+Garrett,003-001,U.S. Congress,06,DEM,Laurie-Anne Sayles,1,0,1,0,0
+Garrett,003-001,U.S. Congress,06,DEM,Joe Vogel,22,5,4,0,13
+Garrett,003-001,U.S. Congress,06,DEM,Destiny Drake West,3,0,2,0,1
+Garrett,003-001,U.S. Congress,06,DEM,"Kiambo ""Bo"" White",0,0,0,0,0
+Garrett,003-001,U.S. Congress,06,DEM,Altimont Mark Wilks,0,0,0,0,0
+Garrett,003-001,Judge Circuit Court,Garrett County Circuit Court 04,DEM,Justin N. Gregory,62,11,22,5,24
+Garrett,003-001,Democratic Delegates,06,DEM,Ata W. Ahmad (Uncommitted),8,2,0,0,6
+Garrett,003-001,Democratic Delegates,06,DEM,Haroon Akhtar (Uncommitted),9,2,2,0,5
+Garrett,003-001,Democratic Delegates,06,DEM,Ovais H. Bajwa (Uncommitted),10,2,0,0,8
+Garrett,003-001,Democratic Delegates,06,DEM,Donna S. Edwards (Biden),61,12,22,5,22
+Garrett,003-001,Democratic Delegates,06,DEM,Jessica Fitzwater (Biden),58,12,21,4,21
+Garrett,003-001,Democratic Delegates,06,DEM,Brian K. Grim (Biden),54,9,21,5,19
+Garrett,003-001,Democratic Delegates,06,DEM,Djawa Hall (Biden),41,5,21,3,12
+Garrett,003-001,Democratic Delegates,06,DEM,Karen Lewis Young (Biden),49,8,19,3,19
+Garrett,003-001,Democratic Delegates,06,DEM,Syeda N. Mehmooda (Uncommitted),13,2,1,0,10
+Garrett,003-001,Democratic Delegates,06,DEM,Samreen Nizami (Uncommitted),8,1,1,0,6
+Garrett,003-001,Democratic Delegates,06,DEM,Akhtar Ahmad Sheikh (Uncommitted),5,1,1,0,3
+Garrett,003-001,Democratic Delegates,06,DEM,Thomas G. Slater (Biden),46,7,21,5,13
+Garrett,003-002,President - Vice Pres,06,DEM,Joe Biden,31,10,10,5,6
+Garrett,003-002,President - Vice Pres,06,DEM,Dean Phillips,2,0,0,1,1
+Garrett,003-002,President - Vice Pres,06,DEM,Marianne Williamson,1,1,0,0,0
+Garrett,003-002,President - Vice Pres,06,DEM,Uncommitted to any Presidential Candidate,6,6,0,0,0
+Garrett,003-002,U.S. Senator,,DEM,Angela Alsobrooks,7,1,3,1,2
+Garrett,003-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Garrett,003-002,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Garrett,003-002,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Garrett,003-002,U.S. Senator,,DEM,Scottie J. Griffin,2,2,0,0,0
+Garrett,003-002,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Garrett,003-002,U.S. Senator,,DEM,Joseph Perez,1,1,0,0,0
+Garrett,003-002,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Garrett,003-002,U.S. Senator,,DEM,David J. Trone,30,13,7,5,5
+Garrett,003-002,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Garrett,003-002,U.S. Congress,06,DEM,Peter Choharis,0,0,0,0,0
+Garrett,003-002,U.S. Congress,06,DEM,George Gluck,0,0,0,0,0
+Garrett,003-002,U.S. Congress,06,DEM,Geoffrey Grammer,1,1,0,0,0
+Garrett,003-002,U.S. Congress,06,DEM,Ashwani Jain,1,0,0,0,1
+Garrett,003-002,U.S. Congress,06,DEM,Lesley J. Lopez,1,0,1,0,0
+Garrett,003-002,U.S. Congress,06,DEM,Tekesha A. Martinez,3,0,2,1,0
+Garrett,003-002,U.S. Congress,06,DEM,April McClain Delaney,21,8,5,4,4
+Garrett,003-002,U.S. Congress,06,DEM,"Stephen R. McDow, II",0,0,0,0,0
+Garrett,003-002,U.S. Congress,06,DEM,Mohammad S. Mozumder,0,0,0,0,0
+Garrett,003-002,U.S. Congress,06,DEM,Adrian Petrus,0,0,0,0,0
+Garrett,003-002,U.S. Congress,06,DEM,Joel Rubin,0,0,0,0,0
+Garrett,003-002,U.S. Congress,06,DEM,Laurie-Anne Sayles,0,0,0,0,0
+Garrett,003-002,U.S. Congress,06,DEM,Joe Vogel,10,6,2,1,1
+Garrett,003-002,U.S. Congress,06,DEM,Destiny Drake West,0,0,0,0,0
+Garrett,003-002,U.S. Congress,06,DEM,"Kiambo ""Bo"" White",0,0,0,0,0
+Garrett,003-002,U.S. Congress,06,DEM,Altimont Mark Wilks,1,1,0,0,0
+Garrett,003-002,Judge Circuit Court,Garrett County Circuit Court 04,DEM,Justin N. Gregory,27,11,7,3,6
+Garrett,003-002,Democratic Delegates,06,DEM,Ata W. Ahmad (Uncommitted),2,1,0,0,1
+Garrett,003-002,Democratic Delegates,06,DEM,Haroon Akhtar (Uncommitted),2,1,0,0,1
+Garrett,003-002,Democratic Delegates,06,DEM,Ovais H. Bajwa (Uncommitted),0,0,0,0,0
+Garrett,003-002,Democratic Delegates,06,DEM,Donna S. Edwards (Biden),36,15,10,4,7
+Garrett,003-002,Democratic Delegates,06,DEM,Jessica Fitzwater (Biden),34,14,10,4,6
+Garrett,003-002,Democratic Delegates,06,DEM,Brian K. Grim (Biden),29,12,9,4,4
+Garrett,003-002,Democratic Delegates,06,DEM,Djawa Hall (Biden),26,8,9,4,5
+Garrett,003-002,Democratic Delegates,06,DEM,Karen Lewis Young (Biden),33,13,10,4,6
+Garrett,003-002,Democratic Delegates,06,DEM,Syeda N. Mehmooda (Uncommitted),9,5,1,0,3
+Garrett,003-002,Democratic Delegates,06,DEM,Samreen Nizami (Uncommitted),7,4,1,0,2
+Garrett,003-002,Democratic Delegates,06,DEM,Akhtar Ahmad Sheikh (Uncommitted),4,2,1,0,1
+Garrett,003-002,Democratic Delegates,06,DEM,Thomas G. Slater (Biden),24,8,9,4,3
+Garrett,004-000,President - Vice Pres,06,DEM,Joe Biden,7,0,4,0,3
+Garrett,004-000,President - Vice Pres,06,DEM,Dean Phillips,0,0,0,0,0
+Garrett,004-000,President - Vice Pres,06,DEM,Marianne Williamson,0,0,0,0,0
+Garrett,004-000,President - Vice Pres,06,DEM,Uncommitted to any Presidential Candidate,1,0,0,0,1
+Garrett,004-000,U.S. Senator,,DEM,Angela Alsobrooks,2,0,2,0,0
+Garrett,004-000,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Garrett,004-000,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Garrett,004-000,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Garrett,004-000,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Garrett,004-000,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Garrett,004-000,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Garrett,004-000,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Garrett,004-000,U.S. Senator,,DEM,David J. Trone,5,0,1,0,4
+Garrett,004-000,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Garrett,004-000,U.S. Congress,06,DEM,Peter Choharis,0,0,0,0,0
+Garrett,004-000,U.S. Congress,06,DEM,George Gluck,0,0,0,0,0
+Garrett,004-000,U.S. Congress,06,DEM,Geoffrey Grammer,2,0,2,0,0
+Garrett,004-000,U.S. Congress,06,DEM,Ashwani Jain,0,0,0,0,0
+Garrett,004-000,U.S. Congress,06,DEM,Lesley J. Lopez,0,0,0,0,0
+Garrett,004-000,U.S. Congress,06,DEM,Tekesha A. Martinez,0,0,0,0,0
+Garrett,004-000,U.S. Congress,06,DEM,April McClain Delaney,1,0,1,0,0
+Garrett,004-000,U.S. Congress,06,DEM,"Stephen R. McDow, II",0,0,0,0,0
+Garrett,004-000,U.S. Congress,06,DEM,Mohammad S. Mozumder,0,0,0,0,0
+Garrett,004-000,U.S. Congress,06,DEM,Adrian Petrus,0,0,0,0,0
+Garrett,004-000,U.S. Congress,06,DEM,Joel Rubin,0,0,0,0,0
+Garrett,004-000,U.S. Congress,06,DEM,Laurie-Anne Sayles,0,0,0,0,0
+Garrett,004-000,U.S. Congress,06,DEM,Joe Vogel,2,0,0,0,2
+Garrett,004-000,U.S. Congress,06,DEM,Destiny Drake West,0,0,0,0,0
+Garrett,004-000,U.S. Congress,06,DEM,"Kiambo ""Bo"" White",0,0,0,0,0
+Garrett,004-000,U.S. Congress,06,DEM,Altimont Mark Wilks,1,0,0,0,1
+Garrett,004-000,Judge Circuit Court,Garrett County Circuit Court 04,DEM,Justin N. Gregory,4,0,2,0,2
+Garrett,004-000,Democratic Delegates,06,DEM,Ata W. Ahmad (Uncommitted),0,0,0,0,0
+Garrett,004-000,Democratic Delegates,06,DEM,Haroon Akhtar (Uncommitted),0,0,0,0,0
+Garrett,004-000,Democratic Delegates,06,DEM,Ovais H. Bajwa (Uncommitted),0,0,0,0,0
+Garrett,004-000,Democratic Delegates,06,DEM,Donna S. Edwards (Biden),6,0,4,0,2
+Garrett,004-000,Democratic Delegates,06,DEM,Jessica Fitzwater (Biden),6,0,3,0,3
+Garrett,004-000,Democratic Delegates,06,DEM,Brian K. Grim (Biden),6,0,4,0,2
+Garrett,004-000,Democratic Delegates,06,DEM,Djawa Hall (Biden),5,0,3,0,2
+Garrett,004-000,Democratic Delegates,06,DEM,Karen Lewis Young (Biden),7,0,4,0,3
+Garrett,004-000,Democratic Delegates,06,DEM,Syeda N. Mehmooda (Uncommitted),0,0,0,0,0
+Garrett,004-000,Democratic Delegates,06,DEM,Samreen Nizami (Uncommitted),2,0,1,0,1
+Garrett,004-000,Democratic Delegates,06,DEM,Akhtar Ahmad Sheikh (Uncommitted),0,0,0,0,0
+Garrett,004-000,Democratic Delegates,06,DEM,Thomas G. Slater (Biden),6,0,3,0,3
+Garrett,005-000,President - Vice Pres,06,DEM,Joe Biden,83,14,29,5,35
+Garrett,005-000,President - Vice Pres,06,DEM,Dean Phillips,2,0,0,0,2
+Garrett,005-000,President - Vice Pres,06,DEM,Marianne Williamson,3,1,0,1,1
+Garrett,005-000,President - Vice Pres,06,DEM,Uncommitted to any Presidential Candidate,14,1,8,0,5
+Garrett,005-000,U.S. Senator,,DEM,Angela Alsobrooks,8,0,2,1,5
+Garrett,005-000,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,0,0,1
+Garrett,005-000,U.S. Senator,,DEM,Marcellus Crews,2,0,2,0,0
+Garrett,005-000,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Garrett,005-000,U.S. Senator,,DEM,Scottie J. Griffin,1,0,1,0,0
+Garrett,005-000,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Garrett,005-000,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Garrett,005-000,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Garrett,005-000,U.S. Senator,,DEM,David J. Trone,86,16,29,5,36
+Garrett,005-000,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Garrett,005-000,U.S. Congress,06,DEM,Peter Choharis,1,0,0,0,1
+Garrett,005-000,U.S. Congress,06,DEM,George Gluck,0,0,0,0,0
+Garrett,005-000,U.S. Congress,06,DEM,Geoffrey Grammer,0,0,0,0,0
+Garrett,005-000,U.S. Congress,06,DEM,Ashwani Jain,3,2,0,0,1
+Garrett,005-000,U.S. Congress,06,DEM,Lesley J. Lopez,2,0,1,0,1
+Garrett,005-000,U.S. Congress,06,DEM,Tekesha A. Martinez,0,0,0,0,0
+Garrett,005-000,U.S. Congress,06,DEM,April McClain Delaney,44,5,16,4,19
+Garrett,005-000,U.S. Congress,06,DEM,"Stephen R. McDow, II",2,0,1,0,1
+Garrett,005-000,U.S. Congress,06,DEM,Mohammad S. Mozumder,1,0,1,0,0
+Garrett,005-000,U.S. Congress,06,DEM,Adrian Petrus,1,0,0,0,1
+Garrett,005-000,U.S. Congress,06,DEM,Joel Rubin,1,1,0,0,0
+Garrett,005-000,U.S. Congress,06,DEM,Laurie-Anne Sayles,2,2,0,0,0
+Garrett,005-000,U.S. Congress,06,DEM,Joe Vogel,35,6,10,2,17
+Garrett,005-000,U.S. Congress,06,DEM,Destiny Drake West,5,0,3,0,2
+Garrett,005-000,U.S. Congress,06,DEM,"Kiambo ""Bo"" White",0,0,0,0,0
+Garrett,005-000,U.S. Congress,06,DEM,Altimont Mark Wilks,0,0,0,0,0
+Garrett,005-000,Judge Circuit Court,Garrett County Circuit Court 04,DEM,Justin N. Gregory,79,12,26,3,38
+Garrett,005-000,Democratic Delegates,06,DEM,Ata W. Ahmad (Uncommitted),7,2,1,0,4
+Garrett,005-000,Democratic Delegates,06,DEM,Haroon Akhtar (Uncommitted),7,1,1,0,5
+Garrett,005-000,Democratic Delegates,06,DEM,Ovais H. Bajwa (Uncommitted),11,2,2,0,7
+Garrett,005-000,Democratic Delegates,06,DEM,Donna S. Edwards (Biden),83,16,31,6,30
+Garrett,005-000,Democratic Delegates,06,DEM,Jessica Fitzwater (Biden),85,16,32,5,32
+Garrett,005-000,Democratic Delegates,06,DEM,Brian K. Grim (Biden),81,15,30,5,31
+Garrett,005-000,Democratic Delegates,06,DEM,Djawa Hall (Biden),61,13,23,5,20
+Garrett,005-000,Democratic Delegates,06,DEM,Karen Lewis Young (Biden),77,14,31,5,27
+Garrett,005-000,Democratic Delegates,06,DEM,Syeda N. Mehmooda (Uncommitted),15,1,2,0,12
+Garrett,005-000,Democratic Delegates,06,DEM,Samreen Nizami (Uncommitted),12,3,2,0,7
+Garrett,005-000,Democratic Delegates,06,DEM,Akhtar Ahmad Sheikh (Uncommitted),5,0,2,0,3
+Garrett,005-000,Democratic Delegates,06,DEM,Thomas G. Slater (Biden),68,12,29,5,22
+Garrett,006-000,President - Vice Pres,06,DEM,Joe Biden,132,16,66,4,46
+Garrett,006-000,President - Vice Pres,06,DEM,Dean Phillips,1,0,1,0,0
+Garrett,006-000,President - Vice Pres,06,DEM,Marianne Williamson,3,0,1,1,1
+Garrett,006-000,President - Vice Pres,06,DEM,Uncommitted to any Presidential Candidate,13,4,1,0,8
+Garrett,006-000,U.S. Senator,,DEM,Angela Alsobrooks,24,3,12,1,8
+Garrett,006-000,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Garrett,006-000,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Garrett,006-000,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,0,0,1
+Garrett,006-000,U.S. Senator,,DEM,Scottie J. Griffin,2,0,1,0,1
+Garrett,006-000,U.S. Senator,,DEM,Robert K. Houton,2,1,0,1,0
+Garrett,006-000,U.S. Senator,,DEM,Joseph Perez,1,0,0,1,0
+Garrett,006-000,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Garrett,006-000,U.S. Senator,,DEM,David J. Trone,116,16,54,2,44
+Garrett,006-000,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,1,0,0
+Garrett,006-000,U.S. Congress,06,DEM,Peter Choharis,2,0,1,0,1
+Garrett,006-000,U.S. Congress,06,DEM,George Gluck,0,0,0,0,0
+Garrett,006-000,U.S. Congress,06,DEM,Geoffrey Grammer,3,0,2,0,1
+Garrett,006-000,U.S. Congress,06,DEM,Ashwani Jain,10,1,4,0,5
+Garrett,006-000,U.S. Congress,06,DEM,Lesley J. Lopez,10,4,3,0,3
+Garrett,006-000,U.S. Congress,06,DEM,Tekesha A. Martinez,0,0,0,0,0
+Garrett,006-000,U.S. Congress,06,DEM,April McClain Delaney,60,6,35,4,15
+Garrett,006-000,U.S. Congress,06,DEM,"Stephen R. McDow, II",4,0,2,0,2
+Garrett,006-000,U.S. Congress,06,DEM,Mohammad S. Mozumder,0,0,0,0,0
+Garrett,006-000,U.S. Congress,06,DEM,Adrian Petrus,1,0,1,0,0
+Garrett,006-000,U.S. Congress,06,DEM,Joel Rubin,1,0,1,0,0
+Garrett,006-000,U.S. Congress,06,DEM,Laurie-Anne Sayles,3,0,2,0,1
+Garrett,006-000,U.S. Congress,06,DEM,Joe Vogel,45,9,13,0,23
+Garrett,006-000,U.S. Congress,06,DEM,Destiny Drake West,1,0,1,0,0
+Garrett,006-000,U.S. Congress,06,DEM,"Kiambo ""Bo"" White",4,0,0,1,3
+Garrett,006-000,U.S. Congress,06,DEM,Altimont Mark Wilks,0,0,0,0,0
+Garrett,006-000,Judge Circuit Court,Garrett County Circuit Court 04,DEM,Justin N. Gregory,114,16,48,5,45
+Garrett,006-000,Democratic Delegates,06,DEM,Ata W. Ahmad (Uncommitted),11,1,2,1,7
+Garrett,006-000,Democratic Delegates,06,DEM,Haroon Akhtar (Uncommitted),8,1,1,1,5
+Garrett,006-000,Democratic Delegates,06,DEM,Ovais H. Bajwa (Uncommitted),10,0,3,1,6
+Garrett,006-000,Democratic Delegates,06,DEM,Donna S. Edwards (Biden),121,13,63,4,41
+Garrett,006-000,Democratic Delegates,06,DEM,Jessica Fitzwater (Biden),121,15,61,4,41
+Garrett,006-000,Democratic Delegates,06,DEM,Brian K. Grim (Biden),106,11,56,4,35
+Garrett,006-000,Democratic Delegates,06,DEM,Djawa Hall (Biden),92,11,49,3,29
+Garrett,006-000,Democratic Delegates,06,DEM,Karen Lewis Young (Biden),112,13,58,4,37
+Garrett,006-000,Democratic Delegates,06,DEM,Syeda N. Mehmooda (Uncommitted),20,1,10,1,8
+Garrett,006-000,Democratic Delegates,06,DEM,Samreen Nizami (Uncommitted),16,0,8,1,7
+Garrett,006-000,Democratic Delegates,06,DEM,Akhtar Ahmad Sheikh (Uncommitted),9,0,3,1,5
+Garrett,006-000,Democratic Delegates,06,DEM,Thomas G. Slater (Biden),101,12,50,4,35
+Garrett,007-000,President - Vice Pres,06,DEM,Joe Biden,90,22,36,5,27
+Garrett,007-000,President - Vice Pres,06,DEM,Dean Phillips,3,2,0,0,1
+Garrett,007-000,President - Vice Pres,06,DEM,Marianne Williamson,3,0,2,0,1
+Garrett,007-000,President - Vice Pres,06,DEM,Uncommitted to any Presidential Candidate,13,4,3,0,6
+Garrett,007-000,U.S. Senator,,DEM,Angela Alsobrooks,9,1,4,1,3
+Garrett,007-000,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,1,0,0,0
+Garrett,007-000,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Garrett,007-000,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,1,0,0
+Garrett,007-000,U.S. Senator,,DEM,Scottie J. Griffin,2,1,0,0,1
+Garrett,007-000,U.S. Senator,,DEM,Robert K. Houton,1,1,0,0,0
+Garrett,007-000,U.S. Senator,,DEM,Joseph Perez,1,1,0,0,0
+Garrett,007-000,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Garrett,007-000,U.S. Senator,,DEM,David J. Trone,91,22,35,4,30
+Garrett,007-000,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Garrett,007-000,U.S. Congress,06,DEM,Peter Choharis,1,0,0,0,1
+Garrett,007-000,U.S. Congress,06,DEM,George Gluck,0,0,0,0,0
+Garrett,007-000,U.S. Congress,06,DEM,Geoffrey Grammer,1,1,0,0,0
+Garrett,007-000,U.S. Congress,06,DEM,Ashwani Jain,10,1,5,1,3
+Garrett,007-000,U.S. Congress,06,DEM,Lesley J. Lopez,3,0,1,0,2
+Garrett,007-000,U.S. Congress,06,DEM,Tekesha A. Martinez,3,0,0,0,3
+Garrett,007-000,U.S. Congress,06,DEM,April McClain Delaney,41,9,19,3,10
+Garrett,007-000,U.S. Congress,06,DEM,"Stephen R. McDow, II",1,0,0,0,1
+Garrett,007-000,U.S. Congress,06,DEM,Mohammad S. Mozumder,0,0,0,0,0
+Garrett,007-000,U.S. Congress,06,DEM,Adrian Petrus,0,0,0,0,0
+Garrett,007-000,U.S. Congress,06,DEM,Joel Rubin,3,2,1,0,0
+Garrett,007-000,U.S. Congress,06,DEM,Laurie-Anne Sayles,1,0,0,0,1
+Garrett,007-000,U.S. Congress,06,DEM,Joe Vogel,38,11,12,1,14
+Garrett,007-000,U.S. Congress,06,DEM,Destiny Drake West,1,1,0,0,0
+Garrett,007-000,U.S. Congress,06,DEM,"Kiambo ""Bo"" White",0,0,0,0,0
+Garrett,007-000,U.S. Congress,06,DEM,Altimont Mark Wilks,0,0,0,0,0
+Garrett,007-000,Judge Circuit Court,Garrett County Circuit Court 04,DEM,Justin N. Gregory,90,20,34,4,32
+Garrett,007-000,Democratic Delegates,06,DEM,Ata W. Ahmad (Uncommitted),8,2,3,0,3
+Garrett,007-000,Democratic Delegates,06,DEM,Haroon Akhtar (Uncommitted),11,2,3,0,6
+Garrett,007-000,Democratic Delegates,06,DEM,Ovais H. Bajwa (Uncommitted),8,2,3,0,3
+Garrett,007-000,Democratic Delegates,06,DEM,Donna S. Edwards (Biden),86,21,32,5,28
+Garrett,007-000,Democratic Delegates,06,DEM,Jessica Fitzwater (Biden),83,20,32,4,27
+Garrett,007-000,Democratic Delegates,06,DEM,Brian K. Grim (Biden),83,19,32,4,28
+Garrett,007-000,Democratic Delegates,06,DEM,Djawa Hall (Biden),61,15,24,4,18
+Garrett,007-000,Democratic Delegates,06,DEM,Karen Lewis Young (Biden),79,19,32,4,24
+Garrett,007-000,Democratic Delegates,06,DEM,Syeda N. Mehmooda (Uncommitted),12,2,3,0,7
+Garrett,007-000,Democratic Delegates,06,DEM,Samreen Nizami (Uncommitted),12,1,4,0,7
+Garrett,007-000,Democratic Delegates,06,DEM,Akhtar Ahmad Sheikh (Uncommitted),9,2,4,0,3
+Garrett,007-000,Democratic Delegates,06,DEM,Thomas G. Slater (Biden),75,18,30,4,23
+Garrett,008-001,President - Vice Pres,06,DEM,Joe Biden,6,1,4,0,1
+Garrett,008-001,President - Vice Pres,06,DEM,Dean Phillips,0,0,0,0,0
+Garrett,008-001,President - Vice Pres,06,DEM,Marianne Williamson,0,0,0,0,0
+Garrett,008-001,President - Vice Pres,06,DEM,Uncommitted to any Presidential Candidate,7,1,3,0,3
+Garrett,008-001,U.S. Senator,,DEM,Angela Alsobrooks,2,0,2,0,0
+Garrett,008-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,0,0,1
+Garrett,008-001,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Garrett,008-001,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Garrett,008-001,U.S. Senator,,DEM,Scottie J. Griffin,1,0,1,0,0
+Garrett,008-001,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Garrett,008-001,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Garrett,008-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Garrett,008-001,U.S. Senator,,DEM,David J. Trone,8,2,4,0,2
+Garrett,008-001,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Garrett,008-001,U.S. Congress,06,DEM,Peter Choharis,0,0,0,0,0
+Garrett,008-001,U.S. Congress,06,DEM,George Gluck,0,0,0,0,0
+Garrett,008-001,U.S. Congress,06,DEM,Geoffrey Grammer,0,0,0,0,0
+Garrett,008-001,U.S. Congress,06,DEM,Ashwani Jain,0,0,0,0,0
+Garrett,008-001,U.S. Congress,06,DEM,Lesley J. Lopez,1,0,1,0,0
+Garrett,008-001,U.S. Congress,06,DEM,Tekesha A. Martinez,0,0,0,0,0
+Garrett,008-001,U.S. Congress,06,DEM,April McClain Delaney,5,2,2,0,1
+Garrett,008-001,U.S. Congress,06,DEM,"Stephen R. McDow, II",1,0,0,0,1
+Garrett,008-001,U.S. Congress,06,DEM,Mohammad S. Mozumder,0,0,0,0,0
+Garrett,008-001,U.S. Congress,06,DEM,Adrian Petrus,0,0,0,0,0
+Garrett,008-001,U.S. Congress,06,DEM,Joel Rubin,0,0,0,0,0
+Garrett,008-001,U.S. Congress,06,DEM,Laurie-Anne Sayles,0,0,0,0,0
+Garrett,008-001,U.S. Congress,06,DEM,Joe Vogel,2,0,2,0,0
+Garrett,008-001,U.S. Congress,06,DEM,Destiny Drake West,0,0,0,0,0
+Garrett,008-001,U.S. Congress,06,DEM,"Kiambo ""Bo"" White",1,0,0,0,1
+Garrett,008-001,U.S. Congress,06,DEM,Altimont Mark Wilks,0,0,0,0,0
+Garrett,008-001,Judge Circuit Court,Garrett County Circuit Court 04,DEM,Justin N. Gregory,9,1,5,0,3
+Garrett,008-001,Democratic Delegates,06,DEM,Ata W. Ahmad (Uncommitted),0,0,0,0,0
+Garrett,008-001,Democratic Delegates,06,DEM,Haroon Akhtar (Uncommitted),0,0,0,0,0
+Garrett,008-001,Democratic Delegates,06,DEM,Ovais H. Bajwa (Uncommitted),0,0,0,0,0
+Garrett,008-001,Democratic Delegates,06,DEM,Donna S. Edwards (Biden),7,1,5,0,1
+Garrett,008-001,Democratic Delegates,06,DEM,Jessica Fitzwater (Biden),7,1,5,0,1
+Garrett,008-001,Democratic Delegates,06,DEM,Brian K. Grim (Biden),6,1,4,0,1
+Garrett,008-001,Democratic Delegates,06,DEM,Djawa Hall (Biden),6,1,4,0,1
+Garrett,008-001,Democratic Delegates,06,DEM,Karen Lewis Young (Biden),7,1,5,0,1
+Garrett,008-001,Democratic Delegates,06,DEM,Syeda N. Mehmooda (Uncommitted),1,1,0,0,0
+Garrett,008-001,Democratic Delegates,06,DEM,Samreen Nizami (Uncommitted),0,0,0,0,0
+Garrett,008-001,Democratic Delegates,06,DEM,Akhtar Ahmad Sheikh (Uncommitted),1,0,0,0,1
+Garrett,008-001,Democratic Delegates,06,DEM,Thomas G. Slater (Biden),7,1,5,0,1
+Garrett,008-002,President - Vice Pres,06,DEM,Joe Biden,15,5,7,0,3
+Garrett,008-002,President - Vice Pres,06,DEM,Dean Phillips,1,0,0,0,1
+Garrett,008-002,President - Vice Pres,06,DEM,Marianne Williamson,1,0,1,0,0
+Garrett,008-002,President - Vice Pres,06,DEM,Uncommitted to any Presidential Candidate,3,0,2,0,1
+Garrett,008-002,U.S. Senator,,DEM,Angela Alsobrooks,3,0,3,0,0
+Garrett,008-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Garrett,008-002,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Garrett,008-002,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Garrett,008-002,U.S. Senator,,DEM,Scottie J. Griffin,1,0,0,0,1
+Garrett,008-002,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Garrett,008-002,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Garrett,008-002,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Garrett,008-002,U.S. Senator,,DEM,David J. Trone,15,5,6,0,4
+Garrett,008-002,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Garrett,008-002,U.S. Congress,06,DEM,Peter Choharis,0,0,0,0,0
+Garrett,008-002,U.S. Congress,06,DEM,George Gluck,0,0,0,0,0
+Garrett,008-002,U.S. Congress,06,DEM,Geoffrey Grammer,0,0,0,0,0
+Garrett,008-002,U.S. Congress,06,DEM,Ashwani Jain,0,0,0,0,0
+Garrett,008-002,U.S. Congress,06,DEM,Lesley J. Lopez,2,0,1,0,1
+Garrett,008-002,U.S. Congress,06,DEM,Tekesha A. Martinez,0,0,0,0,0
+Garrett,008-002,U.S. Congress,06,DEM,April McClain Delaney,10,3,6,0,1
+Garrett,008-002,U.S. Congress,06,DEM,"Stephen R. McDow, II",0,0,0,0,0
+Garrett,008-002,U.S. Congress,06,DEM,Mohammad S. Mozumder,0,0,0,0,0
+Garrett,008-002,U.S. Congress,06,DEM,Adrian Petrus,0,0,0,0,0
+Garrett,008-002,U.S. Congress,06,DEM,Joel Rubin,0,0,0,0,0
+Garrett,008-002,U.S. Congress,06,DEM,Laurie-Anne Sayles,0,0,0,0,0
+Garrett,008-002,U.S. Congress,06,DEM,Joe Vogel,6,2,2,0,2
+Garrett,008-002,U.S. Congress,06,DEM,Destiny Drake West,0,0,0,0,0
+Garrett,008-002,U.S. Congress,06,DEM,"Kiambo ""Bo"" White",1,0,0,0,1
+Garrett,008-002,U.S. Congress,06,DEM,Altimont Mark Wilks,0,0,0,0,0
+Garrett,008-002,Judge Circuit Court,Garrett County Circuit Court 04,DEM,Justin N. Gregory,13,4,6,0,3
+Garrett,008-002,Democratic Delegates,06,DEM,Ata W. Ahmad (Uncommitted),2,1,1,0,0
+Garrett,008-002,Democratic Delegates,06,DEM,Haroon Akhtar (Uncommitted),4,1,2,0,1
+Garrett,008-002,Democratic Delegates,06,DEM,Ovais H. Bajwa (Uncommitted),4,1,2,0,1
+Garrett,008-002,Democratic Delegates,06,DEM,Donna S. Edwards (Biden),15,4,7,0,4
+Garrett,008-002,Democratic Delegates,06,DEM,Jessica Fitzwater (Biden),14,4,6,0,4
+Garrett,008-002,Democratic Delegates,06,DEM,Brian K. Grim (Biden),15,5,6,0,4
+Garrett,008-002,Democratic Delegates,06,DEM,Djawa Hall (Biden),12,5,6,0,1
+Garrett,008-002,Democratic Delegates,06,DEM,Karen Lewis Young (Biden),13,4,7,0,2
+Garrett,008-002,Democratic Delegates,06,DEM,Syeda N. Mehmooda (Uncommitted),2,0,2,0,0
+Garrett,008-002,Democratic Delegates,06,DEM,Samreen Nizami (Uncommitted),2,0,2,0,0
+Garrett,008-002,Democratic Delegates,06,DEM,Akhtar Ahmad Sheikh (Uncommitted),1,0,1,0,0
+Garrett,008-002,Democratic Delegates,06,DEM,Thomas G. Slater (Biden),14,4,7,0,3
+Garrett,009-000,President - Vice Pres,06,DEM,Joe Biden,42,4,18,6,14
+Garrett,009-000,President - Vice Pres,06,DEM,Dean Phillips,1,0,0,0,1
+Garrett,009-000,President - Vice Pres,06,DEM,Marianne Williamson,2,0,1,0,1
+Garrett,009-000,President - Vice Pres,06,DEM,Uncommitted to any Presidential Candidate,10,0,3,0,7
+Garrett,009-000,U.S. Senator,,DEM,Angela Alsobrooks,6,0,3,1,2
+Garrett,009-000,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Garrett,009-000,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Garrett,009-000,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Garrett,009-000,U.S. Senator,,DEM,Scottie J. Griffin,1,0,0,0,1
+Garrett,009-000,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Garrett,009-000,U.S. Senator,,DEM,Joseph Perez,1,0,0,1,0
+Garrett,009-000,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Garrett,009-000,U.S. Senator,,DEM,David J. Trone,45,4,18,4,19
+Garrett,009-000,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Garrett,009-000,U.S. Congress,06,DEM,Peter Choharis,0,0,0,0,0
+Garrett,009-000,U.S. Congress,06,DEM,George Gluck,1,0,0,0,1
+Garrett,009-000,U.S. Congress,06,DEM,Geoffrey Grammer,1,0,0,0,1
+Garrett,009-000,U.S. Congress,06,DEM,Ashwani Jain,1,0,1,0,0
+Garrett,009-000,U.S. Congress,06,DEM,Lesley J. Lopez,0,0,0,0,0
+Garrett,009-000,U.S. Congress,06,DEM,Tekesha A. Martinez,0,0,0,0,0
+Garrett,009-000,U.S. Congress,06,DEM,April McClain Delaney,20,1,10,4,5
+Garrett,009-000,U.S. Congress,06,DEM,"Stephen R. McDow, II",1,1,0,0,0
+Garrett,009-000,U.S. Congress,06,DEM,Mohammad S. Mozumder,0,0,0,0,0
+Garrett,009-000,U.S. Congress,06,DEM,Adrian Petrus,0,0,0,0,0
+Garrett,009-000,U.S. Congress,06,DEM,Joel Rubin,1,0,0,0,1
+Garrett,009-000,U.S. Congress,06,DEM,Laurie-Anne Sayles,1,0,1,0,0
+Garrett,009-000,U.S. Congress,06,DEM,Joe Vogel,20,2,7,2,9
+Garrett,009-000,U.S. Congress,06,DEM,Destiny Drake West,1,0,0,0,1
+Garrett,009-000,U.S. Congress,06,DEM,"Kiambo ""Bo"" White",1,0,0,0,1
+Garrett,009-000,U.S. Congress,06,DEM,Altimont Mark Wilks,0,0,0,0,0
+Garrett,009-000,Judge Circuit Court,Garrett County Circuit Court 04,DEM,Justin N. Gregory,42,4,15,6,17
+Garrett,009-000,Democratic Delegates,06,DEM,Ata W. Ahmad (Uncommitted),3,1,0,1,1
+Garrett,009-000,Democratic Delegates,06,DEM,Haroon Akhtar (Uncommitted),4,1,0,1,2
+Garrett,009-000,Democratic Delegates,06,DEM,Ovais H. Bajwa (Uncommitted),4,1,0,1,2
+Garrett,009-000,Democratic Delegates,06,DEM,Donna S. Edwards (Biden),42,4,20,5,13
+Garrett,009-000,Democratic Delegates,06,DEM,Jessica Fitzwater (Biden),40,3,19,5,13
+Garrett,009-000,Democratic Delegates,06,DEM,Brian K. Grim (Biden),40,3,18,5,14
+Garrett,009-000,Democratic Delegates,06,DEM,Djawa Hall (Biden),29,2,11,6,10
+Garrett,009-000,Democratic Delegates,06,DEM,Karen Lewis Young (Biden),37,3,18,5,11
+Garrett,009-000,Democratic Delegates,06,DEM,Syeda N. Mehmooda (Uncommitted),5,0,1,1,3
+Garrett,009-000,Democratic Delegates,06,DEM,Samreen Nizami (Uncommitted),5,0,2,1,2
+Garrett,009-000,Democratic Delegates,06,DEM,Akhtar Ahmad Sheikh (Uncommitted),1,0,0,0,1
+Garrett,009-000,Democratic Delegates,06,DEM,Thomas G. Slater (Biden),36,3,19,5,9
+Garrett,010-000,President - Vice Pres,06,DEM,Joe Biden,85,10,46,5,24
+Garrett,010-000,President - Vice Pres,06,DEM,Dean Phillips,3,0,1,1,1
+Garrett,010-000,President - Vice Pres,06,DEM,Marianne Williamson,3,0,2,0,1
+Garrett,010-000,President - Vice Pres,06,DEM,Uncommitted to any Presidential Candidate,10,2,3,0,5
+Garrett,010-000,U.S. Senator,,DEM,Angela Alsobrooks,11,2,5,1,3
+Garrett,010-000,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Garrett,010-000,U.S. Senator,,DEM,Marcellus Crews,2,0,1,0,1
+Garrett,010-000,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,1,0,0
+Garrett,010-000,U.S. Senator,,DEM,Scottie J. Griffin,1,0,1,0,0
+Garrett,010-000,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Garrett,010-000,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Garrett,010-000,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Garrett,010-000,U.S. Senator,,DEM,David J. Trone,85,10,44,5,26
+Garrett,010-000,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,0,0,1
+Garrett,010-000,U.S. Congress,06,DEM,Peter Choharis,3,0,3,0,0
+Garrett,010-000,U.S. Congress,06,DEM,George Gluck,1,0,0,0,1
+Garrett,010-000,U.S. Congress,06,DEM,Geoffrey Grammer,1,0,0,0,1
+Garrett,010-000,U.S. Congress,06,DEM,Ashwani Jain,3,2,0,0,1
+Garrett,010-000,U.S. Congress,06,DEM,Lesley J. Lopez,1,0,0,0,1
+Garrett,010-000,U.S. Congress,06,DEM,Tekesha A. Martinez,2,0,2,0,0
+Garrett,010-000,U.S. Congress,06,DEM,April McClain Delaney,57,5,31,1,20
+Garrett,010-000,U.S. Congress,06,DEM,"Stephen R. McDow, II",0,0,0,0,0
+Garrett,010-000,U.S. Congress,06,DEM,Mohammad S. Mozumder,0,0,0,0,0
+Garrett,010-000,U.S. Congress,06,DEM,Adrian Petrus,1,0,1,0,0
+Garrett,010-000,U.S. Congress,06,DEM,Joel Rubin,1,0,1,0,0
+Garrett,010-000,U.S. Congress,06,DEM,Laurie-Anne Sayles,2,1,1,0,0
+Garrett,010-000,U.S. Congress,06,DEM,Joe Vogel,27,4,11,5,7
+Garrett,010-000,U.S. Congress,06,DEM,Destiny Drake West,0,0,0,0,0
+Garrett,010-000,U.S. Congress,06,DEM,"Kiambo ""Bo"" White",0,0,0,0,0
+Garrett,010-000,U.S. Congress,06,DEM,Altimont Mark Wilks,3,0,2,0,1
+Garrett,010-000,Judge Circuit Court,Garrett County Circuit Court 04,DEM,Justin N. Gregory,86,11,43,5,27
+Garrett,010-000,Democratic Delegates,06,DEM,Ata W. Ahmad (Uncommitted),6,0,2,1,3
+Garrett,010-000,Democratic Delegates,06,DEM,Haroon Akhtar (Uncommitted),6,0,2,1,3
+Garrett,010-000,Democratic Delegates,06,DEM,Ovais H. Bajwa (Uncommitted),6,0,2,1,3
+Garrett,010-000,Democratic Delegates,06,DEM,Donna S. Edwards (Biden),79,12,38,5,24
+Garrett,010-000,Democratic Delegates,06,DEM,Jessica Fitzwater (Biden),81,12,40,5,24
+Garrett,010-000,Democratic Delegates,06,DEM,Brian K. Grim (Biden),69,7,34,5,23
+Garrett,010-000,Democratic Delegates,06,DEM,Djawa Hall (Biden),57,3,29,5,20
+Garrett,010-000,Democratic Delegates,06,DEM,Karen Lewis Young (Biden),74,9,40,5,20
+Garrett,010-000,Democratic Delegates,06,DEM,Syeda N. Mehmooda (Uncommitted),11,3,3,1,4
+Garrett,010-000,Democratic Delegates,06,DEM,Samreen Nizami (Uncommitted),11,2,4,1,4
+Garrett,010-000,Democratic Delegates,06,DEM,Akhtar Ahmad Sheikh (Uncommitted),9,1,3,1,4
+Garrett,010-000,Democratic Delegates,06,DEM,Thomas G. Slater (Biden),72,8,38,5,21
+Garrett,011-000,President - Vice Pres,06,DEM,Joe Biden,3,1,1,0,1
+Garrett,011-000,President - Vice Pres,06,DEM,Dean Phillips,0,0,0,0,0
+Garrett,011-000,President - Vice Pres,06,DEM,Marianne Williamson,0,0,0,0,0
+Garrett,011-000,President - Vice Pres,06,DEM,Uncommitted to any Presidential Candidate,0,0,0,0,0
+Garrett,011-000,U.S. Senator,,DEM,Angela Alsobrooks,2,0,1,0,1
+Garrett,011-000,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Garrett,011-000,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Garrett,011-000,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Garrett,011-000,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Garrett,011-000,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Garrett,011-000,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Garrett,011-000,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Garrett,011-000,U.S. Senator,,DEM,David J. Trone,1,1,0,0,0
+Garrett,011-000,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Garrett,011-000,U.S. Congress,06,DEM,Peter Choharis,0,0,0,0,0
+Garrett,011-000,U.S. Congress,06,DEM,George Gluck,0,0,0,0,0
+Garrett,011-000,U.S. Congress,06,DEM,Geoffrey Grammer,0,0,0,0,0
+Garrett,011-000,U.S. Congress,06,DEM,Ashwani Jain,0,0,0,0,0
+Garrett,011-000,U.S. Congress,06,DEM,Lesley J. Lopez,0,0,0,0,0
+Garrett,011-000,U.S. Congress,06,DEM,Tekesha A. Martinez,0,0,0,0,0
+Garrett,011-000,U.S. Congress,06,DEM,April McClain Delaney,2,1,0,0,1
+Garrett,011-000,U.S. Congress,06,DEM,"Stephen R. McDow, II",0,0,0,0,0
+Garrett,011-000,U.S. Congress,06,DEM,Mohammad S. Mozumder,0,0,0,0,0
+Garrett,011-000,U.S. Congress,06,DEM,Adrian Petrus,0,0,0,0,0
+Garrett,011-000,U.S. Congress,06,DEM,Joel Rubin,0,0,0,0,0
+Garrett,011-000,U.S. Congress,06,DEM,Laurie-Anne Sayles,0,0,0,0,0
+Garrett,011-000,U.S. Congress,06,DEM,Joe Vogel,1,0,1,0,0
+Garrett,011-000,U.S. Congress,06,DEM,Destiny Drake West,0,0,0,0,0
+Garrett,011-000,U.S. Congress,06,DEM,"Kiambo ""Bo"" White",0,0,0,0,0
+Garrett,011-000,U.S. Congress,06,DEM,Altimont Mark Wilks,0,0,0,0,0
+Garrett,011-000,Judge Circuit Court,Garrett County Circuit Court 04,DEM,Justin N. Gregory,3,1,1,0,1
+Garrett,011-000,Democratic Delegates,06,DEM,Ata W. Ahmad (Uncommitted),0,0,0,0,0
+Garrett,011-000,Democratic Delegates,06,DEM,Haroon Akhtar (Uncommitted),0,0,0,0,0
+Garrett,011-000,Democratic Delegates,06,DEM,Ovais H. Bajwa (Uncommitted),0,0,0,0,0
+Garrett,011-000,Democratic Delegates,06,DEM,Donna S. Edwards (Biden),3,1,1,0,1
+Garrett,011-000,Democratic Delegates,06,DEM,Jessica Fitzwater (Biden),3,1,1,0,1
+Garrett,011-000,Democratic Delegates,06,DEM,Brian K. Grim (Biden),3,1,1,0,1
+Garrett,011-000,Democratic Delegates,06,DEM,Djawa Hall (Biden),3,1,1,0,1
+Garrett,011-000,Democratic Delegates,06,DEM,Karen Lewis Young (Biden),3,1,1,0,1
+Garrett,011-000,Democratic Delegates,06,DEM,Syeda N. Mehmooda (Uncommitted),0,0,0,0,0
+Garrett,011-000,Democratic Delegates,06,DEM,Samreen Nizami (Uncommitted),0,0,0,0,0
+Garrett,011-000,Democratic Delegates,06,DEM,Akhtar Ahmad Sheikh (Uncommitted),0,0,0,0,0
+Garrett,011-000,Democratic Delegates,06,DEM,Thomas G. Slater (Biden),3,1,1,0,1
+Garrett,012-000,President - Vice Pres,06,DEM,Joe Biden,24,4,9,5,6
+Garrett,012-000,President - Vice Pres,06,DEM,Dean Phillips,1,0,1,0,0
+Garrett,012-000,President - Vice Pres,06,DEM,Marianne Williamson,0,0,0,0,0
+Garrett,012-000,President - Vice Pres,06,DEM,Uncommitted to any Presidential Candidate,0,0,0,0,0
+Garrett,012-000,U.S. Senator,,DEM,Angela Alsobrooks,1,1,0,0,0
+Garrett,012-000,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Garrett,012-000,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Garrett,012-000,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Garrett,012-000,U.S. Senator,,DEM,Scottie J. Griffin,1,0,1,0,0
+Garrett,012-000,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Garrett,012-000,U.S. Senator,,DEM,Joseph Perez,1,0,1,0,0
+Garrett,012-000,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Garrett,012-000,U.S. Senator,,DEM,David J. Trone,22,3,8,5,6
+Garrett,012-000,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Garrett,012-000,U.S. Congress,06,DEM,Peter Choharis,0,0,0,0,0
+Garrett,012-000,U.S. Congress,06,DEM,George Gluck,1,0,1,0,0
+Garrett,012-000,U.S. Congress,06,DEM,Geoffrey Grammer,0,0,0,0,0
+Garrett,012-000,U.S. Congress,06,DEM,Ashwani Jain,0,0,0,0,0
+Garrett,012-000,U.S. Congress,06,DEM,Lesley J. Lopez,0,0,0,0,0
+Garrett,012-000,U.S. Congress,06,DEM,Tekesha A. Martinez,0,0,0,0,0
+Garrett,012-000,U.S. Congress,06,DEM,April McClain Delaney,5,3,0,1,1
+Garrett,012-000,U.S. Congress,06,DEM,"Stephen R. McDow, II",0,0,0,0,0
+Garrett,012-000,U.S. Congress,06,DEM,Mohammad S. Mozumder,0,0,0,0,0
+Garrett,012-000,U.S. Congress,06,DEM,Adrian Petrus,0,0,0,0,0
+Garrett,012-000,U.S. Congress,06,DEM,Joel Rubin,0,0,0,0,0
+Garrett,012-000,U.S. Congress,06,DEM,Laurie-Anne Sayles,0,0,0,0,0
+Garrett,012-000,U.S. Congress,06,DEM,Joe Vogel,13,1,3,4,5
+Garrett,012-000,U.S. Congress,06,DEM,Destiny Drake West,1,0,1,0,0
+Garrett,012-000,U.S. Congress,06,DEM,"Kiambo ""Bo"" White",0,0,0,0,0
+Garrett,012-000,U.S. Congress,06,DEM,Altimont Mark Wilks,0,0,0,0,0
+Garrett,012-000,Judge Circuit Court,Garrett County Circuit Court 04,DEM,Justin N. Gregory,19,3,6,5,5
+Garrett,012-000,Democratic Delegates,06,DEM,Ata W. Ahmad (Uncommitted),1,0,1,0,0
+Garrett,012-000,Democratic Delegates,06,DEM,Haroon Akhtar (Uncommitted),1,0,1,0,0
+Garrett,012-000,Democratic Delegates,06,DEM,Ovais H. Bajwa (Uncommitted),0,0,0,0,0
+Garrett,012-000,Democratic Delegates,06,DEM,Donna S. Edwards (Biden),21,4,7,5,5
+Garrett,012-000,Democratic Delegates,06,DEM,Jessica Fitzwater (Biden),21,4,7,5,5
+Garrett,012-000,Democratic Delegates,06,DEM,Brian K. Grim (Biden),20,4,7,4,5
+Garrett,012-000,Democratic Delegates,06,DEM,Djawa Hall (Biden),19,4,6,4,5
+Garrett,012-000,Democratic Delegates,06,DEM,Karen Lewis Young (Biden),21,4,7,5,5
+Garrett,012-000,Democratic Delegates,06,DEM,Syeda N. Mehmooda (Uncommitted),0,0,0,0,0
+Garrett,012-000,Democratic Delegates,06,DEM,Samreen Nizami (Uncommitted),0,0,0,0,0
+Garrett,012-000,Democratic Delegates,06,DEM,Akhtar Ahmad Sheikh (Uncommitted),1,0,1,0,0
+Garrett,012-000,Democratic Delegates,06,DEM,Thomas G. Slater (Biden),19,4,6,4,5
+Garrett,013-000,President - Vice Pres,06,DEM,Joe Biden,9,0,4,0,5
+Garrett,013-000,President - Vice Pres,06,DEM,Dean Phillips,1,0,0,0,1
+Garrett,013-000,President - Vice Pres,06,DEM,Marianne Williamson,1,0,0,0,1
+Garrett,013-000,President - Vice Pres,06,DEM,Uncommitted to any Presidential Candidate,11,0,4,0,7
+Garrett,013-000,U.S. Senator,,DEM,Angela Alsobrooks,0,0,0,0,0
+Garrett,013-000,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",3,0,0,0,3
+Garrett,013-000,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Garrett,013-000,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,1,0,0
+Garrett,013-000,U.S. Senator,,DEM,Scottie J. Griffin,1,0,0,0,1
+Garrett,013-000,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Garrett,013-000,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Garrett,013-000,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Garrett,013-000,U.S. Senator,,DEM,David J. Trone,17,0,7,0,10
+Garrett,013-000,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Garrett,013-000,U.S. Congress,06,DEM,Peter Choharis,0,0,0,0,0
+Garrett,013-000,U.S. Congress,06,DEM,George Gluck,0,0,0,0,0
+Garrett,013-000,U.S. Congress,06,DEM,Geoffrey Grammer,1,0,0,0,1
+Garrett,013-000,U.S. Congress,06,DEM,Ashwani Jain,0,0,0,0,0
+Garrett,013-000,U.S. Congress,06,DEM,Lesley J. Lopez,1,0,1,0,0
+Garrett,013-000,U.S. Congress,06,DEM,Tekesha A. Martinez,1,0,0,0,1
+Garrett,013-000,U.S. Congress,06,DEM,April McClain Delaney,9,0,7,0,2
+Garrett,013-000,U.S. Congress,06,DEM,"Stephen R. McDow, II",0,0,0,0,0
+Garrett,013-000,U.S. Congress,06,DEM,Mohammad S. Mozumder,0,0,0,0,0
+Garrett,013-000,U.S. Congress,06,DEM,Adrian Petrus,1,0,0,0,1
+Garrett,013-000,U.S. Congress,06,DEM,Joel Rubin,0,0,0,0,0
+Garrett,013-000,U.S. Congress,06,DEM,Laurie-Anne Sayles,0,0,0,0,0
+Garrett,013-000,U.S. Congress,06,DEM,Joe Vogel,8,0,0,0,8
+Garrett,013-000,U.S. Congress,06,DEM,Destiny Drake West,0,0,0,0,0
+Garrett,013-000,U.S. Congress,06,DEM,"Kiambo ""Bo"" White",0,0,0,0,0
+Garrett,013-000,U.S. Congress,06,DEM,Altimont Mark Wilks,0,0,0,0,0
+Garrett,013-000,Judge Circuit Court,Garrett County Circuit Court 04,DEM,Justin N. Gregory,18,0,5,0,13
+Garrett,013-000,Democratic Delegates,06,DEM,Ata W. Ahmad (Uncommitted),6,0,2,0,4
+Garrett,013-000,Democratic Delegates,06,DEM,Haroon Akhtar (Uncommitted),6,0,2,0,4
+Garrett,013-000,Democratic Delegates,06,DEM,Ovais H. Bajwa (Uncommitted),6,0,2,0,4
+Garrett,013-000,Democratic Delegates,06,DEM,Donna S. Edwards (Biden),12,0,4,0,8
+Garrett,013-000,Democratic Delegates,06,DEM,Jessica Fitzwater (Biden),11,0,4,0,7
+Garrett,013-000,Democratic Delegates,06,DEM,Brian K. Grim (Biden),11,0,4,0,7
+Garrett,013-000,Democratic Delegates,06,DEM,Djawa Hall (Biden),6,0,4,0,2
+Garrett,013-000,Democratic Delegates,06,DEM,Karen Lewis Young (Biden),9,0,4,0,5
+Garrett,013-000,Democratic Delegates,06,DEM,Syeda N. Mehmooda (Uncommitted),5,0,2,0,3
+Garrett,013-000,Democratic Delegates,06,DEM,Samreen Nizami (Uncommitted),5,0,2,0,3
+Garrett,013-000,Democratic Delegates,06,DEM,Akhtar Ahmad Sheikh (Uncommitted),4,0,2,0,2
+Garrett,013-000,Democratic Delegates,06,DEM,Thomas G. Slater (Biden),8,0,4,0,4
+Garrett,014-001,President - Vice Pres,06,DEM,Joe Biden,130,22,61,6,41
+Garrett,014-001,President - Vice Pres,06,DEM,Dean Phillips,2,1,0,0,1
+Garrett,014-001,President - Vice Pres,06,DEM,Marianne Williamson,3,0,2,0,1
+Garrett,014-001,President - Vice Pres,06,DEM,Uncommitted to any Presidential Candidate,17,2,7,1,7
+Garrett,014-001,U.S. Senator,,DEM,Angela Alsobrooks,15,3,7,1,4
+Garrett,014-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,1,0,0
+Garrett,014-001,U.S. Senator,,DEM,Marcellus Crews,2,0,0,0,2
+Garrett,014-001,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Garrett,014-001,U.S. Senator,,DEM,Scottie J. Griffin,2,0,0,0,2
+Garrett,014-001,U.S. Senator,,DEM,Robert K. Houton,1,1,0,0,0
+Garrett,014-001,U.S. Senator,,DEM,Joseph Perez,2,0,2,0,0
+Garrett,014-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Garrett,014-001,U.S. Senator,,DEM,David J. Trone,124,21,58,6,39
+Garrett,014-001,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,0,0,1
+Garrett,014-001,U.S. Congress,06,DEM,Peter Choharis,2,1,1,0,0
+Garrett,014-001,U.S. Congress,06,DEM,George Gluck,1,0,0,0,1
+Garrett,014-001,U.S. Congress,06,DEM,Geoffrey Grammer,0,0,0,0,0
+Garrett,014-001,U.S. Congress,06,DEM,Ashwani Jain,17,1,13,2,1
+Garrett,014-001,U.S. Congress,06,DEM,Lesley J. Lopez,2,1,0,0,1
+Garrett,014-001,U.S. Congress,06,DEM,Tekesha A. Martinez,5,0,4,0,1
+Garrett,014-001,U.S. Congress,06,DEM,April McClain Delaney,43,6,25,2,10
+Garrett,014-001,U.S. Congress,06,DEM,"Stephen R. McDow, II",1,0,0,0,1
+Garrett,014-001,U.S. Congress,06,DEM,Mohammad S. Mozumder,0,0,0,0,0
+Garrett,014-001,U.S. Congress,06,DEM,Adrian Petrus,0,0,0,0,0
+Garrett,014-001,U.S. Congress,06,DEM,Joel Rubin,3,0,1,0,2
+Garrett,014-001,U.S. Congress,06,DEM,Laurie-Anne Sayles,5,1,4,0,0
+Garrett,014-001,U.S. Congress,06,DEM,Joe Vogel,62,12,17,2,31
+Garrett,014-001,U.S. Congress,06,DEM,Destiny Drake West,2,1,1,0,0
+Garrett,014-001,U.S. Congress,06,DEM,"Kiambo ""Bo"" White",0,0,0,0,0
+Garrett,014-001,U.S. Congress,06,DEM,Altimont Mark Wilks,1,1,0,0,0
+Garrett,014-001,Judge Circuit Court,Garrett County Circuit Court 04,DEM,Justin N. Gregory,123,22,56,5,40
+Garrett,014-001,Democratic Delegates,06,DEM,Ata W. Ahmad (Uncommitted),13,2,3,0,8
+Garrett,014-001,Democratic Delegates,06,DEM,Haroon Akhtar (Uncommitted),6,2,1,0,3
+Garrett,014-001,Democratic Delegates,06,DEM,Ovais H. Bajwa (Uncommitted),9,1,2,0,6
+Garrett,014-001,Democratic Delegates,06,DEM,Donna S. Edwards (Biden),124,24,60,6,34
+Garrett,014-001,Democratic Delegates,06,DEM,Jessica Fitzwater (Biden),117,21,56,6,34
+Garrett,014-001,Democratic Delegates,06,DEM,Brian K. Grim (Biden),105,19,49,6,31
+Garrett,014-001,Democratic Delegates,06,DEM,Djawa Hall (Biden),95,17,50,4,24
+Garrett,014-001,Democratic Delegates,06,DEM,Karen Lewis Young (Biden),117,23,56,6,32
+Garrett,014-001,Democratic Delegates,06,DEM,Syeda N. Mehmooda (Uncommitted),18,2,5,0,11
+Garrett,014-001,Democratic Delegates,06,DEM,Samreen Nizami (Uncommitted),20,3,7,0,10
+Garrett,014-001,Democratic Delegates,06,DEM,Akhtar Ahmad Sheikh (Uncommitted),10,3,2,0,5
+Garrett,014-001,Democratic Delegates,06,DEM,Thomas G. Slater (Biden),96,19,49,6,22
+Garrett,014-002,President - Vice Pres,06,DEM,Joe Biden,39,4,19,2,14
+Garrett,014-002,President - Vice Pres,06,DEM,Dean Phillips,0,0,0,0,0
+Garrett,014-002,President - Vice Pres,06,DEM,Marianne Williamson,1,0,1,0,0
+Garrett,014-002,President - Vice Pres,06,DEM,Uncommitted to any Presidential Candidate,7,0,3,3,1
+Garrett,014-002,U.S. Senator,,DEM,Angela Alsobrooks,6,0,2,1,3
+Garrett,014-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Garrett,014-002,U.S. Senator,,DEM,Marcellus Crews,1,0,0,0,1
+Garrett,014-002,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,0,1,0
+Garrett,014-002,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Garrett,014-002,U.S. Senator,,DEM,Robert K. Houton,1,0,1,0,0
+Garrett,014-002,U.S. Senator,,DEM,Joseph Perez,1,0,0,0,1
+Garrett,014-002,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Garrett,014-002,U.S. Senator,,DEM,David J. Trone,36,4,20,3,9
+Garrett,014-002,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Garrett,014-002,U.S. Congress,06,DEM,Peter Choharis,1,0,0,0,1
+Garrett,014-002,U.S. Congress,06,DEM,George Gluck,0,0,0,0,0
+Garrett,014-002,U.S. Congress,06,DEM,Geoffrey Grammer,1,0,0,1,0
+Garrett,014-002,U.S. Congress,06,DEM,Ashwani Jain,0,0,0,0,0
+Garrett,014-002,U.S. Congress,06,DEM,Lesley J. Lopez,0,0,0,0,0
+Garrett,014-002,U.S. Congress,06,DEM,Tekesha A. Martinez,1,0,1,0,0
+Garrett,014-002,U.S. Congress,06,DEM,April McClain Delaney,23,3,12,3,5
+Garrett,014-002,U.S. Congress,06,DEM,"Stephen R. McDow, II",1,0,1,0,0
+Garrett,014-002,U.S. Congress,06,DEM,Mohammad S. Mozumder,0,0,0,0,0
+Garrett,014-002,U.S. Congress,06,DEM,Adrian Petrus,0,0,0,0,0
+Garrett,014-002,U.S. Congress,06,DEM,Joel Rubin,0,0,0,0,0
+Garrett,014-002,U.S. Congress,06,DEM,Laurie-Anne Sayles,0,0,0,0,0
+Garrett,014-002,U.S. Congress,06,DEM,Joe Vogel,18,1,9,1,7
+Garrett,014-002,U.S. Congress,06,DEM,Destiny Drake West,0,0,0,0,0
+Garrett,014-002,U.S. Congress,06,DEM,"Kiambo ""Bo"" White",0,0,0,0,0
+Garrett,014-002,U.S. Congress,06,DEM,Altimont Mark Wilks,0,0,0,0,0
+Garrett,014-002,Judge Circuit Court,Garrett County Circuit Court 04,DEM,Justin N. Gregory,38,2,16,5,15
+Garrett,014-002,Democratic Delegates,06,DEM,Ata W. Ahmad (Uncommitted),3,0,2,0,1
+Garrett,014-002,Democratic Delegates,06,DEM,Haroon Akhtar (Uncommitted),3,0,2,0,1
+Garrett,014-002,Democratic Delegates,06,DEM,Ovais H. Bajwa (Uncommitted),2,0,2,0,0
+Garrett,014-002,Democratic Delegates,06,DEM,Donna S. Edwards (Biden),37,4,18,4,11
+Garrett,014-002,Democratic Delegates,06,DEM,Jessica Fitzwater (Biden),37,4,17,4,12
+Garrett,014-002,Democratic Delegates,06,DEM,Brian K. Grim (Biden),33,4,15,4,10
+Garrett,014-002,Democratic Delegates,06,DEM,Djawa Hall (Biden),27,4,11,2,10
+Garrett,014-002,Democratic Delegates,06,DEM,Karen Lewis Young (Biden),37,4,18,4,11
+Garrett,014-002,Democratic Delegates,06,DEM,Syeda N. Mehmooda (Uncommitted),4,0,3,1,0
+Garrett,014-002,Democratic Delegates,06,DEM,Samreen Nizami (Uncommitted),4,0,4,0,0
+Garrett,014-002,Democratic Delegates,06,DEM,Akhtar Ahmad Sheikh (Uncommitted),2,0,2,0,0
+Garrett,014-002,Democratic Delegates,06,DEM,Thomas G. Slater (Biden),28,4,14,2,8
+Garrett,015-000,President - Vice Pres,06,DEM,Joe Biden,22,1,5,4,12
+Garrett,015-000,President - Vice Pres,06,DEM,Dean Phillips,0,0,0,0,0
+Garrett,015-000,President - Vice Pres,06,DEM,Marianne Williamson,2,0,0,0,2
+Garrett,015-000,President - Vice Pres,06,DEM,Uncommitted to any Presidential Candidate,6,0,1,1,4
+Garrett,015-000,U.S. Senator,,DEM,Angela Alsobrooks,1,0,0,0,1
+Garrett,015-000,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,0,0,1
+Garrett,015-000,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Garrett,015-000,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Garrett,015-000,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Garrett,015-000,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Garrett,015-000,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Garrett,015-000,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Garrett,015-000,U.S. Senator,,DEM,David J. Trone,28,1,6,5,16
+Garrett,015-000,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Garrett,015-000,U.S. Congress,06,DEM,Peter Choharis,0,0,0,0,0
+Garrett,015-000,U.S. Congress,06,DEM,George Gluck,0,0,0,0,0
+Garrett,015-000,U.S. Congress,06,DEM,Geoffrey Grammer,1,0,0,0,1
+Garrett,015-000,U.S. Congress,06,DEM,Ashwani Jain,1,0,0,0,1
+Garrett,015-000,U.S. Congress,06,DEM,Lesley J. Lopez,1,0,0,0,1
+Garrett,015-000,U.S. Congress,06,DEM,Tekesha A. Martinez,0,0,0,0,0
+Garrett,015-000,U.S. Congress,06,DEM,April McClain Delaney,20,1,5,4,10
+Garrett,015-000,U.S. Congress,06,DEM,"Stephen R. McDow, II",0,0,0,0,0
+Garrett,015-000,U.S. Congress,06,DEM,Mohammad S. Mozumder,0,0,0,0,0
+Garrett,015-000,U.S. Congress,06,DEM,Adrian Petrus,0,0,0,0,0
+Garrett,015-000,U.S. Congress,06,DEM,Joel Rubin,0,0,0,0,0
+Garrett,015-000,U.S. Congress,06,DEM,Laurie-Anne Sayles,0,0,0,0,0
+Garrett,015-000,U.S. Congress,06,DEM,Joe Vogel,7,0,1,1,5
+Garrett,015-000,U.S. Congress,06,DEM,Destiny Drake West,0,0,0,0,0
+Garrett,015-000,U.S. Congress,06,DEM,"Kiambo ""Bo"" White",0,0,0,0,0
+Garrett,015-000,U.S. Congress,06,DEM,Altimont Mark Wilks,0,0,0,0,0
+Garrett,015-000,Judge Circuit Court,Garrett County Circuit Court 04,DEM,Justin N. Gregory,24,1,5,5,13
+Garrett,015-000,Democratic Delegates,06,DEM,Ata W. Ahmad (Uncommitted),6,0,1,0,5
+Garrett,015-000,Democratic Delegates,06,DEM,Haroon Akhtar (Uncommitted),3,0,1,0,2
+Garrett,015-000,Democratic Delegates,06,DEM,Ovais H. Bajwa (Uncommitted),3,0,0,1,2
+Garrett,015-000,Democratic Delegates,06,DEM,Donna S. Edwards (Biden),24,1,6,3,14
+Garrett,015-000,Democratic Delegates,06,DEM,Jessica Fitzwater (Biden),22,1,6,3,12
+Garrett,015-000,Democratic Delegates,06,DEM,Brian K. Grim (Biden),19,0,6,3,10
+Garrett,015-000,Democratic Delegates,06,DEM,Djawa Hall (Biden),14,0,5,2,7
+Garrett,015-000,Democratic Delegates,06,DEM,Karen Lewis Young (Biden),21,1,5,3,12
+Garrett,015-000,Democratic Delegates,06,DEM,Syeda N. Mehmooda (Uncommitted),5,0,1,0,4
+Garrett,015-000,Democratic Delegates,06,DEM,Samreen Nizami (Uncommitted),5,0,0,0,5
+Garrett,015-000,Democratic Delegates,06,DEM,Akhtar Ahmad Sheikh (Uncommitted),2,0,0,0,2
+Garrett,015-000,Democratic Delegates,06,DEM,Thomas G. Slater (Biden),20,1,5,3,11
+Garrett,016-000,President - Vice Pres,06,DEM,Joe Biden,103,28,47,3,25
+Garrett,016-000,President - Vice Pres,06,DEM,Dean Phillips,3,1,1,0,1
+Garrett,016-000,President - Vice Pres,06,DEM,Marianne Williamson,2,0,1,1,0
+Garrett,016-000,President - Vice Pres,06,DEM,Uncommitted to any Presidential Candidate,19,4,5,2,8
+Garrett,016-000,U.S. Senator,,DEM,Angela Alsobrooks,24,8,7,0,9
+Garrett,016-000,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,0,0,1
+Garrett,016-000,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Garrett,016-000,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Garrett,016-000,U.S. Senator,,DEM,Scottie J. Griffin,1,0,0,0,1
+Garrett,016-000,U.S. Senator,,DEM,Robert K. Houton,1,0,0,0,1
+Garrett,016-000,U.S. Senator,,DEM,Joseph Perez,4,1,1,1,1
+Garrett,016-000,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Garrett,016-000,U.S. Senator,,DEM,David J. Trone,97,24,47,4,22
+Garrett,016-000,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,0,1,0
+Garrett,016-000,U.S. Congress,06,DEM,Peter Choharis,0,0,0,0,0
+Garrett,016-000,U.S. Congress,06,DEM,George Gluck,0,0,0,0,0
+Garrett,016-000,U.S. Congress,06,DEM,Geoffrey Grammer,0,0,0,0,0
+Garrett,016-000,U.S. Congress,06,DEM,Ashwani Jain,8,0,6,0,2
+Garrett,016-000,U.S. Congress,06,DEM,Lesley J. Lopez,4,1,0,1,2
+Garrett,016-000,U.S. Congress,06,DEM,Tekesha A. Martinez,0,0,0,0,0
+Garrett,016-000,U.S. Congress,06,DEM,April McClain Delaney,46,10,23,2,11
+Garrett,016-000,U.S. Congress,06,DEM,"Stephen R. McDow, II",1,0,1,0,0
+Garrett,016-000,U.S. Congress,06,DEM,Mohammad S. Mozumder,0,0,0,0,0
+Garrett,016-000,U.S. Congress,06,DEM,Adrian Petrus,0,0,0,0,0
+Garrett,016-000,U.S. Congress,06,DEM,Joel Rubin,1,0,0,0,1
+Garrett,016-000,U.S. Congress,06,DEM,Laurie-Anne Sayles,1,0,1,0,0
+Garrett,016-000,U.S. Congress,06,DEM,Joe Vogel,59,20,21,1,17
+Garrett,016-000,U.S. Congress,06,DEM,Destiny Drake West,2,1,0,0,1
+Garrett,016-000,U.S. Congress,06,DEM,"Kiambo ""Bo"" White",3,0,1,1,1
+Garrett,016-000,U.S. Congress,06,DEM,Altimont Mark Wilks,0,0,0,0,0
+Garrett,016-000,Judge Circuit Court,Garrett County Circuit Court 04,DEM,Justin N. Gregory,105,29,47,5,24
+Garrett,016-000,Democratic Delegates,06,DEM,Ata W. Ahmad (Uncommitted),12,3,5,0,4
+Garrett,016-000,Democratic Delegates,06,DEM,Haroon Akhtar (Uncommitted),8,1,3,0,4
+Garrett,016-000,Democratic Delegates,06,DEM,Ovais H. Bajwa (Uncommitted),7,2,3,0,2
+Garrett,016-000,Democratic Delegates,06,DEM,Donna S. Edwards (Biden),100,26,48,4,22
+Garrett,016-000,Democratic Delegates,06,DEM,Jessica Fitzwater (Biden),100,28,47,3,22
+Garrett,016-000,Democratic Delegates,06,DEM,Brian K. Grim (Biden),89,24,42,3,20
+Garrett,016-000,Democratic Delegates,06,DEM,Djawa Hall (Biden),74,21,38,2,13
+Garrett,016-000,Democratic Delegates,06,DEM,Karen Lewis Young (Biden),92,24,44,3,21
+Garrett,016-000,Democratic Delegates,06,DEM,Syeda N. Mehmooda (Uncommitted),23,3,13,1,6
+Garrett,016-000,Democratic Delegates,06,DEM,Samreen Nizami (Uncommitted),17,5,8,0,4
+Garrett,016-000,Democratic Delegates,06,DEM,Akhtar Ahmad Sheikh (Uncommitted),6,1,1,0,4
+Garrett,016-000,Democratic Delegates,06,DEM,Thomas G. Slater (Biden),86,25,40,2,19
+Garrett,001-000,President - Vice Pres,06,REP,Nikki R. Haley,57,7,11,2,37
+Garrett,001-000,President - Vice Pres,06,REP,Donald J. Trump,266,53,28,8,177
+Garrett,001-000,U.S. Senator,,REP,Moe H. Barakat,2,1,0,0,1
+Garrett,001-000,U.S. Senator,,REP,Chris Chaffee,14,0,3,0,11
+Garrett,001-000,U.S. Senator,,REP,Robin Ficker,122,26,7,2,87
+Garrett,001-000,U.S. Senator,,REP,Lorie R. Friend,26,5,4,0,17
+Garrett,001-000,U.S. Senator,,REP,Larry Hogan,154,27,24,8,95
+Garrett,001-000,U.S. Senator,,REP,John A. Myrick,4,2,1,0,1
+Garrett,001-000,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Garrett,001-000,U.S. Congress,06,REP,Dan Cox,101,15,10,1,75
+Garrett,001-000,U.S. Congress,06,REP,Chris Hyser,3,0,0,0,3
+Garrett,001-000,U.S. Congress,06,REP,Neil C. Parrott,154,36,20,7,91
+Garrett,001-000,U.S. Congress,06,REP,Todd A. Puglisi,5,0,3,0,2
+Garrett,001-000,U.S. Congress,06,REP,Mariela Roca,35,8,3,0,24
+Garrett,001-000,U.S. Congress,06,REP,Tom Royals,12,2,0,0,10
+Garrett,001-000,U.S. Congress,06,REP,Brenda J. Thiam,1,0,0,0,1
+Garrett,001-000,Judge Circuit Court,Garrett County Circuit Court 04,REP,Justin N. Gregory,284,53,35,6,190
+Garrett,001-000,REP Delegates,06,REP,Barrie S. Ciliberti (Trump),231,48,25,6,152
+Garrett,001-000,REP Delegates,06,REP,Jerry DeWolf (Trump),234,48,25,7,154
+Garrett,001-000,REP Delegates,06,REP,Derek J. Harvey (Trump),246,52,28,4,162
+Garrett,001-000,REP Delegates,06,REP,"Robert Vincent Johnson, II (Haley)",46,3,8,2,33
+Garrett,001-000,REP Delegates,06,REP,Seth Schwartz (Haley),50,4,10,2,34
+Garrett,001-000,REP Delegates,06,REP,Jim Shalleck (Haley),47,5,8,2,32
+Garrett,001-000,REP Alternates,06,REP,Joeylynn Hough (Trump),232,47,25,7,153
+Garrett,001-000,REP Alternates,06,REP,Matthew E. Iager (Haley),57,8,10,4,35
+Garrett,001-000,REP Alternates,06,REP,Randy Leatherman (Trump),233,47,28,6,152
+Garrett,001-000,REP Alternates,06,REP,Brian P. Sweeney (Haley),52,6,10,2,34
+Garrett,001-000,REP Alternates,06,REP,Seth Edward Wilson (Trump),231,44,25,4,158
+Garrett,002-000,President - Vice Pres,06,REP,Nikki R. Haley,26,3,8,1,14
+Garrett,002-000,President - Vice Pres,06,REP,Donald J. Trump,208,21,21,4,162
+Garrett,002-000,U.S. Senator,,REP,Moe H. Barakat,4,0,0,0,4
+Garrett,002-000,U.S. Senator,,REP,Chris Chaffee,12,0,0,0,12
+Garrett,002-000,U.S. Senator,,REP,Robin Ficker,101,14,7,0,80
+Garrett,002-000,U.S. Senator,,REP,Lorie R. Friend,20,1,3,1,15
+Garrett,002-000,U.S. Senator,,REP,Larry Hogan,85,9,15,4,57
+Garrett,002-000,U.S. Senator,,REP,John A. Myrick,6,0,2,0,4
+Garrett,002-000,U.S. Senator,,REP,Laban Y. Seyoum,1,0,1,0,0
+Garrett,002-000,U.S. Congress,06,REP,Dan Cox,68,6,7,0,55
+Garrett,002-000,U.S. Congress,06,REP,Chris Hyser,8,0,1,0,7
+Garrett,002-000,U.S. Congress,06,REP,Neil C. Parrott,110,12,12,3,83
+Garrett,002-000,U.S. Congress,06,REP,Todd A. Puglisi,1,0,0,0,1
+Garrett,002-000,U.S. Congress,06,REP,Mariela Roca,29,4,2,1,22
+Garrett,002-000,U.S. Congress,06,REP,Tom Royals,3,0,1,1,1
+Garrett,002-000,U.S. Congress,06,REP,Brenda J. Thiam,7,0,4,0,3
+Garrett,002-000,Judge Circuit Court,Garrett County Circuit Court 04,REP,Justin N. Gregory,189,17,19,3,150
+Garrett,002-000,REP Delegates,06,REP,Barrie S. Ciliberti (Trump),168,20,17,4,127
+Garrett,002-000,REP Delegates,06,REP,Jerry DeWolf (Trump),176,19,17,4,136
+Garrett,002-000,REP Delegates,06,REP,Derek J. Harvey (Trump),174,19,18,4,133
+Garrett,002-000,REP Delegates,06,REP,"Robert Vincent Johnson, II (Haley)",23,2,8,1,12
+Garrett,002-000,REP Delegates,06,REP,Seth Schwartz (Haley),27,1,8,1,17
+Garrett,002-000,REP Delegates,06,REP,Jim Shalleck (Haley),24,1,8,1,14
+Garrett,002-000,REP Alternates,06,REP,Joeylynn Hough (Trump),176,20,17,3,136
+Garrett,002-000,REP Alternates,06,REP,Matthew E. Iager (Haley),25,2,8,1,14
+Garrett,002-000,REP Alternates,06,REP,Randy Leatherman (Trump),176,19,20,3,134
+Garrett,002-000,REP Alternates,06,REP,Brian P. Sweeney (Haley),23,2,8,1,12
+Garrett,002-000,REP Alternates,06,REP,Seth Edward Wilson (Trump),171,19,18,3,131
+Garrett,003-001,President - Vice Pres,06,REP,Nikki R. Haley,26,9,8,2,7
+Garrett,003-001,President - Vice Pres,06,REP,Donald J. Trump,326,75,42,3,206
+Garrett,003-001,U.S. Senator,,REP,Moe H. Barakat,5,1,0,0,4
+Garrett,003-001,U.S. Senator,,REP,Chris Chaffee,15,2,2,0,11
+Garrett,003-001,U.S. Senator,,REP,Robin Ficker,150,45,17,1,87
+Garrett,003-001,U.S. Senator,,REP,Lorie R. Friend,40,3,6,1,30
+Garrett,003-001,U.S. Senator,,REP,Larry Hogan,136,31,24,4,77
+Garrett,003-001,U.S. Senator,,REP,John A. Myrick,4,0,2,0,2
+Garrett,003-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Garrett,003-001,U.S. Congress,06,REP,Dan Cox,95,20,13,0,62
+Garrett,003-001,U.S. Congress,06,REP,Chris Hyser,15,5,3,0,7
+Garrett,003-001,U.S. Congress,06,REP,Neil C. Parrott,174,41,21,6,106
+Garrett,003-001,U.S. Congress,06,REP,Todd A. Puglisi,1,1,0,0,0
+Garrett,003-001,U.S. Congress,06,REP,Mariela Roca,40,8,8,0,24
+Garrett,003-001,U.S. Congress,06,REP,Tom Royals,9,3,0,0,6
+Garrett,003-001,U.S. Congress,06,REP,Brenda J. Thiam,10,4,3,0,3
+Garrett,003-001,Judge Circuit Court,Garrett County Circuit Court 04,REP,Justin N. Gregory,299,72,42,6,179
+Garrett,003-001,REP Delegates,06,REP,Barrie S. Ciliberti (Trump),275,62,34,2,177
+Garrett,003-001,REP Delegates,06,REP,Jerry DeWolf (Trump),275,62,34,2,177
+Garrett,003-001,REP Delegates,06,REP,Derek J. Harvey (Trump),292,67,39,3,183
+Garrett,003-001,REP Delegates,06,REP,"Robert Vincent Johnson, II (Haley)",29,12,8,2,7
+Garrett,003-001,REP Delegates,06,REP,Seth Schwartz (Haley),25,9,7,2,7
+Garrett,003-001,REP Delegates,06,REP,Jim Shalleck (Haley),26,6,8,2,10
+Garrett,003-001,REP Alternates,06,REP,Joeylynn Hough (Trump),278,62,34,2,180
+Garrett,003-001,REP Alternates,06,REP,Matthew E. Iager (Haley),34,9,7,2,16
+Garrett,003-001,REP Alternates,06,REP,Randy Leatherman (Trump),279,67,36,2,174
+Garrett,003-001,REP Alternates,06,REP,Brian P. Sweeney (Haley),33,10,9,2,12
+Garrett,003-001,REP Alternates,06,REP,Seth Edward Wilson (Trump),269,63,36,3,167
+Garrett,003-002,President - Vice Pres,06,REP,Nikki R. Haley,11,2,4,1,4
+Garrett,003-002,President - Vice Pres,06,REP,Donald J. Trump,70,13,3,5,49
+Garrett,003-002,U.S. Senator,,REP,Moe H. Barakat,1,1,0,0,0
+Garrett,003-002,U.S. Senator,,REP,Chris Chaffee,5,0,1,2,2
+Garrett,003-002,U.S. Senator,,REP,Robin Ficker,34,10,0,1,23
+Garrett,003-002,U.S. Senator,,REP,Lorie R. Friend,5,0,0,1,4
+Garrett,003-002,U.S. Senator,,REP,Larry Hogan,33,4,7,1,21
+Garrett,003-002,U.S. Senator,,REP,John A. Myrick,2,0,1,1,0
+Garrett,003-002,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Garrett,003-002,U.S. Congress,06,REP,Dan Cox,22,6,1,0,15
+Garrett,003-002,U.S. Congress,06,REP,Chris Hyser,5,1,0,1,3
+Garrett,003-002,U.S. Congress,06,REP,Neil C. Parrott,34,5,1,1,27
+Garrett,003-002,U.S. Congress,06,REP,Todd A. Puglisi,2,0,1,1,0
+Garrett,003-002,U.S. Congress,06,REP,Mariela Roca,8,1,2,2,3
+Garrett,003-002,U.S. Congress,06,REP,Tom Royals,3,0,0,0,3
+Garrett,003-002,U.S. Congress,06,REP,Brenda J. Thiam,3,0,2,1,0
+Garrett,003-002,Judge Circuit Court,Garrett County Circuit Court 04,REP,Justin N. Gregory,74,13,5,6,50
+Garrett,003-002,REP Delegates,06,REP,Barrie S. Ciliberti (Trump),63,12,2,4,45
+Garrett,003-002,REP Delegates,06,REP,Jerry DeWolf (Trump),61,12,2,4,43
+Garrett,003-002,REP Delegates,06,REP,Derek J. Harvey (Trump),64,13,2,4,45
+Garrett,003-002,REP Delegates,06,REP,"Robert Vincent Johnson, II (Haley)",13,1,6,1,5
+Garrett,003-002,REP Delegates,06,REP,Seth Schwartz (Haley),11,1,6,1,3
+Garrett,003-002,REP Delegates,06,REP,Jim Shalleck (Haley),11,2,6,1,2
+Garrett,003-002,REP Alternates,06,REP,Joeylynn Hough (Trump),59,12,2,4,41
+Garrett,003-002,REP Alternates,06,REP,Matthew E. Iager (Haley),13,0,6,1,6
+Garrett,003-002,REP Alternates,06,REP,Randy Leatherman (Trump),63,12,2,3,46
+Garrett,003-002,REP Alternates,06,REP,Brian P. Sweeney (Haley),14,1,6,2,5
+Garrett,003-002,REP Alternates,06,REP,Seth Edward Wilson (Trump),60,12,3,4,41
+Garrett,004-000,President - Vice Pres,06,REP,Nikki R. Haley,9,0,4,1,4
+Garrett,004-000,President - Vice Pres,06,REP,Donald J. Trump,102,10,10,4,78
+Garrett,004-000,U.S. Senator,,REP,Moe H. Barakat,3,0,0,0,3
+Garrett,004-000,U.S. Senator,,REP,Chris Chaffee,6,0,0,0,6
+Garrett,004-000,U.S. Senator,,REP,Robin Ficker,54,5,3,2,44
+Garrett,004-000,U.S. Senator,,REP,Lorie R. Friend,6,0,1,1,4
+Garrett,004-000,U.S. Senator,,REP,Larry Hogan,40,4,10,2,24
+Garrett,004-000,U.S. Senator,,REP,John A. Myrick,1,1,0,0,0
+Garrett,004-000,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Garrett,004-000,U.S. Congress,06,REP,Dan Cox,37,5,4,1,27
+Garrett,004-000,U.S. Congress,06,REP,Chris Hyser,4,0,1,0,3
+Garrett,004-000,U.S. Congress,06,REP,Neil C. Parrott,49,5,7,3,34
+Garrett,004-000,U.S. Congress,06,REP,Todd A. Puglisi,0,0,0,0,0
+Garrett,004-000,U.S. Congress,06,REP,Mariela Roca,14,0,0,0,14
+Garrett,004-000,U.S. Congress,06,REP,Tom Royals,1,0,0,0,1
+Garrett,004-000,U.S. Congress,06,REP,Brenda J. Thiam,3,0,1,1,1
+Garrett,004-000,Judge Circuit Court,Garrett County Circuit Court 04,REP,Justin N. Gregory,96,7,12,5,72
+Garrett,004-000,REP Delegates,06,REP,Barrie S. Ciliberti (Trump),82,7,8,4,63
+Garrett,004-000,REP Delegates,06,REP,Jerry DeWolf (Trump),81,7,9,4,61
+Garrett,004-000,REP Delegates,06,REP,Derek J. Harvey (Trump),89,7,9,3,70
+Garrett,004-000,REP Delegates,06,REP,"Robert Vincent Johnson, II (Haley)",8,0,3,1,4
+Garrett,004-000,REP Delegates,06,REP,Seth Schwartz (Haley),7,0,3,1,3
+Garrett,004-000,REP Delegates,06,REP,Jim Shalleck (Haley),9,0,3,1,5
+Garrett,004-000,REP Alternates,06,REP,Joeylynn Hough (Trump),85,7,8,2,68
+Garrett,004-000,REP Alternates,06,REP,Matthew E. Iager (Haley),9,0,3,1,5
+Garrett,004-000,REP Alternates,06,REP,Randy Leatherman (Trump),84,7,10,4,63
+Garrett,004-000,REP Alternates,06,REP,Brian P. Sweeney (Haley),9,0,4,2,3
+Garrett,004-000,REP Alternates,06,REP,Seth Edward Wilson (Trump),86,7,10,4,65
+Garrett,005-000,President - Vice Pres,06,REP,Nikki R. Haley,44,4,14,2,24
+Garrett,005-000,President - Vice Pres,06,REP,Donald J. Trump,308,34,44,8,222
+Garrett,005-000,U.S. Senator,,REP,Moe H. Barakat,3,0,0,0,3
+Garrett,005-000,U.S. Senator,,REP,Chris Chaffee,19,1,5,0,13
+Garrett,005-000,U.S. Senator,,REP,Robin Ficker,138,15,17,2,104
+Garrett,005-000,U.S. Senator,,REP,Lorie R. Friend,15,2,1,0,12
+Garrett,005-000,U.S. Senator,,REP,Larry Hogan,173,18,37,8,110
+Garrett,005-000,U.S. Senator,,REP,John A. Myrick,3,1,0,0,2
+Garrett,005-000,U.S. Senator,,REP,Laban Y. Seyoum,1,0,0,0,1
+Garrett,005-000,U.S. Congress,06,REP,Dan Cox,123,16,13,4,90
+Garrett,005-000,U.S. Congress,06,REP,Chris Hyser,10,0,3,1,6
+Garrett,005-000,U.S. Congress,06,REP,Neil C. Parrott,151,9,29,2,111
+Garrett,005-000,U.S. Congress,06,REP,Todd A. Puglisi,0,0,0,0,0
+Garrett,005-000,U.S. Congress,06,REP,Mariela Roca,41,10,4,0,27
+Garrett,005-000,U.S. Congress,06,REP,Tom Royals,6,1,2,1,2
+Garrett,005-000,U.S. Congress,06,REP,Brenda J. Thiam,3,0,2,0,1
+Garrett,005-000,Judge Circuit Court,Garrett County Circuit Court 04,REP,Justin N. Gregory,315,36,49,9,221
+Garrett,005-000,REP Delegates,06,REP,Barrie S. Ciliberti (Trump),267,30,40,7,190
+Garrett,005-000,REP Delegates,06,REP,Jerry DeWolf (Trump),275,30,39,6,200
+Garrett,005-000,REP Delegates,06,REP,Derek J. Harvey (Trump),278,32,42,8,196
+Garrett,005-000,REP Delegates,06,REP,"Robert Vincent Johnson, II (Haley)",34,5,11,2,16
+Garrett,005-000,REP Delegates,06,REP,Seth Schwartz (Haley),43,6,11,2,24
+Garrett,005-000,REP Delegates,06,REP,Jim Shalleck (Haley),43,5,12,3,23
+Garrett,005-000,REP Alternates,06,REP,Joeylynn Hough (Trump),259,31,40,6,182
+Garrett,005-000,REP Alternates,06,REP,Matthew E. Iager (Haley),44,4,12,3,25
+Garrett,005-000,REP Alternates,06,REP,Randy Leatherman (Trump),267,31,40,8,188
+Garrett,005-000,REP Alternates,06,REP,Brian P. Sweeney (Haley),41,6,11,3,21
+Garrett,005-000,REP Alternates,06,REP,Seth Edward Wilson (Trump),250,31,41,4,174
+Garrett,006-000,President - Vice Pres,06,REP,Nikki R. Haley,56,9,19,1,27
+Garrett,006-000,President - Vice Pres,06,REP,Donald J. Trump,291,60,54,9,168
+Garrett,006-000,U.S. Senator,,REP,Moe H. Barakat,6,0,1,1,4
+Garrett,006-000,U.S. Senator,,REP,Chris Chaffee,13,2,5,0,6
+Garrett,006-000,U.S. Senator,,REP,Robin Ficker,129,32,13,3,81
+Garrett,006-000,U.S. Senator,,REP,Lorie R. Friend,48,9,11,1,27
+Garrett,006-000,U.S. Senator,,REP,Larry Hogan,138,25,41,2,70
+Garrett,006-000,U.S. Senator,,REP,John A. Myrick,9,1,3,1,4
+Garrett,006-000,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Garrett,006-000,U.S. Congress,06,REP,Dan Cox,115,25,23,2,65
+Garrett,006-000,U.S. Congress,06,REP,Chris Hyser,9,1,2,1,5
+Garrett,006-000,U.S. Congress,06,REP,Neil C. Parrott,151,31,24,3,93
+Garrett,006-000,U.S. Congress,06,REP,Todd A. Puglisi,2,0,1,0,1
+Garrett,006-000,U.S. Congress,06,REP,Mariela Roca,31,6,10,0,15
+Garrett,006-000,U.S. Congress,06,REP,Tom Royals,13,4,3,0,6
+Garrett,006-000,U.S. Congress,06,REP,Brenda J. Thiam,5,1,1,1,2
+Garrett,006-000,Judge Circuit Court,Garrett County Circuit Court 04,REP,Justin N. Gregory,299,62,59,5,173
+Garrett,006-000,REP Delegates,06,REP,Barrie S. Ciliberti (Trump),246,50,43,9,144
+Garrett,006-000,REP Delegates,06,REP,Jerry DeWolf (Trump),249,55,42,9,143
+Garrett,006-000,REP Delegates,06,REP,Derek J. Harvey (Trump),257,53,44,9,151
+Garrett,006-000,REP Delegates,06,REP,"Robert Vincent Johnson, II (Haley)",52,10,19,1,22
+Garrett,006-000,REP Delegates,06,REP,Seth Schwartz (Haley),56,10,19,1,26
+Garrett,006-000,REP Delegates,06,REP,Jim Shalleck (Haley),50,9,18,1,22
+Garrett,006-000,REP Alternates,06,REP,Joeylynn Hough (Trump),244,51,37,9,147
+Garrett,006-000,REP Alternates,06,REP,Matthew E. Iager (Haley),53,11,16,1,25
+Garrett,006-000,REP Alternates,06,REP,Randy Leatherman (Trump),251,52,40,9,150
+Garrett,006-000,REP Alternates,06,REP,Brian P. Sweeney (Haley),59,10,22,1,26
+Garrett,006-000,REP Alternates,06,REP,Seth Edward Wilson (Trump),245,49,38,9,149
+Garrett,007-000,President - Vice Pres,06,REP,Nikki R. Haley,53,17,19,1,16
+Garrett,007-000,President - Vice Pres,06,REP,Donald J. Trump,309,72,45,5,187
+Garrett,007-000,U.S. Senator,,REP,Moe H. Barakat,3,0,1,1,1
+Garrett,007-000,U.S. Senator,,REP,Chris Chaffee,10,1,1,0,8
+Garrett,007-000,U.S. Senator,,REP,Robin Ficker,144,33,16,1,94
+Garrett,007-000,U.S. Senator,,REP,Lorie R. Friend,32,8,3,1,20
+Garrett,007-000,U.S. Senator,,REP,Larry Hogan,168,48,40,3,77
+Garrett,007-000,U.S. Senator,,REP,John A. Myrick,4,1,2,0,1
+Garrett,007-000,U.S. Senator,,REP,Laban Y. Seyoum,1,0,1,0,0
+Garrett,007-000,U.S. Congress,06,REP,Dan Cox,104,27,18,3,56
+Garrett,007-000,U.S. Congress,06,REP,Chris Hyser,14,3,4,0,7
+Garrett,007-000,U.S. Congress,06,REP,Neil C. Parrott,171,43,21,2,105
+Garrett,007-000,U.S. Congress,06,REP,Todd A. Puglisi,6,1,0,1,4
+Garrett,007-000,U.S. Congress,06,REP,Mariela Roca,33,11,6,0,16
+Garrett,007-000,U.S. Congress,06,REP,Tom Royals,17,4,7,0,6
+Garrett,007-000,U.S. Congress,06,REP,Brenda J. Thiam,6,0,3,0,3
+Garrett,007-000,Judge Circuit Court,Garrett County Circuit Court 04,REP,Justin N. Gregory,329,86,56,6,181
+Garrett,007-000,REP Delegates,06,REP,Barrie S. Ciliberti (Trump),262,62,36,2,162
+Garrett,007-000,REP Delegates,06,REP,Jerry DeWolf (Trump),267,62,37,1,167
+Garrett,007-000,REP Delegates,06,REP,Derek J. Harvey (Trump),281,66,39,2,174
+Garrett,007-000,REP Delegates,06,REP,"Robert Vincent Johnson, II (Haley)",53,18,19,1,15
+Garrett,007-000,REP Delegates,06,REP,Seth Schwartz (Haley),54,21,19,1,13
+Garrett,007-000,REP Delegates,06,REP,Jim Shalleck (Haley),54,22,17,2,13
+Garrett,007-000,REP Alternates,06,REP,Joeylynn Hough (Trump),267,66,37,1,163
+Garrett,007-000,REP Alternates,06,REP,Matthew E. Iager (Haley),62,21,21,2,18
+Garrett,007-000,REP Alternates,06,REP,Randy Leatherman (Trump),272,64,38,2,168
+Garrett,007-000,REP Alternates,06,REP,Brian P. Sweeney (Haley),58,21,18,2,17
+Garrett,007-000,REP Alternates,06,REP,Seth Edward Wilson (Trump),253,64,34,1,154
+Garrett,008-001,President - Vice Pres,06,REP,Nikki R. Haley,13,1,6,0,6
+Garrett,008-001,President - Vice Pres,06,REP,Donald J. Trump,108,19,7,5,77
+Garrett,008-001,U.S. Senator,,REP,Moe H. Barakat,1,0,0,0,1
+Garrett,008-001,U.S. Senator,,REP,Chris Chaffee,4,0,0,0,4
+Garrett,008-001,U.S. Senator,,REP,Robin Ficker,58,10,4,1,43
+Garrett,008-001,U.S. Senator,,REP,Lorie R. Friend,15,5,1,1,8
+Garrett,008-001,U.S. Senator,,REP,Larry Hogan,41,3,10,3,25
+Garrett,008-001,U.S. Senator,,REP,John A. Myrick,1,1,0,0,0
+Garrett,008-001,U.S. Senator,,REP,Laban Y. Seyoum,2,0,0,0,2
+Garrett,008-001,U.S. Congress,06,REP,Dan Cox,41,12,0,1,28
+Garrett,008-001,U.S. Congress,06,REP,Chris Hyser,7,0,1,0,6
+Garrett,008-001,U.S. Congress,06,REP,Neil C. Parrott,53,5,8,3,37
+Garrett,008-001,U.S. Congress,06,REP,Todd A. Puglisi,0,0,0,0,0
+Garrett,008-001,U.S. Congress,06,REP,Mariela Roca,12,2,0,0,10
+Garrett,008-001,U.S. Congress,06,REP,Tom Royals,2,0,0,0,2
+Garrett,008-001,U.S. Congress,06,REP,Brenda J. Thiam,4,0,3,1,0
+Garrett,008-001,Judge Circuit Court,Garrett County Circuit Court 04,REP,Justin N. Gregory,109,18,12,4,75
+Garrett,008-001,REP Delegates,06,REP,Barrie S. Ciliberti (Trump),90,16,6,5,63
+Garrett,008-001,REP Delegates,06,REP,Jerry DeWolf (Trump),92,15,6,5,66
+Garrett,008-001,REP Delegates,06,REP,Derek J. Harvey (Trump),98,16,7,5,70
+Garrett,008-001,REP Delegates,06,REP,"Robert Vincent Johnson, II (Haley)",10,1,5,0,4
+Garrett,008-001,REP Delegates,06,REP,Seth Schwartz (Haley),11,2,5,0,4
+Garrett,008-001,REP Delegates,06,REP,Jim Shalleck (Haley),9,1,5,0,3
+Garrett,008-001,REP Alternates,06,REP,Joeylynn Hough (Trump),91,15,7,5,64
+Garrett,008-001,REP Alternates,06,REP,Matthew E. Iager (Haley),11,2,5,0,4
+Garrett,008-001,REP Alternates,06,REP,Randy Leatherman (Trump),94,16,7,5,66
+Garrett,008-001,REP Alternates,06,REP,Brian P. Sweeney (Haley),9,1,5,0,3
+Garrett,008-001,REP Alternates,06,REP,Seth Edward Wilson (Trump),89,14,7,4,64
+Garrett,008-002,President - Vice Pres,06,REP,Nikki R. Haley,12,2,1,0,9
+Garrett,008-002,President - Vice Pres,06,REP,Donald J. Trump,136,27,12,4,93
+Garrett,008-002,U.S. Senator,,REP,Moe H. Barakat,1,0,0,0,1
+Garrett,008-002,U.S. Senator,,REP,Chris Chaffee,3,0,0,1,2
+Garrett,008-002,U.S. Senator,,REP,Robin Ficker,89,20,5,1,63
+Garrett,008-002,U.S. Senator,,REP,Lorie R. Friend,8,0,1,1,6
+Garrett,008-002,U.S. Senator,,REP,Larry Hogan,46,8,8,2,28
+Garrett,008-002,U.S. Senator,,REP,John A. Myrick,2,1,0,0,1
+Garrett,008-002,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Garrett,008-002,U.S. Congress,06,REP,Dan Cox,28,3,3,0,22
+Garrett,008-002,U.S. Congress,06,REP,Chris Hyser,4,0,1,0,3
+Garrett,008-002,U.S. Congress,06,REP,Neil C. Parrott,94,23,5,2,64
+Garrett,008-002,U.S. Congress,06,REP,Todd A. Puglisi,0,0,0,0,0
+Garrett,008-002,U.S. Congress,06,REP,Mariela Roca,6,1,1,1,3
+Garrett,008-002,U.S. Congress,06,REP,Tom Royals,4,1,0,1,2
+Garrett,008-002,U.S. Congress,06,REP,Brenda J. Thiam,3,1,0,0,2
+Garrett,008-002,Judge Circuit Court,Garrett County Circuit Court 04,REP,Justin N. Gregory,131,28,12,4,87
+Garrett,008-002,REP Delegates,06,REP,Barrie S. Ciliberti (Trump),117,26,8,3,80
+Garrett,008-002,REP Delegates,06,REP,Jerry DeWolf (Trump),119,26,8,3,82
+Garrett,008-002,REP Delegates,06,REP,Derek J. Harvey (Trump),124,26,10,3,85
+Garrett,008-002,REP Delegates,06,REP,"Robert Vincent Johnson, II (Haley)",13,2,1,0,10
+Garrett,008-002,REP Delegates,06,REP,Seth Schwartz (Haley),14,2,1,0,11
+Garrett,008-002,REP Delegates,06,REP,Jim Shalleck (Haley),12,2,1,0,9
+Garrett,008-002,REP Alternates,06,REP,Joeylynn Hough (Trump),118,26,8,3,81
+Garrett,008-002,REP Alternates,06,REP,Matthew E. Iager (Haley),12,3,0,0,9
+Garrett,008-002,REP Alternates,06,REP,Randy Leatherman (Trump),123,26,10,3,84
+Garrett,008-002,REP Alternates,06,REP,Brian P. Sweeney (Haley),11,2,1,0,8
+Garrett,008-002,REP Alternates,06,REP,Seth Edward Wilson (Trump),118,24,8,3,83
+Garrett,009-000,President - Vice Pres,06,REP,Nikki R. Haley,23,5,8,1,9
+Garrett,009-000,President - Vice Pres,06,REP,Donald J. Trump,192,13,25,5,149
+Garrett,009-000,U.S. Senator,,REP,Moe H. Barakat,3,0,0,0,3
+Garrett,009-000,U.S. Senator,,REP,Chris Chaffee,8,0,1,0,7
+Garrett,009-000,U.S. Senator,,REP,Robin Ficker,87,6,6,1,74
+Garrett,009-000,U.S. Senator,,REP,Lorie R. Friend,7,0,0,1,6
+Garrett,009-000,U.S. Senator,,REP,Larry Hogan,107,10,29,3,65
+Garrett,009-000,U.S. Senator,,REP,John A. Myrick,3,1,0,0,2
+Garrett,009-000,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Garrett,009-000,U.S. Congress,06,REP,Dan Cox,71,5,6,2,58
+Garrett,009-000,U.S. Congress,06,REP,Chris Hyser,4,0,2,0,2
+Garrett,009-000,U.S. Congress,06,REP,Neil C. Parrott,93,7,17,1,68
+Garrett,009-000,U.S. Congress,06,REP,Todd A. Puglisi,0,0,0,0,0
+Garrett,009-000,U.S. Congress,06,REP,Mariela Roca,29,2,3,1,23
+Garrett,009-000,U.S. Congress,06,REP,Tom Royals,4,2,1,0,1
+Garrett,009-000,U.S. Congress,06,REP,Brenda J. Thiam,6,2,0,1,3
+Garrett,009-000,Judge Circuit Court,Garrett County Circuit Court 04,REP,Justin N. Gregory,179,13,27,4,135
+Garrett,009-000,REP Delegates,06,REP,Barrie S. Ciliberti (Trump),162,12,19,5,126
+Garrett,009-000,REP Delegates,06,REP,Jerry DeWolf (Trump),171,12,20,5,134
+Garrett,009-000,REP Delegates,06,REP,Derek J. Harvey (Trump),171,12,20,5,134
+Garrett,009-000,REP Delegates,06,REP,"Robert Vincent Johnson, II (Haley)",24,5,8,1,10
+Garrett,009-000,REP Delegates,06,REP,Seth Schwartz (Haley),18,3,7,1,7
+Garrett,009-000,REP Delegates,06,REP,Jim Shalleck (Haley),19,4,7,1,7
+Garrett,009-000,REP Alternates,06,REP,Joeylynn Hough (Trump),171,11,19,5,136
+Garrett,009-000,REP Alternates,06,REP,Matthew E. Iager (Haley),28,5,8,1,14
+Garrett,009-000,REP Alternates,06,REP,Randy Leatherman (Trump),170,13,20,5,132
+Garrett,009-000,REP Alternates,06,REP,Brian P. Sweeney (Haley),23,5,7,1,10
+Garrett,009-000,REP Alternates,06,REP,Seth Edward Wilson (Trump),162,11,20,5,126
+Garrett,010-000,President - Vice Pres,06,REP,Nikki R. Haley,43,5,11,4,23
+Garrett,010-000,President - Vice Pres,06,REP,Donald J. Trump,300,65,38,2,195
+Garrett,010-000,U.S. Senator,,REP,Moe H. Barakat,3,0,1,0,2
+Garrett,010-000,U.S. Senator,,REP,Chris Chaffee,12,4,4,0,4
+Garrett,010-000,U.S. Senator,,REP,Robin Ficker,147,24,12,0,111
+Garrett,010-000,U.S. Senator,,REP,Lorie R. Friend,43,9,10,2,22
+Garrett,010-000,U.S. Senator,,REP,Larry Hogan,130,33,21,4,72
+Garrett,010-000,U.S. Senator,,REP,John A. Myrick,8,0,2,0,6
+Garrett,010-000,U.S. Senator,,REP,Laban Y. Seyoum,1,0,0,0,1
+Garrett,010-000,U.S. Congress,06,REP,Dan Cox,113,28,9,0,76
+Garrett,010-000,U.S. Congress,06,REP,Chris Hyser,9,0,3,1,5
+Garrett,010-000,U.S. Congress,06,REP,Neil C. Parrott,155,29,22,2,102
+Garrett,010-000,U.S. Congress,06,REP,Todd A. Puglisi,1,0,0,0,1
+Garrett,010-000,U.S. Congress,06,REP,Mariela Roca,35,7,6,2,20
+Garrett,010-000,U.S. Congress,06,REP,Tom Royals,9,2,1,0,6
+Garrett,010-000,U.S. Congress,06,REP,Brenda J. Thiam,6,0,4,0,2
+Garrett,010-000,Judge Circuit Court,Garrett County Circuit Court 04,REP,Justin N. Gregory,305,61,44,4,196
+Garrett,010-000,REP Delegates,06,REP,Barrie S. Ciliberti (Trump),266,57,33,2,174
+Garrett,010-000,REP Delegates,06,REP,Jerry DeWolf (Trump),266,58,32,2,174
+Garrett,010-000,REP Delegates,06,REP,Derek J. Harvey (Trump),274,58,34,2,180
+Garrett,010-000,REP Delegates,06,REP,"Robert Vincent Johnson, II (Haley)",43,4,11,4,24
+Garrett,010-000,REP Delegates,06,REP,Seth Schwartz (Haley),40,4,11,4,21
+Garrett,010-000,REP Delegates,06,REP,Jim Shalleck (Haley),43,4,12,4,23
+Garrett,010-000,REP Alternates,06,REP,Joeylynn Hough (Trump),261,51,31,2,177
+Garrett,010-000,REP Alternates,06,REP,Matthew E. Iager (Haley),45,7,13,2,23
+Garrett,010-000,REP Alternates,06,REP,Randy Leatherman (Trump),268,56,30,2,180
+Garrett,010-000,REP Alternates,06,REP,Brian P. Sweeney (Haley),43,6,11,3,23
+Garrett,010-000,REP Alternates,06,REP,Seth Edward Wilson (Trump),264,53,31,2,178
+Garrett,011-000,President - Vice Pres,06,REP,Nikki R. Haley,0,0,0,0,0
+Garrett,011-000,President - Vice Pres,06,REP,Donald J. Trump,23,0,6,0,17
+Garrett,011-000,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Garrett,011-000,U.S. Senator,,REP,Chris Chaffee,0,0,0,0,0
+Garrett,011-000,U.S. Senator,,REP,Robin Ficker,16,0,4,0,12
+Garrett,011-000,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Garrett,011-000,U.S. Senator,,REP,Larry Hogan,5,0,2,0,3
+Garrett,011-000,U.S. Senator,,REP,John A. Myrick,2,0,0,0,2
+Garrett,011-000,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Garrett,011-000,U.S. Congress,06,REP,Dan Cox,6,0,1,0,5
+Garrett,011-000,U.S. Congress,06,REP,Chris Hyser,0,0,0,0,0
+Garrett,011-000,U.S. Congress,06,REP,Neil C. Parrott,13,0,4,0,9
+Garrett,011-000,U.S. Congress,06,REP,Todd A. Puglisi,0,0,0,0,0
+Garrett,011-000,U.S. Congress,06,REP,Mariela Roca,2,0,0,0,2
+Garrett,011-000,U.S. Congress,06,REP,Tom Royals,0,0,0,0,0
+Garrett,011-000,U.S. Congress,06,REP,Brenda J. Thiam,1,0,1,0,0
+Garrett,011-000,Judge Circuit Court,Garrett County Circuit Court 04,REP,Justin N. Gregory,17,0,5,0,12
+Garrett,011-000,REP Delegates,06,REP,Barrie S. Ciliberti (Trump),18,0,5,0,13
+Garrett,011-000,REP Delegates,06,REP,Jerry DeWolf (Trump),18,0,6,0,12
+Garrett,011-000,REP Delegates,06,REP,Derek J. Harvey (Trump),19,0,5,0,14
+Garrett,011-000,REP Delegates,06,REP,"Robert Vincent Johnson, II (Haley)",0,0,0,0,0
+Garrett,011-000,REP Delegates,06,REP,Seth Schwartz (Haley),0,0,0,0,0
+Garrett,011-000,REP Delegates,06,REP,Jim Shalleck (Haley),0,0,0,0,0
+Garrett,011-000,REP Alternates,06,REP,Joeylynn Hough (Trump),18,0,6,0,12
+Garrett,011-000,REP Alternates,06,REP,Matthew E. Iager (Haley),0,0,0,0,0
+Garrett,011-000,REP Alternates,06,REP,Randy Leatherman (Trump),18,0,5,0,13
+Garrett,011-000,REP Alternates,06,REP,Brian P. Sweeney (Haley),0,0,0,0,0
+Garrett,011-000,REP Alternates,06,REP,Seth Edward Wilson (Trump),17,0,5,0,12
+Garrett,012-000,President - Vice Pres,06,REP,Nikki R. Haley,13,0,2,2,9
+Garrett,012-000,President - Vice Pres,06,REP,Donald J. Trump,98,13,12,4,69
+Garrett,012-000,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Garrett,012-000,U.S. Senator,,REP,Chris Chaffee,10,1,2,0,7
+Garrett,012-000,U.S. Senator,,REP,Robin Ficker,49,10,7,0,32
+Garrett,012-000,U.S. Senator,,REP,Lorie R. Friend,19,1,1,2,15
+Garrett,012-000,U.S. Senator,,REP,Larry Hogan,31,1,4,4,22
+Garrett,012-000,U.S. Senator,,REP,John A. Myrick,1,0,0,0,1
+Garrett,012-000,U.S. Senator,,REP,Laban Y. Seyoum,1,0,0,0,1
+Garrett,012-000,U.S. Congress,06,REP,Dan Cox,32,4,1,2,25
+Garrett,012-000,U.S. Congress,06,REP,Chris Hyser,1,0,0,0,1
+Garrett,012-000,U.S. Congress,06,REP,Neil C. Parrott,64,9,10,3,42
+Garrett,012-000,U.S. Congress,06,REP,Todd A. Puglisi,0,0,0,0,0
+Garrett,012-000,U.S. Congress,06,REP,Mariela Roca,7,0,0,1,6
+Garrett,012-000,U.S. Congress,06,REP,Tom Royals,3,0,0,0,3
+Garrett,012-000,U.S. Congress,06,REP,Brenda J. Thiam,0,0,0,0,0
+Garrett,012-000,Judge Circuit Court,Garrett County Circuit Court 04,REP,Justin N. Gregory,98,10,12,5,71
+Garrett,012-000,REP Delegates,06,REP,Barrie S. Ciliberti (Trump),88,10,11,3,64
+Garrett,012-000,REP Delegates,06,REP,Jerry DeWolf (Trump),86,10,11,3,62
+Garrett,012-000,REP Delegates,06,REP,Derek J. Harvey (Trump),94,12,11,4,67
+Garrett,012-000,REP Delegates,06,REP,"Robert Vincent Johnson, II (Haley)",12,0,2,2,8
+Garrett,012-000,REP Delegates,06,REP,Seth Schwartz (Haley),13,0,2,2,9
+Garrett,012-000,REP Delegates,06,REP,Jim Shalleck (Haley),13,0,2,2,9
+Garrett,012-000,REP Alternates,06,REP,Joeylynn Hough (Trump),87,9,11,4,63
+Garrett,012-000,REP Alternates,06,REP,Matthew E. Iager (Haley),14,0,1,2,11
+Garrett,012-000,REP Alternates,06,REP,Randy Leatherman (Trump),94,12,11,3,68
+Garrett,012-000,REP Alternates,06,REP,Brian P. Sweeney (Haley),14,1,1,2,10
+Garrett,012-000,REP Alternates,06,REP,Seth Edward Wilson (Trump),88,10,12,4,62
+Garrett,013-000,President - Vice Pres,06,REP,Nikki R. Haley,6,0,2,0,4
+Garrett,013-000,President - Vice Pres,06,REP,Donald J. Trump,64,4,6,3,51
+Garrett,013-000,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Garrett,013-000,U.S. Senator,,REP,Chris Chaffee,2,1,0,0,1
+Garrett,013-000,U.S. Senator,,REP,Robin Ficker,36,1,2,2,31
+Garrett,013-000,U.S. Senator,,REP,Lorie R. Friend,5,0,1,0,4
+Garrett,013-000,U.S. Senator,,REP,Larry Hogan,25,2,3,3,17
+Garrett,013-000,U.S. Senator,,REP,John A. Myrick,2,0,1,0,1
+Garrett,013-000,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Garrett,013-000,U.S. Congress,06,REP,Dan Cox,24,1,0,2,21
+Garrett,013-000,U.S. Congress,06,REP,Chris Hyser,2,0,2,0,0
+Garrett,013-000,U.S. Congress,06,REP,Neil C. Parrott,34,3,3,3,25
+Garrett,013-000,U.S. Congress,06,REP,Todd A. Puglisi,0,0,0,0,0
+Garrett,013-000,U.S. Congress,06,REP,Mariela Roca,7,0,2,0,5
+Garrett,013-000,U.S. Congress,06,REP,Tom Royals,0,0,0,0,0
+Garrett,013-000,U.S. Congress,06,REP,Brenda J. Thiam,1,0,0,0,1
+Garrett,013-000,Judge Circuit Court,Garrett County Circuit Court 04,REP,Justin N. Gregory,61,4,6,3,48
+Garrett,013-000,REP Delegates,06,REP,Barrie S. Ciliberti (Trump),50,3,4,2,41
+Garrett,013-000,REP Delegates,06,REP,Jerry DeWolf (Trump),51,2,6,2,41
+Garrett,013-000,REP Delegates,06,REP,Derek J. Harvey (Trump),58,2,5,4,47
+Garrett,013-000,REP Delegates,06,REP,"Robert Vincent Johnson, II (Haley)",8,1,2,1,4
+Garrett,013-000,REP Delegates,06,REP,Seth Schwartz (Haley),8,1,3,1,3
+Garrett,013-000,REP Delegates,06,REP,Jim Shalleck (Haley),7,1,2,1,3
+Garrett,013-000,REP Alternates,06,REP,Joeylynn Hough (Trump),54,2,6,2,44
+Garrett,013-000,REP Alternates,06,REP,Matthew E. Iager (Haley),8,0,2,1,5
+Garrett,013-000,REP Alternates,06,REP,Randy Leatherman (Trump),55,4,5,4,42
+Garrett,013-000,REP Alternates,06,REP,Brian P. Sweeney (Haley),8,1,3,1,3
+Garrett,013-000,REP Alternates,06,REP,Seth Edward Wilson (Trump),49,3,4,2,40
+Garrett,014-001,President - Vice Pres,06,REP,Nikki R. Haley,79,28,30,2,19
+Garrett,014-001,President - Vice Pres,06,REP,Donald J. Trump,446,149,74,4,219
+Garrett,014-001,U.S. Senator,,REP,Moe H. Barakat,3,0,0,0,3
+Garrett,014-001,U.S. Senator,,REP,Chris Chaffee,5,2,0,0,3
+Garrett,014-001,U.S. Senator,,REP,Robin Ficker,177,70,23,0,84
+Garrett,014-001,U.S. Senator,,REP,Lorie R. Friend,54,12,10,1,31
+Garrett,014-001,U.S. Senator,,REP,Larry Hogan,260,84,72,4,100
+Garrett,014-001,U.S. Senator,,REP,John A. Myrick,17,9,1,0,7
+Garrett,014-001,U.S. Senator,,REP,Laban Y. Seyoum,1,0,1,0,0
+Garrett,014-001,U.S. Congress,06,REP,Dan Cox,159,53,32,1,73
+Garrett,014-001,U.S. Congress,06,REP,Chris Hyser,13,1,5,0,7
+Garrett,014-001,U.S. Congress,06,REP,Neil C. Parrott,257,94,47,1,115
+Garrett,014-001,U.S. Congress,06,REP,Todd A. Puglisi,4,1,0,0,3
+Garrett,014-001,U.S. Congress,06,REP,Mariela Roca,41,13,10,1,17
+Garrett,014-001,U.S. Congress,06,REP,Tom Royals,17,11,1,0,5
+Garrett,014-001,U.S. Congress,06,REP,Brenda J. Thiam,1,0,1,0,0
+Garrett,014-001,Judge Circuit Court,Garrett County Circuit Court 04,REP,Justin N. Gregory,457,155,98,5,199
+Garrett,014-001,REP Delegates,06,REP,Barrie S. Ciliberti (Trump),372,129,65,2,176
+Garrett,014-001,REP Delegates,06,REP,Jerry DeWolf (Trump),381,132,66,2,181
+Garrett,014-001,REP Delegates,06,REP,Derek J. Harvey (Trump),405,139,72,4,190
+Garrett,014-001,REP Delegates,06,REP,"Robert Vincent Johnson, II (Haley)",78,29,29,3,17
+Garrett,014-001,REP Delegates,06,REP,Seth Schwartz (Haley),76,29,28,2,17
+Garrett,014-001,REP Delegates,06,REP,Jim Shalleck (Haley),77,29,30,1,17
+Garrett,014-001,REP Alternates,06,REP,Joeylynn Hough (Trump),378,130,64,4,180
+Garrett,014-001,REP Alternates,06,REP,Matthew E. Iager (Haley),79,33,29,1,16
+Garrett,014-001,REP Alternates,06,REP,Randy Leatherman (Trump),390,133,64,4,189
+Garrett,014-001,REP Alternates,06,REP,Brian P. Sweeney (Haley),84,32,29,1,22
+Garrett,014-001,REP Alternates,06,REP,Seth Edward Wilson (Trump),376,127,68,3,178
+Garrett,014-002,President - Vice Pres,06,REP,Nikki R. Haley,22,3,7,0,12
+Garrett,014-002,President - Vice Pres,06,REP,Donald J. Trump,194,33,12,6,143
+Garrett,014-002,U.S. Senator,,REP,Moe H. Barakat,3,0,0,0,3
+Garrett,014-002,U.S. Senator,,REP,Chris Chaffee,11,1,1,0,9
+Garrett,014-002,U.S. Senator,,REP,Robin Ficker,105,23,5,2,75
+Garrett,014-002,U.S. Senator,,REP,Lorie R. Friend,8,3,1,0,4
+Garrett,014-002,U.S. Senator,,REP,Larry Hogan,81,8,12,3,58
+Garrett,014-002,U.S. Senator,,REP,John A. Myrick,1,0,0,0,1
+Garrett,014-002,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Garrett,014-002,U.S. Congress,06,REP,Dan Cox,78,15,6,3,54
+Garrett,014-002,U.S. Congress,06,REP,Chris Hyser,2,0,2,0,0
+Garrett,014-002,U.S. Congress,06,REP,Neil C. Parrott,100,15,8,2,75
+Garrett,014-002,U.S. Congress,06,REP,Todd A. Puglisi,0,0,0,0,0
+Garrett,014-002,U.S. Congress,06,REP,Mariela Roca,14,4,0,0,10
+Garrett,014-002,U.S. Congress,06,REP,Tom Royals,9,1,1,0,7
+Garrett,014-002,U.S. Congress,06,REP,Brenda J. Thiam,1,0,0,0,1
+Garrett,014-002,Judge Circuit Court,Garrett County Circuit Court 04,REP,Justin N. Gregory,200,34,17,6,143
+Garrett,014-002,REP Delegates,06,REP,Barrie S. Ciliberti (Trump),157,31,11,2,113
+Garrett,014-002,REP Delegates,06,REP,Jerry DeWolf (Trump),165,32,11,2,120
+Garrett,014-002,REP Delegates,06,REP,Derek J. Harvey (Trump),174,31,11,3,129
+Garrett,014-002,REP Delegates,06,REP,"Robert Vincent Johnson, II (Haley)",28,3,8,0,17
+Garrett,014-002,REP Delegates,06,REP,Seth Schwartz (Haley),28,3,8,2,15
+Garrett,014-002,REP Delegates,06,REP,Jim Shalleck (Haley),24,3,8,0,13
+Garrett,014-002,REP Alternates,06,REP,Joeylynn Hough (Trump),166,31,12,4,119
+Garrett,014-002,REP Alternates,06,REP,Matthew E. Iager (Haley),26,3,7,0,16
+Garrett,014-002,REP Alternates,06,REP,Randy Leatherman (Trump),161,31,11,2,117
+Garrett,014-002,REP Alternates,06,REP,Brian P. Sweeney (Haley),26,4,7,0,15
+Garrett,014-002,REP Alternates,06,REP,Seth Edward Wilson (Trump),165,31,10,3,121
+Garrett,015-000,President - Vice Pres,06,REP,Nikki R. Haley,6,0,1,0,5
+Garrett,015-000,President - Vice Pres,06,REP,Donald J. Trump,94,13,10,5,66
+Garrett,015-000,U.S. Senator,,REP,Moe H. Barakat,1,0,0,0,1
+Garrett,015-000,U.S. Senator,,REP,Chris Chaffee,2,0,2,0,0
+Garrett,015-000,U.S. Senator,,REP,Robin Ficker,49,7,1,5,36
+Garrett,015-000,U.S. Senator,,REP,Lorie R. Friend,3,0,0,0,3
+Garrett,015-000,U.S. Senator,,REP,Larry Hogan,40,7,8,0,25
+Garrett,015-000,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Garrett,015-000,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Garrett,015-000,U.S. Congress,06,REP,Dan Cox,29,3,3,0,23
+Garrett,015-000,U.S. Congress,06,REP,Chris Hyser,1,0,0,0,1
+Garrett,015-000,U.S. Congress,06,REP,Neil C. Parrott,43,4,5,2,32
+Garrett,015-000,U.S. Congress,06,REP,Todd A. Puglisi,0,0,0,0,0
+Garrett,015-000,U.S. Congress,06,REP,Mariela Roca,21,7,2,3,9
+Garrett,015-000,U.S. Congress,06,REP,Tom Royals,2,0,0,0,2
+Garrett,015-000,U.S. Congress,06,REP,Brenda J. Thiam,0,0,0,0,0
+Garrett,015-000,Judge Circuit Court,Garrett County Circuit Court 04,REP,Justin N. Gregory,87,13,8,5,61
+Garrett,015-000,REP Delegates,06,REP,Barrie S. Ciliberti (Trump),79,13,10,5,51
+Garrett,015-000,REP Delegates,06,REP,Jerry DeWolf (Trump),81,12,10,5,54
+Garrett,015-000,REP Delegates,06,REP,Derek J. Harvey (Trump),83,13,10,5,55
+Garrett,015-000,REP Delegates,06,REP,"Robert Vincent Johnson, II (Haley)",6,0,1,0,5
+Garrett,015-000,REP Delegates,06,REP,Seth Schwartz (Haley),6,0,1,0,5
+Garrett,015-000,REP Delegates,06,REP,Jim Shalleck (Haley),6,0,1,0,5
+Garrett,015-000,REP Alternates,06,REP,Joeylynn Hough (Trump),79,13,10,5,51
+Garrett,015-000,REP Alternates,06,REP,Matthew E. Iager (Haley),7,0,1,0,6
+Garrett,015-000,REP Alternates,06,REP,Randy Leatherman (Trump),78,13,10,5,50
+Garrett,015-000,REP Alternates,06,REP,Brian P. Sweeney (Haley),5,0,1,0,4
+Garrett,015-000,REP Alternates,06,REP,Seth Edward Wilson (Trump),78,13,10,5,50
+Garrett,016-000,President - Vice Pres,06,REP,Nikki R. Haley,51,20,12,2,17
+Garrett,016-000,President - Vice Pres,06,REP,Donald J. Trump,443,101,59,4,279
+Garrett,016-000,U.S. Senator,,REP,Moe H. Barakat,2,0,0,0,2
+Garrett,016-000,U.S. Senator,,REP,Chris Chaffee,19,3,4,0,12
+Garrett,016-000,U.S. Senator,,REP,Robin Ficker,243,68,18,3,154
+Garrett,016-000,U.S. Senator,,REP,Lorie R. Friend,40,10,8,0,22
+Garrett,016-000,U.S. Senator,,REP,Larry Hogan,181,39,42,3,97
+Garrett,016-000,U.S. Senator,,REP,John A. Myrick,6,1,1,0,4
+Garrett,016-000,U.S. Senator,,REP,Laban Y. Seyoum,2,0,0,0,2
+Garrett,016-000,U.S. Congress,06,REP,Dan Cox,153,36,17,0,100
+Garrett,016-000,U.S. Congress,06,REP,Chris Hyser,8,2,3,0,3
+Garrett,016-000,U.S. Congress,06,REP,Neil C. Parrott,235,55,32,5,143
+Garrett,016-000,U.S. Congress,06,REP,Todd A. Puglisi,1,0,0,0,1
+Garrett,016-000,U.S. Congress,06,REP,Mariela Roca,55,15,12,0,28
+Garrett,016-000,U.S. Congress,06,REP,Tom Royals,16,4,2,0,10
+Garrett,016-000,U.S. Congress,06,REP,Brenda J. Thiam,12,7,1,0,4
+Garrett,016-000,Judge Circuit Court,Garrett County Circuit Court 04,REP,Justin N. Gregory,444,105,67,6,266
+Garrett,016-000,REP Delegates,06,REP,Barrie S. Ciliberti (Trump),377,90,51,3,233
+Garrett,016-000,REP Delegates,06,REP,Jerry DeWolf (Trump),391,96,51,3,241
+Garrett,016-000,REP Delegates,06,REP,Derek J. Harvey (Trump),400,96,53,4,247
+Garrett,016-000,REP Delegates,06,REP,"Robert Vincent Johnson, II (Haley)",55,18,14,2,21
+Garrett,016-000,REP Delegates,06,REP,Seth Schwartz (Haley),53,18,13,2,20
+Garrett,016-000,REP Delegates,06,REP,Jim Shalleck (Haley),52,16,12,2,22
+Garrett,016-000,REP Alternates,06,REP,Joeylynn Hough (Trump),381,92,50,3,236
+Garrett,016-000,REP Alternates,06,REP,Matthew E. Iager (Haley),73,24,13,2,34
+Garrett,016-000,REP Alternates,06,REP,Randy Leatherman (Trump),398,93,54,5,246
+Garrett,016-000,REP Alternates,06,REP,Brian P. Sweeney (Haley),55,19,12,2,22
+Garrett,016-000,REP Alternates,06,REP,Seth Edward Wilson (Trump),369,90,53,3,223

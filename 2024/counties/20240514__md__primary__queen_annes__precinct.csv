@@ -1,0 +1,540 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Queen Anne's,001-001,President - Vice Pres,01,DEM,Joe Biden,64,1,27,6,30
+Queen Anne's,001-001,President - Vice Pres,01,DEM,Dean Phillips,4,0,0,0,4
+Queen Anne's,001-001,President - Vice Pres,01,DEM,Marianne Williamson,1,0,0,0,1
+Queen Anne's,001-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,11,0,2,1,8
+Queen Anne's,001-001,U.S. Senator,,DEM,Angela Alsobrooks,34,0,11,5,18
+Queen Anne's,001-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,1,0,0
+Queen Anne's,001-001,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Queen Anne's,001-001,U.S. Senator,,DEM,Brian E. Frydenborg,3,0,0,0,3
+Queen Anne's,001-001,U.S. Senator,,DEM,Scottie J. Griffin,2,0,0,0,2
+Queen Anne's,001-001,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Queen Anne's,001-001,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Queen Anne's,001-001,U.S. Senator,,DEM,Steven Henry Seuferer,2,0,0,1,1
+Queen Anne's,001-001,U.S. Senator,,DEM,David J. Trone,37,1,16,2,18
+Queen Anne's,001-001,U.S. Senator,,DEM,Andrew Jaye Wildman,2,0,1,0,1
+Queen Anne's,001-001,U.S. Congress,01,DEM,"Blane H. Miller, III",44,1,13,2,28
+Queen Anne's,001-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,23,0,7,5,11
+Queen Anne's,001-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),61,1,24,7,29
+Queen Anne's,001-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),52,1,23,5,23
+Queen Anne's,001-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),16,0,1,1,14
+Queen Anne's,001-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),53,1,23,5,24
+Queen Anne's,001-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),14,0,0,2,12
+Queen Anne's,001-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),54,1,23,4,26
+Queen Anne's,001-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),55,1,23,5,26
+Queen Anne's,001-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),44,1,23,4,16
+Queen Anne's,001-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),9,0,0,2,7
+Queen Anne's,002-001,President - Vice Pres,01,DEM,Joe Biden,270,33,134,6,97
+Queen Anne's,002-001,President - Vice Pres,01,DEM,Dean Phillips,2,0,0,0,2
+Queen Anne's,002-001,President - Vice Pres,01,DEM,Marianne Williamson,5,0,3,0,2
+Queen Anne's,002-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,32,1,14,0,17
+Queen Anne's,002-001,U.S. Senator,,DEM,Angela Alsobrooks,123,11,60,2,50
+Queen Anne's,002-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",3,0,0,1,2
+Queen Anne's,002-001,U.S. Senator,,DEM,Marcellus Crews,3,1,1,0,1
+Queen Anne's,002-001,U.S. Senator,,DEM,Brian E. Frydenborg,2,0,0,0,2
+Queen Anne's,002-001,U.S. Senator,,DEM,Scottie J. Griffin,4,0,4,0,0
+Queen Anne's,002-001,U.S. Senator,,DEM,Robert K. Houton,1,0,0,0,1
+Queen Anne's,002-001,U.S. Senator,,DEM,Joseph Perez,3,0,2,0,1
+Queen Anne's,002-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Queen Anne's,002-001,U.S. Senator,,DEM,David J. Trone,160,22,78,4,56
+Queen Anne's,002-001,U.S. Senator,,DEM,Andrew Jaye Wildman,3,0,1,0,2
+Queen Anne's,002-001,U.S. Congress,01,DEM,"Blane H. Miller, III",151,19,70,6,56
+Queen Anne's,002-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,111,11,57,1,42
+Queen Anne's,002-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),255,32,128,7,88
+Queen Anne's,002-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),214,30,111,6,67
+Queen Anne's,002-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),44,4,21,0,19
+Queen Anne's,002-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),241,32,124,6,79
+Queen Anne's,002-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),41,3,18,1,19
+Queen Anne's,002-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),204,28,109,6,61
+Queen Anne's,002-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),235,31,119,5,80
+Queen Anne's,002-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),193,25,108,3,57
+Queen Anne's,002-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),29,2,17,0,10
+Queen Anne's,003-002,President - Vice Pres,01,DEM,Joe Biden,610,157,256,16,181
+Queen Anne's,003-002,President - Vice Pres,01,DEM,Dean Phillips,10,2,3,0,5
+Queen Anne's,003-002,President - Vice Pres,01,DEM,Marianne Williamson,11,2,2,0,7
+Queen Anne's,003-002,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,53,17,16,2,18
+Queen Anne's,003-002,U.S. Senator,,DEM,Angela Alsobrooks,262,76,91,9,86
+Queen Anne's,003-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",4,2,1,0,1
+Queen Anne's,003-002,U.S. Senator,,DEM,Marcellus Crews,3,0,2,0,1
+Queen Anne's,003-002,U.S. Senator,,DEM,Brian E. Frydenborg,2,0,2,0,0
+Queen Anne's,003-002,U.S. Senator,,DEM,Scottie J. Griffin,4,0,2,0,2
+Queen Anne's,003-002,U.S. Senator,,DEM,Robert K. Houton,1,1,0,0,0
+Queen Anne's,003-002,U.S. Senator,,DEM,Joseph Perez,4,0,3,0,1
+Queen Anne's,003-002,U.S. Senator,,DEM,Steven Henry Seuferer,1,0,0,0,1
+Queen Anne's,003-002,U.S. Senator,,DEM,David J. Trone,386,96,168,7,115
+Queen Anne's,003-002,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,0,0,1
+Queen Anne's,003-002,U.S. Congress,01,DEM,"Blane H. Miller, III",358,90,148,8,112
+Queen Anne's,003-002,U.S. Congress,01,DEM,Blessing T. Oluwadare,206,58,69,6,73
+Queen Anne's,003-002,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),581,153,238,12,178
+Queen Anne's,003-002,Democratic Delegates,01,DEM,Matthew Cody (Biden),518,143,215,10,150
+Queen Anne's,003-002,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),75,24,21,2,28
+Queen Anne's,003-002,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),560,146,238,12,164
+Queen Anne's,003-002,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),69,22,17,3,27
+Queen Anne's,003-002,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),474,127,202,9,136
+Queen Anne's,003-002,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),547,143,229,11,164
+Queen Anne's,003-002,Democratic Delegates,01,DEM,Jared Schablein (Biden),462,122,203,9,128
+Queen Anne's,003-002,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),44,14,11,2,17
+Queen Anne's,004-001,President - Vice Pres,01,DEM,Joe Biden,208,40,69,8,91
+Queen Anne's,004-001,President - Vice Pres,01,DEM,Dean Phillips,2,1,0,0,1
+Queen Anne's,004-001,President - Vice Pres,01,DEM,Marianne Williamson,9,1,4,0,4
+Queen Anne's,004-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,21,3,7,1,10
+Queen Anne's,004-001,U.S. Senator,,DEM,Angela Alsobrooks,95,20,27,5,43
+Queen Anne's,004-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,1,0,0,0
+Queen Anne's,004-001,U.S. Senator,,DEM,Marcellus Crews,3,0,1,0,2
+Queen Anne's,004-001,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,1,0,0
+Queen Anne's,004-001,U.S. Senator,,DEM,Scottie J. Griffin,2,0,0,0,2
+Queen Anne's,004-001,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Queen Anne's,004-001,U.S. Senator,,DEM,Joseph Perez,4,0,2,0,2
+Queen Anne's,004-001,U.S. Senator,,DEM,Steven Henry Seuferer,1,0,0,0,1
+Queen Anne's,004-001,U.S. Senator,,DEM,David J. Trone,130,23,47,4,56
+Queen Anne's,004-001,U.S. Senator,,DEM,Andrew Jaye Wildman,1,1,0,0,0
+Queen Anne's,004-001,U.S. Congress,01,DEM,"Blane H. Miller, III",119,20,35,6,58
+Queen Anne's,004-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,86,21,25,3,37
+Queen Anne's,004-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),182,34,65,6,77
+Queen Anne's,004-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),153,34,52,6,61
+Queen Anne's,004-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),33,5,8,0,20
+Queen Anne's,004-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),179,33,62,6,78
+Queen Anne's,004-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),30,3,6,1,20
+Queen Anne's,004-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),146,30,52,6,58
+Queen Anne's,004-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),176,36,60,6,74
+Queen Anne's,004-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),140,29,52,6,53
+Queen Anne's,004-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),25,3,9,0,13
+Queen Anne's,004-002,President - Vice Pres,01,DEM,Joe Biden,622,148,267,17,190
+Queen Anne's,004-002,President - Vice Pres,01,DEM,Dean Phillips,12,2,3,1,6
+Queen Anne's,004-002,President - Vice Pres,01,DEM,Marianne Williamson,8,1,2,0,5
+Queen Anne's,004-002,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,61,16,15,0,30
+Queen Anne's,004-002,U.S. Senator,,DEM,Angela Alsobrooks,256,75,86,4,91
+Queen Anne's,004-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",8,0,3,0,5
+Queen Anne's,004-002,U.S. Senator,,DEM,Marcellus Crews,5,1,1,0,3
+Queen Anne's,004-002,U.S. Senator,,DEM,Brian E. Frydenborg,2,0,0,1,1
+Queen Anne's,004-002,U.S. Senator,,DEM,Scottie J. Griffin,4,1,1,0,2
+Queen Anne's,004-002,U.S. Senator,,DEM,Robert K. Houton,3,1,2,0,0
+Queen Anne's,004-002,U.S. Senator,,DEM,Joseph Perez,4,0,1,0,3
+Queen Anne's,004-002,U.S. Senator,,DEM,Steven Henry Seuferer,4,0,1,0,3
+Queen Anne's,004-002,U.S. Senator,,DEM,David J. Trone,398,85,182,11,120
+Queen Anne's,004-002,U.S. Senator,,DEM,Andrew Jaye Wildman,4,1,1,1,1
+Queen Anne's,004-002,U.S. Congress,01,DEM,"Blane H. Miller, III",398,85,163,10,140
+Queen Anne's,004-002,U.S. Congress,01,DEM,Blessing T. Oluwadare,197,61,69,4,63
+Queen Anne's,004-002,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),577,138,249,14,176
+Queen Anne's,004-002,Democratic Delegates,01,DEM,Matthew Cody (Biden),526,128,228,9,161
+Queen Anne's,004-002,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),82,20,23,0,39
+Queen Anne's,004-002,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),563,135,248,13,167
+Queen Anne's,004-002,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),55,16,13,2,24
+Queen Anne's,004-002,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),516,127,220,12,157
+Queen Anne's,004-002,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),546,127,244,15,160
+Queen Anne's,004-002,Democratic Delegates,01,DEM,Jared Schablein (Biden),483,114,213,11,145
+Queen Anne's,004-002,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),39,12,10,0,17
+Queen Anne's,004-003,President - Vice Pres,01,DEM,Joe Biden,369,55,198,10,106
+Queen Anne's,004-003,President - Vice Pres,01,DEM,Dean Phillips,5,2,1,1,1
+Queen Anne's,004-003,President - Vice Pres,01,DEM,Marianne Williamson,10,1,4,0,5
+Queen Anne's,004-003,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,41,6,11,1,23
+Queen Anne's,004-003,U.S. Senator,,DEM,Angela Alsobrooks,150,30,60,3,57
+Queen Anne's,004-003,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",3,1,1,0,1
+Queen Anne's,004-003,U.S. Senator,,DEM,Marcellus Crews,1,0,0,0,1
+Queen Anne's,004-003,U.S. Senator,,DEM,Brian E. Frydenborg,2,1,0,0,1
+Queen Anne's,004-003,U.S. Senator,,DEM,Scottie J. Griffin,4,1,1,1,1
+Queen Anne's,004-003,U.S. Senator,,DEM,Robert K. Houton,1,0,0,0,1
+Queen Anne's,004-003,U.S. Senator,,DEM,Joseph Perez,1,0,0,0,1
+Queen Anne's,004-003,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Queen Anne's,004-003,U.S. Senator,,DEM,David J. Trone,257,31,146,8,72
+Queen Anne's,004-003,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Queen Anne's,004-003,U.S. Congress,01,DEM,"Blane H. Miller, III",243,34,121,8,80
+Queen Anne's,004-003,U.S. Congress,01,DEM,Blessing T. Oluwadare,121,22,53,3,43
+Queen Anne's,004-003,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),356,53,180,11,112
+Queen Anne's,004-003,Democratic Delegates,01,DEM,Matthew Cody (Biden),310,47,163,8,92
+Queen Anne's,004-003,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),61,10,24,1,26
+Queen Anne's,004-003,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),340,51,172,10,107
+Queen Anne's,004-003,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),32,7,5,2,18
+Queen Anne's,004-003,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),304,46,158,8,92
+Queen Anne's,004-003,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),327,49,170,10,98
+Queen Anne's,004-003,Democratic Delegates,01,DEM,Jared Schablein (Biden),288,43,155,8,82
+Queen Anne's,004-003,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),30,6,5,1,18
+Queen Anne's,004-006,President - Vice Pres,01,DEM,Joe Biden,207,37,75,10,85
+Queen Anne's,004-006,President - Vice Pres,01,DEM,Dean Phillips,3,0,2,0,1
+Queen Anne's,004-006,President - Vice Pres,01,DEM,Marianne Williamson,8,0,0,1,7
+Queen Anne's,004-006,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,23,3,8,0,12
+Queen Anne's,004-006,U.S. Senator,,DEM,Angela Alsobrooks,73,12,26,2,33
+Queen Anne's,004-006,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,1,0,0
+Queen Anne's,004-006,U.S. Senator,,DEM,Marcellus Crews,1,0,0,1,0
+Queen Anne's,004-006,U.S. Senator,,DEM,Brian E. Frydenborg,3,1,1,0,1
+Queen Anne's,004-006,U.S. Senator,,DEM,Scottie J. Griffin,2,0,1,0,1
+Queen Anne's,004-006,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Queen Anne's,004-006,U.S. Senator,,DEM,Joseph Perez,1,0,0,0,1
+Queen Anne's,004-006,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Queen Anne's,004-006,U.S. Senator,,DEM,David J. Trone,154,27,52,8,67
+Queen Anne's,004-006,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Queen Anne's,004-006,U.S. Congress,01,DEM,"Blane H. Miller, III",132,26,44,5,57
+Queen Anne's,004-006,U.S. Congress,01,DEM,Blessing T. Oluwadare,75,12,25,2,36
+Queen Anne's,004-006,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),206,36,74,8,88
+Queen Anne's,004-006,Democratic Delegates,01,DEM,Matthew Cody (Biden),186,32,69,7,78
+Queen Anne's,004-006,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),32,4,11,1,16
+Queen Anne's,004-006,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),199,37,72,5,85
+Queen Anne's,004-006,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),16,3,2,0,11
+Queen Anne's,004-006,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),179,32,66,7,74
+Queen Anne's,004-006,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),191,34,68,8,81
+Queen Anne's,004-006,Democratic Delegates,01,DEM,Jared Schablein (Biden),176,34,64,6,72
+Queen Anne's,004-006,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),14,2,2,0,10
+Queen Anne's,005-001,President - Vice Pres,01,DEM,Joe Biden,150,22,88,2,38
+Queen Anne's,005-001,President - Vice Pres,01,DEM,Dean Phillips,2,0,1,0,1
+Queen Anne's,005-001,President - Vice Pres,01,DEM,Marianne Williamson,7,2,0,1,4
+Queen Anne's,005-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,18,3,6,5,4
+Queen Anne's,005-001,U.S. Senator,,DEM,Angela Alsobrooks,69,13,27,2,27
+Queen Anne's,005-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,0,0,1
+Queen Anne's,005-001,U.S. Senator,,DEM,Marcellus Crews,1,0,1,0,0
+Queen Anne's,005-001,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Queen Anne's,005-001,U.S. Senator,,DEM,Scottie J. Griffin,1,0,1,0,0
+Queen Anne's,005-001,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Queen Anne's,005-001,U.S. Senator,,DEM,Joseph Perez,2,0,1,0,1
+Queen Anne's,005-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Queen Anne's,005-001,U.S. Senator,,DEM,David J. Trone,98,14,60,6,18
+Queen Anne's,005-001,U.S. Senator,,DEM,Andrew Jaye Wildman,3,1,2,0,0
+Queen Anne's,005-001,U.S. Congress,01,DEM,"Blane H. Miller, III",83,13,44,1,25
+Queen Anne's,005-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,58,13,27,2,16
+Queen Anne's,005-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),141,22,78,2,39
+Queen Anne's,005-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),127,21,73,2,31
+Queen Anne's,005-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),21,6,7,1,7
+Queen Anne's,005-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),135,22,76,2,35
+Queen Anne's,005-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),21,8,4,1,8
+Queen Anne's,005-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),121,21,67,2,31
+Queen Anne's,005-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),131,22,71,2,36
+Queen Anne's,005-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),114,17,68,2,27
+Queen Anne's,005-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),14,4,4,1,5
+Queen Anne's,005-002,President - Vice Pres,01,DEM,Joe Biden,393,73,190,11,119
+Queen Anne's,005-002,President - Vice Pres,01,DEM,Dean Phillips,6,0,2,0,4
+Queen Anne's,005-002,President - Vice Pres,01,DEM,Marianne Williamson,9,1,4,0,4
+Queen Anne's,005-002,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,35,6,15,1,13
+Queen Anne's,005-002,U.S. Senator,,DEM,Angela Alsobrooks,162,29,68,3,62
+Queen Anne's,005-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",4,0,0,1,3
+Queen Anne's,005-002,U.S. Senator,,DEM,Marcellus Crews,5,0,1,0,4
+Queen Anne's,005-002,U.S. Senator,,DEM,Brian E. Frydenborg,3,1,1,0,1
+Queen Anne's,005-002,U.S. Senator,,DEM,Scottie J. Griffin,4,0,2,0,2
+Queen Anne's,005-002,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Queen Anne's,005-002,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Queen Anne's,005-002,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Queen Anne's,005-002,U.S. Senator,,DEM,David J. Trone,249,47,129,7,66
+Queen Anne's,005-002,U.S. Senator,,DEM,Andrew Jaye Wildman,1,1,0,0,0
+Queen Anne's,005-002,U.S. Congress,01,DEM,"Blane H. Miller, III",234,42,107,7,78
+Queen Anne's,005-002,U.S. Congress,01,DEM,Blessing T. Oluwadare,135,32,60,1,42
+Queen Anne's,005-002,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),365,69,174,9,113
+Queen Anne's,005-002,Democratic Delegates,01,DEM,Matthew Cody (Biden),314,61,154,8,91
+Queen Anne's,005-002,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),59,11,21,1,26
+Queen Anne's,005-002,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),354,64,171,10,109
+Queen Anne's,005-002,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),37,8,11,2,16
+Queen Anne's,005-002,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),297,57,141,8,91
+Queen Anne's,005-002,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),341,64,166,9,102
+Queen Anne's,005-002,Democratic Delegates,01,DEM,Jared Schablein (Biden),292,53,145,8,86
+Queen Anne's,005-002,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),32,7,11,1,13
+Queen Anne's,006-001,President - Vice Pres,01,DEM,Joe Biden,68,18,19,12,19
+Queen Anne's,006-001,President - Vice Pres,01,DEM,Dean Phillips,0,0,0,0,0
+Queen Anne's,006-001,President - Vice Pres,01,DEM,Marianne Williamson,3,2,1,0,0
+Queen Anne's,006-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,15,3,2,2,8
+Queen Anne's,006-001,U.S. Senator,,DEM,Angela Alsobrooks,24,11,4,5,4
+Queen Anne's,006-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,0,1,0
+Queen Anne's,006-001,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Queen Anne's,006-001,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Queen Anne's,006-001,U.S. Senator,,DEM,Scottie J. Griffin,1,0,0,1,0
+Queen Anne's,006-001,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Queen Anne's,006-001,U.S. Senator,,DEM,Joseph Perez,2,1,0,0,1
+Queen Anne's,006-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Queen Anne's,006-001,U.S. Senator,,DEM,David J. Trone,58,11,19,7,21
+Queen Anne's,006-001,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Queen Anne's,006-001,U.S. Congress,01,DEM,"Blane H. Miller, III",47,13,13,5,16
+Queen Anne's,006-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,20,4,2,8,6
+Queen Anne's,006-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),68,20,19,8,21
+Queen Anne's,006-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),55,16,17,6,16
+Queen Anne's,006-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),12,4,2,2,4
+Queen Anne's,006-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),62,17,18,8,19
+Queen Anne's,006-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),9,2,3,2,2
+Queen Anne's,006-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),56,16,17,7,16
+Queen Anne's,006-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),65,18,19,10,18
+Queen Anne's,006-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),51,14,16,5,16
+Queen Anne's,006-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),8,2,2,2,2
+Queen Anne's,007-001,President - Vice Pres,01,DEM,Joe Biden,153,10,76,7,60
+Queen Anne's,007-001,President - Vice Pres,01,DEM,Dean Phillips,1,0,0,0,1
+Queen Anne's,007-001,President - Vice Pres,01,DEM,Marianne Williamson,3,0,1,0,2
+Queen Anne's,007-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,19,3,5,1,10
+Queen Anne's,007-001,U.S. Senator,,DEM,Angela Alsobrooks,66,8,24,2,32
+Queen Anne's,007-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,0,0,1
+Queen Anne's,007-001,U.S. Senator,,DEM,Marcellus Crews,3,0,0,2,1
+Queen Anne's,007-001,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,0,0,1
+Queen Anne's,007-001,U.S. Senator,,DEM,Scottie J. Griffin,2,0,0,0,2
+Queen Anne's,007-001,U.S. Senator,,DEM,Robert K. Houton,1,0,0,0,1
+Queen Anne's,007-001,U.S. Senator,,DEM,Joseph Perez,4,1,0,1,2
+Queen Anne's,007-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Queen Anne's,007-001,U.S. Senator,,DEM,David J. Trone,97,2,57,3,35
+Queen Anne's,007-001,U.S. Senator,,DEM,Andrew Jaye Wildman,1,1,0,0,0
+Queen Anne's,007-001,U.S. Congress,01,DEM,"Blane H. Miller, III",76,4,36,1,35
+Queen Anne's,007-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,64,5,29,4,26
+Queen Anne's,007-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),144,9,72,2,61
+Queen Anne's,007-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),110,5,61,1,43
+Queen Anne's,007-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),20,3,6,1,10
+Queen Anne's,007-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),131,8,70,0,53
+Queen Anne's,007-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),22,3,5,1,13
+Queen Anne's,007-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),96,5,55,0,36
+Queen Anne's,007-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),136,9,73,2,52
+Queen Anne's,007-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),106,6,58,0,42
+Queen Anne's,007-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),18,2,4,1,11
+Queen Anne's,001-001,President - Vice Pres,01,REP,Nikki R. Haley,19,1,7,1,10
+Queen Anne's,001-001,President - Vice Pres,01,REP,Donald J. Trump,191,21,20,7,143
+Queen Anne's,001-001,U.S. Senator,,REP,Moe H. Barakat,1,0,0,1,0
+Queen Anne's,001-001,U.S. Senator,,REP,Chris Chaffee,5,0,1,0,4
+Queen Anne's,001-001,U.S. Senator,,REP,Robin Ficker,99,11,12,3,73
+Queen Anne's,001-001,U.S. Senator,,REP,Lorie R. Friend,4,0,0,0,4
+Queen Anne's,001-001,U.S. Senator,,REP,Larry Hogan,97,10,13,4,70
+Queen Anne's,001-001,U.S. Senator,,REP,John A. Myrick,1,1,0,0,0
+Queen Anne's,001-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Queen Anne's,001-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",16,1,1,2,12
+Queen Anne's,001-001,U.S. Congress,01,REP,Andy Harris,175,19,24,6,126
+Queen Anne's,001-001,U.S. Congress,01,REP,Michael Scott Lemon,18,1,1,0,16
+Queen Anne's,001-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),19,2,4,1,12
+Queen Anne's,001-001,REP Delegates,01,REP,Julie Giordano (Trump),165,16,20,5,124
+Queen Anne's,001-001,REP Delegates,01,REP,Danielle Hornberger (Trump),158,18,20,4,116
+Queen Anne's,001-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",18,2,2,2,12
+Queen Anne's,001-001,REP Delegates,01,REP,Nate Sansom (Haley),14,1,2,1,10
+Queen Anne's,001-001,REP Delegates,01,REP,Kathy Szeliga (Trump),161,17,20,5,119
+Queen Anne's,001-001,REP Alternates,01,REP,Lauren Arikan (Trump),162,15,17,5,125
+Queen Anne's,001-001,REP Alternates,01,REP,Casi Boyer (Haley),21,1,6,1,13
+Queen Anne's,001-001,REP Alternates,01,REP,Barry Donadio (Trump),154,16,18,4,116
+Queen Anne's,001-001,REP Alternates,01,REP,Jeffery McBride (Trump),159,16,17,5,121
+Queen Anne's,001-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),21,2,5,1,13
+Queen Anne's,001-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),18,1,6,1,10
+Queen Anne's,002-001,President - Vice Pres,01,REP,Nikki R. Haley,75,11,13,2,49
+Queen Anne's,002-001,President - Vice Pres,01,REP,Donald J. Trump,385,53,76,4,252
+Queen Anne's,002-001,U.S. Senator,,REP,Moe H. Barakat,3,1,0,0,2
+Queen Anne's,002-001,U.S. Senator,,REP,Chris Chaffee,18,2,2,0,14
+Queen Anne's,002-001,U.S. Senator,,REP,Robin Ficker,140,22,11,0,107
+Queen Anne's,002-001,U.S. Senator,,REP,Lorie R. Friend,7,4,0,0,3
+Queen Anne's,002-001,U.S. Senator,,REP,Larry Hogan,287,36,74,7,170
+Queen Anne's,002-001,U.S. Senator,,REP,John A. Myrick,6,1,2,0,3
+Queen Anne's,002-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Queen Anne's,002-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",63,8,12,3,40
+Queen Anne's,002-001,U.S. Congress,01,REP,Andy Harris,354,53,72,4,225
+Queen Anne's,002-001,U.S. Congress,01,REP,Michael Scott Lemon,39,4,3,0,32
+Queen Anne's,002-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),73,12,13,3,45
+Queen Anne's,002-001,REP Delegates,01,REP,Julie Giordano (Trump),334,50,65,2,217
+Queen Anne's,002-001,REP Delegates,01,REP,Danielle Hornberger (Trump),339,49,64,3,223
+Queen Anne's,002-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",79,12,17,3,47
+Queen Anne's,002-001,REP Delegates,01,REP,Nate Sansom (Haley),64,12,12,3,37
+Queen Anne's,002-001,REP Delegates,01,REP,Kathy Szeliga (Trump),340,48,58,2,232
+Queen Anne's,002-001,REP Alternates,01,REP,Lauren Arikan (Trump),333,47,61,2,223
+Queen Anne's,002-001,REP Alternates,01,REP,Casi Boyer (Haley),77,13,15,3,46
+Queen Anne's,002-001,REP Alternates,01,REP,Barry Donadio (Trump),322,48,59,1,214
+Queen Anne's,002-001,REP Alternates,01,REP,Jeffery McBride (Trump),328,45,61,1,221
+Queen Anne's,002-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),76,13,12,3,48
+Queen Anne's,002-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),69,14,11,3,41
+Queen Anne's,003-002,President - Vice Pres,01,REP,Nikki R. Haley,215,64,59,6,86
+Queen Anne's,003-002,President - Vice Pres,01,REP,Donald J. Trump,931,290,135,10,496
+Queen Anne's,003-002,U.S. Senator,,REP,Moe H. Barakat,1,0,1,0,0
+Queen Anne's,003-002,U.S. Senator,,REP,Chris Chaffee,24,4,5,0,15
+Queen Anne's,003-002,U.S. Senator,,REP,Robin Ficker,315,106,29,2,178
+Queen Anne's,003-002,U.S. Senator,,REP,Lorie R. Friend,11,1,2,0,8
+Queen Anne's,003-002,U.S. Senator,,REP,Larry Hogan,776,237,151,11,377
+Queen Anne's,003-002,U.S. Senator,,REP,John A. Myrick,18,7,6,1,4
+Queen Anne's,003-002,U.S. Senator,,REP,Laban Y. Seyoum,1,0,1,0,0
+Queen Anne's,003-002,U.S. Congress,01,REP,"Chris Bruneau, Sr.",141,50,37,1,53
+Queen Anne's,003-002,U.S. Congress,01,REP,Andy Harris,911,284,133,8,486
+Queen Anne's,003-002,U.S. Congress,01,REP,Michael Scott Lemon,70,23,16,1,30
+Queen Anne's,003-002,REP Delegates,01,REP,Pamela Joyce Craig (Haley),217,68,56,6,87
+Queen Anne's,003-002,REP Delegates,01,REP,Julie Giordano (Trump),825,265,117,7,436
+Queen Anne's,003-002,REP Delegates,01,REP,Danielle Hornberger (Trump),776,252,108,6,410
+Queen Anne's,003-002,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",205,64,54,4,83
+Queen Anne's,003-002,REP Delegates,01,REP,Nate Sansom (Haley),181,59,49,6,67
+Queen Anne's,003-002,REP Delegates,01,REP,Kathy Szeliga (Trump),806,268,115,7,416
+Queen Anne's,003-002,REP Alternates,01,REP,Lauren Arikan (Trump),813,264,115,8,426
+Queen Anne's,003-002,REP Alternates,01,REP,Casi Boyer (Haley),191,63,49,4,75
+Queen Anne's,003-002,REP Alternates,01,REP,Barry Donadio (Trump),803,264,115,7,417
+Queen Anne's,003-002,REP Alternates,01,REP,Jeffery McBride (Trump),778,256,112,5,405
+Queen Anne's,003-002,REP Alternates,01,REP,Lauren Paige Strauss (Haley),197,59,52,7,79
+Queen Anne's,003-002,REP Alternates,01,REP,Marsha W. Swezey (Haley),186,58,48,5,75
+Queen Anne's,004-001,President - Vice Pres,01,REP,Nikki R. Haley,75,13,24,4,34
+Queen Anne's,004-001,President - Vice Pres,01,REP,Donald J. Trump,330,90,34,8,198
+Queen Anne's,004-001,U.S. Senator,,REP,Moe H. Barakat,2,1,1,0,0
+Queen Anne's,004-001,U.S. Senator,,REP,Chris Chaffee,16,3,1,1,11
+Queen Anne's,004-001,U.S. Senator,,REP,Robin Ficker,141,35,9,5,92
+Queen Anne's,004-001,U.S. Senator,,REP,Lorie R. Friend,1,0,0,0,1
+Queen Anne's,004-001,U.S. Senator,,REP,Larry Hogan,239,63,46,6,124
+Queen Anne's,004-001,U.S. Senator,,REP,John A. Myrick,5,2,0,0,3
+Queen Anne's,004-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Queen Anne's,004-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",74,12,14,4,44
+Queen Anne's,004-001,U.S. Congress,01,REP,Andy Harris,303,90,36,7,170
+Queen Anne's,004-001,U.S. Congress,01,REP,Michael Scott Lemon,19,2,6,1,10
+Queen Anne's,004-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),75,14,23,4,34
+Queen Anne's,004-001,REP Delegates,01,REP,Julie Giordano (Trump),286,80,28,8,170
+Queen Anne's,004-001,REP Delegates,01,REP,Danielle Hornberger (Trump),280,79,27,7,167
+Queen Anne's,004-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",74,18,22,3,31
+Queen Anne's,004-001,REP Delegates,01,REP,Nate Sansom (Haley),66,13,22,3,28
+Queen Anne's,004-001,REP Delegates,01,REP,Kathy Szeliga (Trump),287,84,28,7,168
+Queen Anne's,004-001,REP Alternates,01,REP,Lauren Arikan (Trump),276,75,24,8,169
+Queen Anne's,004-001,REP Alternates,01,REP,Casi Boyer (Haley),69,11,23,4,31
+Queen Anne's,004-001,REP Alternates,01,REP,Barry Donadio (Trump),274,81,27,7,159
+Queen Anne's,004-001,REP Alternates,01,REP,Jeffery McBride (Trump),261,75,21,7,158
+Queen Anne's,004-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),72,13,20,3,36
+Queen Anne's,004-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),66,12,19,3,32
+Queen Anne's,004-002,President - Vice Pres,01,REP,Nikki R. Haley,185,33,75,5,72
+Queen Anne's,004-002,President - Vice Pres,01,REP,Donald J. Trump,777,192,132,24,429
+Queen Anne's,004-002,U.S. Senator,,REP,Moe H. Barakat,4,1,0,0,3
+Queen Anne's,004-002,U.S. Senator,,REP,Chris Chaffee,41,9,0,2,30
+Queen Anne's,004-002,U.S. Senator,,REP,Robin Ficker,275,75,27,1,172
+Queen Anne's,004-002,U.S. Senator,,REP,Lorie R. Friend,12,0,3,0,9
+Queen Anne's,004-002,U.S. Senator,,REP,Larry Hogan,618,133,175,24,286
+Queen Anne's,004-002,U.S. Senator,,REP,John A. Myrick,11,7,2,0,2
+Queen Anne's,004-002,U.S. Senator,,REP,Laban Y. Seyoum,3,0,2,0,1
+Queen Anne's,004-002,U.S. Congress,01,REP,"Chris Bruneau, Sr.",140,36,36,1,67
+Queen Anne's,004-002,U.S. Congress,01,REP,Andy Harris,740,174,141,24,401
+Queen Anne's,004-002,U.S. Congress,01,REP,Michael Scott Lemon,54,10,16,2,26
+Queen Anne's,004-002,REP Delegates,01,REP,Pamela Joyce Craig (Haley),179,33,70,4,72
+Queen Anne's,004-002,REP Delegates,01,REP,Julie Giordano (Trump),706,175,119,22,390
+Queen Anne's,004-002,REP Delegates,01,REP,Danielle Hornberger (Trump),673,165,116,18,374
+Queen Anne's,004-002,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",181,36,72,3,70
+Queen Anne's,004-002,REP Delegates,01,REP,Nate Sansom (Haley),157,30,67,3,57
+Queen Anne's,004-002,REP Delegates,01,REP,Kathy Szeliga (Trump),699,175,126,21,377
+Queen Anne's,004-002,REP Alternates,01,REP,Lauren Arikan (Trump),664,161,116,19,368
+Queen Anne's,004-002,REP Alternates,01,REP,Casi Boyer (Haley),172,30,70,6,66
+Queen Anne's,004-002,REP Alternates,01,REP,Barry Donadio (Trump),666,162,116,20,368
+Queen Anne's,004-002,REP Alternates,01,REP,Jeffery McBride (Trump),650,160,112,17,361
+Queen Anne's,004-002,REP Alternates,01,REP,Lauren Paige Strauss (Haley),179,32,71,4,72
+Queen Anne's,004-002,REP Alternates,01,REP,Marsha W. Swezey (Haley),166,29,69,3,65
+Queen Anne's,004-003,President - Vice Pres,01,REP,Nikki R. Haley,165,43,54,5,63
+Queen Anne's,004-003,President - Vice Pres,01,REP,Donald J. Trump,539,146,102,9,282
+Queen Anne's,004-003,U.S. Senator,,REP,Moe H. Barakat,4,0,1,0,3
+Queen Anne's,004-003,U.S. Senator,,REP,Chris Chaffee,27,2,2,1,22
+Queen Anne's,004-003,U.S. Senator,,REP,Robin Ficker,184,68,16,1,99
+Queen Anne's,004-003,U.S. Senator,,REP,Lorie R. Friend,7,4,0,0,3
+Queen Anne's,004-003,U.S. Senator,,REP,Larry Hogan,469,113,131,12,213
+Queen Anne's,004-003,U.S. Senator,,REP,John A. Myrick,10,2,3,0,5
+Queen Anne's,004-003,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Queen Anne's,004-003,U.S. Congress,01,REP,"Chris Bruneau, Sr.",132,26,34,6,66
+Queen Anne's,004-003,U.S. Congress,01,REP,Andy Harris,500,149,104,4,243
+Queen Anne's,004-003,U.S. Congress,01,REP,Michael Scott Lemon,49,14,7,2,26
+Queen Anne's,004-003,REP Delegates,01,REP,Pamela Joyce Craig (Haley),172,42,59,6,65
+Queen Anne's,004-003,REP Delegates,01,REP,Julie Giordano (Trump),487,134,88,7,258
+Queen Anne's,004-003,REP Delegates,01,REP,Danielle Hornberger (Trump),467,127,87,5,248
+Queen Anne's,004-003,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",165,40,58,5,62
+Queen Anne's,004-003,REP Delegates,01,REP,Nate Sansom (Haley),156,38,56,4,58
+Queen Anne's,004-003,REP Delegates,01,REP,Kathy Szeliga (Trump),473,134,87,6,246
+Queen Anne's,004-003,REP Alternates,01,REP,Lauren Arikan (Trump),476,133,85,5,253
+Queen Anne's,004-003,REP Alternates,01,REP,Casi Boyer (Haley),159,44,53,6,56
+Queen Anne's,004-003,REP Alternates,01,REP,Barry Donadio (Trump),470,134,84,7,245
+Queen Anne's,004-003,REP Alternates,01,REP,Jeffery McBride (Trump),455,127,84,5,239
+Queen Anne's,004-003,REP Alternates,01,REP,Lauren Paige Strauss (Haley),162,42,51,6,63
+Queen Anne's,004-003,REP Alternates,01,REP,Marsha W. Swezey (Haley),149,39,51,5,54
+Queen Anne's,004-006,President - Vice Pres,01,REP,Nikki R. Haley,64,9,21,2,32
+Queen Anne's,004-006,President - Vice Pres,01,REP,Donald J. Trump,378,78,44,11,245
+Queen Anne's,004-006,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Queen Anne's,004-006,U.S. Senator,,REP,Chris Chaffee,9,0,0,1,8
+Queen Anne's,004-006,U.S. Senator,,REP,Robin Ficker,171,37,6,5,123
+Queen Anne's,004-006,U.S. Senator,,REP,Lorie R. Friend,7,1,3,1,2
+Queen Anne's,004-006,U.S. Senator,,REP,Larry Hogan,253,48,56,7,142
+Queen Anne's,004-006,U.S. Senator,,REP,John A. Myrick,5,2,0,0,3
+Queen Anne's,004-006,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Queen Anne's,004-006,U.S. Congress,01,REP,"Chris Bruneau, Sr.",64,13,9,5,37
+Queen Anne's,004-006,U.S. Congress,01,REP,Andy Harris,340,72,47,6,215
+Queen Anne's,004-006,U.S. Congress,01,REP,Michael Scott Lemon,27,2,6,3,16
+Queen Anne's,004-006,REP Delegates,01,REP,Pamela Joyce Craig (Haley),66,12,25,2,27
+Queen Anne's,004-006,REP Delegates,01,REP,Julie Giordano (Trump),338,68,41,9,220
+Queen Anne's,004-006,REP Delegates,01,REP,Danielle Hornberger (Trump),317,64,31,8,214
+Queen Anne's,004-006,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",60,11,22,2,25
+Queen Anne's,004-006,REP Delegates,01,REP,Nate Sansom (Haley),56,11,21,2,22
+Queen Anne's,004-006,REP Delegates,01,REP,Kathy Szeliga (Trump),324,70,37,7,210
+Queen Anne's,004-006,REP Alternates,01,REP,Lauren Arikan (Trump),307,66,39,8,194
+Queen Anne's,004-006,REP Alternates,01,REP,Casi Boyer (Haley),65,11,23,2,29
+Queen Anne's,004-006,REP Alternates,01,REP,Barry Donadio (Trump),326,69,34,9,214
+Queen Anne's,004-006,REP Alternates,01,REP,Jeffery McBride (Trump),309,67,35,7,200
+Queen Anne's,004-006,REP Alternates,01,REP,Lauren Paige Strauss (Haley),60,12,22,1,25
+Queen Anne's,004-006,REP Alternates,01,REP,Marsha W. Swezey (Haley),65,14,21,1,29
+Queen Anne's,005-001,President - Vice Pres,01,REP,Nikki R. Haley,72,10,25,6,31
+Queen Anne's,005-001,President - Vice Pres,01,REP,Donald J. Trump,223,63,44,2,114
+Queen Anne's,005-001,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Queen Anne's,005-001,U.S. Senator,,REP,Chris Chaffee,7,1,0,0,6
+Queen Anne's,005-001,U.S. Senator,,REP,Robin Ficker,64,18,7,2,37
+Queen Anne's,005-001,U.S. Senator,,REP,Lorie R. Friend,4,0,4,0,0
+Queen Anne's,005-001,U.S. Senator,,REP,Larry Hogan,214,48,59,6,101
+Queen Anne's,005-001,U.S. Senator,,REP,John A. Myrick,6,4,2,0,0
+Queen Anne's,005-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Queen Anne's,005-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",45,4,12,1,28
+Queen Anne's,005-001,U.S. Congress,01,REP,Andy Harris,225,63,47,5,110
+Queen Anne's,005-001,U.S. Congress,01,REP,Michael Scott Lemon,12,3,5,2,2
+Queen Anne's,005-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),68,13,23,5,27
+Queen Anne's,005-001,REP Delegates,01,REP,Julie Giordano (Trump),197,58,36,3,100
+Queen Anne's,005-001,REP Delegates,01,REP,Danielle Hornberger (Trump),190,54,34,2,100
+Queen Anne's,005-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",66,8,22,5,31
+Queen Anne's,005-001,REP Delegates,01,REP,Nate Sansom (Haley),56,5,22,6,23
+Queen Anne's,005-001,REP Delegates,01,REP,Kathy Szeliga (Trump),203,60,38,1,104
+Queen Anne's,005-001,REP Alternates,01,REP,Lauren Arikan (Trump),192,58,33,1,100
+Queen Anne's,005-001,REP Alternates,01,REP,Casi Boyer (Haley),61,12,20,5,24
+Queen Anne's,005-001,REP Alternates,01,REP,Barry Donadio (Trump),189,53,36,1,99
+Queen Anne's,005-001,REP Alternates,01,REP,Jeffery McBride (Trump),191,55,36,1,99
+Queen Anne's,005-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),65,10,22,6,27
+Queen Anne's,005-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),57,8,22,4,23
+Queen Anne's,005-002,President - Vice Pres,01,REP,Nikki R. Haley,160,36,47,3,74
+Queen Anne's,005-002,President - Vice Pres,01,REP,Donald J. Trump,574,138,81,12,343
+Queen Anne's,005-002,U.S. Senator,,REP,Moe H. Barakat,3,1,1,0,1
+Queen Anne's,005-002,U.S. Senator,,REP,Chris Chaffee,18,0,0,1,17
+Queen Anne's,005-002,U.S. Senator,,REP,Robin Ficker,205,47,24,3,131
+Queen Anne's,005-002,U.S. Senator,,REP,Lorie R. Friend,11,5,4,0,2
+Queen Anne's,005-002,U.S. Senator,,REP,Larry Hogan,489,119,105,11,254
+Queen Anne's,005-002,U.S. Senator,,REP,John A. Myrick,10,3,0,0,7
+Queen Anne's,005-002,U.S. Senator,,REP,Laban Y. Seyoum,1,0,0,0,1
+Queen Anne's,005-002,U.S. Congress,01,REP,"Chris Bruneau, Sr.",171,32,31,5,103
+Queen Anne's,005-002,U.S. Congress,01,REP,Andy Harris,502,134,86,7,275
+Queen Anne's,005-002,U.S. Congress,01,REP,Michael Scott Lemon,38,6,5,3,24
+Queen Anne's,005-002,REP Delegates,01,REP,Pamela Joyce Craig (Haley),157,39,44,3,71
+Queen Anne's,005-002,REP Delegates,01,REP,Julie Giordano (Trump),504,129,67,10,298
+Queen Anne's,005-002,REP Delegates,01,REP,Danielle Hornberger (Trump),490,123,68,10,289
+Queen Anne's,005-002,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",152,38,41,2,71
+Queen Anne's,005-002,REP Delegates,01,REP,Nate Sansom (Haley),132,34,40,2,56
+Queen Anne's,005-002,REP Delegates,01,REP,Kathy Szeliga (Trump),495,131,64,11,289
+Queen Anne's,005-002,REP Alternates,01,REP,Lauren Arikan (Trump),486,127,60,11,288
+Queen Anne's,005-002,REP Alternates,01,REP,Casi Boyer (Haley),140,38,38,2,62
+Queen Anne's,005-002,REP Alternates,01,REP,Barry Donadio (Trump),496,131,66,10,289
+Queen Anne's,005-002,REP Alternates,01,REP,Jeffery McBride (Trump),488,124,55,10,299
+Queen Anne's,005-002,REP Alternates,01,REP,Lauren Paige Strauss (Haley),144,38,41,1,64
+Queen Anne's,005-002,REP Alternates,01,REP,Marsha W. Swezey (Haley),126,32,39,1,54
+Queen Anne's,006-001,President - Vice Pres,01,REP,Nikki R. Haley,39,9,5,4,21
+Queen Anne's,006-001,President - Vice Pres,01,REP,Donald J. Trump,237,47,27,14,149
+Queen Anne's,006-001,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Queen Anne's,006-001,U.S. Senator,,REP,Chris Chaffee,4,2,0,0,2
+Queen Anne's,006-001,U.S. Senator,,REP,Robin Ficker,106,23,5,4,74
+Queen Anne's,006-001,U.S. Senator,,REP,Lorie R. Friend,4,0,2,0,2
+Queen Anne's,006-001,U.S. Senator,,REP,Larry Hogan,161,30,24,13,94
+Queen Anne's,006-001,U.S. Senator,,REP,John A. Myrick,1,0,0,0,1
+Queen Anne's,006-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Queen Anne's,006-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",26,6,3,0,17
+Queen Anne's,006-001,U.S. Congress,01,REP,Andy Harris,230,46,24,17,143
+Queen Anne's,006-001,U.S. Congress,01,REP,Michael Scott Lemon,16,4,1,0,11
+Queen Anne's,006-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),41,10,2,4,25
+Queen Anne's,006-001,REP Delegates,01,REP,Julie Giordano (Trump),206,38,25,14,129
+Queen Anne's,006-001,REP Delegates,01,REP,Danielle Hornberger (Trump),193,36,22,11,124
+Queen Anne's,006-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",41,10,3,3,25
+Queen Anne's,006-001,REP Delegates,01,REP,Nate Sansom (Haley),38,8,4,3,23
+Queen Anne's,006-001,REP Delegates,01,REP,Kathy Szeliga (Trump),200,40,21,11,128
+Queen Anne's,006-001,REP Alternates,01,REP,Lauren Arikan (Trump),197,36,20,11,130
+Queen Anne's,006-001,REP Alternates,01,REP,Casi Boyer (Haley),39,11,2,4,22
+Queen Anne's,006-001,REP Alternates,01,REP,Barry Donadio (Trump),192,34,21,11,126
+Queen Anne's,006-001,REP Alternates,01,REP,Jeffery McBride (Trump),195,33,20,11,131
+Queen Anne's,006-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),44,11,4,4,25
+Queen Anne's,006-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),33,10,2,2,19
+Queen Anne's,007-001,President - Vice Pres,01,REP,Nikki R. Haley,49,8,18,2,21
+Queen Anne's,007-001,President - Vice Pres,01,REP,Donald J. Trump,223,27,35,4,157
+Queen Anne's,007-001,U.S. Senator,,REP,Moe H. Barakat,1,0,1,0,0
+Queen Anne's,007-001,U.S. Senator,,REP,Chris Chaffee,12,3,0,1,8
+Queen Anne's,007-001,U.S. Senator,,REP,Robin Ficker,90,14,1,0,75
+Queen Anne's,007-001,U.S. Senator,,REP,Lorie R. Friend,4,0,1,0,3
+Queen Anne's,007-001,U.S. Senator,,REP,Larry Hogan,156,18,48,3,87
+Queen Anne's,007-001,U.S. Senator,,REP,John A. Myrick,9,0,4,2,3
+Queen Anne's,007-001,U.S. Senator,,REP,Laban Y. Seyoum,1,0,0,0,1
+Queen Anne's,007-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",38,2,7,1,28
+Queen Anne's,007-001,U.S. Congress,01,REP,Andy Harris,212,32,40,5,135
+Queen Anne's,007-001,U.S. Congress,01,REP,Michael Scott Lemon,17,0,4,0,13
+Queen Anne's,007-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),45,7,17,1,20
+Queen Anne's,007-001,REP Delegates,01,REP,Julie Giordano (Trump),189,26,31,4,128
+Queen Anne's,007-001,REP Delegates,01,REP,Danielle Hornberger (Trump),189,25,28,4,132
+Queen Anne's,007-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",43,7,15,1,20
+Queen Anne's,007-001,REP Delegates,01,REP,Nate Sansom (Haley),40,7,15,0,18
+Queen Anne's,007-001,REP Delegates,01,REP,Kathy Szeliga (Trump),193,27,28,5,133
+Queen Anne's,007-001,REP Alternates,01,REP,Lauren Arikan (Trump),199,26,31,4,138
+Queen Anne's,007-001,REP Alternates,01,REP,Casi Boyer (Haley),46,8,17,1,20
+Queen Anne's,007-001,REP Alternates,01,REP,Barry Donadio (Trump),187,26,29,3,129
+Queen Anne's,007-001,REP Alternates,01,REP,Jeffery McBride (Trump),195,25,27,5,138
+Queen Anne's,007-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),43,7,15,1,20
+Queen Anne's,007-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),43,7,16,2,18

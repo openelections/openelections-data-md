@@ -1,0 +1,1765 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Saint Mary's,001-001,President - Vice Pres,05,DEM,Joe Biden,281,50,128,7,96
+Saint Mary's,001-001,President - Vice Pres,05,DEM,Dean Phillips,10,1,4,0,5
+Saint Mary's,001-001,President - Vice Pres,05,DEM,Marianne Williamson,9,1,5,0,3
+Saint Mary's,001-001,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,42,9,12,3,18
+Saint Mary's,001-001,U.S. Senator,,DEM,Angela Alsobrooks,145,27,64,5,49
+Saint Mary's,001-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",3,0,2,0,1
+Saint Mary's,001-001,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Saint Mary's,001-001,U.S. Senator,,DEM,Brian E. Frydenborg,2,0,2,0,0
+Saint Mary's,001-001,U.S. Senator,,DEM,Scottie J. Griffin,4,0,1,0,3
+Saint Mary's,001-001,U.S. Senator,,DEM,Robert K. Houton,2,0,2,0,0
+Saint Mary's,001-001,U.S. Senator,,DEM,Joseph Perez,7,3,2,0,2
+Saint Mary's,001-001,U.S. Senator,,DEM,Steven Henry Seuferer,4,1,3,0,0
+Saint Mary's,001-001,U.S. Senator,,DEM,David J. Trone,163,30,69,4,60
+Saint Mary's,001-001,U.S. Senator,,DEM,Andrew Jaye Wildman,3,0,0,0,3
+Saint Mary's,001-001,U.S. Congress,05,DEM,Quincy Bareebe,10,2,3,0,5
+Saint Mary's,001-001,U.S. Congress,05,DEM,Andrea L. Crooms,11,0,4,0,7
+Saint Mary's,001-001,U.S. Congress,05,DEM,Steny Hoyer,289,57,122,9,101
+Saint Mary's,001-001,U.S. Congress,05,DEM,McKayla Wilkes,27,3,17,1,6
+Saint Mary's,001-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Sue Ann Armitage,152,20,67,6,59
+Saint Mary's,001-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Amy Lorenzini,180,41,72,5,62
+Saint Mary's,001-001,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),52,11,14,1,26
+Saint Mary's,001-001,Democratic Delegates,05,DEM,Adrian Boafo (Biden),206,41,88,6,71
+Saint Mary's,001-001,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),235,43,103,7,82
+Saint Mary's,001-001,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),232,40,103,6,83
+Saint Mary's,001-001,Democratic Delegates,05,DEM,Zina Humphries (Biden),230,41,99,7,83
+Saint Mary's,001-001,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),215,40,94,5,76
+Saint Mary's,001-001,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),197,35,90,5,67
+Saint Mary's,001-001,Democratic Delegates,05,DEM,David M. Salazar (Biden),204,36,91,4,73
+Saint Mary's,001-001,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),233,41,103,7,82
+Saint Mary's,001-001,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),227,41,98,7,81
+Saint Mary's,001-002,President - Vice Pres,05,DEM,Joe Biden,153,19,79,5,50
+Saint Mary's,001-002,President - Vice Pres,05,DEM,Dean Phillips,7,0,2,0,5
+Saint Mary's,001-002,President - Vice Pres,05,DEM,Marianne Williamson,4,0,3,0,1
+Saint Mary's,001-002,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,38,4,9,1,24
+Saint Mary's,001-002,U.S. Senator,,DEM,Angela Alsobrooks,75,5,36,6,28
+Saint Mary's,001-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",4,1,0,0,3
+Saint Mary's,001-002,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Saint Mary's,001-002,U.S. Senator,,DEM,Brian E. Frydenborg,3,1,1,0,1
+Saint Mary's,001-002,U.S. Senator,,DEM,Scottie J. Griffin,2,1,1,0,0
+Saint Mary's,001-002,U.S. Senator,,DEM,Robert K. Houton,2,0,0,0,2
+Saint Mary's,001-002,U.S. Senator,,DEM,Joseph Perez,3,1,0,0,2
+Saint Mary's,001-002,U.S. Senator,,DEM,Steven Henry Seuferer,2,0,2,0,0
+Saint Mary's,001-002,U.S. Senator,,DEM,David J. Trone,94,14,45,1,34
+Saint Mary's,001-002,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,0,0,1
+Saint Mary's,001-002,U.S. Congress,05,DEM,Quincy Bareebe,8,1,2,0,5
+Saint Mary's,001-002,U.S. Congress,05,DEM,Andrea L. Crooms,10,1,4,0,5
+Saint Mary's,001-002,U.S. Congress,05,DEM,Steny Hoyer,165,20,79,5,61
+Saint Mary's,001-002,U.S. Congress,05,DEM,McKayla Wilkes,17,1,8,0,8
+Saint Mary's,001-002,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Sue Ann Armitage,118,14,53,4,47
+Saint Mary's,001-002,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Amy Lorenzini,79,9,36,2,32
+Saint Mary's,001-002,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),31,1,8,0,22
+Saint Mary's,001-002,Democratic Delegates,05,DEM,Adrian Boafo (Biden),101,15,44,3,39
+Saint Mary's,001-002,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),120,18,53,3,46
+Saint Mary's,001-002,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),118,17,54,5,42
+Saint Mary's,001-002,Democratic Delegates,05,DEM,Zina Humphries (Biden),110,16,50,2,42
+Saint Mary's,001-002,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),106,16,48,1,41
+Saint Mary's,001-002,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),97,15,43,1,38
+Saint Mary's,001-002,Democratic Delegates,05,DEM,David M. Salazar (Biden),108,16,51,1,40
+Saint Mary's,001-002,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),118,18,55,2,43
+Saint Mary's,001-002,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),119,19,56,2,42
+Saint Mary's,002-001,President - Vice Pres,05,DEM,Joe Biden,407,51,200,14,142
+Saint Mary's,002-001,President - Vice Pres,05,DEM,Dean Phillips,23,3,11,0,9
+Saint Mary's,002-001,President - Vice Pres,05,DEM,Marianne Williamson,18,3,5,0,10
+Saint Mary's,002-001,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,61,6,21,1,33
+Saint Mary's,002-001,U.S. Senator,,DEM,Angela Alsobrooks,202,26,90,6,80
+Saint Mary's,002-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",8,1,4,0,3
+Saint Mary's,002-001,U.S. Senator,,DEM,Marcellus Crews,5,0,2,0,3
+Saint Mary's,002-001,U.S. Senator,,DEM,Brian E. Frydenborg,3,0,1,1,1
+Saint Mary's,002-001,U.S. Senator,,DEM,Scottie J. Griffin,14,2,4,0,8
+Saint Mary's,002-001,U.S. Senator,,DEM,Robert K. Houton,3,0,0,0,3
+Saint Mary's,002-001,U.S. Senator,,DEM,Joseph Perez,5,0,1,0,4
+Saint Mary's,002-001,U.S. Senator,,DEM,Steven Henry Seuferer,5,0,3,0,2
+Saint Mary's,002-001,U.S. Senator,,DEM,David J. Trone,245,33,122,7,83
+Saint Mary's,002-001,U.S. Senator,,DEM,Andrew Jaye Wildman,2,0,0,0,2
+Saint Mary's,002-001,U.S. Congress,05,DEM,Quincy Bareebe,27,6,9,0,12
+Saint Mary's,002-001,U.S. Congress,05,DEM,Andrea L. Crooms,38,5,15,1,17
+Saint Mary's,002-001,U.S. Congress,05,DEM,Steny Hoyer,385,44,189,11,141
+Saint Mary's,002-001,U.S. Congress,05,DEM,McKayla Wilkes,41,6,14,1,20
+Saint Mary's,002-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Sue Ann Armitage,232,17,116,11,88
+Saint Mary's,002-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Amy Lorenzini,247,39,97,4,107
+Saint Mary's,002-001,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),91,16,27,1,47
+Saint Mary's,002-001,Democratic Delegates,05,DEM,Adrian Boafo (Biden),267,35,127,9,96
+Saint Mary's,002-001,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),313,38,143,10,122
+Saint Mary's,002-001,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),307,40,143,9,115
+Saint Mary's,002-001,Democratic Delegates,05,DEM,Zina Humphries (Biden),313,40,145,10,118
+Saint Mary's,002-001,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),278,34,131,8,105
+Saint Mary's,002-001,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),268,33,135,8,92
+Saint Mary's,002-001,Democratic Delegates,05,DEM,David M. Salazar (Biden),276,36,130,9,101
+Saint Mary's,002-001,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),322,41,153,9,119
+Saint Mary's,002-001,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),309,38,152,9,110
+Saint Mary's,003-001,President - Vice Pres,05,DEM,Joe Biden,357,59,166,6,126
+Saint Mary's,003-001,President - Vice Pres,05,DEM,Dean Phillips,3,2,1,0,0
+Saint Mary's,003-001,President - Vice Pres,05,DEM,Marianne Williamson,9,0,7,0,2
+Saint Mary's,003-001,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,36,6,14,0,16
+Saint Mary's,003-001,U.S. Senator,,DEM,Angela Alsobrooks,170,26,66,3,75
+Saint Mary's,003-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",3,1,1,0,1
+Saint Mary's,003-001,U.S. Senator,,DEM,Marcellus Crews,1,0,1,0,0
+Saint Mary's,003-001,U.S. Senator,,DEM,Brian E. Frydenborg,2,0,1,0,1
+Saint Mary's,003-001,U.S. Senator,,DEM,Scottie J. Griffin,3,1,0,0,2
+Saint Mary's,003-001,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Saint Mary's,003-001,U.S. Senator,,DEM,Joseph Perez,8,0,4,0,4
+Saint Mary's,003-001,U.S. Senator,,DEM,Steven Henry Seuferer,5,2,3,0,0
+Saint Mary's,003-001,U.S. Senator,,DEM,David J. Trone,188,33,98,2,55
+Saint Mary's,003-001,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Saint Mary's,003-001,U.S. Congress,05,DEM,Quincy Bareebe,19,2,11,0,6
+Saint Mary's,003-001,U.S. Congress,05,DEM,Andrea L. Crooms,25,2,17,0,6
+Saint Mary's,003-001,U.S. Congress,05,DEM,Steny Hoyer,307,54,136,6,111
+Saint Mary's,003-001,U.S. Congress,05,DEM,McKayla Wilkes,43,6,22,0,15
+Saint Mary's,003-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Sue Ann Armitage,152,26,72,3,51
+Saint Mary's,003-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Amy Lorenzini,232,38,106,3,85
+Saint Mary's,003-001,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),43,10,12,0,21
+Saint Mary's,003-001,Democratic Delegates,05,DEM,Adrian Boafo (Biden),256,51,115,4,86
+Saint Mary's,003-001,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),292,54,130,4,104
+Saint Mary's,003-001,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),283,52,131,3,97
+Saint Mary's,003-001,Democratic Delegates,05,DEM,Zina Humphries (Biden),280,53,129,3,95
+Saint Mary's,003-001,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),255,48,116,3,88
+Saint Mary's,003-001,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),243,45,114,2,82
+Saint Mary's,003-001,Democratic Delegates,05,DEM,David M. Salazar (Biden),246,42,115,2,87
+Saint Mary's,003-001,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),288,50,135,3,100
+Saint Mary's,003-001,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),278,46,133,4,95
+Saint Mary's,003-002,President - Vice Pres,05,DEM,Joe Biden,452,70,209,6,167
+Saint Mary's,003-002,President - Vice Pres,05,DEM,Dean Phillips,7,1,3,0,3
+Saint Mary's,003-002,President - Vice Pres,05,DEM,Marianne Williamson,18,2,7,0,9
+Saint Mary's,003-002,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,55,6,17,2,30
+Saint Mary's,003-002,U.S. Senator,,DEM,Angela Alsobrooks,227,22,89,3,113
+Saint Mary's,003-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",6,0,3,0,3
+Saint Mary's,003-002,U.S. Senator,,DEM,Marcellus Crews,7,2,3,0,2
+Saint Mary's,003-002,U.S. Senator,,DEM,Brian E. Frydenborg,4,0,2,0,2
+Saint Mary's,003-002,U.S. Senator,,DEM,Scottie J. Griffin,3,1,1,1,0
+Saint Mary's,003-002,U.S. Senator,,DEM,Robert K. Houton,6,3,2,0,1
+Saint Mary's,003-002,U.S. Senator,,DEM,Joseph Perez,3,1,2,0,0
+Saint Mary's,003-002,U.S. Senator,,DEM,Steven Henry Seuferer,1,0,1,0,0
+Saint Mary's,003-002,U.S. Senator,,DEM,David J. Trone,250,46,120,3,81
+Saint Mary's,003-002,U.S. Senator,,DEM,Andrew Jaye Wildman,2,1,0,0,1
+Saint Mary's,003-002,U.S. Congress,05,DEM,Quincy Bareebe,21,3,6,1,11
+Saint Mary's,003-002,U.S. Congress,05,DEM,Andrea L. Crooms,31,4,10,0,17
+Saint Mary's,003-002,U.S. Congress,05,DEM,Steny Hoyer,442,69,202,5,166
+Saint Mary's,003-002,U.S. Congress,05,DEM,McKayla Wilkes,31,2,12,0,17
+Saint Mary's,003-002,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Sue Ann Armitage,255,39,108,5,103
+Saint Mary's,003-002,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Amy Lorenzini,258,38,113,3,104
+Saint Mary's,003-002,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),75,9,25,2,39
+Saint Mary's,003-002,Democratic Delegates,05,DEM,Adrian Boafo (Biden),295,52,125,2,116
+Saint Mary's,003-002,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),353,60,150,3,140
+Saint Mary's,003-002,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),349,58,146,3,142
+Saint Mary's,003-002,Democratic Delegates,05,DEM,Zina Humphries (Biden),341,59,146,3,133
+Saint Mary's,003-002,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),320,56,135,3,126
+Saint Mary's,003-002,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),285,51,124,3,107
+Saint Mary's,003-002,Democratic Delegates,05,DEM,David M. Salazar (Biden),311,54,144,3,110
+Saint Mary's,003-002,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),348,59,152,3,134
+Saint Mary's,003-002,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),341,61,152,3,125
+Saint Mary's,003-003,President - Vice Pres,05,DEM,Joe Biden,150,25,72,9,44
+Saint Mary's,003-003,President - Vice Pres,05,DEM,Dean Phillips,6,0,1,0,5
+Saint Mary's,003-003,President - Vice Pres,05,DEM,Marianne Williamson,6,1,2,0,3
+Saint Mary's,003-003,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,30,2,12,1,15
+Saint Mary's,003-003,U.S. Senator,,DEM,Angela Alsobrooks,66,9,30,5,22
+Saint Mary's,003-003,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",4,0,2,0,2
+Saint Mary's,003-003,U.S. Senator,,DEM,Marcellus Crews,1,0,0,0,1
+Saint Mary's,003-003,U.S. Senator,,DEM,Brian E. Frydenborg,8,2,3,0,3
+Saint Mary's,003-003,U.S. Senator,,DEM,Scottie J. Griffin,1,1,0,0,0
+Saint Mary's,003-003,U.S. Senator,,DEM,Robert K. Houton,2,0,1,0,1
+Saint Mary's,003-003,U.S. Senator,,DEM,Joseph Perez,4,0,2,1,1
+Saint Mary's,003-003,U.S. Senator,,DEM,Steven Henry Seuferer,1,0,0,0,1
+Saint Mary's,003-003,U.S. Senator,,DEM,David J. Trone,92,14,42,3,33
+Saint Mary's,003-003,U.S. Senator,,DEM,Andrew Jaye Wildman,6,1,3,1,1
+Saint Mary's,003-003,U.S. Congress,05,DEM,Quincy Bareebe,2,0,2,0,0
+Saint Mary's,003-003,U.S. Congress,05,DEM,Andrea L. Crooms,22,4,10,1,7
+Saint Mary's,003-003,U.S. Congress,05,DEM,Steny Hoyer,150,24,68,6,52
+Saint Mary's,003-003,U.S. Congress,05,DEM,McKayla Wilkes,11,1,5,2,3
+Saint Mary's,003-003,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Sue Ann Armitage,88,22,30,6,30
+Saint Mary's,003-003,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Amy Lorenzini,99,6,53,4,36
+Saint Mary's,003-003,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),43,4,17,2,20
+Saint Mary's,003-003,Democratic Delegates,05,DEM,Adrian Boafo (Biden),102,17,52,5,28
+Saint Mary's,003-003,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),130,24,60,7,39
+Saint Mary's,003-003,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),122,24,57,4,37
+Saint Mary's,003-003,Democratic Delegates,05,DEM,Zina Humphries (Biden),126,25,58,4,39
+Saint Mary's,003-003,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),106,21,51,4,30
+Saint Mary's,003-003,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),106,18,55,5,28
+Saint Mary's,003-003,Democratic Delegates,05,DEM,David M. Salazar (Biden),106,20,54,5,27
+Saint Mary's,003-003,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),126,24,58,7,37
+Saint Mary's,003-003,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),114,21,58,5,30
+Saint Mary's,003-004,President - Vice Pres,05,DEM,Joe Biden,235,51,106,3,75
+Saint Mary's,003-004,President - Vice Pres,05,DEM,Dean Phillips,5,1,2,0,2
+Saint Mary's,003-004,President - Vice Pres,05,DEM,Marianne Williamson,5,0,2,1,2
+Saint Mary's,003-004,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,38,8,13,1,16
+Saint Mary's,003-004,U.S. Senator,,DEM,Angela Alsobrooks,119,20,47,2,50
+Saint Mary's,003-004,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",6,3,0,0,3
+Saint Mary's,003-004,U.S. Senator,,DEM,Marcellus Crews,2,0,0,0,2
+Saint Mary's,003-004,U.S. Senator,,DEM,Brian E. Frydenborg,2,2,0,0,0
+Saint Mary's,003-004,U.S. Senator,,DEM,Scottie J. Griffin,4,1,2,0,1
+Saint Mary's,003-004,U.S. Senator,,DEM,Robert K. Houton,1,0,1,0,0
+Saint Mary's,003-004,U.S. Senator,,DEM,Joseph Perez,5,3,0,0,2
+Saint Mary's,003-004,U.S. Senator,,DEM,Steven Henry Seuferer,2,0,1,0,1
+Saint Mary's,003-004,U.S. Senator,,DEM,David J. Trone,127,30,62,2,33
+Saint Mary's,003-004,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Saint Mary's,003-004,U.S. Congress,05,DEM,Quincy Bareebe,17,4,6,1,6
+Saint Mary's,003-004,U.S. Congress,05,DEM,Andrea L. Crooms,18,4,8,0,6
+Saint Mary's,003-004,U.S. Congress,05,DEM,Steny Hoyer,212,46,97,2,67
+Saint Mary's,003-004,U.S. Congress,05,DEM,McKayla Wilkes,25,3,9,1,12
+Saint Mary's,003-004,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Sue Ann Armitage,109,21,52,3,33
+Saint Mary's,003-004,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Amy Lorenzini,163,38,63,2,60
+Saint Mary's,003-004,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),39,6,11,1,21
+Saint Mary's,003-004,Democratic Delegates,05,DEM,Adrian Boafo (Biden),171,37,78,2,54
+Saint Mary's,003-004,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),199,45,89,2,63
+Saint Mary's,003-004,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),205,45,90,2,68
+Saint Mary's,003-004,Democratic Delegates,05,DEM,Zina Humphries (Biden),198,43,88,2,65
+Saint Mary's,003-004,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),169,37,72,2,58
+Saint Mary's,003-004,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),166,32,81,2,51
+Saint Mary's,003-004,Democratic Delegates,05,DEM,David M. Salazar (Biden),166,40,74,2,50
+Saint Mary's,003-004,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),203,41,91,2,69
+Saint Mary's,003-004,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),194,45,89,3,57
+Saint Mary's,003-005,President - Vice Pres,05,DEM,Joe Biden,99,15,35,4,45
+Saint Mary's,003-005,President - Vice Pres,05,DEM,Dean Phillips,2,0,1,0,1
+Saint Mary's,003-005,President - Vice Pres,05,DEM,Marianne Williamson,1,0,1,0,0
+Saint Mary's,003-005,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,11,0,8,0,3
+Saint Mary's,003-005,U.S. Senator,,DEM,Angela Alsobrooks,59,7,18,1,33
+Saint Mary's,003-005,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",2,0,1,0,1
+Saint Mary's,003-005,U.S. Senator,,DEM,Marcellus Crews,1,0,0,0,1
+Saint Mary's,003-005,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Saint Mary's,003-005,U.S. Senator,,DEM,Scottie J. Griffin,1,0,1,0,0
+Saint Mary's,003-005,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Saint Mary's,003-005,U.S. Senator,,DEM,Joseph Perez,1,1,0,0,0
+Saint Mary's,003-005,U.S. Senator,,DEM,Steven Henry Seuferer,2,0,2,0,0
+Saint Mary's,003-005,U.S. Senator,,DEM,David J. Trone,40,7,17,3,13
+Saint Mary's,003-005,U.S. Senator,,DEM,Andrew Jaye Wildman,2,0,2,0,0
+Saint Mary's,003-005,U.S. Congress,05,DEM,Quincy Bareebe,2,1,0,0,1
+Saint Mary's,003-005,U.S. Congress,05,DEM,Andrea L. Crooms,9,1,6,0,2
+Saint Mary's,003-005,U.S. Congress,05,DEM,Steny Hoyer,88,12,30,4,42
+Saint Mary's,003-005,U.S. Congress,05,DEM,McKayla Wilkes,13,1,8,0,4
+Saint Mary's,003-005,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Sue Ann Armitage,31,3,19,1,8
+Saint Mary's,003-005,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Amy Lorenzini,79,12,24,3,40
+Saint Mary's,003-005,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),23,1,9,0,13
+Saint Mary's,003-005,Democratic Delegates,05,DEM,Adrian Boafo (Biden),76,12,32,1,31
+Saint Mary's,003-005,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),87,13,30,3,41
+Saint Mary's,003-005,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),85,13,30,3,39
+Saint Mary's,003-005,Democratic Delegates,05,DEM,Zina Humphries (Biden),86,14,30,2,40
+Saint Mary's,003-005,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),72,12,26,1,33
+Saint Mary's,003-005,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),73,13,29,1,30
+Saint Mary's,003-005,Democratic Delegates,05,DEM,David M. Salazar (Biden),74,14,28,1,31
+Saint Mary's,003-005,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),88,14,30,4,40
+Saint Mary's,003-005,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),83,12,31,4,36
+Saint Mary's,003-006,President - Vice Pres,05,DEM,Joe Biden,3,0,3,0,0
+Saint Mary's,003-006,President - Vice Pres,05,DEM,Dean Phillips,1,0,0,0,1
+Saint Mary's,003-006,President - Vice Pres,05,DEM,Marianne Williamson,0,0,0,0,0
+Saint Mary's,003-006,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,1,0,0,0,1
+Saint Mary's,003-006,U.S. Senator,,DEM,Angela Alsobrooks,0,0,0,0,0
+Saint Mary's,003-006,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Saint Mary's,003-006,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Saint Mary's,003-006,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Saint Mary's,003-006,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Saint Mary's,003-006,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Saint Mary's,003-006,U.S. Senator,,DEM,Joseph Perez,1,0,1,0,0
+Saint Mary's,003-006,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Saint Mary's,003-006,U.S. Senator,,DEM,David J. Trone,4,0,2,0,2
+Saint Mary's,003-006,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Saint Mary's,003-006,U.S. Congress,05,DEM,Quincy Bareebe,1,0,0,0,1
+Saint Mary's,003-006,U.S. Congress,05,DEM,Andrea L. Crooms,0,0,0,0,0
+Saint Mary's,003-006,U.S. Congress,05,DEM,Steny Hoyer,4,0,3,0,1
+Saint Mary's,003-006,U.S. Congress,05,DEM,McKayla Wilkes,0,0,0,0,0
+Saint Mary's,003-006,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Sue Ann Armitage,2,0,0,0,2
+Saint Mary's,003-006,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Amy Lorenzini,2,0,2,0,0
+Saint Mary's,003-006,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),0,0,0,0,0
+Saint Mary's,003-006,Democratic Delegates,05,DEM,Adrian Boafo (Biden),1,0,1,0,0
+Saint Mary's,003-006,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),4,0,3,0,1
+Saint Mary's,003-006,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),3,0,3,0,0
+Saint Mary's,003-006,Democratic Delegates,05,DEM,Zina Humphries (Biden),3,0,3,0,0
+Saint Mary's,003-006,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),1,0,1,0,0
+Saint Mary's,003-006,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),1,0,1,0,0
+Saint Mary's,003-006,Democratic Delegates,05,DEM,David M. Salazar (Biden),1,0,1,0,0
+Saint Mary's,003-006,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),3,0,3,0,0
+Saint Mary's,003-006,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),4,0,3,0,1
+Saint Mary's,003-007,President - Vice Pres,05,DEM,Joe Biden,1,1,0,0,0
+Saint Mary's,003-007,President - Vice Pres,05,DEM,Dean Phillips,0,0,0,0,0
+Saint Mary's,003-007,President - Vice Pres,05,DEM,Marianne Williamson,0,0,0,0,0
+Saint Mary's,003-007,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,0,0,0,0,0
+Saint Mary's,003-007,U.S. Senator,,DEM,Angela Alsobrooks,1,1,0,0,0
+Saint Mary's,003-007,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Saint Mary's,003-007,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Saint Mary's,003-007,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Saint Mary's,003-007,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Saint Mary's,003-007,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Saint Mary's,003-007,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Saint Mary's,003-007,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Saint Mary's,003-007,U.S. Senator,,DEM,David J. Trone,0,0,0,0,0
+Saint Mary's,003-007,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Saint Mary's,003-007,U.S. Congress,05,DEM,Quincy Bareebe,0,0,0,0,0
+Saint Mary's,003-007,U.S. Congress,05,DEM,Andrea L. Crooms,0,0,0,0,0
+Saint Mary's,003-007,U.S. Congress,05,DEM,Steny Hoyer,1,1,0,0,0
+Saint Mary's,003-007,U.S. Congress,05,DEM,McKayla Wilkes,0,0,0,0,0
+Saint Mary's,003-007,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Sue Ann Armitage,1,1,0,0,0
+Saint Mary's,003-007,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Amy Lorenzini,0,0,0,0,0
+Saint Mary's,003-007,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),0,0,0,0,0
+Saint Mary's,003-007,Democratic Delegates,05,DEM,Adrian Boafo (Biden),1,1,0,0,0
+Saint Mary's,003-007,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),1,1,0,0,0
+Saint Mary's,003-007,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),1,1,0,0,0
+Saint Mary's,003-007,Democratic Delegates,05,DEM,Zina Humphries (Biden),1,1,0,0,0
+Saint Mary's,003-007,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),1,1,0,0,0
+Saint Mary's,003-007,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),1,1,0,0,0
+Saint Mary's,003-007,Democratic Delegates,05,DEM,David M. Salazar (Biden),1,1,0,0,0
+Saint Mary's,003-007,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),1,1,0,0,0
+Saint Mary's,003-007,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),1,1,0,0,0
+Saint Mary's,004-001,President - Vice Pres,05,DEM,Joe Biden,448,74,200,13,161
+Saint Mary's,004-001,President - Vice Pres,05,DEM,Dean Phillips,11,3,4,1,3
+Saint Mary's,004-001,President - Vice Pres,05,DEM,Marianne Williamson,20,5,1,0,14
+Saint Mary's,004-001,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,77,16,20,1,40
+Saint Mary's,004-001,U.S. Senator,,DEM,Angela Alsobrooks,257,45,93,10,109
+Saint Mary's,004-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",6,3,1,0,2
+Saint Mary's,004-001,U.S. Senator,,DEM,Marcellus Crews,5,1,0,0,4
+Saint Mary's,004-001,U.S. Senator,,DEM,Brian E. Frydenborg,6,0,2,0,4
+Saint Mary's,004-001,U.S. Senator,,DEM,Scottie J. Griffin,7,1,1,0,5
+Saint Mary's,004-001,U.S. Senator,,DEM,Robert K. Houton,4,1,1,0,2
+Saint Mary's,004-001,U.S. Senator,,DEM,Joseph Perez,4,2,2,0,0
+Saint Mary's,004-001,U.S. Senator,,DEM,Steven Henry Seuferer,9,1,3,0,5
+Saint Mary's,004-001,U.S. Senator,,DEM,David J. Trone,236,40,116,4,76
+Saint Mary's,004-001,U.S. Senator,,DEM,Andrew Jaye Wildman,4,2,0,1,1
+Saint Mary's,004-001,U.S. Congress,05,DEM,Quincy Bareebe,30,4,13,0,13
+Saint Mary's,004-001,U.S. Congress,05,DEM,Andrea L. Crooms,40,12,9,1,18
+Saint Mary's,004-001,U.S. Congress,05,DEM,Steny Hoyer,429,72,180,14,163
+Saint Mary's,004-001,U.S. Congress,05,DEM,McKayla Wilkes,39,8,16,0,15
+Saint Mary's,004-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Sue Ann Armitage,222,41,87,5,89
+Saint Mary's,004-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Amy Lorenzini,301,56,114,8,123
+Saint Mary's,004-001,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),83,20,21,0,42
+Saint Mary's,004-001,Democratic Delegates,05,DEM,Adrian Boafo (Biden),310,57,137,11,105
+Saint Mary's,004-001,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),347,60,145,11,131
+Saint Mary's,004-001,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),337,63,147,9,118
+Saint Mary's,004-001,Democratic Delegates,05,DEM,Zina Humphries (Biden),318,58,138,11,111
+Saint Mary's,004-001,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),329,59,148,10,112
+Saint Mary's,004-001,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),280,49,126,11,94
+Saint Mary's,004-001,Democratic Delegates,05,DEM,David M. Salazar (Biden),288,54,123,9,102
+Saint Mary's,004-001,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),363,65,167,11,120
+Saint Mary's,004-001,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),319,56,144,11,108
+Saint Mary's,005-001,President - Vice Pres,05,DEM,Joe Biden,492,82,254,15,141
+Saint Mary's,005-001,President - Vice Pres,05,DEM,Dean Phillips,11,2,3,1,5
+Saint Mary's,005-001,President - Vice Pres,05,DEM,Marianne Williamson,20,1,7,3,9
+Saint Mary's,005-001,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,95,19,30,3,43
+Saint Mary's,005-001,U.S. Senator,,DEM,Angela Alsobrooks,265,46,106,10,103
+Saint Mary's,005-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",8,2,4,0,2
+Saint Mary's,005-001,U.S. Senator,,DEM,Marcellus Crews,5,0,1,1,3
+Saint Mary's,005-001,U.S. Senator,,DEM,Brian E. Frydenborg,7,0,4,0,3
+Saint Mary's,005-001,U.S. Senator,,DEM,Scottie J. Griffin,14,3,6,1,4
+Saint Mary's,005-001,U.S. Senator,,DEM,Robert K. Houton,3,0,0,0,3
+Saint Mary's,005-001,U.S. Senator,,DEM,Joseph Perez,12,3,5,1,3
+Saint Mary's,005-001,U.S. Senator,,DEM,Steven Henry Seuferer,10,3,2,1,4
+Saint Mary's,005-001,U.S. Senator,,DEM,David J. Trone,269,42,157,6,64
+Saint Mary's,005-001,U.S. Senator,,DEM,Andrew Jaye Wildman,3,1,0,0,2
+Saint Mary's,005-001,U.S. Congress,05,DEM,Quincy Bareebe,37,4,15,1,17
+Saint Mary's,005-001,U.S. Congress,05,DEM,Andrea L. Crooms,35,5,12,2,16
+Saint Mary's,005-001,U.S. Congress,05,DEM,Steny Hoyer,489,83,248,15,143
+Saint Mary's,005-001,U.S. Congress,05,DEM,McKayla Wilkes,43,6,17,2,18
+Saint Mary's,005-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Sue Ann Armitage,252,44,139,5,64
+Saint Mary's,005-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Amy Lorenzini,324,53,129,16,126
+Saint Mary's,005-001,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),111,30,30,4,47
+Saint Mary's,005-001,Democratic Delegates,05,DEM,Adrian Boafo (Biden),327,53,165,11,98
+Saint Mary's,005-001,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),398,68,201,14,115
+Saint Mary's,005-001,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),393,70,200,12,111
+Saint Mary's,005-001,Democratic Delegates,05,DEM,Zina Humphries (Biden),377,65,197,12,103
+Saint Mary's,005-001,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),364,70,182,8,104
+Saint Mary's,005-001,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),322,51,172,11,88
+Saint Mary's,005-001,Democratic Delegates,05,DEM,David M. Salazar (Biden),348,58,184,8,98
+Saint Mary's,005-001,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),412,66,216,15,115
+Saint Mary's,005-001,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),378,59,203,12,104
+Saint Mary's,006-001,President - Vice Pres,05,DEM,Joe Biden,280,84,119,12,65
+Saint Mary's,006-001,President - Vice Pres,05,DEM,Dean Phillips,12,2,7,0,3
+Saint Mary's,006-001,President - Vice Pres,05,DEM,Marianne Williamson,10,3,4,1,2
+Saint Mary's,006-001,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,43,12,11,0,20
+Saint Mary's,006-001,U.S. Senator,,DEM,Angela Alsobrooks,147,52,53,4,38
+Saint Mary's,006-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",6,1,1,1,3
+Saint Mary's,006-001,U.S. Senator,,DEM,Marcellus Crews,5,0,4,0,1
+Saint Mary's,006-001,U.S. Senator,,DEM,Brian E. Frydenborg,3,3,0,0,0
+Saint Mary's,006-001,U.S. Senator,,DEM,Scottie J. Griffin,3,0,0,1,2
+Saint Mary's,006-001,U.S. Senator,,DEM,Robert K. Houton,4,1,1,0,2
+Saint Mary's,006-001,U.S. Senator,,DEM,Joseph Perez,8,0,5,0,3
+Saint Mary's,006-001,U.S. Senator,,DEM,Steven Henry Seuferer,5,1,1,0,3
+Saint Mary's,006-001,U.S. Senator,,DEM,David J. Trone,157,43,73,6,35
+Saint Mary's,006-001,U.S. Senator,,DEM,Andrew Jaye Wildman,2,0,1,0,1
+Saint Mary's,006-001,U.S. Congress,05,DEM,Quincy Bareebe,19,2,13,0,4
+Saint Mary's,006-001,U.S. Congress,05,DEM,Andrea L. Crooms,23,6,5,1,11
+Saint Mary's,006-001,U.S. Congress,05,DEM,Steny Hoyer,271,88,112,10,61
+Saint Mary's,006-001,U.S. Congress,05,DEM,McKayla Wilkes,28,4,9,2,13
+Saint Mary's,006-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Sue Ann Armitage,141,43,57,9,32
+Saint Mary's,006-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Amy Lorenzini,199,58,79,4,58
+Saint Mary's,006-001,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),58,13,15,2,28
+Saint Mary's,006-001,Democratic Delegates,05,DEM,Adrian Boafo (Biden),189,63,80,2,44
+Saint Mary's,006-001,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),240,69,101,9,61
+Saint Mary's,006-001,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),231,66,98,9,58
+Saint Mary's,006-001,Democratic Delegates,05,DEM,Zina Humphries (Biden),234,68,98,9,59
+Saint Mary's,006-001,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),206,66,81,5,54
+Saint Mary's,006-001,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),189,61,78,7,43
+Saint Mary's,006-001,Democratic Delegates,05,DEM,David M. Salazar (Biden),205,65,85,7,48
+Saint Mary's,006-001,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),245,72,103,9,61
+Saint Mary's,006-001,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),224,66,98,7,53
+Saint Mary's,006-002,President - Vice Pres,05,DEM,Joe Biden,117,20,51,11,35
+Saint Mary's,006-002,President - Vice Pres,05,DEM,Dean Phillips,2,0,1,0,1
+Saint Mary's,006-002,President - Vice Pres,05,DEM,Marianne Williamson,3,0,1,0,2
+Saint Mary's,006-002,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,22,4,4,0,14
+Saint Mary's,006-002,U.S. Senator,,DEM,Angela Alsobrooks,67,11,23,3,30
+Saint Mary's,006-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",2,0,1,0,1
+Saint Mary's,006-002,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Saint Mary's,006-002,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Saint Mary's,006-002,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Saint Mary's,006-002,U.S. Senator,,DEM,Robert K. Houton,1,0,0,0,1
+Saint Mary's,006-002,U.S. Senator,,DEM,Joseph Perez,1,1,0,0,0
+Saint Mary's,006-002,U.S. Senator,,DEM,Steven Henry Seuferer,1,0,0,0,1
+Saint Mary's,006-002,U.S. Senator,,DEM,David J. Trone,69,11,34,7,17
+Saint Mary's,006-002,U.S. Senator,,DEM,Andrew Jaye Wildman,1,1,0,0,0
+Saint Mary's,006-002,U.S. Congress,05,DEM,Quincy Bareebe,8,2,2,0,4
+Saint Mary's,006-002,U.S. Congress,05,DEM,Andrea L. Crooms,9,0,0,2,7
+Saint Mary's,006-002,U.S. Congress,05,DEM,Steny Hoyer,113,18,52,8,35
+Saint Mary's,006-002,U.S. Congress,05,DEM,McKayla Wilkes,12,2,4,1,5
+Saint Mary's,006-002,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Sue Ann Armitage,64,8,34,2,20
+Saint Mary's,006-002,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Amy Lorenzini,79,16,22,8,33
+Saint Mary's,006-002,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),20,1,3,1,15
+Saint Mary's,006-002,Democratic Delegates,05,DEM,Adrian Boafo (Biden),76,14,38,4,20
+Saint Mary's,006-002,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),97,14,46,9,28
+Saint Mary's,006-002,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),87,12,44,4,27
+Saint Mary's,006-002,Democratic Delegates,05,DEM,Zina Humphries (Biden),90,16,44,4,26
+Saint Mary's,006-002,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),92,17,38,8,29
+Saint Mary's,006-002,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),74,12,36,3,23
+Saint Mary's,006-002,Democratic Delegates,05,DEM,David M. Salazar (Biden),77,12,37,4,24
+Saint Mary's,006-002,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),92,15,48,4,25
+Saint Mary's,006-002,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),87,12,46,4,25
+Saint Mary's,006-003,President - Vice Pres,05,DEM,Joe Biden,162,31,84,6,41
+Saint Mary's,006-003,President - Vice Pres,05,DEM,Dean Phillips,4,0,0,0,4
+Saint Mary's,006-003,President - Vice Pres,05,DEM,Marianne Williamson,5,0,2,0,3
+Saint Mary's,006-003,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,40,8,10,0,22
+Saint Mary's,006-003,U.S. Senator,,DEM,Angela Alsobrooks,77,15,35,3,24
+Saint Mary's,006-003,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,0,0,1
+Saint Mary's,006-003,U.S. Senator,,DEM,Marcellus Crews,1,0,1,0,0
+Saint Mary's,006-003,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Saint Mary's,006-003,U.S. Senator,,DEM,Scottie J. Griffin,5,1,1,0,3
+Saint Mary's,006-003,U.S. Senator,,DEM,Robert K. Houton,2,1,0,1,0
+Saint Mary's,006-003,U.S. Senator,,DEM,Joseph Perez,2,0,1,0,1
+Saint Mary's,006-003,U.S. Senator,,DEM,Steven Henry Seuferer,2,0,1,0,1
+Saint Mary's,006-003,U.S. Senator,,DEM,David J. Trone,112,21,51,2,38
+Saint Mary's,006-003,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Saint Mary's,006-003,U.S. Congress,05,DEM,Quincy Bareebe,16,0,7,0,9
+Saint Mary's,006-003,U.S. Congress,05,DEM,Andrea L. Crooms,17,1,9,0,7
+Saint Mary's,006-003,U.S. Congress,05,DEM,Steny Hoyer,157,31,73,5,48
+Saint Mary's,006-003,U.S. Congress,05,DEM,McKayla Wilkes,17,3,7,1,6
+Saint Mary's,006-003,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Sue Ann Armitage,82,20,36,3,23
+Saint Mary's,006-003,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Amy Lorenzini,126,20,56,2,48
+Saint Mary's,006-003,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),44,7,10,2,25
+Saint Mary's,006-003,Democratic Delegates,05,DEM,Adrian Boafo (Biden),117,25,59,3,30
+Saint Mary's,006-003,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),152,30,70,5,47
+Saint Mary's,006-003,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),138,28,63,4,43
+Saint Mary's,006-003,Democratic Delegates,05,DEM,Zina Humphries (Biden),146,31,67,6,42
+Saint Mary's,006-003,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),124,27,57,3,37
+Saint Mary's,006-003,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),106,21,52,3,30
+Saint Mary's,006-003,Democratic Delegates,05,DEM,David M. Salazar (Biden),117,20,58,5,34
+Saint Mary's,006-003,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),155,31,69,5,50
+Saint Mary's,006-003,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),141,28,68,5,40
+Saint Mary's,006-004,President - Vice Pres,05,DEM,Joe Biden,63,11,23,1,28
+Saint Mary's,006-004,President - Vice Pres,05,DEM,Dean Phillips,1,0,0,0,1
+Saint Mary's,006-004,President - Vice Pres,05,DEM,Marianne Williamson,1,0,1,0,0
+Saint Mary's,006-004,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,17,5,7,2,3
+Saint Mary's,006-004,U.S. Senator,,DEM,Angela Alsobrooks,35,6,8,1,20
+Saint Mary's,006-004,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Saint Mary's,006-004,U.S. Senator,,DEM,Marcellus Crews,2,0,0,1,1
+Saint Mary's,006-004,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Saint Mary's,006-004,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Saint Mary's,006-004,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Saint Mary's,006-004,U.S. Senator,,DEM,Joseph Perez,1,0,0,0,1
+Saint Mary's,006-004,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Saint Mary's,006-004,U.S. Senator,,DEM,David J. Trone,36,10,17,0,9
+Saint Mary's,006-004,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Saint Mary's,006-004,U.S. Congress,05,DEM,Quincy Bareebe,4,0,1,1,2
+Saint Mary's,006-004,U.S. Congress,05,DEM,Andrea L. Crooms,9,2,4,0,3
+Saint Mary's,006-004,U.S. Congress,05,DEM,Steny Hoyer,50,10,19,0,21
+Saint Mary's,006-004,U.S. Congress,05,DEM,McKayla Wilkes,12,2,4,1,5
+Saint Mary's,006-004,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Sue Ann Armitage,32,8,11,2,11
+Saint Mary's,006-004,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Amy Lorenzini,45,10,14,0,21
+Saint Mary's,006-004,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),12,2,5,2,3
+Saint Mary's,006-004,Democratic Delegates,05,DEM,Adrian Boafo (Biden),39,8,13,0,18
+Saint Mary's,006-004,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),49,10,17,0,22
+Saint Mary's,006-004,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),50,11,15,0,24
+Saint Mary's,006-004,Democratic Delegates,05,DEM,Zina Humphries (Biden),50,10,15,0,25
+Saint Mary's,006-004,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),42,9,13,0,20
+Saint Mary's,006-004,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),37,9,12,0,16
+Saint Mary's,006-004,Democratic Delegates,05,DEM,David M. Salazar (Biden),41,9,14,0,18
+Saint Mary's,006-004,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),45,9,15,0,21
+Saint Mary's,006-004,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),44,10,14,0,20
+Saint Mary's,007-001,President - Vice Pres,05,DEM,Joe Biden,176,24,76,4,72
+Saint Mary's,007-001,President - Vice Pres,05,DEM,Dean Phillips,7,0,4,0,3
+Saint Mary's,007-001,President - Vice Pres,05,DEM,Marianne Williamson,12,1,2,0,9
+Saint Mary's,007-001,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,47,5,18,0,24
+Saint Mary's,007-001,U.S. Senator,,DEM,Angela Alsobrooks,100,18,37,2,43
+Saint Mary's,007-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",5,2,1,0,2
+Saint Mary's,007-001,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Saint Mary's,007-001,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Saint Mary's,007-001,U.S. Senator,,DEM,Scottie J. Griffin,5,1,1,0,3
+Saint Mary's,007-001,U.S. Senator,,DEM,Robert K. Houton,3,0,2,0,1
+Saint Mary's,007-001,U.S. Senator,,DEM,Joseph Perez,2,0,1,0,1
+Saint Mary's,007-001,U.S. Senator,,DEM,Steven Henry Seuferer,3,1,1,0,1
+Saint Mary's,007-001,U.S. Senator,,DEM,David J. Trone,113,10,51,3,49
+Saint Mary's,007-001,U.S. Senator,,DEM,Andrew Jaye Wildman,4,0,2,0,2
+Saint Mary's,007-001,U.S. Congress,05,DEM,Quincy Bareebe,8,2,2,0,4
+Saint Mary's,007-001,U.S. Congress,05,DEM,Andrea L. Crooms,22,3,6,0,13
+Saint Mary's,007-001,U.S. Congress,05,DEM,Steny Hoyer,190,23,87,3,77
+Saint Mary's,007-001,U.S. Congress,05,DEM,McKayla Wilkes,20,4,5,1,10
+Saint Mary's,007-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Sue Ann Armitage,105,12,49,0,44
+Saint Mary's,007-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Amy Lorenzini,134,18,47,5,64
+Saint Mary's,007-001,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),36,2,8,0,26
+Saint Mary's,007-001,Democratic Delegates,05,DEM,Adrian Boafo (Biden),125,19,56,3,47
+Saint Mary's,007-001,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),151,23,60,4,64
+Saint Mary's,007-001,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),143,22,59,4,58
+Saint Mary's,007-001,Democratic Delegates,05,DEM,Zina Humphries (Biden),143,23,60,4,56
+Saint Mary's,007-001,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),129,18,56,2,53
+Saint Mary's,007-001,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),124,19,58,3,44
+Saint Mary's,007-001,Democratic Delegates,05,DEM,David M. Salazar (Biden),124,18,56,2,48
+Saint Mary's,007-001,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),148,20,64,4,60
+Saint Mary's,007-001,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),138,22,59,4,53
+Saint Mary's,008-001,President - Vice Pres,05,DEM,Joe Biden,465,86,192,18,169
+Saint Mary's,008-001,President - Vice Pres,05,DEM,Dean Phillips,19,4,5,0,10
+Saint Mary's,008-001,President - Vice Pres,05,DEM,Marianne Williamson,29,7,7,0,15
+Saint Mary's,008-001,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,65,19,20,1,25
+Saint Mary's,008-001,U.S. Senator,,DEM,Angela Alsobrooks,295,54,113,11,117
+Saint Mary's,008-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",6,2,0,0,4
+Saint Mary's,008-001,U.S. Senator,,DEM,Marcellus Crews,13,0,5,0,8
+Saint Mary's,008-001,U.S. Senator,,DEM,Brian E. Frydenborg,6,1,4,0,1
+Saint Mary's,008-001,U.S. Senator,,DEM,Scottie J. Griffin,6,0,3,0,3
+Saint Mary's,008-001,U.S. Senator,,DEM,Robert K. Houton,3,1,1,0,1
+Saint Mary's,008-001,U.S. Senator,,DEM,Joseph Perez,9,0,4,0,5
+Saint Mary's,008-001,U.S. Senator,,DEM,Steven Henry Seuferer,6,1,1,0,4
+Saint Mary's,008-001,U.S. Senator,,DEM,David J. Trone,224,55,87,8,74
+Saint Mary's,008-001,U.S. Senator,,DEM,Andrew Jaye Wildman,2,1,0,0,1
+Saint Mary's,008-001,U.S. Congress,05,DEM,Quincy Bareebe,38,11,11,1,15
+Saint Mary's,008-001,U.S. Congress,05,DEM,Andrea L. Crooms,52,12,14,3,23
+Saint Mary's,008-001,U.S. Congress,05,DEM,Steny Hoyer,404,81,174,10,139
+Saint Mary's,008-001,U.S. Congress,05,DEM,McKayla Wilkes,74,11,22,3,38
+Saint Mary's,008-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Sue Ann Armitage,274,62,112,7,93
+Saint Mary's,008-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Amy Lorenzini,270,50,97,7,116
+Saint Mary's,008-001,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),108,24,24,1,59
+Saint Mary's,008-001,Democratic Delegates,05,DEM,Adrian Boafo (Biden),317,71,133,7,106
+Saint Mary's,008-001,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),388,88,152,8,140
+Saint Mary's,008-001,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),365,75,150,7,133
+Saint Mary's,008-001,Democratic Delegates,05,DEM,Zina Humphries (Biden),374,78,152,7,137
+Saint Mary's,008-001,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),328,76,133,9,110
+Saint Mary's,008-001,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),294,68,128,7,91
+Saint Mary's,008-001,Democratic Delegates,05,DEM,David M. Salazar (Biden),308,67,132,6,103
+Saint Mary's,008-001,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),383,80,162,9,132
+Saint Mary's,008-001,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),358,73,153,6,126
+Saint Mary's,008-002,President - Vice Pres,05,DEM,Joe Biden,173,28,87,9,49
+Saint Mary's,008-002,President - Vice Pres,05,DEM,Dean Phillips,6,1,1,0,4
+Saint Mary's,008-002,President - Vice Pres,05,DEM,Marianne Williamson,4,0,0,0,4
+Saint Mary's,008-002,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,35,6,9,2,18
+Saint Mary's,008-002,U.S. Senator,,DEM,Angela Alsobrooks,104,20,41,6,37
+Saint Mary's,008-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,0,0,1
+Saint Mary's,008-002,U.S. Senator,,DEM,Marcellus Crews,2,1,1,0,0
+Saint Mary's,008-002,U.S. Senator,,DEM,Brian E. Frydenborg,4,0,4,0,0
+Saint Mary's,008-002,U.S. Senator,,DEM,Scottie J. Griffin,1,0,0,0,1
+Saint Mary's,008-002,U.S. Senator,,DEM,Robert K. Houton,1,0,0,1,0
+Saint Mary's,008-002,U.S. Senator,,DEM,Joseph Perez,2,0,0,0,2
+Saint Mary's,008-002,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Saint Mary's,008-002,U.S. Senator,,DEM,David J. Trone,94,14,46,4,30
+Saint Mary's,008-002,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Saint Mary's,008-002,U.S. Congress,05,DEM,Quincy Bareebe,12,2,6,2,2
+Saint Mary's,008-002,U.S. Congress,05,DEM,Andrea L. Crooms,14,0,2,1,11
+Saint Mary's,008-002,U.S. Congress,05,DEM,Steny Hoyer,161,26,77,7,51
+Saint Mary's,008-002,U.S. Congress,05,DEM,McKayla Wilkes,28,5,10,1,12
+Saint Mary's,008-002,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Sue Ann Armitage,104,14,57,1,32
+Saint Mary's,008-002,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Amy Lorenzini,108,20,37,10,41
+Saint Mary's,008-002,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),35,5,7,1,22
+Saint Mary's,008-002,Democratic Delegates,05,DEM,Adrian Boafo (Biden),121,20,61,7,33
+Saint Mary's,008-002,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),152,28,74,7,43
+Saint Mary's,008-002,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),146,25,72,7,42
+Saint Mary's,008-002,Democratic Delegates,05,DEM,Zina Humphries (Biden),150,24,74,5,47
+Saint Mary's,008-002,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),127,21,65,4,37
+Saint Mary's,008-002,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),118,20,61,4,33
+Saint Mary's,008-002,Democratic Delegates,05,DEM,David M. Salazar (Biden),118,20,60,5,33
+Saint Mary's,008-002,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),155,25,78,6,46
+Saint Mary's,008-002,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),151,26,78,7,40
+Saint Mary's,008-003,President - Vice Pres,05,DEM,Joe Biden,339,77,122,7,133
+Saint Mary's,008-003,President - Vice Pres,05,DEM,Dean Phillips,8,2,3,0,3
+Saint Mary's,008-003,President - Vice Pres,05,DEM,Marianne Williamson,15,4,6,2,3
+Saint Mary's,008-003,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,46,9,8,1,28
+Saint Mary's,008-003,U.S. Senator,,DEM,Angela Alsobrooks,219,52,65,6,96
+Saint Mary's,008-003,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",6,2,1,0,3
+Saint Mary's,008-003,U.S. Senator,,DEM,Marcellus Crews,4,2,0,1,1
+Saint Mary's,008-003,U.S. Senator,,DEM,Brian E. Frydenborg,2,0,0,0,2
+Saint Mary's,008-003,U.S. Senator,,DEM,Scottie J. Griffin,2,0,0,0,2
+Saint Mary's,008-003,U.S. Senator,,DEM,Robert K. Houton,1,0,0,0,1
+Saint Mary's,008-003,U.S. Senator,,DEM,Joseph Perez,7,2,4,1,0
+Saint Mary's,008-003,U.S. Senator,,DEM,Steven Henry Seuferer,6,0,2,1,3
+Saint Mary's,008-003,U.S. Senator,,DEM,David J. Trone,148,33,57,1,57
+Saint Mary's,008-003,U.S. Senator,,DEM,Andrew Jaye Wildman,2,0,1,0,1
+Saint Mary's,008-003,U.S. Congress,05,DEM,Quincy Bareebe,21,3,10,1,7
+Saint Mary's,008-003,U.S. Congress,05,DEM,Andrea L. Crooms,29,4,8,0,17
+Saint Mary's,008-003,U.S. Congress,05,DEM,Steny Hoyer,298,75,100,7,116
+Saint Mary's,008-003,U.S. Congress,05,DEM,McKayla Wilkes,52,9,17,2,24
+Saint Mary's,008-003,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Sue Ann Armitage,178,54,62,4,58
+Saint Mary's,008-003,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Amy Lorenzini,211,38,64,6,103
+Saint Mary's,008-003,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),91,18,23,3,47
+Saint Mary's,008-003,Democratic Delegates,05,DEM,Adrian Boafo (Biden),228,58,76,1,93
+Saint Mary's,008-003,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),274,66,88,5,115
+Saint Mary's,008-003,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),270,66,94,6,104
+Saint Mary's,008-003,Democratic Delegates,05,DEM,Zina Humphries (Biden),263,61,87,5,110
+Saint Mary's,008-003,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),227,59,79,1,88
+Saint Mary's,008-003,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),204,56,76,2,70
+Saint Mary's,008-003,Democratic Delegates,05,DEM,David M. Salazar (Biden),226,59,83,1,83
+Saint Mary's,008-003,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),273,64,94,7,108
+Saint Mary's,008-003,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),252,60,89,6,97
+Saint Mary's,008-004,President - Vice Pres,05,DEM,Joe Biden,272,27,110,7,128
+Saint Mary's,008-004,President - Vice Pres,05,DEM,Dean Phillips,8,0,7,0,1
+Saint Mary's,008-004,President - Vice Pres,05,DEM,Marianne Williamson,10,1,1,0,8
+Saint Mary's,008-004,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,27,6,8,0,13
+Saint Mary's,008-004,U.S. Senator,,DEM,Angela Alsobrooks,160,18,53,4,85
+Saint Mary's,008-004,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",5,1,1,0,3
+Saint Mary's,008-004,U.S. Senator,,DEM,Marcellus Crews,8,2,3,1,2
+Saint Mary's,008-004,U.S. Senator,,DEM,Brian E. Frydenborg,6,2,3,0,1
+Saint Mary's,008-004,U.S. Senator,,DEM,Scottie J. Griffin,7,0,4,0,3
+Saint Mary's,008-004,U.S. Senator,,DEM,Robert K. Houton,3,0,1,1,1
+Saint Mary's,008-004,U.S. Senator,,DEM,Joseph Perez,3,0,0,0,3
+Saint Mary's,008-004,U.S. Senator,,DEM,Steven Henry Seuferer,1,0,0,0,1
+Saint Mary's,008-004,U.S. Senator,,DEM,David J. Trone,115,8,60,1,46
+Saint Mary's,008-004,U.S. Senator,,DEM,Andrew Jaye Wildman,3,1,1,0,1
+Saint Mary's,008-004,U.S. Congress,05,DEM,Quincy Bareebe,6,2,2,0,2
+Saint Mary's,008-004,U.S. Congress,05,DEM,Andrea L. Crooms,17,2,8,0,7
+Saint Mary's,008-004,U.S. Congress,05,DEM,Steny Hoyer,248,25,103,5,115
+Saint Mary's,008-004,U.S. Congress,05,DEM,McKayla Wilkes,43,5,13,2,23
+Saint Mary's,008-004,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Sue Ann Armitage,134,14,59,2,59
+Saint Mary's,008-004,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Amy Lorenzini,169,18,60,4,87
+Saint Mary's,008-004,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),57,6,18,0,33
+Saint Mary's,008-004,Democratic Delegates,05,DEM,Adrian Boafo (Biden),203,19,85,4,95
+Saint Mary's,008-004,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),231,26,86,5,114
+Saint Mary's,008-004,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),226,25,93,5,103
+Saint Mary's,008-004,Democratic Delegates,05,DEM,Zina Humphries (Biden),235,23,97,5,110
+Saint Mary's,008-004,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),217,22,84,5,106
+Saint Mary's,008-004,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),191,17,82,5,87
+Saint Mary's,008-004,Democratic Delegates,05,DEM,David M. Salazar (Biden),202,19,84,6,93
+Saint Mary's,008-004,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),236,24,97,6,109
+Saint Mary's,008-004,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),217,22,92,5,98
+Saint Mary's,008-005,President - Vice Pres,05,DEM,Joe Biden,317,62,151,8,96
+Saint Mary's,008-005,President - Vice Pres,05,DEM,Dean Phillips,6,2,1,0,3
+Saint Mary's,008-005,President - Vice Pres,05,DEM,Marianne Williamson,5,0,3,0,2
+Saint Mary's,008-005,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,48,10,17,3,18
+Saint Mary's,008-005,U.S. Senator,,DEM,Angela Alsobrooks,173,32,74,7,60
+Saint Mary's,008-005,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",6,0,3,1,2
+Saint Mary's,008-005,U.S. Senator,,DEM,Marcellus Crews,7,0,4,0,3
+Saint Mary's,008-005,U.S. Senator,,DEM,Brian E. Frydenborg,4,0,2,0,2
+Saint Mary's,008-005,U.S. Senator,,DEM,Scottie J. Griffin,4,1,2,1,0
+Saint Mary's,008-005,U.S. Senator,,DEM,Robert K. Houton,2,2,0,0,0
+Saint Mary's,008-005,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Saint Mary's,008-005,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Saint Mary's,008-005,U.S. Senator,,DEM,David J. Trone,171,39,80,2,50
+Saint Mary's,008-005,U.S. Senator,,DEM,Andrew Jaye Wildman,2,0,1,0,1
+Saint Mary's,008-005,U.S. Congress,05,DEM,Quincy Bareebe,23,6,11,2,4
+Saint Mary's,008-005,U.S. Congress,05,DEM,Andrea L. Crooms,29,2,15,0,12
+Saint Mary's,008-005,U.S. Congress,05,DEM,Steny Hoyer,277,60,127,9,81
+Saint Mary's,008-005,U.S. Congress,05,DEM,McKayla Wilkes,40,8,15,0,17
+Saint Mary's,008-005,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Sue Ann Armitage,155,34,75,8,38
+Saint Mary's,008-005,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Amy Lorenzini,198,37,84,2,75
+Saint Mary's,008-005,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),61,11,21,3,26
+Saint Mary's,008-005,Democratic Delegates,05,DEM,Adrian Boafo (Biden),232,45,113,5,69
+Saint Mary's,008-005,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),267,50,128,8,81
+Saint Mary's,008-005,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),269,55,130,7,77
+Saint Mary's,008-005,Democratic Delegates,05,DEM,Zina Humphries (Biden),264,56,129,7,72
+Saint Mary's,008-005,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),225,45,113,6,61
+Saint Mary's,008-005,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),218,47,108,6,57
+Saint Mary's,008-005,Democratic Delegates,05,DEM,David M. Salazar (Biden),226,44,113,5,64
+Saint Mary's,008-005,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),256,52,123,7,74
+Saint Mary's,008-005,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),252,53,124,7,68
+Saint Mary's,008-006,President - Vice Pres,05,DEM,Joe Biden,154,27,70,8,49
+Saint Mary's,008-006,President - Vice Pres,05,DEM,Dean Phillips,3,0,1,0,2
+Saint Mary's,008-006,President - Vice Pres,05,DEM,Marianne Williamson,3,0,0,1,2
+Saint Mary's,008-006,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,17,3,5,1,8
+Saint Mary's,008-006,U.S. Senator,,DEM,Angela Alsobrooks,96,21,32,9,34
+Saint Mary's,008-006,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,0,0,1
+Saint Mary's,008-006,U.S. Senator,,DEM,Marcellus Crews,5,0,2,0,3
+Saint Mary's,008-006,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Saint Mary's,008-006,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Saint Mary's,008-006,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Saint Mary's,008-006,U.S. Senator,,DEM,Joseph Perez,2,0,1,0,1
+Saint Mary's,008-006,U.S. Senator,,DEM,Steven Henry Seuferer,2,0,1,0,1
+Saint Mary's,008-006,U.S. Senator,,DEM,David J. Trone,65,8,38,1,18
+Saint Mary's,008-006,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Saint Mary's,008-006,U.S. Congress,05,DEM,Quincy Bareebe,9,0,3,0,6
+Saint Mary's,008-006,U.S. Congress,05,DEM,Andrea L. Crooms,16,2,9,1,4
+Saint Mary's,008-006,U.S. Congress,05,DEM,Steny Hoyer,132,26,52,6,48
+Saint Mary's,008-006,U.S. Congress,05,DEM,McKayla Wilkes,18,2,9,3,4
+Saint Mary's,008-006,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Sue Ann Armitage,85,13,39,3,30
+Saint Mary's,008-006,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Amy Lorenzini,86,15,32,7,32
+Saint Mary's,008-006,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),28,6,6,2,14
+Saint Mary's,008-006,Democratic Delegates,05,DEM,Adrian Boafo (Biden),102,17,46,7,32
+Saint Mary's,008-006,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),125,21,55,8,41
+Saint Mary's,008-006,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),122,20,54,9,39
+Saint Mary's,008-006,Democratic Delegates,05,DEM,Zina Humphries (Biden),126,19,58,8,41
+Saint Mary's,008-006,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),103,19,46,6,32
+Saint Mary's,008-006,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),89,16,41,6,26
+Saint Mary's,008-006,Democratic Delegates,05,DEM,David M. Salazar (Biden),99,21,42,5,31
+Saint Mary's,008-006,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),122,22,56,8,36
+Saint Mary's,008-006,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),119,21,54,7,37
+Saint Mary's,008-007,President - Vice Pres,05,DEM,Joe Biden,250,56,86,6,102
+Saint Mary's,008-007,President - Vice Pres,05,DEM,Dean Phillips,6,1,2,0,3
+Saint Mary's,008-007,President - Vice Pres,05,DEM,Marianne Williamson,6,0,4,0,2
+Saint Mary's,008-007,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,21,4,5,0,12
+Saint Mary's,008-007,U.S. Senator,,DEM,Angela Alsobrooks,152,33,43,5,71
+Saint Mary's,008-007,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",2,1,1,0,0
+Saint Mary's,008-007,U.S. Senator,,DEM,Marcellus Crews,4,0,1,0,3
+Saint Mary's,008-007,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,1,0,0
+Saint Mary's,008-007,U.S. Senator,,DEM,Scottie J. Griffin,4,0,4,0,0
+Saint Mary's,008-007,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Saint Mary's,008-007,U.S. Senator,,DEM,Joseph Perez,3,1,1,0,1
+Saint Mary's,008-007,U.S. Senator,,DEM,Steven Henry Seuferer,2,0,0,0,2
+Saint Mary's,008-007,U.S. Senator,,DEM,David J. Trone,107,25,42,1,39
+Saint Mary's,008-007,U.S. Senator,,DEM,Andrew Jaye Wildman,3,0,2,0,1
+Saint Mary's,008-007,U.S. Congress,05,DEM,Quincy Bareebe,15,4,4,1,6
+Saint Mary's,008-007,U.S. Congress,05,DEM,Andrea L. Crooms,19,2,8,0,9
+Saint Mary's,008-007,U.S. Congress,05,DEM,Steny Hoyer,211,51,70,5,85
+Saint Mary's,008-007,U.S. Congress,05,DEM,McKayla Wilkes,31,4,11,0,16
+Saint Mary's,008-007,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Sue Ann Armitage,131,26,44,2,59
+Saint Mary's,008-007,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Amy Lorenzini,139,34,47,2,56
+Saint Mary's,008-007,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),45,12,11,1,21
+Saint Mary's,008-007,Democratic Delegates,05,DEM,Adrian Boafo (Biden),193,49,59,4,81
+Saint Mary's,008-007,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),202,50,56,3,93
+Saint Mary's,008-007,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),196,48,60,3,85
+Saint Mary's,008-007,Democratic Delegates,05,DEM,Zina Humphries (Biden),193,49,59,3,82
+Saint Mary's,008-007,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),193,50,55,2,86
+Saint Mary's,008-007,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),179,45,57,3,74
+Saint Mary's,008-007,Democratic Delegates,05,DEM,David M. Salazar (Biden),187,49,57,4,77
+Saint Mary's,008-007,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),196,49,60,3,84
+Saint Mary's,008-007,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),190,48,59,4,79
+Saint Mary's,008-008,President - Vice Pres,05,DEM,Joe Biden,155,39,66,8,42
+Saint Mary's,008-008,President - Vice Pres,05,DEM,Dean Phillips,3,0,3,0,0
+Saint Mary's,008-008,President - Vice Pres,05,DEM,Marianne Williamson,12,1,0,1,10
+Saint Mary's,008-008,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,12,3,4,0,5
+Saint Mary's,008-008,U.S. Senator,,DEM,Angela Alsobrooks,108,21,40,8,39
+Saint Mary's,008-008,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",2,1,1,0,0
+Saint Mary's,008-008,U.S. Senator,,DEM,Marcellus Crews,1,1,0,0,0
+Saint Mary's,008-008,U.S. Senator,,DEM,Brian E. Frydenborg,2,1,1,0,0
+Saint Mary's,008-008,U.S. Senator,,DEM,Scottie J. Griffin,2,1,1,0,0
+Saint Mary's,008-008,U.S. Senator,,DEM,Robert K. Houton,2,0,0,0,2
+Saint Mary's,008-008,U.S. Senator,,DEM,Joseph Perez,1,0,1,0,0
+Saint Mary's,008-008,U.S. Senator,,DEM,Steven Henry Seuferer,3,0,0,0,3
+Saint Mary's,008-008,U.S. Senator,,DEM,David J. Trone,53,18,25,1,9
+Saint Mary's,008-008,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,0,0,1
+Saint Mary's,008-008,U.S. Congress,05,DEM,Quincy Bareebe,10,1,5,0,4
+Saint Mary's,008-008,U.S. Congress,05,DEM,Andrea L. Crooms,18,3,5,0,10
+Saint Mary's,008-008,U.S. Congress,05,DEM,Steny Hoyer,128,35,52,8,33
+Saint Mary's,008-008,U.S. Congress,05,DEM,McKayla Wilkes,20,4,6,1,9
+Saint Mary's,008-008,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Sue Ann Armitage,87,22,33,7,25
+Saint Mary's,008-008,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Amy Lorenzini,88,21,34,2,31
+Saint Mary's,008-008,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),26,5,11,0,10
+Saint Mary's,008-008,Democratic Delegates,05,DEM,Adrian Boafo (Biden),112,22,50,8,32
+Saint Mary's,008-008,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),136,35,50,8,43
+Saint Mary's,008-008,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),122,24,54,8,36
+Saint Mary's,008-008,Democratic Delegates,05,DEM,Zina Humphries (Biden),128,27,52,8,41
+Saint Mary's,008-008,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),110,25,46,8,31
+Saint Mary's,008-008,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),108,21,49,8,30
+Saint Mary's,008-008,Democratic Delegates,05,DEM,David M. Salazar (Biden),111,21,53,8,29
+Saint Mary's,008-008,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),123,25,52,8,38
+Saint Mary's,008-008,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),117,22,55,8,32
+Saint Mary's,008-009,President - Vice Pres,05,DEM,Joe Biden,25,5,13,0,7
+Saint Mary's,008-009,President - Vice Pres,05,DEM,Dean Phillips,0,0,0,0,0
+Saint Mary's,008-009,President - Vice Pres,05,DEM,Marianne Williamson,2,0,0,0,2
+Saint Mary's,008-009,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,2,1,0,0,1
+Saint Mary's,008-009,U.S. Senator,,DEM,Angela Alsobrooks,11,3,5,0,3
+Saint Mary's,008-009,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,1,0,0,0
+Saint Mary's,008-009,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Saint Mary's,008-009,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Saint Mary's,008-009,U.S. Senator,,DEM,Scottie J. Griffin,1,0,0,0,1
+Saint Mary's,008-009,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Saint Mary's,008-009,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Saint Mary's,008-009,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Saint Mary's,008-009,U.S. Senator,,DEM,David J. Trone,15,2,7,0,6
+Saint Mary's,008-009,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Saint Mary's,008-009,U.S. Congress,05,DEM,Quincy Bareebe,2,0,0,0,2
+Saint Mary's,008-009,U.S. Congress,05,DEM,Andrea L. Crooms,3,0,1,0,2
+Saint Mary's,008-009,U.S. Congress,05,DEM,Steny Hoyer,19,5,9,0,5
+Saint Mary's,008-009,U.S. Congress,05,DEM,McKayla Wilkes,5,1,3,0,1
+Saint Mary's,008-009,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Sue Ann Armitage,15,2,10,0,3
+Saint Mary's,008-009,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Amy Lorenzini,15,4,4,0,7
+Saint Mary's,008-009,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),5,1,0,0,4
+Saint Mary's,008-009,Democratic Delegates,05,DEM,Adrian Boafo (Biden),18,4,7,0,7
+Saint Mary's,008-009,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),16,4,7,0,5
+Saint Mary's,008-009,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),16,4,7,0,5
+Saint Mary's,008-009,Democratic Delegates,05,DEM,Zina Humphries (Biden),17,4,7,0,6
+Saint Mary's,008-009,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),16,4,7,0,5
+Saint Mary's,008-009,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),15,4,6,0,5
+Saint Mary's,008-009,Democratic Delegates,05,DEM,David M. Salazar (Biden),15,4,6,0,5
+Saint Mary's,008-009,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),17,4,7,0,6
+Saint Mary's,008-009,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),17,3,8,0,6
+Saint Mary's,008-010,President - Vice Pres,05,DEM,Joe Biden,0,0,0,0,0
+Saint Mary's,008-010,President - Vice Pres,05,DEM,Dean Phillips,0,0,0,0,0
+Saint Mary's,008-010,President - Vice Pres,05,DEM,Marianne Williamson,0,0,0,0,0
+Saint Mary's,008-010,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,0,0,0,0,0
+Saint Mary's,008-010,U.S. Senator,,DEM,Angela Alsobrooks,0,0,0,0,0
+Saint Mary's,008-010,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Saint Mary's,008-010,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Saint Mary's,008-010,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Saint Mary's,008-010,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Saint Mary's,008-010,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Saint Mary's,008-010,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Saint Mary's,008-010,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Saint Mary's,008-010,U.S. Senator,,DEM,David J. Trone,0,0,0,0,0
+Saint Mary's,008-010,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Saint Mary's,008-010,U.S. Congress,05,DEM,Quincy Bareebe,0,0,0,0,0
+Saint Mary's,008-010,U.S. Congress,05,DEM,Andrea L. Crooms,0,0,0,0,0
+Saint Mary's,008-010,U.S. Congress,05,DEM,Steny Hoyer,0,0,0,0,0
+Saint Mary's,008-010,U.S. Congress,05,DEM,McKayla Wilkes,0,0,0,0,0
+Saint Mary's,008-010,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Sue Ann Armitage,0,0,0,0,0
+Saint Mary's,008-010,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Amy Lorenzini,0,0,0,0,0
+Saint Mary's,008-010,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),0,0,0,0,0
+Saint Mary's,008-010,Democratic Delegates,05,DEM,Adrian Boafo (Biden),0,0,0,0,0
+Saint Mary's,008-010,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),0,0,0,0,0
+Saint Mary's,008-010,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),0,0,0,0,0
+Saint Mary's,008-010,Democratic Delegates,05,DEM,Zina Humphries (Biden),0,0,0,0,0
+Saint Mary's,008-010,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),0,0,0,0,0
+Saint Mary's,008-010,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),0,0,0,0,0
+Saint Mary's,008-010,Democratic Delegates,05,DEM,David M. Salazar (Biden),0,0,0,0,0
+Saint Mary's,008-010,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),0,0,0,0,0
+Saint Mary's,008-010,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),0,0,0,0,0
+Saint Mary's,009-001,President - Vice Pres,05,DEM,Joe Biden,28,4,19,1,4
+Saint Mary's,009-001,President - Vice Pres,05,DEM,Dean Phillips,0,0,0,0,0
+Saint Mary's,009-001,President - Vice Pres,05,DEM,Marianne Williamson,0,0,0,0,0
+Saint Mary's,009-001,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,0,0,0,0,0
+Saint Mary's,009-001,U.S. Senator,,DEM,Angela Alsobrooks,11,1,7,0,3
+Saint Mary's,009-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Saint Mary's,009-001,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Saint Mary's,009-001,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Saint Mary's,009-001,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Saint Mary's,009-001,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Saint Mary's,009-001,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Saint Mary's,009-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Saint Mary's,009-001,U.S. Senator,,DEM,David J. Trone,16,3,11,1,1
+Saint Mary's,009-001,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Saint Mary's,009-001,U.S. Congress,05,DEM,Quincy Bareebe,0,0,0,0,0
+Saint Mary's,009-001,U.S. Congress,05,DEM,Andrea L. Crooms,0,0,0,0,0
+Saint Mary's,009-001,U.S. Congress,05,DEM,Steny Hoyer,28,4,19,1,4
+Saint Mary's,009-001,U.S. Congress,05,DEM,McKayla Wilkes,0,0,0,0,0
+Saint Mary's,009-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Sue Ann Armitage,9,2,5,0,2
+Saint Mary's,009-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,DEM,Amy Lorenzini,16,2,11,1,2
+Saint Mary's,009-001,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),4,1,2,1,0
+Saint Mary's,009-001,Democratic Delegates,05,DEM,Adrian Boafo (Biden),17,3,10,1,3
+Saint Mary's,009-001,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),21,3,14,1,3
+Saint Mary's,009-001,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),19,4,11,1,3
+Saint Mary's,009-001,Democratic Delegates,05,DEM,Zina Humphries (Biden),19,4,11,1,3
+Saint Mary's,009-001,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),19,3,12,1,3
+Saint Mary's,009-001,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),18,3,11,1,3
+Saint Mary's,009-001,Democratic Delegates,05,DEM,David M. Salazar (Biden),16,3,9,1,3
+Saint Mary's,009-001,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),19,3,12,1,3
+Saint Mary's,009-001,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),17,3,11,0,3
+Saint Mary's,001-001,President - Vice Pres,05,REP,Nikki R. Haley,96,20,32,3,41
+Saint Mary's,001-001,President - Vice Pres,05,REP,Donald J. Trump,306,77,44,8,177
+Saint Mary's,001-001,U.S. Senator,,REP,Moe H. Barakat,2,0,0,0,2
+Saint Mary's,001-001,U.S. Senator,,REP,Chris Chaffee,31,8,2,0,21
+Saint Mary's,001-001,U.S. Senator,,REP,Robin Ficker,103,28,5,2,68
+Saint Mary's,001-001,U.S. Senator,,REP,Lorie R. Friend,6,1,0,0,5
+Saint Mary's,001-001,U.S. Senator,,REP,Larry Hogan,263,61,71,8,123
+Saint Mary's,001-001,U.S. Senator,,REP,John A. Myrick,1,0,1,0,0
+Saint Mary's,001-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Saint Mary's,001-001,U.S. Congress,05,REP,Michelle Talkington,280,69,49,7,155
+Saint Mary's,001-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Sue Ann Armitage,181,41,34,1,105
+Saint Mary's,001-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Amy Lorenzini,223,59,41,10,113
+Saint Mary's,001-001,REP Delegates,05,REP,Deena B. Fisher (Trump),243,63,38,6,136
+Saint Mary's,001-001,REP Delegates,05,REP,Dirk Haire (Trump),219,56,35,2,126
+Saint Mary's,001-001,REP Delegates,05,REP,J. T. Mastranadi (Trump),209,55,29,3,122
+Saint Mary's,001-001,REP Delegates,05,REP,Deb Rey,171,42,37,5,87
+Saint Mary's,001-001,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),96,19,34,3,40
+Saint Mary's,001-001,REP Alternates,05,REP,James Emerson Ashburn (Trump),246,66,35,4,141
+Saint Mary's,001-001,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),266,68,41,6,151
+Saint Mary's,001-001,REP Alternates,05,REP,Daniel Paul Creighton (Haley),86,19,31,2,34
+Saint Mary's,001-001,REP Alternates,05,REP,Brendan D. O'Leary (Haley),98,22,35,3,38
+Saint Mary's,001-001,REP Alternates,05,REP,Robert Tyler Seawell (Haley),85,17,31,2,35
+Saint Mary's,001-001,REP Alternates,05,REP,Jason Trott (Trump),239,60,37,3,139
+Saint Mary's,001-002,President - Vice Pres,05,REP,Nikki R. Haley,44,9,9,1,25
+Saint Mary's,001-002,President - Vice Pres,05,REP,Donald J. Trump,243,31,31,5,176
+Saint Mary's,001-002,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Saint Mary's,001-002,U.S. Senator,,REP,Chris Chaffee,25,6,2,0,17
+Saint Mary's,001-002,U.S. Senator,,REP,Robin Ficker,92,13,9,2,68
+Saint Mary's,001-002,U.S. Senator,,REP,Lorie R. Friend,7,0,2,0,5
+Saint Mary's,001-002,U.S. Senator,,REP,Larry Hogan,162,17,30,4,111
+Saint Mary's,001-002,U.S. Senator,,REP,John A. Myrick,2,0,2,0,0
+Saint Mary's,001-002,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Saint Mary's,001-002,U.S. Congress,05,REP,Michelle Talkington,198,28,31,3,136
+Saint Mary's,001-002,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Sue Ann Armitage,169,25,23,2,119
+Saint Mary's,001-002,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Amy Lorenzini,119,15,20,3,81
+Saint Mary's,001-002,REP Delegates,05,REP,Deena B. Fisher (Trump),186,21,24,3,138
+Saint Mary's,001-002,REP Delegates,05,REP,Dirk Haire (Trump),174,18,24,4,128
+Saint Mary's,001-002,REP Delegates,05,REP,J. T. Mastranadi (Trump),156,19,19,3,115
+Saint Mary's,001-002,REP Delegates,05,REP,Deb Rey,104,14,18,2,70
+Saint Mary's,001-002,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),39,8,11,0,20
+Saint Mary's,001-002,REP Alternates,05,REP,James Emerson Ashburn (Trump),186,21,22,3,140
+Saint Mary's,001-002,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),201,23,22,4,152
+Saint Mary's,001-002,REP Alternates,05,REP,Daniel Paul Creighton (Haley),41,8,8,1,24
+Saint Mary's,001-002,REP Alternates,05,REP,Brendan D. O'Leary (Haley),40,8,9,0,23
+Saint Mary's,001-002,REP Alternates,05,REP,Robert Tyler Seawell (Haley),37,9,9,1,18
+Saint Mary's,001-002,REP Alternates,05,REP,Jason Trott (Trump),173,20,19,3,131
+Saint Mary's,002-001,President - Vice Pres,05,REP,Nikki R. Haley,218,41,75,5,97
+Saint Mary's,002-001,President - Vice Pres,05,REP,Donald J. Trump,751,178,115,8,450
+Saint Mary's,002-001,U.S. Senator,,REP,Moe H. Barakat,10,1,3,0,6
+Saint Mary's,002-001,U.S. Senator,,REP,Chris Chaffee,57,20,10,0,27
+Saint Mary's,002-001,U.S. Senator,,REP,Robin Ficker,237,74,18,2,143
+Saint Mary's,002-001,U.S. Senator,,REP,Lorie R. Friend,17,5,3,0,9
+Saint Mary's,002-001,U.S. Senator,,REP,Larry Hogan,620,112,151,10,347
+Saint Mary's,002-001,U.S. Senator,,REP,John A. Myrick,17,2,3,0,12
+Saint Mary's,002-001,U.S. Senator,,REP,Laban Y. Seyoum,1,0,0,0,1
+Saint Mary's,002-001,U.S. Congress,05,REP,Michelle Talkington,710,165,132,8,405
+Saint Mary's,002-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Sue Ann Armitage,504,121,90,6,287
+Saint Mary's,002-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Amy Lorenzini,457,94,96,7,260
+Saint Mary's,002-001,REP Delegates,05,REP,Deena B. Fisher (Trump),611,152,86,7,366
+Saint Mary's,002-001,REP Delegates,05,REP,Dirk Haire (Trump),560,134,86,7,333
+Saint Mary's,002-001,REP Delegates,05,REP,J. T. Mastranadi (Trump),534,127,82,7,318
+Saint Mary's,002-001,REP Delegates,05,REP,Deb Rey,330,70,73,3,184
+Saint Mary's,002-001,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),219,41,71,4,103
+Saint Mary's,002-001,REP Alternates,05,REP,James Emerson Ashburn (Trump),608,145,87,7,369
+Saint Mary's,002-001,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),639,152,93,8,386
+Saint Mary's,002-001,REP Alternates,05,REP,Daniel Paul Creighton (Haley),197,37,61,4,95
+Saint Mary's,002-001,REP Alternates,05,REP,Brendan D. O'Leary (Haley),214,44,71,4,95
+Saint Mary's,002-001,REP Alternates,05,REP,Robert Tyler Seawell (Haley),207,39,68,4,96
+Saint Mary's,002-001,REP Alternates,05,REP,Jason Trott (Trump),580,141,83,7,349
+Saint Mary's,003-001,President - Vice Pres,05,REP,Nikki R. Haley,153,17,49,2,85
+Saint Mary's,003-001,President - Vice Pres,05,REP,Donald J. Trump,358,94,74,4,186
+Saint Mary's,003-001,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Saint Mary's,003-001,U.S. Senator,,REP,Chris Chaffee,27,6,5,0,16
+Saint Mary's,003-001,U.S. Senator,,REP,Robin Ficker,87,27,12,0,48
+Saint Mary's,003-001,U.S. Senator,,REP,Lorie R. Friend,18,2,9,0,7
+Saint Mary's,003-001,U.S. Senator,,REP,Larry Hogan,380,73,99,8,200
+Saint Mary's,003-001,U.S. Senator,,REP,John A. Myrick,9,3,3,0,3
+Saint Mary's,003-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Saint Mary's,003-001,U.S. Congress,05,REP,Michelle Talkington,381,80,87,5,209
+Saint Mary's,003-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Sue Ann Armitage,209,43,52,3,111
+Saint Mary's,003-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Amy Lorenzini,303,67,68,5,163
+Saint Mary's,003-001,REP Delegates,05,REP,Deena B. Fisher (Trump),301,76,60,4,161
+Saint Mary's,003-001,REP Delegates,05,REP,Dirk Haire (Trump),273,67,58,3,145
+Saint Mary's,003-001,REP Delegates,05,REP,J. T. Mastranadi (Trump),282,70,55,3,154
+Saint Mary's,003-001,REP Delegates,05,REP,Deb Rey,158,27,40,3,88
+Saint Mary's,003-001,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),136,19,40,2,75
+Saint Mary's,003-001,REP Alternates,05,REP,James Emerson Ashburn (Trump),286,78,55,3,150
+Saint Mary's,003-001,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),310,84,62,3,161
+Saint Mary's,003-001,REP Alternates,05,REP,Daniel Paul Creighton (Haley),139,17,44,4,74
+Saint Mary's,003-001,REP Alternates,05,REP,Brendan D. O'Leary (Haley),137,20,44,3,70
+Saint Mary's,003-001,REP Alternates,05,REP,Robert Tyler Seawell (Haley),123,17,42,3,61
+Saint Mary's,003-001,REP Alternates,05,REP,Jason Trott (Trump),276,74,54,3,145
+Saint Mary's,003-002,President - Vice Pres,05,REP,Nikki R. Haley,187,44,57,1,85
+Saint Mary's,003-002,President - Vice Pres,05,REP,Donald J. Trump,559,138,87,6,328
+Saint Mary's,003-002,U.S. Senator,,REP,Moe H. Barakat,9,0,3,0,6
+Saint Mary's,003-002,U.S. Senator,,REP,Chris Chaffee,44,8,6,2,28
+Saint Mary's,003-002,U.S. Senator,,REP,Robin Ficker,162,49,20,1,92
+Saint Mary's,003-002,U.S. Senator,,REP,Lorie R. Friend,20,4,4,0,12
+Saint Mary's,003-002,U.S. Senator,,REP,Larry Hogan,489,112,110,3,264
+Saint Mary's,003-002,U.S. Senator,,REP,John A. Myrick,15,7,4,0,4
+Saint Mary's,003-002,U.S. Senator,,REP,Laban Y. Seyoum,3,1,0,0,2
+Saint Mary's,003-002,U.S. Congress,05,REP,Michelle Talkington,530,127,91,5,307
+Saint Mary's,003-002,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Sue Ann Armitage,329,87,53,2,187
+Saint Mary's,003-002,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Amy Lorenzini,412,95,87,4,226
+Saint Mary's,003-002,REP Delegates,05,REP,Deena B. Fisher (Trump),472,117,72,5,278
+Saint Mary's,003-002,REP Delegates,05,REP,Dirk Haire (Trump),420,105,57,5,253
+Saint Mary's,003-002,REP Delegates,05,REP,J. T. Mastranadi (Trump),427,112,58,5,252
+Saint Mary's,003-002,REP Delegates,05,REP,Deb Rey,236,57,53,0,126
+Saint Mary's,003-002,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),180,44,53,1,82
+Saint Mary's,003-002,REP Alternates,05,REP,James Emerson Ashburn (Trump),446,116,63,5,262
+Saint Mary's,003-002,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),502,127,74,5,296
+Saint Mary's,003-002,REP Alternates,05,REP,Daniel Paul Creighton (Haley),164,38,46,2,78
+Saint Mary's,003-002,REP Alternates,05,REP,Brendan D. O'Leary (Haley),182,42,52,1,87
+Saint Mary's,003-002,REP Alternates,05,REP,Robert Tyler Seawell (Haley),155,36,48,1,70
+Saint Mary's,003-002,REP Alternates,05,REP,Jason Trott (Trump),439,115,62,4,258
+Saint Mary's,003-003,President - Vice Pres,05,REP,Nikki R. Haley,100,19,33,1,47
+Saint Mary's,003-003,President - Vice Pres,05,REP,Donald J. Trump,296,79,32,5,180
+Saint Mary's,003-003,U.S. Senator,,REP,Moe H. Barakat,5,0,0,0,5
+Saint Mary's,003-003,U.S. Senator,,REP,Chris Chaffee,31,10,4,0,17
+Saint Mary's,003-003,U.S. Senator,,REP,Robin Ficker,79,22,4,0,53
+Saint Mary's,003-003,U.S. Senator,,REP,Lorie R. Friend,12,3,2,0,7
+Saint Mary's,003-003,U.S. Senator,,REP,Larry Hogan,256,58,56,5,137
+Saint Mary's,003-003,U.S. Senator,,REP,John A. Myrick,9,2,1,1,5
+Saint Mary's,003-003,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Saint Mary's,003-003,U.S. Congress,05,REP,Michelle Talkington,285,75,36,5,169
+Saint Mary's,003-003,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Sue Ann Armitage,184,37,38,1,108
+Saint Mary's,003-003,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Amy Lorenzini,216,60,32,5,119
+Saint Mary's,003-003,REP Delegates,05,REP,Deena B. Fisher (Trump),255,67,24,2,162
+Saint Mary's,003-003,REP Delegates,05,REP,Dirk Haire (Trump),222,61,24,3,134
+Saint Mary's,003-003,REP Delegates,05,REP,J. T. Mastranadi (Trump),222,60,24,3,135
+Saint Mary's,003-003,REP Delegates,05,REP,Deb Rey,122,23,25,3,71
+Saint Mary's,003-003,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),101,22,28,3,48
+Saint Mary's,003-003,REP Alternates,05,REP,James Emerson Ashburn (Trump),248,60,27,3,158
+Saint Mary's,003-003,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),271,71,28,5,167
+Saint Mary's,003-003,REP Alternates,05,REP,Daniel Paul Creighton (Haley),103,23,33,2,45
+Saint Mary's,003-003,REP Alternates,05,REP,Brendan D. O'Leary (Haley),92,20,29,1,42
+Saint Mary's,003-003,REP Alternates,05,REP,Robert Tyler Seawell (Haley),90,19,31,1,39
+Saint Mary's,003-003,REP Alternates,05,REP,Jason Trott (Trump),235,61,25,2,147
+Saint Mary's,003-004,President - Vice Pres,05,REP,Nikki R. Haley,134,26,59,2,47
+Saint Mary's,003-004,President - Vice Pres,05,REP,Donald J. Trump,313,89,40,3,181
+Saint Mary's,003-004,U.S. Senator,,REP,Moe H. Barakat,1,0,0,0,1
+Saint Mary's,003-004,U.S. Senator,,REP,Chris Chaffee,34,6,2,0,26
+Saint Mary's,003-004,U.S. Senator,,REP,Robin Ficker,97,19,5,3,70
+Saint Mary's,003-004,U.S. Senator,,REP,Lorie R. Friend,7,4,1,0,2
+Saint Mary's,003-004,U.S. Senator,,REP,Larry Hogan,294,82,83,3,126
+Saint Mary's,003-004,U.S. Senator,,REP,John A. Myrick,10,3,4,0,3
+Saint Mary's,003-004,U.S. Senator,,REP,Laban Y. Seyoum,4,2,2,0,0
+Saint Mary's,003-004,U.S. Congress,05,REP,Michelle Talkington,332,89,69,3,171
+Saint Mary's,003-004,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Sue Ann Armitage,199,51,43,1,104
+Saint Mary's,003-004,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Amy Lorenzini,240,67,48,4,121
+Saint Mary's,003-004,REP Delegates,05,REP,Deena B. Fisher (Trump),280,70,41,2,167
+Saint Mary's,003-004,REP Delegates,05,REP,Dirk Haire (Trump),253,66,33,2,152
+Saint Mary's,003-004,REP Delegates,05,REP,J. T. Mastranadi (Trump),258,70,35,2,151
+Saint Mary's,003-004,REP Delegates,05,REP,Deb Rey,140,41,40,1,58
+Saint Mary's,003-004,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),130,23,56,2,49
+Saint Mary's,003-004,REP Alternates,05,REP,James Emerson Ashburn (Trump),261,73,31,2,155
+Saint Mary's,003-004,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),287,79,41,2,165
+Saint Mary's,003-004,REP Alternates,05,REP,Daniel Paul Creighton (Haley),126,29,52,2,43
+Saint Mary's,003-004,REP Alternates,05,REP,Brendan D. O'Leary (Haley),131,29,53,2,47
+Saint Mary's,003-004,REP Alternates,05,REP,Robert Tyler Seawell (Haley),121,23,54,2,42
+Saint Mary's,003-004,REP Alternates,05,REP,Jason Trott (Trump),254,69,33,2,150
+Saint Mary's,003-005,President - Vice Pres,05,REP,Nikki R. Haley,31,12,6,1,12
+Saint Mary's,003-005,President - Vice Pres,05,REP,Donald J. Trump,89,22,14,9,44
+Saint Mary's,003-005,U.S. Senator,,REP,Moe H. Barakat,3,2,0,1,0
+Saint Mary's,003-005,U.S. Senator,,REP,Chris Chaffee,6,1,0,0,5
+Saint Mary's,003-005,U.S. Senator,,REP,Robin Ficker,16,4,1,2,9
+Saint Mary's,003-005,U.S. Senator,,REP,Lorie R. Friend,6,3,1,1,1
+Saint Mary's,003-005,U.S. Senator,,REP,Larry Hogan,83,24,20,3,36
+Saint Mary's,003-005,U.S. Senator,,REP,John A. Myrick,3,0,0,2,1
+Saint Mary's,003-005,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Saint Mary's,003-005,U.S. Congress,05,REP,Michelle Talkington,98,26,18,8,46
+Saint Mary's,003-005,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Sue Ann Armitage,47,12,8,5,22
+Saint Mary's,003-005,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Amy Lorenzini,70,21,15,3,31
+Saint Mary's,003-005,REP Delegates,05,REP,Deena B. Fisher (Trump),76,17,9,7,43
+Saint Mary's,003-005,REP Delegates,05,REP,Dirk Haire (Trump),70,20,8,5,37
+Saint Mary's,003-005,REP Delegates,05,REP,J. T. Mastranadi (Trump),67,13,9,6,39
+Saint Mary's,003-005,REP Delegates,05,REP,Deb Rey,39,17,8,2,12
+Saint Mary's,003-005,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),29,11,6,0,12
+Saint Mary's,003-005,REP Alternates,05,REP,James Emerson Ashburn (Trump),73,19,9,7,38
+Saint Mary's,003-005,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),81,22,11,6,42
+Saint Mary's,003-005,REP Alternates,05,REP,Daniel Paul Creighton (Haley),29,9,6,1,13
+Saint Mary's,003-005,REP Alternates,05,REP,Brendan D. O'Leary (Haley),30,11,6,2,11
+Saint Mary's,003-005,REP Alternates,05,REP,Robert Tyler Seawell (Haley),26,9,7,1,9
+Saint Mary's,003-005,REP Alternates,05,REP,Jason Trott (Trump),72,19,8,6,39
+Saint Mary's,003-006,President - Vice Pres,05,REP,Nikki R. Haley,6,1,1,0,4
+Saint Mary's,003-006,President - Vice Pres,05,REP,Donald J. Trump,3,1,1,0,1
+Saint Mary's,003-006,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Saint Mary's,003-006,U.S. Senator,,REP,Chris Chaffee,0,0,0,0,0
+Saint Mary's,003-006,U.S. Senator,,REP,Robin Ficker,1,1,0,0,0
+Saint Mary's,003-006,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Saint Mary's,003-006,U.S. Senator,,REP,Larry Hogan,9,2,2,0,5
+Saint Mary's,003-006,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Saint Mary's,003-006,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Saint Mary's,003-006,U.S. Congress,05,REP,Michelle Talkington,7,1,2,0,4
+Saint Mary's,003-006,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Sue Ann Armitage,3,2,1,0,0
+Saint Mary's,003-006,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Amy Lorenzini,7,1,1,0,5
+Saint Mary's,003-006,REP Delegates,05,REP,Deena B. Fisher (Trump),2,0,1,0,1
+Saint Mary's,003-006,REP Delegates,05,REP,Dirk Haire (Trump),2,0,1,0,1
+Saint Mary's,003-006,REP Delegates,05,REP,J. T. Mastranadi (Trump),3,1,1,0,1
+Saint Mary's,003-006,REP Delegates,05,REP,Deb Rey,4,0,1,0,3
+Saint Mary's,003-006,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),6,1,1,0,4
+Saint Mary's,003-006,REP Alternates,05,REP,James Emerson Ashburn (Trump),2,0,1,0,1
+Saint Mary's,003-006,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),3,1,1,0,1
+Saint Mary's,003-006,REP Alternates,05,REP,Daniel Paul Creighton (Haley),6,1,1,0,4
+Saint Mary's,003-006,REP Alternates,05,REP,Brendan D. O'Leary (Haley),5,1,1,0,3
+Saint Mary's,003-006,REP Alternates,05,REP,Robert Tyler Seawell (Haley),4,0,1,0,3
+Saint Mary's,003-006,REP Alternates,05,REP,Jason Trott (Trump),2,0,1,0,1
+Saint Mary's,003-007,President - Vice Pres,05,REP,Nikki R. Haley,0,0,0,0,0
+Saint Mary's,003-007,President - Vice Pres,05,REP,Donald J. Trump,0,0,0,0,0
+Saint Mary's,003-007,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Saint Mary's,003-007,U.S. Senator,,REP,Chris Chaffee,0,0,0,0,0
+Saint Mary's,003-007,U.S. Senator,,REP,Robin Ficker,0,0,0,0,0
+Saint Mary's,003-007,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Saint Mary's,003-007,U.S. Senator,,REP,Larry Hogan,0,0,0,0,0
+Saint Mary's,003-007,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Saint Mary's,003-007,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Saint Mary's,003-007,U.S. Congress,05,REP,Michelle Talkington,0,0,0,0,0
+Saint Mary's,003-007,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Sue Ann Armitage,0,0,0,0,0
+Saint Mary's,003-007,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Amy Lorenzini,0,0,0,0,0
+Saint Mary's,003-007,REP Delegates,05,REP,Deena B. Fisher (Trump),0,0,0,0,0
+Saint Mary's,003-007,REP Delegates,05,REP,Dirk Haire (Trump),0,0,0,0,0
+Saint Mary's,003-007,REP Delegates,05,REP,J. T. Mastranadi (Trump),0,0,0,0,0
+Saint Mary's,003-007,REP Delegates,05,REP,Deb Rey,0,0,0,0,0
+Saint Mary's,003-007,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),0,0,0,0,0
+Saint Mary's,003-007,REP Alternates,05,REP,James Emerson Ashburn (Trump),0,0,0,0,0
+Saint Mary's,003-007,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),0,0,0,0,0
+Saint Mary's,003-007,REP Alternates,05,REP,Daniel Paul Creighton (Haley),0,0,0,0,0
+Saint Mary's,003-007,REP Alternates,05,REP,Brendan D. O'Leary (Haley),0,0,0,0,0
+Saint Mary's,003-007,REP Alternates,05,REP,Robert Tyler Seawell (Haley),0,0,0,0,0
+Saint Mary's,003-007,REP Alternates,05,REP,Jason Trott (Trump),0,0,0,0,0
+Saint Mary's,004-001,President - Vice Pres,05,REP,Nikki R. Haley,122,25,37,1,59
+Saint Mary's,004-001,President - Vice Pres,05,REP,Donald J. Trump,922,257,127,15,523
+Saint Mary's,004-001,U.S. Senator,,REP,Moe H. Barakat,7,3,1,1,2
+Saint Mary's,004-001,U.S. Senator,,REP,Chris Chaffee,101,37,13,0,51
+Saint Mary's,004-001,U.S. Senator,,REP,Robin Ficker,325,93,35,3,194
+Saint Mary's,004-001,U.S. Senator,,REP,Lorie R. Friend,25,6,5,0,14
+Saint Mary's,004-001,U.S. Senator,,REP,Larry Hogan,578,147,109,11,311
+Saint Mary's,004-001,U.S. Senator,,REP,John A. Myrick,15,5,2,1,7
+Saint Mary's,004-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Saint Mary's,004-001,U.S. Congress,05,REP,Michelle Talkington,768,219,117,13,419
+Saint Mary's,004-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Sue Ann Armitage,467,125,63,10,269
+Saint Mary's,004-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Amy Lorenzini,555,160,86,7,302
+Saint Mary's,004-001,REP Delegates,05,REP,Deena B. Fisher (Trump),777,223,109,14,431
+Saint Mary's,004-001,REP Delegates,05,REP,Dirk Haire (Trump),700,206,90,12,392
+Saint Mary's,004-001,REP Delegates,05,REP,J. T. Mastranadi (Trump),685,200,82,13,390
+Saint Mary's,004-001,REP Delegates,05,REP,Deb Rey,221,57,52,4,108
+Saint Mary's,004-001,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),137,37,37,1,62
+Saint Mary's,004-001,REP Alternates,05,REP,James Emerson Ashburn (Trump),743,210,100,11,422
+Saint Mary's,004-001,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),811,235,114,14,448
+Saint Mary's,004-001,REP Alternates,05,REP,Daniel Paul Creighton (Haley),103,25,32,2,44
+Saint Mary's,004-001,REP Alternates,05,REP,Brendan D. O'Leary (Haley),127,26,41,2,58
+Saint Mary's,004-001,REP Alternates,05,REP,Robert Tyler Seawell (Haley),104,26,30,1,47
+Saint Mary's,004-001,REP Alternates,05,REP,Jason Trott (Trump),715,214,93,12,396
+Saint Mary's,005-001,President - Vice Pres,05,REP,Nikki R. Haley,155,38,45,4,68
+Saint Mary's,005-001,President - Vice Pres,05,REP,Donald J. Trump,1112,341,152,12,607
+Saint Mary's,005-001,U.S. Senator,,REP,Moe H. Barakat,10,4,1,0,5
+Saint Mary's,005-001,U.S. Senator,,REP,Chris Chaffee,117,25,11,2,79
+Saint Mary's,005-001,U.S. Senator,,REP,Robin Ficker,369,129,30,5,205
+Saint Mary's,005-001,U.S. Senator,,REP,Lorie R. Friend,21,8,7,0,6
+Saint Mary's,005-001,U.S. Senator,,REP,Larry Hogan,719,204,144,9,362
+Saint Mary's,005-001,U.S. Senator,,REP,John A. Myrick,24,10,0,0,14
+Saint Mary's,005-001,U.S. Senator,,REP,Laban Y. Seyoum,2,0,1,0,1
+Saint Mary's,005-001,U.S. Congress,05,REP,Michelle Talkington,930,290,127,12,501
+Saint Mary's,005-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Sue Ann Armitage,527,174,82,5,266
+Saint Mary's,005-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Amy Lorenzini,701,194,103,10,394
+Saint Mary's,005-001,REP Delegates,05,REP,Deena B. Fisher (Trump),955,289,125,10,531
+Saint Mary's,005-001,REP Delegates,05,REP,Dirk Haire (Trump),869,268,121,8,472
+Saint Mary's,005-001,REP Delegates,05,REP,J. T. Mastranadi (Trump),845,258,109,9,469
+Saint Mary's,005-001,REP Delegates,05,REP,Deb Rey,221,77,43,3,98
+Saint Mary's,005-001,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),165,47,47,4,67
+Saint Mary's,005-001,REP Alternates,05,REP,James Emerson Ashburn (Trump),914,284,118,9,503
+Saint Mary's,005-001,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),951,293,124,10,524
+Saint Mary's,005-001,REP Alternates,05,REP,Daniel Paul Creighton (Haley),148,47,43,4,54
+Saint Mary's,005-001,REP Alternates,05,REP,Brendan D. O'Leary (Haley),150,39,41,4,66
+Saint Mary's,005-001,REP Alternates,05,REP,Robert Tyler Seawell (Haley),124,33,33,4,54
+Saint Mary's,005-001,REP Alternates,05,REP,Jason Trott (Trump),873,268,116,7,482
+Saint Mary's,006-001,President - Vice Pres,05,REP,Nikki R. Haley,110,37,33,2,38
+Saint Mary's,006-001,President - Vice Pres,05,REP,Donald J. Trump,608,222,75,8,303
+Saint Mary's,006-001,U.S. Senator,,REP,Moe H. Barakat,5,1,1,0,3
+Saint Mary's,006-001,U.S. Senator,,REP,Chris Chaffee,74,21,10,2,41
+Saint Mary's,006-001,U.S. Senator,,REP,Robin Ficker,205,93,6,3,103
+Saint Mary's,006-001,U.S. Senator,,REP,Lorie R. Friend,14,6,2,0,6
+Saint Mary's,006-001,U.S. Senator,,REP,Larry Hogan,424,139,92,5,188
+Saint Mary's,006-001,U.S. Senator,,REP,John A. Myrick,2,0,2,0,0
+Saint Mary's,006-001,U.S. Senator,,REP,Laban Y. Seyoum,1,0,1,0,0
+Saint Mary's,006-001,U.S. Congress,05,REP,Michelle Talkington,540,198,80,6,256
+Saint Mary's,006-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Sue Ann Armitage,338,126,49,4,159
+Saint Mary's,006-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Amy Lorenzini,371,133,56,5,177
+Saint Mary's,006-001,REP Delegates,05,REP,Deena B. Fisher (Trump),502,190,63,6,243
+Saint Mary's,006-001,REP Delegates,05,REP,Dirk Haire (Trump),474,190,52,5,227
+Saint Mary's,006-001,REP Delegates,05,REP,J. T. Mastranadi (Trump),460,176,53,4,227
+Saint Mary's,006-001,REP Delegates,05,REP,Deb Rey,192,67,38,5,82
+Saint Mary's,006-001,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),108,37,30,2,39
+Saint Mary's,006-001,REP Alternates,05,REP,James Emerson Ashburn (Trump),503,192,57,6,248
+Saint Mary's,006-001,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),516,206,59,7,244
+Saint Mary's,006-001,REP Alternates,05,REP,Daniel Paul Creighton (Haley),109,32,36,3,38
+Saint Mary's,006-001,REP Alternates,05,REP,Brendan D. O'Leary (Haley),112,35,35,2,40
+Saint Mary's,006-001,REP Alternates,05,REP,Robert Tyler Seawell (Haley),95,32,32,2,29
+Saint Mary's,006-001,REP Alternates,05,REP,Jason Trott (Trump),480,185,54,6,235
+Saint Mary's,006-002,President - Vice Pres,05,REP,Nikki R. Haley,26,9,10,0,7
+Saint Mary's,006-002,President - Vice Pres,05,REP,Donald J. Trump,297,83,28,4,182
+Saint Mary's,006-002,U.S. Senator,,REP,Moe H. Barakat,2,0,2,0,0
+Saint Mary's,006-002,U.S. Senator,,REP,Chris Chaffee,29,9,2,0,18
+Saint Mary's,006-002,U.S. Senator,,REP,Robin Ficker,125,34,2,0,89
+Saint Mary's,006-002,U.S. Senator,,REP,Lorie R. Friend,10,4,2,0,4
+Saint Mary's,006-002,U.S. Senator,,REP,Larry Hogan,149,41,31,3,74
+Saint Mary's,006-002,U.S. Senator,,REP,John A. Myrick,6,3,1,0,2
+Saint Mary's,006-002,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Saint Mary's,006-002,U.S. Congress,05,REP,Michelle Talkington,217,64,24,1,128
+Saint Mary's,006-002,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Sue Ann Armitage,156,44,19,0,93
+Saint Mary's,006-002,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Amy Lorenzini,156,44,17,2,93
+Saint Mary's,006-002,REP Delegates,05,REP,Deena B. Fisher (Trump),245,67,24,3,151
+Saint Mary's,006-002,REP Delegates,05,REP,Dirk Haire (Trump),220,54,23,3,140
+Saint Mary's,006-002,REP Delegates,05,REP,J. T. Mastranadi (Trump),221,54,20,2,145
+Saint Mary's,006-002,REP Delegates,05,REP,Deb Rey,55,26,8,0,21
+Saint Mary's,006-002,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),34,13,14,0,7
+Saint Mary's,006-002,REP Alternates,05,REP,James Emerson Ashburn (Trump),232,63,21,4,144
+Saint Mary's,006-002,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),245,66,24,2,153
+Saint Mary's,006-002,REP Alternates,05,REP,Daniel Paul Creighton (Haley),30,11,9,0,10
+Saint Mary's,006-002,REP Alternates,05,REP,Brendan D. O'Leary (Haley),28,13,10,0,5
+Saint Mary's,006-002,REP Alternates,05,REP,Robert Tyler Seawell (Haley),25,9,11,0,5
+Saint Mary's,006-002,REP Alternates,05,REP,Jason Trott (Trump),228,63,23,2,140
+Saint Mary's,006-003,President - Vice Pres,05,REP,Nikki R. Haley,127,38,37,3,49
+Saint Mary's,006-003,President - Vice Pres,05,REP,Donald J. Trump,390,108,68,7,207
+Saint Mary's,006-003,U.S. Senator,,REP,Moe H. Barakat,2,0,0,0,2
+Saint Mary's,006-003,U.S. Senator,,REP,Chris Chaffee,43,13,7,1,22
+Saint Mary's,006-003,U.S. Senator,,REP,Robin Ficker,116,41,14,4,57
+Saint Mary's,006-003,U.S. Senator,,REP,Lorie R. Friend,10,2,5,0,3
+Saint Mary's,006-003,U.S. Senator,,REP,Larry Hogan,338,88,79,5,166
+Saint Mary's,006-003,U.S. Senator,,REP,John A. Myrick,15,5,3,0,7
+Saint Mary's,006-003,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Saint Mary's,006-003,U.S. Congress,05,REP,Michelle Talkington,356,106,66,5,179
+Saint Mary's,006-003,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Sue Ann Armitage,260,72,49,4,135
+Saint Mary's,006-003,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Amy Lorenzini,249,75,50,6,118
+Saint Mary's,006-003,REP Delegates,05,REP,Deena B. Fisher (Trump),332,101,54,5,172
+Saint Mary's,006-003,REP Delegates,05,REP,Dirk Haire (Trump),315,94,51,4,166
+Saint Mary's,006-003,REP Delegates,05,REP,J. T. Mastranadi (Trump),295,88,48,6,153
+Saint Mary's,006-003,REP Delegates,05,REP,Deb Rey,139,38,32,2,67
+Saint Mary's,006-003,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),128,35,34,3,56
+Saint Mary's,006-003,REP Alternates,05,REP,James Emerson Ashburn (Trump),315,93,52,5,165
+Saint Mary's,006-003,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),344,106,57,7,174
+Saint Mary's,006-003,REP Alternates,05,REP,Daniel Paul Creighton (Haley),115,31,35,3,46
+Saint Mary's,006-003,REP Alternates,05,REP,Brendan D. O'Leary (Haley),118,35,33,4,46
+Saint Mary's,006-003,REP Alternates,05,REP,Robert Tyler Seawell (Haley),106,27,34,2,43
+Saint Mary's,006-003,REP Alternates,05,REP,Jason Trott (Trump),311,90,56,5,160
+Saint Mary's,006-004,President - Vice Pres,05,REP,Nikki R. Haley,20,6,5,0,9
+Saint Mary's,006-004,President - Vice Pres,05,REP,Donald J. Trump,107,38,15,1,53
+Saint Mary's,006-004,U.S. Senator,,REP,Moe H. Barakat,1,0,0,0,1
+Saint Mary's,006-004,U.S. Senator,,REP,Chris Chaffee,11,4,1,0,6
+Saint Mary's,006-004,U.S. Senator,,REP,Robin Ficker,30,12,2,0,16
+Saint Mary's,006-004,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Saint Mary's,006-004,U.S. Senator,,REP,Larry Hogan,80,26,14,1,39
+Saint Mary's,006-004,U.S. Senator,,REP,John A. Myrick,2,0,1,0,1
+Saint Mary's,006-004,U.S. Senator,,REP,Laban Y. Seyoum,2,0,2,0,0
+Saint Mary's,006-004,U.S. Congress,05,REP,Michelle Talkington,90,29,14,1,46
+Saint Mary's,006-004,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Sue Ann Armitage,49,21,4,1,23
+Saint Mary's,006-004,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Amy Lorenzini,74,19,13,0,42
+Saint Mary's,006-004,REP Delegates,05,REP,Deena B. Fisher (Trump),86,29,11,0,46
+Saint Mary's,006-004,REP Delegates,05,REP,Dirk Haire (Trump),83,30,11,0,42
+Saint Mary's,006-004,REP Delegates,05,REP,J. T. Mastranadi (Trump),84,33,11,1,39
+Saint Mary's,006-004,REP Delegates,05,REP,Deb Rey,33,10,5,0,18
+Saint Mary's,006-004,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),24,7,7,0,10
+Saint Mary's,006-004,REP Alternates,05,REP,James Emerson Ashburn (Trump),84,29,10,0,45
+Saint Mary's,006-004,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),87,31,10,1,45
+Saint Mary's,006-004,REP Alternates,05,REP,Daniel Paul Creighton (Haley),22,6,7,0,9
+Saint Mary's,006-004,REP Alternates,05,REP,Brendan D. O'Leary (Haley),24,8,6,0,10
+Saint Mary's,006-004,REP Alternates,05,REP,Robert Tyler Seawell (Haley),21,6,5,0,10
+Saint Mary's,006-004,REP Alternates,05,REP,Jason Trott (Trump),91,35,11,0,45
+Saint Mary's,007-001,President - Vice Pres,05,REP,Nikki R. Haley,43,15,12,0,16
+Saint Mary's,007-001,President - Vice Pres,05,REP,Donald J. Trump,382,77,48,7,250
+Saint Mary's,007-001,U.S. Senator,,REP,Moe H. Barakat,1,0,0,0,1
+Saint Mary's,007-001,U.S. Senator,,REP,Chris Chaffee,28,1,5,1,21
+Saint Mary's,007-001,U.S. Senator,,REP,Robin Ficker,148,38,7,3,100
+Saint Mary's,007-001,U.S. Senator,,REP,Lorie R. Friend,2,1,1,0,0
+Saint Mary's,007-001,U.S. Senator,,REP,Larry Hogan,243,51,51,1,140
+Saint Mary's,007-001,U.S. Senator,,REP,John A. Myrick,7,1,0,2,4
+Saint Mary's,007-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Saint Mary's,007-001,U.S. Congress,05,REP,Michelle Talkington,296,66,39,6,185
+Saint Mary's,007-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Sue Ann Armitage,192,47,32,5,108
+Saint Mary's,007-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Amy Lorenzini,231,45,24,2,160
+Saint Mary's,007-001,REP Delegates,05,REP,Deena B. Fisher (Trump),311,65,38,6,202
+Saint Mary's,007-001,REP Delegates,05,REP,Dirk Haire (Trump),278,60,31,4,183
+Saint Mary's,007-001,REP Delegates,05,REP,J. T. Mastranadi (Trump),273,56,37,5,175
+Saint Mary's,007-001,REP Delegates,05,REP,Deb Rey,97,22,18,1,56
+Saint Mary's,007-001,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),40,14,10,0,16
+Saint Mary's,007-001,REP Alternates,05,REP,James Emerson Ashburn (Trump),281,58,36,6,181
+Saint Mary's,007-001,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),354,75,44,7,228
+Saint Mary's,007-001,REP Alternates,05,REP,Daniel Paul Creighton (Haley),42,13,12,0,17
+Saint Mary's,007-001,REP Alternates,05,REP,Brendan D. O'Leary (Haley),42,12,10,0,20
+Saint Mary's,007-001,REP Alternates,05,REP,Robert Tyler Seawell (Haley),36,14,8,0,14
+Saint Mary's,007-001,REP Alternates,05,REP,Jason Trott (Trump),275,55,31,6,183
+Saint Mary's,008-001,President - Vice Pres,05,REP,Nikki R. Haley,66,13,20,7,26
+Saint Mary's,008-001,President - Vice Pres,05,REP,Donald J. Trump,253,80,45,4,124
+Saint Mary's,008-001,U.S. Senator,,REP,Moe H. Barakat,5,2,1,0,2
+Saint Mary's,008-001,U.S. Senator,,REP,Chris Chaffee,35,11,7,0,17
+Saint Mary's,008-001,U.S. Senator,,REP,Robin Ficker,80,29,10,1,40
+Saint Mary's,008-001,U.S. Senator,,REP,Lorie R. Friend,4,2,1,0,1
+Saint Mary's,008-001,U.S. Senator,,REP,Larry Hogan,191,44,52,10,85
+Saint Mary's,008-001,U.S. Senator,,REP,John A. Myrick,8,5,0,0,3
+Saint Mary's,008-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Saint Mary's,008-001,U.S. Congress,05,REP,Michelle Talkington,260,80,49,10,121
+Saint Mary's,008-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Sue Ann Armitage,153,53,33,3,64
+Saint Mary's,008-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Amy Lorenzini,166,39,34,8,85
+Saint Mary's,008-001,REP Delegates,05,REP,Deena B. Fisher (Trump),215,67,41,4,103
+Saint Mary's,008-001,REP Delegates,05,REP,Dirk Haire (Trump),193,59,33,4,97
+Saint Mary's,008-001,REP Delegates,05,REP,J. T. Mastranadi (Trump),176,57,31,4,84
+Saint Mary's,008-001,REP Delegates,05,REP,Deb Rey,114,32,27,4,51
+Saint Mary's,008-001,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),61,13,17,4,27
+Saint Mary's,008-001,REP Alternates,05,REP,James Emerson Ashburn (Trump),210,65,39,4,102
+Saint Mary's,008-001,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),222,71,37,5,109
+Saint Mary's,008-001,REP Alternates,05,REP,Daniel Paul Creighton (Haley),61,14,17,3,27
+Saint Mary's,008-001,REP Alternates,05,REP,Brendan D. O'Leary (Haley),61,13,17,4,27
+Saint Mary's,008-001,REP Alternates,05,REP,Robert Tyler Seawell (Haley),58,12,16,3,27
+Saint Mary's,008-001,REP Alternates,05,REP,Jason Trott (Trump),205,66,34,4,101
+Saint Mary's,008-002,President - Vice Pres,05,REP,Nikki R. Haley,75,10,41,1,23
+Saint Mary's,008-002,President - Vice Pres,05,REP,Donald J. Trump,221,54,28,5,134
+Saint Mary's,008-002,U.S. Senator,,REP,Moe H. Barakat,1,1,0,0,0
+Saint Mary's,008-002,U.S. Senator,,REP,Chris Chaffee,21,8,2,0,11
+Saint Mary's,008-002,U.S. Senator,,REP,Robin Ficker,62,15,2,1,44
+Saint Mary's,008-002,U.S. Senator,,REP,Lorie R. Friend,5,2,0,0,3
+Saint Mary's,008-002,U.S. Senator,,REP,Larry Hogan,200,37,63,6,94
+Saint Mary's,008-002,U.S. Senator,,REP,John A. Myrick,5,2,1,0,2
+Saint Mary's,008-002,U.S. Senator,,REP,Laban Y. Seyoum,1,0,0,0,1
+Saint Mary's,008-002,U.S. Congress,05,REP,Michelle Talkington,215,49,42,4,120
+Saint Mary's,008-002,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Sue Ann Armitage,137,33,21,2,81
+Saint Mary's,008-002,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Amy Lorenzini,163,34,47,5,77
+Saint Mary's,008-002,REP Delegates,05,REP,Deena B. Fisher (Trump),186,48,23,3,112
+Saint Mary's,008-002,REP Delegates,05,REP,Dirk Haire (Trump),164,44,21,5,94
+Saint Mary's,008-002,REP Delegates,05,REP,J. T. Mastranadi (Trump),160,40,19,4,97
+Saint Mary's,008-002,REP Delegates,05,REP,Deb Rey,91,17,28,1,45
+Saint Mary's,008-002,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),75,12,39,1,23
+Saint Mary's,008-002,REP Alternates,05,REP,James Emerson Ashburn (Trump),174,47,21,4,102
+Saint Mary's,008-002,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),196,49,26,4,117
+Saint Mary's,008-002,REP Alternates,05,REP,Daniel Paul Creighton (Haley),69,13,31,2,23
+Saint Mary's,008-002,REP Alternates,05,REP,Brendan D. O'Leary (Haley),73,10,41,1,21
+Saint Mary's,008-002,REP Alternates,05,REP,Robert Tyler Seawell (Haley),68,10,36,1,21
+Saint Mary's,008-002,REP Alternates,05,REP,Jason Trott (Trump),172,46,23,4,99
+Saint Mary's,008-003,President - Vice Pres,05,REP,Nikki R. Haley,73,12,21,0,40
+Saint Mary's,008-003,President - Vice Pres,05,REP,Donald J. Trump,218,51,40,3,124
+Saint Mary's,008-003,U.S. Senator,,REP,Moe H. Barakat,1,0,1,0,0
+Saint Mary's,008-003,U.S. Senator,,REP,Chris Chaffee,19,7,4,0,8
+Saint Mary's,008-003,U.S. Senator,,REP,Robin Ficker,72,15,7,0,50
+Saint Mary's,008-003,U.S. Senator,,REP,Lorie R. Friend,6,2,1,0,3
+Saint Mary's,008-003,U.S. Senator,,REP,Larry Hogan,189,41,47,3,98
+Saint Mary's,008-003,U.S. Senator,,REP,John A. Myrick,6,1,2,0,3
+Saint Mary's,008-003,U.S. Senator,,REP,Laban Y. Seyoum,2,0,1,0,1
+Saint Mary's,008-003,U.S. Congress,05,REP,Michelle Talkington,233,54,49,3,127
+Saint Mary's,008-003,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Sue Ann Armitage,133,27,26,3,77
+Saint Mary's,008-003,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Amy Lorenzini,157,38,36,0,83
+Saint Mary's,008-003,REP Delegates,05,REP,Deena B. Fisher (Trump),196,46,34,3,113
+Saint Mary's,008-003,REP Delegates,05,REP,Dirk Haire (Trump),168,40,29,3,96
+Saint Mary's,008-003,REP Delegates,05,REP,J. T. Mastranadi (Trump),155,40,31,3,81
+Saint Mary's,008-003,REP Delegates,05,REP,Deb Rey,110,24,23,0,63
+Saint Mary's,008-003,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),68,14,19,0,35
+Saint Mary's,008-003,REP Alternates,05,REP,James Emerson Ashburn (Trump),190,46,31,3,110
+Saint Mary's,008-003,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),194,48,32,3,111
+Saint Mary's,008-003,REP Alternates,05,REP,Daniel Paul Creighton (Haley),61,13,18,0,30
+Saint Mary's,008-003,REP Alternates,05,REP,Brendan D. O'Leary (Haley),66,13,20,0,33
+Saint Mary's,008-003,REP Alternates,05,REP,Robert Tyler Seawell (Haley),65,12,18,0,35
+Saint Mary's,008-003,REP Alternates,05,REP,Jason Trott (Trump),181,46,32,3,100
+Saint Mary's,008-004,President - Vice Pres,05,REP,Nikki R. Haley,60,5,23,2,30
+Saint Mary's,008-004,President - Vice Pres,05,REP,Donald J. Trump,215,38,31,2,144
+Saint Mary's,008-004,U.S. Senator,,REP,Moe H. Barakat,1,0,0,0,1
+Saint Mary's,008-004,U.S. Senator,,REP,Chris Chaffee,22,5,1,1,15
+Saint Mary's,008-004,U.S. Senator,,REP,Robin Ficker,60,13,4,0,43
+Saint Mary's,008-004,U.S. Senator,,REP,Lorie R. Friend,8,1,0,0,7
+Saint Mary's,008-004,U.S. Senator,,REP,Larry Hogan,168,24,46,3,95
+Saint Mary's,008-004,U.S. Senator,,REP,John A. Myrick,6,0,0,0,6
+Saint Mary's,008-004,U.S. Senator,,REP,Laban Y. Seyoum,1,0,0,0,1
+Saint Mary's,008-004,U.S. Congress,05,REP,Michelle Talkington,220,40,36,2,142
+Saint Mary's,008-004,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Sue Ann Armitage,123,23,21,2,77
+Saint Mary's,008-004,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Amy Lorenzini,147,20,28,2,97
+Saint Mary's,008-004,REP Delegates,05,REP,Deena B. Fisher (Trump),180,35,24,1,120
+Saint Mary's,008-004,REP Delegates,05,REP,Dirk Haire (Trump),171,32,20,1,118
+Saint Mary's,008-004,REP Delegates,05,REP,J. T. Mastranadi (Trump),165,27,21,1,116
+Saint Mary's,008-004,REP Delegates,05,REP,Deb Rey,107,17,26,2,62
+Saint Mary's,008-004,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),51,4,22,2,23
+Saint Mary's,008-004,REP Alternates,05,REP,James Emerson Ashburn (Trump),187,37,21,1,128
+Saint Mary's,008-004,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),189,32,24,2,131
+Saint Mary's,008-004,REP Alternates,05,REP,Daniel Paul Creighton (Haley),59,5,22,1,31
+Saint Mary's,008-004,REP Alternates,05,REP,Brendan D. O'Leary (Haley),56,5,23,2,26
+Saint Mary's,008-004,REP Alternates,05,REP,Robert Tyler Seawell (Haley),51,4,23,1,23
+Saint Mary's,008-004,REP Alternates,05,REP,Jason Trott (Trump),180,36,24,1,119
+Saint Mary's,008-005,President - Vice Pres,05,REP,Nikki R. Haley,107,30,40,4,33
+Saint Mary's,008-005,President - Vice Pres,05,REP,Donald J. Trump,319,110,55,4,150
+Saint Mary's,008-005,U.S. Senator,,REP,Moe H. Barakat,3,1,1,0,1
+Saint Mary's,008-005,U.S. Senator,,REP,Chris Chaffee,22,8,4,0,10
+Saint Mary's,008-005,U.S. Senator,,REP,Robin Ficker,108,43,14,1,50
+Saint Mary's,008-005,U.S. Senator,,REP,Lorie R. Friend,7,2,3,0,2
+Saint Mary's,008-005,U.S. Senator,,REP,Larry Hogan,283,86,69,7,121
+Saint Mary's,008-005,U.S. Senator,,REP,John A. Myrick,8,3,2,0,3
+Saint Mary's,008-005,U.S. Senator,,REP,Laban Y. Seyoum,2,0,1,0,1
+Saint Mary's,008-005,U.S. Congress,05,REP,Michelle Talkington,332,114,68,3,147
+Saint Mary's,008-005,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Sue Ann Armitage,175,56,34,3,82
+Saint Mary's,008-005,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Amy Lorenzini,250,88,53,4,105
+Saint Mary's,008-005,REP Delegates,05,REP,Deena B. Fisher (Trump),258,87,49,2,120
+Saint Mary's,008-005,REP Delegates,05,REP,Dirk Haire (Trump),229,82,41,2,104
+Saint Mary's,008-005,REP Delegates,05,REP,J. T. Mastranadi (Trump),233,90,40,1,102
+Saint Mary's,008-005,REP Delegates,05,REP,Deb Rey,154,54,39,5,56
+Saint Mary's,008-005,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),120,35,38,3,44
+Saint Mary's,008-005,REP Alternates,05,REP,James Emerson Ashburn (Trump),264,97,44,2,121
+Saint Mary's,008-005,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),272,100,50,1,121
+Saint Mary's,008-005,REP Alternates,05,REP,Daniel Paul Creighton (Haley),102,29,33,3,37
+Saint Mary's,008-005,REP Alternates,05,REP,Brendan D. O'Leary (Haley),102,31,34,2,35
+Saint Mary's,008-005,REP Alternates,05,REP,Robert Tyler Seawell (Haley),102,32,35,2,33
+Saint Mary's,008-005,REP Alternates,05,REP,Jason Trott (Trump),253,93,46,1,113
+Saint Mary's,008-006,President - Vice Pres,05,REP,Nikki R. Haley,70,13,23,0,34
+Saint Mary's,008-006,President - Vice Pres,05,REP,Donald J. Trump,215,65,16,7,127
+Saint Mary's,008-006,U.S. Senator,,REP,Moe H. Barakat,3,1,1,0,1
+Saint Mary's,008-006,U.S. Senator,,REP,Chris Chaffee,21,7,1,0,13
+Saint Mary's,008-006,U.S. Senator,,REP,Robin Ficker,74,25,4,2,43
+Saint Mary's,008-006,U.S. Senator,,REP,Lorie R. Friend,8,3,1,0,4
+Saint Mary's,008-006,U.S. Senator,,REP,Larry Hogan,176,42,30,5,99
+Saint Mary's,008-006,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Saint Mary's,008-006,U.S. Senator,,REP,Laban Y. Seyoum,1,0,0,0,1
+Saint Mary's,008-006,U.S. Congress,05,REP,Michelle Talkington,223,63,23,6,131
+Saint Mary's,008-006,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Sue Ann Armitage,130,32,16,2,80
+Saint Mary's,008-006,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Amy Lorenzini,153,46,23,5,79
+Saint Mary's,008-006,REP Delegates,05,REP,Deena B. Fisher (Trump),192,58,12,7,115
+Saint Mary's,008-006,REP Delegates,05,REP,Dirk Haire (Trump),168,52,11,7,98
+Saint Mary's,008-006,REP Delegates,05,REP,J. T. Mastranadi (Trump),170,57,11,5,97
+Saint Mary's,008-006,REP Delegates,05,REP,Deb Rey,92,23,18,2,49
+Saint Mary's,008-006,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),63,12,20,0,31
+Saint Mary's,008-006,REP Alternates,05,REP,James Emerson Ashburn (Trump),190,58,11,7,114
+Saint Mary's,008-006,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),191,58,11,7,115
+Saint Mary's,008-006,REP Alternates,05,REP,Daniel Paul Creighton (Haley),65,14,21,0,30
+Saint Mary's,008-006,REP Alternates,05,REP,Brendan D. O'Leary (Haley),64,13,20,0,31
+Saint Mary's,008-006,REP Alternates,05,REP,Robert Tyler Seawell (Haley),60,12,19,0,29
+Saint Mary's,008-006,REP Alternates,05,REP,Jason Trott (Trump),179,52,11,7,109
+Saint Mary's,008-007,President - Vice Pres,05,REP,Nikki R. Haley,39,7,10,0,22
+Saint Mary's,008-007,President - Vice Pres,05,REP,Donald J. Trump,131,32,20,5,74
+Saint Mary's,008-007,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Saint Mary's,008-007,U.S. Senator,,REP,Chris Chaffee,21,9,3,0,9
+Saint Mary's,008-007,U.S. Senator,,REP,Robin Ficker,42,10,1,2,29
+Saint Mary's,008-007,U.S. Senator,,REP,Lorie R. Friend,5,1,2,0,2
+Saint Mary's,008-007,U.S. Senator,,REP,Larry Hogan,108,18,25,3,62
+Saint Mary's,008-007,U.S. Senator,,REP,John A. Myrick,1,1,0,0,0
+Saint Mary's,008-007,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Saint Mary's,008-007,U.S. Congress,05,REP,Michelle Talkington,139,32,21,4,82
+Saint Mary's,008-007,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Sue Ann Armitage,80,22,17,3,38
+Saint Mary's,008-007,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Amy Lorenzini,96,18,12,2,64
+Saint Mary's,008-007,REP Delegates,05,REP,Deena B. Fisher (Trump),118,29,16,4,69
+Saint Mary's,008-007,REP Delegates,05,REP,Dirk Haire (Trump),100,23,14,3,60
+Saint Mary's,008-007,REP Delegates,05,REP,J. T. Mastranadi (Trump),106,30,16,1,59
+Saint Mary's,008-007,REP Delegates,05,REP,Deb Rey,61,15,11,2,33
+Saint Mary's,008-007,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),37,7,8,0,22
+Saint Mary's,008-007,REP Alternates,05,REP,James Emerson Ashburn (Trump),119,30,16,4,69
+Saint Mary's,008-007,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),118,28,17,3,70
+Saint Mary's,008-007,REP Alternates,05,REP,Daniel Paul Creighton (Haley),40,8,10,0,22
+Saint Mary's,008-007,REP Alternates,05,REP,Brendan D. O'Leary (Haley),34,7,8,0,19
+Saint Mary's,008-007,REP Alternates,05,REP,Robert Tyler Seawell (Haley),40,8,9,0,23
+Saint Mary's,008-007,REP Alternates,05,REP,Jason Trott (Trump),112,28,19,4,61
+Saint Mary's,008-008,President - Vice Pres,05,REP,Nikki R. Haley,56,8,12,2,34
+Saint Mary's,008-008,President - Vice Pres,05,REP,Donald J. Trump,156,45,29,3,79
+Saint Mary's,008-008,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Saint Mary's,008-008,U.S. Senator,,REP,Chris Chaffee,21,9,3,0,9
+Saint Mary's,008-008,U.S. Senator,,REP,Robin Ficker,50,15,4,2,29
+Saint Mary's,008-008,U.S. Senator,,REP,Lorie R. Friend,6,1,2,0,3
+Saint Mary's,008-008,U.S. Senator,,REP,Larry Hogan,130,25,32,2,71
+Saint Mary's,008-008,U.S. Senator,,REP,John A. Myrick,4,4,0,0,0
+Saint Mary's,008-008,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Saint Mary's,008-008,U.S. Congress,05,REP,Michelle Talkington,155,42,23,4,86
+Saint Mary's,008-008,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Sue Ann Armitage,106,24,22,3,57
+Saint Mary's,008-008,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Amy Lorenzini,100,29,14,2,55
+Saint Mary's,008-008,REP Delegates,05,REP,Deena B. Fisher (Trump),134,37,24,2,71
+Saint Mary's,008-008,REP Delegates,05,REP,Dirk Haire (Trump),120,33,20,2,65
+Saint Mary's,008-008,REP Delegates,05,REP,J. T. Mastranadi (Trump),112,33,16,2,61
+Saint Mary's,008-008,REP Delegates,05,REP,Deb Rey,80,21,14,2,43
+Saint Mary's,008-008,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),51,9,10,1,31
+Saint Mary's,008-008,REP Alternates,05,REP,James Emerson Ashburn (Trump),139,39,25,2,73
+Saint Mary's,008-008,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),136,38,23,2,73
+Saint Mary's,008-008,REP Alternates,05,REP,Daniel Paul Creighton (Haley),50,7,14,1,28
+Saint Mary's,008-008,REP Alternates,05,REP,Brendan D. O'Leary (Haley),46,8,12,1,25
+Saint Mary's,008-008,REP Alternates,05,REP,Robert Tyler Seawell (Haley),48,9,13,1,25
+Saint Mary's,008-008,REP Alternates,05,REP,Jason Trott (Trump),128,36,19,2,71
+Saint Mary's,008-009,President - Vice Pres,05,REP,Nikki R. Haley,9,4,3,2,0
+Saint Mary's,008-009,President - Vice Pres,05,REP,Donald J. Trump,59,9,13,2,35
+Saint Mary's,008-009,U.S. Senator,,REP,Moe H. Barakat,1,0,0,0,1
+Saint Mary's,008-009,U.S. Senator,,REP,Chris Chaffee,6,2,1,1,2
+Saint Mary's,008-009,U.S. Senator,,REP,Robin Ficker,15,2,0,0,13
+Saint Mary's,008-009,U.S. Senator,,REP,Lorie R. Friend,2,0,0,0,2
+Saint Mary's,008-009,U.S. Senator,,REP,Larry Hogan,44,9,17,3,15
+Saint Mary's,008-009,U.S. Senator,,REP,John A. Myrick,2,0,0,0,2
+Saint Mary's,008-009,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Saint Mary's,008-009,U.S. Congress,05,REP,Michelle Talkington,48,9,12,1,26
+Saint Mary's,008-009,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Sue Ann Armitage,34,7,5,2,20
+Saint Mary's,008-009,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Amy Lorenzini,35,6,11,2,16
+Saint Mary's,008-009,REP Delegates,05,REP,Deena B. Fisher (Trump),53,7,12,2,32
+Saint Mary's,008-009,REP Delegates,05,REP,Dirk Haire (Trump),50,8,11,2,29
+Saint Mary's,008-009,REP Delegates,05,REP,J. T. Mastranadi (Trump),46,8,10,1,27
+Saint Mary's,008-009,REP Delegates,05,REP,Deb Rey,18,3,6,2,7
+Saint Mary's,008-009,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),10,4,3,2,1
+Saint Mary's,008-009,REP Alternates,05,REP,James Emerson Ashburn (Trump),55,9,12,2,32
+Saint Mary's,008-009,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),53,8,12,2,31
+Saint Mary's,008-009,REP Alternates,05,REP,Daniel Paul Creighton (Haley),9,5,1,2,1
+Saint Mary's,008-009,REP Alternates,05,REP,Brendan D. O'Leary (Haley),10,4,4,2,0
+Saint Mary's,008-009,REP Alternates,05,REP,Robert Tyler Seawell (Haley),9,4,2,2,1
+Saint Mary's,008-009,REP Alternates,05,REP,Jason Trott (Trump),52,7,11,2,32
+Saint Mary's,008-010,President - Vice Pres,05,REP,Nikki R. Haley,0,0,0,0,0
+Saint Mary's,008-010,President - Vice Pres,05,REP,Donald J. Trump,1,0,0,0,1
+Saint Mary's,008-010,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Saint Mary's,008-010,U.S. Senator,,REP,Chris Chaffee,0,0,0,0,0
+Saint Mary's,008-010,U.S. Senator,,REP,Robin Ficker,0,0,0,0,0
+Saint Mary's,008-010,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Saint Mary's,008-010,U.S. Senator,,REP,Larry Hogan,1,0,0,0,1
+Saint Mary's,008-010,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Saint Mary's,008-010,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Saint Mary's,008-010,U.S. Congress,05,REP,Michelle Talkington,1,0,0,0,1
+Saint Mary's,008-010,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Sue Ann Armitage,0,0,0,0,0
+Saint Mary's,008-010,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Amy Lorenzini,1,0,0,0,1
+Saint Mary's,008-010,REP Delegates,05,REP,Deena B. Fisher (Trump),1,0,0,0,1
+Saint Mary's,008-010,REP Delegates,05,REP,Dirk Haire (Trump),1,0,0,0,1
+Saint Mary's,008-010,REP Delegates,05,REP,J. T. Mastranadi (Trump),1,0,0,0,1
+Saint Mary's,008-010,REP Delegates,05,REP,Deb Rey,0,0,0,0,0
+Saint Mary's,008-010,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),0,0,0,0,0
+Saint Mary's,008-010,REP Alternates,05,REP,James Emerson Ashburn (Trump),1,0,0,0,1
+Saint Mary's,008-010,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),1,0,0,0,1
+Saint Mary's,008-010,REP Alternates,05,REP,Daniel Paul Creighton (Haley),0,0,0,0,0
+Saint Mary's,008-010,REP Alternates,05,REP,Brendan D. O'Leary (Haley),0,0,0,0,0
+Saint Mary's,008-010,REP Alternates,05,REP,Robert Tyler Seawell (Haley),0,0,0,0,0
+Saint Mary's,008-010,REP Alternates,05,REP,Jason Trott (Trump),1,0,0,0,1
+Saint Mary's,009-001,President - Vice Pres,05,REP,Nikki R. Haley,4,1,0,0,3
+Saint Mary's,009-001,President - Vice Pres,05,REP,Donald J. Trump,18,4,2,0,12
+Saint Mary's,009-001,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Saint Mary's,009-001,U.S. Senator,,REP,Chris Chaffee,3,1,1,0,1
+Saint Mary's,009-001,U.S. Senator,,REP,Robin Ficker,10,3,0,0,7
+Saint Mary's,009-001,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Saint Mary's,009-001,U.S. Senator,,REP,Larry Hogan,11,1,1,0,9
+Saint Mary's,009-001,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Saint Mary's,009-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Saint Mary's,009-001,U.S. Congress,05,REP,Michelle Talkington,13,2,0,0,11
+Saint Mary's,009-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Sue Ann Armitage,14,3,0,0,11
+Saint Mary's,009-001,Judge Circuit Court,Saint Mary's County Circuit Court 07,REP,Amy Lorenzini,10,2,2,0,6
+Saint Mary's,009-001,REP Delegates,05,REP,Deena B. Fisher (Trump),14,4,1,0,9
+Saint Mary's,009-001,REP Delegates,05,REP,Dirk Haire (Trump),15,3,2,0,10
+Saint Mary's,009-001,REP Delegates,05,REP,J. T. Mastranadi (Trump),17,5,2,0,10
+Saint Mary's,009-001,REP Delegates,05,REP,Deb Rey,4,0,1,0,3
+Saint Mary's,009-001,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),4,1,0,0,3
+Saint Mary's,009-001,REP Alternates,05,REP,James Emerson Ashburn (Trump),16,4,2,0,10
+Saint Mary's,009-001,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),16,3,2,0,11
+Saint Mary's,009-001,REP Alternates,05,REP,Daniel Paul Creighton (Haley),5,2,0,0,3
+Saint Mary's,009-001,REP Alternates,05,REP,Brendan D. O'Leary (Haley),4,1,0,0,3
+Saint Mary's,009-001,REP Alternates,05,REP,Robert Tyler Seawell (Haley),2,0,0,0,2
+Saint Mary's,009-001,REP Alternates,05,REP,Jason Trott (Trump),14,3,2,0,9
+Saint Mary's,001-001,Board of Ed at Large,,NPA,Brandie M. Edelen,150,16,73,6,55
+Saint Mary's,001-001,Board of Ed at Large,,NPA,Josh Guy,321,83,72,13,153
+Saint Mary's,001-001,Board of Ed at Large,,NPA,Deforest Rathbone,24,5,7,0,12
+Saint Mary's,001-001,Board of Ed at Large,,NPA,Angela M. Wathen,193,41,62,5,85
+Saint Mary's,001-001,Board of Education,002,NPA,Cathy Allen,441,86,163,13,179
+Saint Mary's,001-001,Board of Education,002,NPA,Elena Brewer,138,32,27,6,73
+Saint Mary's,001-001,Board of Education,002,NPA,Anthony Lotierzo,115,26,23,5,61
+Saint Mary's,001-001,Board of Education,004,NPA,Charles L. V. Carrington,99,25,21,4,49
+Saint Mary's,001-001,Board of Education,004,NPA,David C. Drys,169,40,49,3,77
+Saint Mary's,001-001,Board of Education,004,NPA,Mary M. Washington,452,89,149,16,198
+Saint Mary's,001-002,Board of Ed at Large,,NPA,Brandie M. Edelen,85,11,33,4,37
+Saint Mary's,001-002,Board of Ed at Large,,NPA,Josh Guy,225,25,48,5,147
+Saint Mary's,001-002,Board of Ed at Large,,NPA,Deforest Rathbone,13,3,2,1,7
+Saint Mary's,001-002,Board of Ed at Large,,NPA,Angela M. Wathen,119,17,32,2,68
+Saint Mary's,001-002,Board of Education,002,NPA,Cathy Allen,299,39,88,6,166
+Saint Mary's,001-002,Board of Education,002,NPA,Elena Brewer,69,12,17,0,40
+Saint Mary's,001-002,Board of Education,002,NPA,Anthony Lotierzo,85,9,18,5,53
+Saint Mary's,001-002,Board of Education,004,NPA,Charles L. V. Carrington,79,8,22,2,47
+Saint Mary's,001-002,Board of Education,004,NPA,David C. Drys,100,13,12,1,74
+Saint Mary's,001-002,Board of Education,004,NPA,Mary M. Washington,284,38,96,8,142
+Saint Mary's,002-001,Board of Ed at Large,,NPA,Brandie M. Edelen,309,71,99,7,132
+Saint Mary's,002-001,Board of Ed at Large,,NPA,Josh Guy,696,128,179,9,380
+Saint Mary's,002-001,Board of Ed at Large,,NPA,Deforest Rathbone,81,14,25,2,40
+Saint Mary's,002-001,Board of Ed at Large,,NPA,Angela M. Wathen,329,51,89,11,178
+Saint Mary's,002-001,Board of Education,002,NPA,Cathy Allen,774,122,283,16,353
+Saint Mary's,002-001,Board of Education,002,NPA,Elena Brewer,295,78,45,4,168
+Saint Mary's,002-001,Board of Education,002,NPA,Anthony Lotierzo,331,61,69,7,194
+Saint Mary's,002-001,Board of Education,004,NPA,Charles L. V. Carrington,226,43,55,1,127
+Saint Mary's,002-001,Board of Education,004,NPA,David C. Drys,348,77,81,5,185
+Saint Mary's,002-001,Board of Education,004,NPA,Mary M. Washington,827,135,270,24,398
+Saint Mary's,003-001,Board of Ed at Large,,NPA,Brandie M. Edelen,254,40,96,8,110
+Saint Mary's,003-001,Board of Ed at Large,,NPA,Josh Guy,418,83,135,4,196
+Saint Mary's,003-001,Board of Ed at Large,,NPA,Deforest Rathbone,31,9,11,0,11
+Saint Mary's,003-001,Board of Ed at Large,,NPA,Angela M. Wathen,183,31,65,4,83
+Saint Mary's,003-001,Board of Education,002,NPA,Cathy Allen,477,86,196,5,190
+Saint Mary's,003-001,Board of Education,002,NPA,Elena Brewer,149,39,48,4,58
+Saint Mary's,003-001,Board of Education,002,NPA,Anthony Lotierzo,281,42,61,7,171
+Saint Mary's,003-001,Board of Education,004,NPA,Charles L. V. Carrington,140,26,37,5,72
+Saint Mary's,003-001,Board of Education,004,NPA,David C. Drys,204,51,48,2,103
+Saint Mary's,003-001,Board of Education,004,NPA,Mary M. Washington,536,85,214,8,229
+Saint Mary's,003-002,Board of Ed at Large,,NPA,Brandie M. Edelen,324,60,116,4,144
+Saint Mary's,003-002,Board of Ed at Large,,NPA,Josh Guy,579,116,131,7,325
+Saint Mary's,003-002,Board of Ed at Large,,NPA,Deforest Rathbone,40,5,13,1,21
+Saint Mary's,003-002,Board of Ed at Large,,NPA,Angela M. Wathen,267,60,73,1,133
+Saint Mary's,003-002,Board of Education,002,NPA,Cathy Allen,722,139,243,9,331
+Saint Mary's,003-002,Board of Education,002,NPA,Elena Brewer,225,57,51,2,115
+Saint Mary's,003-002,Board of Education,002,NPA,Anthony Lotierzo,306,59,67,2,178
+Saint Mary's,003-002,Board of Education,004,NPA,Charles L. V. Carrington,179,41,39,2,97
+Saint Mary's,003-002,Board of Education,004,NPA,David C. Drys,252,58,55,0,139
+Saint Mary's,003-002,Board of Education,004,NPA,Mary M. Washington,821,152,267,12,390
+Saint Mary's,003-003,Board of Ed at Large,,NPA,Brandie M. Edelen,131,25,43,3,60
+Saint Mary's,003-003,Board of Ed at Large,,NPA,Josh Guy,254,64,52,7,131
+Saint Mary's,003-003,Board of Ed at Large,,NPA,Deforest Rathbone,20,5,6,0,9
+Saint Mary's,003-003,Board of Ed at Large,,NPA,Angela M. Wathen,141,21,31,8,81
+Saint Mary's,003-003,Board of Education,002,NPA,Cathy Allen,319,61,95,13,150
+Saint Mary's,003-003,Board of Education,002,NPA,Elena Brewer,140,36,26,4,74
+Saint Mary's,003-003,Board of Education,002,NPA,Anthony Lotierzo,113,25,23,2,63
+Saint Mary's,003-003,Board of Education,004,NPA,Charles L. V. Carrington,111,24,29,2,56
+Saint Mary's,003-003,Board of Education,004,NPA,David C. Drys,124,36,14,3,71
+Saint Mary's,003-003,Board of Education,004,NPA,Mary M. Washington,325,59,100,13,153
+Saint Mary's,003-004,Board of Ed at Large,,NPA,Brandie M. Edelen,224,52,79,5,88
+Saint Mary's,003-004,Board of Ed at Large,,NPA,Josh Guy,270,75,63,6,126
+Saint Mary's,003-004,Board of Ed at Large,,NPA,Deforest Rathbone,27,7,9,0,11
+Saint Mary's,003-004,Board of Ed at Large,,NPA,Angela M. Wathen,168,33,55,0,80
+Saint Mary's,003-004,Board of Education,002,NPA,Cathy Allen,432,96,161,8,167
+Saint Mary's,003-004,Board of Education,002,NPA,Elena Brewer,147,29,41,1,76
+Saint Mary's,003-004,Board of Education,002,NPA,Anthony Lotierzo,142,48,24,3,67
+Saint Mary's,003-004,Board of Education,004,NPA,Charles L. V. Carrington,103,17,26,0,60
+Saint Mary's,003-004,Board of Education,004,NPA,David C. Drys,170,49,44,3,74
+Saint Mary's,003-004,Board of Education,004,NPA,Mary M. Washington,448,105,159,8,176
+Saint Mary's,003-005,Board of Ed at Large,,NPA,Brandie M. Edelen,85,13,33,7,32
+Saint Mary's,003-005,Board of Ed at Large,,NPA,Josh Guy,104,21,22,4,57
+Saint Mary's,003-005,Board of Ed at Large,,NPA,Deforest Rathbone,7,0,2,0,5
+Saint Mary's,003-005,Board of Ed at Large,,NPA,Angela M. Wathen,51,14,15,4,18
+Saint Mary's,003-005,Board of Education,002,NPA,Cathy Allen,136,32,43,7,54
+Saint Mary's,003-005,Board of Education,002,NPA,Elena Brewer,47,7,11,5,24
+Saint Mary's,003-005,Board of Education,002,NPA,Anthony Lotierzo,62,9,19,3,31
+Saint Mary's,003-005,Board of Education,004,NPA,Charles L. V. Carrington,37,2,14,4,17
+Saint Mary's,003-005,Board of Education,004,NPA,David C. Drys,54,15,10,2,27
+Saint Mary's,003-005,Board of Education,004,NPA,Mary M. Washington,151,30,46,9,66
+Saint Mary's,003-006,Board of Ed at Large,,NPA,Brandie M. Edelen,3,0,1,0,2
+Saint Mary's,003-006,Board of Ed at Large,,NPA,Josh Guy,7,2,2,0,3
+Saint Mary's,003-006,Board of Ed at Large,,NPA,Deforest Rathbone,1,1,0,0,0
+Saint Mary's,003-006,Board of Ed at Large,,NPA,Angela M. Wathen,2,0,0,0,2
+Saint Mary's,003-006,Board of Education,002,NPA,Cathy Allen,9,1,5,0,3
+Saint Mary's,003-006,Board of Education,002,NPA,Elena Brewer,2,0,0,0,2
+Saint Mary's,003-006,Board of Education,002,NPA,Anthony Lotierzo,3,1,0,0,2
+Saint Mary's,003-006,Board of Education,004,NPA,Charles L. V. Carrington,3,0,0,0,3
+Saint Mary's,003-006,Board of Education,004,NPA,David C. Drys,2,1,0,0,1
+Saint Mary's,003-006,Board of Education,004,NPA,Mary M. Washington,8,1,5,0,2
+Saint Mary's,003-007,Board of Ed at Large,,NPA,Brandie M. Edelen,2,2,0,0,0
+Saint Mary's,003-007,Board of Ed at Large,,NPA,Josh Guy,0,0,0,0,0
+Saint Mary's,003-007,Board of Ed at Large,,NPA,Deforest Rathbone,0,0,0,0,0
+Saint Mary's,003-007,Board of Ed at Large,,NPA,Angela M. Wathen,0,0,0,0,0
+Saint Mary's,003-007,Board of Education,002,NPA,Cathy Allen,1,1,0,0,0
+Saint Mary's,003-007,Board of Education,002,NPA,Elena Brewer,1,1,0,0,0
+Saint Mary's,003-007,Board of Education,002,NPA,Anthony Lotierzo,0,0,0,0,0
+Saint Mary's,003-007,Board of Education,004,NPA,Charles L. V. Carrington,1,1,0,0,0
+Saint Mary's,003-007,Board of Education,004,NPA,David C. Drys,0,0,0,0,0
+Saint Mary's,003-007,Board of Education,004,NPA,Mary M. Washington,1,1,0,0,0
+Saint Mary's,004-001,Board of Ed at Large,,NPA,Brandie M. Edelen,423,95,110,9,209
+Saint Mary's,004-001,Board of Ed at Large,,NPA,Josh Guy,755,192,146,11,406
+Saint Mary's,004-001,Board of Ed at Large,,NPA,Deforest Rathbone,43,13,11,2,17
+Saint Mary's,004-001,Board of Ed at Large,,NPA,Angela M. Wathen,311,66,88,12,145
+Saint Mary's,004-001,Board of Education,002,NPA,Cathy Allen,826,192,244,18,372
+Saint Mary's,004-001,Board of Education,002,NPA,Elena Brewer,364,83,65,10,206
+Saint Mary's,004-001,Board of Education,002,NPA,Anthony Lotierzo,310,80,38,6,186
+Saint Mary's,004-001,Board of Education,004,NPA,Charles L. V. Carrington,297,70,64,6,157
+Saint Mary's,004-001,Board of Education,004,NPA,David C. Drys,371,99,47,6,219
+Saint Mary's,004-001,Board of Education,004,NPA,Mary M. Washington,820,180,243,23,374
+Saint Mary's,005-001,Board of Ed at Large,,NPA,Brandie M. Edelen,623,154,155,8,306
+Saint Mary's,005-001,Board of Ed at Large,,NPA,Josh Guy,814,213,168,22,411
+Saint Mary's,005-001,Board of Ed at Large,,NPA,Deforest Rathbone,55,13,21,0,21
+Saint Mary's,005-001,Board of Ed at Large,,NPA,Angela M. Wathen,345,80,129,7,129
+Saint Mary's,005-001,Board of Education,002,NPA,Cathy Allen,1010,251,306,19,434
+Saint Mary's,005-001,Board of Education,002,NPA,Elena Brewer,450,127,91,8,224
+Saint Mary's,005-001,Board of Education,002,NPA,Anthony Lotierzo,330,70,76,6,178
+Saint Mary's,005-001,Board of Education,004,NPA,Charles L. V. Carrington,361,90,81,9,181
+Saint Mary's,005-001,Board of Education,004,NPA,David C. Drys,431,129,80,9,213
+Saint Mary's,005-001,Board of Education,004,NPA,Mary M. Washington,972,215,318,17,422
+Saint Mary's,006-001,Board of Ed at Large,,NPA,Brandie M. Edelen,254,87,73,7,87
+Saint Mary's,006-001,Board of Ed at Large,,NPA,Josh Guy,491,169,102,8,212
+Saint Mary's,006-001,Board of Ed at Large,,NPA,Deforest Rathbone,28,9,9,1,9
+Saint Mary's,006-001,Board of Ed at Large,,NPA,Angela M. Wathen,237,82,46,5,104
+Saint Mary's,006-001,Board of Education,002,NPA,Cathy Allen,614,207,173,13,221
+Saint Mary's,006-001,Board of Education,002,NPA,Elena Brewer,207,71,37,5,94
+Saint Mary's,006-001,Board of Education,002,NPA,Anthony Lotierzo,212,74,39,3,96
+Saint Mary's,006-001,Board of Education,004,NPA,Charles L. V. Carrington,155,51,24,1,79
+Saint Mary's,006-001,Board of Education,004,NPA,David C. Drys,265,100,47,7,111
+Saint Mary's,006-001,Board of Education,004,NPA,Mary M. Washington,600,198,177,14,211
+Saint Mary's,006-002,Board of Ed at Large,,NPA,Brandie M. Edelen,88,21,26,1,40
+Saint Mary's,006-002,Board of Ed at Large,,NPA,Josh Guy,238,69,44,2,123
+Saint Mary's,006-002,Board of Ed at Large,,NPA,Deforest Rathbone,11,3,3,0,5
+Saint Mary's,006-002,Board of Ed at Large,,NPA,Angela M. Wathen,118,22,22,7,67
+Saint Mary's,006-002,Board of Education,002,NPA,Cathy Allen,265,55,69,8,133
+Saint Mary's,006-002,Board of Education,002,NPA,Elena Brewer,91,23,13,0,55
+Saint Mary's,006-002,Board of Education,002,NPA,Anthony Lotierzo,90,31,10,4,45
+Saint Mary's,006-002,Board of Education,004,NPA,Charles L. V. Carrington,67,14,12,1,40
+Saint Mary's,006-002,Board of Education,004,NPA,David C. Drys,116,34,17,0,65
+Saint Mary's,006-002,Board of Education,004,NPA,Mary M. Washington,256,60,68,11,117
+Saint Mary's,006-003,Board of Ed at Large,,NPA,Brandie M. Edelen,163,35,54,3,71
+Saint Mary's,006-003,Board of Ed at Large,,NPA,Josh Guy,317,86,73,5,153
+Saint Mary's,006-003,Board of Ed at Large,,NPA,Deforest Rathbone,30,10,7,2,11
+Saint Mary's,006-003,Board of Ed at Large,,NPA,Angela M. Wathen,169,49,41,5,74
+Saint Mary's,006-003,Board of Education,002,NPA,Cathy Allen,387,100,118,10,159
+Saint Mary's,006-003,Board of Education,002,NPA,Elena Brewer,143,37,29,5,72
+Saint Mary's,006-003,Board of Education,002,NPA,Anthony Lotierzo,155,47,32,1,75
+Saint Mary's,006-003,Board of Education,004,NPA,Charles L. V. Carrington,130,31,37,0,62
+Saint Mary's,006-003,Board of Education,004,NPA,David C. Drys,196,58,36,7,95
+Saint Mary's,006-003,Board of Education,004,NPA,Mary M. Washington,367,90,112,10,155
+Saint Mary's,006-004,Board of Ed at Large,,NPA,Brandie M. Edelen,53,11,19,2,21
+Saint Mary's,006-004,Board of Ed at Large,,NPA,Josh Guy,81,33,13,0,35
+Saint Mary's,006-004,Board of Ed at Large,,NPA,Deforest Rathbone,12,1,6,1,4
+Saint Mary's,006-004,Board of Ed at Large,,NPA,Angela M. Wathen,57,11,10,0,36
+Saint Mary's,006-004,Board of Education,002,NPA,Cathy Allen,112,30,35,2,45
+Saint Mary's,006-004,Board of Education,002,NPA,Elena Brewer,50,11,11,0,28
+Saint Mary's,006-004,Board of Education,002,NPA,Anthony Lotierzo,45,10,9,1,25
+Saint Mary's,006-004,Board of Education,004,NPA,Charles L. V. Carrington,36,13,3,2,18
+Saint Mary's,006-004,Board of Education,004,NPA,David C. Drys,62,13,16,0,33
+Saint Mary's,006-004,Board of Education,004,NPA,Mary M. Washington,108,28,34,1,45
+Saint Mary's,007-001,Board of Ed at Large,,NPA,Brandie M. Edelen,111,22,23,5,61
+Saint Mary's,007-001,Board of Ed at Large,,NPA,Josh Guy,326,59,86,5,176
+Saint Mary's,007-001,Board of Ed at Large,,NPA,Deforest Rathbone,16,1,7,0,8
+Saint Mary's,007-001,Board of Ed at Large,,NPA,Angela M. Wathen,217,38,41,4,134
+Saint Mary's,007-001,Board of Education,002,NPA,Cathy Allen,398,76,112,7,203
+Saint Mary's,007-001,Board of Education,002,NPA,Elena Brewer,105,15,23,2,65
+Saint Mary's,007-001,Board of Education,002,NPA,Anthony Lotierzo,116,19,18,3,76
+Saint Mary's,007-001,Board of Education,004,NPA,Charles L. V. Carrington,108,15,20,3,70
+Saint Mary's,007-001,Board of Education,004,NPA,David C. Drys,133,32,24,3,74
+Saint Mary's,007-001,Board of Education,004,NPA,Mary M. Washington,383,66,111,7,199
+Saint Mary's,008-001,Board of Ed at Large,,NPA,Brandie M. Edelen,224,52,80,8,84
+Saint Mary's,008-001,Board of Ed at Large,,NPA,Josh Guy,354,90,94,6,164
+Saint Mary's,008-001,Board of Ed at Large,,NPA,Deforest Rathbone,41,13,17,1,10
+Saint Mary's,008-001,Board of Ed at Large,,NPA,Angela M. Wathen,252,58,75,8,111
+Saint Mary's,008-001,Board of Education,002,NPA,Cathy Allen,501,126,178,15,182
+Saint Mary's,008-001,Board of Education,002,NPA,Elena Brewer,212,53,55,2,102
+Saint Mary's,008-001,Board of Education,002,NPA,Anthony Lotierzo,183,41,48,6,88
+Saint Mary's,008-001,Board of Education,004,NPA,Charles L. V. Carrington,176,45,58,6,67
+Saint Mary's,008-001,Board of Education,004,NPA,David C. Drys,134,28,29,5,72
+Saint Mary's,008-001,Board of Education,004,NPA,Mary M. Washington,612,148,205,16,243
+Saint Mary's,008-002,Board of Ed at Large,,NPA,Brandie M. Edelen,137,29,50,6,52
+Saint Mary's,008-002,Board of Ed at Large,,NPA,Josh Guy,193,43,50,6,94
+Saint Mary's,008-002,Board of Ed at Large,,NPA,Deforest Rathbone,22,3,9,0,10
+Saint Mary's,008-002,Board of Ed at Large,,NPA,Angela M. Wathen,108,21,39,5,43
+Saint Mary's,008-002,Board of Education,002,NPA,Cathy Allen,288,52,102,8,126
+Saint Mary's,008-002,Board of Education,002,NPA,Elena Brewer,104,31,21,7,45
+Saint Mary's,008-002,Board of Education,002,NPA,Anthony Lotierzo,88,15,30,2,41
+Saint Mary's,008-002,Board of Education,004,NPA,Charles L. V. Carrington,80,12,21,1,46
+Saint Mary's,008-002,Board of Education,004,NPA,David C. Drys,114,31,25,7,51
+Saint Mary's,008-002,Board of Education,004,NPA,Mary M. Washington,288,56,117,7,108
+Saint Mary's,008-003,Board of Ed at Large,,NPA,Brandie M. Edelen,209,50,70,8,81
+Saint Mary's,008-003,Board of Ed at Large,,NPA,Josh Guy,224,53,52,1,118
+Saint Mary's,008-003,Board of Ed at Large,,NPA,Deforest Rathbone,46,8,15,1,22
+Saint Mary's,008-003,Board of Ed at Large,,NPA,Angela M. Wathen,214,43,58,6,107
+Saint Mary's,008-003,Board of Education,002,NPA,Cathy Allen,363,84,106,6,167
+Saint Mary's,008-003,Board of Education,002,NPA,Elena Brewer,169,31,45,8,85
+Saint Mary's,008-003,Board of Education,002,NPA,Anthony Lotierzo,145,36,40,3,66
+Saint Mary's,008-003,Board of Education,004,NPA,Charles L. V. Carrington,96,24,23,2,47
+Saint Mary's,008-003,Board of Education,004,NPA,David C. Drys,130,28,37,3,62
+Saint Mary's,008-003,Board of Education,004,NPA,Mary M. Washington,481,104,142,12,223
+Saint Mary's,008-004,Board of Ed at Large,,NPA,Brandie M. Edelen,155,20,59,2,74
+Saint Mary's,008-004,Board of Ed at Large,,NPA,Josh Guy,223,29,48,5,141
+Saint Mary's,008-004,Board of Ed at Large,,NPA,Deforest Rathbone,38,5,14,0,19
+Saint Mary's,008-004,Board of Ed at Large,,NPA,Angela M. Wathen,143,19,40,4,80
+Saint Mary's,008-004,Board of Education,002,NPA,Cathy Allen,299,35,115,8,141
+Saint Mary's,008-004,Board of Education,002,NPA,Elena Brewer,153,24,31,3,95
+Saint Mary's,008-004,Board of Education,002,NPA,Anthony Lotierzo,117,16,24,2,75
+Saint Mary's,008-004,Board of Education,004,NPA,Charles L. V. Carrington,92,16,21,4,51
+Saint Mary's,008-004,Board of Education,004,NPA,David C. Drys,127,18,35,2,72
+Saint Mary's,008-004,Board of Education,004,NPA,Mary M. Washington,368,41,126,7,194
+Saint Mary's,008-005,Board of Ed at Large,,NPA,Brandie M. Edelen,237,57,84,5,91
+Saint Mary's,008-005,Board of Ed at Large,,NPA,Josh Guy,339,108,84,8,139
+Saint Mary's,008-005,Board of Ed at Large,,NPA,Deforest Rathbone,36,10,15,1,10
+Saint Mary's,008-005,Board of Ed at Large,,NPA,Angela M. Wathen,176,38,62,5,71
+Saint Mary's,008-005,Board of Education,002,NPA,Cathy Allen,458,111,173,13,161
+Saint Mary's,008-005,Board of Education,002,NPA,Elena Brewer,187,55,46,7,79
+Saint Mary's,008-005,Board of Education,002,NPA,Anthony Lotierzo,153,46,31,0,76
+Saint Mary's,008-005,Board of Education,004,NPA,Charles L. V. Carrington,145,41,41,2,61
+Saint Mary's,008-005,Board of Education,004,NPA,David C. Drys,180,50,53,6,71
+Saint Mary's,008-005,Board of Education,004,NPA,Mary M. Washington,476,119,162,12,183
+Saint Mary's,008-006,Board of Ed at Large,,NPA,Brandie M. Edelen,131,20,34,9,68
+Saint Mary's,008-006,Board of Ed at Large,,NPA,Josh Guy,169,48,30,2,89
+Saint Mary's,008-006,Board of Ed at Large,,NPA,Deforest Rathbone,22,6,1,1,14
+Saint Mary's,008-006,Board of Ed at Large,,NPA,Angela M. Wathen,113,24,31,5,53
+Saint Mary's,008-006,Board of Education,002,NPA,Cathy Allen,253,56,70,12,115
+Saint Mary's,008-006,Board of Education,002,NPA,Elena Brewer,106,29,16,0,61
+Saint Mary's,008-006,Board of Education,002,NPA,Anthony Lotierzo,88,16,18,4,50
+Saint Mary's,008-006,Board of Education,004,NPA,Charles L. V. Carrington,61,14,17,2,28
+Saint Mary's,008-006,Board of Education,004,NPA,David C. Drys,107,32,12,5,58
+Saint Mary's,008-006,Board of Education,004,NPA,Mary M. Washington,293,59,80,11,143
+Saint Mary's,008-007,Board of Ed at Large,,NPA,Brandie M. Edelen,140,31,43,3,63
+Saint Mary's,008-007,Board of Ed at Large,,NPA,Josh Guy,170,45,29,4,92
+Saint Mary's,008-007,Board of Ed at Large,,NPA,Deforest Rathbone,9,3,1,0,5
+Saint Mary's,008-007,Board of Ed at Large,,NPA,Angela M. Wathen,132,21,35,3,73
+Saint Mary's,008-007,Board of Education,002,NPA,Cathy Allen,264,61,67,10,126
+Saint Mary's,008-007,Board of Education,002,NPA,Elena Brewer,102,16,27,0,59
+Saint Mary's,008-007,Board of Education,002,NPA,Anthony Lotierzo,83,21,18,2,42
+Saint Mary's,008-007,Board of Education,004,NPA,Charles L. V. Carrington,81,17,25,3,36
+Saint Mary's,008-007,Board of Education,004,NPA,David C. Drys,69,16,13,2,38
+Saint Mary's,008-007,Board of Education,004,NPA,Mary M. Washington,313,67,85,7,154
+Saint Mary's,008-008,Board of Ed at Large,,NPA,Brandie M. Edelen,119,23,46,9,41
+Saint Mary's,008-008,Board of Ed at Large,,NPA,Josh Guy,152,36,44,1,71
+Saint Mary's,008-008,Board of Ed at Large,,NPA,Deforest Rathbone,16,4,4,1,7
+Saint Mary's,008-008,Board of Ed at Large,,NPA,Angela M. Wathen,88,24,22,1,41
+Saint Mary's,008-008,Board of Education,002,NPA,Cathy Allen,217,49,78,10,80
+Saint Mary's,008-008,Board of Education,002,NPA,Elena Brewer,77,21,13,0,43
+Saint Mary's,008-008,Board of Education,002,NPA,Anthony Lotierzo,81,16,25,1,39
+Saint Mary's,008-008,Board of Education,004,NPA,Charles L. V. Carrington,72,21,18,1,32
+Saint Mary's,008-008,Board of Education,004,NPA,David C. Drys,97,17,26,3,51
+Saint Mary's,008-008,Board of Education,004,NPA,Mary M. Washington,211,49,70,9,83
+Saint Mary's,008-009,Board of Ed at Large,,NPA,Brandie M. Edelen,17,1,3,2,11
+Saint Mary's,008-009,Board of Ed at Large,,NPA,Josh Guy,36,6,15,1,14
+Saint Mary's,008-009,Board of Ed at Large,,NPA,Deforest Rathbone,9,1,1,0,7
+Saint Mary's,008-009,Board of Ed at Large,,NPA,Angela M. Wathen,28,7,10,1,10
+Saint Mary's,008-009,Board of Education,002,NPA,Cathy Allen,44,8,18,2,16
+Saint Mary's,008-009,Board of Education,002,NPA,Elena Brewer,29,3,6,2,18
+Saint Mary's,008-009,Board of Education,002,NPA,Anthony Lotierzo,23,4,8,0,11
+Saint Mary's,008-009,Board of Education,004,NPA,Charles L. V. Carrington,16,2,9,0,5
+Saint Mary's,008-009,Board of Education,004,NPA,David C. Drys,30,3,8,2,17
+Saint Mary's,008-009,Board of Education,004,NPA,Mary M. Washington,49,11,16,2,20
+Saint Mary's,008-010,Board of Ed at Large,,NPA,Brandie M. Edelen,0,0,0,0,0
+Saint Mary's,008-010,Board of Ed at Large,,NPA,Josh Guy,1,0,0,0,1
+Saint Mary's,008-010,Board of Ed at Large,,NPA,Deforest Rathbone,0,0,0,0,0
+Saint Mary's,008-010,Board of Ed at Large,,NPA,Angela M. Wathen,0,0,0,0,0
+Saint Mary's,008-010,Board of Education,002,NPA,Cathy Allen,0,0,0,0,0
+Saint Mary's,008-010,Board of Education,002,NPA,Elena Brewer,0,0,0,0,0
+Saint Mary's,008-010,Board of Education,002,NPA,Anthony Lotierzo,1,0,0,0,1
+Saint Mary's,008-010,Board of Education,004,NPA,Charles L. V. Carrington,0,0,0,0,0
+Saint Mary's,008-010,Board of Education,004,NPA,David C. Drys,1,0,0,0,1
+Saint Mary's,008-010,Board of Education,004,NPA,Mary M. Washington,0,0,0,0,0
+Saint Mary's,009-001,Board of Ed at Large,,NPA,Brandie M. Edelen,8,1,4,0,3
+Saint Mary's,009-001,Board of Ed at Large,,NPA,Josh Guy,21,4,6,0,11
+Saint Mary's,009-001,Board of Ed at Large,,NPA,Deforest Rathbone,2,0,0,1,1
+Saint Mary's,009-001,Board of Ed at Large,,NPA,Angela M. Wathen,17,4,8,0,5
+Saint Mary's,009-001,Board of Education,002,NPA,Cathy Allen,33,7,14,0,12
+Saint Mary's,009-001,Board of Education,002,NPA,Elena Brewer,6,0,3,0,3
+Saint Mary's,009-001,Board of Education,002,NPA,Anthony Lotierzo,10,1,2,1,6
+Saint Mary's,009-001,Board of Education,004,NPA,Charles L. V. Carrington,8,4,2,1,1
+Saint Mary's,009-001,Board of Education,004,NPA,David C. Drys,4,0,2,0,2
+Saint Mary's,009-001,Board of Education,004,NPA,Mary M. Washington,35,4,14,0,17

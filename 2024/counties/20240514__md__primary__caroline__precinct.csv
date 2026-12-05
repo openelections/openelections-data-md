@@ -1,0 +1,393 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Caroline,001-001,President - Vice Pres,01,DEM,Joe Biden,41,6,17,5,13
+Caroline,001-001,President - Vice Pres,01,DEM,Dean Phillips,2,1,0,0,1
+Caroline,001-001,President - Vice Pres,01,DEM,Marianne Williamson,2,0,0,0,2
+Caroline,001-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,11,2,2,0,7
+Caroline,001-001,U.S. Senator,,DEM,Angela Alsobrooks,8,1,3,1,3
+Caroline,001-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,0,0,1
+Caroline,001-001,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Caroline,001-001,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Caroline,001-001,U.S. Senator,,DEM,Scottie J. Griffin,1,0,0,0,1
+Caroline,001-001,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Caroline,001-001,U.S. Senator,,DEM,Joseph Perez,2,0,0,0,2
+Caroline,001-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Caroline,001-001,U.S. Senator,,DEM,David J. Trone,43,8,15,4,16
+Caroline,001-001,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Caroline,001-001,U.S. Congress,01,DEM,"Blane H. Miller, III",38,7,12,2,17
+Caroline,001-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,11,2,4,1,4
+Caroline,001-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),34,6,12,4,12
+Caroline,001-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),36,5,15,4,12
+Caroline,001-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),16,4,4,0,8
+Caroline,001-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),35,5,14,4,12
+Caroline,001-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),6,0,1,0,5
+Caroline,001-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),29,4,13,4,8
+Caroline,001-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),34,6,14,4,10
+Caroline,001-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),33,4,15,3,11
+Caroline,001-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),10,2,4,1,3
+Caroline,002-001,President - Vice Pres,01,DEM,Joe Biden,171,42,65,7,57
+Caroline,002-001,President - Vice Pres,01,DEM,Dean Phillips,8,0,2,0,6
+Caroline,002-001,President - Vice Pres,01,DEM,Marianne Williamson,6,1,4,0,1
+Caroline,002-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,24,7,7,1,9
+Caroline,002-001,U.S. Senator,,DEM,Angela Alsobrooks,85,17,32,3,33
+Caroline,002-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",2,0,0,0,2
+Caroline,002-001,U.S. Senator,,DEM,Marcellus Crews,1,0,1,0,0
+Caroline,002-001,U.S. Senator,,DEM,Brian E. Frydenborg,2,0,0,2,0
+Caroline,002-001,U.S. Senator,,DEM,Scottie J. Griffin,2,0,1,0,1
+Caroline,002-001,U.S. Senator,,DEM,Robert K. Houton,1,0,0,0,1
+Caroline,002-001,U.S. Senator,,DEM,Joseph Perez,3,1,0,0,2
+Caroline,002-001,U.S. Senator,,DEM,Steven Henry Seuferer,1,0,0,0,1
+Caroline,002-001,U.S. Senator,,DEM,David J. Trone,109,31,44,2,32
+Caroline,002-001,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Caroline,002-001,U.S. Congress,01,DEM,"Blane H. Miller, III",121,34,45,2,40
+Caroline,002-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,62,11,23,5,23
+Caroline,002-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),168,43,64,7,54
+Caroline,002-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),147,41,57,5,44
+Caroline,002-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),47,11,14,1,21
+Caroline,002-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),161,40,63,6,52
+Caroline,002-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),32,7,8,1,16
+Caroline,002-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),127,39,47,4,37
+Caroline,002-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),157,40,66,5,46
+Caroline,002-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),132,38,54,5,35
+Caroline,002-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),26,6,7,0,13
+Caroline,003-001,President - Vice Pres,01,DEM,Joe Biden,315,93,129,4,89
+Caroline,003-001,President - Vice Pres,01,DEM,Dean Phillips,10,3,3,0,4
+Caroline,003-001,President - Vice Pres,01,DEM,Marianne Williamson,12,1,6,1,4
+Caroline,003-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,32,6,14,1,11
+Caroline,003-001,U.S. Senator,,DEM,Angela Alsobrooks,149,40,55,1,53
+Caroline,003-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",11,5,6,0,0
+Caroline,003-001,U.S. Senator,,DEM,Marcellus Crews,4,1,2,0,1
+Caroline,003-001,U.S. Senator,,DEM,Brian E. Frydenborg,8,1,4,0,3
+Caroline,003-001,U.S. Senator,,DEM,Scottie J. Griffin,3,0,0,2,1
+Caroline,003-001,U.S. Senator,,DEM,Robert K. Houton,1,0,1,0,0
+Caroline,003-001,U.S. Senator,,DEM,Joseph Perez,10,3,5,0,2
+Caroline,003-001,U.S. Senator,,DEM,Steven Henry Seuferer,1,1,0,0,0
+Caroline,003-001,U.S. Senator,,DEM,David J. Trone,176,51,73,3,49
+Caroline,003-001,U.S. Senator,,DEM,Andrew Jaye Wildman,2,0,2,0,0
+Caroline,003-001,U.S. Congress,01,DEM,"Blane H. Miller, III",171,50,73,3,45
+Caroline,003-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,147,34,55,1,57
+Caroline,003-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),293,83,120,3,87
+Caroline,003-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),251,72,107,2,70
+Caroline,003-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),56,14,19,1,22
+Caroline,003-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),271,74,113,3,81
+Caroline,003-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),45,12,12,1,20
+Caroline,003-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),229,67,102,1,59
+Caroline,003-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),282,73,121,2,86
+Caroline,003-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),219,63,102,2,52
+Caroline,003-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),35,7,11,0,17
+Caroline,004-001,President - Vice Pres,01,DEM,Joe Biden,163,27,70,5,61
+Caroline,004-001,President - Vice Pres,01,DEM,Dean Phillips,5,0,1,0,4
+Caroline,004-001,President - Vice Pres,01,DEM,Marianne Williamson,4,1,0,1,2
+Caroline,004-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,19,1,6,0,12
+Caroline,004-001,U.S. Senator,,DEM,Angela Alsobrooks,89,20,25,3,41
+Caroline,004-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",2,0,1,0,1
+Caroline,004-001,U.S. Senator,,DEM,Marcellus Crews,3,0,1,0,2
+Caroline,004-001,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,1,0,0
+Caroline,004-001,U.S. Senator,,DEM,Scottie J. Griffin,4,0,4,0,0
+Caroline,004-001,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Caroline,004-001,U.S. Senator,,DEM,Joseph Perez,2,0,2,0,0
+Caroline,004-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Caroline,004-001,U.S. Senator,,DEM,David J. Trone,85,9,39,3,34
+Caroline,004-001,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,0,0,1
+Caroline,004-001,U.S. Congress,01,DEM,"Blane H. Miller, III",103,21,33,1,48
+Caroline,004-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,61,7,28,1,25
+Caroline,004-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),156,25,66,5,60
+Caroline,004-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),130,22,58,3,47
+Caroline,004-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),26,2,9,1,14
+Caroline,004-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),148,22,64,5,57
+Caroline,004-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),23,3,7,0,13
+Caroline,004-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),112,19,54,1,38
+Caroline,004-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),149,26,65,5,53
+Caroline,004-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),108,18,51,2,37
+Caroline,004-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),11,0,3,0,8
+Caroline,005-001,President - Vice Pres,01,DEM,Joe Biden,114,8,53,5,48
+Caroline,005-001,President - Vice Pres,01,DEM,Dean Phillips,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,01,DEM,Marianne Williamson,5,0,3,0,2
+Caroline,005-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,19,1,6,1,11
+Caroline,005-001,U.S. Senator,,DEM,Angela Alsobrooks,53,4,23,0,26
+Caroline,005-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",5,0,4,1,0
+Caroline,005-001,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Caroline,005-001,U.S. Senator,,DEM,Brian E. Frydenborg,2,0,2,0,0
+Caroline,005-001,U.S. Senator,,DEM,Scottie J. Griffin,2,0,1,0,1
+Caroline,005-001,U.S. Senator,,DEM,Robert K. Houton,1,0,0,0,1
+Caroline,005-001,U.S. Senator,,DEM,Joseph Perez,3,0,1,0,2
+Caroline,005-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Caroline,005-001,U.S. Senator,,DEM,David J. Trone,70,5,30,5,30
+Caroline,005-001,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Caroline,005-001,U.S. Congress,01,DEM,"Blane H. Miller, III",62,3,24,4,31
+Caroline,005-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,61,5,28,1,27
+Caroline,005-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),105,8,48,5,44
+Caroline,005-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),93,7,38,4,44
+Caroline,005-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),17,1,4,0,12
+Caroline,005-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),97,6,40,3,48
+Caroline,005-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),14,0,4,0,10
+Caroline,005-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),84,7,37,3,37
+Caroline,005-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),107,7,51,4,45
+Caroline,005-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),78,5,36,4,33
+Caroline,005-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),9,1,1,0,7
+Caroline,006-001,President - Vice Pres,01,DEM,Joe Biden,108,22,41,6,39
+Caroline,006-001,President - Vice Pres,01,DEM,Dean Phillips,2,0,1,0,1
+Caroline,006-001,President - Vice Pres,01,DEM,Marianne Williamson,5,1,1,0,3
+Caroline,006-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,11,1,6,0,4
+Caroline,006-001,U.S. Senator,,DEM,Angela Alsobrooks,49,11,17,1,20
+Caroline,006-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",2,0,1,0,1
+Caroline,006-001,U.S. Senator,,DEM,Marcellus Crews,2,1,0,0,1
+Caroline,006-001,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,0,1,0
+Caroline,006-001,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Caroline,006-001,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Caroline,006-001,U.S. Senator,,DEM,Joseph Perez,2,0,0,0,2
+Caroline,006-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Caroline,006-001,U.S. Senator,,DEM,David J. Trone,65,11,29,3,22
+Caroline,006-001,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,1,0,0
+Caroline,006-001,U.S. Congress,01,DEM,"Blane H. Miller, III",57,15,19,1,22
+Caroline,006-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,47,6,18,3,20
+Caroline,006-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),99,18,38,6,37
+Caroline,006-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),80,15,31,5,29
+Caroline,006-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),15,3,5,0,7
+Caroline,006-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),94,17,37,6,34
+Caroline,006-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),18,3,4,0,11
+Caroline,006-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),76,13,29,6,28
+Caroline,006-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),99,19,39,6,35
+Caroline,006-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),77,12,33,6,26
+Caroline,006-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),12,1,2,1,8
+Caroline,007-001,President - Vice Pres,01,DEM,Joe Biden,151,17,61,7,66
+Caroline,007-001,President - Vice Pres,01,DEM,Dean Phillips,9,0,2,0,7
+Caroline,007-001,President - Vice Pres,01,DEM,Marianne Williamson,6,2,1,0,3
+Caroline,007-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,13,1,4,1,7
+Caroline,007-001,U.S. Senator,,DEM,Angela Alsobrooks,74,8,25,2,39
+Caroline,007-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",2,1,0,0,1
+Caroline,007-001,U.S. Senator,,DEM,Marcellus Crews,2,0,2,0,0
+Caroline,007-001,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,0,0,1
+Caroline,007-001,U.S. Senator,,DEM,Scottie J. Griffin,3,1,0,0,2
+Caroline,007-001,U.S. Senator,,DEM,Robert K. Houton,1,0,0,0,1
+Caroline,007-001,U.S. Senator,,DEM,Joseph Perez,4,0,3,0,1
+Caroline,007-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Caroline,007-001,U.S. Senator,,DEM,David J. Trone,86,9,35,5,37
+Caroline,007-001,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Caroline,007-001,U.S. Congress,01,DEM,"Blane H. Miller, III",83,9,30,2,42
+Caroline,007-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,79,8,27,5,39
+Caroline,007-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),149,18,54,8,69
+Caroline,007-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),121,14,48,5,54
+Caroline,007-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),31,3,12,1,15
+Caroline,007-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),129,16,50,5,58
+Caroline,007-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),27,3,9,1,14
+Caroline,007-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),108,10,43,3,52
+Caroline,007-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),125,16,44,7,58
+Caroline,007-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),98,11,39,4,44
+Caroline,007-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),23,3,5,1,14
+Caroline,008-001,President - Vice Pres,01,DEM,Joe Biden,62,16,22,5,19
+Caroline,008-001,President - Vice Pres,01,DEM,Dean Phillips,1,0,0,0,1
+Caroline,008-001,President - Vice Pres,01,DEM,Marianne Williamson,2,0,0,0,2
+Caroline,008-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,9,2,3,0,4
+Caroline,008-001,U.S. Senator,,DEM,Angela Alsobrooks,31,10,11,2,8
+Caroline,008-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Caroline,008-001,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Caroline,008-001,U.S. Senator,,DEM,Brian E. Frydenborg,2,0,0,0,2
+Caroline,008-001,U.S. Senator,,DEM,Scottie J. Griffin,2,0,1,1,0
+Caroline,008-001,U.S. Senator,,DEM,Robert K. Houton,2,1,0,0,1
+Caroline,008-001,U.S. Senator,,DEM,Joseph Perez,2,0,1,0,1
+Caroline,008-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Caroline,008-001,U.S. Senator,,DEM,David J. Trone,29,6,8,2,13
+Caroline,008-001,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Caroline,008-001,U.S. Congress,01,DEM,"Blane H. Miller, III",38,9,12,4,13
+Caroline,008-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,24,7,8,0,9
+Caroline,008-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),54,15,18,4,17
+Caroline,008-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),48,14,15,4,15
+Caroline,008-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),10,2,3,1,4
+Caroline,008-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),52,15,16,5,16
+Caroline,008-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),9,1,2,0,6
+Caroline,008-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),45,14,13,3,15
+Caroline,008-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),55,14,19,5,17
+Caroline,008-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),44,12,15,4,13
+Caroline,008-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),6,1,1,0,4
+Caroline,001-001,President - Vice Pres,01,REP,Nikki R. Haley,15,4,2,0,9
+Caroline,001-001,President - Vice Pres,01,REP,Donald J. Trump,186,18,32,7,129
+Caroline,001-001,U.S. Senator,,REP,Moe H. Barakat,3,1,0,0,2
+Caroline,001-001,U.S. Senator,,REP,Chris Chaffee,5,0,2,0,3
+Caroline,001-001,U.S. Senator,,REP,Robin Ficker,89,8,11,3,67
+Caroline,001-001,U.S. Senator,,REP,Lorie R. Friend,1,0,0,0,1
+Caroline,001-001,U.S. Senator,,REP,Larry Hogan,98,13,18,3,64
+Caroline,001-001,U.S. Senator,,REP,John A. Myrick,2,0,1,0,1
+Caroline,001-001,U.S. Senator,,REP,Laban Y. Seyoum,1,0,1,0,0
+Caroline,001-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",21,4,5,0,12
+Caroline,001-001,U.S. Congress,01,REP,Andy Harris,159,18,25,4,112
+Caroline,001-001,U.S. Congress,01,REP,Michael Scott Lemon,15,0,3,1,11
+Caroline,001-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),18,4,1,1,12
+Caroline,001-001,REP Delegates,01,REP,Julie Giordano (Trump),168,16,31,7,114
+Caroline,001-001,REP Delegates,01,REP,Danielle Hornberger (Trump),168,18,28,7,115
+Caroline,001-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",13,3,2,0,8
+Caroline,001-001,REP Delegates,01,REP,Nate Sansom (Haley),14,4,1,0,9
+Caroline,001-001,REP Delegates,01,REP,Kathy Szeliga (Trump),165,16,30,6,113
+Caroline,001-001,REP Alternates,01,REP,Lauren Arikan (Trump),166,16,28,7,115
+Caroline,001-001,REP Alternates,01,REP,Casi Boyer (Haley),15,4,1,0,10
+Caroline,001-001,REP Alternates,01,REP,Barry Donadio (Trump),165,17,28,7,113
+Caroline,001-001,REP Alternates,01,REP,Jeffery McBride (Trump),163,16,30,7,110
+Caroline,001-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),13,4,1,0,8
+Caroline,001-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),13,4,2,0,7
+Caroline,002-001,President - Vice Pres,01,REP,Nikki R. Haley,49,11,13,2,23
+Caroline,002-001,President - Vice Pres,01,REP,Donald J. Trump,415,67,67,9,272
+Caroline,002-001,U.S. Senator,,REP,Moe H. Barakat,3,0,0,0,3
+Caroline,002-001,U.S. Senator,,REP,Chris Chaffee,7,0,5,0,2
+Caroline,002-001,U.S. Senator,,REP,Robin Ficker,243,44,32,3,164
+Caroline,002-001,U.S. Senator,,REP,Lorie R. Friend,14,4,2,1,7
+Caroline,002-001,U.S. Senator,,REP,Larry Hogan,193,29,43,7,114
+Caroline,002-001,U.S. Senator,,REP,John A. Myrick,4,0,1,0,3
+Caroline,002-001,U.S. Senator,,REP,Laban Y. Seyoum,3,3,0,0,0
+Caroline,002-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",40,4,11,1,24
+Caroline,002-001,U.S. Congress,01,REP,Andy Harris,384,66,61,7,250
+Caroline,002-001,U.S. Congress,01,REP,Michael Scott Lemon,34,7,9,2,16
+Caroline,002-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),52,11,13,3,25
+Caroline,002-001,REP Delegates,01,REP,Julie Giordano (Trump),347,59,55,7,226
+Caroline,002-001,REP Delegates,01,REP,Danielle Hornberger (Trump),354,64,55,6,229
+Caroline,002-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",62,11,15,3,33
+Caroline,002-001,REP Delegates,01,REP,Nate Sansom (Haley),46,10,12,3,21
+Caroline,002-001,REP Delegates,01,REP,Kathy Szeliga (Trump),344,58,55,6,225
+Caroline,002-001,REP Alternates,01,REP,Lauren Arikan (Trump),351,60,54,7,230
+Caroline,002-001,REP Alternates,01,REP,Casi Boyer (Haley),49,11,12,3,23
+Caroline,002-001,REP Alternates,01,REP,Barry Donadio (Trump),348,61,57,7,223
+Caroline,002-001,REP Alternates,01,REP,Jeffery McBride (Trump),346,61,53,6,226
+Caroline,002-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),50,10,11,3,26
+Caroline,002-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),51,10,12,3,26
+Caroline,003-001,President - Vice Pres,01,REP,Nikki R. Haley,89,23,26,2,38
+Caroline,003-001,President - Vice Pres,01,REP,Donald J. Trump,441,128,70,5,238
+Caroline,003-001,U.S. Senator,,REP,Moe H. Barakat,2,1,0,1,0
+Caroline,003-001,U.S. Senator,,REP,Chris Chaffee,16,1,3,0,12
+Caroline,003-001,U.S. Senator,,REP,Robin Ficker,188,53,16,3,116
+Caroline,003-001,U.S. Senator,,REP,Lorie R. Friend,11,2,0,0,9
+Caroline,003-001,U.S. Senator,,REP,Larry Hogan,316,94,80,3,139
+Caroline,003-001,U.S. Senator,,REP,John A. Myrick,5,1,0,0,4
+Caroline,003-001,U.S. Senator,,REP,Laban Y. Seyoum,1,0,0,0,1
+Caroline,003-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",71,22,14,2,33
+Caroline,003-001,U.S. Congress,01,REP,Andy Harris,409,117,74,5,213
+Caroline,003-001,U.S. Congress,01,REP,Michael Scott Lemon,40,7,7,0,26
+Caroline,003-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),89,23,23,2,41
+Caroline,003-001,REP Delegates,01,REP,Julie Giordano (Trump),401,120,58,4,219
+Caroline,003-001,REP Delegates,01,REP,Danielle Hornberger (Trump),386,108,55,5,218
+Caroline,003-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",86,24,23,2,37
+Caroline,003-001,REP Delegates,01,REP,Nate Sansom (Haley),77,22,20,1,34
+Caroline,003-001,REP Delegates,01,REP,Kathy Szeliga (Trump),393,116,57,6,214
+Caroline,003-001,REP Alternates,01,REP,Lauren Arikan (Trump),388,111,53,5,219
+Caroline,003-001,REP Alternates,01,REP,Casi Boyer (Haley),83,25,18,1,39
+Caroline,003-001,REP Alternates,01,REP,Barry Donadio (Trump),384,111,55,5,213
+Caroline,003-001,REP Alternates,01,REP,Jeffery McBride (Trump),387,114,61,4,208
+Caroline,003-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),87,25,20,2,40
+Caroline,003-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),80,26,20,2,32
+Caroline,004-001,President - Vice Pres,01,REP,Nikki R. Haley,45,6,18,0,21
+Caroline,004-001,President - Vice Pres,01,REP,Donald J. Trump,308,36,48,8,216
+Caroline,004-001,U.S. Senator,,REP,Moe H. Barakat,1,0,0,0,1
+Caroline,004-001,U.S. Senator,,REP,Chris Chaffee,11,1,1,1,8
+Caroline,004-001,U.S. Senator,,REP,Robin Ficker,157,20,16,2,119
+Caroline,004-001,U.S. Senator,,REP,Lorie R. Friend,8,0,2,0,6
+Caroline,004-001,U.S. Senator,,REP,Larry Hogan,166,22,43,5,96
+Caroline,004-001,U.S. Senator,,REP,John A. Myrick,9,0,1,0,8
+Caroline,004-001,U.S. Senator,,REP,Laban Y. Seyoum,2,0,0,0,2
+Caroline,004-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",27,3,11,0,13
+Caroline,004-001,U.S. Congress,01,REP,Andy Harris,301,38,50,6,207
+Caroline,004-001,U.S. Congress,01,REP,Michael Scott Lemon,24,2,2,1,19
+Caroline,004-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),46,5,16,0,25
+Caroline,004-001,REP Delegates,01,REP,Julie Giordano (Trump),280,33,45,6,196
+Caroline,004-001,REP Delegates,01,REP,Danielle Hornberger (Trump),275,32,43,6,194
+Caroline,004-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",48,6,16,1,25
+Caroline,004-001,REP Delegates,01,REP,Nate Sansom (Haley),43,5,15,0,23
+Caroline,004-001,REP Delegates,01,REP,Kathy Szeliga (Trump),268,34,44,5,185
+Caroline,004-001,REP Alternates,01,REP,Lauren Arikan (Trump),275,32,41,5,197
+Caroline,004-001,REP Alternates,01,REP,Casi Boyer (Haley),44,6,16,0,22
+Caroline,004-001,REP Alternates,01,REP,Barry Donadio (Trump),264,31,36,6,191
+Caroline,004-001,REP Alternates,01,REP,Jeffery McBride (Trump),267,32,37,6,192
+Caroline,004-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),44,5,16,1,22
+Caroline,004-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),41,5,16,0,20
+Caroline,005-001,President - Vice Pres,01,REP,Nikki R. Haley,31,0,10,1,20
+Caroline,005-001,President - Vice Pres,01,REP,Donald J. Trump,245,18,41,7,179
+Caroline,005-001,U.S. Senator,,REP,Moe H. Barakat,1,0,0,0,1
+Caroline,005-001,U.S. Senator,,REP,Chris Chaffee,8,1,1,0,6
+Caroline,005-001,U.S. Senator,,REP,Robin Ficker,140,12,13,4,111
+Caroline,005-001,U.S. Senator,,REP,Lorie R. Friend,6,0,1,2,3
+Caroline,005-001,U.S. Senator,,REP,Larry Hogan,113,5,32,2,74
+Caroline,005-001,U.S. Senator,,REP,John A. Myrick,6,0,1,0,5
+Caroline,005-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Caroline,005-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",29,1,6,0,22
+Caroline,005-001,U.S. Congress,01,REP,Andy Harris,225,15,39,7,164
+Caroline,005-001,U.S. Congress,01,REP,Michael Scott Lemon,17,2,2,0,13
+Caroline,005-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),34,0,10,2,22
+Caroline,005-001,REP Delegates,01,REP,Julie Giordano (Trump),217,18,33,5,161
+Caroline,005-001,REP Delegates,01,REP,Danielle Hornberger (Trump),209,16,32,6,155
+Caroline,005-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",28,1,8,0,19
+Caroline,005-001,REP Delegates,01,REP,Nate Sansom (Haley),28,0,8,1,19
+Caroline,005-001,REP Delegates,01,REP,Kathy Szeliga (Trump),203,15,30,7,151
+Caroline,005-001,REP Alternates,01,REP,Lauren Arikan (Trump),221,15,36,7,163
+Caroline,005-001,REP Alternates,01,REP,Casi Boyer (Haley),31,0,9,2,20
+Caroline,005-001,REP Alternates,01,REP,Barry Donadio (Trump),203,16,31,6,150
+Caroline,005-001,REP Alternates,01,REP,Jeffery McBride (Trump),210,16,29,5,160
+Caroline,005-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),26,0,9,1,16
+Caroline,005-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),25,0,8,0,17
+Caroline,006-001,President - Vice Pres,01,REP,Nikki R. Haley,30,6,13,0,11
+Caroline,006-001,President - Vice Pres,01,REP,Donald J. Trump,229,54,18,7,150
+Caroline,006-001,U.S. Senator,,REP,Moe H. Barakat,1,0,0,0,1
+Caroline,006-001,U.S. Senator,,REP,Chris Chaffee,5,1,0,0,4
+Caroline,006-001,U.S. Senator,,REP,Robin Ficker,118,23,8,1,86
+Caroline,006-001,U.S. Senator,,REP,Lorie R. Friend,3,1,0,0,2
+Caroline,006-001,U.S. Senator,,REP,Larry Hogan,122,33,23,3,63
+Caroline,006-001,U.S. Senator,,REP,John A. Myrick,4,1,1,0,2
+Caroline,006-001,U.S. Senator,,REP,Laban Y. Seyoum,2,0,0,2,0
+Caroline,006-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",20,3,3,0,14
+Caroline,006-001,U.S. Congress,01,REP,Andy Harris,211,51,23,6,131
+Caroline,006-001,U.S. Congress,01,REP,Michael Scott Lemon,23,5,4,0,14
+Caroline,006-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),33,4,15,0,14
+Caroline,006-001,REP Delegates,01,REP,Julie Giordano (Trump),213,50,16,7,140
+Caroline,006-001,REP Delegates,01,REP,Danielle Hornberger (Trump),198,47,16,7,128
+Caroline,006-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",35,9,14,0,12
+Caroline,006-001,REP Delegates,01,REP,Nate Sansom (Haley),33,6,14,0,13
+Caroline,006-001,REP Delegates,01,REP,Kathy Szeliga (Trump),207,47,17,7,136
+Caroline,006-001,REP Alternates,01,REP,Lauren Arikan (Trump),200,46,16,7,131
+Caroline,006-001,REP Alternates,01,REP,Casi Boyer (Haley),33,6,14,0,13
+Caroline,006-001,REP Alternates,01,REP,Barry Donadio (Trump),201,50,15,7,129
+Caroline,006-001,REP Alternates,01,REP,Jeffery McBride (Trump),201,46,15,7,133
+Caroline,006-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),35,8,15,0,12
+Caroline,006-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),32,6,14,0,12
+Caroline,007-001,President - Vice Pres,01,REP,Nikki R. Haley,32,9,5,1,17
+Caroline,007-001,President - Vice Pres,01,REP,Donald J. Trump,275,45,29,7,194
+Caroline,007-001,U.S. Senator,,REP,Moe H. Barakat,1,0,0,0,1
+Caroline,007-001,U.S. Senator,,REP,Chris Chaffee,15,2,1,1,11
+Caroline,007-001,U.S. Senator,,REP,Robin Ficker,124,27,7,3,87
+Caroline,007-001,U.S. Senator,,REP,Lorie R. Friend,5,0,1,0,4
+Caroline,007-001,U.S. Senator,,REP,Larry Hogan,153,22,22,4,105
+Caroline,007-001,U.S. Senator,,REP,John A. Myrick,2,1,0,0,1
+Caroline,007-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Caroline,007-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",31,6,5,1,19
+Caroline,007-001,U.S. Congress,01,REP,Andy Harris,249,45,21,7,176
+Caroline,007-001,U.S. Congress,01,REP,Michael Scott Lemon,14,2,1,0,11
+Caroline,007-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),32,8,3,1,20
+Caroline,007-001,REP Delegates,01,REP,Julie Giordano (Trump),243,43,23,6,171
+Caroline,007-001,REP Delegates,01,REP,Danielle Hornberger (Trump),235,41,23,5,166
+Caroline,007-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",33,8,4,1,20
+Caroline,007-001,REP Delegates,01,REP,Nate Sansom (Haley),29,8,3,1,17
+Caroline,007-001,REP Delegates,01,REP,Kathy Szeliga (Trump),233,44,21,4,164
+Caroline,007-001,REP Alternates,01,REP,Lauren Arikan (Trump),243,39,21,3,180
+Caroline,007-001,REP Alternates,01,REP,Casi Boyer (Haley),32,9,3,1,19
+Caroline,007-001,REP Alternates,01,REP,Barry Donadio (Trump),229,43,19,6,161
+Caroline,007-001,REP Alternates,01,REP,Jeffery McBride (Trump),228,41,20,4,163
+Caroline,007-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),31,8,4,1,18
+Caroline,007-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),29,8,3,1,17
+Caroline,008-001,President - Vice Pres,01,REP,Nikki R. Haley,35,9,8,2,16
+Caroline,008-001,President - Vice Pres,01,REP,Donald J. Trump,185,37,21,5,122
+Caroline,008-001,U.S. Senator,,REP,Moe H. Barakat,1,0,1,0,0
+Caroline,008-001,U.S. Senator,,REP,Chris Chaffee,3,0,1,0,2
+Caroline,008-001,U.S. Senator,,REP,Robin Ficker,107,23,11,3,70
+Caroline,008-001,U.S. Senator,,REP,Lorie R. Friend,4,0,0,1,3
+Caroline,008-001,U.S. Senator,,REP,Larry Hogan,103,23,15,3,62
+Caroline,008-001,U.S. Senator,,REP,John A. Myrick,1,0,0,0,1
+Caroline,008-001,U.S. Senator,,REP,Laban Y. Seyoum,1,0,1,0,0
+Caroline,008-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",24,5,6,1,12
+Caroline,008-001,U.S. Congress,01,REP,Andy Harris,173,39,18,4,112
+Caroline,008-001,U.S. Congress,01,REP,Michael Scott Lemon,18,2,4,0,12
+Caroline,008-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),31,9,7,2,13
+Caroline,008-001,REP Delegates,01,REP,Julie Giordano (Trump),168,29,19,5,115
+Caroline,008-001,REP Delegates,01,REP,Danielle Hornberger (Trump),162,27,19,4,112
+Caroline,008-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",31,9,7,1,14
+Caroline,008-001,REP Delegates,01,REP,Nate Sansom (Haley),28,8,6,2,12
+Caroline,008-001,REP Delegates,01,REP,Kathy Szeliga (Trump),164,33,18,5,108
+Caroline,008-001,REP Alternates,01,REP,Lauren Arikan (Trump),164,30,19,5,110
+Caroline,008-001,REP Alternates,01,REP,Casi Boyer (Haley),31,9,7,1,14
+Caroline,008-001,REP Alternates,01,REP,Barry Donadio (Trump),161,29,20,5,107
+Caroline,008-001,REP Alternates,01,REP,Jeffery McBride (Trump),167,29,19,5,114
+Caroline,008-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),29,8,6,1,14
+Caroline,008-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),30,8,6,2,14

@@ -1,0 +1,937 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Calvert,001-001,President - Vice Pres,05,DEM,Joe Biden,524,70,310,9,135
+Calvert,001-001,President - Vice Pres,05,DEM,Dean Phillips,3,1,0,0,2
+Calvert,001-001,President - Vice Pres,05,DEM,Marianne Williamson,9,0,5,0,4
+Calvert,001-001,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,39,6,16,2,15
+Calvert,001-001,U.S. Senator,,DEM,Angela Alsobrooks,235,32,118,3,82
+Calvert,001-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",5,2,2,0,1
+Calvert,001-001,U.S. Senator,,DEM,Marcellus Crews,1,0,0,0,1
+Calvert,001-001,U.S. Senator,,DEM,Brian E. Frydenborg,2,0,2,0,0
+Calvert,001-001,U.S. Senator,,DEM,Scottie J. Griffin,1,0,1,0,0
+Calvert,001-001,U.S. Senator,,DEM,Robert K. Houton,1,0,1,0,0
+Calvert,001-001,U.S. Senator,,DEM,Joseph Perez,4,0,3,0,1
+Calvert,001-001,U.S. Senator,,DEM,Steven Henry Seuferer,4,2,1,0,1
+Calvert,001-001,U.S. Senator,,DEM,David J. Trone,308,39,189,8,72
+Calvert,001-001,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,1,0,0
+Calvert,001-001,U.S. Congress,05,DEM,Quincy Bareebe,13,1,8,1,3
+Calvert,001-001,U.S. Congress,05,DEM,Andrea L. Crooms,23,2,14,0,7
+Calvert,001-001,U.S. Congress,05,DEM,Steny Hoyer,505,72,289,10,134
+Calvert,001-001,U.S. Congress,05,DEM,McKayla Wilkes,28,1,14,0,13
+Calvert,001-001,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),67,11,31,1,24
+Calvert,001-001,Democratic Delegates,05,DEM,Adrian Boafo (Biden),362,48,221,7,86
+Calvert,001-001,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),423,57,249,8,109
+Calvert,001-001,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),412,51,247,7,107
+Calvert,001-001,Democratic Delegates,05,DEM,Zina Humphries (Biden),411,49,249,7,106
+Calvert,001-001,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),377,51,223,7,96
+Calvert,001-001,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),367,45,226,7,89
+Calvert,001-001,Democratic Delegates,05,DEM,David M. Salazar (Biden),400,48,243,7,102
+Calvert,001-001,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),428,54,257,7,110
+Calvert,001-001,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),435,57,256,7,115
+Calvert,001-002,President - Vice Pres,05,DEM,Joe Biden,479,90,225,12,152
+Calvert,001-002,President - Vice Pres,05,DEM,Dean Phillips,11,2,3,0,6
+Calvert,001-002,President - Vice Pres,05,DEM,Marianne Williamson,18,2,6,0,10
+Calvert,001-002,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,60,8,23,1,28
+Calvert,001-002,U.S. Senator,,DEM,Angela Alsobrooks,266,41,118,5,102
+Calvert,001-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",3,1,0,0,2
+Calvert,001-002,U.S. Senator,,DEM,Marcellus Crews,6,0,2,0,4
+Calvert,001-002,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Calvert,001-002,U.S. Senator,,DEM,Scottie J. Griffin,2,1,1,0,0
+Calvert,001-002,U.S. Senator,,DEM,Robert K. Houton,3,1,2,0,0
+Calvert,001-002,U.S. Senator,,DEM,Joseph Perez,4,0,4,0,0
+Calvert,001-002,U.S. Senator,,DEM,Steven Henry Seuferer,3,1,2,0,0
+Calvert,001-002,U.S. Senator,,DEM,David J. Trone,271,54,125,7,85
+Calvert,001-002,U.S. Senator,,DEM,Andrew Jaye Wildman,2,1,1,0,0
+Calvert,001-002,U.S. Congress,05,DEM,Quincy Bareebe,38,7,14,1,16
+Calvert,001-002,U.S. Congress,05,DEM,Andrea L. Crooms,32,5,9,3,15
+Calvert,001-002,U.S. Congress,05,DEM,Steny Hoyer,429,80,202,8,139
+Calvert,001-002,U.S. Congress,05,DEM,McKayla Wilkes,60,8,28,0,24
+Calvert,001-002,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),71,17,24,1,29
+Calvert,001-002,Democratic Delegates,05,DEM,Adrian Boafo (Biden),318,64,160,6,88
+Calvert,001-002,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),395,75,184,7,129
+Calvert,001-002,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),381,69,184,8,120
+Calvert,001-002,Democratic Delegates,05,DEM,Zina Humphries (Biden),378,75,174,7,122
+Calvert,001-002,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),323,61,159,6,97
+Calvert,001-002,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),308,58,158,6,86
+Calvert,001-002,Democratic Delegates,05,DEM,David M. Salazar (Biden),337,62,166,6,103
+Calvert,001-002,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),386,68,182,7,129
+Calvert,001-002,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),374,65,186,7,116
+Calvert,001-003,President - Vice Pres,05,DEM,Joe Biden,310,34,170,8,98
+Calvert,001-003,President - Vice Pres,05,DEM,Dean Phillips,8,1,2,0,5
+Calvert,001-003,President - Vice Pres,05,DEM,Marianne Williamson,5,1,1,1,2
+Calvert,001-003,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,32,2,13,1,16
+Calvert,001-003,U.S. Senator,,DEM,Angela Alsobrooks,129,17,62,5,45
+Calvert,001-003,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",3,1,0,0,2
+Calvert,001-003,U.S. Senator,,DEM,Marcellus Crews,2,0,1,0,1
+Calvert,001-003,U.S. Senator,,DEM,Brian E. Frydenborg,3,0,1,0,2
+Calvert,001-003,U.S. Senator,,DEM,Scottie J. Griffin,2,0,2,0,0
+Calvert,001-003,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Calvert,001-003,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Calvert,001-003,U.S. Senator,,DEM,Steven Henry Seuferer,4,0,1,0,3
+Calvert,001-003,U.S. Senator,,DEM,David J. Trone,200,18,113,4,65
+Calvert,001-003,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Calvert,001-003,U.S. Congress,05,DEM,Quincy Bareebe,13,1,6,1,5
+Calvert,001-003,U.S. Congress,05,DEM,Andrea L. Crooms,31,4,14,1,12
+Calvert,001-003,U.S. Congress,05,DEM,Steny Hoyer,275,28,152,6,89
+Calvert,001-003,U.S. Congress,05,DEM,McKayla Wilkes,28,3,13,1,11
+Calvert,001-003,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),40,3,20,1,16
+Calvert,001-003,Democratic Delegates,05,DEM,Adrian Boafo (Biden),207,17,108,8,74
+Calvert,001-003,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),248,29,128,8,83
+Calvert,001-003,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),244,25,125,8,86
+Calvert,001-003,Democratic Delegates,05,DEM,Zina Humphries (Biden),246,28,123,8,87
+Calvert,001-003,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),218,23,117,6,72
+Calvert,001-003,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),206,18,112,7,69
+Calvert,001-003,Democratic Delegates,05,DEM,David M. Salazar (Biden),237,23,129,6,79
+Calvert,001-003,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),247,28,133,8,78
+Calvert,001-003,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),262,28,137,7,90
+Calvert,001-004,President - Vice Pres,05,DEM,Joe Biden,329,49,153,5,122
+Calvert,001-004,President - Vice Pres,05,DEM,Dean Phillips,9,0,2,0,7
+Calvert,001-004,President - Vice Pres,05,DEM,Marianne Williamson,11,2,5,0,4
+Calvert,001-004,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,30,0,12,1,17
+Calvert,001-004,U.S. Senator,,DEM,Angela Alsobrooks,160,25,60,1,74
+Calvert,001-004,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",3,0,2,0,1
+Calvert,001-004,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Calvert,001-004,U.S. Senator,,DEM,Brian E. Frydenborg,2,0,1,0,1
+Calvert,001-004,U.S. Senator,,DEM,Scottie J. Griffin,4,0,2,0,2
+Calvert,001-004,U.S. Senator,,DEM,Robert K. Houton,2,1,1,0,0
+Calvert,001-004,U.S. Senator,,DEM,Joseph Perez,2,0,0,1,1
+Calvert,001-004,U.S. Senator,,DEM,Steven Henry Seuferer,3,0,3,0,0
+Calvert,001-004,U.S. Senator,,DEM,David J. Trone,202,25,103,5,69
+Calvert,001-004,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Calvert,001-004,U.S. Congress,05,DEM,Quincy Bareebe,6,2,1,0,3
+Calvert,001-004,U.S. Congress,05,DEM,Andrea L. Crooms,21,1,5,1,14
+Calvert,001-004,U.S. Congress,05,DEM,Steny Hoyer,320,44,152,5,119
+Calvert,001-004,U.S. Congress,05,DEM,McKayla Wilkes,26,3,9,1,13
+Calvert,001-004,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),53,4,21,2,26
+Calvert,001-004,Democratic Delegates,05,DEM,Adrian Boafo (Biden),210,29,98,4,79
+Calvert,001-004,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),255,35,111,5,104
+Calvert,001-004,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),240,32,106,4,98
+Calvert,001-004,Democratic Delegates,05,DEM,Zina Humphries (Biden),235,30,100,6,99
+Calvert,001-004,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),226,31,104,3,88
+Calvert,001-004,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),196,27,90,5,74
+Calvert,001-004,Democratic Delegates,05,DEM,David M. Salazar (Biden),240,33,118,4,85
+Calvert,001-004,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),245,33,105,6,101
+Calvert,001-004,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),263,38,119,6,100
+Calvert,001-005,President - Vice Pres,05,DEM,Joe Biden,569,96,270,11,192
+Calvert,001-005,President - Vice Pres,05,DEM,Dean Phillips,9,2,3,0,4
+Calvert,001-005,President - Vice Pres,05,DEM,Marianne Williamson,19,0,8,2,9
+Calvert,001-005,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,61,8,30,0,23
+Calvert,001-005,U.S. Senator,,DEM,Angela Alsobrooks,284,49,135,6,94
+Calvert,001-005,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",4,0,1,0,3
+Calvert,001-005,U.S. Senator,,DEM,Marcellus Crews,8,2,2,0,4
+Calvert,001-005,U.S. Senator,,DEM,Brian E. Frydenborg,5,1,4,0,0
+Calvert,001-005,U.S. Senator,,DEM,Scottie J. Griffin,4,0,3,0,1
+Calvert,001-005,U.S. Senator,,DEM,Robert K. Houton,4,0,0,0,4
+Calvert,001-005,U.S. Senator,,DEM,Joseph Perez,7,1,1,0,5
+Calvert,001-005,U.S. Senator,,DEM,Steven Henry Seuferer,6,0,3,0,3
+Calvert,001-005,U.S. Senator,,DEM,David J. Trone,323,51,156,7,109
+Calvert,001-005,U.S. Senator,,DEM,Andrew Jaye Wildman,4,1,1,0,2
+Calvert,001-005,U.S. Congress,05,DEM,Quincy Bareebe,28,5,14,0,9
+Calvert,001-005,U.S. Congress,05,DEM,Andrea L. Crooms,54,6,17,1,30
+Calvert,001-005,U.S. Congress,05,DEM,Steny Hoyer,507,82,246,11,168
+Calvert,001-005,U.S. Congress,05,DEM,McKayla Wilkes,61,11,29,0,21
+Calvert,001-005,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),98,14,40,0,44
+Calvert,001-005,Democratic Delegates,05,DEM,Adrian Boafo (Biden),384,69,190,6,119
+Calvert,001-005,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),472,79,229,10,154
+Calvert,001-005,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),467,80,225,10,152
+Calvert,001-005,Democratic Delegates,05,DEM,Zina Humphries (Biden),470,79,226,9,156
+Calvert,001-005,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),399,66,195,9,129
+Calvert,001-005,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),371,61,190,8,112
+Calvert,001-005,Democratic Delegates,05,DEM,David M. Salazar (Biden),418,66,211,10,131
+Calvert,001-005,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),475,78,239,10,148
+Calvert,001-005,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),476,76,239,10,151
+Calvert,002-001,President - Vice Pres,05,DEM,Joe Biden,254,40,113,6,95
+Calvert,002-001,President - Vice Pres,05,DEM,Dean Phillips,1,0,0,0,1
+Calvert,002-001,President - Vice Pres,05,DEM,Marianne Williamson,8,0,7,0,1
+Calvert,002-001,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,26,3,4,1,18
+Calvert,002-001,U.S. Senator,,DEM,Angela Alsobrooks,133,15,60,2,56
+Calvert,002-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",2,1,0,0,1
+Calvert,002-001,U.S. Senator,,DEM,Marcellus Crews,2,0,0,0,2
+Calvert,002-001,U.S. Senator,,DEM,Brian E. Frydenborg,3,0,2,0,1
+Calvert,002-001,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Calvert,002-001,U.S. Senator,,DEM,Robert K. Houton,1,0,0,0,1
+Calvert,002-001,U.S. Senator,,DEM,Joseph Perez,2,0,0,0,2
+Calvert,002-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Calvert,002-001,U.S. Senator,,DEM,David J. Trone,130,26,53,5,46
+Calvert,002-001,U.S. Senator,,DEM,Andrew Jaye Wildman,1,1,0,0,0
+Calvert,002-001,U.S. Congress,05,DEM,Quincy Bareebe,8,3,2,0,3
+Calvert,002-001,U.S. Congress,05,DEM,Andrea L. Crooms,16,0,7,0,9
+Calvert,002-001,U.S. Congress,05,DEM,Steny Hoyer,234,36,105,7,86
+Calvert,002-001,U.S. Congress,05,DEM,McKayla Wilkes,23,4,7,0,12
+Calvert,002-001,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),27,4,8,1,14
+Calvert,002-001,Democratic Delegates,05,DEM,Adrian Boafo (Biden),160,29,80,4,47
+Calvert,002-001,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),189,34,90,3,62
+Calvert,002-001,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),197,32,95,4,66
+Calvert,002-001,Democratic Delegates,05,DEM,Zina Humphries (Biden),187,31,88,4,64
+Calvert,002-001,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),169,30,86,3,50
+Calvert,002-001,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),158,27,84,3,44
+Calvert,002-001,Democratic Delegates,05,DEM,David M. Salazar (Biden),176,31,91,3,51
+Calvert,002-001,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),199,32,100,3,64
+Calvert,002-001,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),212,36,103,4,69
+Calvert,002-002,President - Vice Pres,05,DEM,Joe Biden,271,42,121,9,99
+Calvert,002-002,President - Vice Pres,05,DEM,Dean Phillips,4,0,1,0,3
+Calvert,002-002,President - Vice Pres,05,DEM,Marianne Williamson,12,1,5,0,6
+Calvert,002-002,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,30,3,14,1,12
+Calvert,002-002,U.S. Senator,,DEM,Angela Alsobrooks,164,22,63,3,76
+Calvert,002-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,0,0,1
+Calvert,002-002,U.S. Senator,,DEM,Marcellus Crews,2,0,1,1,0
+Calvert,002-002,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,0,0,1
+Calvert,002-002,U.S. Senator,,DEM,Scottie J. Griffin,3,1,0,0,2
+Calvert,002-002,U.S. Senator,,DEM,Robert K. Houton,2,0,0,0,2
+Calvert,002-002,U.S. Senator,,DEM,Joseph Perez,3,0,1,1,1
+Calvert,002-002,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Calvert,002-002,U.S. Senator,,DEM,David J. Trone,130,22,68,5,35
+Calvert,002-002,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,1,0,0
+Calvert,002-002,U.S. Congress,05,DEM,Quincy Bareebe,14,2,0,0,12
+Calvert,002-002,U.S. Congress,05,DEM,Andrea L. Crooms,14,0,5,2,7
+Calvert,002-002,U.S. Congress,05,DEM,Steny Hoyer,256,42,115,7,92
+Calvert,002-002,U.S. Congress,05,DEM,McKayla Wilkes,24,1,16,1,6
+Calvert,002-002,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),38,6,12,0,20
+Calvert,002-002,Democratic Delegates,05,DEM,Adrian Boafo (Biden),142,22,64,5,51
+Calvert,002-002,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),182,31,75,8,68
+Calvert,002-002,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),172,29,74,6,63
+Calvert,002-002,Democratic Delegates,05,DEM,Zina Humphries (Biden),163,27,73,7,56
+Calvert,002-002,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),164,30,70,6,58
+Calvert,002-002,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),140,24,65,4,47
+Calvert,002-002,Democratic Delegates,05,DEM,David M. Salazar (Biden),183,29,83,5,66
+Calvert,002-002,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),197,30,87,5,75
+Calvert,002-002,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),212,37,98,5,72
+Calvert,002-003,President - Vice Pres,05,DEM,Joe Biden,666,97,350,14,205
+Calvert,002-003,President - Vice Pres,05,DEM,Dean Phillips,13,3,2,0,8
+Calvert,002-003,President - Vice Pres,05,DEM,Marianne Williamson,22,1,8,1,12
+Calvert,002-003,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,86,11,46,2,27
+Calvert,002-003,U.S. Senator,,DEM,Angela Alsobrooks,361,51,167,12,131
+Calvert,002-003,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",5,1,2,0,2
+Calvert,002-003,U.S. Senator,,DEM,Marcellus Crews,5,1,1,0,3
+Calvert,002-003,U.S. Senator,,DEM,Brian E. Frydenborg,7,1,4,0,2
+Calvert,002-003,U.S. Senator,,DEM,Scottie J. Griffin,7,0,2,1,4
+Calvert,002-003,U.S. Senator,,DEM,Robert K. Houton,2,1,1,0,0
+Calvert,002-003,U.S. Senator,,DEM,Joseph Perez,6,0,3,0,3
+Calvert,002-003,U.S. Senator,,DEM,Steven Henry Seuferer,5,0,4,0,1
+Calvert,002-003,U.S. Senator,,DEM,David J. Trone,354,56,195,3,100
+Calvert,002-003,U.S. Senator,,DEM,Andrew Jaye Wildman,4,1,1,0,2
+Calvert,002-003,U.S. Congress,05,DEM,Quincy Bareebe,22,3,9,2,8
+Calvert,002-003,U.S. Congress,05,DEM,Andrea L. Crooms,40,3,18,1,18
+Calvert,002-003,U.S. Congress,05,DEM,Steny Hoyer,630,93,330,12,195
+Calvert,002-003,U.S. Congress,05,DEM,McKayla Wilkes,64,12,29,2,21
+Calvert,002-003,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),100,11,38,2,49
+Calvert,002-003,Democratic Delegates,05,DEM,Adrian Boafo (Biden),458,65,257,9,127
+Calvert,002-003,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),520,80,267,11,162
+Calvert,002-003,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),506,77,266,9,154
+Calvert,002-003,Democratic Delegates,05,DEM,Zina Humphries (Biden),516,75,266,11,164
+Calvert,002-003,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),458,68,245,7,138
+Calvert,002-003,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),457,61,253,9,134
+Calvert,002-003,Democratic Delegates,05,DEM,David M. Salazar (Biden),507,74,276,11,146
+Calvert,002-003,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),538,83,278,12,165
+Calvert,002-003,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),551,84,295,13,159
+Calvert,002-004,President - Vice Pres,05,DEM,Joe Biden,363,65,189,7,102
+Calvert,002-004,President - Vice Pres,05,DEM,Dean Phillips,5,0,1,1,3
+Calvert,002-004,President - Vice Pres,05,DEM,Marianne Williamson,3,0,2,0,1
+Calvert,002-004,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,26,3,8,2,13
+Calvert,002-004,U.S. Senator,,DEM,Angela Alsobrooks,173,31,78,5,59
+Calvert,002-004,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,1,0,0
+Calvert,002-004,U.S. Senator,,DEM,Marcellus Crews,1,0,0,0,1
+Calvert,002-004,U.S. Senator,,DEM,Brian E. Frydenborg,3,1,0,0,2
+Calvert,002-004,U.S. Senator,,DEM,Scottie J. Griffin,4,0,2,0,2
+Calvert,002-004,U.S. Senator,,DEM,Robert K. Houton,3,0,2,0,1
+Calvert,002-004,U.S. Senator,,DEM,Joseph Perez,2,0,1,0,1
+Calvert,002-004,U.S. Senator,,DEM,Steven Henry Seuferer,2,0,0,1,1
+Calvert,002-004,U.S. Senator,,DEM,David J. Trone,200,35,113,4,48
+Calvert,002-004,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Calvert,002-004,U.S. Congress,05,DEM,Quincy Bareebe,18,2,8,1,7
+Calvert,002-004,U.S. Congress,05,DEM,Andrea L. Crooms,21,4,4,2,11
+Calvert,002-004,U.S. Congress,05,DEM,Steny Hoyer,326,56,174,7,89
+Calvert,002-004,U.S. Congress,05,DEM,McKayla Wilkes,26,3,14,0,9
+Calvert,002-004,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),38,2,17,2,17
+Calvert,002-004,Democratic Delegates,05,DEM,Adrian Boafo (Biden),236,46,123,6,61
+Calvert,002-004,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),281,55,142,7,77
+Calvert,002-004,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),280,52,144,6,78
+Calvert,002-004,Democratic Delegates,05,DEM,Zina Humphries (Biden),272,49,143,6,74
+Calvert,002-004,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),252,44,135,6,67
+Calvert,002-004,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),227,39,129,6,53
+Calvert,002-004,Democratic Delegates,05,DEM,David M. Salazar (Biden),245,42,131,6,66
+Calvert,002-004,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),283,48,154,6,75
+Calvert,002-004,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),298,54,154,6,84
+Calvert,002-005,President - Vice Pres,05,DEM,Joe Biden,301,37,157,8,99
+Calvert,002-005,President - Vice Pres,05,DEM,Dean Phillips,6,1,1,0,4
+Calvert,002-005,President - Vice Pres,05,DEM,Marianne Williamson,11,0,7,0,4
+Calvert,002-005,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,31,3,14,1,13
+Calvert,002-005,U.S. Senator,,DEM,Angela Alsobrooks,144,22,65,2,55
+Calvert,002-005,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",3,0,2,0,1
+Calvert,002-005,U.S. Senator,,DEM,Marcellus Crews,1,0,0,0,1
+Calvert,002-005,U.S. Senator,,DEM,Brian E. Frydenborg,6,1,2,0,3
+Calvert,002-005,U.S. Senator,,DEM,Scottie J. Griffin,4,1,2,0,1
+Calvert,002-005,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Calvert,002-005,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Calvert,002-005,U.S. Senator,,DEM,Steven Henry Seuferer,3,0,3,0,0
+Calvert,002-005,U.S. Senator,,DEM,David J. Trone,181,17,101,7,56
+Calvert,002-005,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Calvert,002-005,U.S. Congress,05,DEM,Quincy Bareebe,12,2,8,0,2
+Calvert,002-005,U.S. Congress,05,DEM,Andrea L. Crooms,21,0,14,0,7
+Calvert,002-005,U.S. Congress,05,DEM,Steny Hoyer,282,36,145,9,92
+Calvert,002-005,U.S. Congress,05,DEM,McKayla Wilkes,28,2,9,0,17
+Calvert,002-005,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),45,3,20,0,22
+Calvert,002-005,Democratic Delegates,05,DEM,Adrian Boafo (Biden),198,18,108,6,66
+Calvert,002-005,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),248,23,137,5,83
+Calvert,002-005,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),243,24,132,6,81
+Calvert,002-005,Democratic Delegates,05,DEM,Zina Humphries (Biden),239,20,131,5,83
+Calvert,002-005,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),197,20,109,6,62
+Calvert,002-005,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),198,19,117,5,57
+Calvert,002-005,Democratic Delegates,05,DEM,David M. Salazar (Biden),226,24,122,7,73
+Calvert,002-005,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),257,25,144,6,82
+Calvert,002-005,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),255,25,138,6,86
+Calvert,002-006,President - Vice Pres,05,DEM,Joe Biden,317,50,145,14,108
+Calvert,002-006,President - Vice Pres,05,DEM,Dean Phillips,8,4,0,1,3
+Calvert,002-006,President - Vice Pres,05,DEM,Marianne Williamson,10,3,4,1,2
+Calvert,002-006,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,36,3,14,2,17
+Calvert,002-006,U.S. Senator,,DEM,Angela Alsobrooks,197,33,85,7,72
+Calvert,002-006,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",6,1,2,0,3
+Calvert,002-006,U.S. Senator,,DEM,Marcellus Crews,3,0,0,0,3
+Calvert,002-006,U.S. Senator,,DEM,Brian E. Frydenborg,2,0,1,0,1
+Calvert,002-006,U.S. Senator,,DEM,Scottie J. Griffin,4,0,3,0,1
+Calvert,002-006,U.S. Senator,,DEM,Robert K. Houton,1,0,1,0,0
+Calvert,002-006,U.S. Senator,,DEM,Joseph Perez,2,0,1,0,1
+Calvert,002-006,U.S. Senator,,DEM,Steven Henry Seuferer,1,0,0,0,1
+Calvert,002-006,U.S. Senator,,DEM,David J. Trone,146,25,65,10,46
+Calvert,002-006,U.S. Senator,,DEM,Andrew Jaye Wildman,3,0,1,0,2
+Calvert,002-006,U.S. Congress,05,DEM,Quincy Bareebe,22,1,9,1,11
+Calvert,002-006,U.S. Congress,05,DEM,Andrea L. Crooms,22,4,7,0,11
+Calvert,002-006,U.S. Congress,05,DEM,Steny Hoyer,284,52,128,11,93
+Calvert,002-006,U.S. Congress,05,DEM,McKayla Wilkes,34,1,18,4,11
+Calvert,002-006,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),53,9,14,3,27
+Calvert,002-006,Democratic Delegates,05,DEM,Adrian Boafo (Biden),197,32,91,8,66
+Calvert,002-006,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),236,36,109,13,78
+Calvert,002-006,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),222,32,106,12,72
+Calvert,002-006,Democratic Delegates,05,DEM,Zina Humphries (Biden),233,35,112,12,74
+Calvert,002-006,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),214,35,95,10,74
+Calvert,002-006,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),187,27,89,11,60
+Calvert,002-006,Democratic Delegates,05,DEM,David M. Salazar (Biden),212,35,98,11,68
+Calvert,002-006,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),236,39,113,12,72
+Calvert,002-006,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),248,46,117,11,74
+Calvert,003-001,President - Vice Pres,05,DEM,Joe Biden,262,22,119,15,106
+Calvert,003-001,President - Vice Pres,05,DEM,Dean Phillips,5,1,2,1,1
+Calvert,003-001,President - Vice Pres,05,DEM,Marianne Williamson,8,3,1,0,4
+Calvert,003-001,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,29,3,10,1,15
+Calvert,003-001,U.S. Senator,,DEM,Angela Alsobrooks,139,13,58,9,59
+Calvert,003-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Calvert,003-001,U.S. Senator,,DEM,Marcellus Crews,1,0,0,0,1
+Calvert,003-001,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,1,0,0
+Calvert,003-001,U.S. Senator,,DEM,Scottie J. Griffin,2,0,1,0,1
+Calvert,003-001,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Calvert,003-001,U.S. Senator,,DEM,Joseph Perez,3,1,1,0,1
+Calvert,003-001,U.S. Senator,,DEM,Steven Henry Seuferer,1,0,0,0,1
+Calvert,003-001,U.S. Senator,,DEM,David J. Trone,145,15,60,8,62
+Calvert,003-001,U.S. Senator,,DEM,Andrew Jaye Wildman,2,0,2,0,0
+Calvert,003-001,U.S. Congress,05,DEM,Quincy Bareebe,9,0,5,1,3
+Calvert,003-001,U.S. Congress,05,DEM,Andrea L. Crooms,19,4,4,1,10
+Calvert,003-001,U.S. Congress,05,DEM,Steny Hoyer,239,21,109,14,95
+Calvert,003-001,U.S. Congress,05,DEM,McKayla Wilkes,26,4,9,1,12
+Calvert,003-001,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),42,6,16,3,17
+Calvert,003-001,Democratic Delegates,05,DEM,Adrian Boafo (Biden),185,18,88,8,71
+Calvert,003-001,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),224,23,99,12,90
+Calvert,003-001,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),217,21,98,12,86
+Calvert,003-001,Democratic Delegates,05,DEM,Zina Humphries (Biden),215,21,94,12,88
+Calvert,003-001,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),192,20,89,10,73
+Calvert,003-001,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),186,20,92,6,68
+Calvert,003-001,Democratic Delegates,05,DEM,David M. Salazar (Biden),191,21,94,8,68
+Calvert,003-001,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),221,22,101,11,87
+Calvert,003-001,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),217,22,97,14,84
+Calvert,003-002,President - Vice Pres,05,DEM,Joe Biden,431,47,192,14,178
+Calvert,003-002,President - Vice Pres,05,DEM,Dean Phillips,4,0,2,0,2
+Calvert,003-002,President - Vice Pres,05,DEM,Marianne Williamson,17,0,7,3,7
+Calvert,003-002,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,45,3,13,2,27
+Calvert,003-002,U.S. Senator,,DEM,Angela Alsobrooks,238,22,89,7,120
+Calvert,003-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",4,0,1,0,3
+Calvert,003-002,U.S. Senator,,DEM,Marcellus Crews,1,0,0,0,1
+Calvert,003-002,U.S. Senator,,DEM,Brian E. Frydenborg,5,0,5,0,0
+Calvert,003-002,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Calvert,003-002,U.S. Senator,,DEM,Robert K. Houton,1,0,1,0,0
+Calvert,003-002,U.S. Senator,,DEM,Joseph Perez,3,0,2,0,1
+Calvert,003-002,U.S. Senator,,DEM,Steven Henry Seuferer,2,0,1,0,1
+Calvert,003-002,U.S. Senator,,DEM,David J. Trone,222,27,107,12,76
+Calvert,003-002,U.S. Senator,,DEM,Andrew Jaye Wildman,4,0,1,0,3
+Calvert,003-002,U.S. Congress,05,DEM,Quincy Bareebe,21,1,7,0,13
+Calvert,003-002,U.S. Congress,05,DEM,Andrea L. Crooms,41,3,16,1,21
+Calvert,003-002,U.S. Congress,05,DEM,Steny Hoyer,369,40,167,15,147
+Calvert,003-002,U.S. Congress,05,DEM,McKayla Wilkes,51,4,18,3,26
+Calvert,003-002,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),76,3,21,3,49
+Calvert,003-002,Democratic Delegates,05,DEM,Adrian Boafo (Biden),299,36,137,7,119
+Calvert,003-002,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),367,40,161,10,156
+Calvert,003-002,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),351,39,160,9,143
+Calvert,003-002,Democratic Delegates,05,DEM,Zina Humphries (Biden),355,37,157,10,151
+Calvert,003-002,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),295,34,133,8,120
+Calvert,003-002,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),289,34,135,7,113
+Calvert,003-002,Democratic Delegates,05,DEM,David M. Salazar (Biden),322,38,145,9,130
+Calvert,003-002,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),363,38,164,11,150
+Calvert,003-002,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),364,38,165,10,151
+Calvert,003-003,President - Vice Pres,05,DEM,Joe Biden,499,87,239,14,159
+Calvert,003-003,President - Vice Pres,05,DEM,Dean Phillips,5,0,3,0,2
+Calvert,003-003,President - Vice Pres,05,DEM,Marianne Williamson,13,1,4,0,8
+Calvert,003-003,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,50,12,18,1,19
+Calvert,003-003,U.S. Senator,,DEM,Angela Alsobrooks,274,51,110,8,105
+Calvert,003-003,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",4,0,1,0,3
+Calvert,003-003,U.S. Senator,,DEM,Marcellus Crews,3,2,0,0,1
+Calvert,003-003,U.S. Senator,,DEM,Brian E. Frydenborg,7,1,1,0,5
+Calvert,003-003,U.S. Senator,,DEM,Scottie J. Griffin,3,1,1,0,1
+Calvert,003-003,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Calvert,003-003,U.S. Senator,,DEM,Joseph Perez,2,1,1,0,0
+Calvert,003-003,U.S. Senator,,DEM,Steven Henry Seuferer,3,1,2,0,0
+Calvert,003-003,U.S. Senator,,DEM,David J. Trone,255,41,142,7,65
+Calvert,003-003,U.S. Senator,,DEM,Andrew Jaye Wildman,4,0,1,0,3
+Calvert,003-003,U.S. Congress,05,DEM,Quincy Bareebe,23,4,10,0,9
+Calvert,003-003,U.S. Congress,05,DEM,Andrea L. Crooms,23,2,8,0,13
+Calvert,003-003,U.S. Congress,05,DEM,Steny Hoyer,469,83,230,14,142
+Calvert,003-003,U.S. Congress,05,DEM,McKayla Wilkes,44,10,17,0,17
+Calvert,003-003,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),72,12,31,1,28
+Calvert,003-003,Democratic Delegates,05,DEM,Adrian Boafo (Biden),350,72,177,7,94
+Calvert,003-003,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),401,73,196,10,122
+Calvert,003-003,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),397,68,201,11,117
+Calvert,003-003,Democratic Delegates,05,DEM,Zina Humphries (Biden),390,72,194,10,114
+Calvert,003-003,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),359,65,181,7,106
+Calvert,003-003,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),340,63,174,7,96
+Calvert,003-003,Democratic Delegates,05,DEM,David M. Salazar (Biden),356,71,182,7,96
+Calvert,003-003,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),406,71,205,9,121
+Calvert,003-003,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),415,74,211,9,121
+Calvert,003-004,President - Vice Pres,05,DEM,Joe Biden,240,34,105,9,92
+Calvert,003-004,President - Vice Pres,05,DEM,Dean Phillips,3,0,2,0,1
+Calvert,003-004,President - Vice Pres,05,DEM,Marianne Williamson,8,2,1,1,4
+Calvert,003-004,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,30,1,11,2,16
+Calvert,003-004,U.S. Senator,,DEM,Angela Alsobrooks,122,15,47,4,56
+Calvert,003-004,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",2,0,0,1,1
+Calvert,003-004,U.S. Senator,,DEM,Marcellus Crews,2,0,0,1,1
+Calvert,003-004,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Calvert,003-004,U.S. Senator,,DEM,Scottie J. Griffin,8,0,4,1,3
+Calvert,003-004,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Calvert,003-004,U.S. Senator,,DEM,Joseph Perez,1,0,1,0,0
+Calvert,003-004,U.S. Senator,,DEM,Steven Henry Seuferer,1,0,0,0,1
+Calvert,003-004,U.S. Senator,,DEM,David J. Trone,137,22,62,4,49
+Calvert,003-004,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Calvert,003-004,U.S. Congress,05,DEM,Quincy Bareebe,16,0,4,3,9
+Calvert,003-004,U.S. Congress,05,DEM,Andrea L. Crooms,12,0,8,0,4
+Calvert,003-004,U.S. Congress,05,DEM,Steny Hoyer,218,34,94,7,83
+Calvert,003-004,U.S. Congress,05,DEM,McKayla Wilkes,27,3,11,1,12
+Calvert,003-004,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),30,2,7,6,15
+Calvert,003-004,Democratic Delegates,05,DEM,Adrian Boafo (Biden),146,26,63,5,52
+Calvert,003-004,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),188,29,77,8,74
+Calvert,003-004,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),181,25,83,7,66
+Calvert,003-004,Democratic Delegates,05,DEM,Zina Humphries (Biden),177,27,77,8,65
+Calvert,003-004,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),153,25,67,6,55
+Calvert,003-004,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),147,25,68,5,49
+Calvert,003-004,Democratic Delegates,05,DEM,David M. Salazar (Biden),160,29,75,6,50
+Calvert,003-004,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),190,28,88,7,67
+Calvert,003-004,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),177,28,82,5,62
+Calvert,003-005,President - Vice Pres,05,DEM,Joe Biden,399,50,201,12,136
+Calvert,003-005,President - Vice Pres,05,DEM,Dean Phillips,4,1,1,0,2
+Calvert,003-005,President - Vice Pres,05,DEM,Marianne Williamson,8,1,3,0,4
+Calvert,003-005,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,51,5,18,4,24
+Calvert,003-005,U.S. Senator,,DEM,Angela Alsobrooks,212,25,97,11,79
+Calvert,003-005,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",5,1,2,0,2
+Calvert,003-005,U.S. Senator,,DEM,Marcellus Crews,5,1,2,0,2
+Calvert,003-005,U.S. Senator,,DEM,Brian E. Frydenborg,2,0,2,0,0
+Calvert,003-005,U.S. Senator,,DEM,Scottie J. Griffin,3,1,2,0,0
+Calvert,003-005,U.S. Senator,,DEM,Robert K. Houton,1,0,1,0,0
+Calvert,003-005,U.S. Senator,,DEM,Joseph Perez,4,0,3,0,1
+Calvert,003-005,U.S. Senator,,DEM,Steven Henry Seuferer,1,0,1,0,0
+Calvert,003-005,U.S. Senator,,DEM,David J. Trone,215,28,106,5,76
+Calvert,003-005,U.S. Senator,,DEM,Andrew Jaye Wildman,2,1,0,0,1
+Calvert,003-005,U.S. Congress,05,DEM,Quincy Bareebe,19,4,11,0,4
+Calvert,003-005,U.S. Congress,05,DEM,Andrea L. Crooms,35,6,14,2,13
+Calvert,003-005,U.S. Congress,05,DEM,Steny Hoyer,358,42,172,10,134
+Calvert,003-005,U.S. Congress,05,DEM,McKayla Wilkes,36,4,18,3,11
+Calvert,003-005,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),70,10,25,3,32
+Calvert,003-005,Democratic Delegates,05,DEM,Adrian Boafo (Biden),255,35,123,3,94
+Calvert,003-005,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),291,41,138,6,106
+Calvert,003-005,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),295,38,152,8,97
+Calvert,003-005,Democratic Delegates,05,DEM,Zina Humphries (Biden),293,40,139,5,109
+Calvert,003-005,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),262,33,127,6,96
+Calvert,003-005,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),240,27,124,4,85
+Calvert,003-005,Democratic Delegates,05,DEM,David M. Salazar (Biden),271,31,137,6,97
+Calvert,003-005,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),300,34,147,8,111
+Calvert,003-005,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),305,39,156,8,102
+Calvert,003-006,President - Vice Pres,05,DEM,Joe Biden,375,69,182,9,115
+Calvert,003-006,President - Vice Pres,05,DEM,Dean Phillips,6,1,3,1,1
+Calvert,003-006,President - Vice Pres,05,DEM,Marianne Williamson,11,1,3,1,6
+Calvert,003-006,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,43,7,19,1,16
+Calvert,003-006,U.S. Senator,,DEM,Angela Alsobrooks,185,38,73,4,70
+Calvert,003-006,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",3,1,1,1,0
+Calvert,003-006,U.S. Senator,,DEM,Marcellus Crews,1,0,1,0,0
+Calvert,003-006,U.S. Senator,,DEM,Brian E. Frydenborg,3,0,1,0,2
+Calvert,003-006,U.S. Senator,,DEM,Scottie J. Griffin,2,0,2,0,0
+Calvert,003-006,U.S. Senator,,DEM,Robert K. Houton,6,0,4,0,2
+Calvert,003-006,U.S. Senator,,DEM,Joseph Perez,4,0,1,0,3
+Calvert,003-006,U.S. Senator,,DEM,Steven Henry Seuferer,2,0,1,0,1
+Calvert,003-006,U.S. Senator,,DEM,David J. Trone,216,37,116,5,58
+Calvert,003-006,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,1,0,0
+Calvert,003-006,U.S. Congress,05,DEM,Quincy Bareebe,25,3,12,1,9
+Calvert,003-006,U.S. Congress,05,DEM,Andrea L. Crooms,32,6,11,0,15
+Calvert,003-006,U.S. Congress,05,DEM,Steny Hoyer,335,66,165,8,96
+Calvert,003-006,U.S. Congress,05,DEM,McKayla Wilkes,32,2,14,2,14
+Calvert,003-006,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),45,8,19,3,15
+Calvert,003-006,Democratic Delegates,05,DEM,Adrian Boafo (Biden),254,54,121,8,71
+Calvert,003-006,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),298,60,146,9,83
+Calvert,003-006,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),283,60,139,8,76
+Calvert,003-006,Democratic Delegates,05,DEM,Zina Humphries (Biden),292,62,145,8,77
+Calvert,003-006,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),254,52,125,8,69
+Calvert,003-006,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),261,56,132,8,65
+Calvert,003-006,Democratic Delegates,05,DEM,David M. Salazar (Biden),274,57,138,8,71
+Calvert,003-006,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),308,63,153,8,84
+Calvert,003-006,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),312,64,155,7,86
+Calvert,003-007,President - Vice Pres,05,DEM,Joe Biden,295,42,163,9,81
+Calvert,003-007,President - Vice Pres,05,DEM,Dean Phillips,7,1,3,0,3
+Calvert,003-007,President - Vice Pres,05,DEM,Marianne Williamson,8,4,2,0,2
+Calvert,003-007,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,42,5,13,3,21
+Calvert,003-007,U.S. Senator,,DEM,Angela Alsobrooks,146,15,75,3,53
+Calvert,003-007,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",5,1,1,0,3
+Calvert,003-007,U.S. Senator,,DEM,Marcellus Crews,1,1,0,0,0
+Calvert,003-007,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,1,0,0
+Calvert,003-007,U.S. Senator,,DEM,Scottie J. Griffin,2,0,0,0,2
+Calvert,003-007,U.S. Senator,,DEM,Robert K. Houton,3,1,0,0,2
+Calvert,003-007,U.S. Senator,,DEM,Joseph Perez,2,1,0,0,1
+Calvert,003-007,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Calvert,003-007,U.S. Senator,,DEM,David J. Trone,184,32,99,9,44
+Calvert,003-007,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,1,0,0
+Calvert,003-007,U.S. Congress,05,DEM,Quincy Bareebe,10,2,6,0,2
+Calvert,003-007,U.S. Congress,05,DEM,Andrea L. Crooms,28,3,12,0,13
+Calvert,003-007,U.S. Congress,05,DEM,Steny Hoyer,273,39,147,10,77
+Calvert,003-007,U.S. Congress,05,DEM,McKayla Wilkes,33,7,15,2,9
+Calvert,003-007,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),47,6,20,2,19
+Calvert,003-007,Democratic Delegates,05,DEM,Adrian Boafo (Biden),205,31,109,5,60
+Calvert,003-007,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),257,42,129,7,79
+Calvert,003-007,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),246,39,127,7,73
+Calvert,003-007,Democratic Delegates,05,DEM,Zina Humphries (Biden),242,38,130,7,67
+Calvert,003-007,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),214,33,112,7,62
+Calvert,003-007,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),216,31,119,6,60
+Calvert,003-007,Democratic Delegates,05,DEM,David M. Salazar (Biden),224,34,124,6,60
+Calvert,003-007,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),256,40,134,9,73
+Calvert,003-007,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),264,42,142,9,71
+Calvert,001-001,President - Vice Pres,05,REP,Nikki R. Haley,114,13,50,4,47
+Calvert,001-001,President - Vice Pres,05,REP,Donald J. Trump,378,53,121,5,199
+Calvert,001-001,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Calvert,001-001,U.S. Senator,,REP,Chris Chaffee,31,9,6,0,16
+Calvert,001-001,U.S. Senator,,REP,Robin Ficker,117,22,28,1,66
+Calvert,001-001,U.S. Senator,,REP,Lorie R. Friend,9,2,2,0,5
+Calvert,001-001,U.S. Senator,,REP,Larry Hogan,329,31,130,7,161
+Calvert,001-001,U.S. Senator,,REP,John A. Myrick,7,1,4,1,1
+Calvert,001-001,U.S. Senator,,REP,Laban Y. Seyoum,2,0,1,0,1
+Calvert,001-001,U.S. Congress,05,REP,Michelle Talkington,346,44,114,7,181
+Calvert,001-001,REP Delegates,05,REP,Deena B. Fisher (Trump),345,52,102,6,185
+Calvert,001-001,REP Delegates,05,REP,Dirk Haire (Trump),322,45,95,5,177
+Calvert,001-001,REP Delegates,05,REP,J. T. Mastranadi (Trump),305,48,91,5,161
+Calvert,001-001,REP Delegates,05,REP,Deb Rey,106,14,49,4,39
+Calvert,001-001,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),113,10,51,4,48
+Calvert,001-001,REP Alternates,05,REP,James Emerson Ashburn (Trump),336,48,102,5,181
+Calvert,001-001,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),328,51,101,5,171
+Calvert,001-001,REP Alternates,05,REP,Daniel Paul Creighton (Haley),95,8,40,4,43
+Calvert,001-001,REP Alternates,05,REP,Brendan D. O'Leary (Haley),112,8,52,4,48
+Calvert,001-001,REP Alternates,05,REP,Robert Tyler Seawell (Haley),96,8,44,4,40
+Calvert,001-001,REP Alternates,05,REP,Jason Trott (Trump),320,46,102,5,167
+Calvert,001-002,President - Vice Pres,05,REP,Nikki R. Haley,81,16,32,0,33
+Calvert,001-002,President - Vice Pres,05,REP,Donald J. Trump,505,141,88,12,264
+Calvert,001-002,U.S. Senator,,REP,Moe H. Barakat,3,1,1,0,1
+Calvert,001-002,U.S. Senator,,REP,Chris Chaffee,70,16,11,3,40
+Calvert,001-002,U.S. Senator,,REP,Robin Ficker,193,57,25,1,110
+Calvert,001-002,U.S. Senator,,REP,Lorie R. Friend,9,3,1,1,4
+Calvert,001-002,U.S. Senator,,REP,Larry Hogan,294,71,78,6,139
+Calvert,001-002,U.S. Senator,,REP,John A. Myrick,14,7,3,1,3
+Calvert,001-002,U.S. Senator,,REP,Laban Y. Seyoum,1,0,1,0,0
+Calvert,001-002,U.S. Congress,05,REP,Michelle Talkington,436,112,83,9,232
+Calvert,001-002,REP Delegates,05,REP,Deena B. Fisher (Trump),471,134,80,11,246
+Calvert,001-002,REP Delegates,05,REP,Dirk Haire (Trump),411,118,72,10,211
+Calvert,001-002,REP Delegates,05,REP,J. T. Mastranadi (Trump),423,126,72,10,215
+Calvert,001-002,REP Delegates,05,REP,Deb Rey,85,13,30,0,42
+Calvert,001-002,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),92,21,31,1,39
+Calvert,001-002,REP Alternates,05,REP,James Emerson Ashburn (Trump),431,122,74,9,226
+Calvert,001-002,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),452,130,77,12,233
+Calvert,001-002,REP Alternates,05,REP,Daniel Paul Creighton (Haley),84,11,36,1,36
+Calvert,001-002,REP Alternates,05,REP,Brendan D. O'Leary (Haley),82,14,33,0,35
+Calvert,001-002,REP Alternates,05,REP,Robert Tyler Seawell (Haley),73,9,35,0,29
+Calvert,001-002,REP Alternates,05,REP,Jason Trott (Trump),426,124,73,10,219
+Calvert,001-003,President - Vice Pres,05,REP,Nikki R. Haley,98,17,36,8,37
+Calvert,001-003,President - Vice Pres,05,REP,Donald J. Trump,351,65,64,7,215
+Calvert,001-003,U.S. Senator,,REP,Moe H. Barakat,3,2,1,0,0
+Calvert,001-003,U.S. Senator,,REP,Chris Chaffee,39,8,7,2,22
+Calvert,001-003,U.S. Senator,,REP,Robin Ficker,124,17,11,0,96
+Calvert,001-003,U.S. Senator,,REP,Lorie R. Friend,2,0,1,0,1
+Calvert,001-003,U.S. Senator,,REP,Larry Hogan,269,51,75,13,130
+Calvert,001-003,U.S. Senator,,REP,John A. Myrick,10,4,2,0,4
+Calvert,001-003,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Calvert,001-003,U.S. Congress,05,REP,Michelle Talkington,308,58,64,11,175
+Calvert,001-003,REP Delegates,05,REP,Deena B. Fisher (Trump),331,61,56,7,207
+Calvert,001-003,REP Delegates,05,REP,Dirk Haire (Trump),283,56,47,5,175
+Calvert,001-003,REP Delegates,05,REP,J. T. Mastranadi (Trump),284,55,47,4,178
+Calvert,001-003,REP Delegates,05,REP,Deb Rey,64,12,24,5,23
+Calvert,001-003,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),91,16,33,8,34
+Calvert,001-003,REP Alternates,05,REP,James Emerson Ashburn (Trump),303,56,53,6,188
+Calvert,001-003,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),305,59,56,4,186
+Calvert,001-003,REP Alternates,05,REP,Daniel Paul Creighton (Haley),80,14,29,8,29
+Calvert,001-003,REP Alternates,05,REP,Brendan D. O'Leary (Haley),85,14,32,10,29
+Calvert,001-003,REP Alternates,05,REP,Robert Tyler Seawell (Haley),83,14,30,9,30
+Calvert,001-003,REP Alternates,05,REP,Jason Trott (Trump),290,56,50,5,179
+Calvert,001-004,President - Vice Pres,05,REP,Nikki R. Haley,92,13,28,3,48
+Calvert,001-004,President - Vice Pres,05,REP,Donald J. Trump,404,82,50,7,265
+Calvert,001-004,U.S. Senator,,REP,Moe H. Barakat,2,0,0,0,2
+Calvert,001-004,U.S. Senator,,REP,Chris Chaffee,53,12,4,0,37
+Calvert,001-004,U.S. Senator,,REP,Robin Ficker,155,34,10,0,111
+Calvert,001-004,U.S. Senator,,REP,Lorie R. Friend,8,1,4,2,1
+Calvert,001-004,U.S. Senator,,REP,Larry Hogan,276,47,65,8,156
+Calvert,001-004,U.S. Senator,,REP,John A. Myrick,9,2,2,0,5
+Calvert,001-004,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Calvert,001-004,U.S. Congress,05,REP,Michelle Talkington,334,65,50,8,211
+Calvert,001-004,REP Delegates,05,REP,Deena B. Fisher (Trump),388,80,50,6,252
+Calvert,001-004,REP Delegates,05,REP,Dirk Haire (Trump),340,71,39,6,224
+Calvert,001-004,REP Delegates,05,REP,J. T. Mastranadi (Trump),329,70,40,6,213
+Calvert,001-004,REP Delegates,05,REP,Deb Rey,76,16,20,2,38
+Calvert,001-004,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),88,13,26,4,45
+Calvert,001-004,REP Alternates,05,REP,James Emerson Ashburn (Trump),358,79,43,6,230
+Calvert,001-004,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),359,75,45,6,233
+Calvert,001-004,REP Alternates,05,REP,Daniel Paul Creighton (Haley),78,12,26,3,37
+Calvert,001-004,REP Alternates,05,REP,Brendan D. O'Leary (Haley),77,12,25,3,37
+Calvert,001-004,REP Alternates,05,REP,Robert Tyler Seawell (Haley),82,14,26,4,38
+Calvert,001-004,REP Alternates,05,REP,Jason Trott (Trump),340,71,42,6,221
+Calvert,001-005,President - Vice Pres,05,REP,Nikki R. Haley,134,25,58,4,47
+Calvert,001-005,President - Vice Pres,05,REP,Donald J. Trump,583,124,126,4,329
+Calvert,001-005,U.S. Senator,,REP,Moe H. Barakat,1,0,0,0,1
+Calvert,001-005,U.S. Senator,,REP,Chris Chaffee,51,13,11,2,25
+Calvert,001-005,U.S. Senator,,REP,Robin Ficker,214,49,34,1,130
+Calvert,001-005,U.S. Senator,,REP,Lorie R. Friend,14,6,5,0,3
+Calvert,001-005,U.S. Senator,,REP,Larry Hogan,411,76,124,5,206
+Calvert,001-005,U.S. Senator,,REP,John A. Myrick,16,3,5,1,7
+Calvert,001-005,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Calvert,001-005,U.S. Congress,05,REP,Michelle Talkington,517,122,116,4,275
+Calvert,001-005,REP Delegates,05,REP,Deena B. Fisher (Trump),519,117,100,5,297
+Calvert,001-005,REP Delegates,05,REP,Dirk Haire (Trump),489,115,92,4,278
+Calvert,001-005,REP Delegates,05,REP,J. T. Mastranadi (Trump),491,112,98,4,277
+Calvert,001-005,REP Delegates,05,REP,Deb Rey,117,21,52,2,42
+Calvert,001-005,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),138,23,59,4,52
+Calvert,001-005,REP Alternates,05,REP,James Emerson Ashburn (Trump),502,111,102,4,285
+Calvert,001-005,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),514,112,103,4,295
+Calvert,001-005,REP Alternates,05,REP,Daniel Paul Creighton (Haley),131,24,53,3,51
+Calvert,001-005,REP Alternates,05,REP,Brendan D. O'Leary (Haley),133,25,59,3,46
+Calvert,001-005,REP Alternates,05,REP,Robert Tyler Seawell (Haley),122,20,56,4,42
+Calvert,001-005,REP Alternates,05,REP,Jason Trott (Trump),487,108,99,3,277
+Calvert,002-001,President - Vice Pres,05,REP,Nikki R. Haley,68,12,22,4,30
+Calvert,002-001,President - Vice Pres,05,REP,Donald J. Trump,255,42,50,5,158
+Calvert,002-001,U.S. Senator,,REP,Moe H. Barakat,2,0,1,0,1
+Calvert,002-001,U.S. Senator,,REP,Chris Chaffee,33,6,3,0,24
+Calvert,002-001,U.S. Senator,,REP,Robin Ficker,89,20,7,2,60
+Calvert,002-001,U.S. Senator,,REP,Lorie R. Friend,3,0,1,0,2
+Calvert,002-001,U.S. Senator,,REP,Larry Hogan,182,26,55,7,94
+Calvert,002-001,U.S. Senator,,REP,John A. Myrick,7,2,3,0,2
+Calvert,002-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Calvert,002-001,U.S. Congress,05,REP,Michelle Talkington,219,43,47,5,124
+Calvert,002-001,REP Delegates,05,REP,Deena B. Fisher (Trump),240,41,45,6,148
+Calvert,002-001,REP Delegates,05,REP,Dirk Haire (Trump),213,34,47,6,126
+Calvert,002-001,REP Delegates,05,REP,J. T. Mastranadi (Trump),216,37,41,5,133
+Calvert,002-001,REP Delegates,05,REP,Deb Rey,42,9,13,1,19
+Calvert,002-001,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),65,12,18,3,32
+Calvert,002-001,REP Alternates,05,REP,James Emerson Ashburn (Trump),219,37,46,4,132
+Calvert,002-001,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),219,34,45,5,135
+Calvert,002-001,REP Alternates,05,REP,Daniel Paul Creighton (Haley),55,11,15,3,26
+Calvert,002-001,REP Alternates,05,REP,Brendan D. O'Leary (Haley),59,12,19,3,25
+Calvert,002-001,REP Alternates,05,REP,Robert Tyler Seawell (Haley),56,11,17,3,25
+Calvert,002-001,REP Alternates,05,REP,Jason Trott (Trump),206,33,42,6,125
+Calvert,002-002,President - Vice Pres,05,REP,Nikki R. Haley,89,18,34,4,33
+Calvert,002-002,President - Vice Pres,05,REP,Donald J. Trump,349,60,71,7,211
+Calvert,002-002,U.S. Senator,,REP,Moe H. Barakat,2,0,0,0,2
+Calvert,002-002,U.S. Senator,,REP,Chris Chaffee,46,2,11,1,32
+Calvert,002-002,U.S. Senator,,REP,Robin Ficker,116,19,12,1,84
+Calvert,002-002,U.S. Senator,,REP,Lorie R. Friend,5,2,2,0,1
+Calvert,002-002,U.S. Senator,,REP,Larry Hogan,243,50,71,9,113
+Calvert,002-002,U.S. Senator,,REP,John A. Myrick,13,1,2,0,10
+Calvert,002-002,U.S. Senator,,REP,Laban Y. Seyoum,3,1,0,0,2
+Calvert,002-002,U.S. Congress,05,REP,Michelle Talkington,288,53,70,7,158
+Calvert,002-002,REP Delegates,05,REP,Deena B. Fisher (Trump),318,54,59,6,199
+Calvert,002-002,REP Delegates,05,REP,Dirk Haire (Trump),286,41,57,7,181
+Calvert,002-002,REP Delegates,05,REP,J. T. Mastranadi (Trump),278,41,56,6,175
+Calvert,002-002,REP Delegates,05,REP,Deb Rey,66,16,25,3,22
+Calvert,002-002,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),86,19,31,3,33
+Calvert,002-002,REP Alternates,05,REP,James Emerson Ashburn (Trump),289,43,61,6,179
+Calvert,002-002,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),299,49,61,6,183
+Calvert,002-002,REP Alternates,05,REP,Daniel Paul Creighton (Haley),73,17,33,2,21
+Calvert,002-002,REP Alternates,05,REP,Brendan D. O'Leary (Haley),78,16,33,3,26
+Calvert,002-002,REP Alternates,05,REP,Robert Tyler Seawell (Haley),84,17,34,3,30
+Calvert,002-002,REP Alternates,05,REP,Jason Trott (Trump),278,45,58,6,169
+Calvert,002-003,President - Vice Pres,05,REP,Nikki R. Haley,209,31,88,3,87
+Calvert,002-003,President - Vice Pres,05,REP,Donald J. Trump,971,212,192,15,552
+Calvert,002-003,U.S. Senator,,REP,Moe H. Barakat,2,0,2,0,0
+Calvert,002-003,U.S. Senator,,REP,Chris Chaffee,88,17,12,1,58
+Calvert,002-003,U.S. Senator,,REP,Robin Ficker,319,84,31,3,201
+Calvert,002-003,U.S. Senator,,REP,Lorie R. Friend,21,6,6,0,9
+Calvert,002-003,U.S. Senator,,REP,Larry Hogan,710,132,224,13,341
+Calvert,002-003,U.S. Senator,,REP,John A. Myrick,25,6,0,1,18
+Calvert,002-003,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Calvert,002-003,U.S. Congress,05,REP,Michelle Talkington,776,161,187,12,416
+Calvert,002-003,REP Delegates,05,REP,Deena B. Fisher (Trump),908,208,180,13,507
+Calvert,002-003,REP Delegates,05,REP,Dirk Haire (Trump),804,176,160,10,458
+Calvert,002-003,REP Delegates,05,REP,J. T. Mastranadi (Trump),807,181,159,10,457
+Calvert,002-003,REP Delegates,05,REP,Deb Rey,136,19,55,3,59
+Calvert,002-003,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),213,31,84,5,93
+Calvert,002-003,REP Alternates,05,REP,James Emerson Ashburn (Trump),816,182,157,9,468
+Calvert,002-003,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),838,185,167,11,475
+Calvert,002-003,REP Alternates,05,REP,Daniel Paul Creighton (Haley),195,31,87,4,73
+Calvert,002-003,REP Alternates,05,REP,Brendan D. O'Leary (Haley),190,29,75,4,82
+Calvert,002-003,REP Alternates,05,REP,Robert Tyler Seawell (Haley),186,24,79,4,79
+Calvert,002-003,REP Alternates,05,REP,Jason Trott (Trump),829,181,165,9,474
+Calvert,002-004,President - Vice Pres,05,REP,Nikki R. Haley,65,9,27,2,27
+Calvert,002-004,President - Vice Pres,05,REP,Donald J. Trump,280,73,44,5,158
+Calvert,002-004,U.S. Senator,,REP,Moe H. Barakat,2,0,2,0,0
+Calvert,002-004,U.S. Senator,,REP,Chris Chaffee,35,8,4,1,22
+Calvert,002-004,U.S. Senator,,REP,Robin Ficker,130,40,17,1,72
+Calvert,002-004,U.S. Senator,,REP,Lorie R. Friend,3,2,1,0,0
+Calvert,002-004,U.S. Senator,,REP,Larry Hogan,171,29,49,4,89
+Calvert,002-004,U.S. Senator,,REP,John A. Myrick,4,3,0,0,1
+Calvert,002-004,U.S. Senator,,REP,Laban Y. Seyoum,1,0,0,1,0
+Calvert,002-004,U.S. Congress,05,REP,Michelle Talkington,254,59,46,6,143
+Calvert,002-004,REP Delegates,05,REP,Deena B. Fisher (Trump),262,67,43,4,148
+Calvert,002-004,REP Delegates,05,REP,Dirk Haire (Trump),220,60,30,5,125
+Calvert,002-004,REP Delegates,05,REP,J. T. Mastranadi (Trump),225,60,33,5,127
+Calvert,002-004,REP Delegates,05,REP,Deb Rey,53,9,19,2,23
+Calvert,002-004,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),70,11,27,2,30
+Calvert,002-004,REP Alternates,05,REP,James Emerson Ashburn (Trump),227,61,33,5,128
+Calvert,002-004,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),239,67,37,5,130
+Calvert,002-004,REP Alternates,05,REP,Daniel Paul Creighton (Haley),63,9,22,2,30
+Calvert,002-004,REP Alternates,05,REP,Brendan D. O'Leary (Haley),62,11,23,2,26
+Calvert,002-004,REP Alternates,05,REP,Robert Tyler Seawell (Haley),63,9,26,2,26
+Calvert,002-004,REP Alternates,05,REP,Jason Trott (Trump),231,64,32,5,130
+Calvert,002-005,President - Vice Pres,05,REP,Nikki R. Haley,95,15,35,1,44
+Calvert,002-005,President - Vice Pres,05,REP,Donald J. Trump,384,75,74,11,224
+Calvert,002-005,U.S. Senator,,REP,Moe H. Barakat,3,0,2,0,1
+Calvert,002-005,U.S. Senator,,REP,Chris Chaffee,35,1,5,0,29
+Calvert,002-005,U.S. Senator,,REP,Robin Ficker,145,30,16,4,95
+Calvert,002-005,U.S. Senator,,REP,Lorie R. Friend,7,0,3,0,4
+Calvert,002-005,U.S. Senator,,REP,Larry Hogan,271,54,81,6,130
+Calvert,002-005,U.S. Senator,,REP,John A. Myrick,12,3,3,1,5
+Calvert,002-005,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Calvert,002-005,U.S. Congress,05,REP,Michelle Talkington,287,62,57,8,160
+Calvert,002-005,REP Delegates,05,REP,Deena B. Fisher (Trump),344,70,66,8,200
+Calvert,002-005,REP Delegates,05,REP,Dirk Haire (Trump),305,57,56,8,184
+Calvert,002-005,REP Delegates,05,REP,J. T. Mastranadi (Trump),307,58,60,7,182
+Calvert,002-005,REP Delegates,05,REP,Deb Rey,65,10,26,1,28
+Calvert,002-005,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),91,13,31,1,46
+Calvert,002-005,REP Alternates,05,REP,James Emerson Ashburn (Trump),315,63,62,8,182
+Calvert,002-005,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),333,68,61,8,196
+Calvert,002-005,REP Alternates,05,REP,Daniel Paul Creighton (Haley),81,13,27,1,40
+Calvert,002-005,REP Alternates,05,REP,Brendan D. O'Leary (Haley),81,11,28,1,41
+Calvert,002-005,REP Alternates,05,REP,Robert Tyler Seawell (Haley),84,12,25,1,46
+Calvert,002-005,REP Alternates,05,REP,Jason Trott (Trump),314,61,61,7,185
+Calvert,002-006,President - Vice Pres,05,REP,Nikki R. Haley,61,14,18,2,27
+Calvert,002-006,President - Vice Pres,05,REP,Donald J. Trump,405,77,84,14,230
+Calvert,002-006,U.S. Senator,,REP,Moe H. Barakat,4,1,1,1,1
+Calvert,002-006,U.S. Senator,,REP,Chris Chaffee,50,10,3,2,35
+Calvert,002-006,U.S. Senator,,REP,Robin Ficker,124,27,16,4,77
+Calvert,002-006,U.S. Senator,,REP,Lorie R. Friend,11,2,2,0,7
+Calvert,002-006,U.S. Senator,,REP,Larry Hogan,258,51,72,9,126
+Calvert,002-006,U.S. Senator,,REP,John A. Myrick,11,0,5,0,6
+Calvert,002-006,U.S. Senator,,REP,Laban Y. Seyoum,2,0,0,0,2
+Calvert,002-006,U.S. Congress,05,REP,Michelle Talkington,330,70,68,13,179
+Calvert,002-006,REP Delegates,05,REP,Deena B. Fisher (Trump),369,72,74,14,209
+Calvert,002-006,REP Delegates,05,REP,Dirk Haire (Trump),330,71,66,14,179
+Calvert,002-006,REP Delegates,05,REP,J. T. Mastranadi (Trump),327,69,67,14,177
+Calvert,002-006,REP Delegates,05,REP,Deb Rey,46,9,14,1,22
+Calvert,002-006,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),64,13,24,2,25
+Calvert,002-006,REP Alternates,05,REP,James Emerson Ashburn (Trump),354,72,72,14,196
+Calvert,002-006,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),353,71,70,14,198
+Calvert,002-006,REP Alternates,05,REP,Daniel Paul Creighton (Haley),55,11,18,3,23
+Calvert,002-006,REP Alternates,05,REP,Brendan D. O'Leary (Haley),54,10,17,1,26
+Calvert,002-006,REP Alternates,05,REP,Robert Tyler Seawell (Haley),47,10,19,0,18
+Calvert,002-006,REP Alternates,05,REP,Jason Trott (Trump),336,69,74,11,182
+Calvert,003-001,President - Vice Pres,05,REP,Nikki R. Haley,40,7,8,5,20
+Calvert,003-001,President - Vice Pres,05,REP,Donald J. Trump,200,29,32,3,136
+Calvert,003-001,U.S. Senator,,REP,Moe H. Barakat,4,1,0,0,3
+Calvert,003-001,U.S. Senator,,REP,Chris Chaffee,10,4,0,0,6
+Calvert,003-001,U.S. Senator,,REP,Robin Ficker,90,18,8,2,62
+Calvert,003-001,U.S. Senator,,REP,Lorie R. Friend,2,0,1,0,1
+Calvert,003-001,U.S. Senator,,REP,Larry Hogan,127,14,30,6,77
+Calvert,003-001,U.S. Senator,,REP,John A. Myrick,4,0,0,0,4
+Calvert,003-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Calvert,003-001,U.S. Congress,05,REP,Michelle Talkington,160,23,24,3,110
+Calvert,003-001,REP Delegates,05,REP,Deena B. Fisher (Trump),181,27,29,3,122
+Calvert,003-001,REP Delegates,05,REP,Dirk Haire (Trump),168,27,25,2,114
+Calvert,003-001,REP Delegates,05,REP,J. T. Mastranadi (Trump),159,26,24,2,107
+Calvert,003-001,REP Delegates,05,REP,Deb Rey,36,7,7,4,18
+Calvert,003-001,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),39,7,8,4,20
+Calvert,003-001,REP Alternates,05,REP,James Emerson Ashburn (Trump),168,27,28,3,110
+Calvert,003-001,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),177,27,27,3,120
+Calvert,003-001,REP Alternates,05,REP,Daniel Paul Creighton (Haley),32,3,7,4,18
+Calvert,003-001,REP Alternates,05,REP,Brendan D. O'Leary (Haley),39,6,8,4,21
+Calvert,003-001,REP Alternates,05,REP,Robert Tyler Seawell (Haley),39,8,8,4,19
+Calvert,003-001,REP Alternates,05,REP,Jason Trott (Trump),166,27,24,3,112
+Calvert,003-002,President - Vice Pres,05,REP,Nikki R. Haley,107,14,37,6,50
+Calvert,003-002,President - Vice Pres,05,REP,Donald J. Trump,270,39,56,6,169
+Calvert,003-002,U.S. Senator,,REP,Moe H. Barakat,2,1,1,0,0
+Calvert,003-002,U.S. Senator,,REP,Chris Chaffee,11,1,3,0,7
+Calvert,003-002,U.S. Senator,,REP,Robin Ficker,91,20,9,2,60
+Calvert,003-002,U.S. Senator,,REP,Lorie R. Friend,11,0,7,0,4
+Calvert,003-002,U.S. Senator,,REP,Larry Hogan,262,31,75,11,145
+Calvert,003-002,U.S. Senator,,REP,John A. Myrick,8,1,1,0,6
+Calvert,003-002,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Calvert,003-002,U.S. Congress,05,REP,Michelle Talkington,260,40,66,10,144
+Calvert,003-002,REP Delegates,05,REP,Deena B. Fisher (Trump),267,39,58,6,164
+Calvert,003-002,REP Delegates,05,REP,Dirk Haire (Trump),247,38,53,4,152
+Calvert,003-002,REP Delegates,05,REP,J. T. Mastranadi (Trump),237,32,56,5,144
+Calvert,003-002,REP Delegates,05,REP,Deb Rey,66,8,24,5,29
+Calvert,003-002,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),112,12,41,6,53
+Calvert,003-002,REP Alternates,05,REP,James Emerson Ashburn (Trump),231,32,49,4,146
+Calvert,003-002,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),244,36,51,5,152
+Calvert,003-002,REP Alternates,05,REP,Daniel Paul Creighton (Haley),89,11,36,4,38
+Calvert,003-002,REP Alternates,05,REP,Brendan D. O'Leary (Haley),94,12,37,6,39
+Calvert,003-002,REP Alternates,05,REP,Robert Tyler Seawell (Haley),90,12,36,4,38
+Calvert,003-002,REP Alternates,05,REP,Jason Trott (Trump),237,30,53,4,150
+Calvert,003-003,President - Vice Pres,05,REP,Nikki R. Haley,104,16,40,3,45
+Calvert,003-003,President - Vice Pres,05,REP,Donald J. Trump,489,112,67,13,297
+Calvert,003-003,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Calvert,003-003,U.S. Senator,,REP,Chris Chaffee,49,9,9,0,31
+Calvert,003-003,U.S. Senator,,REP,Robin Ficker,184,48,13,6,117
+Calvert,003-003,U.S. Senator,,REP,Lorie R. Friend,8,1,2,0,5
+Calvert,003-003,U.S. Senator,,REP,Larry Hogan,340,67,81,11,181
+Calvert,003-003,U.S. Senator,,REP,John A. Myrick,12,5,2,0,5
+Calvert,003-003,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Calvert,003-003,U.S. Congress,05,REP,Michelle Talkington,388,88,64,9,227
+Calvert,003-003,REP Delegates,05,REP,Deena B. Fisher (Trump),459,112,58,12,277
+Calvert,003-003,REP Delegates,05,REP,Dirk Haire (Trump),405,95,52,11,247
+Calvert,003-003,REP Delegates,05,REP,J. T. Mastranadi (Trump),405,98,49,10,248
+Calvert,003-003,REP Delegates,05,REP,Deb Rey,72,16,23,2,31
+Calvert,003-003,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),109,18,41,3,47
+Calvert,003-003,REP Alternates,05,REP,James Emerson Ashburn (Trump),416,99,50,8,259
+Calvert,003-003,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),425,103,54,11,257
+Calvert,003-003,REP Alternates,05,REP,Daniel Paul Creighton (Haley),104,17,41,3,43
+Calvert,003-003,REP Alternates,05,REP,Brendan D. O'Leary (Haley),104,19,39,4,42
+Calvert,003-003,REP Alternates,05,REP,Robert Tyler Seawell (Haley),91,14,37,3,37
+Calvert,003-003,REP Alternates,05,REP,Jason Trott (Trump),411,99,57,9,246
+Calvert,003-004,President - Vice Pres,05,REP,Nikki R. Haley,51,9,19,0,23
+Calvert,003-004,President - Vice Pres,05,REP,Donald J. Trump,258,36,42,9,171
+Calvert,003-004,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Calvert,003-004,U.S. Senator,,REP,Chris Chaffee,27,3,5,0,19
+Calvert,003-004,U.S. Senator,,REP,Robin Ficker,116,21,14,2,79
+Calvert,003-004,U.S. Senator,,REP,Lorie R. Friend,2,0,1,0,1
+Calvert,003-004,U.S. Senator,,REP,Larry Hogan,165,21,41,8,95
+Calvert,003-004,U.S. Senator,,REP,John A. Myrick,2,0,0,0,2
+Calvert,003-004,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Calvert,003-004,U.S. Congress,05,REP,Michelle Talkington,221,29,47,8,137
+Calvert,003-004,REP Delegates,05,REP,Deena B. Fisher (Trump),248,35,40,8,165
+Calvert,003-004,REP Delegates,05,REP,Dirk Haire (Trump),213,32,36,9,136
+Calvert,003-004,REP Delegates,05,REP,J. T. Mastranadi (Trump),213,32,37,8,136
+Calvert,003-004,REP Delegates,05,REP,Deb Rey,35,6,13,0,16
+Calvert,003-004,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),52,8,19,0,25
+Calvert,003-004,REP Alternates,05,REP,James Emerson Ashburn (Trump),217,30,38,8,141
+Calvert,003-004,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),228,33,37,8,150
+Calvert,003-004,REP Alternates,05,REP,Daniel Paul Creighton (Haley),48,8,19,1,20
+Calvert,003-004,REP Alternates,05,REP,Brendan D. O'Leary (Haley),51,7,17,0,27
+Calvert,003-004,REP Alternates,05,REP,Robert Tyler Seawell (Haley),49,9,18,0,22
+Calvert,003-004,REP Alternates,05,REP,Jason Trott (Trump),219,32,36,7,144
+Calvert,003-005,President - Vice Pres,05,REP,Nikki R. Haley,77,9,36,3,29
+Calvert,003-005,President - Vice Pres,05,REP,Donald J. Trump,329,58,82,8,181
+Calvert,003-005,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Calvert,003-005,U.S. Senator,,REP,Chris Chaffee,13,4,5,0,4
+Calvert,003-005,U.S. Senator,,REP,Robin Ficker,122,22,30,0,70
+Calvert,003-005,U.S. Senator,,REP,Lorie R. Friend,9,3,3,0,3
+Calvert,003-005,U.S. Senator,,REP,Larry Hogan,246,36,77,11,122
+Calvert,003-005,U.S. Senator,,REP,John A. Myrick,13,2,3,0,8
+Calvert,003-005,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Calvert,003-005,U.S. Congress,05,REP,Michelle Talkington,286,42,86,9,149
+Calvert,003-005,REP Delegates,05,REP,Deena B. Fisher (Trump),308,62,73,7,166
+Calvert,003-005,REP Delegates,05,REP,Dirk Haire (Trump),272,52,63,8,149
+Calvert,003-005,REP Delegates,05,REP,J. T. Mastranadi (Trump),272,51,65,7,149
+Calvert,003-005,REP Delegates,05,REP,Deb Rey,50,5,20,2,23
+Calvert,003-005,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),81,10,35,4,32
+Calvert,003-005,REP Alternates,05,REP,James Emerson Ashburn (Trump),270,51,65,7,147
+Calvert,003-005,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),284,56,67,7,154
+Calvert,003-005,REP Alternates,05,REP,Daniel Paul Creighton (Haley),70,7,32,3,28
+Calvert,003-005,REP Alternates,05,REP,Brendan D. O'Leary (Haley),68,12,31,2,23
+Calvert,003-005,REP Alternates,05,REP,Robert Tyler Seawell (Haley),66,8,28,3,27
+Calvert,003-005,REP Alternates,05,REP,Jason Trott (Trump),278,52,69,7,150
+Calvert,003-006,President - Vice Pres,05,REP,Nikki R. Haley,114,17,52,1,44
+Calvert,003-006,President - Vice Pres,05,REP,Donald J. Trump,554,113,104,12,325
+Calvert,003-006,U.S. Senator,,REP,Moe H. Barakat,8,0,1,0,7
+Calvert,003-006,U.S. Senator,,REP,Chris Chaffee,34,6,8,1,19
+Calvert,003-006,U.S. Senator,,REP,Robin Ficker,212,56,28,3,125
+Calvert,003-006,U.S. Senator,,REP,Lorie R. Friend,12,2,6,0,4
+Calvert,003-006,U.S. Senator,,REP,Larry Hogan,390,59,114,8,209
+Calvert,003-006,U.S. Senator,,REP,John A. Myrick,12,6,3,0,3
+Calvert,003-006,U.S. Senator,,REP,Laban Y. Seyoum,3,0,2,0,1
+Calvert,003-006,U.S. Congress,05,REP,Michelle Talkington,421,81,95,6,239
+Calvert,003-006,REP Delegates,05,REP,Deena B. Fisher (Trump),494,109,94,8,283
+Calvert,003-006,REP Delegates,05,REP,Dirk Haire (Trump),449,92,90,8,259
+Calvert,003-006,REP Delegates,05,REP,J. T. Mastranadi (Trump),442,92,85,7,258
+Calvert,003-006,REP Delegates,05,REP,Deb Rey,83,14,29,2,38
+Calvert,003-006,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),118,19,53,2,44
+Calvert,003-006,REP Alternates,05,REP,James Emerson Ashburn (Trump),456,98,83,6,269
+Calvert,003-006,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),466,100,88,6,272
+Calvert,003-006,REP Alternates,05,REP,Daniel Paul Creighton (Haley),107,18,48,1,40
+Calvert,003-006,REP Alternates,05,REP,Brendan D. O'Leary (Haley),111,17,51,2,41
+Calvert,003-006,REP Alternates,05,REP,Robert Tyler Seawell (Haley),105,17,51,1,36
+Calvert,003-006,REP Alternates,05,REP,Jason Trott (Trump),473,97,87,9,280
+Calvert,003-007,President - Vice Pres,05,REP,Nikki R. Haley,96,21,43,4,28
+Calvert,003-007,President - Vice Pres,05,REP,Donald J. Trump,366,111,83,7,165
+Calvert,003-007,U.S. Senator,,REP,Moe H. Barakat,1,0,0,0,1
+Calvert,003-007,U.S. Senator,,REP,Chris Chaffee,21,8,5,1,7
+Calvert,003-007,U.S. Senator,,REP,Robin Ficker,142,48,26,2,66
+Calvert,003-007,U.S. Senator,,REP,Lorie R. Friend,6,2,0,0,4
+Calvert,003-007,U.S. Senator,,REP,Larry Hogan,288,75,92,7,114
+Calvert,003-007,U.S. Senator,,REP,John A. Myrick,4,2,2,0,0
+Calvert,003-007,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Calvert,003-007,U.S. Congress,05,REP,Michelle Talkington,306,86,83,9,128
+Calvert,003-007,REP Delegates,05,REP,Deena B. Fisher (Trump),349,101,80,8,160
+Calvert,003-007,REP Delegates,05,REP,Dirk Haire (Trump),320,95,78,6,141
+Calvert,003-007,REP Delegates,05,REP,J. T. Mastranadi (Trump),310,96,73,6,135
+Calvert,003-007,REP Delegates,05,REP,Deb Rey,65,12,26,1,26
+Calvert,003-007,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),92,17,44,3,28
+Calvert,003-007,REP Alternates,05,REP,James Emerson Ashburn (Trump),322,100,73,6,143
+Calvert,003-007,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),315,96,76,6,137
+Calvert,003-007,REP Alternates,05,REP,Daniel Paul Creighton (Haley),84,19,37,3,25
+Calvert,003-007,REP Alternates,05,REP,Brendan D. O'Leary (Haley),84,15,37,3,29
+Calvert,003-007,REP Alternates,05,REP,Robert Tyler Seawell (Haley),81,15,35,3,28
+Calvert,003-007,REP Alternates,05,REP,Jason Trott (Trump),326,97,75,7,147
+Calvert,001-001,Board of Education,003,NPA,Jeanette L. Flaim,438,62,239,11,126
+Calvert,001-001,Board of Education,003,NPA,Melissa Goshorn,377,59,131,11,176
+Calvert,001-001,Board of Education,003,NPA,Kelly D. McConkey,210,21,101,3,85
+Calvert,001-002,Board of Education,003,NPA,Jeanette L. Flaim,372,71,165,10,126
+Calvert,001-002,Board of Education,003,NPA,Melissa Goshorn,512,130,119,15,248
+Calvert,001-002,Board of Education,003,NPA,Kelly D. McConkey,280,59,93,1,127
+Calvert,001-003,Board of Education,003,NPA,Jeanette L. Flaim,286,33,137,13,103
+Calvert,001-003,Board of Education,003,NPA,Melissa Goshorn,346,68,72,7,199
+Calvert,001-003,Board of Education,003,NPA,Kelly D. McConkey,168,20,74,4,70
+Calvert,001-004,Board of Education,003,NPA,Jeanette L. Flaim,250,30,108,9,103
+Calvert,001-004,Board of Education,003,NPA,Melissa Goshorn,470,90,87,13,280
+Calvert,001-004,Board of Education,003,NPA,Kelly D. McConkey,186,27,61,2,96
+Calvert,001-005,Board of Education,003,NPA,Jeanette L. Flaim,437,75,200,11,151
+Calvert,001-005,Board of Education,003,NPA,Melissa Goshorn,638,126,174,13,325
+Calvert,001-005,Board of Education,003,NPA,Kelly D. McConkey,293,52,103,3,135
+Calvert,002-001,Board of Education,003,NPA,Jeanette L. Flaim,203,33,77,9,84
+Calvert,002-001,Board of Education,003,NPA,Melissa Goshorn,263,42,63,6,152
+Calvert,002-001,Board of Education,003,NPA,Kelly D. McConkey,129,17,45,5,62
+Calvert,002-002,Board of Education,003,NPA,Jeanette L. Flaim,180,33,64,7,76
+Calvert,002-002,Board of Education,003,NPA,Melissa Goshorn,392,64,95,15,218
+Calvert,002-002,Board of Education,003,NPA,Kelly D. McConkey,186,27,76,4,79
+Calvert,002-003,Board of Education,003,NPA,Jeanette L. Flaim,732,107,331,25,269
+Calvert,002-003,Board of Education,003,NPA,Melissa Goshorn,1002,219,231,15,537
+Calvert,002-003,Board of Education,003,NPA,Kelly D. McConkey,331,46,153,5,127
+Calvert,002-004,Board of Education,003,NPA,Jeanette L. Flaim,322,57,149,15,101
+Calvert,002-004,Board of Education,003,NPA,Melissa Goshorn,293,64,73,4,152
+Calvert,002-004,Board of Education,003,NPA,Kelly D. McConkey,158,29,52,4,73
+Calvert,002-005,Board of Education,003,NPA,Jeanette L. Flaim,342,42,170,9,121
+Calvert,002-005,Board of Education,003,NPA,Melissa Goshorn,402,81,84,8,229
+Calvert,002-005,Board of Education,003,NPA,Kelly D. McConkey,134,15,58,5,56
+Calvert,002-006,Board of Education,003,NPA,Jeanette L. Flaim,288,53,114,13,108
+Calvert,002-006,Board of Education,003,NPA,Melissa Goshorn,385,77,77,15,216
+Calvert,002-006,Board of Education,003,NPA,Kelly D. McConkey,167,19,67,7,74
+Calvert,003-001,Board of Education,003,NPA,Jeanette L. Flaim,267,23,107,14,123
+Calvert,003-001,Board of Education,003,NPA,Melissa Goshorn,204,37,32,7,128
+Calvert,003-001,Board of Education,003,NPA,Kelly D. McConkey,81,6,34,4,37
+Calvert,003-002,Board of Education,003,NPA,Jeanette L. Flaim,479,50,188,26,215
+Calvert,003-002,Board of Education,003,NPA,Melissa Goshorn,315,52,80,9,174
+Calvert,003-002,Board of Education,003,NPA,Kelly D. McConkey,150,10,63,4,73
+Calvert,003-003,Board of Education,003,NPA,Jeanette L. Flaim,505,97,229,18,161
+Calvert,003-003,Board of Education,003,NPA,Melissa Goshorn,538,113,99,15,311
+Calvert,003-003,Board of Education,003,NPA,Kelly D. McConkey,208,29,83,5,91
+Calvert,003-004,Board of Education,003,NPA,Jeanette L. Flaim,238,36,86,11,105
+Calvert,003-004,Board of Education,003,NPA,Melissa Goshorn,221,36,38,6,141
+Calvert,003-004,Board of Education,003,NPA,Kelly D. McConkey,148,13,50,9,76
+Calvert,003-005,Board of Education,003,NPA,Jeanette L. Flaim,366,50,188,13,115
+Calvert,003-005,Board of Education,003,NPA,Melissa Goshorn,378,69,93,7,209
+Calvert,003-005,Board of Education,003,NPA,Kelly D. McConkey,175,16,76,9,74
+Calvert,003-006,Board of Education,003,NPA,Jeanette L. Flaim,368,69,171,8,120
+Calvert,003-006,Board of Education,003,NPA,Melissa Goshorn,579,127,109,9,334
+Calvert,003-006,Board of Education,003,NPA,Kelly D. McConkey,210,23,81,7,99
+Calvert,003-007,Board of Education,003,NPA,Jeanette L. Flaim,283,45,136,8,94
+Calvert,003-007,Board of Education,003,NPA,Melissa Goshorn,391,122,98,9,162
+Calvert,003-007,Board of Education,003,NPA,Kelly D. McConkey,173,26,77,9,61

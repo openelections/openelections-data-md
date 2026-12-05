@@ -1,0 +1,891 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Kent,001-001,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III",6,0,0,0,6
+Kent,001-001,Governor / Lt. Governor,,DEM,Ralph Jaffe,4,0,0,0,4
+Kent,001-001,Governor / Lt. Governor,,DEM,Ben Jealous,17,0,0,0,17
+Kent,001-001,Governor / Lt. Governor,,DEM,"James Hugh Jones, II",4,0,0,0,4
+Kent,001-001,Governor / Lt. Governor,,DEM,Valerie Ervin,1,0,0,0,1
+Kent,001-001,Governor / Lt. Governor,,DEM,Rich Madaleno,3,0,0,0,3
+Kent,001-001,Governor / Lt. Governor,,DEM,Alec Ross,0,0,0,0,0
+Kent,001-001,Governor / Lt. Governor,,DEM,Jim Shea,9,0,0,0,9
+Kent,001-001,Governor / Lt. Governor,,DEM,Krish O'Mara Vignarajah,11,0,0,0,11
+Kent,001-001,Comptroller,,DEM,Peter Franchot,49,0,0,0,49
+Kent,001-001,Attorney General,,DEM,Brian E. Frosh,45,0,0,0,45
+Kent,001-001,U.S. Senator,,DEM,Ben Cardin,40,0,0,0,40
+Kent,001-001,U.S. Senator,,DEM,Erik Jetmir,3,0,0,0,3
+Kent,001-001,U.S. Senator,,DEM,Chelsea Manning,5,0,0,0,5
+Kent,001-001,U.S. Senator,,DEM,Marcia H. Morgan,0,0,0,0,0
+Kent,001-001,U.S. Senator,,DEM,Jerome Jerry Segal,3,0,0,0,3
+Kent,001-001,U.S. Senator,,DEM,Richard Rikki Vaughn,3,0,0,0,3
+Kent,001-001,U.S. Senator,,DEM,Debbie Rica Wilson,3,0,0,0,3
+Kent,001-001,U.S. Senator,,DEM,Lih Young,1,0,0,0,1
+Kent,001-001,Representative in Congress,1,DEM,Michael Brown,13,0,0,0,13
+Kent,001-001,Representative in Congress,1,DEM,Jesse Colvin,23,0,0,0,23
+Kent,001-001,Representative in Congress,1,DEM,Allison Galbraith,11,0,0,0,11
+Kent,001-001,Representative in Congress,1,DEM,Erik Lane,3,0,0,0,3
+Kent,001-001,Representative in Congress,1,DEM,Michael Pullen,5,0,0,0,5
+Kent,001-001,Representative in Congress,1,DEM,Steve Worton,1,0,0,0,1
+Kent,001-001,State Senator,36,DEM,Heather Lynette Sinclair,41,0,0,0,41
+Kent,001-001,House of Delegates,36,DEM,Keirien Taylor,38,0,0,0,38
+Kent,001-001,House of Delegates,36,DEM,Michael Ian Welker,37,0,0,0,37
+Kent,001-001,House of Delegates,36,DEM,Crystal Woodward,37,0,0,0,37
+Kent,001-001,County Commissioner,,DEM,Ron Fithian,30,0,0,0,30
+Kent,001-001,County Commissioner,,DEM,William Pickrum,34,0,0,0,34
+Kent,001-001,County Commissioner,,DEM,Thomas F. Timberman,35,0,0,0,35
+Kent,001-001,Judge of the Circuit Court,2,DEM,Harris Murphy,45,0,0,0,45
+Kent,001-001,State's Attorney,,DEM,Bryan DiGregory,24,0,0,0,24
+Kent,001-001,State's Attorney,,DEM,Andrew C. Meehan,32,0,0,0,32
+Kent,001-001,Clerk Circuit Court,,DEM,Mark L. Mumford,50,0,0,0,50
+Kent,001-001,Register of Wills,,DEM,Kristi Osborn,44,0,0,0,44
+Kent,001-001,Judge Orphans Court,,DEM,"Elroy G. Boyer, Jr.",41,0,0,0,41
+Kent,001-001,Judge Orphans Court,,DEM,Allan Schauber,38,0,0,0,38
+Kent,001-001,DEM Cent Comm Female,,DEM,Sandra H. Bjork,34,0,0,0,34
+Kent,001-001,DEM Cent Comm Female,,DEM,Airlee Ringgold Johnson,36,0,0,0,36
+Kent,001-001,DEM Cent Comm Female,,DEM,Nancy I. Smith,32,0,0,0,32
+Kent,001-001,DEM Cent Comm Female,,DEM,Pamela L. White,30,0,0,0,30
+Kent,001-001,DEM Cent Comm Male,,DEM,"John T. Carroll, Jr.",41,0,0,0,41
+Kent,001-001,DEM Cent Comm Male,,DEM,Brian Clothier,29,0,0,0,29
+Kent,001-001,DEM Cent Comm Male,,DEM,Justinian Dispenza,21,0,0,0,21
+Kent,001-001,DEM Cent Comm Male,,DEM,Erik T. Gulbrandsen,26,0,0,0,26
+Kent,001-001,DEM Cent Comm Male,,DEM,Thomas Martin,23,0,0,0,23
+Kent,001-001,DEM Cent Comm Male,,DEM,Melvin S. Rapelyea,14,0,0,0,14
+Kent,001-001,DEM Cent Comm Male,,DEM,Matthew D. Walls,26,0,0,0,26
+Kent,001-001,DEM Cent Comm Male,,DEM,David Wharton,19,0,0,0,19
+Kent,001-002,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III",14,0,0,0,14
+Kent,001-002,Governor / Lt. Governor,,DEM,Ralph Jaffe,3,0,0,0,3
+Kent,001-002,Governor / Lt. Governor,,DEM,Ben Jealous,43,0,0,0,43
+Kent,001-002,Governor / Lt. Governor,,DEM,"James Hugh Jones, II",3,0,0,0,3
+Kent,001-002,Governor / Lt. Governor,,DEM,Valerie Ervin,4,0,0,0,4
+Kent,001-002,Governor / Lt. Governor,,DEM,Rich Madaleno,4,0,0,0,4
+Kent,001-002,Governor / Lt. Governor,,DEM,Alec Ross,2,0,0,0,2
+Kent,001-002,Governor / Lt. Governor,,DEM,Jim Shea,9,0,0,0,9
+Kent,001-002,Governor / Lt. Governor,,DEM,Krish O'Mara Vignarajah,15,0,0,0,15
+Kent,001-002,Comptroller,,DEM,Peter Franchot,86,0,0,0,86
+Kent,001-002,Attorney General,,DEM,Brian E. Frosh,78,0,0,0,78
+Kent,001-002,U.S. Senator,,DEM,Ben Cardin,77,0,0,0,77
+Kent,001-002,U.S. Senator,,DEM,Erik Jetmir,1,0,0,0,1
+Kent,001-002,U.S. Senator,,DEM,Chelsea Manning,10,0,0,0,10
+Kent,001-002,U.S. Senator,,DEM,Marcia H. Morgan,1,0,0,0,1
+Kent,001-002,U.S. Senator,,DEM,Jerome Jerry Segal,5,0,0,0,5
+Kent,001-002,U.S. Senator,,DEM,Richard Rikki Vaughn,3,0,0,0,3
+Kent,001-002,U.S. Senator,,DEM,Debbie Rica Wilson,5,0,0,0,5
+Kent,001-002,U.S. Senator,,DEM,Lih Young,2,0,0,0,2
+Kent,001-002,Representative in Congress,1,DEM,Michael Brown,8,0,0,0,8
+Kent,001-002,Representative in Congress,1,DEM,Jesse Colvin,39,0,0,0,39
+Kent,001-002,Representative in Congress,1,DEM,Allison Galbraith,29,0,0,0,29
+Kent,001-002,Representative in Congress,1,DEM,Erik Lane,1,0,0,0,1
+Kent,001-002,Representative in Congress,1,DEM,Michael Pullen,8,0,0,0,8
+Kent,001-002,Representative in Congress,1,DEM,Steve Worton,6,0,0,0,6
+Kent,001-002,State Senator,36,DEM,Heather Lynette Sinclair,72,0,0,0,72
+Kent,001-002,House of Delegates,36,DEM,Keirien Taylor,66,0,0,0,66
+Kent,001-002,House of Delegates,36,DEM,Michael Ian Welker,64,0,0,0,64
+Kent,001-002,House of Delegates,36,DEM,Crystal Woodward,62,0,0,0,62
+Kent,001-002,County Commissioner,,DEM,Ron Fithian,55,0,0,0,55
+Kent,001-002,County Commissioner,,DEM,William Pickrum,68,0,0,0,68
+Kent,001-002,County Commissioner,,DEM,Thomas F. Timberman,67,0,0,0,67
+Kent,001-002,Judge of the Circuit Court,2,DEM,Harris Murphy,69,0,0,0,69
+Kent,001-002,State's Attorney,,DEM,Bryan DiGregory,46,0,0,0,46
+Kent,001-002,State's Attorney,,DEM,Andrew C. Meehan,48,0,0,0,48
+Kent,001-002,Clerk Circuit Court,,DEM,Mark L. Mumford,85,0,0,0,85
+Kent,001-002,Register of Wills,,DEM,Kristi Osborn,73,0,0,0,73
+Kent,001-002,Judge Orphans Court,,DEM,"Elroy G. Boyer, Jr.",62,0,0,0,62
+Kent,001-002,Judge Orphans Court,,DEM,Allan Schauber,62,0,0,0,62
+Kent,001-002,DEM Cent Comm Female,,DEM,Sandra H. Bjork,63,0,0,0,63
+Kent,001-002,DEM Cent Comm Female,,DEM,Airlee Ringgold Johnson,58,0,0,0,58
+Kent,001-002,DEM Cent Comm Female,,DEM,Nancy I. Smith,56,0,0,0,56
+Kent,001-002,DEM Cent Comm Female,,DEM,Pamela L. White,56,0,0,0,56
+Kent,001-002,DEM Cent Comm Male,,DEM,"John T. Carroll, Jr.",62,0,0,0,62
+Kent,001-002,DEM Cent Comm Male,,DEM,Brian Clothier,30,0,0,0,30
+Kent,001-002,DEM Cent Comm Male,,DEM,Justinian Dispenza,36,0,0,0,36
+Kent,001-002,DEM Cent Comm Male,,DEM,Erik T. Gulbrandsen,28,0,0,0,28
+Kent,001-002,DEM Cent Comm Male,,DEM,Thomas Martin,23,0,0,0,23
+Kent,001-002,DEM Cent Comm Male,,DEM,Melvin S. Rapelyea,27,0,0,0,27
+Kent,001-002,DEM Cent Comm Male,,DEM,Matthew D. Walls,33,0,0,0,33
+Kent,001-002,DEM Cent Comm Male,,DEM,David Wharton,26,0,0,0,26
+Kent,002-001,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III",15,0,0,0,15
+Kent,002-001,Governor / Lt. Governor,,DEM,Ralph Jaffe,2,0,0,0,2
+Kent,002-001,Governor / Lt. Governor,,DEM,Ben Jealous,38,0,0,0,38
+Kent,002-001,Governor / Lt. Governor,,DEM,"James Hugh Jones, II",1,0,0,0,1
+Kent,002-001,Governor / Lt. Governor,,DEM,Valerie Ervin,6,0,0,0,6
+Kent,002-001,Governor / Lt. Governor,,DEM,Rich Madaleno,2,0,0,0,2
+Kent,002-001,Governor / Lt. Governor,,DEM,Alec Ross,1,0,0,0,1
+Kent,002-001,Governor / Lt. Governor,,DEM,Jim Shea,9,0,0,0,9
+Kent,002-001,Governor / Lt. Governor,,DEM,Krish O'Mara Vignarajah,12,0,0,0,12
+Kent,002-001,Comptroller,,DEM,Peter Franchot,92,0,0,0,92
+Kent,002-001,Attorney General,,DEM,Brian E. Frosh,81,0,0,0,81
+Kent,002-001,U.S. Senator,,DEM,Ben Cardin,75,0,0,0,75
+Kent,002-001,U.S. Senator,,DEM,Erik Jetmir,1,0,0,0,1
+Kent,002-001,U.S. Senator,,DEM,Chelsea Manning,8,0,0,0,8
+Kent,002-001,U.S. Senator,,DEM,Marcia H. Morgan,3,0,0,0,3
+Kent,002-001,U.S. Senator,,DEM,Jerome Jerry Segal,4,0,0,0,4
+Kent,002-001,U.S. Senator,,DEM,Richard Rikki Vaughn,3,0,0,0,3
+Kent,002-001,U.S. Senator,,DEM,Debbie Rica Wilson,4,0,0,0,4
+Kent,002-001,U.S. Senator,,DEM,Lih Young,2,0,0,0,2
+Kent,002-001,Representative in Congress,1,DEM,Michael Brown,19,0,0,0,19
+Kent,002-001,Representative in Congress,1,DEM,Jesse Colvin,40,0,0,0,40
+Kent,002-001,Representative in Congress,1,DEM,Allison Galbraith,17,0,0,0,17
+Kent,002-001,Representative in Congress,1,DEM,Erik Lane,3,0,0,0,3
+Kent,002-001,Representative in Congress,1,DEM,Michael Pullen,11,0,0,0,11
+Kent,002-001,Representative in Congress,1,DEM,Steve Worton,3,0,0,0,3
+Kent,002-001,State Senator,36,DEM,Heather Lynette Sinclair,72,0,0,0,72
+Kent,002-001,House of Delegates,36,DEM,Keirien Taylor,62,0,0,0,62
+Kent,002-001,House of Delegates,36,DEM,Michael Ian Welker,62,0,0,0,62
+Kent,002-001,House of Delegates,36,DEM,Crystal Woodward,59,0,0,0,59
+Kent,002-001,County Commissioner,,DEM,Ron Fithian,62,0,0,0,62
+Kent,002-001,County Commissioner,,DEM,William Pickrum,66,0,0,0,66
+Kent,002-001,County Commissioner,,DEM,Thomas F. Timberman,59,0,0,0,59
+Kent,002-001,Judge of the Circuit Court,2,DEM,Harris Murphy,78,0,0,0,78
+Kent,002-001,State's Attorney,,DEM,Bryan DiGregory,39,0,0,0,39
+Kent,002-001,State's Attorney,,DEM,Andrew C. Meehan,58,0,0,0,58
+Kent,002-001,Clerk Circuit Court,,DEM,Mark L. Mumford,86,0,0,0,86
+Kent,002-001,Register of Wills,,DEM,Kristi Osborn,81,0,0,0,81
+Kent,002-001,Judge Orphans Court,,DEM,"Elroy G. Boyer, Jr.",76,0,0,0,76
+Kent,002-001,Judge Orphans Court,,DEM,Allan Schauber,68,0,0,0,68
+Kent,002-001,DEM Cent Comm Female,,DEM,Sandra H. Bjork,67,0,0,0,67
+Kent,002-001,DEM Cent Comm Female,,DEM,Airlee Ringgold Johnson,72,0,0,0,72
+Kent,002-001,DEM Cent Comm Female,,DEM,Nancy I. Smith,58,0,0,0,58
+Kent,002-001,DEM Cent Comm Female,,DEM,Pamela L. White,59,0,0,0,59
+Kent,002-001,DEM Cent Comm Male,,DEM,"John T. Carroll, Jr.",50,0,0,0,50
+Kent,002-001,DEM Cent Comm Male,,DEM,Brian Clothier,35,0,0,0,35
+Kent,002-001,DEM Cent Comm Male,,DEM,Justinian Dispenza,27,0,0,0,27
+Kent,002-001,DEM Cent Comm Male,,DEM,Erik T. Gulbrandsen,44,0,0,0,44
+Kent,002-001,DEM Cent Comm Male,,DEM,Thomas Martin,33,0,0,0,33
+Kent,002-001,DEM Cent Comm Male,,DEM,Melvin S. Rapelyea,28,0,0,0,28
+Kent,002-001,DEM Cent Comm Male,,DEM,Matthew D. Walls,29,0,0,0,29
+Kent,002-001,DEM Cent Comm Male,,DEM,David Wharton,39,0,0,0,39
+Kent,003-001,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III",10,0,0,0,10
+Kent,003-001,Governor / Lt. Governor,,DEM,Ralph Jaffe,1,0,0,0,1
+Kent,003-001,Governor / Lt. Governor,,DEM,Ben Jealous,39,0,0,0,39
+Kent,003-001,Governor / Lt. Governor,,DEM,"James Hugh Jones, II",2,0,0,0,2
+Kent,003-001,Governor / Lt. Governor,,DEM,Valerie Ervin,5,0,0,0,5
+Kent,003-001,Governor / Lt. Governor,,DEM,Rich Madaleno,5,0,0,0,5
+Kent,003-001,Governor / Lt. Governor,,DEM,Alec Ross,6,0,0,0,6
+Kent,003-001,Governor / Lt. Governor,,DEM,Jim Shea,11,0,0,0,11
+Kent,003-001,Governor / Lt. Governor,,DEM,Krish O'Mara Vignarajah,22,0,0,0,22
+Kent,003-001,Comptroller,,DEM,Peter Franchot,102,0,0,0,102
+Kent,003-001,Attorney General,,DEM,Brian E. Frosh,86,0,0,0,86
+Kent,003-001,U.S. Senator,,DEM,Ben Cardin,80,0,0,0,80
+Kent,003-001,U.S. Senator,,DEM,Erik Jetmir,1,0,0,0,1
+Kent,003-001,U.S. Senator,,DEM,Chelsea Manning,12,0,0,0,12
+Kent,003-001,U.S. Senator,,DEM,Marcia H. Morgan,5,0,0,0,5
+Kent,003-001,U.S. Senator,,DEM,Jerome Jerry Segal,4,0,0,0,4
+Kent,003-001,U.S. Senator,,DEM,Richard Rikki Vaughn,4,0,0,0,4
+Kent,003-001,U.S. Senator,,DEM,Debbie Rica Wilson,5,0,0,0,5
+Kent,003-001,U.S. Senator,,DEM,Lih Young,3,0,0,0,3
+Kent,003-001,Representative in Congress,1,DEM,Michael Brown,13,0,0,0,13
+Kent,003-001,Representative in Congress,1,DEM,Jesse Colvin,51,0,0,0,51
+Kent,003-001,Representative in Congress,1,DEM,Allison Galbraith,14,0,0,0,14
+Kent,003-001,Representative in Congress,1,DEM,Erik Lane,2,0,0,0,2
+Kent,003-001,Representative in Congress,1,DEM,Michael Pullen,10,0,0,0,10
+Kent,003-001,Representative in Congress,1,DEM,Steve Worton,10,0,0,0,10
+Kent,003-001,State Senator,36,DEM,Heather Lynette Sinclair,78,0,0,0,78
+Kent,003-001,House of Delegates,36,DEM,Keirien Taylor,67,0,0,0,67
+Kent,003-001,House of Delegates,36,DEM,Michael Ian Welker,67,0,0,0,67
+Kent,003-001,House of Delegates,36,DEM,Crystal Woodward,69,0,0,0,69
+Kent,003-001,County Commissioner,,DEM,Ron Fithian,60,0,0,0,60
+Kent,003-001,County Commissioner,,DEM,William Pickrum,54,0,0,0,54
+Kent,003-001,County Commissioner,,DEM,Thomas F. Timberman,72,0,0,0,72
+Kent,003-001,Judge of the Circuit Court,2,DEM,Harris Murphy,88,0,0,0,88
+Kent,003-001,State's Attorney,,DEM,Bryan DiGregory,61,0,0,0,61
+Kent,003-001,State's Attorney,,DEM,Andrew C. Meehan,51,0,0,0,51
+Kent,003-001,Clerk Circuit Court,,DEM,Mark L. Mumford,104,0,0,0,104
+Kent,003-001,Register of Wills,,DEM,Kristi Osborn,94,0,0,0,94
+Kent,003-001,Judge Orphans Court,,DEM,"Elroy G. Boyer, Jr.",68,0,0,0,68
+Kent,003-001,Judge Orphans Court,,DEM,Allan Schauber,80,0,0,0,80
+Kent,003-001,DEM Cent Comm Female,,DEM,Sandra H. Bjork,60,0,0,0,60
+Kent,003-001,DEM Cent Comm Female,,DEM,Airlee Ringgold Johnson,69,0,0,0,69
+Kent,003-001,DEM Cent Comm Female,,DEM,Nancy I. Smith,58,0,0,0,58
+Kent,003-001,DEM Cent Comm Female,,DEM,Pamela L. White,61,0,0,0,61
+Kent,003-001,DEM Cent Comm Male,,DEM,"John T. Carroll, Jr.",51,0,0,0,51
+Kent,003-001,DEM Cent Comm Male,,DEM,Brian Clothier,44,0,0,0,44
+Kent,003-001,DEM Cent Comm Male,,DEM,Justinian Dispenza,21,0,0,0,21
+Kent,003-001,DEM Cent Comm Male,,DEM,Erik T. Gulbrandsen,47,0,0,0,47
+Kent,003-001,DEM Cent Comm Male,,DEM,Thomas Martin,25,0,0,0,25
+Kent,003-001,DEM Cent Comm Male,,DEM,Melvin S. Rapelyea,31,0,0,0,31
+Kent,003-001,DEM Cent Comm Male,,DEM,Matthew D. Walls,16,0,0,0,16
+Kent,003-001,DEM Cent Comm Male,,DEM,David Wharton,33,0,0,0,33
+Kent,003-002,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III",13,0,0,0,13
+Kent,003-002,Governor / Lt. Governor,,DEM,Ralph Jaffe,2,0,0,0,2
+Kent,003-002,Governor / Lt. Governor,,DEM,Ben Jealous,26,0,0,0,26
+Kent,003-002,Governor / Lt. Governor,,DEM,"James Hugh Jones, II",1,0,0,0,1
+Kent,003-002,Governor / Lt. Governor,,DEM,Valerie Ervin,1,0,0,0,1
+Kent,003-002,Governor / Lt. Governor,,DEM,Rich Madaleno,6,0,0,0,6
+Kent,003-002,Governor / Lt. Governor,,DEM,Alec Ross,2,0,0,0,2
+Kent,003-002,Governor / Lt. Governor,,DEM,Jim Shea,8,0,0,0,8
+Kent,003-002,Governor / Lt. Governor,,DEM,Krish O'Mara Vignarajah,5,0,0,0,5
+Kent,003-002,Comptroller,,DEM,Peter Franchot,60,0,0,0,60
+Kent,003-002,Attorney General,,DEM,Brian E. Frosh,51,0,0,0,51
+Kent,003-002,U.S. Senator,,DEM,Ben Cardin,48,0,0,0,48
+Kent,003-002,U.S. Senator,,DEM,Erik Jetmir,4,0,0,0,4
+Kent,003-002,U.S. Senator,,DEM,Chelsea Manning,8,0,0,0,8
+Kent,003-002,U.S. Senator,,DEM,Marcia H. Morgan,1,0,0,0,1
+Kent,003-002,U.S. Senator,,DEM,Jerome Jerry Segal,2,0,0,0,2
+Kent,003-002,U.S. Senator,,DEM,Richard Rikki Vaughn,2,0,0,0,2
+Kent,003-002,U.S. Senator,,DEM,Debbie Rica Wilson,2,0,0,0,2
+Kent,003-002,U.S. Senator,,DEM,Lih Young,2,0,0,0,2
+Kent,003-002,Representative in Congress,1,DEM,Michael Brown,13,0,0,0,13
+Kent,003-002,Representative in Congress,1,DEM,Jesse Colvin,27,0,0,0,27
+Kent,003-002,Representative in Congress,1,DEM,Allison Galbraith,11,0,0,0,11
+Kent,003-002,Representative in Congress,1,DEM,Erik Lane,0,0,0,0,0
+Kent,003-002,Representative in Congress,1,DEM,Michael Pullen,7,0,0,0,7
+Kent,003-002,Representative in Congress,1,DEM,Steve Worton,4,0,0,0,4
+Kent,003-002,State Senator,36,DEM,Heather Lynette Sinclair,47,0,0,0,47
+Kent,003-002,House of Delegates,36,DEM,Keirien Taylor,44,0,0,0,44
+Kent,003-002,House of Delegates,36,DEM,Michael Ian Welker,45,0,0,0,45
+Kent,003-002,House of Delegates,36,DEM,Crystal Woodward,43,0,0,0,43
+Kent,003-002,County Commissioner,,DEM,Ron Fithian,39,0,0,0,39
+Kent,003-002,County Commissioner,,DEM,William Pickrum,46,0,0,0,46
+Kent,003-002,County Commissioner,,DEM,Thomas F. Timberman,43,0,0,0,43
+Kent,003-002,Judge of the Circuit Court,2,DEM,Harris Murphy,50,0,0,0,50
+Kent,003-002,State's Attorney,,DEM,Bryan DiGregory,33,0,0,0,33
+Kent,003-002,State's Attorney,,DEM,Andrew C. Meehan,30,0,0,0,30
+Kent,003-002,Clerk Circuit Court,,DEM,Mark L. Mumford,59,0,0,0,59
+Kent,003-002,Register of Wills,,DEM,Kristi Osborn,52,0,0,0,52
+Kent,003-002,Judge Orphans Court,,DEM,"Elroy G. Boyer, Jr.",45,0,0,0,45
+Kent,003-002,Judge Orphans Court,,DEM,Allan Schauber,43,0,0,0,43
+Kent,003-002,DEM Cent Comm Female,,DEM,Sandra H. Bjork,43,0,0,0,43
+Kent,003-002,DEM Cent Comm Female,,DEM,Airlee Ringgold Johnson,48,0,0,0,48
+Kent,003-002,DEM Cent Comm Female,,DEM,Nancy I. Smith,41,0,0,0,41
+Kent,003-002,DEM Cent Comm Female,,DEM,Pamela L. White,41,0,0,0,41
+Kent,003-002,DEM Cent Comm Male,,DEM,"John T. Carroll, Jr.",32,0,0,0,32
+Kent,003-002,DEM Cent Comm Male,,DEM,Brian Clothier,19,0,0,0,19
+Kent,003-002,DEM Cent Comm Male,,DEM,Justinian Dispenza,23,0,0,0,23
+Kent,003-002,DEM Cent Comm Male,,DEM,Erik T. Gulbrandsen,29,0,0,0,29
+Kent,003-002,DEM Cent Comm Male,,DEM,Thomas Martin,18,0,0,0,18
+Kent,003-002,DEM Cent Comm Male,,DEM,Melvin S. Rapelyea,38,0,0,0,38
+Kent,003-002,DEM Cent Comm Male,,DEM,Matthew D. Walls,26,0,0,0,26
+Kent,003-002,DEM Cent Comm Male,,DEM,David Wharton,24,0,0,0,24
+Kent,004-001,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III",37,0,0,0,37
+Kent,004-001,Governor / Lt. Governor,,DEM,Ralph Jaffe,3,0,0,0,3
+Kent,004-001,Governor / Lt. Governor,,DEM,Ben Jealous,63,0,0,0,63
+Kent,004-001,Governor / Lt. Governor,,DEM,"James Hugh Jones, II",2,0,0,0,2
+Kent,004-001,Governor / Lt. Governor,,DEM,Valerie Ervin,13,0,0,0,13
+Kent,004-001,Governor / Lt. Governor,,DEM,Rich Madaleno,9,0,0,0,9
+Kent,004-001,Governor / Lt. Governor,,DEM,Alec Ross,8,0,0,0,8
+Kent,004-001,Governor / Lt. Governor,,DEM,Jim Shea,21,0,0,0,21
+Kent,004-001,Governor / Lt. Governor,,DEM,Krish O'Mara Vignarajah,28,0,0,0,28
+Kent,004-001,Comptroller,,DEM,Peter Franchot,165,0,0,0,165
+Kent,004-001,Attorney General,,DEM,Brian E. Frosh,159,0,0,0,159
+Kent,004-001,U.S. Senator,,DEM,Ben Cardin,169,0,0,0,169
+Kent,004-001,U.S. Senator,,DEM,Erik Jetmir,1,0,0,0,1
+Kent,004-001,U.S. Senator,,DEM,Chelsea Manning,10,0,0,0,10
+Kent,004-001,U.S. Senator,,DEM,Marcia H. Morgan,1,0,0,0,1
+Kent,004-001,U.S. Senator,,DEM,Jerome Jerry Segal,4,0,0,0,4
+Kent,004-001,U.S. Senator,,DEM,Richard Rikki Vaughn,2,0,0,0,2
+Kent,004-001,U.S. Senator,,DEM,Debbie Rica Wilson,6,0,0,0,6
+Kent,004-001,U.S. Senator,,DEM,Lih Young,6,0,0,0,6
+Kent,004-001,Representative in Congress,1,DEM,Michael Brown,17,0,0,0,17
+Kent,004-001,Representative in Congress,1,DEM,Jesse Colvin,125,0,0,0,125
+Kent,004-001,Representative in Congress,1,DEM,Allison Galbraith,27,0,0,0,27
+Kent,004-001,Representative in Congress,1,DEM,Erik Lane,0,0,0,0,0
+Kent,004-001,Representative in Congress,1,DEM,Michael Pullen,19,0,0,0,19
+Kent,004-001,Representative in Congress,1,DEM,Steve Worton,4,0,0,0,4
+Kent,004-001,State Senator,36,DEM,Heather Lynette Sinclair,143,0,0,0,143
+Kent,004-001,House of Delegates,36,DEM,Keirien Taylor,115,0,0,0,115
+Kent,004-001,House of Delegates,36,DEM,Michael Ian Welker,104,0,0,0,104
+Kent,004-001,House of Delegates,36,DEM,Crystal Woodward,109,0,0,0,109
+Kent,004-001,County Commissioner,,DEM,Ron Fithian,116,0,0,0,116
+Kent,004-001,County Commissioner,,DEM,William Pickrum,125,0,0,0,125
+Kent,004-001,County Commissioner,,DEM,Thomas F. Timberman,120,0,0,0,120
+Kent,004-001,Judge of the Circuit Court,2,DEM,Harris Murphy,140,0,0,0,140
+Kent,004-001,State's Attorney,,DEM,Bryan DiGregory,120,0,0,0,120
+Kent,004-001,State's Attorney,,DEM,Andrew C. Meehan,78,0,0,0,78
+Kent,004-001,Clerk Circuit Court,,DEM,Mark L. Mumford,166,0,0,0,166
+Kent,004-001,Register of Wills,,DEM,Kristi Osborn,146,0,0,0,146
+Kent,004-001,Judge Orphans Court,,DEM,"Elroy G. Boyer, Jr.",138,0,0,0,138
+Kent,004-001,Judge Orphans Court,,DEM,Allan Schauber,128,0,0,0,128
+Kent,004-001,DEM Cent Comm Female,,DEM,Sandra H. Bjork,125,0,0,0,125
+Kent,004-001,DEM Cent Comm Female,,DEM,Airlee Ringgold Johnson,124,0,0,0,124
+Kent,004-001,DEM Cent Comm Female,,DEM,Nancy I. Smith,103,0,0,0,103
+Kent,004-001,DEM Cent Comm Female,,DEM,Pamela L. White,104,0,0,0,104
+Kent,004-001,DEM Cent Comm Male,,DEM,"John T. Carroll, Jr.",71,0,0,0,71
+Kent,004-001,DEM Cent Comm Male,,DEM,Brian Clothier,52,0,0,0,52
+Kent,004-001,DEM Cent Comm Male,,DEM,Justinian Dispenza,41,0,0,0,41
+Kent,004-001,DEM Cent Comm Male,,DEM,Erik T. Gulbrandsen,83,0,0,0,83
+Kent,004-001,DEM Cent Comm Male,,DEM,Thomas Martin,62,0,0,0,62
+Kent,004-001,DEM Cent Comm Male,,DEM,Melvin S. Rapelyea,71,0,0,0,71
+Kent,004-001,DEM Cent Comm Male,,DEM,Matthew D. Walls,39,0,0,0,39
+Kent,004-001,DEM Cent Comm Male,,DEM,David Wharton,45,0,0,0,45
+Kent,004-002,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III",23,0,0,0,23
+Kent,004-002,Governor / Lt. Governor,,DEM,Ralph Jaffe,4,0,0,0,4
+Kent,004-002,Governor / Lt. Governor,,DEM,Ben Jealous,45,0,0,0,45
+Kent,004-002,Governor / Lt. Governor,,DEM,"James Hugh Jones, II",5,0,0,0,5
+Kent,004-002,Governor / Lt. Governor,,DEM,Valerie Ervin,4,0,0,0,4
+Kent,004-002,Governor / Lt. Governor,,DEM,Rich Madaleno,5,0,0,0,5
+Kent,004-002,Governor / Lt. Governor,,DEM,Alec Ross,0,0,0,0,0
+Kent,004-002,Governor / Lt. Governor,,DEM,Jim Shea,5,0,0,0,5
+Kent,004-002,Governor / Lt. Governor,,DEM,Krish O'Mara Vignarajah,20,0,0,0,20
+Kent,004-002,Comptroller,,DEM,Peter Franchot,95,0,0,0,95
+Kent,004-002,Attorney General,,DEM,Brian E. Frosh,96,0,0,0,96
+Kent,004-002,U.S. Senator,,DEM,Ben Cardin,89,0,0,0,89
+Kent,004-002,U.S. Senator,,DEM,Erik Jetmir,4,0,0,0,4
+Kent,004-002,U.S. Senator,,DEM,Chelsea Manning,3,0,0,0,3
+Kent,004-002,U.S. Senator,,DEM,Marcia H. Morgan,4,0,0,0,4
+Kent,004-002,U.S. Senator,,DEM,Jerome Jerry Segal,4,0,0,0,4
+Kent,004-002,U.S. Senator,,DEM,Richard Rikki Vaughn,3,0,0,0,3
+Kent,004-002,U.S. Senator,,DEM,Debbie Rica Wilson,4,0,0,0,4
+Kent,004-002,U.S. Senator,,DEM,Lih Young,3,0,0,0,3
+Kent,004-002,Representative in Congress,1,DEM,Michael Brown,21,0,0,0,21
+Kent,004-002,Representative in Congress,1,DEM,Jesse Colvin,62,0,0,0,62
+Kent,004-002,Representative in Congress,1,DEM,Allison Galbraith,16,0,0,0,16
+Kent,004-002,Representative in Congress,1,DEM,Erik Lane,1,0,0,0,1
+Kent,004-002,Representative in Congress,1,DEM,Michael Pullen,4,0,0,0,4
+Kent,004-002,Representative in Congress,1,DEM,Steve Worton,7,0,0,0,7
+Kent,004-002,State Senator,36,DEM,Heather Lynette Sinclair,88,0,0,0,88
+Kent,004-002,House of Delegates,36,DEM,Keirien Taylor,80,0,0,0,80
+Kent,004-002,House of Delegates,36,DEM,Michael Ian Welker,76,0,0,0,76
+Kent,004-002,House of Delegates,36,DEM,Crystal Woodward,76,0,0,0,76
+Kent,004-002,County Commissioner,,DEM,Ron Fithian,68,0,0,0,68
+Kent,004-002,County Commissioner,,DEM,William Pickrum,75,0,0,0,75
+Kent,004-002,County Commissioner,,DEM,Thomas F. Timberman,65,0,0,0,65
+Kent,004-002,Judge of the Circuit Court,2,DEM,Harris Murphy,96,0,0,0,96
+Kent,004-002,State's Attorney,,DEM,Bryan DiGregory,69,0,0,0,69
+Kent,004-002,State's Attorney,,DEM,Andrew C. Meehan,44,0,0,0,44
+Kent,004-002,Clerk Circuit Court,,DEM,Mark L. Mumford,101,0,0,0,101
+Kent,004-002,Register of Wills,,DEM,Kristi Osborn,96,0,0,0,96
+Kent,004-002,Judge Orphans Court,,DEM,"Elroy G. Boyer, Jr.",84,0,0,0,84
+Kent,004-002,Judge Orphans Court,,DEM,Allan Schauber,68,0,0,0,68
+Kent,004-002,DEM Cent Comm Female,,DEM,Sandra H. Bjork,69,0,0,0,69
+Kent,004-002,DEM Cent Comm Female,,DEM,Airlee Ringgold Johnson,80,0,0,0,80
+Kent,004-002,DEM Cent Comm Female,,DEM,Nancy I. Smith,60,0,0,0,60
+Kent,004-002,DEM Cent Comm Female,,DEM,Pamela L. White,61,0,0,0,61
+Kent,004-002,DEM Cent Comm Male,,DEM,"John T. Carroll, Jr.",46,0,0,0,46
+Kent,004-002,DEM Cent Comm Male,,DEM,Brian Clothier,38,0,0,0,38
+Kent,004-002,DEM Cent Comm Male,,DEM,Justinian Dispenza,29,0,0,0,29
+Kent,004-002,DEM Cent Comm Male,,DEM,Erik T. Gulbrandsen,47,0,0,0,47
+Kent,004-002,DEM Cent Comm Male,,DEM,Thomas Martin,32,0,0,0,32
+Kent,004-002,DEM Cent Comm Male,,DEM,Melvin S. Rapelyea,39,0,0,0,39
+Kent,004-002,DEM Cent Comm Male,,DEM,Matthew D. Walls,30,0,0,0,30
+Kent,004-002,DEM Cent Comm Male,,DEM,David Wharton,34,0,0,0,34
+Kent,005-001,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III",27,0,0,0,27
+Kent,005-001,Governor / Lt. Governor,,DEM,Ralph Jaffe,4,0,0,0,4
+Kent,005-001,Governor / Lt. Governor,,DEM,Ben Jealous,59,0,0,0,59
+Kent,005-001,Governor / Lt. Governor,,DEM,"James Hugh Jones, II",1,0,0,0,1
+Kent,005-001,Governor / Lt. Governor,,DEM,Valerie Ervin,7,0,0,0,7
+Kent,005-001,Governor / Lt. Governor,,DEM,Rich Madaleno,4,0,0,0,4
+Kent,005-001,Governor / Lt. Governor,,DEM,Alec Ross,4,0,0,0,4
+Kent,005-001,Governor / Lt. Governor,,DEM,Jim Shea,32,0,0,0,32
+Kent,005-001,Governor / Lt. Governor,,DEM,Krish O'Mara Vignarajah,19,0,0,0,19
+Kent,005-001,Comptroller,,DEM,Peter Franchot,150,0,0,0,150
+Kent,005-001,Attorney General,,DEM,Brian E. Frosh,138,0,0,0,138
+Kent,005-001,U.S. Senator,,DEM,Ben Cardin,134,0,0,0,134
+Kent,005-001,U.S. Senator,,DEM,Erik Jetmir,3,0,0,0,3
+Kent,005-001,U.S. Senator,,DEM,Chelsea Manning,9,0,0,0,9
+Kent,005-001,U.S. Senator,,DEM,Marcia H. Morgan,7,0,0,0,7
+Kent,005-001,U.S. Senator,,DEM,Jerome Jerry Segal,5,0,0,0,5
+Kent,005-001,U.S. Senator,,DEM,Richard Rikki Vaughn,2,0,0,0,2
+Kent,005-001,U.S. Senator,,DEM,Debbie Rica Wilson,7,0,0,0,7
+Kent,005-001,U.S. Senator,,DEM,Lih Young,7,0,0,0,7
+Kent,005-001,Representative in Congress,1,DEM,Michael Brown,27,0,0,0,27
+Kent,005-001,Representative in Congress,1,DEM,Jesse Colvin,57,0,0,0,57
+Kent,005-001,Representative in Congress,1,DEM,Allison Galbraith,36,0,0,0,36
+Kent,005-001,Representative in Congress,1,DEM,Erik Lane,7,0,0,0,7
+Kent,005-001,Representative in Congress,1,DEM,Michael Pullen,20,0,0,0,20
+Kent,005-001,Representative in Congress,1,DEM,Steve Worton,13,0,0,0,13
+Kent,005-001,State Senator,36,DEM,Heather Lynette Sinclair,127,0,0,0,127
+Kent,005-001,House of Delegates,36,DEM,Keirien Taylor,114,0,0,0,114
+Kent,005-001,House of Delegates,36,DEM,Michael Ian Welker,112,0,0,0,112
+Kent,005-001,House of Delegates,36,DEM,Crystal Woodward,112,0,0,0,112
+Kent,005-001,County Commissioner,,DEM,Ron Fithian,132,0,0,0,132
+Kent,005-001,County Commissioner,,DEM,William Pickrum,95,0,0,0,95
+Kent,005-001,County Commissioner,,DEM,Thomas F. Timberman,100,0,0,0,100
+Kent,005-001,Judge of the Circuit Court,2,DEM,Harris Murphy,131,0,0,0,131
+Kent,005-001,State's Attorney,,DEM,Bryan DiGregory,94,0,0,0,94
+Kent,005-001,State's Attorney,,DEM,Andrew C. Meehan,71,0,0,0,71
+Kent,005-001,Clerk Circuit Court,,DEM,Mark L. Mumford,155,0,0,0,155
+Kent,005-001,Register of Wills,,DEM,Kristi Osborn,147,0,0,0,147
+Kent,005-001,Judge Orphans Court,,DEM,"Elroy G. Boyer, Jr.",138,0,0,0,138
+Kent,005-001,Judge Orphans Court,,DEM,Allan Schauber,108,0,0,0,108
+Kent,005-001,DEM Cent Comm Female,,DEM,Sandra H. Bjork,99,0,0,0,99
+Kent,005-001,DEM Cent Comm Female,,DEM,Airlee Ringgold Johnson,109,0,0,0,109
+Kent,005-001,DEM Cent Comm Female,,DEM,Nancy I. Smith,98,0,0,0,98
+Kent,005-001,DEM Cent Comm Female,,DEM,Pamela L. White,90,0,0,0,90
+Kent,005-001,DEM Cent Comm Male,,DEM,"John T. Carroll, Jr.",90,0,0,0,90
+Kent,005-001,DEM Cent Comm Male,,DEM,Brian Clothier,77,0,0,0,77
+Kent,005-001,DEM Cent Comm Male,,DEM,Justinian Dispenza,36,0,0,0,36
+Kent,005-001,DEM Cent Comm Male,,DEM,Erik T. Gulbrandsen,63,0,0,0,63
+Kent,005-001,DEM Cent Comm Male,,DEM,Thomas Martin,53,0,0,0,53
+Kent,005-001,DEM Cent Comm Male,,DEM,Melvin S. Rapelyea,42,0,0,0,42
+Kent,005-001,DEM Cent Comm Male,,DEM,Matthew D. Walls,47,0,0,0,47
+Kent,005-001,DEM Cent Comm Male,,DEM,David Wharton,64,0,0,0,64
+Kent,006-001,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III",9,0,0,0,9
+Kent,006-001,Governor / Lt. Governor,,DEM,Ralph Jaffe,1,0,0,0,1
+Kent,006-001,Governor / Lt. Governor,,DEM,Ben Jealous,35,0,0,0,35
+Kent,006-001,Governor / Lt. Governor,,DEM,"James Hugh Jones, II",1,0,0,0,1
+Kent,006-001,Governor / Lt. Governor,,DEM,Valerie Ervin,5,0,0,0,5
+Kent,006-001,Governor / Lt. Governor,,DEM,Rich Madaleno,1,0,0,0,1
+Kent,006-001,Governor / Lt. Governor,,DEM,Alec Ross,5,0,0,0,5
+Kent,006-001,Governor / Lt. Governor,,DEM,Jim Shea,11,0,0,0,11
+Kent,006-001,Governor / Lt. Governor,,DEM,Krish O'Mara Vignarajah,11,0,0,0,11
+Kent,006-001,Comptroller,,DEM,Peter Franchot,69,0,0,0,69
+Kent,006-001,Attorney General,,DEM,Brian E. Frosh,65,0,0,0,65
+Kent,006-001,U.S. Senator,,DEM,Ben Cardin,67,0,0,0,67
+Kent,006-001,U.S. Senator,,DEM,Erik Jetmir,0,0,0,0,0
+Kent,006-001,U.S. Senator,,DEM,Chelsea Manning,4,0,0,0,4
+Kent,006-001,U.S. Senator,,DEM,Marcia H. Morgan,3,0,0,0,3
+Kent,006-001,U.S. Senator,,DEM,Jerome Jerry Segal,1,0,0,0,1
+Kent,006-001,U.S. Senator,,DEM,Richard Rikki Vaughn,0,0,0,0,0
+Kent,006-001,U.S. Senator,,DEM,Debbie Rica Wilson,4,0,0,0,4
+Kent,006-001,U.S. Senator,,DEM,Lih Young,2,0,0,0,2
+Kent,006-001,Representative in Congress,1,DEM,Michael Brown,11,0,0,0,11
+Kent,006-001,Representative in Congress,1,DEM,Jesse Colvin,35,0,0,0,35
+Kent,006-001,Representative in Congress,1,DEM,Allison Galbraith,18,0,0,0,18
+Kent,006-001,Representative in Congress,1,DEM,Erik Lane,0,0,0,0,0
+Kent,006-001,Representative in Congress,1,DEM,Michael Pullen,6,0,0,0,6
+Kent,006-001,Representative in Congress,1,DEM,Steve Worton,6,0,0,0,6
+Kent,006-001,State Senator,36,DEM,Heather Lynette Sinclair,60,0,0,0,60
+Kent,006-001,House of Delegates,36,DEM,Keirien Taylor,52,0,0,0,52
+Kent,006-001,House of Delegates,36,DEM,Michael Ian Welker,52,0,0,0,52
+Kent,006-001,House of Delegates,36,DEM,Crystal Woodward,54,0,0,0,54
+Kent,006-001,County Commissioner,,DEM,Ron Fithian,50,0,0,0,50
+Kent,006-001,County Commissioner,,DEM,William Pickrum,54,0,0,0,54
+Kent,006-001,County Commissioner,,DEM,Thomas F. Timberman,51,0,0,0,51
+Kent,006-001,Judge of the Circuit Court,2,DEM,Harris Murphy,65,0,0,0,65
+Kent,006-001,State's Attorney,,DEM,Bryan DiGregory,43,0,0,0,43
+Kent,006-001,State's Attorney,,DEM,Andrew C. Meehan,40,0,0,0,40
+Kent,006-001,Clerk Circuit Court,,DEM,Mark L. Mumford,69,0,0,0,69
+Kent,006-001,Register of Wills,,DEM,Kristi Osborn,67,0,0,0,67
+Kent,006-001,Judge Orphans Court,,DEM,"Elroy G. Boyer, Jr.",59,0,0,0,59
+Kent,006-001,Judge Orphans Court,,DEM,Allan Schauber,45,0,0,0,45
+Kent,006-001,DEM Cent Comm Female,,DEM,Sandra H. Bjork,38,0,0,0,38
+Kent,006-001,DEM Cent Comm Female,,DEM,Airlee Ringgold Johnson,48,0,0,0,48
+Kent,006-001,DEM Cent Comm Female,,DEM,Nancy I. Smith,35,0,0,0,35
+Kent,006-001,DEM Cent Comm Female,,DEM,Pamela L. White,33,0,0,0,33
+Kent,006-001,DEM Cent Comm Male,,DEM,"John T. Carroll, Jr.",38,0,0,0,38
+Kent,006-001,DEM Cent Comm Male,,DEM,Brian Clothier,39,0,0,0,39
+Kent,006-001,DEM Cent Comm Male,,DEM,Justinian Dispenza,17,0,0,0,17
+Kent,006-001,DEM Cent Comm Male,,DEM,Erik T. Gulbrandsen,43,0,0,0,43
+Kent,006-001,DEM Cent Comm Male,,DEM,Thomas Martin,21,0,0,0,21
+Kent,006-001,DEM Cent Comm Male,,DEM,Melvin S. Rapelyea,20,0,0,0,20
+Kent,006-001,DEM Cent Comm Male,,DEM,Matthew D. Walls,17,0,0,0,17
+Kent,006-001,DEM Cent Comm Male,,DEM,David Wharton,20,0,0,0,20
+Kent,007-001,Governor / Lt. Governor,,DEM,"Rushern L. Baker, III",16,0,0,0,16
+Kent,007-001,Governor / Lt. Governor,,DEM,Ralph Jaffe,0,0,0,0,0
+Kent,007-001,Governor / Lt. Governor,,DEM,Ben Jealous,47,0,0,0,47
+Kent,007-001,Governor / Lt. Governor,,DEM,"James Hugh Jones, II",0,0,0,0,0
+Kent,007-001,Governor / Lt. Governor,,DEM,Valerie Ervin,4,0,0,0,4
+Kent,007-001,Governor / Lt. Governor,,DEM,Rich Madaleno,1,0,0,0,1
+Kent,007-001,Governor / Lt. Governor,,DEM,Alec Ross,5,0,0,0,5
+Kent,007-001,Governor / Lt. Governor,,DEM,Jim Shea,8,0,0,0,8
+Kent,007-001,Governor / Lt. Governor,,DEM,Krish O'Mara Vignarajah,20,0,0,0,20
+Kent,007-001,Comptroller,,DEM,Peter Franchot,87,0,0,0,87
+Kent,007-001,Attorney General,,DEM,Brian E. Frosh,87,0,0,0,87
+Kent,007-001,U.S. Senator,,DEM,Ben Cardin,82,0,0,0,82
+Kent,007-001,U.S. Senator,,DEM,Erik Jetmir,1,0,0,0,1
+Kent,007-001,U.S. Senator,,DEM,Chelsea Manning,10,0,0,0,10
+Kent,007-001,U.S. Senator,,DEM,Marcia H. Morgan,2,0,0,0,2
+Kent,007-001,U.S. Senator,,DEM,Jerome Jerry Segal,2,0,0,0,2
+Kent,007-001,U.S. Senator,,DEM,Richard Rikki Vaughn,4,0,0,0,4
+Kent,007-001,U.S. Senator,,DEM,Debbie Rica Wilson,1,0,0,0,1
+Kent,007-001,U.S. Senator,,DEM,Lih Young,2,0,0,0,2
+Kent,007-001,Representative in Congress,1,DEM,Michael Brown,6,0,0,0,6
+Kent,007-001,Representative in Congress,1,DEM,Jesse Colvin,65,0,0,0,65
+Kent,007-001,Representative in Congress,1,DEM,Allison Galbraith,14,0,0,0,14
+Kent,007-001,Representative in Congress,1,DEM,Erik Lane,1,0,0,0,1
+Kent,007-001,Representative in Congress,1,DEM,Michael Pullen,12,0,0,0,12
+Kent,007-001,Representative in Congress,1,DEM,Steve Worton,4,0,0,0,4
+Kent,007-001,State Senator,36,DEM,Heather Lynette Sinclair,80,0,0,0,80
+Kent,007-001,House of Delegates,36,DEM,Keirien Taylor,68,0,0,0,68
+Kent,007-001,House of Delegates,36,DEM,Michael Ian Welker,63,0,0,0,63
+Kent,007-001,House of Delegates,36,DEM,Crystal Woodward,61,0,0,0,61
+Kent,007-001,County Commissioner,,DEM,Ron Fithian,70,0,0,0,70
+Kent,007-001,County Commissioner,,DEM,William Pickrum,76,0,0,0,76
+Kent,007-001,County Commissioner,,DEM,Thomas F. Timberman,80,0,0,0,80
+Kent,007-001,Judge of the Circuit Court,2,DEM,Harris Murphy,80,0,0,0,80
+Kent,007-001,State's Attorney,,DEM,Bryan DiGregory,52,0,0,0,52
+Kent,007-001,State's Attorney,,DEM,Andrew C. Meehan,50,0,0,0,50
+Kent,007-001,Clerk Circuit Court,,DEM,Mark L. Mumford,95,0,0,0,95
+Kent,007-001,Register of Wills,,DEM,Kristi Osborn,83,0,0,0,83
+Kent,007-001,Judge Orphans Court,,DEM,"Elroy G. Boyer, Jr.",82,0,0,0,82
+Kent,007-001,Judge Orphans Court,,DEM,Allan Schauber,73,0,0,0,73
+Kent,007-001,DEM Cent Comm Female,,DEM,Sandra H. Bjork,74,0,0,0,74
+Kent,007-001,DEM Cent Comm Female,,DEM,Airlee Ringgold Johnson,81,0,0,0,81
+Kent,007-001,DEM Cent Comm Female,,DEM,Nancy I. Smith,64,0,0,0,64
+Kent,007-001,DEM Cent Comm Female,,DEM,Pamela L. White,65,0,0,0,65
+Kent,007-001,DEM Cent Comm Male,,DEM,"John T. Carroll, Jr.",50,0,0,0,50
+Kent,007-001,DEM Cent Comm Male,,DEM,Brian Clothier,43,0,0,0,43
+Kent,007-001,DEM Cent Comm Male,,DEM,Justinian Dispenza,24,0,0,0,24
+Kent,007-001,DEM Cent Comm Male,,DEM,Erik T. Gulbrandsen,55,0,0,0,55
+Kent,007-001,DEM Cent Comm Male,,DEM,Thomas Martin,41,0,0,0,41
+Kent,007-001,DEM Cent Comm Male,,DEM,Melvin S. Rapelyea,49,0,0,0,49
+Kent,007-001,DEM Cent Comm Male,,DEM,Matthew D. Walls,21,0,0,0,21
+Kent,007-001,DEM Cent Comm Male,,DEM,David Wharton,32,0,0,0,32
+Kent,001-001,Governor / Lt. Governor,,REP,Larry Hogan,104,0,0,0,104
+Kent,001-001,Comptroller,,REP,Anjali Reed Phukan,75,0,0,0,75
+Kent,001-001,Attorney General,,REP,Craig Wolf,77,0,0,0,77
+Kent,001-001,U.S. Senator,,REP,Tony Campbell,26,0,0,0,26
+Kent,001-001,U.S. Senator,,REP,Chris Chaffee,21,0,0,0,21
+Kent,001-001,U.S. Senator,,REP,Evan M. Cronhardt,1,0,0,0,1
+Kent,001-001,U.S. Senator,,REP,Nnabu Eze,1,0,0,0,1
+Kent,001-001,U.S. Senator,,REP,John R. Graziani,4,0,0,0,4
+Kent,001-001,U.S. Senator,,REP,Christina J. Grigorian,13,0,0,0,13
+Kent,001-001,U.S. Senator,,REP,Albert Binyahmin Howard,2,0,0,0,2
+Kent,001-001,U.S. Senator,,REP,Bill Krehnbrink,5,0,0,0,5
+Kent,001-001,U.S. Senator,,REP,"Gerald I. Smith, Jr.",3,0,0,0,3
+Kent,001-001,U.S. Senator,,REP,Blaine Taylor,3,0,0,0,3
+Kent,001-001,U.S. Senator,,REP,Brian Charles Vaeth,2,0,0,0,2
+Kent,001-001,Representative in Congress,1,REP,Martin Elborn,13,0,0,0,13
+Kent,001-001,Representative in Congress,1,REP,Andy Harris,87,0,0,0,87
+Kent,001-001,Representative in Congress,1,REP,Lamont Taylor,2,0,0,0,2
+Kent,001-001,State Senator,36,REP,"Stephen S. Hershey, Jr.",88,0,0,0,88
+Kent,001-001,House of Delegates,36,REP,Jeff Ghrist,45,0,0,0,45
+Kent,001-001,House of Delegates,36,REP,"Michael D. Smigiel, Jr.",28,0,0,0,28
+Kent,001-001,House of Delegates,36,REP,Jay A. Jacobs,97,0,0,0,97
+Kent,001-001,House of Delegates,36,REP,Steven James Arentz,41,0,0,0,41
+Kent,001-001,House of Delegates,36,REP,Rick Bowers,15,0,0,0,15
+Kent,001-001,House of Delegates,36,REP,Wick Dudley,25,0,0,0,25
+Kent,001-001,County Commissioner,,REP,Aaron Bramble,43,0,0,0,43
+Kent,001-001,County Commissioner,,REP,Bob Jacob,72,0,0,0,72
+Kent,001-001,County Commissioner,,REP,Jim Luff,38,0,0,0,38
+Kent,001-001,County Commissioner,,REP,Tom Mason,52,0,0,0,52
+Kent,001-001,County Commissioner,,REP,William Short,43,0,0,0,43
+Kent,001-001,Judge of the Circuit Court,2,REP,Harris Murphy,88,0,0,0,88
+Kent,001-001,State's Attorney,,REP,Robert H. Strong,75,0,0,0,75
+Kent,001-001,Judge Orphans Court,,REP,Elizabeth Betty Carroll,70,0,0,0,70
+Kent,001-001,Judge Orphans Court,,REP,Amy L. Nickerson,70,0,0,0,70
+Kent,001-001,Sheriff,,REP,John F. Price,85,0,0,0,85
+Kent,001-001,REP Cent Committee,,REP,Tatiana Croissette,44,0,0,0,44
+Kent,001-001,REP Cent Committee,,REP,Kyle Durham,69,0,0,0,69
+Kent,001-001,REP Cent Committee,,REP,James Gillman,51,0,0,0,51
+Kent,001-001,REP Cent Committee,,REP,George C. Jones,59,0,0,0,59
+Kent,001-002,Governor / Lt. Governor,,REP,Larry Hogan,145,0,0,0,145
+Kent,001-002,Comptroller,,REP,Anjali Reed Phukan,108,0,0,0,108
+Kent,001-002,Attorney General,,REP,Craig Wolf,121,0,0,0,121
+Kent,001-002,U.S. Senator,,REP,Tony Campbell,33,0,0,0,33
+Kent,001-002,U.S. Senator,,REP,Chris Chaffee,30,0,0,0,30
+Kent,001-002,U.S. Senator,,REP,Evan M. Cronhardt,3,0,0,0,3
+Kent,001-002,U.S. Senator,,REP,Nnabu Eze,0,0,0,0,0
+Kent,001-002,U.S. Senator,,REP,John R. Graziani,8,0,0,0,8
+Kent,001-002,U.S. Senator,,REP,Christina J. Grigorian,17,0,0,0,17
+Kent,001-002,U.S. Senator,,REP,Albert Binyahmin Howard,3,0,0,0,3
+Kent,001-002,U.S. Senator,,REP,Bill Krehnbrink,2,0,0,0,2
+Kent,001-002,U.S. Senator,,REP,"Gerald I. Smith, Jr.",6,0,0,0,6
+Kent,001-002,U.S. Senator,,REP,Blaine Taylor,2,0,0,0,2
+Kent,001-002,U.S. Senator,,REP,Brian Charles Vaeth,6,0,0,0,6
+Kent,001-002,Representative in Congress,1,REP,Martin Elborn,22,0,0,0,22
+Kent,001-002,Representative in Congress,1,REP,Andy Harris,113,0,0,0,113
+Kent,001-002,Representative in Congress,1,REP,Lamont Taylor,10,0,0,0,10
+Kent,001-002,State Senator,36,REP,"Stephen S. Hershey, Jr.",133,0,0,0,133
+Kent,001-002,House of Delegates,36,REP,Jeff Ghrist,65,0,0,0,65
+Kent,001-002,House of Delegates,36,REP,"Michael D. Smigiel, Jr.",45,0,0,0,45
+Kent,001-002,House of Delegates,36,REP,Jay A. Jacobs,128,0,0,0,128
+Kent,001-002,House of Delegates,36,REP,Steven James Arentz,70,0,0,0,70
+Kent,001-002,House of Delegates,36,REP,Rick Bowers,21,0,0,0,21
+Kent,001-002,House of Delegates,36,REP,Wick Dudley,25,0,0,0,25
+Kent,001-002,County Commissioner,,REP,Aaron Bramble,57,0,0,0,57
+Kent,001-002,County Commissioner,,REP,Bob Jacob,78,0,0,0,78
+Kent,001-002,County Commissioner,,REP,Jim Luff,55,0,0,0,55
+Kent,001-002,County Commissioner,,REP,Tom Mason,50,0,0,0,50
+Kent,001-002,County Commissioner,,REP,William Short,73,0,0,0,73
+Kent,001-002,Judge of the Circuit Court,2,REP,Harris Murphy,116,0,0,0,116
+Kent,001-002,State's Attorney,,REP,Robert H. Strong,106,0,0,0,106
+Kent,001-002,Judge Orphans Court,,REP,Elizabeth Betty Carroll,117,0,0,0,117
+Kent,001-002,Judge Orphans Court,,REP,Amy L. Nickerson,89,0,0,0,89
+Kent,001-002,Sheriff,,REP,John F. Price,119,0,0,0,119
+Kent,001-002,REP Cent Committee,,REP,Tatiana Croissette,80,0,0,0,80
+Kent,001-002,REP Cent Committee,,REP,Kyle Durham,94,0,0,0,94
+Kent,001-002,REP Cent Committee,,REP,James Gillman,85,0,0,0,85
+Kent,001-002,REP Cent Committee,,REP,George C. Jones,92,0,0,0,92
+Kent,002-001,Governor / Lt. Governor,,REP,Larry Hogan,121,0,0,0,121
+Kent,002-001,Comptroller,,REP,Anjali Reed Phukan,75,0,0,0,75
+Kent,002-001,Attorney General,,REP,Craig Wolf,85,0,0,0,85
+Kent,002-001,U.S. Senator,,REP,Tony Campbell,21,0,0,0,21
+Kent,002-001,U.S. Senator,,REP,Chris Chaffee,20,0,0,0,20
+Kent,002-001,U.S. Senator,,REP,Evan M. Cronhardt,3,0,0,0,3
+Kent,002-001,U.S. Senator,,REP,Nnabu Eze,2,0,0,0,2
+Kent,002-001,U.S. Senator,,REP,John R. Graziani,3,0,0,0,3
+Kent,002-001,U.S. Senator,,REP,Christina J. Grigorian,16,0,0,0,16
+Kent,002-001,U.S. Senator,,REP,Albert Binyahmin Howard,0,0,0,0,0
+Kent,002-001,U.S. Senator,,REP,Bill Krehnbrink,3,0,0,0,3
+Kent,002-001,U.S. Senator,,REP,"Gerald I. Smith, Jr.",3,0,0,0,3
+Kent,002-001,U.S. Senator,,REP,Blaine Taylor,3,0,0,0,3
+Kent,002-001,U.S. Senator,,REP,Brian Charles Vaeth,2,0,0,0,2
+Kent,002-001,Representative in Congress,1,REP,Martin Elborn,13,0,0,0,13
+Kent,002-001,Representative in Congress,1,REP,Andy Harris,102,0,0,0,102
+Kent,002-001,Representative in Congress,1,REP,Lamont Taylor,6,0,0,0,6
+Kent,002-001,State Senator,36,REP,"Stephen S. Hershey, Jr.",102,0,0,0,102
+Kent,002-001,House of Delegates,36,REP,Jeff Ghrist,64,0,0,0,64
+Kent,002-001,House of Delegates,36,REP,"Michael D. Smigiel, Jr.",38,0,0,0,38
+Kent,002-001,House of Delegates,36,REP,Jay A. Jacobs,118,0,0,0,118
+Kent,002-001,House of Delegates,36,REP,Steven James Arentz,66,0,0,0,66
+Kent,002-001,House of Delegates,36,REP,Rick Bowers,15,0,0,0,15
+Kent,002-001,House of Delegates,36,REP,Wick Dudley,20,0,0,0,20
+Kent,002-001,County Commissioner,,REP,Aaron Bramble,51,0,0,0,51
+Kent,002-001,County Commissioner,,REP,Bob Jacob,62,0,0,0,62
+Kent,002-001,County Commissioner,,REP,Jim Luff,34,0,0,0,34
+Kent,002-001,County Commissioner,,REP,Tom Mason,89,0,0,0,89
+Kent,002-001,County Commissioner,,REP,William Short,78,0,0,0,78
+Kent,002-001,Judge of the Circuit Court,2,REP,Harris Murphy,99,0,0,0,99
+Kent,002-001,State's Attorney,,REP,Robert H. Strong,82,0,0,0,82
+Kent,002-001,Judge Orphans Court,,REP,Elizabeth Betty Carroll,80,0,0,0,80
+Kent,002-001,Judge Orphans Court,,REP,Amy L. Nickerson,74,0,0,0,74
+Kent,002-001,Sheriff,,REP,John F. Price,100,0,0,0,100
+Kent,002-001,REP Cent Committee,,REP,Tatiana Croissette,56,0,0,0,56
+Kent,002-001,REP Cent Committee,,REP,Kyle Durham,69,0,0,0,69
+Kent,002-001,REP Cent Committee,,REP,James Gillman,67,0,0,0,67
+Kent,002-001,REP Cent Committee,,REP,George C. Jones,64,0,0,0,64
+Kent,003-001,Governor / Lt. Governor,,REP,Larry Hogan,149,0,0,0,149
+Kent,003-001,Comptroller,,REP,Anjali Reed Phukan,97,0,0,0,97
+Kent,003-001,Attorney General,,REP,Craig Wolf,112,0,0,0,112
+Kent,003-001,U.S. Senator,,REP,Tony Campbell,36,0,0,0,36
+Kent,003-001,U.S. Senator,,REP,Chris Chaffee,21,0,0,0,21
+Kent,003-001,U.S. Senator,,REP,Evan M. Cronhardt,1,0,0,0,1
+Kent,003-001,U.S. Senator,,REP,Nnabu Eze,1,0,0,0,1
+Kent,003-001,U.S. Senator,,REP,John R. Graziani,7,0,0,0,7
+Kent,003-001,U.S. Senator,,REP,Christina J. Grigorian,29,0,0,0,29
+Kent,003-001,U.S. Senator,,REP,Albert Binyahmin Howard,2,0,0,0,2
+Kent,003-001,U.S. Senator,,REP,Bill Krehnbrink,2,0,0,0,2
+Kent,003-001,U.S. Senator,,REP,"Gerald I. Smith, Jr.",7,0,0,0,7
+Kent,003-001,U.S. Senator,,REP,Blaine Taylor,4,0,0,0,4
+Kent,003-001,U.S. Senator,,REP,Brian Charles Vaeth,3,0,0,0,3
+Kent,003-001,Representative in Congress,1,REP,Martin Elborn,15,0,0,0,15
+Kent,003-001,Representative in Congress,1,REP,Andy Harris,129,0,0,0,129
+Kent,003-001,Representative in Congress,1,REP,Lamont Taylor,5,0,0,0,5
+Kent,003-001,State Senator,36,REP,"Stephen S. Hershey, Jr.",134,0,0,0,134
+Kent,003-001,House of Delegates,36,REP,Jeff Ghrist,71,0,0,0,71
+Kent,003-001,House of Delegates,36,REP,"Michael D. Smigiel, Jr.",33,0,0,0,33
+Kent,003-001,House of Delegates,36,REP,Jay A. Jacobs,148,0,0,0,148
+Kent,003-001,House of Delegates,36,REP,Steven James Arentz,73,0,0,0,73
+Kent,003-001,House of Delegates,36,REP,Rick Bowers,24,0,0,0,24
+Kent,003-001,House of Delegates,36,REP,Wick Dudley,23,0,0,0,23
+Kent,003-001,County Commissioner,,REP,Aaron Bramble,53,0,0,0,53
+Kent,003-001,County Commissioner,,REP,Bob Jacob,89,0,0,0,89
+Kent,003-001,County Commissioner,,REP,Jim Luff,57,0,0,0,57
+Kent,003-001,County Commissioner,,REP,Tom Mason,106,0,0,0,106
+Kent,003-001,County Commissioner,,REP,William Short,71,0,0,0,71
+Kent,003-001,Judge of the Circuit Court,2,REP,Harris Murphy,118,0,0,0,118
+Kent,003-001,State's Attorney,,REP,Robert H. Strong,101,0,0,0,101
+Kent,003-001,Judge Orphans Court,,REP,Elizabeth Betty Carroll,103,0,0,0,103
+Kent,003-001,Judge Orphans Court,,REP,Amy L. Nickerson,110,0,0,0,110
+Kent,003-001,Sheriff,,REP,John F. Price,124,0,0,0,124
+Kent,003-001,REP Cent Committee,,REP,Tatiana Croissette,81,0,0,0,81
+Kent,003-001,REP Cent Committee,,REP,Kyle Durham,86,0,0,0,86
+Kent,003-001,REP Cent Committee,,REP,James Gillman,85,0,0,0,85
+Kent,003-001,REP Cent Committee,,REP,George C. Jones,87,0,0,0,87
+Kent,003-002,Governor / Lt. Governor,,REP,Larry Hogan,65,0,0,0,65
+Kent,003-002,Comptroller,,REP,Anjali Reed Phukan,49,0,0,0,49
+Kent,003-002,Attorney General,,REP,Craig Wolf,58,0,0,0,58
+Kent,003-002,U.S. Senator,,REP,Tony Campbell,19,0,0,0,19
+Kent,003-002,U.S. Senator,,REP,Chris Chaffee,12,0,0,0,12
+Kent,003-002,U.S. Senator,,REP,Evan M. Cronhardt,1,0,0,0,1
+Kent,003-002,U.S. Senator,,REP,Nnabu Eze,1,0,0,0,1
+Kent,003-002,U.S. Senator,,REP,John R. Graziani,5,0,0,0,5
+Kent,003-002,U.S. Senator,,REP,Christina J. Grigorian,12,0,0,0,12
+Kent,003-002,U.S. Senator,,REP,Albert Binyahmin Howard,2,0,0,0,2
+Kent,003-002,U.S. Senator,,REP,Bill Krehnbrink,1,0,0,0,1
+Kent,003-002,U.S. Senator,,REP,"Gerald I. Smith, Jr.",5,0,0,0,5
+Kent,003-002,U.S. Senator,,REP,Blaine Taylor,1,0,0,0,1
+Kent,003-002,U.S. Senator,,REP,Brian Charles Vaeth,2,0,0,0,2
+Kent,003-002,Representative in Congress,1,REP,Martin Elborn,3,0,0,0,3
+Kent,003-002,Representative in Congress,1,REP,Andy Harris,59,0,0,0,59
+Kent,003-002,Representative in Congress,1,REP,Lamont Taylor,2,0,0,0,2
+Kent,003-002,State Senator,36,REP,"Stephen S. Hershey, Jr.",61,0,0,0,61
+Kent,003-002,House of Delegates,36,REP,Jeff Ghrist,39,0,0,0,39
+Kent,003-002,House of Delegates,36,REP,"Michael D. Smigiel, Jr.",20,0,0,0,20
+Kent,003-002,House of Delegates,36,REP,Jay A. Jacobs,61,0,0,0,61
+Kent,003-002,House of Delegates,36,REP,Steven James Arentz,33,0,0,0,33
+Kent,003-002,House of Delegates,36,REP,Rick Bowers,6,0,0,0,6
+Kent,003-002,House of Delegates,36,REP,Wick Dudley,14,0,0,0,14
+Kent,003-002,County Commissioner,,REP,Aaron Bramble,44,0,0,0,44
+Kent,003-002,County Commissioner,,REP,Bob Jacob,34,0,0,0,34
+Kent,003-002,County Commissioner,,REP,Jim Luff,21,0,0,0,21
+Kent,003-002,County Commissioner,,REP,Tom Mason,24,0,0,0,24
+Kent,003-002,County Commissioner,,REP,William Short,41,0,0,0,41
+Kent,003-002,Judge of the Circuit Court,2,REP,Harris Murphy,60,0,0,0,60
+Kent,003-002,State's Attorney,,REP,Robert H. Strong,50,0,0,0,50
+Kent,003-002,Judge Orphans Court,,REP,Elizabeth Betty Carroll,52,0,0,0,52
+Kent,003-002,Judge Orphans Court,,REP,Amy L. Nickerson,51,0,0,0,51
+Kent,003-002,Sheriff,,REP,John F. Price,58,0,0,0,58
+Kent,003-002,REP Cent Committee,,REP,Tatiana Croissette,43,0,0,0,43
+Kent,003-002,REP Cent Committee,,REP,Kyle Durham,45,0,0,0,45
+Kent,003-002,REP Cent Committee,,REP,James Gillman,43,0,0,0,43
+Kent,003-002,REP Cent Committee,,REP,George C. Jones,45,0,0,0,45
+Kent,004-001,Governor / Lt. Governor,,REP,Larry Hogan,100,0,0,0,100
+Kent,004-001,Comptroller,,REP,Anjali Reed Phukan,64,0,0,0,64
+Kent,004-001,Attorney General,,REP,Craig Wolf,72,0,0,0,72
+Kent,004-001,U.S. Senator,,REP,Tony Campbell,21,0,0,0,21
+Kent,004-001,U.S. Senator,,REP,Chris Chaffee,12,0,0,0,12
+Kent,004-001,U.S. Senator,,REP,Evan M. Cronhardt,0,0,0,0,0
+Kent,004-001,U.S. Senator,,REP,Nnabu Eze,0,0,0,0,0
+Kent,004-001,U.S. Senator,,REP,John R. Graziani,1,0,0,0,1
+Kent,004-001,U.S. Senator,,REP,Christina J. Grigorian,15,0,0,0,15
+Kent,004-001,U.S. Senator,,REP,Albert Binyahmin Howard,3,0,0,0,3
+Kent,004-001,U.S. Senator,,REP,Bill Krehnbrink,4,0,0,0,4
+Kent,004-001,U.S. Senator,,REP,"Gerald I. Smith, Jr.",5,0,0,0,5
+Kent,004-001,U.S. Senator,,REP,Blaine Taylor,4,0,0,0,4
+Kent,004-001,U.S. Senator,,REP,Brian Charles Vaeth,3,0,0,0,3
+Kent,004-001,Representative in Congress,1,REP,Martin Elborn,16,0,0,0,16
+Kent,004-001,Representative in Congress,1,REP,Andy Harris,73,0,0,0,73
+Kent,004-001,Representative in Congress,1,REP,Lamont Taylor,4,0,0,0,4
+Kent,004-001,State Senator,36,REP,"Stephen S. Hershey, Jr.",90,0,0,0,90
+Kent,004-001,House of Delegates,36,REP,Jeff Ghrist,48,0,0,0,48
+Kent,004-001,House of Delegates,36,REP,"Michael D. Smigiel, Jr.",22,0,0,0,22
+Kent,004-001,House of Delegates,36,REP,Jay A. Jacobs,95,0,0,0,95
+Kent,004-001,House of Delegates,36,REP,Steven James Arentz,52,0,0,0,52
+Kent,004-001,House of Delegates,36,REP,Rick Bowers,6,0,0,0,6
+Kent,004-001,House of Delegates,36,REP,Wick Dudley,24,0,0,0,24
+Kent,004-001,County Commissioner,,REP,Aaron Bramble,43,0,0,0,43
+Kent,004-001,County Commissioner,,REP,Bob Jacob,45,0,0,0,45
+Kent,004-001,County Commissioner,,REP,Jim Luff,36,0,0,0,36
+Kent,004-001,County Commissioner,,REP,Tom Mason,39,0,0,0,39
+Kent,004-001,County Commissioner,,REP,William Short,56,0,0,0,56
+Kent,004-001,Judge of the Circuit Court,2,REP,Harris Murphy,81,0,0,0,81
+Kent,004-001,State's Attorney,,REP,Robert H. Strong,62,0,0,0,62
+Kent,004-001,Judge Orphans Court,,REP,Elizabeth Betty Carroll,73,0,0,0,73
+Kent,004-001,Judge Orphans Court,,REP,Amy L. Nickerson,69,0,0,0,69
+Kent,004-001,Sheriff,,REP,John F. Price,85,0,0,0,85
+Kent,004-001,REP Cent Committee,,REP,Tatiana Croissette,50,0,0,0,50
+Kent,004-001,REP Cent Committee,,REP,Kyle Durham,58,0,0,0,58
+Kent,004-001,REP Cent Committee,,REP,James Gillman,59,0,0,0,59
+Kent,004-001,REP Cent Committee,,REP,George C. Jones,54,0,0,0,54
+Kent,004-002,Governor / Lt. Governor,,REP,Larry Hogan,72,0,0,0,72
+Kent,004-002,Comptroller,,REP,Anjali Reed Phukan,53,0,0,0,53
+Kent,004-002,Attorney General,,REP,Craig Wolf,57,0,0,0,57
+Kent,004-002,U.S. Senator,,REP,Tony Campbell,13,0,0,0,13
+Kent,004-002,U.S. Senator,,REP,Chris Chaffee,10,0,0,0,10
+Kent,004-002,U.S. Senator,,REP,Evan M. Cronhardt,3,0,0,0,3
+Kent,004-002,U.S. Senator,,REP,Nnabu Eze,3,0,0,0,3
+Kent,004-002,U.S. Senator,,REP,John R. Graziani,0,0,0,0,0
+Kent,004-002,U.S. Senator,,REP,Christina J. Grigorian,9,0,0,0,9
+Kent,004-002,U.S. Senator,,REP,Albert Binyahmin Howard,1,0,0,0,1
+Kent,004-002,U.S. Senator,,REP,Bill Krehnbrink,1,0,0,0,1
+Kent,004-002,U.S. Senator,,REP,"Gerald I. Smith, Jr.",3,0,0,0,3
+Kent,004-002,U.S. Senator,,REP,Blaine Taylor,4,0,0,0,4
+Kent,004-002,U.S. Senator,,REP,Brian Charles Vaeth,3,0,0,0,3
+Kent,004-002,Representative in Congress,1,REP,Martin Elborn,6,0,0,0,6
+Kent,004-002,Representative in Congress,1,REP,Andy Harris,54,0,0,0,54
+Kent,004-002,Representative in Congress,1,REP,Lamont Taylor,2,0,0,0,2
+Kent,004-002,State Senator,36,REP,"Stephen S. Hershey, Jr.",54,0,0,0,54
+Kent,004-002,House of Delegates,36,REP,Jeff Ghrist,40,0,0,0,40
+Kent,004-002,House of Delegates,36,REP,"Michael D. Smigiel, Jr.",17,0,0,0,17
+Kent,004-002,House of Delegates,36,REP,Jay A. Jacobs,62,0,0,0,62
+Kent,004-002,House of Delegates,36,REP,Steven James Arentz,32,0,0,0,32
+Kent,004-002,House of Delegates,36,REP,Rick Bowers,9,0,0,0,9
+Kent,004-002,House of Delegates,36,REP,Wick Dudley,12,0,0,0,12
+Kent,004-002,County Commissioner,,REP,Aaron Bramble,36,0,0,0,36
+Kent,004-002,County Commissioner,,REP,Bob Jacob,30,0,0,0,30
+Kent,004-002,County Commissioner,,REP,Jim Luff,36,0,0,0,36
+Kent,004-002,County Commissioner,,REP,Tom Mason,21,0,0,0,21
+Kent,004-002,County Commissioner,,REP,William Short,38,0,0,0,38
+Kent,004-002,Judge of the Circuit Court,2,REP,Harris Murphy,57,0,0,0,57
+Kent,004-002,State's Attorney,,REP,Robert H. Strong,50,0,0,0,50
+Kent,004-002,Judge Orphans Court,,REP,Elizabeth Betty Carroll,42,0,0,0,42
+Kent,004-002,Judge Orphans Court,,REP,Amy L. Nickerson,47,0,0,0,47
+Kent,004-002,Sheriff,,REP,John F. Price,58,0,0,0,58
+Kent,004-002,REP Cent Committee,,REP,Tatiana Croissette,38,0,0,0,38
+Kent,004-002,REP Cent Committee,,REP,Kyle Durham,45,0,0,0,45
+Kent,004-002,REP Cent Committee,,REP,James Gillman,38,0,0,0,38
+Kent,004-002,REP Cent Committee,,REP,George C. Jones,39,0,0,0,39
+Kent,005-001,Governor / Lt. Governor,,REP,Larry Hogan,223,0,0,0,223
+Kent,005-001,Comptroller,,REP,Anjali Reed Phukan,160,0,0,0,160
+Kent,005-001,Attorney General,,REP,Craig Wolf,165,0,0,0,165
+Kent,005-001,U.S. Senator,,REP,Tony Campbell,44,0,0,0,44
+Kent,005-001,U.S. Senator,,REP,Chris Chaffee,37,0,0,0,37
+Kent,005-001,U.S. Senator,,REP,Evan M. Cronhardt,4,0,0,0,4
+Kent,005-001,U.S. Senator,,REP,Nnabu Eze,2,0,0,0,2
+Kent,005-001,U.S. Senator,,REP,John R. Graziani,11,0,0,0,11
+Kent,005-001,U.S. Senator,,REP,Christina J. Grigorian,31,0,0,0,31
+Kent,005-001,U.S. Senator,,REP,Albert Binyahmin Howard,5,0,0,0,5
+Kent,005-001,U.S. Senator,,REP,Bill Krehnbrink,4,0,0,0,4
+Kent,005-001,U.S. Senator,,REP,"Gerald I. Smith, Jr.",4,0,0,0,4
+Kent,005-001,U.S. Senator,,REP,Blaine Taylor,10,0,0,0,10
+Kent,005-001,U.S. Senator,,REP,Brian Charles Vaeth,7,0,0,0,7
+Kent,005-001,Representative in Congress,1,REP,Martin Elborn,30,0,0,0,30
+Kent,005-001,Representative in Congress,1,REP,Andy Harris,179,0,0,0,179
+Kent,005-001,Representative in Congress,1,REP,Lamont Taylor,5,0,0,0,5
+Kent,005-001,State Senator,36,REP,"Stephen S. Hershey, Jr.",192,0,0,0,192
+Kent,005-001,House of Delegates,36,REP,Jeff Ghrist,87,0,0,0,87
+Kent,005-001,House of Delegates,36,REP,"Michael D. Smigiel, Jr.",61,0,0,0,61
+Kent,005-001,House of Delegates,36,REP,Jay A. Jacobs,211,0,0,0,211
+Kent,005-001,House of Delegates,36,REP,Steven James Arentz,89,0,0,0,89
+Kent,005-001,House of Delegates,36,REP,Rick Bowers,23,0,0,0,23
+Kent,005-001,House of Delegates,36,REP,Wick Dudley,47,0,0,0,47
+Kent,005-001,County Commissioner,,REP,Aaron Bramble,98,0,0,0,98
+Kent,005-001,County Commissioner,,REP,Bob Jacob,134,0,0,0,134
+Kent,005-001,County Commissioner,,REP,Jim Luff,69,0,0,0,69
+Kent,005-001,County Commissioner,,REP,Tom Mason,68,0,0,0,68
+Kent,005-001,County Commissioner,,REP,William Short,117,0,0,0,117
+Kent,005-001,Judge of the Circuit Court,2,REP,Harris Murphy,186,0,0,0,186
+Kent,005-001,State's Attorney,,REP,Robert H. Strong,173,0,0,0,173
+Kent,005-001,Judge Orphans Court,,REP,Elizabeth Betty Carroll,151,0,0,0,151
+Kent,005-001,Judge Orphans Court,,REP,Amy L. Nickerson,152,0,0,0,152
+Kent,005-001,Sheriff,,REP,John F. Price,189,0,0,0,189
+Kent,005-001,REP Cent Committee,,REP,Tatiana Croissette,104,0,0,0,104
+Kent,005-001,REP Cent Committee,,REP,Kyle Durham,116,0,0,0,116
+Kent,005-001,REP Cent Committee,,REP,James Gillman,111,0,0,0,111
+Kent,005-001,REP Cent Committee,,REP,George C. Jones,138,0,0,0,138
+Kent,006-001,Governor / Lt. Governor,,REP,Larry Hogan,108,0,0,0,108
+Kent,006-001,Comptroller,,REP,Anjali Reed Phukan,76,0,0,0,76
+Kent,006-001,Attorney General,,REP,Craig Wolf,79,0,0,0,79
+Kent,006-001,U.S. Senator,,REP,Tony Campbell,18,0,0,0,18
+Kent,006-001,U.S. Senator,,REP,Chris Chaffee,22,0,0,0,22
+Kent,006-001,U.S. Senator,,REP,Evan M. Cronhardt,4,0,0,0,4
+Kent,006-001,U.S. Senator,,REP,Nnabu Eze,0,0,0,0,0
+Kent,006-001,U.S. Senator,,REP,John R. Graziani,6,0,0,0,6
+Kent,006-001,U.S. Senator,,REP,Christina J. Grigorian,20,0,0,0,20
+Kent,006-001,U.S. Senator,,REP,Albert Binyahmin Howard,2,0,0,0,2
+Kent,006-001,U.S. Senator,,REP,Bill Krehnbrink,0,0,0,0,0
+Kent,006-001,U.S. Senator,,REP,"Gerald I. Smith, Jr.",5,0,0,0,5
+Kent,006-001,U.S. Senator,,REP,Blaine Taylor,2,0,0,0,2
+Kent,006-001,U.S. Senator,,REP,Brian Charles Vaeth,3,0,0,0,3
+Kent,006-001,Representative in Congress,1,REP,Martin Elborn,13,0,0,0,13
+Kent,006-001,Representative in Congress,1,REP,Andy Harris,91,0,0,0,91
+Kent,006-001,Representative in Congress,1,REP,Lamont Taylor,9,0,0,0,9
+Kent,006-001,State Senator,36,REP,"Stephen S. Hershey, Jr.",99,0,0,0,99
+Kent,006-001,House of Delegates,36,REP,Jeff Ghrist,52,0,0,0,52
+Kent,006-001,House of Delegates,36,REP,"Michael D. Smigiel, Jr.",33,0,0,0,33
+Kent,006-001,House of Delegates,36,REP,Jay A. Jacobs,110,0,0,0,110
+Kent,006-001,House of Delegates,36,REP,Steven James Arentz,52,0,0,0,52
+Kent,006-001,House of Delegates,36,REP,Rick Bowers,11,0,0,0,11
+Kent,006-001,House of Delegates,36,REP,Wick Dudley,22,0,0,0,22
+Kent,006-001,County Commissioner,,REP,Aaron Bramble,59,0,0,0,59
+Kent,006-001,County Commissioner,,REP,Bob Jacob,65,0,0,0,65
+Kent,006-001,County Commissioner,,REP,Jim Luff,39,0,0,0,39
+Kent,006-001,County Commissioner,,REP,Tom Mason,54,0,0,0,54
+Kent,006-001,County Commissioner,,REP,William Short,54,0,0,0,54
+Kent,006-001,Judge of the Circuit Court,2,REP,Harris Murphy,98,0,0,0,98
+Kent,006-001,State's Attorney,,REP,Robert H. Strong,81,0,0,0,81
+Kent,006-001,Judge Orphans Court,,REP,Elizabeth Betty Carroll,77,0,0,0,77
+Kent,006-001,Judge Orphans Court,,REP,Amy L. Nickerson,81,0,0,0,81
+Kent,006-001,Sheriff,,REP,John F. Price,97,0,0,0,97
+Kent,006-001,REP Cent Committee,,REP,Tatiana Croissette,60,0,0,0,60
+Kent,006-001,REP Cent Committee,,REP,Kyle Durham,70,0,0,0,70
+Kent,006-001,REP Cent Committee,,REP,James Gillman,65,0,0,0,65
+Kent,006-001,REP Cent Committee,,REP,George C. Jones,70,0,0,0,70
+Kent,007-001,Governor / Lt. Governor,,REP,Larry Hogan,74,0,0,0,74
+Kent,007-001,Comptroller,,REP,Anjali Reed Phukan,56,0,0,0,56
+Kent,007-001,Attorney General,,REP,Craig Wolf,61,0,0,0,61
+Kent,007-001,U.S. Senator,,REP,Tony Campbell,18,0,0,0,18
+Kent,007-001,U.S. Senator,,REP,Chris Chaffee,19,0,0,0,19
+Kent,007-001,U.S. Senator,,REP,Evan M. Cronhardt,0,0,0,0,0
+Kent,007-001,U.S. Senator,,REP,Nnabu Eze,2,0,0,0,2
+Kent,007-001,U.S. Senator,,REP,John R. Graziani,3,0,0,0,3
+Kent,007-001,U.S. Senator,,REP,Christina J. Grigorian,10,0,0,0,10
+Kent,007-001,U.S. Senator,,REP,Albert Binyahmin Howard,1,0,0,0,1
+Kent,007-001,U.S. Senator,,REP,Bill Krehnbrink,1,0,0,0,1
+Kent,007-001,U.S. Senator,,REP,"Gerald I. Smith, Jr.",1,0,0,0,1
+Kent,007-001,U.S. Senator,,REP,Blaine Taylor,3,0,0,0,3
+Kent,007-001,U.S. Senator,,REP,Brian Charles Vaeth,2,0,0,0,2
+Kent,007-001,Representative in Congress,1,REP,Martin Elborn,12,0,0,0,12
+Kent,007-001,Representative in Congress,1,REP,Andy Harris,57,0,0,0,57
+Kent,007-001,Representative in Congress,1,REP,Lamont Taylor,3,0,0,0,3
+Kent,007-001,State Senator,36,REP,"Stephen S. Hershey, Jr.",69,0,0,0,69
+Kent,007-001,House of Delegates,36,REP,Jeff Ghrist,35,0,0,0,35
+Kent,007-001,House of Delegates,36,REP,"Michael D. Smigiel, Jr.",27,0,0,0,27
+Kent,007-001,House of Delegates,36,REP,Jay A. Jacobs,70,0,0,0,70
+Kent,007-001,House of Delegates,36,REP,Steven James Arentz,40,0,0,0,40
+Kent,007-001,House of Delegates,36,REP,Rick Bowers,9,0,0,0,9
+Kent,007-001,House of Delegates,36,REP,Wick Dudley,17,0,0,0,17
+Kent,007-001,County Commissioner,,REP,Aaron Bramble,37,0,0,0,37
+Kent,007-001,County Commissioner,,REP,Bob Jacob,29,0,0,0,29
+Kent,007-001,County Commissioner,,REP,Jim Luff,26,0,0,0,26
+Kent,007-001,County Commissioner,,REP,Tom Mason,40,0,0,0,40
+Kent,007-001,County Commissioner,,REP,William Short,45,0,0,0,45
+Kent,007-001,Judge of the Circuit Court,2,REP,Harris Murphy,68,0,0,0,68
+Kent,007-001,State's Attorney,,REP,Robert H. Strong,55,0,0,0,55
+Kent,007-001,Judge Orphans Court,,REP,Elizabeth Betty Carroll,56,0,0,0,56
+Kent,007-001,Judge Orphans Court,,REP,Amy L. Nickerson,60,0,0,0,60
+Kent,007-001,Sheriff,,REP,John F. Price,66,0,0,0,66
+Kent,007-001,REP Cent Committee,,REP,Tatiana Croissette,49,0,0,0,49
+Kent,007-001,REP Cent Committee,,REP,Kyle Durham,53,0,0,0,53
+Kent,007-001,REP Cent Committee,,REP,James Gillman,49,0,0,0,49
+Kent,007-001,REP Cent Committee,,REP,George C. Jones,53,0,0,0,53

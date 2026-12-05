@@ -1,0 +1,508 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Caroline,001-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,501,33,40,7,421
+Caroline,001-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,128,17,35,3,73
+Caroline,001-001,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,13,0,2,0,11
+Caroline,001-001,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,3,1,0,0,2
+Caroline,001-001,Governor / Lt. Governor,,WCP,David Harding and Cathy White,9,3,2,0,4
+Caroline,001-001,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,0,0,0,0,0
+Caroline,001-001,Governor / Lt. Governor,,,Other Write-Ins,2,0,1,1,0
+Caroline,001-001,Comptroller,,REP,Barry Glassman,524,36,48,8,432
+Caroline,001-001,Comptroller,,DEM,Brooke Elizabeth Lierman,119,17,32,3,67
+Caroline,001-001,Comptroller,,,Other Write-Ins,1,0,0,0,1
+Caroline,001-001,Attorney General,,REP,Michael Anthony Peroutka,517,34,40,8,435
+Caroline,001-001,Attorney General,,DEM,Anthony G. Brown,134,19,40,3,72
+Caroline,001-001,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Caroline,001-001,U.S. Senator,,REP,Chris Chaffee,513,34,44,9,426
+Caroline,001-001,U.S. Senator,,DEM,Chris Van Hollen,136,18,36,3,79
+Caroline,001-001,U.S. Senator,,DEM,Scottie Griffin,1,1,0,0,0
+Caroline,001-001,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Caroline,001-001,U.S. Senator,,,Other Write-Ins,0,0,0,0,0
+Caroline,001-001,U.S. Congress,01,REP,Andy Harris,493,30,38,10,415
+Caroline,001-001,U.S. Congress,01,DEM,Heather R. Mizeur,145,22,40,2,81
+Caroline,001-001,U.S. Congress,01,LIB,Daniel Frank Thibeault,15,2,2,0,11
+Caroline,001-001,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Caroline,001-001,State Senator,36,REP,"Stephen S. Hershey, Jr.",581,43,54,11,473
+Caroline,001-001,State Senator,36,,Other Write-Ins,13,3,2,0,8
+Caroline,001-001,House of Delegates,36,REP,Steve Arentz,567,40,45,11,471
+Caroline,001-001,House of Delegates,36,REP,Jeff Ghrist,586,41,53,11,481
+Caroline,001-001,House of Delegates,36,REP,Jay A. Jacobs,561,38,45,11,467
+Caroline,001-001,House of Delegates,36,,Other Write-Ins,26,8,0,0,18
+Caroline,001-001,County Commissioner,,REP,Frank Bartz,478,32,40,9,397
+Caroline,001-001,County Commissioner,,REP,J. Travis Breeding,482,36,40,11,395
+Caroline,001-001,County Commissioner,,REP,Larry C. Porter,480,31,53,9,387
+Caroline,001-001,County Commissioner,,,Other Write-Ins,24,7,2,0,15
+Caroline,001-001,Judge Circuit Court,Caroline County Circuit Court 02,JUD,Heather L. Price,571,45,61,10,455
+Caroline,001-001,Judge Circuit Court,Caroline County Circuit Court 02,,Other Write-Ins,3,0,0,0,3
+Caroline,001-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,480,39,52,8,381
+Caroline,001-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,83,6,4,2,71
+Caroline,001-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,457,38,52,9,358
+Caroline,001-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,97,5,3,1,88
+Caroline,001-001,State's Attorney,,REP,Joe Riley,573,44,51,10,468
+Caroline,001-001,State's Attorney,,,Other Write-Ins,8,2,1,0,5
+Caroline,001-001,Clerk Circuit Court,,REP,Terry Lord,591,44,58,11,478
+Caroline,001-001,Clerk Circuit Court,,,Other Write-Ins,3,1,0,0,2
+Caroline,001-001,Register of Wills,,REP,Jim Phelps,512,35,46,9,422
+Caroline,001-001,Register of Wills,,DEM,Rob Blakely,126,18,27,3,78
+Caroline,001-001,Register of Wills,,,Other Write-Ins,1,0,0,0,1
+Caroline,001-001,Judge Orphans' Court,,REP,Ellery Adams,435,31,42,11,351
+Caroline,001-001,Judge Orphans' Court,,REP,Ron Fearins,416,30,37,8,341
+Caroline,001-001,Judge Orphans' Court,,REP,Jeff Porter,513,34,52,8,419
+Caroline,001-001,Judge Orphans' Court,,,Other Write-Ins,4,0,0,0,4
+Caroline,001-001,Sheriff,,REP,Donnie Baker,505,38,47,8,412
+Caroline,001-001,Sheriff,,DEM,Tim Crook,130,15,28,4,83
+Caroline,001-001,Sheriff,,,Other Write-Ins,5,0,0,0,5
+Caroline,002-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,1237,225,77,13,922
+Caroline,002-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,537,122,138,7,270
+Caroline,002-001,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,23,2,5,0,16
+Caroline,002-001,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,10,2,2,0,6
+Caroline,002-001,Governor / Lt. Governor,,WCP,David Harding and Cathy White,31,4,5,0,22
+Caroline,002-001,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,0,0,0,0,0
+Caroline,002-001,Governor / Lt. Governor,,,Other Write-Ins,4,0,2,0,2
+Caroline,002-001,Comptroller,,REP,Barry Glassman,1291,234,92,13,952
+Caroline,002-001,Comptroller,,DEM,Brooke Elizabeth Lierman,507,116,131,5,255
+Caroline,002-001,Comptroller,,,Other Write-Ins,2,0,1,0,1
+Caroline,002-001,Attorney General,,REP,Michael Anthony Peroutka,1280,233,83,11,953
+Caroline,002-001,Attorney General,,DEM,Anthony G. Brown,524,114,135,7,268
+Caroline,002-001,Attorney General,,,Other Write-Ins,6,0,3,0,3
+Caroline,002-001,U.S. Senator,,REP,Chris Chaffee,1263,236,82,10,935
+Caroline,002-001,U.S. Senator,,DEM,Chris Van Hollen,550,113,144,8,285
+Caroline,002-001,U.S. Senator,,DEM,Scottie Griffin,0,0,0,0,0
+Caroline,002-001,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Caroline,002-001,U.S. Senator,,,Other Write-Ins,5,1,1,0,3
+Caroline,002-001,U.S. Congress,01,REP,Andy Harris,1214,221,83,11,899
+Caroline,002-001,U.S. Congress,01,DEM,Heather R. Mizeur,570,125,143,7,295
+Caroline,002-001,U.S. Congress,01,LIB,Daniel Frank Thibeault,50,9,2,0,39
+Caroline,002-001,U.S. Congress,01,,Other Write-Ins,2,0,0,0,2
+Caroline,002-001,State Senator,36,REP,"Stephen S. Hershey, Jr.",1511,281,130,14,1086
+Caroline,002-001,State Senator,36,,Other Write-Ins,13,1,1,0,11
+Caroline,002-001,House of Delegates,36,REP,Steve Arentz,1420,268,115,14,1023
+Caroline,002-001,House of Delegates,36,REP,Jeff Ghrist,1532,289,137,13,1093
+Caroline,002-001,House of Delegates,36,REP,Jay A. Jacobs,1437,270,118,11,1038
+Caroline,002-001,House of Delegates,36,,Other Write-Ins,33,1,7,0,25
+Caroline,002-001,County Commissioner,,REP,Frank Bartz,1177,227,101,11,838
+Caroline,002-001,County Commissioner,,REP,J. Travis Breeding,1257,254,111,12,880
+Caroline,002-001,County Commissioner,,REP,Larry C. Porter,1150,230,114,10,796
+Caroline,002-001,County Commissioner,,,Other Write-Ins,44,3,8,0,33
+Caroline,002-001,Judge Circuit Court,Caroline County Circuit Court 02,JUD,Heather L. Price,1519,305,168,13,1033
+Caroline,002-001,Judge Circuit Court,Caroline County Circuit Court 02,,Other Write-Ins,19,3,4,0,12
+Caroline,002-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,1276,259,134,11,872
+Caroline,002-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,212,35,25,1,151
+Caroline,002-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,1214,244,128,10,832
+Caroline,002-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,237,43,26,1,167
+Caroline,002-001,State's Attorney,,REP,Joe Riley,1480,281,129,14,1056
+Caroline,002-001,State's Attorney,,,Other Write-Ins,16,2,3,0,11
+Caroline,002-001,Clerk Circuit Court,,REP,Terry Lord,1549,294,143,15,1097
+Caroline,002-001,Clerk Circuit Court,,,Other Write-Ins,6,0,0,0,6
+Caroline,002-001,Register of Wills,,REP,Jim Phelps,1297,239,100,15,943
+Caroline,002-001,Register of Wills,,DEM,Rob Blakely,492,111,114,4,263
+Caroline,002-001,Register of Wills,,,Other Write-Ins,1,0,0,0,1
+Caroline,002-001,Judge Orphans' Court,,REP,Ellery Adams,1110,219,95,11,785
+Caroline,002-001,Judge Orphans' Court,,REP,Ron Fearins,999,212,95,9,683
+Caroline,002-001,Judge Orphans' Court,,REP,Jeff Porter,1259,253,115,12,879
+Caroline,002-001,Judge Orphans' Court,,,Other Write-Ins,25,2,5,0,18
+Caroline,002-001,Sheriff,,REP,Donnie Baker,1431,271,133,16,1011
+Caroline,002-001,Sheriff,,DEM,Tim Crook,359,72,85,3,199
+Caroline,002-001,Sheriff,,,Other Write-Ins,18,5,3,0,10
+Caroline,003-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,1427,382,102,18,925
+Caroline,003-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,943,281,209,22,431
+Caroline,003-001,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,50,15,7,0,28
+Caroline,003-001,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,23,4,7,0,12
+Caroline,003-001,Governor / Lt. Governor,,WCP,David Harding and Cathy White,26,10,4,0,12
+Caroline,003-001,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,3,0,0,0,3
+Caroline,003-001,Governor / Lt. Governor,,,Other Write-Ins,9,0,6,0,3
+Caroline,003-001,Comptroller,,REP,Barry Glassman,1539,413,121,20,985
+Caroline,003-001,Comptroller,,DEM,Brooke Elizabeth Lierman,882,263,203,18,398
+Caroline,003-001,Comptroller,,,Other Write-Ins,5,0,4,1,0
+Caroline,003-001,Attorney General,,REP,Michael Anthony Peroutka,1512,400,112,18,982
+Caroline,003-001,Attorney General,,DEM,Anthony G. Brown,932,283,214,20,415
+Caroline,003-001,Attorney General,,,Other Write-Ins,4,0,4,0,0
+Caroline,003-001,U.S. Senator,,REP,Chris Chaffee,1499,394,112,20,973
+Caroline,003-001,U.S. Senator,,DEM,Chris Van Hollen,950,287,218,19,426
+Caroline,003-001,U.S. Senator,,DEM,Scottie Griffin,0,0,0,0,0
+Caroline,003-001,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Caroline,003-001,U.S. Senator,,,Other Write-Ins,6,0,4,0,2
+Caroline,003-001,U.S. Congress,01,REP,Andy Harris,1417,374,106,22,915
+Caroline,003-001,U.S. Congress,01,DEM,Heather R. Mizeur,1003,301,223,18,461
+Caroline,003-001,U.S. Congress,01,LIB,Daniel Frank Thibeault,58,16,2,0,40
+Caroline,003-001,U.S. Congress,01,,Other Write-Ins,6,1,3,0,2
+Caroline,003-001,State Senator,37,REP,Johnny Mautz,1651,450,142,21,1038
+Caroline,003-001,State Senator,37,DEM,Naomi Hyman,810,238,187,17,368
+Caroline,003-001,State Senator,37,,Other Write-Ins,4,0,4,0,0
+Caroline,003-001,House of Delegates,37B,REP,Christopher T. Adams,1396,389,118,20,869
+Caroline,003-001,House of Delegates,37B,REP,Tom Hutchinson,1368,403,123,14,828
+Caroline,003-001,House of Delegates,37B,DEM,Susan E. Delean-Botkin,876,266,198,17,395
+Caroline,003-001,House of Delegates,37B,,Other Write-Ins,17,3,5,0,9
+Caroline,003-001,County Commissioner,,REP,Frank Bartz,1487,434,156,19,878
+Caroline,003-001,County Commissioner,,REP,J. Travis Breeding,1629,476,171,21,961
+Caroline,003-001,County Commissioner,,REP,Larry C. Porter,1540,450,192,16,882
+Caroline,003-001,County Commissioner,,,Other Write-Ins,73,14,18,2,39
+Caroline,003-001,Judge Circuit Court,Caroline County Circuit Court 02,JUD,Heather L. Price,2116,595,257,28,1236
+Caroline,003-001,Judge Circuit Court,Caroline County Circuit Court 02,,Other Write-Ins,34,6,8,1,19
+Caroline,003-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,1735,505,211,23,996
+Caroline,003-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,299,81,26,5,187
+Caroline,003-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,1675,482,207,23,963
+Caroline,003-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,329,89,32,5,203
+Caroline,003-001,State's Attorney,,REP,Joe Riley,1960,529,197,26,1208
+Caroline,003-001,State's Attorney,,,Other Write-Ins,33,7,7,1,18
+Caroline,003-001,Clerk Circuit Court,,REP,Terry Lord,2087,583,237,31,1236
+Caroline,003-001,Clerk Circuit Court,,,Other Write-Ins,19,5,5,1,8
+Caroline,003-001,Register of Wills,,REP,Jim Phelps,1485,402,137,23,923
+Caroline,003-001,Register of Wills,,DEM,Rob Blakely,937,280,182,16,459
+Caroline,003-001,Register of Wills,,,Other Write-Ins,6,1,3,1,1
+Caroline,003-001,Judge Orphans' Court,,REP,Ellery Adams,1466,415,149,17,885
+Caroline,003-001,Judge Orphans' Court,,REP,Ron Fearins,1386,416,153,18,799
+Caroline,003-001,Judge Orphans' Court,,REP,Jeff Porter,1638,471,195,23,949
+Caroline,003-001,Judge Orphans' Court,,,Other Write-Ins,39,11,5,1,22
+Caroline,003-001,Sheriff,,REP,Donnie Baker,1757,493,177,27,1060
+Caroline,003-001,Sheriff,,DEM,Tim Crook,633,177,131,14,311
+Caroline,003-001,Sheriff,,,Other Write-Ins,20,3,3,0,14
+Caroline,004-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,989,104,56,13,816
+Caroline,004-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,496,90,130,4,272
+Caroline,004-001,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,23,2,1,0,20
+Caroline,004-001,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,4,0,1,0,3
+Caroline,004-001,Governor / Lt. Governor,,WCP,David Harding and Cathy White,10,2,0,0,8
+Caroline,004-001,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,0,0,0,0,0
+Caroline,004-001,Governor / Lt. Governor,,,Other Write-Ins,2,1,0,0,1
+Caroline,004-001,Comptroller,,REP,Barry Glassman,1030,113,59,12,846
+Caroline,004-001,Comptroller,,DEM,Brooke Elizabeth Lierman,466,80,125,5,256
+Caroline,004-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Caroline,004-001,Attorney General,,REP,Michael Anthony Peroutka,1018,109,63,10,836
+Caroline,004-001,Attorney General,,DEM,Anthony G. Brown,482,86,128,4,264
+Caroline,004-001,Attorney General,,,Other Write-Ins,1,0,0,0,1
+Caroline,004-001,U.S. Senator,,REP,Chris Chaffee,1003,108,60,11,824
+Caroline,004-001,U.S. Senator,,DEM,Chris Van Hollen,511,90,132,4,285
+Caroline,004-001,U.S. Senator,,DEM,Scottie Griffin,0,0,0,0,0
+Caroline,004-001,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Caroline,004-001,U.S. Senator,,,Other Write-Ins,1,0,0,0,1
+Caroline,004-001,U.S. Congress,01,REP,Andy Harris,958,101,58,12,787
+Caroline,004-001,U.S. Congress,01,DEM,Heather R. Mizeur,526,92,133,4,297
+Caroline,004-001,U.S. Congress,01,LIB,Daniel Frank Thibeault,45,6,3,0,36
+Caroline,004-001,U.S. Congress,01,,Other Write-Ins,1,0,0,0,1
+Caroline,004-001,State Senator,37,REP,Johnny Mautz,1129,127,76,11,915
+Caroline,004-001,State Senator,37,DEM,Naomi Hyman,395,71,115,4,205
+Caroline,004-001,State Senator,37,,Other Write-Ins,0,0,0,0,0
+Caroline,004-001,House of Delegates,37B,REP,Christopher T. Adams,937,110,57,8,762
+Caroline,004-001,House of Delegates,37B,REP,Tom Hutchinson,907,97,58,9,743
+Caroline,004-001,House of Delegates,37B,DEM,Susan E. Delean-Botkin,477,90,124,3,260
+Caroline,004-001,House of Delegates,37B,,Other Write-Ins,10,0,1,0,9
+Caroline,004-001,County Commissioner,,REP,Frank Bartz,924,115,75,8,726
+Caroline,004-001,County Commissioner,,REP,J. Travis Breeding,1013,127,89,5,792
+Caroline,004-001,County Commissioner,,REP,Larry C. Porter,982,133,102,8,739
+Caroline,004-001,County Commissioner,,,Other Write-Ins,36,2,8,0,26
+Caroline,004-001,Judge Circuit Court,Caroline County Circuit Court 02,JUD,Heather L. Price,1331,167,156,15,993
+Caroline,004-001,Judge Circuit Court,Caroline County Circuit Court 02,,Other Write-Ins,9,2,1,0,6
+Caroline,004-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,1095,140,126,12,817
+Caroline,004-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,190,27,26,0,137
+Caroline,004-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,1069,143,122,11,793
+Caroline,004-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,202,23,29,3,147
+Caroline,004-001,State's Attorney,,REP,Joe Riley,1225,157,108,12,948
+Caroline,004-001,State's Attorney,,,Other Write-Ins,21,0,5,0,16
+Caroline,004-001,Clerk Circuit Court,,REP,Terry Lord,1277,162,130,13,972
+Caroline,004-001,Clerk Circuit Court,,,Other Write-Ins,13,0,3,0,10
+Caroline,004-001,Register of Wills,,REP,Jim Phelps,1105,122,93,12,878
+Caroline,004-001,Register of Wills,,DEM,Rob Blakely,382,75,93,2,212
+Caroline,004-001,Register of Wills,,,Other Write-Ins,1,0,0,0,1
+Caroline,004-001,Judge Orphans' Court,,REP,Ellery Adams,969,120,93,7,749
+Caroline,004-001,Judge Orphans' Court,,REP,Ron Fearins,977,124,101,6,746
+Caroline,004-001,Judge Orphans' Court,,REP,Jeff Porter,980,129,100,9,742
+Caroline,004-001,Judge Orphans' Court,,,Other Write-Ins,25,1,3,0,21
+Caroline,004-001,Sheriff,,REP,Donnie Baker,1108,130,90,12,876
+Caroline,004-001,Sheriff,,DEM,Tim Crook,368,68,87,3,210
+Caroline,004-001,Sheriff,,,Other Write-Ins,8,1,0,0,7
+Caroline,004-001,Board of Education,003,NON,Patrick Troy Plutschak,1202,147,131,13,911
+Caroline,004-001,Board of Education,003,,Other Write-Ins,13,0,4,0,9
+Caroline,005-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,711,62,58,9,582
+Caroline,005-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,404,45,86,8,265
+Caroline,005-001,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,19,2,0,0,17
+Caroline,005-001,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,5,2,1,0,2
+Caroline,005-001,Governor / Lt. Governor,,WCP,David Harding and Cathy White,19,2,3,0,14
+Caroline,005-001,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,1,0,0,0,1
+Caroline,005-001,Governor / Lt. Governor,,,Other Write-Ins,1,0,1,0,0
+Caroline,005-001,Comptroller,,REP,Barry Glassman,724,67,55,7,595
+Caroline,005-001,Comptroller,,DEM,Brooke Elizabeth Lierman,418,46,90,9,273
+Caroline,005-001,Comptroller,,,Other Write-Ins,3,1,1,0,1
+Caroline,005-001,Attorney General,,REP,Michael Anthony Peroutka,718,69,54,8,587
+Caroline,005-001,Attorney General,,DEM,Anthony G. Brown,426,46,90,9,281
+Caroline,005-001,Attorney General,,,Other Write-Ins,2,0,0,0,2
+Caroline,005-001,U.S. Senator,,REP,Chris Chaffee,706,63,53,8,582
+Caroline,005-001,U.S. Senator,,DEM,Chris Van Hollen,450,49,95,9,297
+Caroline,005-001,U.S. Senator,,DEM,Scottie Griffin,0,0,0,0,0
+Caroline,005-001,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Caroline,005-001,U.S. Senator,,,Other Write-Ins,0,0,0,0,0
+Caroline,005-001,U.S. Congress,01,REP,Andy Harris,681,65,54,8,554
+Caroline,005-001,U.S. Congress,01,DEM,Heather R. Mizeur,457,49,95,9,304
+Caroline,005-001,U.S. Congress,01,LIB,Daniel Frank Thibeault,30,1,2,0,27
+Caroline,005-001,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Caroline,005-001,State Senator,37,REP,Johnny Mautz,804,76,70,9,649
+Caroline,005-001,State Senator,37,DEM,Naomi Hyman,354,40,77,8,229
+Caroline,005-001,State Senator,37,,Other Write-Ins,1,0,0,0,1
+Caroline,005-001,House of Delegates,37B,REP,Christopher T. Adams,726,71,71,8,576
+Caroline,005-001,House of Delegates,37B,REP,Tom Hutchinson,659,64,53,5,537
+Caroline,005-001,House of Delegates,37B,DEM,Susan E. Delean-Botkin,410,46,81,9,274
+Caroline,005-001,House of Delegates,37B,,Other Write-Ins,6,0,2,0,4
+Caroline,005-001,County Commissioner,,REP,Frank Bartz,699,72,68,8,551
+Caroline,005-001,County Commissioner,,REP,J. Travis Breeding,785,84,75,8,618
+Caroline,005-001,County Commissioner,,REP,Larry C. Porter,752,77,83,6,586
+Caroline,005-001,County Commissioner,,,Other Write-Ins,11,3,3,0,5
+Caroline,005-001,Judge Circuit Court,Caroline County Circuit Court 02,JUD,Heather L. Price,964,95,113,12,744
+Caroline,005-001,Judge Circuit Court,Caroline County Circuit Court 02,,Other Write-Ins,6,1,2,0,3
+Caroline,005-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,818,79,94,9,636
+Caroline,005-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,131,14,7,1,109
+Caroline,005-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,769,72,96,8,593
+Caroline,005-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,154,21,4,1,128
+Caroline,005-001,State's Attorney,,REP,Joe Riley,931,91,94,9,737
+Caroline,005-001,State's Attorney,,,Other Write-Ins,11,1,2,0,8
+Caroline,005-001,Clerk Circuit Court,,REP,Terry Lord,950,98,98,11,743
+Caroline,005-001,Clerk Circuit Court,,,Other Write-Ins,8,0,1,0,7
+Caroline,005-001,Register of Wills,,REP,Jim Phelps,797,74,77,8,638
+Caroline,005-001,Register of Wills,,DEM,Rob Blakely,344,39,69,8,228
+Caroline,005-001,Register of Wills,,,Other Write-Ins,1,0,1,0,0
+Caroline,005-001,Judge Orphans' Court,,REP,Ellery Adams,711,77,69,9,556
+Caroline,005-001,Judge Orphans' Court,,REP,Ron Fearins,723,81,75,6,561
+Caroline,005-001,Judge Orphans' Court,,REP,Jeff Porter,753,77,77,7,592
+Caroline,005-001,Judge Orphans' Court,,,Other Write-Ins,8,2,2,0,4
+Caroline,005-001,Sheriff,,REP,Donnie Baker,810,71,87,8,644
+Caroline,005-001,Sheriff,,DEM,Tim Crook,328,38,60,7,223
+Caroline,005-001,Sheriff,,,Other Write-Ins,7,2,1,0,4
+Caroline,005-001,Board of Education,003,NON,Patrick Troy Plutschak,875,91,90,8,686
+Caroline,005-001,Board of Education,003,,Other Write-Ins,8,0,3,0,5
+Caroline,006-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,591,147,29,3,412
+Caroline,006-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,282,68,85,9,120
+Caroline,006-001,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,14,2,3,0,9
+Caroline,006-001,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,4,0,1,0,3
+Caroline,006-001,Governor / Lt. Governor,,WCP,David Harding and Cathy White,11,5,0,0,6
+Caroline,006-001,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,0,0,0,0,0
+Caroline,006-001,Governor / Lt. Governor,,,Other Write-Ins,1,1,0,0,0
+Caroline,006-001,Comptroller,,REP,Barry Glassman,636,162,37,5,432
+Caroline,006-001,Comptroller,,DEM,Brooke Elizabeth Lierman,247,58,74,7,108
+Caroline,006-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Caroline,006-001,Attorney General,,REP,Michael Anthony Peroutka,619,160,30,5,424
+Caroline,006-001,Attorney General,,DEM,Anthony G. Brown,274,60,84,7,123
+Caroline,006-001,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Caroline,006-001,U.S. Senator,,REP,Chris Chaffee,618,160,31,4,423
+Caroline,006-001,U.S. Senator,,DEM,Chris Van Hollen,279,64,84,8,123
+Caroline,006-001,U.S. Senator,,DEM,Scottie Griffin,0,0,0,0,0
+Caroline,006-001,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Caroline,006-001,U.S. Senator,,,Other Write-Ins,1,0,0,0,1
+Caroline,006-001,U.S. Congress,01,REP,Andy Harris,588,145,33,3,407
+Caroline,006-001,U.S. Congress,01,DEM,Heather R. Mizeur,301,78,82,9,132
+Caroline,006-001,U.S. Congress,01,LIB,Daniel Frank Thibeault,20,2,3,0,15
+Caroline,006-001,U.S. Congress,01,,Other Write-Ins,1,0,0,0,1
+Caroline,006-001,State Senator,37,REP,Johnny Mautz,672,176,45,5,446
+Caroline,006-001,State Senator,37,DEM,Naomi Hyman,224,48,65,7,104
+Caroline,006-001,State Senator,37,,Other Write-Ins,1,0,0,0,1
+Caroline,006-001,House of Delegates,37B,REP,Christopher T. Adams,565,149,36,3,377
+Caroline,006-001,House of Delegates,37B,REP,Tom Hutchinson,596,163,35,5,393
+Caroline,006-001,House of Delegates,37B,DEM,Susan E. Delean-Botkin,254,60,71,7,116
+Caroline,006-001,House of Delegates,37B,,Other Write-Ins,0,0,0,0,0
+Caroline,006-001,County Commissioner,,REP,Frank Bartz,589,165,46,7,371
+Caroline,006-001,County Commissioner,,REP,J. Travis Breeding,645,175,53,9,408
+Caroline,006-001,County Commissioner,,REP,Larry C. Porter,619,168,54,7,390
+Caroline,006-001,County Commissioner,,,Other Write-Ins,13,2,6,0,5
+Caroline,006-001,Judge Circuit Court,Caroline County Circuit Court 02,JUD,Heather L. Price,752,196,86,12,458
+Caroline,006-001,Judge Circuit Court,Caroline County Circuit Court 02,,Other Write-Ins,6,3,0,0,3
+Caroline,006-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,625,171,73,10,371
+Caroline,006-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,100,19,4,1,76
+Caroline,006-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,592,157,67,10,358
+Caroline,006-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,124,30,11,1,82
+Caroline,006-001,State's Attorney,,REP,Joe Riley,734,189,60,9,476
+Caroline,006-001,State's Attorney,,,Other Write-Ins,10,4,2,1,3
+Caroline,006-001,Clerk Circuit Court,,REP,Terry Lord,758,193,63,12,490
+Caroline,006-001,Clerk Circuit Court,,,Other Write-Ins,4,2,2,0,0
+Caroline,006-001,Register of Wills,,REP,Jim Phelps,613,160,39,4,410
+Caroline,006-001,Register of Wills,,DEM,Rob Blakely,260,58,68,8,126
+Caroline,006-001,Register of Wills,,,Other Write-Ins,1,0,0,0,1
+Caroline,006-001,Judge Orphans' Court,,REP,Ellery Adams,563,152,49,6,356
+Caroline,006-001,Judge Orphans' Court,,REP,Ron Fearins,546,156,43,3,344
+Caroline,006-001,Judge Orphans' Court,,REP,Jeff Porter,636,180,50,6,400
+Caroline,006-001,Judge Orphans' Court,,,Other Write-Ins,10,4,1,0,5
+Caroline,006-001,Sheriff,,REP,Donnie Baker,697,180,59,7,451
+Caroline,006-001,Sheriff,,DEM,Tim Crook,189,44,52,3,90
+Caroline,006-001,Sheriff,,,Other Write-Ins,1,0,0,0,1
+Caroline,007-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,842,129,46,13,654
+Caroline,007-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,465,102,94,17,252
+Caroline,007-001,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,21,2,2,2,15
+Caroline,007-001,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,9,1,2,1,5
+Caroline,007-001,Governor / Lt. Governor,,WCP,David Harding and Cathy White,24,2,3,1,18
+Caroline,007-001,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,0,0,0,0,0
+Caroline,007-001,Governor / Lt. Governor,,,Other Write-Ins,2,1,0,0,1
+Caroline,007-001,Comptroller,,REP,Barry Glassman,918,142,57,19,700
+Caroline,007-001,Comptroller,,DEM,Brooke Elizabeth Lierman,441,92,94,15,240
+Caroline,007-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Caroline,007-001,Attorney General,,REP,Michael Anthony Peroutka,874,139,51,15,669
+Caroline,007-001,Attorney General,,DEM,Anthony G. Brown,493,95,102,19,277
+Caroline,007-001,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Caroline,007-001,U.S. Senator,,REP,Chris Chaffee,863,142,42,17,662
+Caroline,007-001,U.S. Senator,,DEM,Chris Van Hollen,502,96,108,16,282
+Caroline,007-001,U.S. Senator,,DEM,Scottie Griffin,1,0,1,0,0
+Caroline,007-001,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Caroline,007-001,U.S. Senator,,,Other Write-Ins,0,0,0,0,0
+Caroline,007-001,U.S. Congress,01,REP,Andy Harris,835,129,52,17,637
+Caroline,007-001,U.S. Congress,01,DEM,Heather R. Mizeur,503,104,96,14,289
+Caroline,007-001,U.S. Congress,01,LIB,Daniel Frank Thibeault,36,5,3,3,25
+Caroline,007-001,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Caroline,007-001,State Senator,36,REP,"Stephen S. Hershey, Jr.",1064,175,75,21,793
+Caroline,007-001,State Senator,36,,Other Write-Ins,35,6,8,0,21
+Caroline,007-001,House of Delegates,36,REP,Steve Arentz,1037,165,74,22,776
+Caroline,007-001,House of Delegates,36,REP,Jeff Ghrist,1082,179,81,22,800
+Caroline,007-001,House of Delegates,36,REP,Jay A. Jacobs,1034,166,74,21,773
+Caroline,007-001,House of Delegates,36,,Other Write-Ins,82,14,17,0,51
+Caroline,007-001,County Commissioner,,REP,Frank Bartz,867,154,66,19,628
+Caroline,007-001,County Commissioner,,REP,J. Travis Breeding,891,152,64,18,657
+Caroline,007-001,County Commissioner,,REP,Larry C. Porter,862,159,74,14,615
+Caroline,007-001,County Commissioner,,,Other Write-Ins,40,6,10,0,24
+Caroline,007-001,Judge Circuit Court,Caroline County Circuit Court 02,JUD,Heather L. Price,1134,198,111,26,799
+Caroline,007-001,Judge Circuit Court,Caroline County Circuit Court 02,,Other Write-Ins,13,3,1,0,9
+Caroline,007-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,961,162,80,23,696
+Caroline,007-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,145,23,19,3,100
+Caroline,007-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,923,153,84,23,663
+Caroline,007-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,162,29,16,3,114
+Caroline,007-001,State's Attorney,,REP,Joe Riley,1048,165,75,25,783
+Caroline,007-001,State's Attorney,,,Other Write-Ins,26,6,4,0,16
+Caroline,007-001,Clerk Circuit Court,,REP,Terry Lord,1080,182,82,25,791
+Caroline,007-001,Clerk Circuit Court,,,Other Write-Ins,18,3,4,0,11
+Caroline,007-001,Register of Wills,,REP,Jim Phelps,879,138,54,20,667
+Caroline,007-001,Register of Wills,,DEM,Rob Blakely,433,92,89,13,239
+Caroline,007-001,Register of Wills,,,Other Write-Ins,4,1,0,0,3
+Caroline,007-001,Judge Orphans' Court,,REP,Ellery Adams,828,135,54,20,619
+Caroline,007-001,Judge Orphans' Court,,REP,Ron Fearins,742,138,50,12,542
+Caroline,007-001,Judge Orphans' Court,,REP,Jeff Porter,894,158,76,19,641
+Caroline,007-001,Judge Orphans' Court,,,Other Write-Ins,26,6,5,0,15
+Caroline,007-001,Sheriff,,REP,Donnie Baker,973,166,69,22,716
+Caroline,007-001,Sheriff,,DEM,Tim Crook,341,61,71,11,198
+Caroline,007-001,Sheriff,,,Other Write-Ins,6,2,0,0,4
+Caroline,008-001,Governor / Lt. Governor,,REP,Dan Cox and Gordana Schifanelli,571,96,34,8,433
+Caroline,008-001,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,192,47,45,4,96
+Caroline,008-001,Governor / Lt. Governor,,LIB,David Lashar and Christiana Logansmith,19,2,4,0,13
+Caroline,008-001,Governor / Lt. Governor,,GRN,Nancy Wallace and Patrick Elder,2,0,1,0,1
+Caroline,008-001,Governor / Lt. Governor,,WCP,David Harding and Cathy White,15,0,4,0,11
+Caroline,008-001,Governor / Lt. Governor,,UNA,Kyle Sefcik and Katie Lee,0,0,0,0,0
+Caroline,008-001,Governor / Lt. Governor,,,Other Write-Ins,1,1,0,0,0
+Caroline,008-001,Comptroller,,REP,Barry Glassman,601,101,40,8,452
+Caroline,008-001,Comptroller,,DEM,Brooke Elizabeth Lierman,187,45,45,4,93
+Caroline,008-001,Comptroller,,,Other Write-Ins,0,0,0,0,0
+Caroline,008-001,Attorney General,,REP,Michael Anthony Peroutka,590,99,41,8,442
+Caroline,008-001,Attorney General,,DEM,Anthony G. Brown,210,51,47,4,108
+Caroline,008-001,Attorney General,,,Other Write-Ins,0,0,0,0,0
+Caroline,008-001,U.S. Senator,,REP,Chris Chaffee,589,101,34,8,446
+Caroline,008-001,U.S. Senator,,DEM,Chris Van Hollen,208,46,52,4,106
+Caroline,008-001,U.S. Senator,,DEM,Scottie Griffin,0,0,0,0,0
+Caroline,008-001,U.S. Senator,,UNA,Andrew J. Wildman,0,0,0,0,0
+Caroline,008-001,U.S. Senator,,,Other Write-Ins,1,0,1,0,0
+Caroline,008-001,U.S. Congress,01,REP,Andy Harris,569,96,34,8,431
+Caroline,008-001,U.S. Congress,01,DEM,Heather R. Mizeur,220,52,50,4,114
+Caroline,008-001,U.S. Congress,01,LIB,Daniel Frank Thibeault,20,1,5,0,14
+Caroline,008-001,U.S. Congress,01,,Other Write-Ins,1,1,0,0,0
+Caroline,008-001,State Senator,37,REP,Johnny Mautz,631,105,42,6,478
+Caroline,008-001,State Senator,37,DEM,Naomi Hyman,176,45,48,4,79
+Caroline,008-001,State Senator,37,,Other Write-Ins,0,0,0,0,0
+Caroline,008-001,House of Delegates,37B,REP,Christopher T. Adams,537,93,43,7,394
+Caroline,008-001,House of Delegates,37B,REP,Tom Hutchinson,566,99,36,7,424
+Caroline,008-001,House of Delegates,37B,DEM,Susan E. Delean-Botkin,193,47,42,4,100
+Caroline,008-001,House of Delegates,37B,,Other Write-Ins,6,2,1,0,3
+Caroline,008-001,County Commissioner,,REP,Frank Bartz,521,83,42,8,388
+Caroline,008-001,County Commissioner,,REP,J. Travis Breeding,618,111,53,7,447
+Caroline,008-001,County Commissioner,,REP,Larry C. Porter,549,92,56,7,394
+Caroline,008-001,County Commissioner,,,Other Write-Ins,9,6,0,0,3
+Caroline,008-001,Judge Circuit Court,Caroline County Circuit Court 02,JUD,Heather L. Price,700,119,73,6,502
+Caroline,008-001,Judge Circuit Court,Caroline County Circuit Court 02,,Other Write-Ins,5,0,0,0,5
+Caroline,008-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - Yes,557,98,52,5,402
+Caroline,008-001,Judge Spec Appeal at Lg,,JUD,Stuart R. Berger - No,105,18,7,2,78
+Caroline,008-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - Yes,524,97,46,5,376
+Caroline,008-001,Judge Spec Appeal at Lg,,JUD,Terrence M. R. Zic - No,123,18,11,2,92
+Caroline,008-001,State's Attorney,,REP,Joe Riley,693,115,62,9,507
+Caroline,008-001,State's Attorney,,,Other Write-Ins,10,3,0,0,7
+Caroline,008-001,Clerk Circuit Court,,REP,Terry Lord,719,123,68,8,520
+Caroline,008-001,Clerk Circuit Court,,,Other Write-Ins,4,0,0,0,4
+Caroline,008-001,Register of Wills,,REP,Jim Phelps,610,96,42,9,463
+Caroline,008-001,Register of Wills,,DEM,Rob Blakely,184,47,43,3,91
+Caroline,008-001,Register of Wills,,,Other Write-Ins,1,0,1,0,0
+Caroline,008-001,Judge Orphans' Court,,REP,Ellery Adams,497,92,44,5,356
+Caroline,008-001,Judge Orphans' Court,,REP,Ron Fearins,529,91,49,4,385
+Caroline,008-001,Judge Orphans' Court,,REP,Jeff Porter,569,97,50,6,416
+Caroline,008-001,Judge Orphans' Court,,,Other Write-Ins,13,3,1,0,9
+Caroline,008-001,Sheriff,,REP,Donnie Baker,639,113,56,8,462
+Caroline,008-001,Sheriff,,DEM,Tim Crook,149,31,33,3,82
+Caroline,008-001,Sheriff,,,Other Write-Ins,14,2,0,0,12
+Caroline,008-001,Board of Education,003,NON,Patrick Troy Plutschak,611,95,59,7,450
+Caroline,008-001,Board of Education,003,,Other Write-Ins,3,0,0,0,3
+Caroline,001-001,Ballot Question 1,,,Yes,390,36,42,8,304
+Caroline,001-001,Ballot Question 1,,,No,204,14,21,2,167
+Caroline,001-001,Ballot Question 2,,,Yes,511,44,59,9,399
+Caroline,001-001,Ballot Question 2,,,No,83,6,8,0,69
+Caroline,001-001,Ballot Question 3,,,Yes,334,30,38,6,260
+Caroline,001-001,Ballot Question 3,,,No,258,21,28,4,205
+Caroline,001-001,Ballot Question 4,,,Yes,398,27,47,10,314
+Caroline,001-001,Ballot Question 4,,,No,226,24,20,1,181
+Caroline,001-001,Ballot Question 5,,,Yes,323,23,27,8,265
+Caroline,001-001,Ballot Question 5,,,No,202,18,19,2,163
+Caroline,002-001,Ballot Question 1,,,Yes,1076,226,137,8,705
+Caroline,002-001,Ballot Question 1,,,No,509,92,47,5,365
+Caroline,002-001,Ballot Question 2,,,Yes,1450,287,194,15,954
+Caroline,002-001,Ballot Question 2,,,No,227,46,13,0,168
+Caroline,002-001,Ballot Question 3,,,Yes,950,199,111,9,631
+Caroline,002-001,Ballot Question 3,,,No,650,124,84,4,438
+Caroline,002-001,Ballot Question 4,,,Yes,1096,183,141,14,758
+Caroline,002-001,Ballot Question 4,,,No,667,165,73,2,427
+Caroline,002-001,Ballot Question 5,,,Yes,797,149,83,9,556
+Caroline,002-001,Ballot Question 5,,,No,597,126,67,2,402
+Caroline,003-001,Ballot Question 1,,,Yes,1528,423,200,19,886
+Caroline,003-001,Ballot Question 1,,,No,617,182,71,11,353
+Caroline,003-001,Ballot Question 2,,,Yes,1979,547,266,31,1135
+Caroline,003-001,Ballot Question 2,,,No,268,82,26,3,157
+Caroline,003-001,Ballot Question 3,,,Yes,1354,392,181,23,758
+Caroline,003-001,Ballot Question 3,,,No,817,216,94,11,496
+Caroline,003-001,Ballot Question 4,,,Yes,1465,378,206,23,858
+Caroline,003-001,Ballot Question 4,,,No,907,279,107,16,505
+Caroline,003-001,Ballot Question 5,,,Yes,1169,307,150,17,695
+Caroline,003-001,Ballot Question 5,,,No,716,199,70,12,435
+Caroline,004-001,Ballot Question 1,,,Yes,894,128,116,9,641
+Caroline,004-001,Ballot Question 1,,,No,435,50,43,6,336
+Caroline,004-001,Ballot Question 2,,,Yes,1200,162,158,14,866
+Caroline,004-001,Ballot Question 2,,,No,194,22,15,2,155
+Caroline,004-001,Ballot Question 3,,,Yes,806,114,104,8,580
+Caroline,004-001,Ballot Question 3,,,No,548,66,58,8,416
+Caroline,004-001,Ballot Question 4,,,Yes,830,100,124,9,597
+Caroline,004-001,Ballot Question 4,,,No,622,88,56,9,469
+Caroline,004-001,Ballot Question 5,,,Yes,712,89,71,6,546
+Caroline,004-001,Ballot Question 5,,,No,488,58,53,7,370
+Caroline,005-001,Ballot Question 1,,,Yes,699,67,79,7,546
+Caroline,005-001,Ballot Question 1,,,No,289,37,33,3,216
+Caroline,005-001,Ballot Question 2,,,Yes,888,92,114,12,670
+Caroline,005-001,Ballot Question 2,,,No,148,16,8,0,124
+Caroline,005-001,Ballot Question 3,,,Yes,591,56,74,5,456
+Caroline,005-001,Ballot Question 3,,,No,420,50,43,6,321
+Caroline,005-001,Ballot Question 4,,,Yes,659,58,88,8,505
+Caroline,005-001,Ballot Question 4,,,No,426,48,46,5,327
+Caroline,005-001,Ballot Question 5,,,Yes,523,51,54,5,413
+Caroline,005-001,Ballot Question 5,,,No,359,44,30,5,280
+Caroline,006-001,Ballot Question 1,,,Yes,536,137,67,5,327
+Caroline,006-001,Ballot Question 1,,,No,247,64,19,5,159
+Caroline,006-001,Ballot Question 2,,,Yes,708,182,93,7,426
+Caroline,006-001,Ballot Question 2,,,No,118,27,6,4,81
+Caroline,006-001,Ballot Question 3,,,Yes,478,128,62,6,282
+Caroline,006-001,Ballot Question 3,,,No,313,71,33,5,204
+Caroline,006-001,Ballot Question 4,,,Yes,468,108,71,9,280
+Caroline,006-001,Ballot Question 4,,,No,401,104,35,3,259
+Caroline,006-001,Ballot Question 5,,,Yes,400,97,56,2,245
+Caroline,006-001,Ballot Question 5,,,No,286,73,13,6,194
+Caroline,007-001,Ballot Question 1,,,Yes,828,149,82,25,572
+Caroline,007-001,Ballot Question 1,,,No,382,62,49,6,265
+Caroline,007-001,Ballot Question 2,,,Yes,1094,186,123,27,758
+Caroline,007-001,Ballot Question 2,,,No,158,32,13,4,109
+Caroline,007-001,Ballot Question 3,,,Yes,730,134,84,22,490
+Caroline,007-001,Ballot Question 3,,,No,485,75,50,9,351
+Caroline,007-001,Ballot Question 4,,,Yes,821,143,97,25,556
+Caroline,007-001,Ballot Question 4,,,No,501,88,50,9,354
+Caroline,007-001,Ballot Question 5,,,Yes,684,116,54,26,488
+Caroline,007-001,Ballot Question 5,,,No,399,64,53,5,277
+Caroline,008-001,Ballot Question 1,,,Yes,456,79,55,6,316
+Caroline,008-001,Ballot Question 1,,,No,257,54,24,5,174
+Caroline,008-001,Ballot Question 2,,,Yes,625,110,78,9,428
+Caroline,008-001,Ballot Question 2,,,No,116,31,8,3,74
+Caroline,008-001,Ballot Question 3,,,Yes,401,67,43,6,285
+Caroline,008-001,Ballot Question 3,,,No,320,66,38,5,211
+Caroline,008-001,Ballot Question 4,,,Yes,417,74,51,9,283
+Caroline,008-001,Ballot Question 4,,,No,362,72,41,3,246
+Caroline,008-001,Ballot Question 5,,,Yes,352,60,35,3,254
+Caroline,008-001,Ballot Question 5,,,No,265,52,26,5,182

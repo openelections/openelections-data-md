@@ -1,0 +1,1160 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Garrett,001-000,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,297,71,132,11,83
+Garrett,001-000,President - Vice Pres,,REP,Donald J. Trump and JD Vance,776,235,67,14,460
+Garrett,001-000,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,7,0,1,0,6
+Garrett,001-000,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,4,1,1,0,2
+Garrett,001-000,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",7,0,0,0,7
+Garrett,001-000,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Garrett,001-000,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Garrett,001-000,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Garrett,001-000,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Garrett,001-000,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Garrett,001-000,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Garrett,001-000,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Garrett,001-000,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Garrett,001-000,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Garrett,001-000,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Garrett,001-000,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Garrett,001-000,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Garrett,001-000,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Garrett,001-000,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Garrett,001-000,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Garrett,001-000,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Garrett,001-000,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Garrett,001-000,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Garrett,001-000,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Garrett,001-000,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Garrett,001-000,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Garrett,001-000,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Garrett,001-000,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Garrett,001-000,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Garrett,001-000,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Garrett,001-000,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Garrett,001-000,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,1,0,0,0,1
+Garrett,001-000,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Garrett,001-000,President - Vice Pres,,,Other Write-Ins,6,1,3,0,2
+Garrett,001-000,U.S. Senator,,DEM,Angela Alsobrooks,213,56,105,10,42
+Garrett,001-000,U.S. Senator,,REP,Larry Hogan,815,247,88,13,467
+Garrett,001-000,U.S. Senator,,LIB,Mike Scott,57,3,8,2,44
+Garrett,001-000,U.S. Senator,,OTC,Patrick J. Burke,1,0,0,0,1
+Garrett,001-000,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Garrett,001-000,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Garrett,001-000,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Garrett,001-000,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Garrett,001-000,U.S. Senator,,,Other Write-Ins,3,0,0,0,3
+Garrett,001-000,U.S. Congress,06,DEM,April McClain Delaney,291,69,125,11,86
+Garrett,001-000,U.S. Congress,06,REP,Neil C. Parrott,777,236,73,8,460
+Garrett,001-000,U.S. Congress,06,,Other Write-Ins,3,1,0,0,2
+Garrett,001-000,Judge Circuit Court,Garrett County Circuit Court 04,JUD,Justin N. Gregory,920,271,142,12,495
+Garrett,001-000,Judge Circuit Court,Garrett County Circuit Court 04,,Other Write-Ins,10,2,3,0,5
+Garrett,001-000,MD Supreme Court,03,JUD,Matthew J. Fader - Yes,732,207,122,8,395
+Garrett,001-000,MD Supreme Court,03,JUD,Matthew J. Fader - No,141,41,24,5,71
+Garrett,001-000,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,700,189,127,11,373
+Garrett,001-000,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,169,55,18,3,93
+Garrett,001-000,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,675,180,119,7,369
+Garrett,001-000,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,178,62,24,6,86
+Garrett,001-000,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,685,185,128,10,362
+Garrett,001-000,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,175,60,16,4,95
+Garrett,001-000,Board of Ed at Large,,NON,Matthew R. Trezise,495,157,84,3,251
+Garrett,001-000,Board of Ed at Large,,NON,Tom Woods,796,227,134,13,422
+Garrett,001-000,Board of Ed at Large,,,Other Write-Ins,40,13,8,0,19
+Garrett,002-000,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,221,46,69,11,95
+Garrett,002-000,President - Vice Pres,,REP,Donald J. Trump and JD Vance,747,143,51,16,537
+Garrett,002-000,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,5,1,0,0,4
+Garrett,002-000,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,5,1,1,1,2
+Garrett,002-000,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",14,2,2,0,10
+Garrett,002-000,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Garrett,002-000,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Garrett,002-000,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Garrett,002-000,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Garrett,002-000,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Garrett,002-000,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Garrett,002-000,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Garrett,002-000,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Garrett,002-000,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Garrett,002-000,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Garrett,002-000,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Garrett,002-000,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Garrett,002-000,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Garrett,002-000,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Garrett,002-000,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Garrett,002-000,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Garrett,002-000,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Garrett,002-000,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Garrett,002-000,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Garrett,002-000,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Garrett,002-000,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Garrett,002-000,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Garrett,002-000,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Garrett,002-000,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Garrett,002-000,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Garrett,002-000,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Garrett,002-000,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Garrett,002-000,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Garrett,002-000,President - Vice Pres,,,Other Write-Ins,3,0,1,0,2
+Garrett,002-000,U.S. Senator,,DEM,Angela Alsobrooks,152,33,50,10,59
+Garrett,002-000,U.S. Senator,,REP,Larry Hogan,741,139,64,14,524
+Garrett,002-000,U.S. Senator,,LIB,Mike Scott,72,15,6,1,50
+Garrett,002-000,U.S. Senator,,OTC,Patrick J. Burke,1,1,0,0,0
+Garrett,002-000,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Garrett,002-000,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Garrett,002-000,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Garrett,002-000,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Garrett,002-000,U.S. Senator,,,Other Write-Ins,3,0,0,1,2
+Garrett,002-000,U.S. Congress,06,DEM,April McClain Delaney,225,42,64,10,109
+Garrett,002-000,U.S. Congress,06,REP,Neil C. Parrott,731,145,56,14,516
+Garrett,002-000,U.S. Congress,06,,Other Write-Ins,0,0,0,0,0
+Garrett,002-000,Judge Circuit Court,Garrett County Circuit Court 04,JUD,Justin N. Gregory,802,145,86,18,553
+Garrett,002-000,Judge Circuit Court,Garrett County Circuit Court 04,,Other Write-Ins,10,0,5,0,5
+Garrett,002-000,MD Supreme Court,03,JUD,Matthew J. Fader - Yes,648,114,77,14,443
+Garrett,002-000,MD Supreme Court,03,JUD,Matthew J. Fader - No,147,34,18,5,90
+Garrett,002-000,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,613,114,84,16,399
+Garrett,002-000,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,163,33,10,3,117
+Garrett,002-000,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,615,107,80,14,414
+Garrett,002-000,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,151,37,13,5,96
+Garrett,002-000,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,601,112,81,14,394
+Garrett,002-000,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,166,34,12,5,115
+Garrett,002-000,Board of Ed at Large,,NON,Matthew R. Trezise,427,91,46,10,280
+Garrett,002-000,Board of Ed at Large,,NON,Tom Woods,653,132,84,17,420
+Garrett,002-000,Board of Ed at Large,,,Other Write-Ins,12,3,2,0,7
+Garrett,003-001,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,243,78,83,6,76
+Garrett,003-001,President - Vice Pres,,REP,Donald J. Trump and JD Vance,1087,474,81,22,510
+Garrett,003-001,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,10,5,1,0,4
+Garrett,003-001,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,2,0,0,0,2
+Garrett,003-001,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",25,6,6,0,13
+Garrett,003-001,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Garrett,003-001,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Garrett,003-001,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Garrett,003-001,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Garrett,003-001,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Garrett,003-001,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Garrett,003-001,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Garrett,003-001,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Garrett,003-001,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Garrett,003-001,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Garrett,003-001,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Garrett,003-001,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Garrett,003-001,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Garrett,003-001,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Garrett,003-001,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Garrett,003-001,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Garrett,003-001,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Garrett,003-001,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Garrett,003-001,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Garrett,003-001,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Garrett,003-001,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Garrett,003-001,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Garrett,003-001,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Garrett,003-001,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Garrett,003-001,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Garrett,003-001,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Garrett,003-001,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Garrett,003-001,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Garrett,003-001,President - Vice Pres,,,Other Write-Ins,5,0,1,0,4
+Garrett,003-001,U.S. Senator,,DEM,Angela Alsobrooks,160,55,58,7,40
+Garrett,003-001,U.S. Senator,,REP,Larry Hogan,1049,449,100,18,482
+Garrett,003-001,U.S. Senator,,LIB,Mike Scott,101,33,2,2,64
+Garrett,003-001,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Garrett,003-001,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Garrett,003-001,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Garrett,003-001,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Garrett,003-001,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Garrett,003-001,U.S. Senator,,,Other Write-Ins,6,4,0,0,2
+Garrett,003-001,U.S. Congress,06,DEM,April McClain Delaney,235,82,76,5,72
+Garrett,003-001,U.S. Congress,06,REP,Neil C. Parrott,1070,462,84,18,506
+Garrett,003-001,U.S. Congress,06,,Other Write-Ins,1,0,0,0,1
+Garrett,003-001,Judge Circuit Court,Garrett County Circuit Court 04,JUD,Justin N. Gregory,1043,441,108,18,476
+Garrett,003-001,Judge Circuit Court,Garrett County Circuit Court 04,,Other Write-Ins,4,2,0,0,2
+Garrett,003-001,MD Supreme Court,03,JUD,Matthew J. Fader - Yes,843,355,88,16,384
+Garrett,003-001,MD Supreme Court,03,JUD,Matthew J. Fader - No,145,65,12,2,66
+Garrett,003-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,797,335,92,14,356
+Garrett,003-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,153,72,7,4,70
+Garrett,003-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,791,341,90,15,345
+Garrett,003-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,155,66,9,3,77
+Garrett,003-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,785,330,93,14,348
+Garrett,003-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,159,77,6,3,73
+Garrett,003-001,Board of Ed at Large,,NON,Matthew R. Trezise,556,252,58,4,242
+Garrett,003-001,Board of Ed at Large,,NON,Tom Woods,782,348,92,12,330
+Garrett,003-001,Board of Ed at Large,,,Other Write-Ins,11,6,0,0,5
+Garrett,003-002,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,84,27,29,5,23
+Garrett,003-002,President - Vice Pres,,REP,Donald J. Trump and JD Vance,326,124,20,2,180
+Garrett,003-002,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,1,0,1,0,0
+Garrett,003-002,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,0,0,0,0,0
+Garrett,003-002,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",7,3,3,0,1
+Garrett,003-002,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Garrett,003-002,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Garrett,003-002,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Garrett,003-002,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Garrett,003-002,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Garrett,003-002,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Garrett,003-002,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Garrett,003-002,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Garrett,003-002,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Garrett,003-002,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Garrett,003-002,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Garrett,003-002,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Garrett,003-002,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Garrett,003-002,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Garrett,003-002,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Garrett,003-002,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Garrett,003-002,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Garrett,003-002,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Garrett,003-002,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Garrett,003-002,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Garrett,003-002,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Garrett,003-002,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Garrett,003-002,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Garrett,003-002,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Garrett,003-002,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Garrett,003-002,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Garrett,003-002,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Garrett,003-002,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Garrett,003-002,President - Vice Pres,,,Other Write-Ins,0,0,0,0,0
+Garrett,003-002,U.S. Senator,,DEM,Angela Alsobrooks,63,20,21,5,17
+Garrett,003-002,U.S. Senator,,REP,Larry Hogan,314,116,30,2,166
+Garrett,003-002,U.S. Senator,,LIB,Mike Scott,32,13,1,0,18
+Garrett,003-002,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Garrett,003-002,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Garrett,003-002,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Garrett,003-002,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Garrett,003-002,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Garrett,003-002,U.S. Senator,,,Other Write-Ins,0,0,0,0,0
+Garrett,003-002,U.S. Congress,06,DEM,April McClain Delaney,90,30,30,5,25
+Garrett,003-002,U.S. Congress,06,REP,Neil C. Parrott,318,118,22,2,176
+Garrett,003-002,U.S. Congress,06,,Other Write-Ins,0,0,0,0,0
+Garrett,003-002,Judge Circuit Court,Garrett County Circuit Court 04,JUD,Justin N. Gregory,323,119,39,7,158
+Garrett,003-002,Judge Circuit Court,Garrett County Circuit Court 04,,Other Write-Ins,2,0,0,0,2
+Garrett,003-002,MD Supreme Court,03,JUD,Matthew J. Fader - Yes,271,97,36,5,133
+Garrett,003-002,MD Supreme Court,03,JUD,Matthew J. Fader - No,49,19,3,0,27
+Garrett,003-002,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,255,96,35,5,119
+Garrett,003-002,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,59,21,4,0,34
+Garrett,003-002,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,245,96,31,5,113
+Garrett,003-002,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,63,19,6,0,38
+Garrett,003-002,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,250,94,35,5,116
+Garrett,003-002,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,67,25,5,0,37
+Garrett,003-002,Board of Ed at Large,,NON,Matthew R. Trezise,163,65,20,5,73
+Garrett,003-002,Board of Ed at Large,,NON,Tom Woods,257,101,36,5,115
+Garrett,003-002,Board of Ed at Large,,,Other Write-Ins,1,1,0,0,0
+Garrett,004-000,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,44,7,11,4,22
+Garrett,004-000,President - Vice Pres,,REP,Donald J. Trump and JD Vance,306,65,16,7,218
+Garrett,004-000,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,1,0,0,0,1
+Garrett,004-000,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,2,1,0,0,1
+Garrett,004-000,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",6,0,1,0,5
+Garrett,004-000,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Garrett,004-000,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Garrett,004-000,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Garrett,004-000,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Garrett,004-000,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Garrett,004-000,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Garrett,004-000,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Garrett,004-000,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Garrett,004-000,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Garrett,004-000,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Garrett,004-000,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Garrett,004-000,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Garrett,004-000,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Garrett,004-000,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Garrett,004-000,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Garrett,004-000,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Garrett,004-000,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Garrett,004-000,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Garrett,004-000,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Garrett,004-000,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Garrett,004-000,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Garrett,004-000,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Garrett,004-000,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Garrett,004-000,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Garrett,004-000,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Garrett,004-000,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Garrett,004-000,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Garrett,004-000,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Garrett,004-000,President - Vice Pres,,,Other Write-Ins,2,0,1,0,1
+Garrett,004-000,U.S. Senator,,DEM,Angela Alsobrooks,24,6,6,2,10
+Garrett,004-000,U.S. Senator,,REP,Larry Hogan,287,56,22,9,200
+Garrett,004-000,U.S. Senator,,LIB,Mike Scott,41,8,1,0,32
+Garrett,004-000,U.S. Senator,,OTC,Patrick J. Burke,2,0,0,0,2
+Garrett,004-000,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Garrett,004-000,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Garrett,004-000,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Garrett,004-000,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Garrett,004-000,U.S. Senator,,,Other Write-Ins,2,0,0,0,2
+Garrett,004-000,U.S. Congress,06,DEM,April McClain Delaney,41,8,9,5,19
+Garrett,004-000,U.S. Congress,06,REP,Neil C. Parrott,307,64,18,6,219
+Garrett,004-000,U.S. Congress,06,,Other Write-Ins,1,0,1,0,0
+Garrett,004-000,Judge Circuit Court,Garrett County Circuit Court 04,JUD,Justin N. Gregory,308,64,21,11,212
+Garrett,004-000,Judge Circuit Court,Garrett County Circuit Court 04,,Other Write-Ins,3,0,2,0,1
+Garrett,004-000,MD Supreme Court,03,JUD,Matthew J. Fader - Yes,250,52,17,10,171
+Garrett,004-000,MD Supreme Court,03,JUD,Matthew J. Fader - No,69,15,3,1,50
+Garrett,004-000,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,233,53,15,9,156
+Garrett,004-000,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,76,11,5,1,59
+Garrett,004-000,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,231,49,15,9,158
+Garrett,004-000,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,75,14,5,1,55
+Garrett,004-000,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,235,50,17,9,159
+Garrett,004-000,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,77,14,5,1,57
+Garrett,004-000,Board of Ed at Large,,NON,Matthew R. Trezise,190,38,12,10,130
+Garrett,004-000,Board of Ed at Large,,NON,Tom Woods,258,48,18,7,185
+Garrett,004-000,Board of Ed at Large,,,Other Write-Ins,1,0,0,0,1
+Garrett,005-000,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,232,52,63,7,110
+Garrett,005-000,President - Vice Pres,,REP,Donald J. Trump and JD Vance,849,225,88,23,513
+Garrett,005-000,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,3,0,1,0,2
+Garrett,005-000,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,0,0,0,0,0
+Garrett,005-000,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",11,1,2,1,7
+Garrett,005-000,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Garrett,005-000,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Garrett,005-000,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Garrett,005-000,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Garrett,005-000,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Garrett,005-000,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Garrett,005-000,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Garrett,005-000,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Garrett,005-000,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Garrett,005-000,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Garrett,005-000,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Garrett,005-000,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Garrett,005-000,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Garrett,005-000,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Garrett,005-000,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Garrett,005-000,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Garrett,005-000,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Garrett,005-000,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Garrett,005-000,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Garrett,005-000,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Garrett,005-000,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Garrett,005-000,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Garrett,005-000,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Garrett,005-000,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Garrett,005-000,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Garrett,005-000,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Garrett,005-000,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Garrett,005-000,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Garrett,005-000,President - Vice Pres,,,Other Write-Ins,8,0,3,1,4
+Garrett,005-000,U.S. Senator,,DEM,Angela Alsobrooks,166,36,47,7,76
+Garrett,005-000,U.S. Senator,,REP,Larry Hogan,855,226,108,22,499
+Garrett,005-000,U.S. Senator,,LIB,Mike Scott,68,12,6,1,49
+Garrett,005-000,U.S. Senator,,OTC,Patrick J. Burke,2,2,0,0,0
+Garrett,005-000,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Garrett,005-000,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Garrett,005-000,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Garrett,005-000,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Garrett,005-000,U.S. Senator,,,Other Write-Ins,1,0,0,0,1
+Garrett,005-000,U.S. Congress,06,DEM,April McClain Delaney,240,51,62,8,119
+Garrett,005-000,U.S. Congress,06,REP,Neil C. Parrott,840,224,97,23,496
+Garrett,005-000,U.S. Congress,06,,Other Write-Ins,1,0,0,0,1
+Garrett,005-000,Judge Circuit Court,Garrett County Circuit Court 04,JUD,Justin N. Gregory,903,218,129,23,533
+Garrett,005-000,Judge Circuit Court,Garrett County Circuit Court 04,,Other Write-Ins,4,1,1,0,2
+Garrett,005-000,MD Supreme Court,03,JUD,Matthew J. Fader - Yes,710,170,117,22,401
+Garrett,005-000,MD Supreme Court,03,JUD,Matthew J. Fader - No,128,32,13,5,78
+Garrett,005-000,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,648,150,107,21,370
+Garrett,005-000,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,174,48,21,5,100
+Garrett,005-000,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,656,148,108,24,376
+Garrett,005-000,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,157,42,20,3,92
+Garrett,005-000,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,652,149,111,23,369
+Garrett,005-000,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,160,41,18,2,99
+Garrett,005-000,Board of Ed at Large,,NON,Matthew R. Trezise,509,122,76,13,298
+Garrett,005-000,Board of Ed at Large,,NON,Tom Woods,721,177,120,23,401
+Garrett,005-000,Board of Ed at Large,,,Other Write-Ins,14,4,1,0,9
+Garrett,006-000,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,407,102,160,8,137
+Garrett,006-000,President - Vice Pres,,REP,Donald J. Trump and JD Vance,858,291,115,29,423
+Garrett,006-000,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,9,1,3,0,5
+Garrett,006-000,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,3,0,0,0,3
+Garrett,006-000,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",15,1,2,0,12
+Garrett,006-000,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Garrett,006-000,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Garrett,006-000,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Garrett,006-000,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Garrett,006-000,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Garrett,006-000,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Garrett,006-000,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Garrett,006-000,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Garrett,006-000,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Garrett,006-000,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Garrett,006-000,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Garrett,006-000,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Garrett,006-000,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Garrett,006-000,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Garrett,006-000,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Garrett,006-000,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Garrett,006-000,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Garrett,006-000,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Garrett,006-000,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Garrett,006-000,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Garrett,006-000,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Garrett,006-000,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Garrett,006-000,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Garrett,006-000,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Garrett,006-000,President - Vice Pres,,UNA,Peter Sonski,1,1,0,0,0
+Garrett,006-000,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Garrett,006-000,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,1,0,0,0,1
+Garrett,006-000,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Garrett,006-000,President - Vice Pres,,,Other Write-Ins,2,2,0,0,0
+Garrett,006-000,U.S. Senator,,DEM,Angela Alsobrooks,285,77,107,6,95
+Garrett,006-000,U.S. Senator,,REP,Larry Hogan,950,297,162,30,461
+Garrett,006-000,U.S. Senator,,LIB,Mike Scott,41,14,9,0,18
+Garrett,006-000,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Garrett,006-000,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Garrett,006-000,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Garrett,006-000,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Garrett,006-000,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Garrett,006-000,U.S. Senator,,,Other Write-Ins,3,2,1,0,0
+Garrett,006-000,U.S. Congress,06,DEM,April McClain Delaney,388,99,149,7,133
+Garrett,006-000,U.S. Congress,06,REP,Neil C. Parrott,873,286,125,28,434
+Garrett,006-000,U.S. Congress,06,,Other Write-Ins,0,0,0,0,0
+Garrett,006-000,Judge Circuit Court,Garrett County Circuit Court 04,JUD,Justin N. Gregory,1110,350,220,27,513
+Garrett,006-000,Judge Circuit Court,Garrett County Circuit Court 04,,Other Write-Ins,10,1,3,0,6
+Garrett,006-000,MD Supreme Court,03,JUD,Matthew J. Fader - Yes,864,276,174,23,391
+Garrett,006-000,MD Supreme Court,03,JUD,Matthew J. Fader - No,185,54,28,4,99
+Garrett,006-000,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,840,258,183,22,377
+Garrett,006-000,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,197,70,20,3,104
+Garrett,006-000,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,808,248,171,23,366
+Garrett,006-000,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,215,74,24,3,114
+Garrett,006-000,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,813,255,177,21,360
+Garrett,006-000,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,223,71,23,5,124
+Garrett,006-000,Board of Ed at Large,,NON,Matthew R. Trezise,606,194,117,15,280
+Garrett,006-000,Board of Ed at Large,,NON,Tom Woods,873,271,192,17,393
+Garrett,006-000,Board of Ed at Large,,,Other Write-Ins,36,4,10,0,22
+Garrett,007-000,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,336,132,112,12,80
+Garrett,007-000,President - Vice Pres,,REP,Donald J. Trump and JD Vance,883,413,95,19,356
+Garrett,007-000,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,4,2,0,0,2
+Garrett,007-000,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,3,2,1,0,0
+Garrett,007-000,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",19,10,2,0,7
+Garrett,007-000,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Garrett,007-000,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Garrett,007-000,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Garrett,007-000,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Garrett,007-000,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Garrett,007-000,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Garrett,007-000,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Garrett,007-000,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Garrett,007-000,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Garrett,007-000,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Garrett,007-000,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Garrett,007-000,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Garrett,007-000,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Garrett,007-000,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Garrett,007-000,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Garrett,007-000,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Garrett,007-000,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Garrett,007-000,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Garrett,007-000,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Garrett,007-000,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Garrett,007-000,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Garrett,007-000,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Garrett,007-000,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Garrett,007-000,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Garrett,007-000,President - Vice Pres,,UNA,Peter Sonski,1,0,1,0,0
+Garrett,007-000,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Garrett,007-000,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Garrett,007-000,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Garrett,007-000,President - Vice Pres,,,Other Write-Ins,5,1,1,0,3
+Garrett,007-000,U.S. Senator,,DEM,Angela Alsobrooks,234,92,82,9,51
+Garrett,007-000,U.S. Senator,,REP,Larry Hogan,923,426,127,18,352
+Garrett,007-000,U.S. Senator,,LIB,Mike Scott,70,24,4,4,38
+Garrett,007-000,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Garrett,007-000,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Garrett,007-000,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Garrett,007-000,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Garrett,007-000,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Garrett,007-000,U.S. Senator,,,Other Write-Ins,5,5,0,0,0
+Garrett,007-000,U.S. Congress,06,DEM,April McClain Delaney,333,124,106,12,91
+Garrett,007-000,U.S. Congress,06,REP,Neil C. Parrott,885,421,104,17,343
+Garrett,007-000,U.S. Congress,06,,Other Write-Ins,0,0,0,0,0
+Garrett,007-000,Judge Circuit Court,Garrett County Circuit Court 04,JUD,Justin N. Gregory,1092,508,166,22,396
+Garrett,007-000,Judge Circuit Court,Garrett County Circuit Court 04,,Other Write-Ins,7,2,1,0,4
+Garrett,007-000,MD Supreme Court,03,JUD,Matthew J. Fader - Yes,833,389,127,19,298
+Garrett,007-000,MD Supreme Court,03,JUD,Matthew J. Fader - No,154,64,13,6,71
+Garrett,007-000,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,787,365,126,17,279
+Garrett,007-000,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,188,81,14,8,85
+Garrett,007-000,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,758,342,118,18,280
+Garrett,007-000,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,210,101,22,7,80
+Garrett,007-000,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,754,341,124,18,271
+Garrett,007-000,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,216,103,19,7,87
+Garrett,007-000,Board of Ed at Large,,NON,Matthew R. Trezise,591,296,60,13,222
+Garrett,007-000,Board of Ed at Large,,NON,Tom Woods,913,417,147,20,329
+Garrett,007-000,Board of Ed at Large,,,Other Write-Ins,27,11,5,3,8
+Garrett,008-001,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,47,13,15,1,18
+Garrett,008-001,President - Vice Pres,,REP,Donald J. Trump and JD Vance,323,98,16,13,196
+Garrett,008-001,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,0,0,0,0,0
+Garrett,008-001,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,1,0,0,0,1
+Garrett,008-001,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",3,0,1,0,2
+Garrett,008-001,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Garrett,008-001,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Garrett,008-001,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Garrett,008-001,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Garrett,008-001,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Garrett,008-001,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Garrett,008-001,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Garrett,008-001,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Garrett,008-001,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Garrett,008-001,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Garrett,008-001,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Garrett,008-001,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Garrett,008-001,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Garrett,008-001,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Garrett,008-001,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Garrett,008-001,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Garrett,008-001,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Garrett,008-001,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Garrett,008-001,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Garrett,008-001,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Garrett,008-001,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Garrett,008-001,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Garrett,008-001,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Garrett,008-001,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Garrett,008-001,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Garrett,008-001,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Garrett,008-001,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Garrett,008-001,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Garrett,008-001,President - Vice Pres,,,Other Write-Ins,0,0,0,0,0
+Garrett,008-001,U.S. Senator,,DEM,Angela Alsobrooks,34,11,9,1,13
+Garrett,008-001,U.S. Senator,,REP,Larry Hogan,306,92,23,11,180
+Garrett,008-001,U.S. Senator,,LIB,Mike Scott,28,8,0,1,19
+Garrett,008-001,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Garrett,008-001,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Garrett,008-001,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Garrett,008-001,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Garrett,008-001,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Garrett,008-001,U.S. Senator,,,Other Write-Ins,0,0,0,0,0
+Garrett,008-001,U.S. Congress,06,DEM,April McClain Delaney,44,14,12,3,15
+Garrett,008-001,U.S. Congress,06,REP,Neil C. Parrott,319,95,19,11,194
+Garrett,008-001,U.S. Congress,06,,Other Write-Ins,0,0,0,0,0
+Garrett,008-001,Judge Circuit Court,Garrett County Circuit Court 04,JUD,Justin N. Gregory,342,97,30,13,202
+Garrett,008-001,Judge Circuit Court,Garrett County Circuit Court 04,,Other Write-Ins,0,0,0,0,0
+Garrett,008-001,MD Supreme Court,03,JUD,Matthew J. Fader - Yes,246,65,22,13,146
+Garrett,008-001,MD Supreme Court,03,JUD,Matthew J. Fader - No,54,23,2,0,29
+Garrett,008-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,223,58,20,13,132
+Garrett,008-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,67,23,3,0,41
+Garrett,008-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,213,56,20,13,124
+Garrett,008-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,77,25,4,0,48
+Garrett,008-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,209,52,19,13,125
+Garrett,008-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,82,30,4,0,48
+Garrett,008-001,Board of Ed at Large,,NON,Matthew R. Trezise,135,36,8,6,85
+Garrett,008-001,Board of Ed at Large,,NON,Tom Woods,284,85,23,11,165
+Garrett,008-001,Board of Ed at Large,,,Other Write-Ins,4,1,0,0,3
+Garrett,008-002,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,42,15,11,3,13
+Garrett,008-002,President - Vice Pres,,REP,Donald J. Trump and JD Vance,395,137,24,8,226
+Garrett,008-002,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,1,0,0,0,1
+Garrett,008-002,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,0,0,0,0,0
+Garrett,008-002,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",5,3,0,0,2
+Garrett,008-002,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Garrett,008-002,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Garrett,008-002,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Garrett,008-002,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Garrett,008-002,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Garrett,008-002,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Garrett,008-002,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Garrett,008-002,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Garrett,008-002,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Garrett,008-002,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Garrett,008-002,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Garrett,008-002,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Garrett,008-002,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Garrett,008-002,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Garrett,008-002,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Garrett,008-002,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Garrett,008-002,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Garrett,008-002,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Garrett,008-002,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Garrett,008-002,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Garrett,008-002,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Garrett,008-002,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Garrett,008-002,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Garrett,008-002,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Garrett,008-002,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Garrett,008-002,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Garrett,008-002,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Garrett,008-002,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Garrett,008-002,President - Vice Pres,,,Other Write-Ins,0,0,0,0,0
+Garrett,008-002,U.S. Senator,,DEM,Angela Alsobrooks,29,8,8,3,10
+Garrett,008-002,U.S. Senator,,REP,Larry Hogan,353,122,24,5,202
+Garrett,008-002,U.S. Senator,,LIB,Mike Scott,44,15,1,2,26
+Garrett,008-002,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Garrett,008-002,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Garrett,008-002,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Garrett,008-002,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Garrett,008-002,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Garrett,008-002,U.S. Senator,,,Other Write-Ins,1,0,0,0,1
+Garrett,008-002,U.S. Congress,06,DEM,April McClain Delaney,53,18,10,3,22
+Garrett,008-002,U.S. Congress,06,REP,Neil C. Parrott,383,137,23,7,216
+Garrett,008-002,U.S. Congress,06,,Other Write-Ins,0,0,0,0,0
+Garrett,008-002,Judge Circuit Court,Garrett County Circuit Court 04,JUD,Justin N. Gregory,387,134,23,9,221
+Garrett,008-002,Judge Circuit Court,Garrett County Circuit Court 04,,Other Write-Ins,1,0,0,0,1
+Garrett,008-002,MD Supreme Court,03,JUD,Matthew J. Fader - Yes,280,90,20,9,161
+Garrett,008-002,MD Supreme Court,03,JUD,Matthew J. Fader - No,64,26,3,1,34
+Garrett,008-002,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,246,75,22,8,141
+Garrett,008-002,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,88,38,2,1,47
+Garrett,008-002,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,244,75,22,6,141
+Garrett,008-002,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,88,37,1,4,46
+Garrett,008-002,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,245,76,23,8,138
+Garrett,008-002,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,91,37,1,2,51
+Garrett,008-002,Board of Ed at Large,,NON,Matthew R. Trezise,179,57,11,4,107
+Garrett,008-002,Board of Ed at Large,,NON,Tom Woods,308,111,24,6,167
+Garrett,008-002,Board of Ed at Large,,,Other Write-Ins,6,2,1,1,2
+Garrett,009-000,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,122,16,45,2,59
+Garrett,009-000,President - Vice Pres,,REP,Donald J. Trump and JD Vance,574,124,48,19,383
+Garrett,009-000,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,3,1,0,0,2
+Garrett,009-000,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,5,2,0,0,3
+Garrett,009-000,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",9,1,1,0,7
+Garrett,009-000,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Garrett,009-000,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Garrett,009-000,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Garrett,009-000,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Garrett,009-000,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Garrett,009-000,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Garrett,009-000,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Garrett,009-000,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Garrett,009-000,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Garrett,009-000,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Garrett,009-000,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Garrett,009-000,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Garrett,009-000,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Garrett,009-000,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Garrett,009-000,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Garrett,009-000,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Garrett,009-000,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Garrett,009-000,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Garrett,009-000,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Garrett,009-000,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Garrett,009-000,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Garrett,009-000,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Garrett,009-000,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Garrett,009-000,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Garrett,009-000,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Garrett,009-000,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Garrett,009-000,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Garrett,009-000,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Garrett,009-000,President - Vice Pres,,,Other Write-Ins,1,0,1,0,0
+Garrett,009-000,U.S. Senator,,DEM,Angela Alsobrooks,86,15,28,3,40
+Garrett,009-000,U.S. Senator,,REP,Larry Hogan,550,115,66,16,353
+Garrett,009-000,U.S. Senator,,LIB,Mike Scott,61,9,3,1,48
+Garrett,009-000,U.S. Senator,,OTC,Patrick J. Burke,1,1,0,0,0
+Garrett,009-000,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Garrett,009-000,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Garrett,009-000,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Garrett,009-000,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Garrett,009-000,U.S. Senator,,,Other Write-Ins,1,0,0,0,1
+Garrett,009-000,U.S. Congress,06,DEM,April McClain Delaney,129,16,43,2,68
+Garrett,009-000,U.S. Congress,06,REP,Neil C. Parrott,561,124,52,17,368
+Garrett,009-000,U.S. Congress,06,,Other Write-Ins,1,0,0,0,1
+Garrett,009-000,Judge Circuit Court,Garrett County Circuit Court 04,JUD,Justin N. Gregory,583,110,75,12,386
+Garrett,009-000,Judge Circuit Court,Garrett County Circuit Court 04,,Other Write-Ins,2,2,0,0,0
+Garrett,009-000,MD Supreme Court,03,JUD,Matthew J. Fader - Yes,495,96,68,10,321
+Garrett,009-000,MD Supreme Court,03,JUD,Matthew J. Fader - No,76,11,5,2,58
+Garrett,009-000,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,463,86,65,10,302
+Garrett,009-000,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,94,17,7,2,68
+Garrett,009-000,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,475,91,65,10,309
+Garrett,009-000,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,81,11,6,2,62
+Garrett,009-000,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,464,89,64,10,301
+Garrett,009-000,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,89,12,8,3,66
+Garrett,009-000,Board of Ed at Large,,NON,Matthew R. Trezise,350,68,39,7,236
+Garrett,009-000,Board of Ed at Large,,NON,Tom Woods,461,88,63,8,302
+Garrett,009-000,Board of Ed at Large,,,Other Write-Ins,4,2,1,0,1
+Garrett,010-000,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,268,86,108,7,67
+Garrett,010-000,President - Vice Pres,,REP,Donald J. Trump and JD Vance,835,341,72,16,406
+Garrett,010-000,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,8,2,1,0,5
+Garrett,010-000,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,3,1,0,0,2
+Garrett,010-000,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",14,3,4,0,7
+Garrett,010-000,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Garrett,010-000,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Garrett,010-000,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Garrett,010-000,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Garrett,010-000,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Garrett,010-000,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Garrett,010-000,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Garrett,010-000,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Garrett,010-000,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Garrett,010-000,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Garrett,010-000,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Garrett,010-000,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Garrett,010-000,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Garrett,010-000,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Garrett,010-000,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Garrett,010-000,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Garrett,010-000,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Garrett,010-000,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Garrett,010-000,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Garrett,010-000,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Garrett,010-000,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Garrett,010-000,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Garrett,010-000,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Garrett,010-000,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Garrett,010-000,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Garrett,010-000,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Garrett,010-000,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Garrett,010-000,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Garrett,010-000,President - Vice Pres,,,Other Write-Ins,1,0,0,0,1
+Garrett,010-000,U.S. Senator,,DEM,Angela Alsobrooks,181,61,78,4,38
+Garrett,010-000,U.S. Senator,,REP,Larry Hogan,835,340,98,15,382
+Garrett,010-000,U.S. Senator,,LIB,Mike Scott,83,19,7,3,54
+Garrett,010-000,U.S. Senator,,OTC,Patrick J. Burke,1,0,0,0,1
+Garrett,010-000,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Garrett,010-000,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Garrett,010-000,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Garrett,010-000,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Garrett,010-000,U.S. Senator,,,Other Write-Ins,2,1,1,0,0
+Garrett,010-000,U.S. Congress,06,DEM,April McClain Delaney,284,93,107,7,77
+Garrett,010-000,U.S. Congress,06,REP,Neil C. Parrott,816,333,78,15,390
+Garrett,010-000,U.S. Congress,06,,Other Write-Ins,0,0,0,0,0
+Garrett,010-000,Judge Circuit Court,Garrett County Circuit Court 04,JUD,Justin N. Gregory,986,389,150,19,428
+Garrett,010-000,Judge Circuit Court,Garrett County Circuit Court 04,,Other Write-Ins,5,3,2,0,0
+Garrett,010-000,MD Supreme Court,03,JUD,Matthew J. Fader - Yes,749,283,122,19,325
+Garrett,010-000,MD Supreme Court,03,JUD,Matthew J. Fader - No,169,71,17,2,79
+Garrett,010-000,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,704,265,123,19,297
+Garrett,010-000,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,208,87,18,2,101
+Garrett,010-000,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,688,255,112,18,303
+Garrett,010-000,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,204,90,22,3,89
+Garrett,010-000,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,698,261,122,17,298
+Garrett,010-000,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,201,87,15,4,95
+Garrett,010-000,Board of Ed at Large,,NON,Matthew R. Trezise,481,186,71,7,217
+Garrett,010-000,Board of Ed at Large,,NON,Tom Woods,809,315,134,15,345
+Garrett,010-000,Board of Ed at Large,,,Other Write-Ins,32,16,6,2,8
+Garrett,011-000,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,17,7,3,3,4
+Garrett,011-000,President - Vice Pres,,REP,Donald J. Trump and JD Vance,71,15,7,2,47
+Garrett,011-000,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,0,0,0,0,0
+Garrett,011-000,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,1,0,0,0,1
+Garrett,011-000,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",0,0,0,0,0
+Garrett,011-000,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Garrett,011-000,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Garrett,011-000,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Garrett,011-000,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Garrett,011-000,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Garrett,011-000,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Garrett,011-000,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Garrett,011-000,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Garrett,011-000,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Garrett,011-000,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Garrett,011-000,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Garrett,011-000,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Garrett,011-000,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Garrett,011-000,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Garrett,011-000,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Garrett,011-000,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Garrett,011-000,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Garrett,011-000,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Garrett,011-000,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Garrett,011-000,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Garrett,011-000,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Garrett,011-000,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Garrett,011-000,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Garrett,011-000,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Garrett,011-000,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Garrett,011-000,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Garrett,011-000,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Garrett,011-000,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Garrett,011-000,President - Vice Pres,,,Other Write-Ins,0,0,0,0,0
+Garrett,011-000,U.S. Senator,,DEM,Angela Alsobrooks,15,7,3,3,2
+Garrett,011-000,U.S. Senator,,REP,Larry Hogan,68,14,7,2,45
+Garrett,011-000,U.S. Senator,,LIB,Mike Scott,5,1,0,0,4
+Garrett,011-000,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Garrett,011-000,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Garrett,011-000,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Garrett,011-000,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Garrett,011-000,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Garrett,011-000,U.S. Senator,,,Other Write-Ins,0,0,0,0,0
+Garrett,011-000,U.S. Congress,06,DEM,April McClain Delaney,16,8,3,3,2
+Garrett,011-000,U.S. Congress,06,REP,Neil C. Parrott,69,14,7,2,46
+Garrett,011-000,U.S. Congress,06,,Other Write-Ins,0,0,0,0,0
+Garrett,011-000,Judge Circuit Court,Garrett County Circuit Court 04,JUD,Justin N. Gregory,66,15,8,4,39
+Garrett,011-000,Judge Circuit Court,Garrett County Circuit Court 04,,Other Write-Ins,0,0,0,0,0
+Garrett,011-000,MD Supreme Court,03,JUD,Matthew J. Fader - Yes,62,17,6,4,35
+Garrett,011-000,MD Supreme Court,03,JUD,Matthew J. Fader - No,6,1,0,0,5
+Garrett,011-000,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,53,17,4,4,28
+Garrett,011-000,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,12,2,2,0,8
+Garrett,011-000,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,56,17,4,4,31
+Garrett,011-000,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,11,2,2,0,7
+Garrett,011-000,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,57,18,4,4,31
+Garrett,011-000,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,11,2,2,0,7
+Garrett,011-000,Board of Ed at Large,,NON,Matthew R. Trezise,39,9,6,3,21
+Garrett,011-000,Board of Ed at Large,,NON,Tom Woods,54,13,10,3,28
+Garrett,011-000,Board of Ed at Large,,,Other Write-Ins,0,0,0,0,0
+Garrett,012-000,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,80,14,30,5,31
+Garrett,012-000,President - Vice Pres,,REP,Donald J. Trump and JD Vance,346,105,23,16,202
+Garrett,012-000,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,1,0,0,0,1
+Garrett,012-000,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,2,2,0,0,0
+Garrett,012-000,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",6,2,0,0,4
+Garrett,012-000,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Garrett,012-000,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Garrett,012-000,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Garrett,012-000,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Garrett,012-000,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Garrett,012-000,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Garrett,012-000,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Garrett,012-000,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Garrett,012-000,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Garrett,012-000,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Garrett,012-000,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Garrett,012-000,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Garrett,012-000,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Garrett,012-000,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Garrett,012-000,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Garrett,012-000,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Garrett,012-000,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Garrett,012-000,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Garrett,012-000,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Garrett,012-000,President - Vice Pres,,UNA,Brian Larry Kienitz,2,0,0,0,2
+Garrett,012-000,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Garrett,012-000,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Garrett,012-000,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Garrett,012-000,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Garrett,012-000,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Garrett,012-000,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Garrett,012-000,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Garrett,012-000,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Garrett,012-000,President - Vice Pres,,,Other Write-Ins,3,0,1,0,2
+Garrett,012-000,U.S. Senator,,DEM,Angela Alsobrooks,54,11,26,3,14
+Garrett,012-000,U.S. Senator,,REP,Larry Hogan,345,105,24,16,200
+Garrett,012-000,U.S. Senator,,LIB,Mike Scott,27,5,2,1,19
+Garrett,012-000,U.S. Senator,,OTC,Patrick J. Burke,4,0,0,0,4
+Garrett,012-000,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Garrett,012-000,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Garrett,012-000,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Garrett,012-000,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Garrett,012-000,U.S. Senator,,,Other Write-Ins,2,0,0,0,2
+Garrett,012-000,U.S. Congress,06,DEM,April McClain Delaney,73,14,31,5,23
+Garrett,012-000,U.S. Congress,06,REP,Neil C. Parrott,362,105,22,15,220
+Garrett,012-000,U.S. Congress,06,,Other Write-Ins,0,0,0,0,0
+Garrett,012-000,Judge Circuit Court,Garrett County Circuit Court 04,JUD,Justin N. Gregory,363,99,42,15,207
+Garrett,012-000,Judge Circuit Court,Garrett County Circuit Court 04,,Other Write-Ins,0,0,0,0,0
+Garrett,012-000,MD Supreme Court,03,JUD,Matthew J. Fader - Yes,272,76,32,10,154
+Garrett,012-000,MD Supreme Court,03,JUD,Matthew J. Fader - No,42,6,8,3,25
+Garrett,012-000,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,239,60,33,10,136
+Garrett,012-000,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,62,17,5,3,37
+Garrett,012-000,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,242,59,31,9,143
+Garrett,012-000,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,54,19,5,3,27
+Garrett,012-000,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,243,59,32,10,142
+Garrett,012-000,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,56,18,6,3,29
+Garrett,012-000,Board of Ed at Large,,NON,Matthew R. Trezise,183,44,32,3,104
+Garrett,012-000,Board of Ed at Large,,NON,Tom Woods,285,77,40,13,155
+Garrett,012-000,Board of Ed at Large,,,Other Write-Ins,9,1,2,1,5
+Garrett,013-000,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,48,7,9,2,30
+Garrett,013-000,President - Vice Pres,,REP,Donald J. Trump and JD Vance,235,54,10,9,162
+Garrett,013-000,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,0,0,0,0,0
+Garrett,013-000,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,1,0,0,0,1
+Garrett,013-000,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",7,1,1,0,5
+Garrett,013-000,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Garrett,013-000,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Garrett,013-000,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Garrett,013-000,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Garrett,013-000,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Garrett,013-000,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Garrett,013-000,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Garrett,013-000,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Garrett,013-000,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Garrett,013-000,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Garrett,013-000,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Garrett,013-000,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Garrett,013-000,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Garrett,013-000,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Garrett,013-000,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Garrett,013-000,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Garrett,013-000,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Garrett,013-000,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Garrett,013-000,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Garrett,013-000,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Garrett,013-000,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Garrett,013-000,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Garrett,013-000,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Garrett,013-000,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Garrett,013-000,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Garrett,013-000,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Garrett,013-000,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Garrett,013-000,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Garrett,013-000,President - Vice Pres,,,Other Write-Ins,1,1,0,0,0
+Garrett,013-000,U.S. Senator,,DEM,Angela Alsobrooks,36,10,6,2,18
+Garrett,013-000,U.S. Senator,,REP,Larry Hogan,235,48,15,8,164
+Garrett,013-000,U.S. Senator,,LIB,Mike Scott,19,4,0,1,14
+Garrett,013-000,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Garrett,013-000,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Garrett,013-000,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Garrett,013-000,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Garrett,013-000,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Garrett,013-000,U.S. Senator,,,Other Write-Ins,2,0,0,0,2
+Garrett,013-000,U.S. Congress,06,DEM,April McClain Delaney,57,11,9,3,34
+Garrett,013-000,U.S. Congress,06,REP,Neil C. Parrott,225,50,12,8,155
+Garrett,013-000,U.S. Congress,06,,Other Write-Ins,0,0,0,0,0
+Garrett,013-000,Judge Circuit Court,Garrett County Circuit Court 04,JUD,Justin N. Gregory,255,51,17,9,178
+Garrett,013-000,Judge Circuit Court,Garrett County Circuit Court 04,,Other Write-Ins,1,0,0,0,1
+Garrett,013-000,MD Supreme Court,03,JUD,Matthew J. Fader - Yes,214,40,16,8,150
+Garrett,013-000,MD Supreme Court,03,JUD,Matthew J. Fader - No,36,8,2,1,25
+Garrett,013-000,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,208,39,16,7,146
+Garrett,013-000,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,41,9,2,2,28
+Garrett,013-000,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,210,39,15,8,148
+Garrett,013-000,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,35,10,2,1,22
+Garrett,013-000,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,211,37,15,8,151
+Garrett,013-000,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,32,11,2,1,18
+Garrett,013-000,Board of Ed at Large,,NON,Matthew R. Trezise,131,24,8,6,93
+Garrett,013-000,Board of Ed at Large,,NON,Tom Woods,237,52,17,8,160
+Garrett,013-000,Board of Ed at Large,,,Other Write-Ins,4,0,0,0,4
+Garrett,014-001,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,414,138,166,14,96
+Garrett,014-001,President - Vice Pres,,REP,Donald J. Trump and JD Vance,1198,609,134,19,436
+Garrett,014-001,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,6,3,1,0,2
+Garrett,014-001,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,7,0,1,0,6
+Garrett,014-001,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",27,8,7,2,10
+Garrett,014-001,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Garrett,014-001,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Garrett,014-001,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Garrett,014-001,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Garrett,014-001,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Garrett,014-001,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Garrett,014-001,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Garrett,014-001,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Garrett,014-001,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Garrett,014-001,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Garrett,014-001,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Garrett,014-001,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Garrett,014-001,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Garrett,014-001,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Garrett,014-001,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Garrett,014-001,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Garrett,014-001,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Garrett,014-001,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Garrett,014-001,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Garrett,014-001,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Garrett,014-001,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Garrett,014-001,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Garrett,014-001,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Garrett,014-001,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Garrett,014-001,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Garrett,014-001,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Garrett,014-001,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Garrett,014-001,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Garrett,014-001,President - Vice Pres,,,Other Write-Ins,6,3,1,0,2
+Garrett,014-001,U.S. Senator,,DEM,Angela Alsobrooks,293,107,119,10,57
+Garrett,014-001,U.S. Senator,,REP,Larry Hogan,1229,599,178,25,427
+Garrett,014-001,U.S. Senator,,LIB,Mike Scott,95,36,8,0,51
+Garrett,014-001,U.S. Senator,,OTC,Patrick J. Burke,2,1,0,0,1
+Garrett,014-001,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Garrett,014-001,U.S. Senator,,UNA,Irwin William Gibbs,1,1,0,0,0
+Garrett,014-001,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Garrett,014-001,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Garrett,014-001,U.S. Senator,,,Other Write-Ins,4,4,0,0,0
+Garrett,014-001,U.S. Congress,06,DEM,April McClain Delaney,400,131,151,12,106
+Garrett,014-001,U.S. Congress,06,REP,Neil C. Parrott,1218,622,143,23,430
+Garrett,014-001,U.S. Congress,06,,Other Write-Ins,2,0,2,0,0
+Garrett,014-001,Judge Circuit Court,Garrett County Circuit Court 04,JUD,Justin N. Gregory,1433,672,250,32,479
+Garrett,014-001,Judge Circuit Court,Garrett County Circuit Court 04,,Other Write-Ins,18,9,4,0,5
+Garrett,014-001,MD Supreme Court,03,JUD,Matthew J. Fader - Yes,1087,495,193,26,373
+Garrett,014-001,MD Supreme Court,03,JUD,Matthew J. Fader - No,230,119,32,4,75
+Garrett,014-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,1039,461,206,25,347
+Garrett,014-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,275,152,24,4,95
+Garrett,014-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,1030,455,193,26,356
+Garrett,014-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,264,148,29,3,84
+Garrett,014-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,1028,450,193,28,357
+Garrett,014-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,272,156,27,2,87
+Garrett,014-001,Board of Ed at Large,,NON,Matthew R. Trezise,730,368,131,14,217
+Garrett,014-001,Board of Ed at Large,,NON,Tom Woods,1185,553,207,27,398
+Garrett,014-001,Board of Ed at Large,,,Other Write-Ins,47,17,11,0,19
+Garrett,014-002,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,128,36,44,4,44
+Garrett,014-002,President - Vice Pres,,REP,Donald J. Trump and JD Vance,551,189,34,14,314
+Garrett,014-002,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,5,1,2,0,2
+Garrett,014-002,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,1,0,0,0,1
+Garrett,014-002,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",7,1,0,0,6
+Garrett,014-002,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Garrett,014-002,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Garrett,014-002,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Garrett,014-002,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Garrett,014-002,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Garrett,014-002,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Garrett,014-002,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Garrett,014-002,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Garrett,014-002,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Garrett,014-002,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Garrett,014-002,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Garrett,014-002,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Garrett,014-002,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Garrett,014-002,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Garrett,014-002,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Garrett,014-002,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Garrett,014-002,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Garrett,014-002,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Garrett,014-002,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Garrett,014-002,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Garrett,014-002,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Garrett,014-002,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Garrett,014-002,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Garrett,014-002,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Garrett,014-002,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Garrett,014-002,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Garrett,014-002,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Garrett,014-002,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Garrett,014-002,President - Vice Pres,,,Other Write-Ins,1,0,0,1,0
+Garrett,014-002,U.S. Senator,,DEM,Angela Alsobrooks,87,20,32,4,31
+Garrett,014-002,U.S. Senator,,REP,Larry Hogan,527,189,44,11,283
+Garrett,014-002,U.S. Senator,,LIB,Mike Scott,55,9,3,3,40
+Garrett,014-002,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Garrett,014-002,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Garrett,014-002,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Garrett,014-002,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Garrett,014-002,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Garrett,014-002,U.S. Senator,,,Other Write-Ins,2,0,0,0,2
+Garrett,014-002,U.S. Congress,06,DEM,April McClain Delaney,130,34,47,6,43
+Garrett,014-002,U.S. Congress,06,REP,Neil C. Parrott,550,192,34,13,311
+Garrett,014-002,U.S. Congress,06,,Other Write-Ins,0,0,0,0,0
+Garrett,014-002,Judge Circuit Court,Garrett County Circuit Court 04,JUD,Justin N. Gregory,619,200,70,12,337
+Garrett,014-002,Judge Circuit Court,Garrett County Circuit Court 04,,Other Write-Ins,3,1,0,2,0
+Garrett,014-002,MD Supreme Court,03,JUD,Matthew J. Fader - Yes,440,130,52,8,250
+Garrett,014-002,MD Supreme Court,03,JUD,Matthew J. Fader - No,106,47,7,4,48
+Garrett,014-002,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,421,131,52,9,229
+Garrett,014-002,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,105,42,3,3,57
+Garrett,014-002,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,411,124,51,8,228
+Garrett,014-002,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,115,48,4,4,59
+Garrett,014-002,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,417,128,52,9,228
+Garrett,014-002,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,107,44,4,3,56
+Garrett,014-002,Board of Ed at Large,,NON,Matthew R. Trezise,267,96,25,3,143
+Garrett,014-002,Board of Ed at Large,,NON,Tom Woods,503,162,53,10,278
+Garrett,014-002,Board of Ed at Large,,,Other Write-Ins,11,5,2,0,4
+Garrett,015-000,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,61,23,12,3,23
+Garrett,015-000,President - Vice Pres,,REP,Donald J. Trump and JD Vance,280,57,20,5,198
+Garrett,015-000,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,3,1,0,0,2
+Garrett,015-000,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,2,0,0,0,2
+Garrett,015-000,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",7,0,2,1,4
+Garrett,015-000,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Garrett,015-000,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Garrett,015-000,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Garrett,015-000,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Garrett,015-000,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Garrett,015-000,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Garrett,015-000,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Garrett,015-000,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Garrett,015-000,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Garrett,015-000,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Garrett,015-000,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Garrett,015-000,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Garrett,015-000,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Garrett,015-000,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Garrett,015-000,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Garrett,015-000,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Garrett,015-000,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Garrett,015-000,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Garrett,015-000,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Garrett,015-000,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Garrett,015-000,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Garrett,015-000,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Garrett,015-000,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Garrett,015-000,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Garrett,015-000,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Garrett,015-000,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Garrett,015-000,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Garrett,015-000,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Garrett,015-000,President - Vice Pres,,,Other Write-Ins,0,0,0,0,0
+Garrett,015-000,U.S. Senator,,DEM,Angela Alsobrooks,37,11,8,2,16
+Garrett,015-000,U.S. Senator,,REP,Larry Hogan,286,63,27,7,189
+Garrett,015-000,U.S. Senator,,LIB,Mike Scott,21,5,0,0,16
+Garrett,015-000,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Garrett,015-000,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Garrett,015-000,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Garrett,015-000,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Garrett,015-000,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Garrett,015-000,U.S. Senator,,,Other Write-Ins,1,0,0,0,1
+Garrett,015-000,U.S. Congress,06,DEM,April McClain Delaney,67,23,11,3,30
+Garrett,015-000,U.S. Congress,06,REP,Neil C. Parrott,281,56,25,6,194
+Garrett,015-000,U.S. Congress,06,,Other Write-Ins,0,0,0,0,0
+Garrett,015-000,Judge Circuit Court,Garrett County Circuit Court 04,JUD,Justin N. Gregory,281,70,26,8,177
+Garrett,015-000,Judge Circuit Court,Garrett County Circuit Court 04,,Other Write-Ins,0,0,0,0,0
+Garrett,015-000,MD Supreme Court,03,JUD,Matthew J. Fader - Yes,236,57,26,6,147
+Garrett,015-000,MD Supreme Court,03,JUD,Matthew J. Fader - No,40,10,2,0,28
+Garrett,015-000,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,217,52,24,6,135
+Garrett,015-000,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,55,13,4,0,38
+Garrett,015-000,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,225,55,23,6,141
+Garrett,015-000,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,44,9,3,0,32
+Garrett,015-000,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,223,54,24,6,139
+Garrett,015-000,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,45,10,2,0,33
+Garrett,015-000,Board of Ed at Large,,NON,Matthew R. Trezise,160,35,16,2,107
+Garrett,015-000,Board of Ed at Large,,NON,Tom Woods,226,51,21,6,148
+Garrett,015-000,Board of Ed at Large,,,Other Write-Ins,6,4,0,1,1
+Garrett,016-000,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,365,147,116,8,94
+Garrett,016-000,President - Vice Pres,,REP,Donald J. Trump and JD Vance,1343,536,117,39,651
+Garrett,016-000,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,8,5,1,0,2
+Garrett,016-000,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,6,3,0,0,3
+Garrett,016-000,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",34,10,5,2,17
+Garrett,016-000,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Garrett,016-000,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Garrett,016-000,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Garrett,016-000,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Garrett,016-000,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Garrett,016-000,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Garrett,016-000,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Garrett,016-000,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Garrett,016-000,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Garrett,016-000,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Garrett,016-000,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Garrett,016-000,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Garrett,016-000,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Garrett,016-000,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Garrett,016-000,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Garrett,016-000,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Garrett,016-000,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Garrett,016-000,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Garrett,016-000,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Garrett,016-000,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Garrett,016-000,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Garrett,016-000,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Garrett,016-000,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Garrett,016-000,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Garrett,016-000,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Garrett,016-000,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Garrett,016-000,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Garrett,016-000,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Garrett,016-000,President - Vice Pres,,,Other Write-Ins,3,0,1,0,2
+Garrett,016-000,U.S. Senator,,DEM,Angela Alsobrooks,274,114,80,7,73
+Garrett,016-000,U.S. Senator,,REP,Larry Hogan,1298,530,140,32,596
+Garrett,016-000,U.S. Senator,,LIB,Mike Scott,129,42,10,5,72
+Garrett,016-000,U.S. Senator,,OTC,Patrick J. Burke,2,0,0,0,2
+Garrett,016-000,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Garrett,016-000,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Garrett,016-000,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Garrett,016-000,U.S. Senator,,UNA,Robin Rowe,1,0,0,0,1
+Garrett,016-000,U.S. Senator,,,Other Write-Ins,8,3,0,0,5
+Garrett,016-000,U.S. Congress,06,DEM,April McClain Delaney,365,147,104,8,106
+Garrett,016-000,U.S. Congress,06,REP,Neil C. Parrott,1323,532,120,33,638
+Garrett,016-000,U.S. Congress,06,,Other Write-Ins,8,3,2,0,3
+Garrett,016-000,Judge Circuit Court,Garrett County Circuit Court 04,JUD,Justin N. Gregory,1551,614,202,32,703
+Garrett,016-000,Judge Circuit Court,Garrett County Circuit Court 04,,Other Write-Ins,14,3,5,1,5
+Garrett,016-000,MD Supreme Court,03,JUD,Matthew J. Fader - Yes,1176,450,156,24,546
+Garrett,016-000,MD Supreme Court,03,JUD,Matthew J. Fader - No,255,120,20,6,109
+Garrett,016-000,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,1108,423,153,24,508
+Garrett,016-000,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,303,137,21,6,139
+Garrett,016-000,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,1102,418,147,24,513
+Garrett,016-000,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,301,144,22,5,130
+Garrett,016-000,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,1096,411,155,23,507
+Garrett,016-000,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,307,146,17,6,138
+Garrett,016-000,Board of Ed at Large,,NON,Matthew R. Trezise,775,341,92,12,330
+Garrett,016-000,Board of Ed at Large,,NON,Tom Woods,1279,508,185,25,561
+Garrett,016-000,Board of Ed at Large,,,Other Write-Ins,38,18,4,1,15
+Garrett,001-000,Ballot Question 1,,,Yes,487,119,147,13,208
+Garrett,001-000,Ballot Question 1,,,No,581,183,50,9,339
+Garrett,002-000,Ballot Question 1,,,Yes,469,84,75,22,288
+Garrett,002-000,Ballot Question 1,,,No,448,94,40,3,311
+Garrett,003-001,Ballot Question 1,,,Yes,539,180,93,11,255
+Garrett,003-001,Ballot Question 1,,,No,746,355,52,11,328
+Garrett,003-002,Ballot Question 1,,,Yes,177,68,38,6,65
+Garrett,003-002,Ballot Question 1,,,No,223,80,8,1,134
+Garrett,004-000,Ballot Question 1,,,Yes,129,16,15,8,90
+Garrett,004-000,Ballot Question 1,,,No,225,55,14,3,153
+Garrett,005-000,Ballot Question 1,,,Yes,466,95,86,20,265
+Garrett,005-000,Ballot Question 1,,,No,587,172,65,13,337
+Garrett,006-000,Ballot Question 1,,,Yes,673,167,206,20,280
+Garrett,006-000,Ballot Question 1,,,No,584,221,65,15,283
+Garrett,007-000,Ballot Question 1,,,Yes,576,219,133,17,207
+Garrett,007-000,Ballot Question 1,,,No,627,321,67,12,227
+Garrett,008-001,Ballot Question 1,,,Yes,132,31,23,8,70
+Garrett,008-001,Ballot Question 1,,,No,219,74,8,5,132
+Garrett,008-002,Ballot Question 1,,,Yes,131,35,21,7,68
+Garrett,008-002,Ballot Question 1,,,No,296,117,14,2,163
+Garrett,009-000,Ballot Question 1,,,Yes,320,39,55,9,217
+Garrett,009-000,Ballot Question 1,,,No,362,98,38,5,221
+Garrett,010-000,Ballot Question 1,,,Yes,485,168,128,14,175
+Garrett,010-000,Ballot Question 1,,,No,588,248,52,6,282
+Garrett,011-000,Ballot Question 1,,,Yes,45,10,8,4,23
+Garrett,011-000,Ballot Question 1,,,No,35,11,2,1,21
+Garrett,012-000,Ballot Question 1,,,Yes,133,27,33,10,63
+Garrett,012-000,Ballot Question 1,,,No,286,91,13,8,174
+Garrett,013-000,Ballot Question 1,,,Yes,142,23,11,8,100
+Garrett,013-000,Ballot Question 1,,,No,141,38,10,2,91
+Garrett,014-001,Ballot Question 1,,,Yes,725,278,180,27,240
+Garrett,014-001,Ballot Question 1,,,No,869,468,111,6,284
+Garrett,014-002,Ballot Question 1,,,Yes,259,69,51,7,132
+Garrett,014-002,Ballot Question 1,,,No,411,154,27,7,223
+Garrett,015-000,Ballot Question 1,,,Yes,153,30,21,3,99
+Garrett,015-000,Ballot Question 1,,,No,184,49,13,5,117
+Garrett,016-000,Ballot Question 1,,,Yes,732,267,148,21,296
+Garrett,016-000,Ballot Question 1,,,No,930,407,75,17,431

@@ -1,0 +1,601 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Talbot,001-001,President - Vice Pres,01,DEM,Joe Biden,824,168,416,16,224
+Talbot,001-001,President - Vice Pres,01,DEM,Dean Phillips,3,1,1,0,1
+Talbot,001-001,President - Vice Pres,01,DEM,Marianne Williamson,8,0,4,0,4
+Talbot,001-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,38,7,15,0,16
+Talbot,001-001,U.S. Senator,,DEM,Angela Alsobrooks,383,82,180,7,114
+Talbot,001-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",3,0,3,0,0
+Talbot,001-001,U.S. Senator,,DEM,Marcellus Crews,2,1,1,0,0
+Talbot,001-001,U.S. Senator,,DEM,Brian E. Frydenborg,3,0,3,0,0
+Talbot,001-001,U.S. Senator,,DEM,Scottie J. Griffin,2,0,2,0,0
+Talbot,001-001,U.S. Senator,,DEM,Robert K. Houton,3,1,0,1,1
+Talbot,001-001,U.S. Senator,,DEM,Joseph Perez,3,0,1,0,2
+Talbot,001-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Talbot,001-001,U.S. Senator,,DEM,David J. Trone,453,88,232,8,125
+Talbot,001-001,U.S. Senator,,DEM,Andrew Jaye Wildman,1,1,0,0,0
+Talbot,001-001,U.S. Congress,01,DEM,"Blane H. Miller, III",455,96,212,10,137
+Talbot,001-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,264,59,136,3,66
+Talbot,001-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),767,154,392,13,208
+Talbot,001-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),694,137,355,12,190
+Talbot,001-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),68,14,30,0,24
+Talbot,001-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),779,161,392,13,213
+Talbot,001-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),49,13,17,0,19
+Talbot,001-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),667,136,337,12,182
+Talbot,001-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),736,144,384,13,195
+Talbot,001-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),657,128,346,13,170
+Talbot,001-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),38,8,16,0,14
+Talbot,001-002,President - Vice Pres,01,DEM,Joe Biden,711,144,349,19,199
+Talbot,001-002,President - Vice Pres,01,DEM,Dean Phillips,8,0,6,0,2
+Talbot,001-002,President - Vice Pres,01,DEM,Marianne Williamson,14,1,5,0,8
+Talbot,001-002,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,47,7,19,1,20
+Talbot,001-002,U.S. Senator,,DEM,Angela Alsobrooks,339,75,138,8,118
+Talbot,001-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",4,1,2,0,1
+Talbot,001-002,U.S. Senator,,DEM,Marcellus Crews,9,0,8,0,1
+Talbot,001-002,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,1,0,0
+Talbot,001-002,U.S. Senator,,DEM,Scottie J. Griffin,5,1,2,0,2
+Talbot,001-002,U.S. Senator,,DEM,Robert K. Houton,3,0,1,0,2
+Talbot,001-002,U.S. Senator,,DEM,Joseph Perez,4,0,4,0,0
+Talbot,001-002,U.S. Senator,,DEM,Steven Henry Seuferer,1,1,0,0,0
+Talbot,001-002,U.S. Senator,,DEM,David J. Trone,399,71,217,11,100
+Talbot,001-002,U.S. Senator,,DEM,Andrew Jaye Wildman,3,0,1,0,2
+Talbot,001-002,U.S. Congress,01,DEM,"Blane H. Miller, III",387,81,179,12,115
+Talbot,001-002,U.S. Congress,01,DEM,Blessing T. Oluwadare,258,44,127,5,82
+Talbot,001-002,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),658,132,327,17,182
+Talbot,001-002,Democratic Delegates,01,DEM,Matthew Cody (Biden),575,121,293,16,145
+Talbot,001-002,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),79,13,31,1,34
+Talbot,001-002,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),644,133,328,15,168
+Talbot,001-002,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),66,10,26,1,29
+Talbot,001-002,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),544,115,275,15,139
+Talbot,001-002,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),637,132,325,16,164
+Talbot,001-002,Democratic Delegates,01,DEM,Jared Schablein (Biden),533,110,283,12,128
+Talbot,001-002,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),57,6,29,1,21
+Talbot,001-003,President - Vice Pres,01,DEM,Joe Biden,290,79,91,12,108
+Talbot,001-003,President - Vice Pres,01,DEM,Dean Phillips,3,0,0,0,3
+Talbot,001-003,President - Vice Pres,01,DEM,Marianne Williamson,11,1,5,2,3
+Talbot,001-003,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,16,3,7,1,5
+Talbot,001-003,U.S. Senator,,DEM,Angela Alsobrooks,169,41,50,9,69
+Talbot,001-003,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",2,0,0,1,1
+Talbot,001-003,U.S. Senator,,DEM,Marcellus Crews,2,0,1,0,1
+Talbot,001-003,U.S. Senator,,DEM,Brian E. Frydenborg,2,0,1,0,1
+Talbot,001-003,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Talbot,001-003,U.S. Senator,,DEM,Robert K. Houton,1,0,1,0,0
+Talbot,001-003,U.S. Senator,,DEM,Joseph Perez,1,1,0,0,0
+Talbot,001-003,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Talbot,001-003,U.S. Senator,,DEM,David J. Trone,136,38,48,5,45
+Talbot,001-003,U.S. Senator,,DEM,Andrew Jaye Wildman,2,1,0,0,1
+Talbot,001-003,U.S. Congress,01,DEM,"Blane H. Miller, III",146,42,49,3,52
+Talbot,001-003,U.S. Congress,01,DEM,Blessing T. Oluwadare,129,29,39,8,53
+Talbot,001-003,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),263,72,85,12,94
+Talbot,001-003,Democratic Delegates,01,DEM,Matthew Cody (Biden),228,63,75,8,82
+Talbot,001-003,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),28,7,12,2,7
+Talbot,001-003,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),263,73,86,10,94
+Talbot,001-003,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),27,4,10,2,11
+Talbot,001-003,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),210,60,70,7,73
+Talbot,001-003,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),266,69,87,11,99
+Talbot,001-003,Democratic Delegates,01,DEM,Jared Schablein (Biden),210,57,72,7,74
+Talbot,001-003,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),19,2,7,2,8
+Talbot,001-005,President - Vice Pres,01,DEM,Joe Biden,295,51,137,15,92
+Talbot,001-005,President - Vice Pres,01,DEM,Dean Phillips,4,1,3,0,0
+Talbot,001-005,President - Vice Pres,01,DEM,Marianne Williamson,6,0,2,1,3
+Talbot,001-005,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,19,2,11,0,6
+Talbot,001-005,U.S. Senator,,DEM,Angela Alsobrooks,113,25,29,3,56
+Talbot,001-005,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",4,1,3,0,0
+Talbot,001-005,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Talbot,001-005,U.S. Senator,,DEM,Brian E. Frydenborg,2,0,1,1,0
+Talbot,001-005,U.S. Senator,,DEM,Scottie J. Griffin,3,1,1,0,1
+Talbot,001-005,U.S. Senator,,DEM,Robert K. Houton,1,0,1,0,0
+Talbot,001-005,U.S. Senator,,DEM,Joseph Perez,1,1,0,0,0
+Talbot,001-005,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Talbot,001-005,U.S. Senator,,DEM,David J. Trone,191,25,114,12,40
+Talbot,001-005,U.S. Senator,,DEM,Andrew Jaye Wildman,3,0,1,0,2
+Talbot,001-005,U.S. Congress,01,DEM,"Blane H. Miller, III",165,31,80,4,50
+Talbot,001-005,U.S. Congress,01,DEM,Blessing T. Oluwadare,106,18,47,6,35
+Talbot,001-005,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),269,47,130,12,80
+Talbot,001-005,Democratic Delegates,01,DEM,Matthew Cody (Biden),239,45,124,10,60
+Talbot,001-005,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),29,4,14,1,10
+Talbot,001-005,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),258,49,126,11,72
+Talbot,001-005,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),22,2,7,1,12
+Talbot,001-005,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),226,45,120,8,53
+Talbot,001-005,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),256,49,121,13,73
+Talbot,001-005,Democratic Delegates,01,DEM,Jared Schablein (Biden),217,40,118,9,50
+Talbot,001-005,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),17,0,7,1,9
+Talbot,002-001,President - Vice Pres,01,DEM,Joe Biden,402,50,226,7,119
+Talbot,002-001,President - Vice Pres,01,DEM,Dean Phillips,3,0,2,0,1
+Talbot,002-001,President - Vice Pres,01,DEM,Marianne Williamson,2,0,0,1,1
+Talbot,002-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,19,1,9,0,9
+Talbot,002-001,U.S. Senator,,DEM,Angela Alsobrooks,157,15,76,4,62
+Talbot,002-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",5,0,2,0,3
+Talbot,002-001,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Talbot,002-001,U.S. Senator,,DEM,Brian E. Frydenborg,4,0,3,0,1
+Talbot,002-001,U.S. Senator,,DEM,Scottie J. Griffin,3,0,1,0,2
+Talbot,002-001,U.S. Senator,,DEM,Robert K. Houton,2,0,2,0,0
+Talbot,002-001,U.S. Senator,,DEM,Joseph Perez,2,0,1,1,0
+Talbot,002-001,U.S. Senator,,DEM,Steven Henry Seuferer,1,0,1,0,0
+Talbot,002-001,U.S. Senator,,DEM,David J. Trone,246,36,147,2,61
+Talbot,002-001,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Talbot,002-001,U.S. Congress,01,DEM,"Blane H. Miller, III",219,24,122,1,72
+Talbot,002-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,139,22,68,5,44
+Talbot,002-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),388,47,220,7,114
+Talbot,002-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),352,45,203,6,98
+Talbot,002-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),39,9,16,0,14
+Talbot,002-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),383,49,215,8,111
+Talbot,002-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),33,2,12,1,18
+Talbot,002-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),334,44,191,7,92
+Talbot,002-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),364,42,209,8,105
+Talbot,002-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),320,39,187,7,87
+Talbot,002-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),17,0,7,1,9
+Talbot,002-002,President - Vice Pres,01,DEM,Joe Biden,94,19,47,7,21
+Talbot,002-002,President - Vice Pres,01,DEM,Dean Phillips,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,01,DEM,Marianne Williamson,1,1,0,0,0
+Talbot,002-002,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,1,0,1,0,0
+Talbot,002-002,U.S. Senator,,DEM,Angela Alsobrooks,37,6,20,0,11
+Talbot,002-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Talbot,002-002,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Talbot,002-002,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Talbot,002-002,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Talbot,002-002,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Talbot,002-002,U.S. Senator,,DEM,Joseph Perez,1,0,1,0,0
+Talbot,002-002,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Talbot,002-002,U.S. Senator,,DEM,David J. Trone,56,14,26,7,9
+Talbot,002-002,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Talbot,002-002,U.S. Congress,01,DEM,"Blane H. Miller, III",66,18,28,7,13
+Talbot,002-002,U.S. Congress,01,DEM,Blessing T. Oluwadare,14,1,7,0,6
+Talbot,002-002,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),88,19,43,7,19
+Talbot,002-002,Democratic Delegates,01,DEM,Matthew Cody (Biden),86,19,41,7,19
+Talbot,002-002,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),2,1,1,0,0
+Talbot,002-002,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),87,19,43,7,18
+Talbot,002-002,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),1,0,0,1,0
+Talbot,002-002,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),81,18,38,7,18
+Talbot,002-002,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),82,17,42,7,16
+Talbot,002-002,Democratic Delegates,01,DEM,Jared Schablein (Biden),81,16,41,6,18
+Talbot,002-002,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),0,0,0,0,0
+Talbot,002-003,President - Vice Pres,01,DEM,Joe Biden,144,23,66,7,48
+Talbot,002-003,President - Vice Pres,01,DEM,Dean Phillips,1,0,1,0,0
+Talbot,002-003,President - Vice Pres,01,DEM,Marianne Williamson,4,2,0,0,2
+Talbot,002-003,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,14,3,3,0,8
+Talbot,002-003,U.S. Senator,,DEM,Angela Alsobrooks,72,13,25,3,31
+Talbot,002-003,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,1,0,0,0
+Talbot,002-003,U.S. Senator,,DEM,Marcellus Crews,1,0,1,0,0
+Talbot,002-003,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,1,0,0
+Talbot,002-003,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Talbot,002-003,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Talbot,002-003,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Talbot,002-003,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Talbot,002-003,U.S. Senator,,DEM,David J. Trone,83,14,39,4,26
+Talbot,002-003,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Talbot,002-003,U.S. Congress,01,DEM,"Blane H. Miller, III",82,19,33,4,26
+Talbot,002-003,U.S. Congress,01,DEM,Blessing T. Oluwadare,47,3,21,2,21
+Talbot,002-003,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),135,21,57,6,51
+Talbot,002-003,Democratic Delegates,01,DEM,Matthew Cody (Biden),115,17,52,5,41
+Talbot,002-003,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),19,6,3,0,10
+Talbot,002-003,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),129,20,54,5,50
+Talbot,002-003,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),14,3,3,0,8
+Talbot,002-003,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),110,17,48,4,41
+Talbot,002-003,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),126,20,56,6,44
+Talbot,002-003,Democratic Delegates,01,DEM,Jared Schablein (Biden),107,18,48,4,37
+Talbot,002-003,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),8,1,3,0,4
+Talbot,003-001,President - Vice Pres,01,DEM,Joe Biden,195,37,87,9,62
+Talbot,003-001,President - Vice Pres,01,DEM,Dean Phillips,4,0,2,0,2
+Talbot,003-001,President - Vice Pres,01,DEM,Marianne Williamson,4,2,0,0,2
+Talbot,003-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,20,3,6,0,11
+Talbot,003-001,U.S. Senator,,DEM,Angela Alsobrooks,87,18,28,4,37
+Talbot,003-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",2,0,1,0,1
+Talbot,003-001,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Talbot,003-001,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,1,0,0
+Talbot,003-001,U.S. Senator,,DEM,Scottie J. Griffin,1,0,0,0,1
+Talbot,003-001,U.S. Senator,,DEM,Robert K. Houton,2,0,1,0,1
+Talbot,003-001,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Talbot,003-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Talbot,003-001,U.S. Senator,,DEM,David J. Trone,126,24,61,5,36
+Talbot,003-001,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,0,0,1
+Talbot,003-001,U.S. Congress,01,DEM,"Blane H. Miller, III",110,22,40,3,45
+Talbot,003-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,77,15,31,3,28
+Talbot,003-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),183,36,80,7,60
+Talbot,003-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),160,28,74,8,50
+Talbot,003-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),29,3,8,0,18
+Talbot,003-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),179,33,80,8,58
+Talbot,003-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),17,2,5,0,10
+Talbot,003-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),152,27,70,7,48
+Talbot,003-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),177,34,81,7,55
+Talbot,003-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),143,23,70,7,43
+Talbot,003-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),17,2,7,0,8
+Talbot,003-003,President - Vice Pres,01,DEM,Joe Biden,187,16,88,13,70
+Talbot,003-003,President - Vice Pres,01,DEM,Dean Phillips,1,0,0,0,1
+Talbot,003-003,President - Vice Pres,01,DEM,Marianne Williamson,2,0,1,0,1
+Talbot,003-003,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,11,1,1,1,8
+Talbot,003-003,U.S. Senator,,DEM,Angela Alsobrooks,99,7,46,11,35
+Talbot,003-003,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,0,0,1
+Talbot,003-003,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Talbot,003-003,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Talbot,003-003,U.S. Senator,,DEM,Scottie J. Griffin,3,0,0,0,3
+Talbot,003-003,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Talbot,003-003,U.S. Senator,,DEM,Joseph Perez,1,0,0,0,1
+Talbot,003-003,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Talbot,003-003,U.S. Senator,,DEM,David J. Trone,92,10,41,3,38
+Talbot,003-003,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Talbot,003-003,U.S. Congress,01,DEM,"Blane H. Miller, III",115,10,50,9,46
+Talbot,003-003,U.S. Congress,01,DEM,Blessing T. Oluwadare,46,4,19,3,20
+Talbot,003-003,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),172,15,78,13,66
+Talbot,003-003,Democratic Delegates,01,DEM,Matthew Cody (Biden),153,14,71,11,57
+Talbot,003-003,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),8,1,5,1,1
+Talbot,003-003,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),163,15,77,11,60
+Talbot,003-003,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),12,1,4,0,7
+Talbot,003-003,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),145,14,70,10,51
+Talbot,003-003,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),162,15,79,11,57
+Talbot,003-003,Democratic Delegates,01,DEM,Jared Schablein (Biden),144,15,70,10,49
+Talbot,003-003,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),7,1,3,0,3
+Talbot,004-001,President - Vice Pres,01,DEM,Joe Biden,200,37,94,4,65
+Talbot,004-001,President - Vice Pres,01,DEM,Dean Phillips,8,2,3,0,3
+Talbot,004-001,President - Vice Pres,01,DEM,Marianne Williamson,4,0,1,0,3
+Talbot,004-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,27,3,10,2,12
+Talbot,004-001,U.S. Senator,,DEM,Angela Alsobrooks,81,15,33,3,30
+Talbot,004-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",4,1,1,1,1
+Talbot,004-001,U.S. Senator,,DEM,Marcellus Crews,1,0,1,0,0
+Talbot,004-001,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Talbot,004-001,U.S. Senator,,DEM,Scottie J. Griffin,4,0,3,0,1
+Talbot,004-001,U.S. Senator,,DEM,Robert K. Houton,3,0,1,0,2
+Talbot,004-001,U.S. Senator,,DEM,Joseph Perez,1,0,1,0,0
+Talbot,004-001,U.S. Senator,,DEM,Steven Henry Seuferer,1,1,0,0,0
+Talbot,004-001,U.S. Senator,,DEM,David J. Trone,142,25,67,2,48
+Talbot,004-001,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,0,0,1
+Talbot,004-001,U.S. Congress,01,DEM,"Blane H. Miller, III",132,28,64,1,39
+Talbot,004-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,76,10,29,4,33
+Talbot,004-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),196,37,89,4,66
+Talbot,004-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),170,34,74,2,60
+Talbot,004-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),41,4,16,2,19
+Talbot,004-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),182,32,85,4,61
+Talbot,004-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),26,3,8,0,15
+Talbot,004-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),150,31,69,0,50
+Talbot,004-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),180,33,84,5,58
+Talbot,004-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),152,29,72,0,51
+Talbot,004-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),19,1,10,0,8
+Talbot,005-001,President - Vice Pres,01,DEM,Joe Biden,145,28,54,7,56
+Talbot,005-001,President - Vice Pres,01,DEM,Dean Phillips,1,0,0,1,0
+Talbot,005-001,President - Vice Pres,01,DEM,Marianne Williamson,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,4,1,1,0,2
+Talbot,005-001,U.S. Senator,,DEM,Angela Alsobrooks,68,13,23,3,29
+Talbot,005-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",3,1,0,0,2
+Talbot,005-001,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Talbot,005-001,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,1,0,0
+Talbot,005-001,U.S. Senator,,DEM,Scottie J. Griffin,2,0,0,0,2
+Talbot,005-001,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Talbot,005-001,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Talbot,005-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Talbot,005-001,U.S. Senator,,DEM,David J. Trone,74,15,31,5,23
+Talbot,005-001,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Talbot,005-001,U.S. Congress,01,DEM,"Blane H. Miller, III",79,16,31,5,27
+Talbot,005-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,49,10,17,2,20
+Talbot,005-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),139,26,51,8,54
+Talbot,005-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),121,23,46,7,45
+Talbot,005-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),15,2,5,1,7
+Talbot,005-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),135,27,50,8,50
+Talbot,005-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),11,0,4,1,6
+Talbot,005-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),114,23,41,7,43
+Talbot,005-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),129,26,50,8,45
+Talbot,005-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),109,23,44,7,35
+Talbot,005-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),5,0,3,1,1
+Talbot,005-002,President - Vice Pres,01,DEM,Joe Biden,95,12,49,4,30
+Talbot,005-002,President - Vice Pres,01,DEM,Dean Phillips,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,01,DEM,Marianne Williamson,1,0,0,0,1
+Talbot,005-002,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,10,0,3,0,7
+Talbot,005-002,U.S. Senator,,DEM,Angela Alsobrooks,36,3,13,0,20
+Talbot,005-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,0,0,1
+Talbot,005-002,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Talbot,005-002,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Talbot,005-002,U.S. Senator,,DEM,Scottie J. Griffin,2,0,0,0,2
+Talbot,005-002,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Talbot,005-002,U.S. Senator,,DEM,Joseph Perez,1,0,1,0,0
+Talbot,005-002,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Talbot,005-002,U.S. Senator,,DEM,David J. Trone,64,9,36,5,14
+Talbot,005-002,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Talbot,005-002,U.S. Congress,01,DEM,"Blane H. Miller, III",63,6,33,4,20
+Talbot,005-002,U.S. Congress,01,DEM,Blessing T. Oluwadare,33,6,13,0,14
+Talbot,005-002,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),93,12,47,3,31
+Talbot,005-002,Democratic Delegates,01,DEM,Matthew Cody (Biden),84,11,45,3,25
+Talbot,005-002,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),11,1,3,2,5
+Talbot,005-002,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),92,12,49,3,28
+Talbot,005-002,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),12,2,3,2,5
+Talbot,005-002,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),81,10,44,3,24
+Talbot,005-002,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),81,10,46,3,22
+Talbot,005-002,Democratic Delegates,01,DEM,Jared Schablein (Biden),80,9,43,3,25
+Talbot,005-002,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),11,1,2,2,6
+Talbot,001-001,President - Vice Pres,01,REP,Nikki R. Haley,233,56,105,9,63
+Talbot,001-001,President - Vice Pres,01,REP,Donald J. Trump,462,148,120,10,184
+Talbot,001-001,U.S. Senator,,REP,Moe H. Barakat,3,0,2,1,0
+Talbot,001-001,U.S. Senator,,REP,Chris Chaffee,17,6,9,1,1
+Talbot,001-001,U.S. Senator,,REP,Robin Ficker,135,49,21,3,62
+Talbot,001-001,U.S. Senator,,REP,Lorie R. Friend,14,1,6,0,7
+Talbot,001-001,U.S. Senator,,REP,Larry Hogan,522,149,182,14,177
+Talbot,001-001,U.S. Senator,,REP,John A. Myrick,10,2,5,0,3
+Talbot,001-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Talbot,001-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",109,33,39,4,33
+Talbot,001-001,U.S. Congress,01,REP,Andy Harris,507,158,142,11,196
+Talbot,001-001,U.S. Congress,01,REP,Michael Scott Lemon,49,11,21,2,15
+Talbot,001-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),230,55,104,9,62
+Talbot,001-001,REP Delegates,01,REP,Julie Giordano (Trump),421,141,108,7,165
+Talbot,001-001,REP Delegates,01,REP,Danielle Hornberger (Trump),416,140,105,8,163
+Talbot,001-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",217,52,96,11,58
+Talbot,001-001,REP Delegates,01,REP,Nate Sansom (Haley),204,48,92,11,53
+Talbot,001-001,REP Delegates,01,REP,Kathy Szeliga (Trump),415,140,107,9,159
+Talbot,001-001,REP Alternates,01,REP,Lauren Arikan (Trump),418,140,109,8,161
+Talbot,001-001,REP Alternates,01,REP,Casi Boyer (Haley),215,51,97,9,58
+Talbot,001-001,REP Alternates,01,REP,Barry Donadio (Trump),398,136,102,7,153
+Talbot,001-001,REP Alternates,01,REP,Jeffery McBride (Trump),410,139,104,9,158
+Talbot,001-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),221,51,102,10,58
+Talbot,001-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),214,50,99,10,55
+Talbot,001-002,President - Vice Pres,01,REP,Nikki R. Haley,137,27,55,3,52
+Talbot,001-002,President - Vice Pres,01,REP,Donald J. Trump,475,158,106,7,204
+Talbot,001-002,U.S. Senator,,REP,Moe H. Barakat,1,0,0,0,1
+Talbot,001-002,U.S. Senator,,REP,Chris Chaffee,16,3,2,0,11
+Talbot,001-002,U.S. Senator,,REP,Robin Ficker,200,76,27,2,95
+Talbot,001-002,U.S. Senator,,REP,Lorie R. Friend,9,3,3,0,3
+Talbot,001-002,U.S. Senator,,REP,Larry Hogan,392,105,132,8,147
+Talbot,001-002,U.S. Senator,,REP,John A. Myrick,10,2,3,0,5
+Talbot,001-002,U.S. Senator,,REP,Laban Y. Seyoum,1,0,0,1,0
+Talbot,001-002,U.S. Congress,01,REP,"Chris Bruneau, Sr.",84,22,29,1,32
+Talbot,001-002,U.S. Congress,01,REP,Andy Harris,483,156,105,7,215
+Talbot,001-002,U.S. Congress,01,REP,Michael Scott Lemon,37,6,18,1,12
+Talbot,001-002,REP Delegates,01,REP,Pamela Joyce Craig (Haley),143,26,56,4,57
+Talbot,001-002,REP Delegates,01,REP,Julie Giordano (Trump),445,149,97,6,193
+Talbot,001-002,REP Delegates,01,REP,Danielle Hornberger (Trump),431,153,95,6,177
+Talbot,001-002,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",129,25,47,4,53
+Talbot,001-002,REP Delegates,01,REP,Nate Sansom (Haley),122,25,51,4,42
+Talbot,001-002,REP Delegates,01,REP,Kathy Szeliga (Trump),420,144,90,6,180
+Talbot,001-002,REP Alternates,01,REP,Lauren Arikan (Trump),430,152,95,6,177
+Talbot,001-002,REP Alternates,01,REP,Casi Boyer (Haley),120,25,47,2,46
+Talbot,001-002,REP Alternates,01,REP,Barry Donadio (Trump),421,149,90,6,176
+Talbot,001-002,REP Alternates,01,REP,Jeffery McBride (Trump),426,146,92,6,182
+Talbot,001-002,REP Alternates,01,REP,Lauren Paige Strauss (Haley),131,24,56,2,49
+Talbot,001-002,REP Alternates,01,REP,Marsha W. Swezey (Haley),112,23,46,2,41
+Talbot,001-003,President - Vice Pres,01,REP,Nikki R. Haley,53,15,9,4,25
+Talbot,001-003,President - Vice Pres,01,REP,Donald J. Trump,215,54,24,7,130
+Talbot,001-003,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Talbot,001-003,U.S. Senator,,REP,Chris Chaffee,7,1,0,1,5
+Talbot,001-003,U.S. Senator,,REP,Robin Ficker,90,27,5,1,57
+Talbot,001-003,U.S. Senator,,REP,Lorie R. Friend,4,0,1,0,3
+Talbot,001-003,U.S. Senator,,REP,Larry Hogan,164,43,25,9,87
+Talbot,001-003,U.S. Senator,,REP,John A. Myrick,5,0,0,0,5
+Talbot,001-003,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Talbot,001-003,U.S. Congress,01,REP,"Chris Bruneau, Sr.",44,17,5,4,18
+Talbot,001-003,U.S. Congress,01,REP,Andy Harris,195,46,26,6,117
+Talbot,001-003,U.S. Congress,01,REP,Michael Scott Lemon,23,8,0,0,15
+Talbot,001-003,REP Delegates,01,REP,Pamela Joyce Craig (Haley),53,17,8,4,24
+Talbot,001-003,REP Delegates,01,REP,Julie Giordano (Trump),197,53,18,4,122
+Talbot,001-003,REP Delegates,01,REP,Danielle Hornberger (Trump),187,49,17,5,116
+Talbot,001-003,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",52,18,9,3,22
+Talbot,001-003,REP Delegates,01,REP,Nate Sansom (Haley),41,14,6,3,18
+Talbot,001-003,REP Delegates,01,REP,Kathy Szeliga (Trump),188,48,17,5,118
+Talbot,001-003,REP Alternates,01,REP,Lauren Arikan (Trump),194,51,20,5,118
+Talbot,001-003,REP Alternates,01,REP,Casi Boyer (Haley),53,16,9,4,24
+Talbot,001-003,REP Alternates,01,REP,Barry Donadio (Trump),185,51,18,3,113
+Talbot,001-003,REP Alternates,01,REP,Jeffery McBride (Trump),187,50,17,4,116
+Talbot,001-003,REP Alternates,01,REP,Lauren Paige Strauss (Haley),53,17,9,4,23
+Talbot,001-003,REP Alternates,01,REP,Marsha W. Swezey (Haley),43,15,6,4,18
+Talbot,001-005,President - Vice Pres,01,REP,Nikki R. Haley,86,25,25,3,33
+Talbot,001-005,President - Vice Pres,01,REP,Donald J. Trump,381,123,64,7,187
+Talbot,001-005,U.S. Senator,,REP,Moe H. Barakat,1,0,0,0,1
+Talbot,001-005,U.S. Senator,,REP,Chris Chaffee,12,2,2,3,5
+Talbot,001-005,U.S. Senator,,REP,Robin Ficker,189,62,14,0,113
+Talbot,001-005,U.S. Senator,,REP,Lorie R. Friend,9,0,3,1,5
+Talbot,001-005,U.S. Senator,,REP,Larry Hogan,254,81,71,6,96
+Talbot,001-005,U.S. Senator,,REP,John A. Myrick,5,3,2,0,0
+Talbot,001-005,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Talbot,001-005,U.S. Congress,01,REP,"Chris Bruneau, Sr.",52,15,9,2,26
+Talbot,001-005,U.S. Congress,01,REP,Andy Harris,377,125,70,8,174
+Talbot,001-005,U.S. Congress,01,REP,Michael Scott Lemon,26,8,6,0,12
+Talbot,001-005,REP Delegates,01,REP,Pamela Joyce Craig (Haley),93,25,27,2,39
+Talbot,001-005,REP Delegates,01,REP,Julie Giordano (Trump),327,102,52,7,166
+Talbot,001-005,REP Delegates,01,REP,Danielle Hornberger (Trump),323,106,50,7,160
+Talbot,001-005,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",87,25,26,3,33
+Talbot,001-005,REP Delegates,01,REP,Nate Sansom (Haley),77,21,22,3,31
+Talbot,001-005,REP Delegates,01,REP,Kathy Szeliga (Trump),332,110,49,8,165
+Talbot,001-005,REP Alternates,01,REP,Lauren Arikan (Trump),336,108,54,6,168
+Talbot,001-005,REP Alternates,01,REP,Casi Boyer (Haley),83,24,25,2,32
+Talbot,001-005,REP Alternates,01,REP,Barry Donadio (Trump),323,109,47,6,161
+Talbot,001-005,REP Alternates,01,REP,Jeffery McBride (Trump),327,110,47,6,164
+Talbot,001-005,REP Alternates,01,REP,Lauren Paige Strauss (Haley),87,22,27,3,35
+Talbot,001-005,REP Alternates,01,REP,Marsha W. Swezey (Haley),79,22,26,3,28
+Talbot,002-001,President - Vice Pres,01,REP,Nikki R. Haley,86,8,50,4,24
+Talbot,002-001,President - Vice Pres,01,REP,Donald J. Trump,185,35,43,7,100
+Talbot,002-001,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Talbot,002-001,U.S. Senator,,REP,Chris Chaffee,11,3,2,1,5
+Talbot,002-001,U.S. Senator,,REP,Robin Ficker,75,16,11,3,45
+Talbot,002-001,U.S. Senator,,REP,Lorie R. Friend,4,0,2,1,1
+Talbot,002-001,U.S. Senator,,REP,Larry Hogan,179,25,74,6,74
+Talbot,002-001,U.S. Senator,,REP,John A. Myrick,2,0,2,0,0
+Talbot,002-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Talbot,002-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",52,8,24,4,16
+Talbot,002-001,U.S. Congress,01,REP,Andy Harris,184,33,52,4,95
+Talbot,002-001,U.S. Congress,01,REP,Michael Scott Lemon,27,2,10,2,13
+Talbot,002-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),84,8,48,4,24
+Talbot,002-001,REP Delegates,01,REP,Julie Giordano (Trump),171,36,35,7,93
+Talbot,002-001,REP Delegates,01,REP,Danielle Hornberger (Trump),163,33,33,7,90
+Talbot,002-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",89,7,52,3,27
+Talbot,002-001,REP Delegates,01,REP,Nate Sansom (Haley),82,8,47,3,24
+Talbot,002-001,REP Delegates,01,REP,Kathy Szeliga (Trump),166,34,35,7,90
+Talbot,002-001,REP Alternates,01,REP,Lauren Arikan (Trump),166,32,38,7,89
+Talbot,002-001,REP Alternates,01,REP,Casi Boyer (Haley),81,8,47,3,23
+Talbot,002-001,REP Alternates,01,REP,Barry Donadio (Trump),163,30,35,7,91
+Talbot,002-001,REP Alternates,01,REP,Jeffery McBride (Trump),169,34,36,7,92
+Talbot,002-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),81,7,48,3,23
+Talbot,002-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),79,7,47,3,22
+Talbot,002-002,President - Vice Pres,01,REP,Nikki R. Haley,37,3,10,3,21
+Talbot,002-002,President - Vice Pres,01,REP,Donald J. Trump,54,15,10,2,27
+Talbot,002-002,U.S. Senator,,REP,Moe H. Barakat,2,0,0,0,2
+Talbot,002-002,U.S. Senator,,REP,Chris Chaffee,0,0,0,0,0
+Talbot,002-002,U.S. Senator,,REP,Robin Ficker,23,3,0,1,19
+Talbot,002-002,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Talbot,002-002,U.S. Senator,,REP,Larry Hogan,64,13,20,4,27
+Talbot,002-002,U.S. Senator,,REP,John A. Myrick,2,2,0,0,0
+Talbot,002-002,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Talbot,002-002,U.S. Congress,01,REP,"Chris Bruneau, Sr.",23,1,8,1,13
+Talbot,002-002,U.S. Congress,01,REP,Andy Harris,59,13,10,3,33
+Talbot,002-002,U.S. Congress,01,REP,Michael Scott Lemon,7,3,1,1,2
+Talbot,002-002,REP Delegates,01,REP,Pamela Joyce Craig (Haley),33,3,10,2,18
+Talbot,002-002,REP Delegates,01,REP,Julie Giordano (Trump),51,14,9,2,26
+Talbot,002-002,REP Delegates,01,REP,Danielle Hornberger (Trump),48,14,8,2,24
+Talbot,002-002,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",31,3,9,2,17
+Talbot,002-002,REP Delegates,01,REP,Nate Sansom (Haley),30,3,9,2,16
+Talbot,002-002,REP Delegates,01,REP,Kathy Szeliga (Trump),54,14,10,3,27
+Talbot,002-002,REP Alternates,01,REP,Lauren Arikan (Trump),47,11,9,2,25
+Talbot,002-002,REP Alternates,01,REP,Casi Boyer (Haley),31,3,9,2,17
+Talbot,002-002,REP Alternates,01,REP,Barry Donadio (Trump),50,12,10,2,26
+Talbot,002-002,REP Alternates,01,REP,Jeffery McBride (Trump),48,12,9,2,25
+Talbot,002-002,REP Alternates,01,REP,Lauren Paige Strauss (Haley),31,3,9,2,17
+Talbot,002-002,REP Alternates,01,REP,Marsha W. Swezey (Haley),30,3,9,2,16
+Talbot,002-003,President - Vice Pres,01,REP,Nikki R. Haley,52,7,23,3,19
+Talbot,002-003,President - Vice Pres,01,REP,Donald J. Trump,136,27,19,2,88
+Talbot,002-003,U.S. Senator,,REP,Moe H. Barakat,1,0,1,0,0
+Talbot,002-003,U.S. Senator,,REP,Chris Chaffee,6,0,3,0,3
+Talbot,002-003,U.S. Senator,,REP,Robin Ficker,53,12,3,0,38
+Talbot,002-003,U.S. Senator,,REP,Lorie R. Friend,4,1,3,0,0
+Talbot,002-003,U.S. Senator,,REP,Larry Hogan,125,22,33,5,65
+Talbot,002-003,U.S. Senator,,REP,John A. Myrick,2,0,0,0,2
+Talbot,002-003,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Talbot,002-003,U.S. Congress,01,REP,"Chris Bruneau, Sr.",29,7,10,1,11
+Talbot,002-003,U.S. Congress,01,REP,Andy Harris,146,26,26,4,90
+Talbot,002-003,U.S. Congress,01,REP,Michael Scott Lemon,7,1,3,0,3
+Talbot,002-003,REP Delegates,01,REP,Pamela Joyce Craig (Haley),53,7,22,3,21
+Talbot,002-003,REP Delegates,01,REP,Julie Giordano (Trump),120,27,17,2,74
+Talbot,002-003,REP Delegates,01,REP,Danielle Hornberger (Trump),119,28,16,1,74
+Talbot,002-003,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",46,6,21,2,17
+Talbot,002-003,REP Delegates,01,REP,Nate Sansom (Haley),39,5,19,2,13
+Talbot,002-003,REP Delegates,01,REP,Kathy Szeliga (Trump),121,27,14,1,79
+Talbot,002-003,REP Alternates,01,REP,Lauren Arikan (Trump),115,27,17,1,70
+Talbot,002-003,REP Alternates,01,REP,Casi Boyer (Haley),39,3,20,2,14
+Talbot,002-003,REP Alternates,01,REP,Barry Donadio (Trump),111,26,14,1,70
+Talbot,002-003,REP Alternates,01,REP,Jeffery McBride (Trump),111,25,15,2,69
+Talbot,002-003,REP Alternates,01,REP,Lauren Paige Strauss (Haley),41,6,20,2,13
+Talbot,002-003,REP Alternates,01,REP,Marsha W. Swezey (Haley),39,3,21,3,12
+Talbot,003-001,President - Vice Pres,01,REP,Nikki R. Haley,61,8,28,0,25
+Talbot,003-001,President - Vice Pres,01,REP,Donald J. Trump,285,48,38,6,193
+Talbot,003-001,U.S. Senator,,REP,Moe H. Barakat,1,0,0,0,1
+Talbot,003-001,U.S. Senator,,REP,Chris Chaffee,7,1,1,0,5
+Talbot,003-001,U.S. Senator,,REP,Robin Ficker,146,17,22,1,106
+Talbot,003-001,U.S. Senator,,REP,Lorie R. Friend,2,1,1,0,0
+Talbot,003-001,U.S. Senator,,REP,Larry Hogan,194,37,47,5,105
+Talbot,003-001,U.S. Senator,,REP,John A. Myrick,2,0,0,0,2
+Talbot,003-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Talbot,003-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",35,7,13,0,15
+Talbot,003-001,U.S. Congress,01,REP,Andy Harris,292,47,47,5,193
+Talbot,003-001,U.S. Congress,01,REP,Michael Scott Lemon,18,2,8,1,7
+Talbot,003-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),65,9,28,3,25
+Talbot,003-001,REP Delegates,01,REP,Julie Giordano (Trump),255,48,32,5,170
+Talbot,003-001,REP Delegates,01,REP,Danielle Hornberger (Trump),247,47,29,3,168
+Talbot,003-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",61,8,25,1,27
+Talbot,003-001,REP Delegates,01,REP,Nate Sansom (Haley),54,7,22,1,24
+Talbot,003-001,REP Delegates,01,REP,Kathy Szeliga (Trump),253,46,33,5,169
+Talbot,003-001,REP Alternates,01,REP,Lauren Arikan (Trump),259,48,35,5,171
+Talbot,003-001,REP Alternates,01,REP,Casi Boyer (Haley),54,7,21,1,25
+Talbot,003-001,REP Alternates,01,REP,Barry Donadio (Trump),248,47,30,5,166
+Talbot,003-001,REP Alternates,01,REP,Jeffery McBride (Trump),250,47,28,5,170
+Talbot,003-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),60,7,26,1,26
+Talbot,003-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),57,7,25,1,24
+Talbot,003-003,President - Vice Pres,01,REP,Nikki R. Haley,60,4,19,1,36
+Talbot,003-003,President - Vice Pres,01,REP,Donald J. Trump,100,15,8,4,73
+Talbot,003-003,U.S. Senator,,REP,Moe H. Barakat,1,0,0,0,1
+Talbot,003-003,U.S. Senator,,REP,Chris Chaffee,5,0,0,0,5
+Talbot,003-003,U.S. Senator,,REP,Robin Ficker,32,5,2,0,25
+Talbot,003-003,U.S. Senator,,REP,Lorie R. Friend,2,0,0,0,2
+Talbot,003-003,U.S. Senator,,REP,Larry Hogan,121,15,27,5,74
+Talbot,003-003,U.S. Senator,,REP,John A. Myrick,2,0,0,0,2
+Talbot,003-003,U.S. Senator,,REP,Laban Y. Seyoum,3,0,0,0,3
+Talbot,003-003,U.S. Congress,01,REP,"Chris Bruneau, Sr.",28,2,12,0,14
+Talbot,003-003,U.S. Congress,01,REP,Andy Harris,114,17,9,2,86
+Talbot,003-003,U.S. Congress,01,REP,Michael Scott Lemon,9,0,3,0,6
+Talbot,003-003,REP Delegates,01,REP,Pamela Joyce Craig (Haley),54,3,15,1,35
+Talbot,003-003,REP Delegates,01,REP,Julie Giordano (Trump),87,14,7,2,64
+Talbot,003-003,REP Delegates,01,REP,Danielle Hornberger (Trump),93,14,7,2,70
+Talbot,003-003,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",54,4,14,1,35
+Talbot,003-003,REP Delegates,01,REP,Nate Sansom (Haley),50,4,14,1,31
+Talbot,003-003,REP Delegates,01,REP,Kathy Szeliga (Trump),91,16,8,2,65
+Talbot,003-003,REP Alternates,01,REP,Lauren Arikan (Trump),89,11,7,2,69
+Talbot,003-003,REP Alternates,01,REP,Casi Boyer (Haley),53,6,14,1,32
+Talbot,003-003,REP Alternates,01,REP,Barry Donadio (Trump),89,13,7,2,67
+Talbot,003-003,REP Alternates,01,REP,Jeffery McBride (Trump),89,12,7,2,68
+Talbot,003-003,REP Alternates,01,REP,Lauren Paige Strauss (Haley),51,3,16,1,31
+Talbot,003-003,REP Alternates,01,REP,Marsha W. Swezey (Haley),49,3,14,1,31
+Talbot,004-001,President - Vice Pres,01,REP,Nikki R. Haley,68,10,20,2,36
+Talbot,004-001,President - Vice Pres,01,REP,Donald J. Trump,442,111,60,8,263
+Talbot,004-001,U.S. Senator,,REP,Moe H. Barakat,5,2,1,0,2
+Talbot,004-001,U.S. Senator,,REP,Chris Chaffee,10,3,1,0,6
+Talbot,004-001,U.S. Senator,,REP,Robin Ficker,212,54,15,1,142
+Talbot,004-001,U.S. Senator,,REP,Lorie R. Friend,7,1,0,0,6
+Talbot,004-001,U.S. Senator,,REP,Larry Hogan,277,60,63,10,144
+Talbot,004-001,U.S. Senator,,REP,John A. Myrick,3,1,1,0,1
+Talbot,004-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Talbot,004-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",54,15,9,1,29
+Talbot,004-001,U.S. Congress,01,REP,Andy Harris,433,103,65,9,256
+Talbot,004-001,U.S. Congress,01,REP,Michael Scott Lemon,19,2,5,0,12
+Talbot,004-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),75,14,20,1,40
+Talbot,004-001,REP Delegates,01,REP,Julie Giordano (Trump),403,104,50,8,241
+Talbot,004-001,REP Delegates,01,REP,Danielle Hornberger (Trump),388,104,47,7,230
+Talbot,004-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",69,14,22,2,31
+Talbot,004-001,REP Delegates,01,REP,Nate Sansom (Haley),59,11,19,1,28
+Talbot,004-001,REP Delegates,01,REP,Kathy Szeliga (Trump),389,103,53,8,225
+Talbot,004-001,REP Alternates,01,REP,Lauren Arikan (Trump),384,98,47,7,232
+Talbot,004-001,REP Alternates,01,REP,Casi Boyer (Haley),57,12,18,1,26
+Talbot,004-001,REP Alternates,01,REP,Barry Donadio (Trump),379,98,47,6,228
+Talbot,004-001,REP Alternates,01,REP,Jeffery McBride (Trump),382,100,44,7,231
+Talbot,004-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),65,13,22,1,29
+Talbot,004-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),56,12,20,1,23
+Talbot,005-001,President - Vice Pres,01,REP,Nikki R. Haley,33,5,9,4,15
+Talbot,005-001,President - Vice Pres,01,REP,Donald J. Trump,87,8,11,1,67
+Talbot,005-001,U.S. Senator,,REP,Moe H. Barakat,1,0,0,0,1
+Talbot,005-001,U.S. Senator,,REP,Chris Chaffee,2,0,0,0,2
+Talbot,005-001,U.S. Senator,,REP,Robin Ficker,29,4,1,0,24
+Talbot,005-001,U.S. Senator,,REP,Lorie R. Friend,2,0,1,0,1
+Talbot,005-001,U.S. Senator,,REP,Larry Hogan,86,9,18,5,54
+Talbot,005-001,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Talbot,005-001,U.S. Senator,,REP,Laban Y. Seyoum,1,0,0,1,0
+Talbot,005-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",14,1,1,0,12
+Talbot,005-001,U.S. Congress,01,REP,Andy Harris,93,11,16,4,62
+Talbot,005-001,U.S. Congress,01,REP,Michael Scott Lemon,11,1,1,2,7
+Talbot,005-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),30,4,9,4,13
+Talbot,005-001,REP Delegates,01,REP,Julie Giordano (Trump),76,8,7,0,61
+Talbot,005-001,REP Delegates,01,REP,Danielle Hornberger (Trump),70,8,7,0,55
+Talbot,005-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",28,4,8,4,12
+Talbot,005-001,REP Delegates,01,REP,Nate Sansom (Haley),28,4,7,4,13
+Talbot,005-001,REP Delegates,01,REP,Kathy Szeliga (Trump),78,9,7,0,62
+Talbot,005-001,REP Alternates,01,REP,Lauren Arikan (Trump),76,9,7,0,60
+Talbot,005-001,REP Alternates,01,REP,Casi Boyer (Haley),26,4,8,4,10
+Talbot,005-001,REP Alternates,01,REP,Barry Donadio (Trump),76,9,6,0,61
+Talbot,005-001,REP Alternates,01,REP,Jeffery McBride (Trump),80,9,10,0,61
+Talbot,005-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),28,4,9,4,11
+Talbot,005-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),26,4,7,4,11
+Talbot,005-002,President - Vice Pres,01,REP,Nikki R. Haley,29,2,12,5,10
+Talbot,005-002,President - Vice Pres,01,REP,Donald J. Trump,89,2,12,2,73
+Talbot,005-002,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Talbot,005-002,U.S. Senator,,REP,Chris Chaffee,0,0,0,0,0
+Talbot,005-002,U.S. Senator,,REP,Robin Ficker,44,2,4,1,37
+Talbot,005-002,U.S. Senator,,REP,Lorie R. Friend,1,0,1,0,0
+Talbot,005-002,U.S. Senator,,REP,Larry Hogan,69,2,16,6,45
+Talbot,005-002,U.S. Senator,,REP,John A. Myrick,1,0,0,0,1
+Talbot,005-002,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Talbot,005-002,U.S. Congress,01,REP,"Chris Bruneau, Sr.",21,1,4,3,13
+Talbot,005-002,U.S. Congress,01,REP,Andy Harris,85,1,14,2,68
+Talbot,005-002,U.S. Congress,01,REP,Michael Scott Lemon,5,2,1,1,1
+Talbot,005-002,REP Delegates,01,REP,Pamela Joyce Craig (Haley),32,2,13,5,12
+Talbot,005-002,REP Delegates,01,REP,Julie Giordano (Trump),80,2,10,2,66
+Talbot,005-002,REP Delegates,01,REP,Danielle Hornberger (Trump),77,2,9,2,64
+Talbot,005-002,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",31,2,14,5,10
+Talbot,005-002,REP Delegates,01,REP,Nate Sansom (Haley),28,2,13,5,8
+Talbot,005-002,REP Delegates,01,REP,Kathy Szeliga (Trump),76,2,9,2,63
+Talbot,005-002,REP Alternates,01,REP,Lauren Arikan (Trump),76,2,9,2,63
+Talbot,005-002,REP Alternates,01,REP,Casi Boyer (Haley),31,2,13,5,11
+Talbot,005-002,REP Alternates,01,REP,Barry Donadio (Trump),72,2,9,2,59
+Talbot,005-002,REP Alternates,01,REP,Jeffery McBride (Trump),76,2,9,2,63
+Talbot,005-002,REP Alternates,01,REP,Lauren Paige Strauss (Haley),33,2,13,5,13
+Talbot,005-002,REP Alternates,01,REP,Marsha W. Swezey (Haley),29,2,13,5,9
+Talbot,001-001,Board of Education,002,NPA,Candace N. Henry,164,49,60,7,48
+Talbot,001-001,Board of Education,002,NPA,Connie Loveland,52,1,25,4,22
+Talbot,001-001,Board of Education,002,NPA,Ann C. O'Connor,60,8,30,4,18
+Talbot,001-002,Board of Education,002,NPA,Candace N. Henry,228,60,67,10,91
+Talbot,001-002,Board of Education,002,NPA,Connie Loveland,75,15,28,3,29
+Talbot,001-002,Board of Education,002,NPA,Ann C. O'Connor,121,19,44,5,53
+Talbot,001-003,Board of Education,002,NPA,Candace N. Henry,68,14,17,3,34
+Talbot,001-003,Board of Education,002,NPA,Connie Loveland,25,9,7,0,9
+Talbot,001-003,Board of Education,002,NPA,Ann C. O'Connor,93,14,10,4,65
+Talbot,001-005,Board of Education,002,NPA,Candace N. Henry,59,19,8,5,27
+Talbot,001-005,Board of Education,002,NPA,Connie Loveland,32,9,9,3,11
+Talbot,001-005,Board of Education,002,NPA,Ann C. O'Connor,74,8,11,0,55

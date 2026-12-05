@@ -1,0 +1,382 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Caroline,001-001,President - Vice Pres,,REP,Donald J. Trump,803,277,89,28,409
+Caroline,001-001,President - Vice Pres,,DEM,Joe Biden,205,50,92,4,59
+Caroline,001-001,President - Vice Pres,,LIB,Jo Jorgensen,10,5,3,0,2
+Caroline,001-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,6,2,3,0,1
+Caroline,001-001,President - Vice Pres,,BAR,Jerome M. Segal,1,0,1,0,0
+Caroline,001-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Caroline,001-001,President - Vice Pres,,BOT,Other Write-Ins,2,0,2,0,0
+Caroline,001-001,Representative in Congress,01,REP,Andy Harris,809,280,109,25,395
+Caroline,001-001,Representative in Congress,01,DEM,Mia Mason,187,48,76,4,59
+Caroline,001-001,Representative in Congress,01,BOT,Other Write-Ins,2,1,0,0,1
+Caroline,001-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,719,236,128,19,336
+Caroline,001-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,142,48,28,3,63
+Caroline,001-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,735,247,137,22,329
+Caroline,001-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,116,35,18,2,61
+Caroline,001-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,718,240,125,22,331
+Caroline,001-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,121,39,24,1,57
+Caroline,001-001,Board of Education,001,NON,Donna Louise DiGiacomo,499,167,86,17,229
+Caroline,001-001,Board of Education,001,NON,Bryan C. Ebling,375,123,71,7,174
+Caroline,001-001,Board of Education,001,NON,David Porter,5,4,0,0,1
+Caroline,001-001,Board of Education,001,NON,Other Write-Ins,2,1,0,0,1
+Caroline,002-001,President - Vice Pres,,REP,Donald J. Trump,1923,925,212,45,741
+Caroline,002-001,President - Vice Pres,,DEM,Joe Biden,764,236,361,34,133
+Caroline,002-001,President - Vice Pres,,LIB,Jo Jorgensen,39,20,3,0,16
+Caroline,002-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,18,10,3,1,4
+Caroline,002-001,President - Vice Pres,,BAR,Jerome M. Segal,3,1,0,0,2
+Caroline,002-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,OTH,Brock Pierce,1,0,0,0,1
+Caroline,002-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Caroline,002-001,President - Vice Pres,,BOT,Other Write-Ins,10,2,4,0,4
+Caroline,002-001,Representative in Congress,01,REP,Andy Harris,1990,955,240,47,748
+Caroline,002-001,Representative in Congress,01,DEM,Mia Mason,696,217,326,28,125
+Caroline,002-001,Representative in Congress,01,BOT,Other Write-Ins,3,0,1,0,2
+Caroline,002-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,1891,844,401,47,599
+Caroline,002-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,378,166,62,15,135
+Caroline,002-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1902,847,399,48,608
+Caroline,002-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,334,145,58,12,119
+Caroline,002-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,1872,831,398,51,592
+Caroline,002-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,352,154,62,11,125
+Caroline,002-001,Board of Education,001,NON,Donna Louise DiGiacomo,975,399,212,31,333
+Caroline,002-001,Board of Education,001,NON,Bryan C. Ebling,747,322,142,16,267
+Caroline,002-001,Board of Education,001,NON,David Porter,29,20,2,0,7
+Caroline,002-001,Board of Education,001,NON,Other Write-Ins,6,1,2,0,3
+Caroline,002-001,Board of Education,002,NON,Richard P. Barton,257,135,37,2,83
+Caroline,002-001,Board of Education,002,NON,Paul Schoonover,330,156,90,10,74
+Caroline,002-001,Board of Education,002,NON,Other Write-Ins,7,1,2,2,2
+Caroline,003-001,President - Vice Pres,,REP,Donald J. Trump,2131,1362,260,47,462
+Caroline,003-001,President - Vice Pres,,DEM,Joe Biden,1407,572,628,62,145
+Caroline,003-001,President - Vice Pres,,LIB,Jo Jorgensen,57,30,9,3,15
+Caroline,003-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,15,11,0,0,4
+Caroline,003-001,President - Vice Pres,,BAR,Jerome M. Segal,11,7,0,0,4
+Caroline,003-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,OTH,Brian Carroll,2,0,1,0,1
+Caroline,003-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,UNF,Albert Raley,1,1,0,0,0
+Caroline,003-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Caroline,003-001,President - Vice Pres,,BOT,Other Write-Ins,15,6,7,1,1
+Caroline,003-001,Representative in Congress,01,REP,Andy Harris,2220,1391,312,50,467
+Caroline,003-001,Representative in Congress,01,DEM,Mia Mason,1343,568,568,55,152
+Caroline,003-001,Representative in Congress,01,BOT,Other Write-Ins,9,4,4,1,0
+Caroline,003-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,2451,1357,587,65,442
+Caroline,003-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,571,319,127,24,101
+Caroline,003-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,2467,1366,596,67,438
+Caroline,003-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,521,297,112,22,90
+Caroline,003-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,2455,1362,605,66,422
+Caroline,003-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,533,301,109,21,102
+Caroline,003-001,Board of Education,002,NON,Richard P. Barton,1565,875,382,34,274
+Caroline,003-001,Board of Education,002,NON,Paul Schoonover,1437,791,358,38,250
+Caroline,003-001,Board of Education,002,NON,Other Write-Ins,39,21,12,5,1
+Caroline,004-001,President - Vice Pres,,REP,Donald J. Trump,1392,497,155,30,710
+Caroline,004-001,President - Vice Pres,,DEM,Joe Biden,664,191,298,21,154
+Caroline,004-001,President - Vice Pres,,LIB,Jo Jorgensen,30,8,11,0,11
+Caroline,004-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,9,4,0,0,5
+Caroline,004-001,President - Vice Pres,,BAR,Jerome M. Segal,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,OTH,Kanye West,1,0,0,0,1
+Caroline,004-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Caroline,004-001,President - Vice Pres,,BOT,Other Write-Ins,8,5,2,0,1
+Caroline,004-001,Representative in Congress,01,REP,Andy Harris,1460,522,183,30,725
+Caroline,004-001,Representative in Congress,01,DEM,Mia Mason,606,173,273,20,140
+Caroline,004-001,Representative in Congress,01,BOT,Other Write-Ins,3,1,1,0,1
+Caroline,004-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,1484,501,330,27,626
+Caroline,004-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,278,109,48,10,111
+Caroline,004-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1481,508,327,27,619
+Caroline,004-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,246,88,44,11,103
+Caroline,004-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,1486,513,319,30,624
+Caroline,004-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,253,92,55,8,98
+Caroline,005-001,President - Vice Pres,,REP,Donald J. Trump,1058,482,124,26,426
+Caroline,005-001,President - Vice Pres,,DEM,Joe Biden,754,233,317,33,171
+Caroline,005-001,President - Vice Pres,,LIB,Jo Jorgensen,26,7,3,0,16
+Caroline,005-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,19,8,3,0,8
+Caroline,005-001,President - Vice Pres,,BAR,Jerome M. Segal,9,2,0,0,7
+Caroline,005-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Caroline,005-001,President - Vice Pres,,BOT,Other Write-Ins,8,1,4,0,3
+Caroline,005-001,Representative in Congress,01,REP,Andy Harris,1132,498,148,28,458
+Caroline,005-001,Representative in Congress,01,DEM,Mia Mason,696,227,290,28,151
+Caroline,005-001,Representative in Congress,01,BOT,Other Write-Ins,2,1,0,0,1
+Caroline,005-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,1281,518,301,36,426
+Caroline,005-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,303,116,71,11,105
+Caroline,005-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1281,528,296,33,424
+Caroline,005-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,270,97,60,13,100
+Caroline,005-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,1265,510,299,33,423
+Caroline,005-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,290,108,66,13,103
+Caroline,006-001,President - Vice Pres,,REP,Donald J. Trump,861,562,108,25,166
+Caroline,006-001,President - Vice Pres,,DEM,Joe Biden,354,138,180,13,23
+Caroline,006-001,President - Vice Pres,,LIB,Jo Jorgensen,16,5,6,0,5
+Caroline,006-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,4,2,1,0,1
+Caroline,006-001,President - Vice Pres,,BAR,Jerome M. Segal,3,2,1,0,0
+Caroline,006-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,OTH,Brian Carroll,2,2,0,0,0
+Caroline,006-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,OTH,Kanye West,1,1,0,0,0
+Caroline,006-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Caroline,006-001,President - Vice Pres,,BOT,Other Write-Ins,2,0,1,0,1
+Caroline,006-001,Representative in Congress,01,REP,Andy Harris,889,571,124,23,171
+Caroline,006-001,Representative in Congress,01,DEM,Mia Mason,329,133,160,12,24
+Caroline,006-001,Representative in Congress,01,BOT,Other Write-Ins,4,3,1,0,0
+Caroline,006-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,834,482,184,23,145
+Caroline,006-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,185,121,33,4,27
+Caroline,006-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,870,514,185,26,145
+Caroline,006-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,147,86,31,4,26
+Caroline,006-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,877,519,191,25,142
+Caroline,006-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,143,86,29,3,25
+Caroline,006-001,Board of Education,002,NON,Richard P. Barton,565,337,120,17,91
+Caroline,006-001,Board of Education,002,NON,Paul Schoonover,412,245,98,9,60
+Caroline,006-001,Board of Education,002,NON,Other Write-Ins,12,6,2,0,4
+Caroline,007-001,President - Vice Pres,,REP,Donald J. Trump,1250,713,153,13,371
+Caroline,007-001,President - Vice Pres,,DEM,Joe Biden,659,284,285,14,76
+Caroline,007-001,President - Vice Pres,,LIB,Jo Jorgensen,21,8,4,1,8
+Caroline,007-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,12,8,0,0,4
+Caroline,007-001,President - Vice Pres,,BAR,Jerome M. Segal,3,2,0,0,1
+Caroline,007-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Caroline,007-001,President - Vice Pres,,BOT,Other Write-Ins,7,2,4,0,1
+Caroline,007-001,Representative in Congress,01,REP,Andy Harris,1293,723,179,14,377
+Caroline,007-001,Representative in Congress,01,DEM,Mia Mason,621,277,257,13,74
+Caroline,007-001,Representative in Congress,01,BOT,Other Write-Ins,2,1,0,0,1
+Caroline,007-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,1344,706,295,20,323
+Caroline,007-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,290,150,67,3,70
+Caroline,007-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1357,710,300,21,326
+Caroline,007-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,263,145,53,2,63
+Caroline,007-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,1363,710,304,18,331
+Caroline,007-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,262,143,56,4,59
+Caroline,007-001,Board of Education,001,NON,Donna Louise DiGiacomo,929,497,229,16,187
+Caroline,007-001,Board of Education,001,NON,Bryan C. Ebling,775,382,164,4,225
+Caroline,007-001,Board of Education,001,NON,David Porter,12,6,4,2,0
+Caroline,007-001,Board of Education,001,NON,Other Write-Ins,7,4,1,0,2
+Caroline,008-001,President - Vice Pres,,REP,Donald J. Trump,865,487,103,37,238
+Caroline,008-001,President - Vice Pres,,DEM,Joe Biden,288,115,125,15,33
+Caroline,008-001,President - Vice Pres,,LIB,Jo Jorgensen,30,10,7,1,12
+Caroline,008-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,7,3,2,0,2
+Caroline,008-001,President - Vice Pres,,BAR,Jerome M. Segal,2,0,1,0,1
+Caroline,008-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Caroline,008-001,President - Vice Pres,,BOT,Other Write-Ins,5,0,2,0,3
+Caroline,008-001,Representative in Congress,01,REP,Andy Harris,898,503,120,28,247
+Caroline,008-001,Representative in Congress,01,DEM,Mia Mason,251,100,110,9,32
+Caroline,008-001,Representative in Congress,01,BOT,Other Write-Ins,1,0,0,1,0
+Caroline,008-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,744,400,148,22,174
+Caroline,008-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,180,86,26,8,60
+Caroline,008-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,759,400,150,24,185
+Caroline,008-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,164,82,23,10,49
+Caroline,008-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,765,409,150,23,183
+Caroline,008-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,166,84,29,6,47
+Caroline,001-001,Ballot Question 1,,,Yes,593,177,104,19,293
+Caroline,001-001,Ballot Question 1,,,No,317,122,61,7,127
+Caroline,001-001,Ballot Question 2,,,Yes,669,209,114,18,328
+Caroline,001-001,Ballot Question 2,,,No,278,99,59,8,112
+Caroline,002-001,Ballot Question 1,,,Yes,1603,672,369,44,518
+Caroline,002-001,Ballot Question 1,,,No,853,398,138,23,294
+Caroline,002-001,Ballot Question 2,,,Yes,1760,760,356,48,596
+Caroline,002-001,Ballot Question 2,,,No,792,354,173,21,244
+Caroline,003-001,Ballot Question 1,,,Yes,2186,1154,588,72,372
+Caroline,003-001,Ballot Question 1,,,No,1063,656,187,26,194
+Caroline,003-001,Ballot Question 2,,,Yes,2432,1323,592,90,427
+Caroline,003-001,Ballot Question 2,,,No,955,551,232,12,160
+Caroline,004-001,Ballot Question 1,,,Yes,1258,422,298,29,509
+Caroline,004-001,Ballot Question 1,,,No,595,218,101,12,264
+Caroline,004-001,Ballot Question 2,,,Yes,1335,458,292,30,555
+Caroline,004-001,Ballot Question 2,,,No,600,206,126,12,256
+Caroline,005-001,Ballot Question 1,,,Yes,1197,450,316,33,398
+Caroline,005-001,Ballot Question 1,,,No,468,209,82,10,167
+Caroline,005-001,Ballot Question 2,,,Yes,1230,461,309,35,425
+Caroline,005-001,Ballot Question 2,,,No,477,219,97,9,152
+Caroline,006-001,Ballot Question 1,,,Yes,748,401,205,23,119
+Caroline,006-001,Ballot Question 1,,,No,370,252,52,9,57
+Caroline,006-001,Ballot Question 2,,,Yes,770,436,180,26,128
+Caroline,006-001,Ballot Question 2,,,No,391,235,94,6,56
+Caroline,007-001,Ballot Question 1,,,Yes,1205,601,321,20,263
+Caroline,007-001,Ballot Question 1,,,No,564,326,82,4,152
+Caroline,007-001,Ballot Question 2,,,Yes,1253,652,293,15,293
+Caroline,007-001,Ballot Question 2,,,No,579,308,129,10,132
+Caroline,008-001,Ballot Question 1,,,Yes,667,333,148,27,159
+Caroline,008-001,Ballot Question 1,,,No,380,215,55,14,96
+Caroline,008-001,Ballot Question 2,,,Yes,760,377,140,36,207
+Caroline,008-001,Ballot Question 2,,,No,331,190,73,7,61

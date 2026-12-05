@@ -1,0 +1,2465 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Cecil,001-001,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,917,176,347,9,385
+Cecil,001-001,President - Vice Pres,,REP,Donald J. Trump and JD Vance,1833,453,246,39,1095
+Cecil,001-001,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,9,2,2,0,5
+Cecil,001-001,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,21,5,5,0,11
+Cecil,001-001,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",18,1,7,0,10
+Cecil,001-001,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Cecil,001-001,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Cecil,001-001,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Cecil,001-001,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Cecil,001-001,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Cecil,001-001,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Cecil,001-001,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,2,0,0,0,2
+Cecil,001-001,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Cecil,001-001,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Cecil,001-001,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Cecil,001-001,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Cecil,001-001,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Cecil,001-001,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Cecil,001-001,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Cecil,001-001,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Cecil,001-001,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Cecil,001-001,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Cecil,001-001,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Cecil,001-001,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Cecil,001-001,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Cecil,001-001,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Cecil,001-001,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Cecil,001-001,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Cecil,001-001,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Cecil,001-001,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Cecil,001-001,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Cecil,001-001,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Cecil,001-001,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Cecil,001-001,President - Vice Pres,,,Other Write-Ins,10,2,3,0,5
+Cecil,001-001,U.S. Senator,,DEM,Angela Alsobrooks,672,140,266,7,259
+Cecil,001-001,U.S. Senator,,REP,Larry Hogan,1929,448,316,36,1129
+Cecil,001-001,U.S. Senator,,LIB,Mike Scott,154,39,16,5,94
+Cecil,001-001,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Cecil,001-001,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Cecil,001-001,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Cecil,001-001,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Cecil,001-001,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Cecil,001-001,U.S. Senator,,,Other Write-Ins,9,0,3,0,6
+Cecil,001-001,U.S. Congress,01,DEM,"Blane H. Miller, III",807,158,309,6,334
+Cecil,001-001,U.S. Congress,01,REP,Andy Harris,1778,442,258,34,1044
+Cecil,001-001,U.S. Congress,01,LIB,Joshua W. O'Brien,88,15,17,2,54
+Cecil,001-001,U.S. Congress,01,,Other Write-Ins,1,0,1,0,0
+Cecil,001-001,County Executive,,DEM,William Bill Kilby,836,161,309,8,358
+Cecil,001-001,County Executive,,REP,Adam Streight,1821,461,261,33,1066
+Cecil,001-001,County Executive,,,Other Write-Ins,14,2,8,0,4
+Cecil,001-001,County Council,001,DEM,Michelle Ravert,701,143,272,7,279
+Cecil,001-001,County Council,001,REP,Bob Meffley,1967,483,310,37,1137
+Cecil,001-001,County Council,001,,Other Write-Ins,6,0,2,0,4
+Cecil,001-001,County Council,005,DEM,Russ Melrath,749,142,279,6,322
+Cecil,001-001,County Council,005,REP,Dawn Branch,1806,464,267,35,1040
+Cecil,001-001,County Council,005,,Other Write-Ins,6,1,2,0,3
+Cecil,001-001,Judge Circuit Court,Cecil County Circuit Court 02,JUD,Cameron A. Brown,1887,461,410,33,983
+Cecil,001-001,Judge Circuit Court,Cecil County Circuit Court 02,,Other Write-Ins,20,2,5,0,13
+Cecil,001-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,1758,426,384,25,923
+Cecil,001-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,337,84,56,6,191
+Cecil,001-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,1708,413,366,25,904
+Cecil,001-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,333,86,64,6,177
+Cecil,001-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,1708,401,381,23,903
+Cecil,001-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,336,95,57,7,177
+Cecil,001-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,1704,404,376,25,899
+Cecil,001-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,333,96,56,5,176
+Cecil,001-001,Board of Education,001,NON,Sam J. Davis,995,254,175,16,550
+Cecil,001-001,Board of Education,001,NON,Dianne Racine Heath,1290,296,299,18,677
+Cecil,001-001,Board of Education,001,,Other Write-Ins,13,3,5,0,5
+Cecil,001-001,Board of Education,002,NON,"Tierney Farlan Davis, Sr.",1206,281,241,23,661
+Cecil,001-001,Board of Education,002,NON,Dita Watson,720,202,175,7,336
+Cecil,001-001,Board of Education,002,,Other Write-Ins,15,3,3,0,9
+Cecil,002-001,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,557,133,196,11,217
+Cecil,002-001,President - Vice Pres,,REP,Donald J. Trump and JD Vance,1023,325,112,19,567
+Cecil,002-001,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,8,1,0,1,6
+Cecil,002-001,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,8,0,1,0,7
+Cecil,002-001,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",15,4,1,1,9
+Cecil,002-001,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Cecil,002-001,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Cecil,002-001,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Cecil,002-001,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Cecil,002-001,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Cecil,002-001,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Cecil,002-001,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Cecil,002-001,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Cecil,002-001,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Cecil,002-001,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Cecil,002-001,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Cecil,002-001,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Cecil,002-001,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Cecil,002-001,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Cecil,002-001,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Cecil,002-001,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Cecil,002-001,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Cecil,002-001,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Cecil,002-001,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Cecil,002-001,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Cecil,002-001,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Cecil,002-001,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Cecil,002-001,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Cecil,002-001,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Cecil,002-001,President - Vice Pres,,UNA,Peter Sonski,1,0,1,0,0
+Cecil,002-001,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Cecil,002-001,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Cecil,002-001,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Cecil,002-001,President - Vice Pres,,,Other Write-Ins,5,1,1,0,3
+Cecil,002-001,U.S. Senator,,DEM,Angela Alsobrooks,446,109,167,10,160
+Cecil,002-001,U.S. Senator,,REP,Larry Hogan,1049,323,135,17,574
+Cecil,002-001,U.S. Senator,,LIB,Mike Scott,81,24,3,5,49
+Cecil,002-001,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Cecil,002-001,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Cecil,002-001,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Cecil,002-001,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Cecil,002-001,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Cecil,002-001,U.S. Senator,,,Other Write-Ins,3,1,0,0,2
+Cecil,002-001,U.S. Congress,01,DEM,"Blane H. Miller, III",523,130,185,10,198
+Cecil,002-001,U.S. Congress,01,REP,Andy Harris,986,316,112,16,542
+Cecil,002-001,U.S. Congress,01,LIB,Joshua W. O'Brien,42,10,2,2,28
+Cecil,002-001,U.S. Congress,01,,Other Write-Ins,1,0,0,1,0
+Cecil,002-001,County Executive,,DEM,William Bill Kilby,515,127,173,14,201
+Cecil,002-001,County Executive,,REP,Adam Streight,1040,324,127,15,574
+Cecil,002-001,County Executive,,,Other Write-Ins,4,2,0,1,1
+Cecil,002-001,County Council,001,DEM,Michelle Ravert,418,102,151,11,154
+Cecil,002-001,County Council,001,REP,Bob Meffley,1139,356,144,19,620
+Cecil,002-001,County Council,001,,Other Write-Ins,3,0,0,1,2
+Cecil,002-001,County Council,005,DEM,Russ Melrath,465,125,159,9,172
+Cecil,002-001,County Council,005,REP,Dawn Branch,1043,317,131,18,577
+Cecil,002-001,County Council,005,,Other Write-Ins,6,1,0,1,4
+Cecil,002-001,Judge Circuit Court,Cecil County Circuit Court 02,JUD,Cameron A. Brown,1114,306,191,25,592
+Cecil,002-001,Judge Circuit Court,Cecil County Circuit Court 02,,Other Write-Ins,20,5,2,0,13
+Cecil,002-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,1001,264,199,19,519
+Cecil,002-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,206,77,22,9,98
+Cecil,002-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,990,265,189,20,516
+Cecil,002-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,187,70,24,7,86
+Cecil,002-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,982,264,195,18,505
+Cecil,002-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,187,66,20,8,93
+Cecil,002-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,978,262,190,20,506
+Cecil,002-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,194,69,23,7,95
+Cecil,002-001,Board of Education,001,NON,Sam J. Davis,518,181,68,13,256
+Cecil,002-001,Board of Education,001,NON,Dianne Racine Heath,766,189,166,12,399
+Cecil,002-001,Board of Education,001,,Other Write-Ins,5,1,0,0,4
+Cecil,002-001,Board of Education,002,NON,"Tierney Farlan Davis, Sr.",779,208,149,16,406
+Cecil,002-001,Board of Education,002,NON,Dita Watson,389,125,67,8,189
+Cecil,002-001,Board of Education,002,,Other Write-Ins,6,2,0,0,4
+Cecil,002-002,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,571,183,209,3,176
+Cecil,002-002,President - Vice Pres,,REP,Donald J. Trump and JD Vance,1009,398,134,16,461
+Cecil,002-002,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,12,4,3,1,4
+Cecil,002-002,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,12,2,1,2,7
+Cecil,002-002,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",16,5,1,0,10
+Cecil,002-002,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Cecil,002-002,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Cecil,002-002,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Cecil,002-002,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Cecil,002-002,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Cecil,002-002,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Cecil,002-002,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Cecil,002-002,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Cecil,002-002,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Cecil,002-002,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Cecil,002-002,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Cecil,002-002,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Cecil,002-002,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Cecil,002-002,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Cecil,002-002,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Cecil,002-002,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Cecil,002-002,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Cecil,002-002,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Cecil,002-002,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Cecil,002-002,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Cecil,002-002,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Cecil,002-002,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Cecil,002-002,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Cecil,002-002,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Cecil,002-002,President - Vice Pres,,UNA,Peter Sonski,1,0,1,0,0
+Cecil,002-002,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Cecil,002-002,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Cecil,002-002,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Cecil,002-002,President - Vice Pres,,,Other Write-Ins,13,1,7,0,5
+Cecil,002-002,U.S. Senator,,DEM,Angela Alsobrooks,440,137,170,2,131
+Cecil,002-002,U.S. Senator,,REP,Larry Hogan,1085,415,178,16,476
+Cecil,002-002,U.S. Senator,,LIB,Mike Scott,93,36,8,3,46
+Cecil,002-002,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Cecil,002-002,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Cecil,002-002,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Cecil,002-002,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Cecil,002-002,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Cecil,002-002,U.S. Senator,,,Other Write-Ins,3,2,0,0,1
+Cecil,002-002,U.S. Congress,01,DEM,"Blane H. Miller, III",540,171,198,2,169
+Cecil,002-002,U.S. Congress,01,REP,Andy Harris,969,384,133,16,436
+Cecil,002-002,U.S. Congress,01,LIB,Joshua W. O'Brien,62,22,13,1,26
+Cecil,002-002,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Cecil,002-002,County Executive,,DEM,William Bill Kilby,538,182,192,2,162
+Cecil,002-002,County Executive,,REP,Adam Streight,1019,387,144,16,472
+Cecil,002-002,County Executive,,,Other Write-Ins,11,6,2,0,3
+Cecil,002-002,County Council,001,DEM,Michelle Ravert,440,137,164,3,136
+Cecil,002-002,County Council,001,REP,Bob Meffley,1122,432,171,17,502
+Cecil,002-002,County Council,001,,Other Write-Ins,5,2,1,0,2
+Cecil,002-002,County Council,005,DEM,Russ Melrath,491,161,183,3,144
+Cecil,002-002,County Council,005,REP,Dawn Branch,1028,396,144,12,476
+Cecil,002-002,County Council,005,,Other Write-Ins,3,3,0,0,0
+Cecil,002-002,Judge Circuit Court,Cecil County Circuit Court 02,JUD,Cameron A. Brown,1163,425,231,11,496
+Cecil,002-002,Judge Circuit Court,Cecil County Circuit Court 02,,Other Write-Ins,8,6,0,0,2
+Cecil,002-002,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,1015,356,215,9,435
+Cecil,002-002,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,230,104,39,3,84
+Cecil,002-002,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,999,358,212,9,420
+Cecil,002-002,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,234,99,43,3,89
+Cecil,002-002,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,1010,361,221,10,418
+Cecil,002-002,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,222,93,33,2,94
+Cecil,002-002,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,1010,365,215,9,421
+Cecil,002-002,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,219,89,38,3,89
+Cecil,002-002,Board of Education,001,NON,Sam J. Davis,472,189,93,4,186
+Cecil,002-002,Board of Education,001,NON,Dianne Racine Heath,847,299,179,10,359
+Cecil,002-002,Board of Education,001,,Other Write-Ins,4,3,1,0,0
+Cecil,002-002,Board of Education,002,NON,"Tierney Farlan Davis, Sr.",769,262,159,8,340
+Cecil,002-002,Board of Education,002,NON,Dita Watson,443,180,92,4,167
+Cecil,002-002,Board of Education,002,,Other Write-Ins,7,4,2,0,1
+Cecil,003-001,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,1428,433,369,54,572
+Cecil,003-001,President - Vice Pres,,REP,Donald J. Trump and JD Vance,1396,520,144,33,699
+Cecil,003-001,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,17,5,3,0,9
+Cecil,003-001,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,37,7,4,2,24
+Cecil,003-001,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",36,10,3,2,21
+Cecil,003-001,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Cecil,003-001,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Cecil,003-001,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Cecil,003-001,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Cecil,003-001,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Cecil,003-001,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Cecil,003-001,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,1,0,0,0,1
+Cecil,003-001,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Cecil,003-001,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Cecil,003-001,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Cecil,003-001,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Cecil,003-001,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Cecil,003-001,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Cecil,003-001,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Cecil,003-001,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Cecil,003-001,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Cecil,003-001,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Cecil,003-001,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Cecil,003-001,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Cecil,003-001,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Cecil,003-001,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Cecil,003-001,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Cecil,003-001,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Cecil,003-001,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Cecil,003-001,President - Vice Pres,,UNA,Peter Sonski,1,0,0,0,1
+Cecil,003-001,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Cecil,003-001,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Cecil,003-001,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Cecil,003-001,President - Vice Pres,,,Other Write-Ins,7,3,0,0,4
+Cecil,003-001,U.S. Senator,,DEM,Angela Alsobrooks,1159,363,291,45,460
+Cecil,003-001,U.S. Senator,,REP,Larry Hogan,1542,559,199,39,745
+Cecil,003-001,U.S. Senator,,LIB,Mike Scott,147,41,15,4,87
+Cecil,003-001,U.S. Senator,,OTC,Patrick J. Burke,2,0,1,0,1
+Cecil,003-001,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Cecil,003-001,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Cecil,003-001,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Cecil,003-001,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Cecil,003-001,U.S. Senator,,,Other Write-Ins,3,1,1,1,0
+Cecil,003-001,U.S. Congress,01,DEM,"Blane H. Miller, III",1301,404,326,47,524
+Cecil,003-001,U.S. Congress,01,REP,Andy Harris,1368,513,163,33,659
+Cecil,003-001,U.S. Congress,01,LIB,Joshua W. O'Brien,117,37,7,7,66
+Cecil,003-001,U.S. Congress,01,,Other Write-Ins,5,0,2,0,3
+Cecil,003-001,County Executive,,DEM,William Bill Kilby,1312,419,326,49,518
+Cecil,003-001,County Executive,,REP,Adam Streight,1456,523,160,37,736
+Cecil,003-001,County Executive,,,Other Write-Ins,15,4,3,0,8
+Cecil,003-001,County Council,001,DEM,Michelle Ravert,1222,370,302,47,503
+Cecil,003-001,County Council,001,REP,Bob Meffley,1523,559,181,40,743
+Cecil,003-001,County Council,001,,Other Write-Ins,6,0,2,1,3
+Cecil,003-001,County Council,005,DEM,Russ Melrath,1222,375,307,45,495
+Cecil,003-001,County Council,005,REP,Dawn Branch,1463,534,169,39,721
+Cecil,003-001,County Council,005,,Other Write-Ins,13,5,2,1,5
+Cecil,003-001,Judge Circuit Court,Cecil County Circuit Court 02,JUD,Cameron A. Brown,2057,722,351,71,913
+Cecil,003-001,Judge Circuit Court,Cecil County Circuit Court 02,,Other Write-Ins,31,9,4,2,16
+Cecil,003-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,1878,648,339,67,824
+Cecil,003-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,382,142,36,14,190
+Cecil,003-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,1781,615,329,65,772
+Cecil,003-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,421,157,38,13,213
+Cecil,003-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,1826,620,335,66,805
+Cecil,003-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,380,146,38,12,184
+Cecil,003-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,1818,633,333,62,790
+Cecil,003-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,393,139,40,16,198
+Cecil,003-001,Board of Education,001,NON,Sam J. Davis,900,352,120,30,398
+Cecil,003-001,Board of Education,001,NON,Dianne Racine Heath,1357,420,256,47,634
+Cecil,003-001,Board of Education,001,,Other Write-Ins,14,4,3,1,6
+Cecil,003-001,Board of Education,002,NON,"Tierney Farlan Davis, Sr.",1344,440,229,48,627
+Cecil,003-001,Board of Education,002,NON,Dita Watson,833,306,134,25,368
+Cecil,003-001,Board of Education,002,,Other Write-Ins,13,5,3,1,4
+Cecil,003-002,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,1159,350,309,45,455
+Cecil,003-002,President - Vice Pres,,REP,Donald J. Trump and JD Vance,1543,680,136,53,674
+Cecil,003-002,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,14,0,4,0,10
+Cecil,003-002,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,12,1,1,0,10
+Cecil,003-002,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",34,9,5,1,19
+Cecil,003-002,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Cecil,003-002,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Cecil,003-002,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Cecil,003-002,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Cecil,003-002,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Cecil,003-002,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Cecil,003-002,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Cecil,003-002,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Cecil,003-002,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Cecil,003-002,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Cecil,003-002,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Cecil,003-002,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Cecil,003-002,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Cecil,003-002,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Cecil,003-002,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Cecil,003-002,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Cecil,003-002,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Cecil,003-002,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Cecil,003-002,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Cecil,003-002,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Cecil,003-002,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Cecil,003-002,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Cecil,003-002,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Cecil,003-002,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Cecil,003-002,President - Vice Pres,,UNA,Peter Sonski,4,0,0,0,4
+Cecil,003-002,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Cecil,003-002,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Cecil,003-002,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Cecil,003-002,President - Vice Pres,,,Other Write-Ins,12,3,4,0,5
+Cecil,003-002,U.S. Senator,,DEM,Angela Alsobrooks,925,288,243,35,359
+Cecil,003-002,U.S. Senator,,REP,Larry Hogan,1617,670,198,54,695
+Cecil,003-002,U.S. Senator,,LIB,Mike Scott,173,61,13,4,95
+Cecil,003-002,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Cecil,003-002,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Cecil,003-002,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Cecil,003-002,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Cecil,003-002,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Cecil,003-002,U.S. Senator,,,Other Write-Ins,4,2,0,0,2
+Cecil,003-002,U.S. Congress,01,DEM,"Blane H. Miller, III",1029,315,273,37,404
+Cecil,003-002,U.S. Congress,01,REP,Andy Harris,1484,649,156,44,635
+Cecil,003-002,U.S. Congress,01,LIB,Joshua W. O'Brien,124,32,10,4,78
+Cecil,003-002,U.S. Congress,01,,Other Write-Ins,5,1,2,0,2
+Cecil,003-002,County Executive,,DEM,William Bill Kilby,1015,325,269,34,387
+Cecil,003-002,County Executive,,REP,Adam Streight,1587,656,157,55,719
+Cecil,003-002,County Executive,,,Other Write-Ins,16,10,1,0,5
+Cecil,003-002,County Council,001,DEM,Michelle Ravert,953,293,241,37,382
+Cecil,003-002,County Council,001,REP,Bob Meffley,1633,681,181,46,725
+Cecil,003-002,County Council,001,,Other Write-Ins,8,3,0,0,5
+Cecil,003-002,County Council,005,DEM,Russ Melrath,951,303,255,35,358
+Cecil,003-002,County Council,005,REP,Dawn Branch,1572,646,154,47,725
+Cecil,003-002,County Council,005,,Other Write-Ins,9,3,0,0,6
+Cecil,003-002,Judge Circuit Court,Cecil County Circuit Court 02,JUD,Cameron A. Brown,1913,738,292,70,813
+Cecil,003-002,Judge Circuit Court,Cecil County Circuit Court 02,,Other Write-Ins,31,8,6,0,17
+Cecil,003-002,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,1673,624,277,61,711
+Cecil,003-002,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,385,169,44,12,160
+Cecil,003-002,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,1577,588,258,54,677
+Cecil,003-002,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,412,176,53,15,168
+Cecil,003-002,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,1634,614,273,54,693
+Cecil,003-002,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,363,151,38,14,160
+Cecil,003-002,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,1605,607,261,58,679
+Cecil,003-002,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,379,154,46,11,168
+Cecil,003-002,Board of Education,001,NON,Sam J. Davis,817,354,89,28,346
+Cecil,003-002,Board of Education,001,NON,Dianne Racine Heath,1230,423,212,43,552
+Cecil,003-002,Board of Education,001,,Other Write-Ins,18,10,3,1,4
+Cecil,003-002,Board of Education,002,NON,"Tierney Farlan Davis, Sr.",1194,391,187,42,574
+Cecil,003-002,Board of Education,002,NON,Dita Watson,762,345,100,25,292
+Cecil,003-002,Board of Education,002,,Other Write-Ins,16,9,4,0,3
+Cecil,003-003,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,1404,444,359,58,543
+Cecil,003-003,President - Vice Pres,,REP,Donald J. Trump and JD Vance,2207,875,235,59,1038
+Cecil,003-003,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,15,7,2,1,5
+Cecil,003-003,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,19,3,7,1,8
+Cecil,003-003,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",45,10,11,2,22
+Cecil,003-003,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Cecil,003-003,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Cecil,003-003,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Cecil,003-003,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Cecil,003-003,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Cecil,003-003,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Cecil,003-003,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,1,0,0,0,1
+Cecil,003-003,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Cecil,003-003,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Cecil,003-003,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Cecil,003-003,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Cecil,003-003,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Cecil,003-003,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Cecil,003-003,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Cecil,003-003,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Cecil,003-003,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Cecil,003-003,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Cecil,003-003,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Cecil,003-003,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Cecil,003-003,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Cecil,003-003,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Cecil,003-003,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Cecil,003-003,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Cecil,003-003,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Cecil,003-003,President - Vice Pres,,UNA,Peter Sonski,1,0,1,0,0
+Cecil,003-003,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Cecil,003-003,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Cecil,003-003,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Cecil,003-003,President - Vice Pres,,,Other Write-Ins,12,3,3,0,6
+Cecil,003-003,U.S. Senator,,DEM,Angela Alsobrooks,1141,363,298,44,436
+Cecil,003-003,U.S. Senator,,REP,Larry Hogan,2294,886,288,63,1057
+Cecil,003-003,U.S. Senator,,LIB,Mike Scott,165,58,13,6,88
+Cecil,003-003,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Cecil,003-003,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Cecil,003-003,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Cecil,003-003,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Cecil,003-003,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Cecil,003-003,U.S. Senator,,,Other Write-Ins,5,2,0,0,3
+Cecil,003-003,U.S. Congress,01,DEM,"Blane H. Miller, III",1283,411,333,43,496
+Cecil,003-003,U.S. Congress,01,REP,Andy Harris,2111,849,235,52,975
+Cecil,003-003,U.S. Congress,01,LIB,Joshua W. O'Brien,135,29,13,10,83
+Cecil,003-003,U.S. Congress,01,,Other Write-Ins,4,1,1,0,2
+Cecil,003-003,County Executive,,DEM,William Bill Kilby,1332,416,326,51,539
+Cecil,003-003,County Executive,,REP,Adam Streight,2173,860,253,54,1006
+Cecil,003-003,County Executive,,,Other Write-Ins,15,10,0,0,5
+Cecil,003-003,County Council,001,DEM,Michelle Ravert,1247,377,314,47,509
+Cecil,003-003,County Council,001,REP,Bob Meffley,2234,882,264,53,1035
+Cecil,003-003,County Council,001,,Other Write-Ins,7,4,2,0,1
+Cecil,003-003,County Council,005,DEM,Russ Melrath,1238,393,311,42,492
+Cecil,003-003,County Council,005,REP,Dawn Branch,2195,850,260,56,1029
+Cecil,003-003,County Council,005,,Other Write-Ins,8,3,3,0,2
+Cecil,003-003,Judge Circuit Court,Cecil County Circuit Court 02,JUD,Cameron A. Brown,2618,926,403,65,1224
+Cecil,003-003,Judge Circuit Court,Cecil County Circuit Court 02,,Other Write-Ins,49,16,5,2,26
+Cecil,003-003,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,2310,812,379,54,1065
+Cecil,003-003,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,487,171,60,15,241
+Cecil,003-003,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,2254,798,371,50,1035
+Cecil,003-003,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,502,170,55,20,257
+Cecil,003-003,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,2257,792,378,52,1035
+Cecil,003-003,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,497,171,56,16,254
+Cecil,003-003,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,2261,793,371,55,1042
+Cecil,003-003,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,488,171,54,15,248
+Cecil,003-003,Board of Education,001,NON,Sam J. Davis,1174,442,155,29,548
+Cecil,003-003,Board of Education,001,NON,Dianne Racine Heath,1669,560,286,40,783
+Cecil,003-003,Board of Education,001,,Other Write-Ins,15,2,3,1,9
+Cecil,003-003,Board of Education,002,NON,"Tierney Farlan Davis, Sr.",1543,494,259,38,752
+Cecil,003-003,Board of Education,002,NON,Dita Watson,1146,433,157,29,527
+Cecil,003-003,Board of Education,002,,Other Write-Ins,18,8,2,0,8
+Cecil,003-004,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,421,119,115,6,181
+Cecil,003-004,President - Vice Pres,,REP,Donald J. Trump and JD Vance,950,341,92,28,489
+Cecil,003-004,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,11,2,5,0,4
+Cecil,003-004,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,6,1,2,0,3
+Cecil,003-004,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",18,2,2,1,13
+Cecil,003-004,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Cecil,003-004,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Cecil,003-004,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Cecil,003-004,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Cecil,003-004,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Cecil,003-004,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Cecil,003-004,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Cecil,003-004,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Cecil,003-004,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Cecil,003-004,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Cecil,003-004,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Cecil,003-004,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Cecil,003-004,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Cecil,003-004,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Cecil,003-004,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Cecil,003-004,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Cecil,003-004,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Cecil,003-004,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Cecil,003-004,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Cecil,003-004,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Cecil,003-004,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Cecil,003-004,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Cecil,003-004,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Cecil,003-004,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Cecil,003-004,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Cecil,003-004,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Cecil,003-004,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Cecil,003-004,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Cecil,003-004,President - Vice Pres,,,Other Write-Ins,10,2,4,0,4
+Cecil,003-004,U.S. Senator,,DEM,Angela Alsobrooks,284,78,85,4,117
+Cecil,003-004,U.S. Senator,,REP,Larry Hogan,1018,356,127,26,509
+Cecil,003-004,U.S. Senator,,LIB,Mike Scott,83,24,7,3,49
+Cecil,003-004,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Cecil,003-004,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Cecil,003-004,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Cecil,003-004,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Cecil,003-004,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Cecil,003-004,U.S. Senator,,,Other Write-Ins,2,1,0,0,1
+Cecil,003-004,U.S. Congress,01,DEM,"Blane H. Miller, III",387,109,107,5,166
+Cecil,003-004,U.S. Congress,01,REP,Andy Harris,924,339,101,25,459
+Cecil,003-004,U.S. Congress,01,LIB,Joshua W. O'Brien,41,10,3,1,27
+Cecil,003-004,U.S. Congress,01,,Other Write-Ins,1,0,0,0,1
+Cecil,003-004,County Executive,,DEM,William Bill Kilby,385,120,107,6,152
+Cecil,003-004,County Executive,,REP,Adam Streight,955,326,98,27,504
+Cecil,003-004,County Executive,,,Other Write-Ins,13,5,1,0,7
+Cecil,003-004,County Council,001,DEM,Michelle Ravert,332,98,91,5,138
+Cecil,003-004,County Council,001,REP,Bob Meffley,1007,347,114,27,519
+Cecil,003-004,County Council,001,,Other Write-Ins,2,1,1,0,0
+Cecil,003-004,County Council,005,DEM,Russ Melrath,332,95,95,4,138
+Cecil,003-004,County Council,005,REP,Dawn Branch,980,336,108,28,508
+Cecil,003-004,County Council,005,,Other Write-Ins,3,2,1,0,0
+Cecil,003-004,Judge Circuit Court,Cecil County Circuit Court 02,JUD,Cameron A. Brown,1005,334,133,21,517
+Cecil,003-004,Judge Circuit Court,Cecil County Circuit Court 02,,Other Write-Ins,12,4,3,0,5
+Cecil,003-004,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,864,280,121,20,443
+Cecil,003-004,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,184,67,23,2,92
+Cecil,003-004,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,845,274,118,15,438
+Cecil,003-004,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,177,62,25,5,85
+Cecil,003-004,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,846,268,121,16,441
+Cecil,003-004,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,181,69,22,3,87
+Cecil,003-004,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,843,272,116,19,436
+Cecil,003-004,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,184,67,25,2,90
+Cecil,003-004,Board of Education,001,NON,Sam J. Davis,450,154,61,9,226
+Cecil,003-004,Board of Education,001,NON,Dianne Racine Heath,679,206,104,17,352
+Cecil,003-004,Board of Education,001,,Other Write-Ins,3,2,1,0,0
+Cecil,003-004,Board of Education,002,NON,"Tierney Farlan Davis, Sr.",658,188,108,14,348
+Cecil,003-004,Board of Education,002,NON,Dita Watson,411,152,51,11,197
+Cecil,003-004,Board of Education,002,,Other Write-Ins,4,2,0,0,2
+Cecil,003-005,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,59,25,13,2,19
+Cecil,003-005,President - Vice Pres,,REP,Donald J. Trump and JD Vance,278,138,21,2,117
+Cecil,003-005,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,0,0,0,0,0
+Cecil,003-005,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,0,0,0,0,0
+Cecil,003-005,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",4,1,1,0,2
+Cecil,003-005,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Cecil,003-005,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Cecil,003-005,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Cecil,003-005,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Cecil,003-005,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Cecil,003-005,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Cecil,003-005,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Cecil,003-005,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Cecil,003-005,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Cecil,003-005,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Cecil,003-005,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Cecil,003-005,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Cecil,003-005,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Cecil,003-005,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Cecil,003-005,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Cecil,003-005,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Cecil,003-005,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Cecil,003-005,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Cecil,003-005,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Cecil,003-005,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Cecil,003-005,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Cecil,003-005,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Cecil,003-005,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Cecil,003-005,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Cecil,003-005,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Cecil,003-005,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Cecil,003-005,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Cecil,003-005,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Cecil,003-005,President - Vice Pres,,,Other Write-Ins,0,0,0,0,0
+Cecil,003-005,U.S. Senator,,DEM,Angela Alsobrooks,41,19,10,1,11
+Cecil,003-005,U.S. Senator,,REP,Larry Hogan,258,132,23,1,102
+Cecil,003-005,U.S. Senator,,LIB,Mike Scott,25,8,1,1,15
+Cecil,003-005,U.S. Senator,,OTC,Patrick J. Burke,1,0,0,0,1
+Cecil,003-005,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Cecil,003-005,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Cecil,003-005,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Cecil,003-005,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Cecil,003-005,U.S. Senator,,,Other Write-Ins,0,0,0,0,0
+Cecil,003-005,U.S. Congress,01,DEM,"Blane H. Miller, III",51,22,11,1,17
+Cecil,003-005,U.S. Congress,01,REP,Andy Harris,259,132,21,1,105
+Cecil,003-005,U.S. Congress,01,LIB,Joshua W. O'Brien,20,7,2,1,10
+Cecil,003-005,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Cecil,003-005,County Executive,,DEM,William Bill Kilby,63,31,11,1,20
+Cecil,003-005,County Executive,,REP,Adam Streight,253,122,23,2,106
+Cecil,003-005,County Executive,,,Other Write-Ins,2,2,0,0,0
+Cecil,003-005,County Council,001,DEM,Michelle Ravert,49,21,11,1,16
+Cecil,003-005,County Council,001,REP,Bob Meffley,275,138,23,2,112
+Cecil,003-005,County Council,001,,Other Write-Ins,0,0,0,0,0
+Cecil,003-005,County Council,005,DEM,Russ Melrath,57,25,11,2,19
+Cecil,003-005,County Council,005,REP,Dawn Branch,266,133,23,1,109
+Cecil,003-005,County Council,005,,Other Write-Ins,0,0,0,0,0
+Cecil,003-005,Judge Circuit Court,Cecil County Circuit Court 02,JUD,Cameron A. Brown,223,106,23,3,91
+Cecil,003-005,Judge Circuit Court,Cecil County Circuit Court 02,,Other Write-Ins,5,2,0,0,3
+Cecil,003-005,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,180,82,21,3,74
+Cecil,003-005,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,64,34,2,0,28
+Cecil,003-005,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,182,88,19,2,73
+Cecil,003-005,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,61,28,3,1,29
+Cecil,003-005,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,175,79,19,3,74
+Cecil,003-005,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,68,37,4,0,27
+Cecil,003-005,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,183,86,19,2,76
+Cecil,003-005,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,62,30,4,1,27
+Cecil,003-005,Board of Education,001,NON,Sam J. Davis,122,69,8,1,44
+Cecil,003-005,Board of Education,001,NON,Dianne Racine Heath,143,61,18,2,62
+Cecil,003-005,Board of Education,001,,Other Write-Ins,3,0,0,0,3
+Cecil,003-005,Board of Education,002,NON,"Tierney Farlan Davis, Sr.",153,69,19,1,64
+Cecil,003-005,Board of Education,002,NON,Dita Watson,100,50,6,2,42
+Cecil,003-005,Board of Education,002,,Other Write-Ins,1,0,0,0,1
+Cecil,004-001,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,856,238,306,19,293
+Cecil,004-001,President - Vice Pres,,REP,Donald J. Trump and JD Vance,1278,496,149,24,609
+Cecil,004-001,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,10,2,3,0,5
+Cecil,004-001,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,13,2,4,0,7
+Cecil,004-001,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",21,3,10,0,8
+Cecil,004-001,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Cecil,004-001,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Cecil,004-001,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Cecil,004-001,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Cecil,004-001,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Cecil,004-001,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Cecil,004-001,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Cecil,004-001,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Cecil,004-001,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Cecil,004-001,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Cecil,004-001,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Cecil,004-001,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Cecil,004-001,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Cecil,004-001,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Cecil,004-001,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Cecil,004-001,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Cecil,004-001,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Cecil,004-001,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Cecil,004-001,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Cecil,004-001,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Cecil,004-001,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Cecil,004-001,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Cecil,004-001,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Cecil,004-001,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Cecil,004-001,President - Vice Pres,,UNA,Peter Sonski,1,0,1,0,0
+Cecil,004-001,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Cecil,004-001,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Cecil,004-001,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Cecil,004-001,President - Vice Pres,,,Other Write-Ins,14,2,10,0,2
+Cecil,004-001,U.S. Senator,,DEM,Angela Alsobrooks,673,182,246,13,232
+Cecil,004-001,U.S. Senator,,REP,Larry Hogan,1369,497,221,28,623
+Cecil,004-001,U.S. Senator,,LIB,Mike Scott,108,41,10,0,57
+Cecil,004-001,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Cecil,004-001,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Cecil,004-001,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Cecil,004-001,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Cecil,004-001,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Cecil,004-001,U.S. Senator,,,Other Write-Ins,3,2,0,0,1
+Cecil,004-001,U.S. Congress,01,DEM,"Blane H. Miller, III",793,209,295,17,272
+Cecil,004-001,U.S. Congress,01,REP,Andy Harris,1286,493,160,23,610
+Cecil,004-001,U.S. Congress,01,LIB,Joshua W. O'Brien,54,20,11,0,23
+Cecil,004-001,U.S. Congress,01,,Other Write-Ins,4,1,1,0,2
+Cecil,004-001,County Executive,,DEM,William Bill Kilby,805,218,297,15,275
+Cecil,004-001,County Executive,,REP,Adam Streight,1309,495,172,24,618
+Cecil,004-001,County Executive,,,Other Write-Ins,10,5,1,0,4
+Cecil,004-001,County Council,001,DEM,Michelle Ravert,729,205,273,14,237
+Cecil,004-001,County Council,001,REP,Bob Meffley,1373,510,183,27,653
+Cecil,004-001,County Council,001,,Other Write-Ins,3,0,1,0,2
+Cecil,004-001,County Council,005,DEM,Russ Melrath,726,212,267,14,233
+Cecil,004-001,County Council,005,REP,Dawn Branch,1356,496,177,26,657
+Cecil,004-001,County Council,005,,Other Write-Ins,2,1,1,0,0
+Cecil,004-001,Judge Circuit Court,Cecil County Circuit Court 02,JUD,Cameron A. Brown,1532,512,325,31,664
+Cecil,004-001,Judge Circuit Court,Cecil County Circuit Court 02,,Other Write-Ins,18,5,8,0,5
+Cecil,004-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,1367,450,313,27,577
+Cecil,004-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,280,95,34,6,145
+Cecil,004-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,1333,437,300,27,569
+Cecil,004-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,275,93,42,5,135
+Cecil,004-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,1344,435,314,26,569
+Cecil,004-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,268,98,30,5,135
+Cecil,004-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,1332,434,304,22,572
+Cecil,004-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,279,97,42,10,130
+Cecil,004-001,Board of Education,001,NON,Sam J. Davis,673,264,81,9,319
+Cecil,004-001,Board of Education,001,NON,Dianne Racine Heath,1055,301,273,23,458
+Cecil,004-001,Board of Education,001,,Other Write-Ins,3,1,1,0,1
+Cecil,004-001,Board of Education,002,NON,"Tierney Farlan Davis, Sr.",993,289,224,21,459
+Cecil,004-001,Board of Education,002,NON,Dita Watson,655,241,108,11,295
+Cecil,004-001,Board of Education,002,,Other Write-Ins,4,2,1,0,1
+Cecil,004-002,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,857,243,210,18,386
+Cecil,004-002,President - Vice Pres,,REP,Donald J. Trump and JD Vance,582,180,67,12,323
+Cecil,004-002,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,9,2,0,1,6
+Cecil,004-002,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,9,1,0,0,8
+Cecil,004-002,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",13,1,2,0,10
+Cecil,004-002,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Cecil,004-002,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Cecil,004-002,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Cecil,004-002,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Cecil,004-002,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Cecil,004-002,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Cecil,004-002,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Cecil,004-002,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Cecil,004-002,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Cecil,004-002,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Cecil,004-002,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Cecil,004-002,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Cecil,004-002,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Cecil,004-002,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Cecil,004-002,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Cecil,004-002,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Cecil,004-002,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Cecil,004-002,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Cecil,004-002,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Cecil,004-002,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Cecil,004-002,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Cecil,004-002,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Cecil,004-002,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Cecil,004-002,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Cecil,004-002,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Cecil,004-002,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Cecil,004-002,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Cecil,004-002,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Cecil,004-002,President - Vice Pres,,,Other Write-Ins,5,0,3,0,2
+Cecil,004-002,U.S. Senator,,DEM,Angela Alsobrooks,710,204,182,17,307
+Cecil,004-002,U.S. Senator,,REP,Larry Hogan,675,194,89,12,380
+Cecil,004-002,U.S. Senator,,LIB,Mike Scott,68,19,9,1,39
+Cecil,004-002,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Cecil,004-002,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Cecil,004-002,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Cecil,004-002,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Cecil,004-002,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Cecil,004-002,U.S. Senator,,,Other Write-Ins,4,0,3,1,0
+Cecil,004-002,U.S. Congress,01,DEM,"Blane H. Miller, III",776,218,196,16,346
+Cecil,004-002,U.S. Congress,01,REP,Andy Harris,586,181,73,12,320
+Cecil,004-002,U.S. Congress,01,LIB,Joshua W. O'Brien,57,11,3,3,40
+Cecil,004-002,U.S. Congress,01,,Other Write-Ins,4,0,2,0,2
+Cecil,004-002,County Executive,,DEM,William Bill Kilby,788,225,195,20,348
+Cecil,004-002,County Executive,,REP,Adam Streight,613,180,72,10,351
+Cecil,004-002,County Executive,,,Other Write-Ins,6,0,1,0,5
+Cecil,004-002,County Council,001,DEM,Michelle Ravert,779,215,190,18,356
+Cecil,004-002,County Council,001,REP,Bob Meffley,613,186,75,13,339
+Cecil,004-002,County Council,001,,Other Write-Ins,3,0,1,0,2
+Cecil,004-002,County Council,005,DEM,Russ Melrath,734,211,179,18,326
+Cecil,004-002,County Council,005,REP,Dawn Branch,641,189,82,13,357
+Cecil,004-002,County Council,005,,Other Write-Ins,3,0,1,0,2
+Cecil,004-002,Judge Circuit Court,Cecil County Circuit Court 02,JUD,Cameron A. Brown,1055,306,189,23,537
+Cecil,004-002,Judge Circuit Court,Cecil County Circuit Court 02,,Other Write-Ins,8,1,1,0,6
+Cecil,004-002,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,980,291,192,22,475
+Cecil,004-002,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,193,52,21,3,117
+Cecil,004-002,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,922,274,177,22,449
+Cecil,004-002,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,225,61,32,3,129
+Cecil,004-002,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,954,281,179,21,473
+Cecil,004-002,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,199,57,28,4,110
+Cecil,004-002,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,931,273,179,20,459
+Cecil,004-002,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,212,58,28,5,121
+Cecil,004-002,Board of Education,001,NON,Sam J. Davis,433,143,48,6,236
+Cecil,004-002,Board of Education,001,NON,Dianne Racine Heath,700,175,157,20,348
+Cecil,004-002,Board of Education,001,,Other Write-Ins,12,3,0,1,8
+Cecil,004-002,Board of Education,002,NON,"Tierney Farlan Davis, Sr.",642,170,132,11,329
+Cecil,004-002,Board of Education,002,NON,Dita Watson,469,144,71,14,240
+Cecil,004-002,Board of Education,002,,Other Write-Ins,14,2,0,1,11
+Cecil,004-003,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,345,85,128,3,129
+Cecil,004-003,President - Vice Pres,,REP,Donald J. Trump and JD Vance,623,240,64,4,315
+Cecil,004-003,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,6,1,0,0,5
+Cecil,004-003,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,6,1,1,0,4
+Cecil,004-003,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",10,2,2,0,6
+Cecil,004-003,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Cecil,004-003,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Cecil,004-003,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Cecil,004-003,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Cecil,004-003,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Cecil,004-003,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Cecil,004-003,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Cecil,004-003,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Cecil,004-003,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Cecil,004-003,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Cecil,004-003,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Cecil,004-003,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Cecil,004-003,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Cecil,004-003,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Cecil,004-003,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Cecil,004-003,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Cecil,004-003,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Cecil,004-003,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Cecil,004-003,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Cecil,004-003,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Cecil,004-003,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Cecil,004-003,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Cecil,004-003,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Cecil,004-003,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Cecil,004-003,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Cecil,004-003,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Cecil,004-003,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Cecil,004-003,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Cecil,004-003,President - Vice Pres,,,Other Write-Ins,1,0,1,0,0
+Cecil,004-003,U.S. Senator,,DEM,Angela Alsobrooks,242,62,100,2,78
+Cecil,004-003,U.S. Senator,,REP,Larry Hogan,675,243,87,5,340
+Cecil,004-003,U.S. Senator,,LIB,Mike Scott,48,15,2,0,31
+Cecil,004-003,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Cecil,004-003,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Cecil,004-003,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Cecil,004-003,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Cecil,004-003,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Cecil,004-003,U.S. Senator,,,Other Write-Ins,1,1,0,0,0
+Cecil,004-003,U.S. Congress,01,DEM,"Blane H. Miller, III",320,76,120,3,121
+Cecil,004-003,U.S. Congress,01,REP,Andy Harris,602,235,60,4,303
+Cecil,004-003,U.S. Congress,01,LIB,Joshua W. O'Brien,33,5,7,0,21
+Cecil,004-003,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Cecil,004-003,County Executive,,DEM,William Bill Kilby,327,84,121,2,120
+Cecil,004-003,County Executive,,REP,Adam Streight,623,228,67,5,323
+Cecil,004-003,County Executive,,,Other Write-Ins,12,8,1,0,3
+Cecil,004-003,County Council,001,DEM,Michelle Ravert,251,59,100,2,90
+Cecil,004-003,County Council,001,REP,Bob Meffley,687,253,83,5,346
+Cecil,004-003,County Council,001,,Other Write-Ins,3,2,0,0,1
+Cecil,004-003,County Council,005,DEM,Russ Melrath,263,71,99,2,91
+Cecil,004-003,County Council,005,REP,Dawn Branch,659,233,81,5,340
+Cecil,004-003,County Council,005,,Other Write-Ins,7,5,0,0,2
+Cecil,004-003,Judge Circuit Court,Cecil County Circuit Court 02,JUD,Cameron A. Brown,704,238,120,5,341
+Cecil,004-003,Judge Circuit Court,Cecil County Circuit Court 02,,Other Write-Ins,4,2,0,0,2
+Cecil,004-003,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,619,206,123,2,288
+Cecil,004-003,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,121,41,12,3,65
+Cecil,004-003,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,600,201,117,2,280
+Cecil,004-003,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,133,41,16,3,73
+Cecil,004-003,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,610,198,118,2,292
+Cecil,004-003,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,126,45,16,3,62
+Cecil,004-003,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,594,196,115,2,281
+Cecil,004-003,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,135,45,18,3,69
+Cecil,004-003,Board of Education,001,NON,Sam J. Davis,292,116,31,2,143
+Cecil,004-003,Board of Education,001,NON,Dianne Racine Heath,488,141,104,4,239
+Cecil,004-003,Board of Education,001,,Other Write-Ins,0,0,0,0,0
+Cecil,004-003,Board of Education,002,NON,"Tierney Farlan Davis, Sr.",447,121,82,2,242
+Cecil,004-003,Board of Education,002,NON,Dita Watson,305,128,48,4,125
+Cecil,004-003,Board of Education,002,,Other Write-Ins,1,0,0,0,1
+Cecil,005-001,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,173,57,66,9,41
+Cecil,005-001,President - Vice Pres,,REP,Donald J. Trump and JD Vance,544,214,90,39,201
+Cecil,005-001,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,2,0,1,0,1
+Cecil,005-001,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,3,2,1,0,0
+Cecil,005-001,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",10,2,4,0,4
+Cecil,005-001,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Cecil,005-001,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Cecil,005-001,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Cecil,005-001,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Cecil,005-001,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Cecil,005-001,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Cecil,005-001,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Cecil,005-001,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Cecil,005-001,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Cecil,005-001,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Cecil,005-001,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Cecil,005-001,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Cecil,005-001,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Cecil,005-001,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Cecil,005-001,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Cecil,005-001,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Cecil,005-001,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Cecil,005-001,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Cecil,005-001,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Cecil,005-001,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Cecil,005-001,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Cecil,005-001,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Cecil,005-001,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Cecil,005-001,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Cecil,005-001,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Cecil,005-001,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Cecil,005-001,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Cecil,005-001,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Cecil,005-001,President - Vice Pres,,,Other Write-Ins,4,0,2,0,2
+Cecil,005-001,U.S. Senator,,DEM,Angela Alsobrooks,132,38,56,6,32
+Cecil,005-001,U.S. Senator,,REP,Larry Hogan,551,217,104,37,193
+Cecil,005-001,U.S. Senator,,LIB,Mike Scott,39,10,4,5,20
+Cecil,005-001,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Cecil,005-001,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Cecil,005-001,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Cecil,005-001,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Cecil,005-001,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Cecil,005-001,U.S. Senator,,,Other Write-Ins,0,0,0,0,0
+Cecil,005-001,U.S. Congress,01,DEM,"Blane H. Miller, III",151,49,59,7,36
+Cecil,005-001,U.S. Congress,01,REP,Andy Harris,525,196,98,36,195
+Cecil,005-001,U.S. Congress,01,LIB,Joshua W. O'Brien,20,8,1,1,10
+Cecil,005-001,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Cecil,005-001,County Executive,,DEM,William Bill Kilby,183,57,66,11,49
+Cecil,005-001,County Executive,,REP,Adam Streight,512,204,92,30,186
+Cecil,005-001,County Executive,,,Other Write-Ins,7,2,0,1,4
+Cecil,005-001,County Council,001,DEM,Michelle Ravert,154,45,63,7,39
+Cecil,005-001,County Council,001,REP,Bob Meffley,529,208,92,32,197
+Cecil,005-001,County Council,001,,Other Write-Ins,0,0,0,0,0
+Cecil,005-001,County Council,005,DEM,Russ Melrath,162,50,63,6,43
+Cecil,005-001,County Council,005,REP,Dawn Branch,508,197,86,33,192
+Cecil,005-001,County Council,005,,Other Write-Ins,2,0,0,0,2
+Cecil,005-001,Judge Circuit Court,Cecil County Circuit Court 02,JUD,Cameron A. Brown,514,192,111,31,180
+Cecil,005-001,Judge Circuit Court,Cecil County Circuit Court 02,,Other Write-Ins,7,1,3,1,2
+Cecil,005-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,472,168,109,25,170
+Cecil,005-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,89,37,10,8,34
+Cecil,005-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,451,161,102,27,161
+Cecil,005-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,90,38,14,6,32
+Cecil,005-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,445,162,101,27,155
+Cecil,005-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,96,37,15,5,39
+Cecil,005-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,444,163,104,26,151
+Cecil,005-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,105,41,14,6,44
+Cecil,005-001,Board of Education,001,NON,Sam J. Davis,237,96,38,18,85
+Cecil,005-001,Board of Education,001,NON,Dianne Racine Heath,297,112,68,12,105
+Cecil,005-001,Board of Education,001,,Other Write-Ins,4,2,1,0,1
+Cecil,005-001,Board of Education,002,NON,"Tierney Farlan Davis, Sr.",265,95,55,16,99
+Cecil,005-001,Board of Education,002,NON,Dita Watson,237,96,50,14,77
+Cecil,005-001,Board of Education,002,,Other Write-Ins,2,1,0,0,1
+Cecil,005-002,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,901,229,280,21,371
+Cecil,005-002,President - Vice Pres,,REP,Donald J. Trump and JD Vance,1440,425,148,41,826
+Cecil,005-002,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,7,1,2,0,4
+Cecil,005-002,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,12,2,2,0,8
+Cecil,005-002,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",25,2,6,1,16
+Cecil,005-002,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Cecil,005-002,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Cecil,005-002,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Cecil,005-002,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Cecil,005-002,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Cecil,005-002,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Cecil,005-002,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Cecil,005-002,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Cecil,005-002,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Cecil,005-002,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Cecil,005-002,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Cecil,005-002,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Cecil,005-002,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Cecil,005-002,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Cecil,005-002,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Cecil,005-002,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Cecil,005-002,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Cecil,005-002,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Cecil,005-002,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Cecil,005-002,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Cecil,005-002,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Cecil,005-002,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Cecil,005-002,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Cecil,005-002,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Cecil,005-002,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Cecil,005-002,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Cecil,005-002,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Cecil,005-002,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Cecil,005-002,President - Vice Pres,,,Other Write-Ins,8,2,1,0,5
+Cecil,005-002,U.S. Senator,,DEM,Angela Alsobrooks,704,200,237,17,250
+Cecil,005-002,U.S. Senator,,REP,Larry Hogan,1527,421,186,41,879
+Cecil,005-002,U.S. Senator,,LIB,Mike Scott,114,34,10,1,69
+Cecil,005-002,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Cecil,005-002,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Cecil,005-002,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Cecil,005-002,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Cecil,005-002,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Cecil,005-002,U.S. Senator,,,Other Write-Ins,3,0,1,0,2
+Cecil,005-002,U.S. Congress,01,DEM,"Blane H. Miller, III",820,212,265,18,325
+Cecil,005-002,U.S. Congress,01,REP,Andy Harris,1370,409,146,36,779
+Cecil,005-002,U.S. Congress,01,LIB,Joshua W. O'Brien,92,17,14,2,59
+Cecil,005-002,U.S. Congress,01,,Other Write-Ins,1,0,0,0,1
+Cecil,005-002,County Executive,,DEM,William Bill Kilby,836,224,258,18,336
+Cecil,005-002,County Executive,,REP,Adam Streight,1427,408,159,35,825
+Cecil,005-002,County Executive,,,Other Write-Ins,14,5,3,0,6
+Cecil,005-002,County Council,001,DEM,Michelle Ravert,803,207,258,20,318
+Cecil,005-002,County Council,001,REP,Bob Meffley,1441,426,149,33,833
+Cecil,005-002,County Council,001,,Other Write-Ins,5,1,1,0,3
+Cecil,005-002,County Council,005,DEM,Russ Melrath,790,207,242,17,324
+Cecil,005-002,County Council,005,REP,Dawn Branch,1444,425,161,35,823
+Cecil,005-002,County Council,005,,Other Write-Ins,5,0,2,0,3
+Cecil,005-002,Judge Circuit Court,Cecil County Circuit Court 02,JUD,Cameron A. Brown,1656,467,293,30,866
+Cecil,005-002,Judge Circuit Court,Cecil County Circuit Court 02,,Other Write-Ins,19,6,2,1,10
+Cecil,005-002,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,1481,414,285,33,749
+Cecil,005-002,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,348,101,36,4,207
+Cecil,005-002,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,1449,390,282,30,747
+Cecil,005-002,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,348,115,35,6,192
+Cecil,005-002,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,1464,413,287,31,733
+Cecil,005-002,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,336,98,30,5,203
+Cecil,005-002,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,1446,395,281,34,736
+Cecil,005-002,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,354,113,34,3,204
+Cecil,005-002,Board of Education,001,NON,Sam J. Davis,796,263,103,15,415
+Cecil,005-002,Board of Education,001,NON,Dianne Racine Heath,994,240,226,19,509
+Cecil,005-002,Board of Education,001,,Other Write-Ins,13,4,2,0,7
+Cecil,005-002,Board of Education,002,NON,"Tierney Farlan Davis, Sr.",975,245,184,11,535
+Cecil,005-002,Board of Education,002,NON,Dita Watson,742,250,120,17,355
+Cecil,005-002,Board of Education,002,,Other Write-Ins,14,3,4,1,6
+Cecil,005-003,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,1332,370,499,21,442
+Cecil,005-003,President - Vice Pres,,REP,Donald J. Trump and JD Vance,2482,972,302,39,1169
+Cecil,005-003,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,22,3,5,1,13
+Cecil,005-003,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,16,0,4,0,12
+Cecil,005-003,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",32,8,6,2,16
+Cecil,005-003,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Cecil,005-003,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Cecil,005-003,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Cecil,005-003,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Cecil,005-003,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Cecil,005-003,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Cecil,005-003,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,1,0,1,0,0
+Cecil,005-003,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Cecil,005-003,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Cecil,005-003,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Cecil,005-003,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Cecil,005-003,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Cecil,005-003,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Cecil,005-003,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Cecil,005-003,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Cecil,005-003,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Cecil,005-003,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Cecil,005-003,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Cecil,005-003,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Cecil,005-003,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Cecil,005-003,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Cecil,005-003,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Cecil,005-003,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Cecil,005-003,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Cecil,005-003,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Cecil,005-003,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Cecil,005-003,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Cecil,005-003,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Cecil,005-003,President - Vice Pres,,,Other Write-Ins,19,7,6,0,6
+Cecil,005-003,U.S. Senator,,DEM,Angela Alsobrooks,913,267,363,13,270
+Cecil,005-003,U.S. Senator,,REP,Larry Hogan,2769,1019,439,41,1270
+Cecil,005-003,U.S. Senator,,LIB,Mike Scott,162,56,13,4,89
+Cecil,005-003,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Cecil,005-003,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Cecil,005-003,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Cecil,005-003,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Cecil,005-003,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Cecil,005-003,U.S. Senator,,,Other Write-Ins,5,3,1,0,1
+Cecil,005-003,U.S. Congress,01,DEM,"Blane H. Miller, III",1208,344,449,17,398
+Cecil,005-003,U.S. Congress,01,REP,Andy Harris,2419,955,316,36,1112
+Cecil,005-003,U.S. Congress,01,LIB,Joshua W. O'Brien,130,29,22,3,76
+Cecil,005-003,U.S. Congress,01,,Other Write-Ins,5,1,1,1,2
+Cecil,005-003,County Executive,,DEM,William Bill Kilby,1140,330,395,21,394
+Cecil,005-003,County Executive,,REP,Adam Streight,2585,984,388,36,1177
+Cecil,005-003,County Executive,,,Other Write-Ins,33,13,5,0,15
+Cecil,005-003,County Council,001,DEM,Michelle Ravert,1022,283,367,19,353
+Cecil,005-003,County Council,001,REP,Bob Meffley,2688,1031,400,37,1220
+Cecil,005-003,County Council,001,,Other Write-Ins,6,0,2,0,4
+Cecil,005-003,County Council,005,DEM,Russ Melrath,1057,307,367,14,369
+Cecil,005-003,County Council,005,REP,Dawn Branch,2613,988,395,42,1188
+Cecil,005-003,County Council,005,,Other Write-Ins,22,12,3,0,7
+Cecil,005-003,Judge Circuit Court,Cecil County Circuit Court 02,JUD,Cameron A. Brown,2819,988,558,45,1228
+Cecil,005-003,Judge Circuit Court,Cecil County Circuit Court 02,,Other Write-Ins,35,11,7,0,17
+Cecil,005-003,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,2442,841,501,39,1061
+Cecil,005-003,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,527,205,74,9,239
+Cecil,005-003,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,2384,824,487,37,1036
+Cecil,005-003,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,529,199,80,11,239
+Cecil,005-003,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,2388,819,497,37,1035
+Cecil,005-003,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,520,201,74,11,234
+Cecil,005-003,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,2388,823,498,37,1030
+Cecil,005-003,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,519,192,73,11,243
+Cecil,005-003,Board of Education,001,NON,Sam J. Davis,1253,504,154,17,578
+Cecil,005-003,Board of Education,001,NON,Dianne Racine Heath,1831,589,442,34,766
+Cecil,005-003,Board of Education,001,,Other Write-Ins,24,7,6,0,11
+Cecil,005-003,Board of Education,002,NON,"Tierney Farlan Davis, Sr.",1718,548,388,26,756
+Cecil,005-003,Board of Education,002,NON,Dita Watson,1164,482,172,21,489
+Cecil,005-003,Board of Education,002,,Other Write-Ins,26,5,6,0,15
+Cecil,005-004,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,1210,305,321,42,542
+Cecil,005-004,President - Vice Pres,,REP,Donald J. Trump and JD Vance,1618,522,148,72,876
+Cecil,005-004,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,21,4,6,0,11
+Cecil,005-004,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,16,3,6,2,5
+Cecil,005-004,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",21,7,1,0,13
+Cecil,005-004,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Cecil,005-004,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Cecil,005-004,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Cecil,005-004,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Cecil,005-004,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Cecil,005-004,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Cecil,005-004,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Cecil,005-004,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Cecil,005-004,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Cecil,005-004,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Cecil,005-004,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Cecil,005-004,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Cecil,005-004,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Cecil,005-004,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Cecil,005-004,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Cecil,005-004,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Cecil,005-004,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Cecil,005-004,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Cecil,005-004,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Cecil,005-004,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Cecil,005-004,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Cecil,005-004,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Cecil,005-004,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Cecil,005-004,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Cecil,005-004,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Cecil,005-004,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Cecil,005-004,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Cecil,005-004,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Cecil,005-004,President - Vice Pres,,,Other Write-Ins,13,2,5,0,6
+Cecil,005-004,U.S. Senator,,DEM,Angela Alsobrooks,923,240,248,34,401
+Cecil,005-004,U.S. Senator,,REP,Larry Hogan,1764,548,214,67,935
+Cecil,005-004,U.S. Senator,,LIB,Mike Scott,155,41,11,10,93
+Cecil,005-004,U.S. Senator,,OTC,Patrick J. Burke,1,0,0,0,1
+Cecil,005-004,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Cecil,005-004,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Cecil,005-004,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Cecil,005-004,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Cecil,005-004,U.S. Senator,,,Other Write-Ins,9,2,3,1,3
+Cecil,005-004,U.S. Congress,01,DEM,"Blane H. Miller, III",1111,283,298,38,492
+Cecil,005-004,U.S. Congress,01,REP,Andy Harris,1529,501,148,70,810
+Cecil,005-004,U.S. Congress,01,LIB,Joshua W. O'Brien,124,23,17,2,82
+Cecil,005-004,U.S. Congress,01,,Other Write-Ins,3,0,3,0,0
+Cecil,005-004,County Executive,,DEM,William Bill Kilby,1120,275,287,42,516
+Cecil,005-004,County Executive,,REP,Adam Streight,1616,533,161,67,855
+Cecil,005-004,County Executive,,,Other Write-Ins,20,9,5,0,6
+Cecil,005-004,County Council,001,DEM,Michelle Ravert,1061,254,282,39,486
+Cecil,005-004,County Council,001,REP,Bob Meffley,1646,552,163,71,860
+Cecil,005-004,County Council,001,,Other Write-Ins,10,2,4,1,3
+Cecil,005-004,County Council,005,DEM,Russ Melrath,1051,262,273,41,475
+Cecil,005-004,County Council,005,REP,Dawn Branch,1639,533,172,66,868
+Cecil,005-004,County Council,005,,Other Write-Ins,10,3,4,1,2
+Cecil,005-004,Judge Circuit Court,Cecil County Circuit Court 02,JUD,Cameron A. Brown,2068,618,329,84,1037
+Cecil,005-004,Judge Circuit Court,Cecil County Circuit Court 02,,Other Write-Ins,22,3,1,2,16
+Cecil,005-004,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,1833,551,321,65,896
+Cecil,005-004,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,392,132,40,24,196
+Cecil,005-004,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,1770,532,307,68,863
+Cecil,005-004,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,412,129,50,21,212
+Cecil,005-004,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,1798,537,311,62,888
+Cecil,005-004,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,377,126,46,26,179
+Cecil,005-004,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,1764,536,303,66,859
+Cecil,005-004,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,421,132,55,23,211
+Cecil,005-004,Board of Education,001,NON,Sam J. Davis,991,297,139,46,509
+Cecil,005-004,Board of Education,001,NON,Dianne Racine Heath,1218,376,217,40,585
+Cecil,005-004,Board of Education,001,,Other Write-Ins,11,3,2,1,5
+Cecil,005-004,Board of Education,002,NON,"Tierney Farlan Davis, Sr.",1231,351,206,45,629
+Cecil,005-004,Board of Education,002,NON,Dita Watson,873,288,136,34,415
+Cecil,005-004,Board of Education,002,,Other Write-Ins,12,3,1,2,6
+Cecil,005-005,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,862,248,285,18,311
+Cecil,005-005,President - Vice Pres,,REP,Donald J. Trump and JD Vance,2229,833,211,72,1113
+Cecil,005-005,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,15,3,3,3,6
+Cecil,005-005,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,13,1,2,1,9
+Cecil,005-005,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",37,17,6,2,12
+Cecil,005-005,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Cecil,005-005,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Cecil,005-005,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Cecil,005-005,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Cecil,005-005,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Cecil,005-005,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Cecil,005-005,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Cecil,005-005,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Cecil,005-005,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Cecil,005-005,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Cecil,005-005,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Cecil,005-005,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Cecil,005-005,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Cecil,005-005,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Cecil,005-005,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Cecil,005-005,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Cecil,005-005,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Cecil,005-005,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Cecil,005-005,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Cecil,005-005,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Cecil,005-005,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Cecil,005-005,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Cecil,005-005,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Cecil,005-005,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Cecil,005-005,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Cecil,005-005,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Cecil,005-005,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Cecil,005-005,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Cecil,005-005,President - Vice Pres,,,Other Write-Ins,10,1,4,1,4
+Cecil,005-005,U.S. Senator,,DEM,Angela Alsobrooks,649,200,210,16,223
+Cecil,005-005,U.S. Senator,,REP,Larry Hogan,2253,805,273,67,1108
+Cecil,005-005,U.S. Senator,,LIB,Mike Scott,189,74,17,8,90
+Cecil,005-005,U.S. Senator,,OTC,Patrick J. Burke,2,2,0,0,0
+Cecil,005-005,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Cecil,005-005,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Cecil,005-005,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Cecil,005-005,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Cecil,005-005,U.S. Senator,,,Other Write-Ins,8,4,2,0,2
+Cecil,005-005,U.S. Congress,01,DEM,"Blane H. Miller, III",794,240,248,18,288
+Cecil,005-005,U.S. Congress,01,REP,Andy Harris,2130,816,221,63,1030
+Cecil,005-005,U.S. Congress,01,LIB,Joshua W. O'Brien,125,23,21,6,75
+Cecil,005-005,U.S. Congress,01,,Other Write-Ins,2,0,1,0,1
+Cecil,005-005,County Executive,,DEM,William Bill Kilby,834,251,245,22,316
+Cecil,005-005,County Executive,,REP,Adam Streight,2222,823,240,68,1091
+Cecil,005-005,County Executive,,,Other Write-Ins,7,3,1,0,3
+Cecil,005-005,County Council,001,DEM,Michelle Ravert,766,226,242,12,286
+Cecil,005-005,County Council,001,REP,Bob Meffley,2247,844,234,75,1094
+Cecil,005-005,County Council,001,,Other Write-Ins,3,0,1,0,2
+Cecil,005-005,County Council,005,DEM,Russ Melrath,767,242,235,16,274
+Cecil,005-005,County Council,005,REP,Dawn Branch,2209,814,229,70,1096
+Cecil,005-005,County Council,005,,Other Write-Ins,1,0,0,0,1
+Cecil,005-005,Judge Circuit Court,Cecil County Circuit Court 02,JUD,Cameron A. Brown,2213,774,330,54,1055
+Cecil,005-005,Judge Circuit Court,Cecil County Circuit Court 02,,Other Write-Ins,42,7,8,2,25
+Cecil,005-005,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,1945,678,311,50,906
+Cecil,005-005,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,465,169,44,11,241
+Cecil,005-005,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,1867,650,291,50,876
+Cecil,005-005,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,489,176,54,9,250
+Cecil,005-005,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,1879,652,303,47,877
+Cecil,005-005,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,482,180,46,10,246
+Cecil,005-005,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,1885,659,295,48,883
+Cecil,005-005,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,473,171,52,9,241
+Cecil,005-005,Board of Education,001,NON,Sam J. Davis,1145,437,141,34,533
+Cecil,005-005,Board of Education,001,NON,Dianne Racine Heath,1285,424,241,28,592
+Cecil,005-005,Board of Education,001,,Other Write-Ins,18,6,2,0,10
+Cecil,005-005,Board of Education,002,NON,"Tierney Farlan Davis, Sr.",1330,436,225,30,639
+Cecil,005-005,Board of Education,002,NON,Dita Watson,974,373,137,25,439
+Cecil,005-005,Board of Education,002,,Other Write-Ins,18,3,2,0,13
+Cecil,005-006,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,324,99,102,35,88
+Cecil,005-006,President - Vice Pres,,REP,Donald J. Trump and JD Vance,426,157,56,34,179
+Cecil,005-006,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,8,1,3,0,4
+Cecil,005-006,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,3,1,0,1,1
+Cecil,005-006,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",11,1,2,1,7
+Cecil,005-006,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Cecil,005-006,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Cecil,005-006,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Cecil,005-006,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Cecil,005-006,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Cecil,005-006,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Cecil,005-006,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Cecil,005-006,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Cecil,005-006,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Cecil,005-006,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Cecil,005-006,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Cecil,005-006,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Cecil,005-006,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Cecil,005-006,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Cecil,005-006,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Cecil,005-006,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Cecil,005-006,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Cecil,005-006,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Cecil,005-006,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Cecil,005-006,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Cecil,005-006,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Cecil,005-006,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Cecil,005-006,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Cecil,005-006,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Cecil,005-006,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Cecil,005-006,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Cecil,005-006,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Cecil,005-006,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Cecil,005-006,President - Vice Pres,,,Other Write-Ins,0,0,0,0,0
+Cecil,005-006,U.S. Senator,,DEM,Angela Alsobrooks,255,79,81,25,70
+Cecil,005-006,U.S. Senator,,REP,Larry Hogan,458,159,79,37,183
+Cecil,005-006,U.S. Senator,,LIB,Mike Scott,43,15,2,4,22
+Cecil,005-006,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Cecil,005-006,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Cecil,005-006,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Cecil,005-006,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Cecil,005-006,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Cecil,005-006,U.S. Senator,,,Other Write-Ins,1,1,0,0,0
+Cecil,005-006,U.S. Congress,01,DEM,"Blane H. Miller, III",280,96,91,10,83
+Cecil,005-006,U.S. Congress,01,REP,Andy Harris,385,138,59,18,170
+Cecil,005-006,U.S. Congress,01,LIB,Joshua W. O'Brien,33,11,6,3,13
+Cecil,005-006,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Cecil,005-006,County Executive,,DEM,William Bill Kilby,273,93,91,5,84
+Cecil,005-006,County Executive,,REP,Adam Streight,404,151,63,8,182
+Cecil,005-006,County Executive,,,Other Write-Ins,8,6,1,0,1
+Cecil,005-006,County Council,001,DEM,Michelle Ravert,246,87,78,5,76
+Cecil,005-006,County Council,001,REP,Bob Meffley,423,152,73,8,190
+Cecil,005-006,County Council,001,,Other Write-Ins,0,0,0,0,0
+Cecil,005-006,County Council,005,DEM,Russ Melrath,245,88,76,4,77
+Cecil,005-006,County Council,005,REP,Dawn Branch,417,148,75,9,185
+Cecil,005-006,County Council,005,,Other Write-Ins,3,3,0,0,0
+Cecil,005-006,Judge Circuit Court,Cecil County Circuit Court 02,JUD,Cameron A. Brown,479,170,103,8,198
+Cecil,005-006,Judge Circuit Court,Cecil County Circuit Court 02,,Other Write-Ins,11,4,2,1,4
+Cecil,005-006,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,490,154,103,39,194
+Cecil,005-006,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,89,36,17,9,27
+Cecil,005-006,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,465,152,97,34,182
+Cecil,005-006,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,100,36,22,13,29
+Cecil,005-006,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,465,147,100,36,182
+Cecil,005-006,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,100,38,21,10,31
+Cecil,005-006,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,438,153,92,10,183
+Cecil,005-006,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,91,36,24,2,29
+Cecil,005-006,Board of Education,001,NON,Sam J. Davis,214,72,46,2,94
+Cecil,005-006,Board of Education,001,NON,Dianne Racine Heath,314,122,70,9,113
+Cecil,005-006,Board of Education,001,,Other Write-Ins,4,2,0,0,2
+Cecil,005-006,Board of Education,002,NON,"Tierney Farlan Davis, Sr.",279,102,67,4,106
+Cecil,005-006,Board of Education,002,NON,Dita Watson,220,77,45,7,91
+Cecil,005-006,Board of Education,002,,Other Write-Ins,5,3,0,0,2
+Cecil,006-001,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,622,189,212,13,208
+Cecil,006-001,President - Vice Pres,,REP,Donald J. Trump and JD Vance,2119,928,203,74,914
+Cecil,006-001,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,17,4,3,0,10
+Cecil,006-001,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,7,2,0,0,5
+Cecil,006-001,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",26,7,4,0,15
+Cecil,006-001,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Cecil,006-001,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Cecil,006-001,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Cecil,006-001,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Cecil,006-001,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Cecil,006-001,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Cecil,006-001,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,1,0,1,0,0
+Cecil,006-001,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Cecil,006-001,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Cecil,006-001,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Cecil,006-001,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Cecil,006-001,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Cecil,006-001,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Cecil,006-001,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Cecil,006-001,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Cecil,006-001,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Cecil,006-001,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Cecil,006-001,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Cecil,006-001,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Cecil,006-001,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Cecil,006-001,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Cecil,006-001,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Cecil,006-001,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Cecil,006-001,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Cecil,006-001,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Cecil,006-001,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Cecil,006-001,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Cecil,006-001,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Cecil,006-001,President - Vice Pres,,,Other Write-Ins,6,1,0,0,5
+Cecil,006-001,U.S. Senator,,DEM,Angela Alsobrooks,441,134,158,10,139
+Cecil,006-001,U.S. Senator,,REP,Larry Hogan,2134,923,239,63,909
+Cecil,006-001,U.S. Senator,,LIB,Mike Scott,160,55,12,7,86
+Cecil,006-001,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Cecil,006-001,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Cecil,006-001,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Cecil,006-001,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Cecil,006-001,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Cecil,006-001,U.S. Senator,,,Other Write-Ins,5,2,2,0,1
+Cecil,006-001,U.S. Congress,01,DEM,"Blane H. Miller, III",593,181,196,12,204
+Cecil,006-001,U.S. Congress,01,REP,Andy Harris,2019,895,197,62,865
+Cecil,006-001,U.S. Congress,01,LIB,Joshua W. O'Brien,88,25,9,4,50
+Cecil,006-001,U.S. Congress,01,,Other Write-Ins,4,2,1,0,1
+Cecil,006-001,County Executive,,DEM,William Bill Kilby,649,214,193,16,226
+Cecil,006-001,County Executive,,REP,Adam Streight,2023,866,206,63,888
+Cecil,006-001,County Executive,,,Other Write-Ins,35,27,2,0,6
+Cecil,006-001,County Council,001,DEM,Michelle Ravert,506,158,167,16,165
+Cecil,006-001,County Council,001,REP,Bob Meffley,2125,919,215,59,932
+Cecil,006-001,County Council,001,,Other Write-Ins,6,4,0,0,2
+Cecil,006-001,County Council,005,DEM,Russ Melrath,527,173,173,16,165
+Cecil,006-001,County Council,005,REP,Dawn Branch,2066,888,204,55,919
+Cecil,006-001,County Council,005,,Other Write-Ins,10,9,0,0,1
+Cecil,006-001,Judge Circuit Court,Cecil County Circuit Court 02,JUD,Cameron A. Brown,1976,790,271,51,864
+Cecil,006-001,Judge Circuit Court,Cecil County Circuit Court 02,,Other Write-Ins,25,11,4,0,10
+Cecil,006-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,1707,680,252,46,729
+Cecil,006-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,429,187,49,9,184
+Cecil,006-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,1682,675,244,43,720
+Cecil,006-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,419,175,49,14,181
+Cecil,006-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,1692,680,249,45,718
+Cecil,006-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,407,167,45,11,184
+Cecil,006-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,1682,674,248,45,715
+Cecil,006-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,423,177,43,12,191
+Cecil,006-001,Board of Education,001,NON,Sam J. Davis,1041,468,108,29,436
+Cecil,006-001,Board of Education,001,NON,Dianne Racine Heath,1127,427,190,31,479
+Cecil,006-001,Board of Education,001,,Other Write-Ins,17,8,0,0,9
+Cecil,006-001,Board of Education,002,NON,"Tierney Farlan Davis, Sr.",1136,421,167,27,521
+Cecil,006-001,Board of Education,002,NON,Dita Watson,914,425,113,29,347
+Cecil,006-001,Board of Education,002,,Other Write-Ins,22,11,0,0,11
+Cecil,006-002,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,397,135,135,18,109
+Cecil,006-002,President - Vice Pres,,REP,Donald J. Trump and JD Vance,1630,816,126,51,637
+Cecil,006-002,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,10,2,2,0,6
+Cecil,006-002,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,10,4,3,0,3
+Cecil,006-002,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",22,4,5,1,12
+Cecil,006-002,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Cecil,006-002,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Cecil,006-002,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Cecil,006-002,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Cecil,006-002,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Cecil,006-002,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Cecil,006-002,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Cecil,006-002,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Cecil,006-002,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Cecil,006-002,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Cecil,006-002,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Cecil,006-002,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Cecil,006-002,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Cecil,006-002,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Cecil,006-002,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Cecil,006-002,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Cecil,006-002,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Cecil,006-002,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Cecil,006-002,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Cecil,006-002,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Cecil,006-002,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Cecil,006-002,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Cecil,006-002,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Cecil,006-002,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Cecil,006-002,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Cecil,006-002,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Cecil,006-002,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Cecil,006-002,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Cecil,006-002,President - Vice Pres,,,Other Write-Ins,4,3,0,1,0
+Cecil,006-002,U.S. Senator,,DEM,Angela Alsobrooks,294,95,116,12,71
+Cecil,006-002,U.S. Senator,,REP,Larry Hogan,1614,796,148,50,620
+Cecil,006-002,U.S. Senator,,LIB,Mike Scott,124,50,8,7,59
+Cecil,006-002,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Cecil,006-002,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Cecil,006-002,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Cecil,006-002,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Cecil,006-002,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Cecil,006-002,U.S. Senator,,,Other Write-Ins,4,2,0,0,2
+Cecil,006-002,U.S. Congress,01,DEM,"Blane H. Miller, III",383,141,127,12,103
+Cecil,006-002,U.S. Congress,01,REP,Andy Harris,1551,763,132,50,606
+Cecil,006-002,U.S. Congress,01,LIB,Joshua W. O'Brien,65,25,4,3,33
+Cecil,006-002,U.S. Congress,01,,Other Write-Ins,1,0,0,0,1
+Cecil,006-002,County Executive,,DEM,William Bill Kilby,473,166,142,17,148
+Cecil,006-002,County Executive,,REP,Adam Streight,1510,763,120,48,579
+Cecil,006-002,County Executive,,,Other Write-Ins,15,6,2,0,7
+Cecil,006-002,County Council,001,DEM,Michelle Ravert,346,118,117,12,99
+Cecil,006-002,County Council,001,REP,Bob Meffley,1612,801,141,51,619
+Cecil,006-002,County Council,001,,Other Write-Ins,1,1,0,0,0
+Cecil,006-002,County Council,005,DEM,Russ Melrath,383,129,124,14,116
+Cecil,006-002,County Council,005,REP,Dawn Branch,1541,777,129,48,587
+Cecil,006-002,County Council,005,,Other Write-Ins,8,3,0,0,5
+Cecil,006-002,Judge Circuit Court,Cecil County Circuit Court 02,JUD,Cameron A. Brown,1456,696,178,43,539
+Cecil,006-002,Judge Circuit Court,Cecil County Circuit Court 02,,Other Write-Ins,18,6,3,3,6
+Cecil,006-002,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,1279,588,160,36,495
+Cecil,006-002,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,290,149,37,13,91
+Cecil,006-002,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,1255,581,159,35,480
+Cecil,006-002,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,293,151,38,11,93
+Cecil,006-002,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,1250,580,162,38,470
+Cecil,006-002,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,287,148,33,8,98
+Cecil,006-002,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,1260,594,154,34,478
+Cecil,006-002,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,284,136,42,11,95
+Cecil,006-002,Board of Education,001,NON,Sam J. Davis,797,413,62,24,298
+Cecil,006-002,Board of Education,001,NON,Dianne Racine Heath,786,338,140,24,284
+Cecil,006-002,Board of Education,001,,Other Write-Ins,7,5,1,0,1
+Cecil,006-002,Board of Education,002,NON,"Tierney Farlan Davis, Sr.",800,350,127,21,302
+Cecil,006-002,Board of Education,002,NON,Dita Watson,703,362,72,25,244
+Cecil,006-002,Board of Education,002,,Other Write-Ins,14,9,1,1,3
+Cecil,006-003,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,146,39,62,3,42
+Cecil,006-003,President - Vice Pres,,REP,Donald J. Trump and JD Vance,520,282,41,10,187
+Cecil,006-003,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,1,1,0,0,0
+Cecil,006-003,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,3,2,0,0,1
+Cecil,006-003,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",4,3,0,0,1
+Cecil,006-003,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Cecil,006-003,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Cecil,006-003,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Cecil,006-003,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Cecil,006-003,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Cecil,006-003,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Cecil,006-003,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Cecil,006-003,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Cecil,006-003,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Cecil,006-003,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Cecil,006-003,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Cecil,006-003,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Cecil,006-003,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Cecil,006-003,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Cecil,006-003,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Cecil,006-003,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Cecil,006-003,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Cecil,006-003,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Cecil,006-003,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Cecil,006-003,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Cecil,006-003,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Cecil,006-003,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Cecil,006-003,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Cecil,006-003,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Cecil,006-003,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Cecil,006-003,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Cecil,006-003,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Cecil,006-003,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Cecil,006-003,President - Vice Pres,,,Other Write-Ins,2,0,1,0,1
+Cecil,006-003,U.S. Senator,,DEM,Angela Alsobrooks,97,30,39,2,26
+Cecil,006-003,U.S. Senator,,REP,Larry Hogan,508,262,56,9,181
+Cecil,006-003,U.S. Senator,,LIB,Mike Scott,50,25,5,2,18
+Cecil,006-003,U.S. Senator,,OTC,Patrick J. Burke,2,2,0,0,0
+Cecil,006-003,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Cecil,006-003,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Cecil,006-003,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Cecil,006-003,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Cecil,006-003,U.S. Senator,,,Other Write-Ins,2,1,1,0,0
+Cecil,006-003,U.S. Congress,01,DEM,"Blane H. Miller, III",131,37,52,2,40
+Cecil,006-003,U.S. Congress,01,REP,Andy Harris,493,269,40,10,174
+Cecil,006-003,U.S. Congress,01,LIB,Joshua W. O'Brien,26,12,5,1,8
+Cecil,006-003,U.S. Congress,01,,Other Write-Ins,2,1,0,0,1
+Cecil,006-003,County Executive,,DEM,William Bill Kilby,154,46,55,3,50
+Cecil,006-003,County Executive,,REP,Adam Streight,488,267,45,10,166
+Cecil,006-003,County Executive,,,Other Write-Ins,8,7,0,0,1
+Cecil,006-003,County Council,001,DEM,Michelle Ravert,115,29,46,1,39
+Cecil,006-003,County Council,001,REP,Bob Meffley,511,275,48,11,177
+Cecil,006-003,County Council,001,,Other Write-Ins,1,0,1,0,0
+Cecil,006-003,County Council,005,DEM,Russ Melrath,118,38,44,1,35
+Cecil,006-003,County Council,005,REP,Dawn Branch,505,266,51,11,177
+Cecil,006-003,County Council,005,,Other Write-Ins,0,0,0,0,0
+Cecil,006-003,Judge Circuit Court,Cecil County Circuit Court 02,JUD,Cameron A. Brown,486,244,70,11,161
+Cecil,006-003,Judge Circuit Court,Cecil County Circuit Court 02,,Other Write-Ins,6,1,2,0,3
+Cecil,006-003,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,403,200,68,6,129
+Cecil,006-003,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,117,54,11,3,49
+Cecil,006-003,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,395,188,65,5,137
+Cecil,006-003,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,114,59,11,4,40
+Cecil,006-003,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,401,195,67,5,134
+Cecil,006-003,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,111,56,10,4,41
+Cecil,006-003,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,412,195,67,7,143
+Cecil,006-003,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,99,54,11,2,32
+Cecil,006-003,Board of Education,001,NON,Sam J. Davis,260,135,23,7,95
+Cecil,006-003,Board of Education,001,NON,Dianne Racine Heath,280,127,57,2,94
+Cecil,006-003,Board of Education,001,,Other Write-Ins,3,1,0,0,2
+Cecil,006-003,Board of Education,002,NON,"Tierney Farlan Davis, Sr.",268,107,44,6,111
+Cecil,006-003,Board of Education,002,NON,Dita Watson,232,130,31,3,68
+Cecil,006-003,Board of Education,002,,Other Write-Ins,3,2,0,0,1
+Cecil,006-004,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,101,20,44,2,35
+Cecil,006-004,President - Vice Pres,,REP,Donald J. Trump and JD Vance,268,131,21,8,108
+Cecil,006-004,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,1,0,1,0,0
+Cecil,006-004,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,2,1,1,0,0
+Cecil,006-004,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",9,6,1,0,2
+Cecil,006-004,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Cecil,006-004,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Cecil,006-004,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Cecil,006-004,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Cecil,006-004,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Cecil,006-004,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Cecil,006-004,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Cecil,006-004,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Cecil,006-004,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Cecil,006-004,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Cecil,006-004,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Cecil,006-004,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Cecil,006-004,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Cecil,006-004,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Cecil,006-004,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Cecil,006-004,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Cecil,006-004,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Cecil,006-004,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Cecil,006-004,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Cecil,006-004,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Cecil,006-004,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Cecil,006-004,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Cecil,006-004,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Cecil,006-004,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Cecil,006-004,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Cecil,006-004,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Cecil,006-004,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Cecil,006-004,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Cecil,006-004,President - Vice Pres,,,Other Write-Ins,1,0,1,0,0
+Cecil,006-004,U.S. Senator,,DEM,Angela Alsobrooks,67,17,31,2,17
+Cecil,006-004,U.S. Senator,,REP,Larry Hogan,282,128,35,7,112
+Cecil,006-004,U.S. Senator,,LIB,Mike Scott,26,11,2,0,13
+Cecil,006-004,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Cecil,006-004,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Cecil,006-004,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Cecil,006-004,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Cecil,006-004,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Cecil,006-004,U.S. Senator,,,Other Write-Ins,0,0,0,0,0
+Cecil,006-004,U.S. Congress,01,DEM,"Blane H. Miller, III",91,22,39,2,28
+Cecil,006-004,U.S. Congress,01,REP,Andy Harris,266,125,24,8,109
+Cecil,006-004,U.S. Congress,01,LIB,Joshua W. O'Brien,11,7,1,0,3
+Cecil,006-004,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Cecil,006-004,County Executive,,DEM,William Bill Kilby,104,28,42,2,32
+Cecil,006-004,County Executive,,REP,Adam Streight,259,124,23,7,105
+Cecil,006-004,County Executive,,,Other Write-Ins,4,1,1,0,2
+Cecil,006-004,County Council,001,DEM,Michelle Ravert,82,19,38,2,23
+Cecil,006-004,County Council,001,REP,Bob Meffley,277,131,27,6,113
+Cecil,006-004,County Council,001,,Other Write-Ins,1,0,0,0,1
+Cecil,006-004,County Council,005,DEM,Russ Melrath,76,21,34,2,19
+Cecil,006-004,County Council,005,REP,Dawn Branch,283,127,30,6,120
+Cecil,006-004,County Council,005,,Other Write-Ins,0,0,0,0,0
+Cecil,006-004,Judge Circuit Court,Cecil County Circuit Court 02,JUD,Cameron A. Brown,281,120,54,7,100
+Cecil,006-004,Judge Circuit Court,Cecil County Circuit Court 02,,Other Write-Ins,3,1,0,0,2
+Cecil,006-004,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,238,97,48,6,87
+Cecil,006-004,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,47,25,4,1,17
+Cecil,006-004,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,241,101,47,6,87
+Cecil,006-004,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,40,21,5,1,13
+Cecil,006-004,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,233,93,49,6,85
+Cecil,006-004,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,48,28,3,1,16
+Cecil,006-004,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,241,101,47,6,87
+Cecil,006-004,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,42,21,5,1,15
+Cecil,006-004,Board of Education,001,NON,Sam J. Davis,132,62,15,5,50
+Cecil,006-004,Board of Education,001,NON,Dianne Racine Heath,157,65,40,3,49
+Cecil,006-004,Board of Education,001,,Other Write-Ins,2,0,0,0,2
+Cecil,006-004,Board of Education,002,NON,"Tierney Farlan Davis, Sr.",145,57,31,1,56
+Cecil,006-004,Board of Education,002,NON,Dita Watson,127,60,20,6,41
+Cecil,006-004,Board of Education,002,,Other Write-Ins,3,1,0,0,2
+Cecil,007-001,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,732,215,271,27,219
+Cecil,007-001,President - Vice Pres,,REP,Donald J. Trump and JD Vance,1887,804,207,42,834
+Cecil,007-001,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,11,5,1,0,5
+Cecil,007-001,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,18,6,9,0,3
+Cecil,007-001,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",22,8,4,2,8
+Cecil,007-001,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Cecil,007-001,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Cecil,007-001,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Cecil,007-001,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Cecil,007-001,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Cecil,007-001,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Cecil,007-001,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Cecil,007-001,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Cecil,007-001,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Cecil,007-001,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Cecil,007-001,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Cecil,007-001,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Cecil,007-001,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Cecil,007-001,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Cecil,007-001,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Cecil,007-001,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Cecil,007-001,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Cecil,007-001,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Cecil,007-001,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Cecil,007-001,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Cecil,007-001,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Cecil,007-001,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Cecil,007-001,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Cecil,007-001,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Cecil,007-001,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Cecil,007-001,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Cecil,007-001,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Cecil,007-001,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Cecil,007-001,President - Vice Pres,,,Other Write-Ins,13,4,4,0,5
+Cecil,007-001,U.S. Senator,,DEM,Angela Alsobrooks,544,169,210,18,147
+Cecil,007-001,U.S. Senator,,REP,Larry Hogan,1936,804,266,49,817
+Cecil,007-001,U.S. Senator,,LIB,Mike Scott,152,55,14,4,79
+Cecil,007-001,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Cecil,007-001,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Cecil,007-001,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Cecil,007-001,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Cecil,007-001,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Cecil,007-001,U.S. Senator,,,Other Write-Ins,6,2,0,0,4
+Cecil,007-001,U.S. Congress,01,DEM,"Blane H. Miller, III",697,213,258,25,201
+Cecil,007-001,U.S. Congress,01,REP,Andy Harris,1796,778,218,34,766
+Cecil,007-001,U.S. Congress,01,LIB,Joshua W. O'Brien,80,23,6,6,45
+Cecil,007-001,U.S. Congress,01,,Other Write-Ins,5,2,1,1,1
+Cecil,007-001,County Executive,,DEM,William Bill Kilby,756,242,270,29,215
+Cecil,007-001,County Executive,,REP,Adam Streight,1792,759,213,35,785
+Cecil,007-001,County Executive,,,Other Write-Ins,18,10,0,1,7
+Cecil,007-001,County Council,001,DEM,Michelle Ravert,640,188,240,27,185
+Cecil,007-001,County Council,001,REP,Bob Meffley,1870,806,229,35,800
+Cecil,007-001,County Council,001,,Other Write-Ins,8,3,0,1,4
+Cecil,007-001,County Council,005,DEM,Russ Melrath,623,191,231,24,177
+Cecil,007-001,County Council,005,REP,Dawn Branch,1836,787,230,37,782
+Cecil,007-001,County Council,005,,Other Write-Ins,12,6,0,1,5
+Cecil,007-001,Judge Circuit Court,Cecil County Circuit Court 02,JUD,Cameron A. Brown,1816,753,319,48,696
+Cecil,007-001,Judge Circuit Court,Cecil County Circuit Court 02,,Other Write-Ins,36,12,7,1,16
+Cecil,007-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,1625,664,312,42,607
+Cecil,007-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,435,181,50,15,189
+Cecil,007-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,1578,639,296,39,604
+Cecil,007-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,437,184,56,14,183
+Cecil,007-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,1592,646,311,40,595
+Cecil,007-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,421,179,43,12,187
+Cecil,007-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,1607,652,294,39,622
+Cecil,007-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,417,176,58,14,169
+Cecil,007-001,Board of Education,001,NON,Sam J. Davis,1038,429,112,29,468
+Cecil,007-001,Board of Education,001,NON,Dianne Racine Heath,980,379,242,23,336
+Cecil,007-001,Board of Education,001,,Other Write-Ins,24,10,8,1,5
+Cecil,007-001,Board of Education,002,NON,"Tierney Farlan Davis, Sr.",981,411,191,21,358
+Cecil,007-001,Board of Education,002,NON,Dita Watson,936,370,148,24,394
+Cecil,007-001,Board of Education,002,,Other Write-Ins,25,10,8,1,6
+Cecil,007-002,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,1015,244,321,29,421
+Cecil,007-002,President - Vice Pres,,REP,Donald J. Trump and JD Vance,1581,460,180,49,892
+Cecil,007-002,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,14,6,2,0,6
+Cecil,007-002,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,18,1,5,0,12
+Cecil,007-002,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",29,7,4,1,17
+Cecil,007-002,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Cecil,007-002,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Cecil,007-002,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Cecil,007-002,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Cecil,007-002,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Cecil,007-002,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Cecil,007-002,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Cecil,007-002,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Cecil,007-002,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Cecil,007-002,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Cecil,007-002,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Cecil,007-002,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Cecil,007-002,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Cecil,007-002,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Cecil,007-002,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Cecil,007-002,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Cecil,007-002,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Cecil,007-002,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Cecil,007-002,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Cecil,007-002,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Cecil,007-002,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Cecil,007-002,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Cecil,007-002,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Cecil,007-002,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Cecil,007-002,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Cecil,007-002,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Cecil,007-002,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Cecil,007-002,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Cecil,007-002,President - Vice Pres,,,Other Write-Ins,8,1,3,0,4
+Cecil,007-002,U.S. Senator,,DEM,Angela Alsobrooks,789,188,258,24,319
+Cecil,007-002,U.S. Senator,,REP,Larry Hogan,1736,497,241,50,948
+Cecil,007-002,U.S. Senator,,LIB,Mike Scott,109,20,17,4,68
+Cecil,007-002,U.S. Senator,,OTC,Patrick J. Burke,1,0,0,0,1
+Cecil,007-002,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Cecil,007-002,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Cecil,007-002,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Cecil,007-002,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Cecil,007-002,U.S. Senator,,,Other Write-Ins,9,3,0,0,6
+Cecil,007-002,U.S. Congress,01,DEM,"Blane H. Miller, III",958,225,311,24,398
+Cecil,007-002,U.S. Congress,01,REP,Andy Harris,1537,441,183,46,867
+Cecil,007-002,U.S. Congress,01,LIB,Joshua W. O'Brien,89,26,12,2,49
+Cecil,007-002,U.S. Congress,01,,Other Write-Ins,2,0,0,1,1
+Cecil,007-002,County Executive,,DEM,William Bill Kilby,935,227,288,27,393
+Cecil,007-002,County Executive,,REP,Adam Streight,1645,461,215,45,924
+Cecil,007-002,County Executive,,,Other Write-Ins,7,3,0,0,4
+Cecil,007-002,County Council,001,DEM,Michelle Ravert,871,204,270,28,369
+Cecil,007-002,County Council,001,REP,Bob Meffley,1664,470,213,43,938
+Cecil,007-002,County Council,001,,Other Write-Ins,0,0,0,0,0
+Cecil,007-002,County Council,005,DEM,Russ Melrath,865,218,260,27,360
+Cecil,007-002,County Council,005,REP,Dawn Branch,1652,455,217,43,937
+Cecil,007-002,County Council,005,,Other Write-Ins,1,0,0,0,1
+Cecil,007-002,Judge Circuit Court,Cecil County Circuit Court 02,JUD,Cameron A. Brown,1927,512,346,47,1022
+Cecil,007-002,Judge Circuit Court,Cecil County Circuit Court 02,,Other Write-Ins,25,7,3,2,13
+Cecil,007-002,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,1722,457,322,45,898
+Cecil,007-002,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,409,109,54,9,237
+Cecil,007-002,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,1673,438,290,46,899
+Cecil,007-002,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,426,121,73,8,224
+Cecil,007-002,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,1692,438,312,49,893
+Cecil,007-002,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,409,115,60,6,228
+Cecil,007-002,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,1698,442,305,49,902
+Cecil,007-002,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,404,115,66,5,218
+Cecil,007-002,Board of Education,001,NON,Sam J. Davis,923,253,138,31,501
+Cecil,007-002,Board of Education,001,NON,Dianne Racine Heath,1165,288,234,28,615
+Cecil,007-002,Board of Education,001,,Other Write-Ins,17,4,3,0,10
+Cecil,007-002,Board of Education,002,NON,"Tierney Farlan Davis, Sr.",1194,292,227,32,643
+Cecil,007-002,Board of Education,002,NON,Dita Watson,843,235,134,24,450
+Cecil,007-002,Board of Education,002,,Other Write-Ins,22,5,4,0,13
+Cecil,007-003,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,60,22,22,3,13
+Cecil,007-003,President - Vice Pres,,REP,Donald J. Trump and JD Vance,281,113,22,9,137
+Cecil,007-003,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,4,1,0,0,3
+Cecil,007-003,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,3,1,1,0,1
+Cecil,007-003,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",4,1,3,0,0
+Cecil,007-003,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Cecil,007-003,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Cecil,007-003,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Cecil,007-003,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Cecil,007-003,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Cecil,007-003,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Cecil,007-003,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Cecil,007-003,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Cecil,007-003,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Cecil,007-003,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Cecil,007-003,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Cecil,007-003,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Cecil,007-003,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Cecil,007-003,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Cecil,007-003,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Cecil,007-003,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Cecil,007-003,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Cecil,007-003,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Cecil,007-003,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Cecil,007-003,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Cecil,007-003,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Cecil,007-003,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Cecil,007-003,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Cecil,007-003,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Cecil,007-003,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Cecil,007-003,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Cecil,007-003,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Cecil,007-003,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Cecil,007-003,President - Vice Pres,,,Other Write-Ins,2,1,0,0,1
+Cecil,007-003,U.S. Senator,,DEM,Angela Alsobrooks,39,11,17,2,9
+Cecil,007-003,U.S. Senator,,REP,Larry Hogan,276,119,29,9,119
+Cecil,007-003,U.S. Senator,,LIB,Mike Scott,34,7,1,0,26
+Cecil,007-003,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Cecil,007-003,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Cecil,007-003,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Cecil,007-003,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Cecil,007-003,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Cecil,007-003,U.S. Senator,,,Other Write-Ins,1,1,0,0,0
+Cecil,007-003,U.S. Congress,01,DEM,"Blane H. Miller, III",52,16,22,2,12
+Cecil,007-003,U.S. Congress,01,REP,Andy Harris,280,118,26,8,128
+Cecil,007-003,U.S. Congress,01,LIB,Joshua W. O'Brien,12,2,0,1,9
+Cecil,007-003,U.S. Congress,01,,Other Write-Ins,2,1,0,0,1
+Cecil,007-003,County Executive,,DEM,William Bill Kilby,69,25,25,3,16
+Cecil,007-003,County Executive,,REP,Adam Streight,268,106,22,8,132
+Cecil,007-003,County Executive,,,Other Write-Ins,8,5,1,0,2
+Cecil,007-003,County Council,001,DEM,Michelle Ravert,58,21,22,2,13
+Cecil,007-003,County Council,001,REP,Bob Meffley,276,111,25,9,131
+Cecil,007-003,County Council,001,,Other Write-Ins,1,1,0,0,0
+Cecil,007-003,County Council,005,DEM,Russ Melrath,55,15,23,3,14
+Cecil,007-003,County Council,005,REP,Dawn Branch,277,117,24,8,128
+Cecil,007-003,County Council,005,,Other Write-Ins,1,1,0,0,0
+Cecil,007-003,Judge Circuit Court,Cecil County Circuit Court 02,JUD,Cameron A. Brown,238,101,32,9,96
+Cecil,007-003,Judge Circuit Court,Cecil County Circuit Court 02,,Other Write-Ins,5,2,2,0,1
+Cecil,007-003,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,201,88,30,10,73
+Cecil,007-003,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,69,23,6,0,40
+Cecil,007-003,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,192,86,28,9,69
+Cecil,007-003,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,68,21,7,1,39
+Cecil,007-003,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,194,85,31,8,70
+Cecil,007-003,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,65,23,5,1,36
+Cecil,007-003,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,190,84,29,9,68
+Cecil,007-003,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,69,24,6,0,39
+Cecil,007-003,Board of Education,001,NON,Sam J. Davis,147,60,13,5,69
+Cecil,007-003,Board of Education,001,NON,Dianne Racine Heath,113,50,20,2,41
+Cecil,007-003,Board of Education,001,,Other Write-Ins,5,2,1,0,2
+Cecil,007-003,Board of Education,002,NON,"Tierney Farlan Davis, Sr.",113,44,21,5,43
+Cecil,007-003,Board of Education,002,NON,Dita Watson,132,60,11,1,60
+Cecil,007-003,Board of Education,002,,Other Write-Ins,4,2,1,0,1
+Cecil,007-004,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,64,19,26,3,16
+Cecil,007-004,President - Vice Pres,,REP,Donald J. Trump and JD Vance,207,97,25,5,80
+Cecil,007-004,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,1,0,0,0,1
+Cecil,007-004,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,0,0,0,0,0
+Cecil,007-004,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",2,0,0,0,2
+Cecil,007-004,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Cecil,007-004,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Cecil,007-004,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Cecil,007-004,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Cecil,007-004,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Cecil,007-004,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Cecil,007-004,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Cecil,007-004,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Cecil,007-004,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Cecil,007-004,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Cecil,007-004,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Cecil,007-004,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Cecil,007-004,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Cecil,007-004,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Cecil,007-004,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Cecil,007-004,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Cecil,007-004,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Cecil,007-004,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Cecil,007-004,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Cecil,007-004,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Cecil,007-004,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Cecil,007-004,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Cecil,007-004,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Cecil,007-004,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Cecil,007-004,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Cecil,007-004,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Cecil,007-004,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Cecil,007-004,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Cecil,007-004,President - Vice Pres,,,Other Write-Ins,1,0,1,0,0
+Cecil,007-004,U.S. Senator,,DEM,Angela Alsobrooks,41,16,13,2,10
+Cecil,007-004,U.S. Senator,,REP,Larry Hogan,203,86,33,5,79
+Cecil,007-004,U.S. Senator,,LIB,Mike Scott,20,10,3,0,7
+Cecil,007-004,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Cecil,007-004,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Cecil,007-004,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Cecil,007-004,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Cecil,007-004,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Cecil,007-004,U.S. Senator,,,Other Write-Ins,1,0,0,0,1
+Cecil,007-004,U.S. Congress,01,DEM,"Blane H. Miller, III",56,18,24,2,12
+Cecil,007-004,U.S. Congress,01,REP,Andy Harris,190,90,22,3,75
+Cecil,007-004,U.S. Congress,01,LIB,Joshua W. O'Brien,14,5,2,0,7
+Cecil,007-004,U.S. Congress,01,,Other Write-Ins,0,0,0,0,0
+Cecil,007-004,County Executive,,DEM,William Bill Kilby,62,18,21,2,21
+Cecil,007-004,County Executive,,REP,Adam Streight,201,93,28,3,77
+Cecil,007-004,County Executive,,,Other Write-Ins,1,1,0,0,0
+Cecil,007-004,County Council,001,DEM,Michelle Ravert,47,15,18,2,12
+Cecil,007-004,County Council,001,REP,Bob Meffley,211,98,27,2,84
+Cecil,007-004,County Council,001,,Other Write-Ins,0,0,0,0,0
+Cecil,007-004,County Council,005,DEM,Russ Melrath,48,15,16,2,15
+Cecil,007-004,County Council,005,REP,Dawn Branch,207,98,29,1,79
+Cecil,007-004,County Council,005,,Other Write-Ins,0,0,0,0,0
+Cecil,007-004,Judge Circuit Court,Cecil County Circuit Court 02,JUD,Cameron A. Brown,188,76,33,3,76
+Cecil,007-004,Judge Circuit Court,Cecil County Circuit Court 02,,Other Write-Ins,4,1,1,1,1
+Cecil,007-004,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,176,71,38,3,64
+Cecil,007-004,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,40,20,2,0,18
+Cecil,007-004,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,157,63,33,2,59
+Cecil,007-004,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,48,24,5,0,19
+Cecil,007-004,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,166,67,36,3,60
+Cecil,007-004,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,44,22,2,0,20
+Cecil,007-004,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,163,69,32,2,60
+Cecil,007-004,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,44,19,5,0,20
+Cecil,007-004,Board of Education,001,NON,Sam J. Davis,101,43,13,2,43
+Cecil,007-004,Board of Education,001,NON,Dianne Racine Heath,97,33,28,1,35
+Cecil,007-004,Board of Education,001,,Other Write-Ins,1,1,0,0,0
+Cecil,007-004,Board of Education,002,NON,"Tierney Farlan Davis, Sr.",110,37,20,0,53
+Cecil,007-004,Board of Education,002,NON,Dita Watson,81,38,19,1,23
+Cecil,007-004,Board of Education,002,,Other Write-Ins,1,1,0,0,0
+Cecil,008-001,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,391,96,146,10,139
+Cecil,008-001,President - Vice Pres,,REP,Donald J. Trump and JD Vance,1709,688,145,41,835
+Cecil,008-001,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,15,1,5,0,9
+Cecil,008-001,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,5,2,0,0,3
+Cecil,008-001,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",20,9,4,0,7
+Cecil,008-001,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Cecil,008-001,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Cecil,008-001,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Cecil,008-001,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Cecil,008-001,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Cecil,008-001,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Cecil,008-001,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Cecil,008-001,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Cecil,008-001,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Cecil,008-001,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Cecil,008-001,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Cecil,008-001,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Cecil,008-001,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Cecil,008-001,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Cecil,008-001,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Cecil,008-001,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Cecil,008-001,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Cecil,008-001,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Cecil,008-001,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Cecil,008-001,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Cecil,008-001,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Cecil,008-001,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Cecil,008-001,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Cecil,008-001,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Cecil,008-001,President - Vice Pres,,UNA,Peter Sonski,1,0,0,0,1
+Cecil,008-001,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Cecil,008-001,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Cecil,008-001,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Cecil,008-001,President - Vice Pres,,,Other Write-Ins,6,0,2,0,4
+Cecil,008-001,U.S. Senator,,DEM,Angela Alsobrooks,270,72,111,5,82
+Cecil,008-001,U.S. Senator,,REP,Larry Hogan,1692,671,175,42,804
+Cecil,008-001,U.S. Senator,,LIB,Mike Scott,134,43,10,1,80
+Cecil,008-001,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Cecil,008-001,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Cecil,008-001,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Cecil,008-001,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Cecil,008-001,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Cecil,008-001,U.S. Senator,,,Other Write-Ins,8,0,3,0,5
+Cecil,008-001,U.S. Congress,01,DEM,"Blane H. Miller, III",362,98,139,9,116
+Cecil,008-001,U.S. Congress,01,REP,Andy Harris,1625,661,145,35,784
+Cecil,008-001,U.S. Congress,01,LIB,Joshua W. O'Brien,76,26,6,0,44
+Cecil,008-001,U.S. Congress,01,,Other Write-Ins,2,0,2,0,0
+Cecil,008-001,County Executive,,DEM,William Bill Kilby,428,120,140,10,158
+Cecil,008-001,County Executive,,REP,Adam Streight,1597,646,143,33,775
+Cecil,008-001,County Executive,,,Other Write-Ins,18,8,3,0,7
+Cecil,008-001,County Council,001,DEM,Michelle Ravert,342,90,124,9,119
+Cecil,008-001,County Council,001,REP,Bob Meffley,1651,669,155,30,797
+Cecil,008-001,County Council,001,,Other Write-Ins,10,3,2,0,5
+Cecil,008-001,County Council,005,DEM,Russ Melrath,344,91,127,7,119
+Cecil,008-001,County Council,005,REP,Dawn Branch,1617,657,149,29,782
+Cecil,008-001,County Council,005,,Other Write-Ins,13,4,2,0,7
+Cecil,008-001,Judge Circuit Court,Cecil County Circuit Court 02,JUD,Cameron A. Brown,1399,561,179,24,635
+Cecil,008-001,Judge Circuit Court,Cecil County Circuit Court 02,,Other Write-Ins,19,6,6,0,7
+Cecil,008-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,1205,481,174,19,531
+Cecil,008-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,351,129,28,7,187
+Cecil,008-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,1189,474,163,19,533
+Cecil,008-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,350,129,37,8,176
+Cecil,008-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,1183,466,169,19,529
+Cecil,008-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,347,128,31,8,180
+Cecil,008-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,1201,471,168,21,541
+Cecil,008-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,326,124,33,6,163
+Cecil,008-001,Board of Education,001,NON,Sam J. Davis,783,343,56,14,370
+Cecil,008-001,Board of Education,001,NON,Dianne Racine Heath,751,271,127,14,339
+Cecil,008-001,Board of Education,001,,Other Write-Ins,13,3,5,0,5
+Cecil,008-001,Board of Education,002,NON,"Tierney Farlan Davis, Sr.",676,238,93,14,331
+Cecil,008-001,Board of Education,002,NON,Dita Watson,774,327,86,12,349
+Cecil,008-001,Board of Education,002,,Other Write-Ins,16,3,6,0,7
+Cecil,009-001,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,377,118,128,5,126
+Cecil,009-001,President - Vice Pres,,REP,Donald J. Trump and JD Vance,1256,535,160,19,542
+Cecil,009-001,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,13,7,2,0,4
+Cecil,009-001,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,4,1,1,0,2
+Cecil,009-001,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",14,4,2,0,8
+Cecil,009-001,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Cecil,009-001,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Cecil,009-001,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Cecil,009-001,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Cecil,009-001,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Cecil,009-001,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Cecil,009-001,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Cecil,009-001,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Cecil,009-001,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Cecil,009-001,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Cecil,009-001,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Cecil,009-001,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Cecil,009-001,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Cecil,009-001,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Cecil,009-001,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Cecil,009-001,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Cecil,009-001,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Cecil,009-001,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Cecil,009-001,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Cecil,009-001,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Cecil,009-001,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Cecil,009-001,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Cecil,009-001,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Cecil,009-001,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Cecil,009-001,President - Vice Pres,,UNA,Peter Sonski,2,0,0,0,2
+Cecil,009-001,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Cecil,009-001,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Cecil,009-001,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Cecil,009-001,President - Vice Pres,,,Other Write-Ins,7,1,3,0,3
+Cecil,009-001,U.S. Senator,,DEM,Angela Alsobrooks,261,81,94,6,80
+Cecil,009-001,U.S. Senator,,REP,Larry Hogan,1311,544,188,16,563
+Cecil,009-001,U.S. Senator,,LIB,Mike Scott,77,31,9,1,36
+Cecil,009-001,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Cecil,009-001,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Cecil,009-001,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Cecil,009-001,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Cecil,009-001,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Cecil,009-001,U.S. Senator,,,Other Write-Ins,8,4,1,0,3
+Cecil,009-001,U.S. Congress,01,DEM,"Blane H. Miller, III",350,116,112,5,117
+Cecil,009-001,U.S. Congress,01,REP,Andy Harris,1223,524,160,16,523
+Cecil,009-001,U.S. Congress,01,LIB,Joshua W. O'Brien,44,12,4,1,27
+Cecil,009-001,U.S. Congress,01,,Other Write-Ins,2,0,1,0,1
+Cecil,009-001,County Executive,,DEM,William Bill Kilby,383,120,118,7,138
+Cecil,009-001,County Executive,,REP,Adam Streight,1225,527,164,16,518
+Cecil,009-001,County Executive,,,Other Write-Ins,20,9,1,0,10
+Cecil,009-001,County Council,001,DEM,Michelle Ravert,318,96,103,5,114
+Cecil,009-001,County Council,001,REP,Bob Meffley,1293,552,171,18,552
+Cecil,009-001,County Council,001,,Other Write-Ins,3,0,0,0,3
+Cecil,009-001,County Council,005,DEM,Russ Melrath,336,115,102,4,115
+Cecil,009-001,County Council,005,REP,Dawn Branch,1254,527,168,19,540
+Cecil,009-001,County Council,005,,Other Write-Ins,3,0,1,0,2
+Cecil,009-001,Judge Circuit Court,Cecil County Circuit Court 02,JUD,Cameron A. Brown,1178,475,191,15,497
+Cecil,009-001,Judge Circuit Court,Cecil County Circuit Court 02,,Other Write-Ins,7,2,1,0,4
+Cecil,009-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,1032,411,161,12,448
+Cecil,009-001,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,214,92,30,3,89
+Cecil,009-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,1004,397,158,13,436
+Cecil,009-001,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,222,100,29,2,91
+Cecil,009-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,991,405,152,12,422
+Cecil,009-001,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,226,87,33,3,103
+Cecil,009-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,1011,402,155,14,440
+Cecil,009-001,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,204,88,31,1,84
+Cecil,009-001,Board of Education,001,NON,Sam J. Davis,652,286,90,9,267
+Cecil,009-001,Board of Education,001,NON,Dianne Racine Heath,646,241,128,7,270
+Cecil,009-001,Board of Education,001,,Other Write-Ins,5,3,1,0,1
+Cecil,009-001,Board of Education,002,NON,"Tierney Farlan Davis, Sr.",662,228,130,7,297
+Cecil,009-001,Board of Education,002,NON,Dita Watson,566,266,83,10,207
+Cecil,009-001,Board of Education,002,,Other Write-Ins,10,3,1,0,6
+Cecil,009-002,President - Vice Pres,,DEM,Kamala D. Harris and Tim Walz,347,89,113,6,139
+Cecil,009-002,President - Vice Pres,,REP,Donald J. Trump and JD Vance,952,367,100,20,465
+Cecil,009-002,President - Vice Pres,,LIB,Chase Oliver and Mike ter Maat,18,6,3,0,9
+Cecil,009-002,President - Vice Pres,,GRN,Jill Ellen Stein and Rudolph Ware,10,2,2,1,5
+Cecil,009-002,President - Vice Pres,,UNA,"Robert F. Kennedy, Jr. and Nicole Shanahan",18,4,2,0,12
+Cecil,009-002,President - Vice Pres,,DEM,Sharon E Harris,0,0,0,0,0
+Cecil,009-002,President - Vice Pres,,DEM,Ralph Jaffe,0,0,0,0,0
+Cecil,009-002,President - Vice Pres,,REP,Paij Boring and Jaimey Rutschman,0,0,0,0,0
+Cecil,009-002,President - Vice Pres,,REP,Sethatina Newman,0,0,0,0,0
+Cecil,009-002,President - Vice Pres,,OTC,Carol Asher,0,0,0,0,0
+Cecil,009-002,President - Vice Pres,,OTC,"Jokie Beckett, Jr.",0,0,0,0,0
+Cecil,009-002,President - Vice Pres,,OTC,Claudia De la Cruz and Karina Garcia,0,0,0,0,0
+Cecil,009-002,President - Vice Pres,,OTC,"John R. Gibb, Jr.",0,0,0,0,0
+Cecil,009-002,President - Vice Pres,,OTC,Joseph Kishore,0,0,0,0,0
+Cecil,009-002,President - Vice Pres,,OTC,William P. Stodden,0,0,0,0,0
+Cecil,009-002,President - Vice Pres,,UNA,Shiva Ayyadurai and Crystal Ellis,0,0,0,0,0
+Cecil,009-002,President - Vice Pres,,UNA,President R. Boddie,0,0,0,0,0
+Cecil,009-002,President - Vice Pres,,UNA,"Theo Brown, Sr.",0,0,0,0,0
+Cecil,009-002,President - Vice Pres,,UNA,Susan Maude Buchser,0,0,0,0,0
+Cecil,009-002,President - Vice Pres,,UNA,John Cheng and Wayne Waligorski,0,0,0,0,0
+Cecil,009-002,President - Vice Pres,,UNA,Cherunda Fox,0,0,0,0,0
+Cecil,009-002,President - Vice Pres,,UNA,Garry Hubbard and Elizabeth Seymour,0,0,0,0,0
+Cecil,009-002,President - Vice Pres,,UNA,Shondra Irving,0,0,0,0,0
+Cecil,009-002,President - Vice Pres,,UNA,Douglas Jenkins,0,0,0,0,0
+Cecil,009-002,President - Vice Pres,,UNA,Brian Larry Kienitz,0,0,0,0,0
+Cecil,009-002,President - Vice Pres,,UNA,Richard Mayers,0,0,0,0,0
+Cecil,009-002,President - Vice Pres,,UNA,"Andrè Ramon McNeil, Sr.",0,0,0,0,0
+Cecil,009-002,President - Vice Pres,,UNA,Future Madam Potus and Jessica Kennedy,0,0,0,0,0
+Cecil,009-002,President - Vice Pres,,UNA,Benjamin L. Schwalb,0,0,0,0,0
+Cecil,009-002,President - Vice Pres,,UNA,Peter Sonski,0,0,0,0,0
+Cecil,009-002,President - Vice Pres,,UNA,"Lester H. Waller, Jr.",0,0,0,0,0
+Cecil,009-002,President - Vice Pres,,UNA,Cornel West and Melina Abdullah,0,0,0,0,0
+Cecil,009-002,President - Vice Pres,,UNA,Michael Yost,0,0,0,0,0
+Cecil,009-002,President - Vice Pres,,,Other Write-Ins,8,3,4,0,1
+Cecil,009-002,U.S. Senator,,DEM,Angela Alsobrooks,240,66,79,5,90
+Cecil,009-002,U.S. Senator,,REP,Larry Hogan,1032,375,142,19,496
+Cecil,009-002,U.S. Senator,,LIB,Mike Scott,70,24,5,2,39
+Cecil,009-002,U.S. Senator,,OTC,Patrick J. Burke,0,0,0,0,0
+Cecil,009-002,U.S. Senator,,UNA,Billy Bridges,0,0,0,0,0
+Cecil,009-002,U.S. Senator,,UNA,Irwin William Gibbs,0,0,0,0,0
+Cecil,009-002,U.S. Senator,,UNA,Christy Renee Helmondollar,0,0,0,0,0
+Cecil,009-002,U.S. Senator,,UNA,Robin Rowe,0,0,0,0,0
+Cecil,009-002,U.S. Senator,,,Other Write-Ins,4,1,1,0,2
+Cecil,009-002,U.S. Congress,01,DEM,"Blane H. Miller, III",324,90,98,8,128
+Cecil,009-002,U.S. Congress,01,REP,Andy Harris,956,358,117,17,464
+Cecil,009-002,U.S. Congress,01,LIB,Joshua W. O'Brien,41,11,5,1,24
+Cecil,009-002,U.S. Congress,01,,Other Write-Ins,2,0,1,0,1
+Cecil,009-002,County Executive,,DEM,William Bill Kilby,339,98,102,9,130
+Cecil,009-002,County Executive,,REP,Adam Streight,965,352,112,17,484
+Cecil,009-002,County Executive,,,Other Write-Ins,17,10,4,0,3
+Cecil,009-002,County Council,001,DEM,Michelle Ravert,280,72,87,6,115
+Cecil,009-002,County Council,001,REP,Bob Meffley,1016,379,124,18,495
+Cecil,009-002,County Council,001,,Other Write-Ins,8,5,2,0,1
+Cecil,009-002,County Council,005,DEM,Russ Melrath,293,80,89,7,117
+Cecil,009-002,County Council,005,REP,Dawn Branch,989,366,117,17,489
+Cecil,009-002,County Council,005,,Other Write-Ins,7,4,2,0,1
+Cecil,009-002,Judge Circuit Court,Cecil County Circuit Court 02,JUD,Cameron A. Brown,1006,356,157,16,477
+Cecil,009-002,Judge Circuit Court,Cecil County Circuit Court 02,,Other Write-Ins,8,2,4,0,2
+Cecil,009-002,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - Yes,878,289,148,14,427
+Cecil,009-002,Appeals Judge MD at Lrg,,JUD,Anne K. Albright - No,198,85,21,1,91
+Cecil,009-002,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - Yes,851,277,139,12,423
+Cecil,009-002,Appeals Judge MD at Lrg,,JUD,Kevin F. Arthur - No,207,86,27,4,90
+Cecil,009-002,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - Yes,849,278,140,13,418
+Cecil,009-002,Appeals Judge MD at Lrg,,JUD,Andrea M. Leahy - No,199,79,27,3,90
+Cecil,009-002,Appeals Judge MD,01,JUD,Stephen H. Kehoe - Yes,858,282,144,14,418
+Cecil,009-002,Appeals Judge MD,01,JUD,Stephen H. Kehoe - No,195,78,23,2,92
+Cecil,009-002,Board of Education,001,NON,Sam J. Davis,485,195,51,7,232
+Cecil,009-002,Board of Education,001,NON,Dianne Racine Heath,605,182,115,12,296
+Cecil,009-002,Board of Education,001,,Other Write-Ins,4,1,1,0,2
+Cecil,009-002,Board of Education,002,NON,"Tierney Farlan Davis, Sr.",601,182,96,10,313
+Cecil,009-002,Board of Education,002,NON,Dita Watson,420,166,65,8,181
+Cecil,009-002,Board of Education,002,,Other Write-Ins,10,5,1,0,4
+Cecil,001-001,Ballot Question 1,,,Yes,1769,358,455,26,930
+Cecil,001-001,Ballot Question 1,,,No,793,242,105,14,432
+Cecil,001-001,Ballot Question A,,,Yes,1285,308,311,21,645
+Cecil,001-001,Ballot Question A,,,No,988,245,201,15,527
+Cecil,001-001,Ballot Question B,,,Yes,1297,324,295,23,655
+Cecil,001-001,Ballot Question B,,,No,1006,233,233,13,527
+Cecil,001-001,Ballot Question C,,,Yes,2155,519,471,32,1133
+Cecil,001-001,Ballot Question C,,,No,241,63,65,5,108
+Cecil,001-001,Ballot Question D,,,Yes,1133,281,268,20,564
+Cecil,001-001,Ballot Question D,,,No,1143,266,248,17,612
+Cecil,001-001,Ballot Question E,,,Yes,1304,318,295,26,665
+Cecil,001-001,Ballot Question E,,,No,952,227,223,12,490
+Cecil,001-001,Ballot Question F,,,Yes,1696,404,402,24,866
+Cecil,001-001,Ballot Question F,,,No,485,125,103,12,245
+Cecil,001-001,Ballot Question G,,,Yes,2001,482,471,31,1017
+Cecil,001-001,Ballot Question G,,,No,222,53,41,4,124
+Cecil,002-001,Ballot Question 1,,,Yes,1045,263,234,20,528
+Cecil,002-001,Ballot Question 1,,,No,442,165,54,11,212
+Cecil,002-001,Ballot Question A,,,Yes,770,196,162,20,392
+Cecil,002-001,Ballot Question A,,,No,588,197,96,8,287
+Cecil,002-001,Ballot Question B,,,Yes,751,215,132,17,387
+Cecil,002-001,Ballot Question B,,,No,615,182,123,11,299
+Cecil,002-001,Ballot Question C,,,Yes,1240,355,228,26,631
+Cecil,002-001,Ballot Question C,,,No,168,55,32,4,77
+Cecil,002-001,Ballot Question D,,,Yes,679,182,142,18,337
+Cecil,002-001,Ballot Question D,,,No,682,212,116,12,342
+Cecil,002-001,Ballot Question E,,,Yes,750,210,124,19,397
+Cecil,002-001,Ballot Question E,,,No,598,176,131,9,282
+Cecil,002-001,Ballot Question F,,,Yes,1008,279,184,20,525
+Cecil,002-001,Ballot Question F,,,No,305,99,63,7,136
+Cecil,002-001,Ballot Question G,,,Yes,1183,321,231,26,605
+Cecil,002-001,Ballot Question G,,,No,144,56,23,3,62
+Cecil,002-002,Ballot Question 1,,,Yes,1055,345,261,13,436
+Cecil,002-002,Ballot Question 1,,,No,449,208,60,5,176
+Cecil,002-002,Ballot Question A,,,Yes,752,268,159,7,318
+Cecil,002-002,Ballot Question A,,,No,622,245,127,7,243
+Cecil,002-002,Ballot Question B,,,Yes,720,261,151,12,296
+Cecil,002-002,Ballot Question B,,,No,663,255,141,3,264
+Cecil,002-002,Ballot Question C,,,Yes,1253,455,271,15,512
+Cecil,002-002,Ballot Question C,,,No,180,74,35,1,70
+Cecil,002-002,Ballot Question D,,,Yes,664,225,138,8,293
+Cecil,002-002,Ballot Question D,,,No,714,287,149,7,271
+Cecil,002-002,Ballot Question E,,,Yes,727,259,161,8,299
+Cecil,002-002,Ballot Question E,,,No,635,243,130,8,254
+Cecil,002-002,Ballot Question F,,,Yes,1008,354,217,11,426
+Cecil,002-002,Ballot Question F,,,No,318,138,63,4,113
+Cecil,002-002,Ballot Question G,,,Yes,1197,431,270,14,482
+Cecil,002-002,Ballot Question G,,,No,152,74,19,1,58
+Cecil,003-001,Ballot Question 1,,,Yes,1905,611,389,69,836
+Cecil,003-001,Ballot Question 1,,,No,724,294,80,12,338
+Cecil,003-001,Ballot Question A,,,Yes,1449,504,252,52,641
+Cecil,003-001,Ballot Question A,,,No,930,338,161,18,413
+Cecil,003-001,Ballot Question B,,,Yes,1300,489,228,42,541
+Cecil,003-001,Ballot Question B,,,No,1093,359,200,31,503
+Cecil,003-001,Ballot Question C,,,Yes,2161,756,383,70,952
+Cecil,003-001,Ballot Question C,,,No,318,117,50,6,145
+Cecil,003-001,Ballot Question D,,,Yes,1255,416,231,51,557
+Cecil,003-001,Ballot Question D,,,No,1132,423,189,23,497
+Cecil,003-001,Ballot Question E,,,Yes,1312,483,228,48,553
+Cecil,003-001,Ballot Question E,,,No,1063,355,198,28,482
+Cecil,003-001,Ballot Question F,,,Yes,1851,640,337,61,813
+Cecil,003-001,Ballot Question F,,,No,466,182,72,14,198
+Cecil,003-001,Ballot Question G,,,Yes,2170,757,399,72,942
+Cecil,003-001,Ballot Question G,,,No,203,80,25,5,93
+Cecil,003-002,Ballot Question 1,,,Yes,1737,594,326,71,746
+Cecil,003-002,Ballot Question 1,,,No,763,356,78,14,315
+Cecil,003-002,Ballot Question A,,,Yes,1242,453,209,50,530
+Cecil,003-002,Ballot Question A,,,No,968,402,145,22,399
+Cecil,003-002,Ballot Question B,,,Yes,1174,482,186,41,465
+Cecil,003-002,Ballot Question B,,,No,1058,389,181,31,457
+Cecil,003-002,Ballot Question C,,,Yes,1991,762,330,67,832
+Cecil,003-002,Ballot Question C,,,No,345,141,53,11,140
+Cecil,003-002,Ballot Question D,,,Yes,1053,392,179,42,440
+Cecil,003-002,Ballot Question D,,,No,1173,475,185,27,486
+Cecil,003-002,Ballot Question E,,,Yes,1183,473,182,42,486
+Cecil,003-002,Ballot Question E,,,No,1020,386,183,26,425
+Cecil,003-002,Ballot Question F,,,Yes,1599,608,268,53,670
+Cecil,003-002,Ballot Question F,,,No,526,218,80,13,215
+Cecil,003-002,Ballot Question G,,,Yes,1967,733,347,63,824
+Cecil,003-002,Ballot Question G,,,No,212,105,16,7,84
+Cecil,003-003,Ballot Question 1,,,Yes,2350,756,435,70,1089
+Cecil,003-003,Ballot Question 1,,,No,1003,455,117,23,408
+Cecil,003-003,Ballot Question A,,,Yes,1714,546,296,50,822
+Cecil,003-003,Ballot Question A,,,No,1295,543,175,23,554
+Cecil,003-003,Ballot Question B,,,Yes,1689,600,292,43,754
+Cecil,003-003,Ballot Question B,,,No,1349,492,198,27,632
+Cecil,003-003,Ballot Question C,,,Yes,2737,979,458,70,1230
+Cecil,003-003,Ballot Question C,,,No,385,146,53,7,179
+Cecil,003-003,Ballot Question D,,,Yes,1473,459,254,39,721
+Cecil,003-003,Ballot Question D,,,No,1526,624,228,31,643
+Cecil,003-003,Ballot Question E,,,Yes,1686,581,272,44,789
+Cecil,003-003,Ballot Question E,,,No,1319,490,217,27,585
+Cecil,003-003,Ballot Question F,,,Yes,2264,785,365,52,1062
+Cecil,003-003,Ballot Question F,,,No,650,254,111,15,270
+Cecil,003-003,Ballot Question G,,,Yes,2664,945,433,61,1225
+Cecil,003-003,Ballot Question G,,,No,312,123,52,7,130
+Cecil,003-004,Ballot Question 1,,,Yes,841,258,143,26,414
+Cecil,003-004,Ballot Question 1,,,No,478,179,61,4,234
+Cecil,003-004,Ballot Question A,,,Yes,619,198,95,19,307
+Cecil,003-004,Ballot Question A,,,No,550,207,74,4,265
+Cecil,003-004,Ballot Question B,,,Yes,625,220,92,12,301
+Cecil,003-004,Ballot Question B,,,No,569,190,86,15,278
+Cecil,003-004,Ballot Question C,,,Yes,1086,371,169,22,524
+Cecil,003-004,Ballot Question C,,,No,154,52,17,4,81
+Cecil,003-004,Ballot Question D,,,Yes,534,171,68,13,282
+Cecil,003-004,Ballot Question D,,,No,651,230,107,10,304
+Cecil,003-004,Ballot Question E,,,Yes,628,215,93,16,304
+Cecil,003-004,Ballot Question E,,,No,546,190,83,9,264
+Cecil,003-004,Ballot Question F,,,Yes,857,290,127,20,420
+Cecil,003-004,Ballot Question F,,,No,291,106,45,6,134
+Cecil,003-004,Ballot Question G,,,Yes,1041,363,160,23,495
+Cecil,003-004,Ballot Question G,,,No,128,40,14,3,71
+Cecil,003-005,Ballot Question 1,,,Yes,148,63,20,3,62
+Cecil,003-005,Ballot Question 1,,,No,155,84,12,0,59
+Cecil,003-005,Ballot Question A,,,Yes,114,57,16,2,39
+Cecil,003-005,Ballot Question A,,,No,164,80,15,1,68
+Cecil,003-005,Ballot Question B,,,Yes,140,70,13,1,56
+Cecil,003-005,Ballot Question B,,,No,135,64,17,2,52
+Cecil,003-005,Ballot Question C,,,Yes,233,112,27,2,92
+Cecil,003-005,Ballot Question C,,,No,58,29,4,1,24
+Cecil,003-005,Ballot Question D,,,Yes,102,49,10,2,41
+Cecil,003-005,Ballot Question D,,,No,179,86,20,1,72
+Cecil,003-005,Ballot Question E,,,Yes,143,73,15,1,54
+Cecil,003-005,Ballot Question E,,,No,132,62,15,2,53
+Cecil,003-005,Ballot Question F,,,Yes,178,91,15,1,71
+Cecil,003-005,Ballot Question F,,,No,91,43,10,2,36
+Cecil,003-005,Ballot Question G,,,Yes,225,109,22,2,92
+Cecil,003-005,Ballot Question G,,,No,50,27,6,1,16
+Cecil,004-001,Ballot Question 1,,,Yes,1319,391,366,27,535
+Cecil,004-001,Ballot Question 1,,,No,726,297,78,6,345
+Cecil,004-001,Ballot Question A,,,Yes,1046,365,236,20,425
+Cecil,004-001,Ballot Question A,,,No,804,266,157,9,372
+Cecil,004-001,Ballot Question B,,,Yes,977,355,214,16,392
+Cecil,004-001,Ballot Question B,,,No,906,281,197,15,413
+Cecil,004-001,Ballot Question C,,,Yes,1704,568,381,26,729
+Cecil,004-001,Ballot Question C,,,No,236,85,44,6,101
+Cecil,004-001,Ballot Question D,,,Yes,932,305,227,20,380
+Cecil,004-001,Ballot Question D,,,No,920,319,172,10,419
+Cecil,004-001,Ballot Question E,,,Yes,978,358,199,16,405
+Cecil,004-001,Ballot Question E,,,No,894,281,203,15,395
+Cecil,004-001,Ballot Question F,,,Yes,1355,449,298,20,588
+Cecil,004-001,Ballot Question F,,,No,425,146,88,7,184
+Cecil,004-001,Ballot Question G,,,Yes,1618,531,374,28,685
+Cecil,004-001,Ballot Question G,,,No,199,79,23,2,95
+Cecil,004-002,Ballot Question 1,,,Yes,1059,275,233,21,530
+Cecil,004-002,Ballot Question 1,,,No,317,118,29,7,163
+Cecil,004-002,Ballot Question A,,,Yes,800,226,164,18,392
+Cecil,004-002,Ballot Question A,,,No,437,126,68,9,234
+Cecil,004-002,Ballot Question B,,,Yes,692,186,140,16,350
+Cecil,004-002,Ballot Question B,,,No,555,161,100,10,284
+Cecil,004-002,Ballot Question C,,,Yes,1161,322,222,26,591
+Cecil,004-002,Ballot Question C,,,No,138,44,21,4,69
+Cecil,004-002,Ballot Question D,,,Yes,695,196,138,19,342
+Cecil,004-002,Ballot Question D,,,No,544,159,91,9,285
+Cecil,004-002,Ballot Question E,,,Yes,691,183,129,15,364
+Cecil,004-002,Ballot Question E,,,No,543,162,103,11,267
+Cecil,004-002,Ballot Question F,,,Yes,971,275,184,20,492
+Cecil,004-002,Ballot Question F,,,No,235,63,39,7,126
+Cecil,004-002,Ballot Question G,,,Yes,1144,325,218,24,577
+Cecil,004-002,Ballot Question G,,,No,89,25,11,3,50
+Cecil,004-003,Ballot Question 1,,,Yes,594,157,153,6,278
+Cecil,004-003,Ballot Question 1,,,No,340,148,29,1,162
+Cecil,004-003,Ballot Question A,,,Yes,476,161,89,2,224
+Cecil,004-003,Ballot Question A,,,No,356,121,63,3,169
+Cecil,004-003,Ballot Question B,,,Yes,485,186,85,2,212
+Cecil,004-003,Ballot Question B,,,No,354,98,75,3,178
+Cecil,004-003,Ballot Question C,,,Yes,774,263,147,5,359
+Cecil,004-003,Ballot Question C,,,No,100,33,19,1,47
+Cecil,004-003,Ballot Question D,,,Yes,411,142,71,3,195
+Cecil,004-003,Ballot Question D,,,No,410,139,79,2,190
+Cecil,004-003,Ballot Question E,,,Yes,471,176,79,3,213
+Cecil,004-003,Ballot Question E,,,No,364,106,79,2,177
+Cecil,004-003,Ballot Question F,,,Yes,604,206,113,5,280
+Cecil,004-003,Ballot Question F,,,No,201,63,38,0,100
+Cecil,004-003,Ballot Question G,,,Yes,735,252,142,4,337
+Cecil,004-003,Ballot Question G,,,No,86,25,11,1,49
+Cecil,005-001,Ballot Question 1,,,Yes,385,132,100,29,124
+Cecil,005-001,Ballot Question 1,,,No,259,106,44,14,95
+Cecil,005-001,Ballot Question A,,,Yes,295,106,65,25,99
+Cecil,005-001,Ballot Question A,,,No,282,108,61,12,101
+Cecil,005-001,Ballot Question B,,,Yes,332,127,69,21,115
+Cecil,005-001,Ballot Question B,,,No,257,87,66,14,90
+Cecil,005-001,Ballot Question C,,,Yes,519,186,119,31,183
+Cecil,005-001,Ballot Question C,,,No,88,37,20,4,27
+Cecil,005-001,Ballot Question D,,,Yes,255,93,51,25,86
+Cecil,005-001,Ballot Question D,,,No,340,125,84,11,120
+Cecil,005-001,Ballot Question E,,,Yes,313,122,60,22,109
+Cecil,005-001,Ballot Question E,,,No,270,92,74,12,92
+Cecil,005-001,Ballot Question F,,,Yes,430,154,103,24,149
+Cecil,005-001,Ballot Question F,,,No,142,58,26,9,49
+Cecil,005-001,Ballot Question G,,,Yes,506,177,122,28,179
+Cecil,005-001,Ballot Question G,,,No,79,36,12,4,27
+Cecil,005-002,Ballot Question 1,,,Yes,1530,371,337,38,784
+Cecil,005-002,Ballot Question 1,,,No,650,237,76,7,330
+Cecil,005-002,Ballot Question A,,,Yes,1115,302,220,27,566
+Cecil,005-002,Ballot Question A,,,No,851,244,142,13,452
+Cecil,005-002,Ballot Question B,,,Yes,1083,318,195,21,549
+Cecil,005-002,Ballot Question B,,,No,906,244,177,20,465
+Cecil,005-002,Ballot Question C,,,Yes,1813,497,363,38,915
+Cecil,005-002,Ballot Question C,,,No,255,88,31,5,131
+Cecil,005-002,Ballot Question D,,,Yes,994,264,196,21,513
+Cecil,005-002,Ballot Question D,,,No,977,288,174,19,496
+Cecil,005-002,Ballot Question E,,,Yes,1094,327,183,20,564
+Cecil,005-002,Ballot Question E,,,No,876,232,186,20,438
+Cecil,005-002,Ballot Question F,,,Yes,1477,412,274,31,760
+Cecil,005-002,Ballot Question F,,,No,436,129,78,8,221
+Cecil,005-002,Ballot Question G,,,Yes,1755,498,336,39,882
+Cecil,005-002,Ballot Question G,,,No,196,54,23,4,115
+Cecil,005-003,Ballot Question 1,,,Yes,2327,687,598,48,994
+Cecil,005-003,Ballot Question 1,,,No,1296,585,163,11,537
+Cecil,005-003,Ballot Question A,,,Yes,1806,603,418,34,751
+Cecil,005-003,Ballot Question A,,,No,1507,581,258,19,649
+Cecil,005-003,Ballot Question B,,,Yes,1824,644,387,28,765
+Cecil,005-003,Ballot Question B,,,No,1551,556,322,25,648
+Cecil,005-003,Ballot Question C,,,Yes,3035,1059,652,49,1275
+Cecil,005-003,Ballot Question C,,,No,442,175,72,5,190
+Cecil,005-003,Ballot Question D,,,Yes,1613,544,379,34,656
+Cecil,005-003,Ballot Question D,,,No,1728,648,302,17,761
+Cecil,005-003,Ballot Question E,,,Yes,1823,644,379,29,771
+Cecil,005-003,Ballot Question E,,,No,1511,544,320,23,624
+Cecil,005-003,Ballot Question F,,,Yes,2412,817,526,42,1027
+Cecil,005-003,Ballot Question F,,,No,818,331,147,8,332
+Cecil,005-003,Ballot Question G,,,Yes,2939,1019,661,49,1210
+Cecil,005-003,Ballot Question G,,,No,360,152,43,2,163
+Cecil,005-004,Ballot Question 1,,,Yes,1848,458,374,73,943
+Cecil,005-004,Ballot Question 1,,,No,780,330,72,31,347
+Cecil,005-004,Ballot Question A,,,Yes,1366,386,245,57,678
+Cecil,005-004,Ballot Question A,,,No,1029,345,152,37,495
+Cecil,005-004,Ballot Question B,,,Yes,1259,386,216,53,604
+Cecil,005-004,Ballot Question B,,,No,1164,345,196,45,578
+Cecil,005-004,Ballot Question C,,,Yes,2189,650,380,83,1076
+Cecil,005-004,Ballot Question C,,,No,317,106,47,16,148
+Cecil,005-004,Ballot Question D,,,Yes,1183,340,205,55,583
+Cecil,005-004,Ballot Question D,,,No,1209,393,198,40,578
+Cecil,005-004,Ballot Question E,,,Yes,1277,381,222,55,619
+Cecil,005-004,Ballot Question E,,,No,1118,345,186,40,547
+Cecil,005-004,Ballot Question F,,,Yes,1774,519,313,67,875
+Cecil,005-004,Ballot Question F,,,No,530,182,79,23,246
+Cecil,005-004,Ballot Question G,,,Yes,2138,627,371,84,1056
+Cecil,005-004,Ballot Question G,,,No,219,85,32,11,91
+Cecil,005-005,Ballot Question 1,,,Yes,1788,527,375,47,839
+Cecil,005-005,Ballot Question 1,,,No,1146,500,88,33,525
+Cecil,005-005,Ballot Question A,,,Yes,1446,485,243,31,687
+Cecil,005-005,Ballot Question A,,,No,1177,445,163,32,537
+Cecil,005-005,Ballot Question B,,,Yes,1403,507,223,29,644
+Cecil,005-005,Ballot Question B,,,No,1251,429,200,35,587
+Cecil,005-005,Ballot Question C,,,Yes,2411,818,384,63,1146
+Cecil,005-005,Ballot Question C,,,No,355,156,56,6,137
+Cecil,005-005,Ballot Question D,,,Yes,1257,432,199,26,600
+Cecil,005-005,Ballot Question D,,,No,1388,501,220,38,629
+Cecil,005-005,Ballot Question E,,,Yes,1471,516,231,35,689
+Cecil,005-005,Ballot Question E,,,No,1151,409,183,27,532
+Cecil,005-005,Ballot Question F,,,Yes,1944,648,333,44,919
+Cecil,005-005,Ballot Question F,,,No,611,252,65,19,275
+Cecil,005-005,Ballot Question G,,,Yes,2303,789,379,56,1079
+Cecil,005-005,Ballot Question G,,,No,290,132,24,8,126
+Cecil,005-006,Ballot Question 1,,,Yes,475,150,116,43,166
+Cecil,005-006,Ballot Question 1,,,No,228,89,36,13,90
+Cecil,005-006,Ballot Question A,,,Yes,320,106,75,9,130
+Cecil,005-006,Ballot Question A,,,No,263,112,56,2,93
+Cecil,005-006,Ballot Question B,,,Yes,302,113,57,7,125
+Cecil,005-006,Ballot Question B,,,No,286,108,79,4,95
+Cecil,005-006,Ballot Question C,,,Yes,533,194,125,12,202
+Cecil,005-006,Ballot Question C,,,No,85,38,14,0,33
+Cecil,005-006,Ballot Question D,,,Yes,295,96,75,8,116
+Cecil,005-006,Ballot Question D,,,No,297,122,59,5,111
+Cecil,005-006,Ballot Question E,,,Yes,297,115,52,7,123
+Cecil,005-006,Ballot Question E,,,No,288,108,82,4,94
+Cecil,005-006,Ballot Question F,,,Yes,436,156,101,9,170
+Cecil,005-006,Ballot Question F,,,No,131,55,30,2,44
+Cecil,005-006,Ballot Question G,,,Yes,533,198,122,10,203
+Cecil,005-006,Ballot Question G,,,No,53,22,13,1,17
+Cecil,006-001,Ballot Question 1,,,Yes,1472,502,302,49,619
+Cecil,006-001,Ballot Question 1,,,No,1133,572,79,24,458
+Cecil,006-001,Ballot Question A,,,Yes,1161,442,185,32,502
+Cecil,006-001,Ballot Question A,,,No,1188,539,143,28,478
+Cecil,006-001,Ballot Question B,,,Yes,1301,545,194,37,525
+Cecil,006-001,Ballot Question B,,,No,1088,454,146,25,463
+Cecil,006-001,Ballot Question C,,,Yes,2097,844,306,54,893
+Cecil,006-001,Ballot Question C,,,No,363,172,47,12,132
+Cecil,006-001,Ballot Question D,,,Yes,1009,386,152,33,438
+Cecil,006-001,Ballot Question D,,,No,1340,598,177,27,538
+Cecil,006-001,Ballot Question E,,,Yes,1298,549,174,39,536
+Cecil,006-001,Ballot Question E,,,No,1052,434,159,23,436
+Cecil,006-001,Ballot Question F,,,Yes,1671,663,258,41,709
+Cecil,006-001,Ballot Question F,,,No,594,279,62,19,234
+Cecil,006-001,Ballot Question G,,,Yes,1989,783,316,55,835
+Cecil,006-001,Ballot Question G,,,No,313,161,22,6,124
+Cecil,006-002,Ballot Question 1,,,Yes,1038,420,193,43,382
+Cecil,006-002,Ballot Question 1,,,No,887,483,60,20,324
+Cecil,006-002,Ballot Question A,,,Yes,873,380,126,32,335
+Cecil,006-002,Ballot Question A,,,No,879,448,102,20,309
+Cecil,006-002,Ballot Question B,,,Yes,949,435,128,29,357
+Cecil,006-002,Ballot Question B,,,No,789,389,99,23,278
+Cecil,006-002,Ballot Question C,,,Yes,1558,709,218,50,581
+Cecil,006-002,Ballot Question C,,,No,244,134,25,5,80
+Cecil,006-002,Ballot Question D,,,Yes,750,336,119,23,272
+Cecil,006-002,Ballot Question D,,,No,1001,486,113,29,373
+Cecil,006-002,Ballot Question E,,,Yes,932,430,124,31,347
+Cecil,006-002,Ballot Question E,,,No,779,376,102,19,282
+Cecil,006-002,Ballot Question F,,,Yes,1222,563,164,35,460
+Cecil,006-002,Ballot Question F,,,No,449,234,54,14,147
+Cecil,006-002,Ballot Question G,,,Yes,1482,678,209,44,551
+Cecil,006-002,Ballot Question G,,,No,225,134,18,5,68
+Cecil,006-003,Ballot Question 1,,,Yes,347,136,65,9,137
+Cecil,006-003,Ballot Question 1,,,No,278,167,26,4,81
+Cecil,006-003,Ballot Question A,,,Yes,258,113,45,6,94
+Cecil,006-003,Ballot Question A,,,No,311,168,38,5,100
+Cecil,006-003,Ballot Question B,,,Yes,294,145,33,9,107
+Cecil,006-003,Ballot Question B,,,No,276,130,50,2,94
+Cecil,006-003,Ballot Question C,,,Yes,495,248,66,11,170
+Cecil,006-003,Ballot Question C,,,No,93,40,18,1,34
+Cecil,006-003,Ballot Question D,,,Yes,220,98,34,6,82
+Cecil,006-003,Ballot Question D,,,No,345,181,49,5,110
+Cecil,006-003,Ballot Question E,,,Yes,290,154,35,6,95
+Cecil,006-003,Ballot Question E,,,No,274,119,48,5,102
+Cecil,006-003,Ballot Question F,,,Yes,385,180,56,10,139
+Cecil,006-003,Ballot Question F,,,No,161,83,26,2,50
+Cecil,006-003,Ballot Question G,,,Yes,461,224,67,10,160
+Cecil,006-003,Ballot Question G,,,No,93,46,17,1,29
+Cecil,006-004,Ballot Question 1,,,Yes,219,76,50,7,86
+Cecil,006-004,Ballot Question 1,,,No,137,70,17,2,48
+Cecil,006-004,Ballot Question A,,,Yes,154,65,29,5,55
+Cecil,006-004,Ballot Question A,,,No,145,65,25,3,52
+Cecil,006-004,Ballot Question B,,,Yes,174,78,25,5,66
+Cecil,006-004,Ballot Question B,,,No,133,54,33,3,43
+Cecil,006-004,Ballot Question C,,,Yes,294,117,56,8,113
+Cecil,006-004,Ballot Question C,,,No,32,19,6,0,7
+Cecil,006-004,Ballot Question D,,,Yes,148,58,31,2,57
+Cecil,006-004,Ballot Question D,,,No,156,70,24,5,57
+Cecil,006-004,Ballot Question E,,,Yes,183,80,25,4,74
+Cecil,006-004,Ballot Question E,,,No,127,54,34,4,35
+Cecil,006-004,Ballot Question F,,,Yes,223,88,41,6,88
+Cecil,006-004,Ballot Question F,,,No,77,40,18,1,18
+Cecil,006-004,Ballot Question G,,,Yes,278,114,56,8,100
+Cecil,006-004,Ballot Question G,,,No,27,17,3,0,7
+Cecil,007-001,Ballot Question 1,,,Yes,1422,491,349,48,534
+Cecil,007-001,Ballot Question 1,,,No,1071,486,113,21,451
+Cecil,007-001,Ballot Question A,,,Yes,1186,456,247,35,448
+Cecil,007-001,Ballot Question A,,,No,1046,454,161,19,412
+Cecil,007-001,Ballot Question B,,,Yes,1184,509,216,26,433
+Cecil,007-001,Ballot Question B,,,No,1050,400,202,27,421
+Cecil,007-001,Ballot Question C,,,Yes,2014,808,377,52,777
+Cecil,007-001,Ballot Question C,,,No,308,126,54,5,123
+Cecil,007-001,Ballot Question D,,,Yes,1060,418,219,34,389
+Cecil,007-001,Ballot Question D,,,No,1166,493,195,21,457
+Cecil,007-001,Ballot Question E,,,Yes,1205,525,200,27,453
+Cecil,007-001,Ballot Question E,,,No,998,369,213,25,391
+Cecil,007-001,Ballot Question F,,,Yes,1638,656,313,40,629
+Cecil,007-001,Ballot Question F,,,No,527,231,91,9,196
+Cecil,007-001,Ballot Question G,,,Yes,1956,788,379,45,744
+Cecil,007-001,Ballot Question G,,,No,259,115,32,7,105
+Cecil,007-002,Ballot Question 1,,,Yes,1709,397,398,47,867
+Cecil,007-002,Ballot Question 1,,,No,799,276,84,21,418
+Cecil,007-002,Ballot Question A,,,Yes,1324,341,251,33,699
+Cecil,007-002,Ballot Question A,,,No,997,271,190,27,509
+Cecil,007-002,Ballot Question B,,,Yes,1227,339,252,31,605
+Cecil,007-002,Ballot Question B,,,No,1111,279,187,31,614
+Cecil,007-002,Ballot Question C,,,Yes,2113,555,403,52,1103
+Cecil,007-002,Ballot Question C,,,No,274,77,53,9,135
+Cecil,007-002,Ballot Question D,,,Yes,1189,302,221,28,638
+Cecil,007-002,Ballot Question D,,,No,1139,313,229,31,566
+Cecil,007-002,Ballot Question E,,,Yes,1275,348,245,37,645
+Cecil,007-002,Ballot Question E,,,No,1046,269,199,24,554
+Cecil,007-002,Ballot Question F,,,Yes,1791,468,335,46,942
+Cecil,007-002,Ballot Question F,,,No,487,130,99,13,245
+Cecil,007-002,Ballot Question G,,,Yes,2062,530,391,53,1088
+Cecil,007-002,Ballot Question G,,,No,229,74,44,6,105
+Cecil,007-003,Ballot Question 1,,,Yes,157,55,35,10,57
+Cecil,007-003,Ballot Question 1,,,No,174,77,12,1,84
+Cecil,007-003,Ballot Question A,,,Yes,146,65,23,6,52
+Cecil,007-003,Ballot Question A,,,No,165,63,21,3,78
+Cecil,007-003,Ballot Question B,,,Yes,166,75,22,6,63
+Cecil,007-003,Ballot Question B,,,No,143,51,21,4,67
+Cecil,007-003,Ballot Question C,,,Yes,266,107,40,9,110
+Cecil,007-003,Ballot Question C,,,No,52,24,4,1,23
+Cecil,007-003,Ballot Question D,,,Yes,123,59,20,5,39
+Cecil,007-003,Ballot Question D,,,No,185,71,23,4,87
+Cecil,007-003,Ballot Question E,,,Yes,173,80,21,7,65
+Cecil,007-003,Ballot Question E,,,No,131,47,22,3,59
+Cecil,007-003,Ballot Question F,,,Yes,201,92,30,7,72
+Cecil,007-003,Ballot Question F,,,No,96,32,14,2,48
+Cecil,007-003,Ballot Question G,,,Yes,250,99,39,8,104
+Cecil,007-003,Ballot Question G,,,No,54,26,5,1,22
+Cecil,007-004,Ballot Question 1,,,Yes,162,63,34,4,61
+Cecil,007-004,Ballot Question 1,,,No,89,46,11,0,32
+Cecil,007-004,Ballot Question A,,,Yes,105,36,27,1,41
+Cecil,007-004,Ballot Question A,,,No,121,58,16,1,46
+Cecil,007-004,Ballot Question B,,,Yes,110,45,26,0,39
+Cecil,007-004,Ballot Question B,,,No,120,50,20,2,48
+Cecil,007-004,Ballot Question C,,,Yes,200,88,41,1,70
+Cecil,007-004,Ballot Question C,,,No,32,9,4,2,17
+Cecil,007-004,Ballot Question D,,,Yes,83,29,22,2,30
+Cecil,007-004,Ballot Question D,,,No,140,63,21,1,55
+Cecil,007-004,Ballot Question E,,,Yes,116,49,28,1,38
+Cecil,007-004,Ballot Question E,,,No,111,46,17,2,46
+Cecil,007-004,Ballot Question F,,,Yes,157,62,34,3,58
+Cecil,007-004,Ballot Question F,,,No,64,31,7,0,26
+Cecil,007-004,Ballot Question G,,,Yes,196,81,43,3,69
+Cecil,007-004,Ballot Question G,,,No,31,13,1,0,17
+Cecil,008-001,Ballot Question 1,,,Yes,981,312,210,25,434
+Cecil,008-001,Ballot Question 1,,,No,975,430,57,14,474
+Cecil,008-001,Ballot Question A,,,Yes,801,304,131,16,350
+Cecil,008-001,Ballot Question A,,,No,895,347,113,13,422
+Cecil,008-001,Ballot Question B,,,Yes,924,361,143,18,402
+Cecil,008-001,Ballot Question B,,,No,774,285,108,13,368
+Cecil,008-001,Ballot Question C,,,Yes,1550,598,224,31,697
+Cecil,008-001,Ballot Question C,,,No,238,86,33,2,117
+Cecil,008-001,Ballot Question D,,,Yes,658,258,108,14,278
+Cecil,008-001,Ballot Question D,,,No,1020,391,131,16,482
+Cecil,008-001,Ballot Question E,,,Yes,932,366,133,18,415
+Cecil,008-001,Ballot Question E,,,No,738,278,111,12,337
+Cecil,008-001,Ballot Question F,,,Yes,1201,466,175,27,533
+Cecil,008-001,Ballot Question F,,,No,409,156,57,4,192
+Cecil,008-001,Ballot Question G,,,Yes,1431,540,216,27,648
+Cecil,008-001,Ballot Question G,,,No,225,100,26,3,96
+Cecil,009-001,Ballot Question 1,,,Yes,818,290,174,16,338
+Cecil,009-001,Ballot Question 1,,,No,732,334,91,6,301
+Cecil,009-001,Ballot Question A,,,Yes,698,254,132,12,300
+Cecil,009-001,Ballot Question A,,,No,694,304,109,6,275
+Cecil,009-001,Ballot Question B,,,Yes,769,322,127,13,307
+Cecil,009-001,Ballot Question B,,,No,631,243,118,6,264
+Cecil,009-001,Ballot Question C,,,Yes,1236,485,221,17,513
+Cecil,009-001,Ballot Question C,,,No,224,102,31,3,88
+Cecil,009-001,Ballot Question D,,,Yes,608,219,120,9,260
+Cecil,009-001,Ballot Question D,,,No,803,344,125,10,324
+Cecil,009-001,Ballot Question E,,,Yes,784,327,124,12,321
+Cecil,009-001,Ballot Question E,,,No,612,234,120,7,251
+Cecil,009-001,Ballot Question F,,,Yes,993,392,173,14,414
+Cecil,009-001,Ballot Question F,,,No,351,149,64,4,134
+Cecil,009-001,Ballot Question G,,,Yes,1138,455,201,18,464
+Cecil,009-001,Ballot Question G,,,No,219,98,31,1,89
+Cecil,009-002,Ballot Question 1,,,Yes,751,222,156,15,358
+Cecil,009-002,Ballot Question 1,,,No,526,225,59,9,233
+Cecil,009-002,Ballot Question A,,,Yes,600,186,105,13,296
+Cecil,009-002,Ballot Question A,,,No,567,224,79,8,256
+Cecil,009-002,Ballot Question B,,,Yes,633,222,99,14,298
+Cecil,009-002,Ballot Question B,,,No,529,193,86,4,246
+Cecil,009-002,Ballot Question C,,,Yes,1053,356,174,21,502
+Cecil,009-002,Ballot Question C,,,No,159,74,24,1,60
+Cecil,009-002,Ballot Question D,,,Yes,513,152,85,9,267
+Cecil,009-002,Ballot Question D,,,No,666,263,105,10,288
+Cecil,009-002,Ballot Question E,,,Yes,652,234,99,12,307
+Cecil,009-002,Ballot Question E,,,No,511,174,89,6,242
+Cecil,009-002,Ballot Question F,,,Yes,851,280,137,18,416
+Cecil,009-002,Ballot Question F,,,No,282,118,41,1,122
+Cecil,009-002,Ballot Question G,,,Yes,988,329,160,20,479
+Cecil,009-002,Ballot Question G,,,No,157,80,20,0,57

@@ -1,0 +1,2250 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Dorchester,001-001,President - Vice Pres,01,DEM,Joe Biden,54,4,24,7,19
+Dorchester,001-001,President - Vice Pres,01,DEM,Dean Phillips,1,0,0,0,1
+Dorchester,001-001,President - Vice Pres,01,DEM,Marianne Williamson,4,0,3,0,1
+Dorchester,001-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,6,0,2,0,4
+Dorchester,001-001,U.S. Senator,,DEM,Angela Alsobrooks,12,2,4,0,6
+Dorchester,001-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,0,1,0
+Dorchester,001-001,U.S. Senator,,DEM,Marcellus Crews,1,0,1,0,0
+Dorchester,001-001,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Dorchester,001-001,U.S. Senator,,DEM,Scottie J. Griffin,2,0,0,0,2
+Dorchester,001-001,U.S. Senator,,DEM,Robert K. Houton,1,0,0,0,1
+Dorchester,001-001,U.S. Senator,,DEM,Joseph Perez,3,0,3,0,0
+Dorchester,001-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Dorchester,001-001,U.S. Senator,,DEM,David J. Trone,42,2,20,5,15
+Dorchester,001-001,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Dorchester,001-001,U.S. Congress,01,DEM,"Blane H. Miller, III",29,3,11,3,12
+Dorchester,001-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,25,0,13,2,10
+Dorchester,001-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),51,4,23,5,19
+Dorchester,001-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),42,4,17,5,16
+Dorchester,001-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),11,0,2,2,7
+Dorchester,001-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),47,4,19,5,19
+Dorchester,001-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),4,0,1,0,3
+Dorchester,001-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),41,4,15,6,16
+Dorchester,001-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),50,4,23,5,18
+Dorchester,001-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),36,4,16,5,11
+Dorchester,001-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),9,0,2,1,6
+Dorchester,002-001,President - Vice Pres,01,DEM,Joe Biden,29,1,12,3,13
+Dorchester,002-001,President - Vice Pres,01,DEM,Dean Phillips,1,0,0,0,1
+Dorchester,002-001,President - Vice Pres,01,DEM,Marianne Williamson,2,1,0,0,1
+Dorchester,002-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,8,0,1,2,5
+Dorchester,002-001,U.S. Senator,,DEM,Angela Alsobrooks,11,0,5,1,5
+Dorchester,002-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,0,0,1
+Dorchester,002-001,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Dorchester,002-001,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Dorchester,002-001,U.S. Senator,,DEM,Scottie J. Griffin,2,0,0,1,1
+Dorchester,002-001,U.S. Senator,,DEM,Robert K. Houton,1,0,0,0,1
+Dorchester,002-001,U.S. Senator,,DEM,Joseph Perez,1,0,0,1,0
+Dorchester,002-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Dorchester,002-001,U.S. Senator,,DEM,David J. Trone,24,3,8,2,11
+Dorchester,002-001,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Dorchester,002-001,U.S. Congress,01,DEM,"Blane H. Miller, III",19,3,2,1,13
+Dorchester,002-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,14,0,7,2,5
+Dorchester,002-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),25,2,9,3,11
+Dorchester,002-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),20,1,8,2,9
+Dorchester,002-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),10,1,2,2,5
+Dorchester,002-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),25,2,9,3,11
+Dorchester,002-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),6,0,1,2,3
+Dorchester,002-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),21,1,9,2,9
+Dorchester,002-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),26,1,9,3,13
+Dorchester,002-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),19,1,9,2,7
+Dorchester,002-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),6,0,1,2,3
+Dorchester,002-002,President - Vice Pres,01,DEM,Joe Biden,30,6,8,7,9
+Dorchester,002-002,President - Vice Pres,01,DEM,Dean Phillips,2,0,1,0,1
+Dorchester,002-002,President - Vice Pres,01,DEM,Marianne Williamson,1,1,0,0,0
+Dorchester,002-002,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,1,0,0,0,1
+Dorchester,002-002,U.S. Senator,,DEM,Angela Alsobrooks,9,1,4,2,2
+Dorchester,002-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,0,1,0
+Dorchester,002-002,U.S. Senator,,DEM,Marcellus Crews,1,0,1,0,0
+Dorchester,002-002,U.S. Senator,,DEM,Brian E. Frydenborg,1,1,0,0,0
+Dorchester,002-002,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Dorchester,002-002,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Dorchester,002-002,U.S. Senator,,DEM,Joseph Perez,1,1,0,0,0
+Dorchester,002-002,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Dorchester,002-002,U.S. Senator,,DEM,David J. Trone,19,3,4,4,8
+Dorchester,002-002,U.S. Senator,,DEM,Andrew Jaye Wildman,1,1,0,0,0
+Dorchester,002-002,U.S. Congress,01,DEM,"Blane H. Miller, III",15,4,5,3,3
+Dorchester,002-002,U.S. Congress,01,DEM,Blessing T. Oluwadare,13,2,4,3,4
+Dorchester,002-002,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),30,5,9,6,10
+Dorchester,002-002,Democratic Delegates,01,DEM,Matthew Cody (Biden),20,2,6,6,6
+Dorchester,002-002,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),4,0,0,1,3
+Dorchester,002-002,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),26,4,9,5,8
+Dorchester,002-002,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),2,0,0,0,2
+Dorchester,002-002,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),22,4,6,5,7
+Dorchester,002-002,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),29,6,9,6,8
+Dorchester,002-002,Democratic Delegates,01,DEM,Jared Schablein (Biden),20,3,7,5,5
+Dorchester,002-002,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),0,0,0,0,0
+Dorchester,002-003,President - Vice Pres,01,DEM,Joe Biden,6,1,2,0,3
+Dorchester,002-003,President - Vice Pres,01,DEM,Dean Phillips,1,1,0,0,0
+Dorchester,002-003,President - Vice Pres,01,DEM,Marianne Williamson,1,0,1,0,0
+Dorchester,002-003,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,4,1,2,0,1
+Dorchester,002-003,U.S. Senator,,DEM,Angela Alsobrooks,5,0,3,0,2
+Dorchester,002-003,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Dorchester,002-003,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Dorchester,002-003,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Dorchester,002-003,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Dorchester,002-003,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Dorchester,002-003,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Dorchester,002-003,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Dorchester,002-003,U.S. Senator,,DEM,David J. Trone,5,2,2,0,1
+Dorchester,002-003,U.S. Senator,,DEM,Andrew Jaye Wildman,1,1,0,0,0
+Dorchester,002-003,U.S. Congress,01,DEM,"Blane H. Miller, III",7,1,2,0,4
+Dorchester,002-003,U.S. Congress,01,DEM,Blessing T. Oluwadare,4,1,3,0,0
+Dorchester,002-003,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),9,1,5,0,3
+Dorchester,002-003,Democratic Delegates,01,DEM,Matthew Cody (Biden),7,1,3,0,3
+Dorchester,002-003,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),2,1,1,0,0
+Dorchester,002-003,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),9,1,5,0,3
+Dorchester,002-003,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),3,1,1,0,1
+Dorchester,002-003,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),7,1,4,0,2
+Dorchester,002-003,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),9,2,5,0,2
+Dorchester,002-003,Democratic Delegates,01,DEM,Jared Schablein (Biden),7,0,4,0,3
+Dorchester,002-003,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),0,0,0,0,0
+Dorchester,002-004,President - Vice Pres,01,DEM,Joe Biden,3,0,2,0,1
+Dorchester,002-004,President - Vice Pres,01,DEM,Dean Phillips,0,0,0,0,0
+Dorchester,002-004,President - Vice Pres,01,DEM,Marianne Williamson,1,0,0,0,1
+Dorchester,002-004,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,0,0,0,0,0
+Dorchester,002-004,U.S. Senator,,DEM,Angela Alsobrooks,1,0,0,0,1
+Dorchester,002-004,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Dorchester,002-004,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Dorchester,002-004,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Dorchester,002-004,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Dorchester,002-004,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Dorchester,002-004,U.S. Senator,,DEM,Joseph Perez,1,0,1,0,0
+Dorchester,002-004,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Dorchester,002-004,U.S. Senator,,DEM,David J. Trone,2,0,1,0,1
+Dorchester,002-004,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Dorchester,002-004,U.S. Congress,01,DEM,"Blane H. Miller, III",0,0,0,0,0
+Dorchester,002-004,U.S. Congress,01,DEM,Blessing T. Oluwadare,2,0,1,0,1
+Dorchester,002-004,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),3,0,2,0,1
+Dorchester,002-004,Democratic Delegates,01,DEM,Matthew Cody (Biden),3,0,2,0,1
+Dorchester,002-004,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),1,0,0,0,1
+Dorchester,002-004,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),2,0,1,0,1
+Dorchester,002-004,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),1,0,0,0,1
+Dorchester,002-004,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),2,0,1,0,1
+Dorchester,002-004,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),3,0,2,0,1
+Dorchester,002-004,Democratic Delegates,01,DEM,Jared Schablein (Biden),2,0,1,0,1
+Dorchester,002-004,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),1,0,0,0,1
+Dorchester,002-005,President - Vice Pres,01,DEM,Joe Biden,2,1,1,0,0
+Dorchester,002-005,President - Vice Pres,01,DEM,Dean Phillips,0,0,0,0,0
+Dorchester,002-005,President - Vice Pres,01,DEM,Marianne Williamson,0,0,0,0,0
+Dorchester,002-005,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,0,0,0,0,0
+Dorchester,002-005,U.S. Senator,,DEM,Angela Alsobrooks,1,0,1,0,0
+Dorchester,002-005,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Dorchester,002-005,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Dorchester,002-005,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Dorchester,002-005,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Dorchester,002-005,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Dorchester,002-005,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Dorchester,002-005,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Dorchester,002-005,U.S. Senator,,DEM,David J. Trone,1,1,0,0,0
+Dorchester,002-005,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Dorchester,002-005,U.S. Congress,01,DEM,"Blane H. Miller, III",2,1,1,0,0
+Dorchester,002-005,U.S. Congress,01,DEM,Blessing T. Oluwadare,0,0,0,0,0
+Dorchester,002-005,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),2,1,1,0,0
+Dorchester,002-005,Democratic Delegates,01,DEM,Matthew Cody (Biden),2,1,1,0,0
+Dorchester,002-005,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),0,0,0,0,0
+Dorchester,002-005,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),2,1,1,0,0
+Dorchester,002-005,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),0,0,0,0,0
+Dorchester,002-005,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),2,1,1,0,0
+Dorchester,002-005,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),2,1,1,0,0
+Dorchester,002-005,Democratic Delegates,01,DEM,Jared Schablein (Biden),2,1,1,0,0
+Dorchester,002-005,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),0,0,0,0,0
+Dorchester,003-001,President - Vice Pres,01,DEM,Joe Biden,11,1,1,2,7
+Dorchester,003-001,President - Vice Pres,01,DEM,Dean Phillips,1,0,0,1,0
+Dorchester,003-001,President - Vice Pres,01,DEM,Marianne Williamson,1,0,1,0,0
+Dorchester,003-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,5,1,1,1,2
+Dorchester,003-001,U.S. Senator,,DEM,Angela Alsobrooks,6,1,0,2,3
+Dorchester,003-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Dorchester,003-001,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Dorchester,003-001,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Dorchester,003-001,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Dorchester,003-001,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Dorchester,003-001,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Dorchester,003-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Dorchester,003-001,U.S. Senator,,DEM,David J. Trone,14,1,3,3,7
+Dorchester,003-001,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Dorchester,003-001,U.S. Congress,01,DEM,"Blane H. Miller, III",10,0,1,3,6
+Dorchester,003-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,4,1,0,1,2
+Dorchester,003-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),11,1,1,3,6
+Dorchester,003-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),8,1,1,2,4
+Dorchester,003-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),7,1,2,3,1
+Dorchester,003-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),10,2,1,3,4
+Dorchester,003-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),4,1,1,1,1
+Dorchester,003-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),9,1,1,2,5
+Dorchester,003-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),13,2,1,4,6
+Dorchester,003-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),5,1,1,1,2
+Dorchester,003-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),3,1,1,1,0
+Dorchester,003-002,President - Vice Pres,01,DEM,Joe Biden,34,3,4,6,21
+Dorchester,003-002,President - Vice Pres,01,DEM,Dean Phillips,0,0,0,0,0
+Dorchester,003-002,President - Vice Pres,01,DEM,Marianne Williamson,0,0,0,0,0
+Dorchester,003-002,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,1,0,1,0,0
+Dorchester,003-002,U.S. Senator,,DEM,Angela Alsobrooks,11,1,2,0,8
+Dorchester,003-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Dorchester,003-002,U.S. Senator,,DEM,Marcellus Crews,1,0,0,1,0
+Dorchester,003-002,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Dorchester,003-002,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Dorchester,003-002,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Dorchester,003-002,U.S. Senator,,DEM,Joseph Perez,1,0,0,1,0
+Dorchester,003-002,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Dorchester,003-002,U.S. Senator,,DEM,David J. Trone,21,2,2,4,13
+Dorchester,003-002,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Dorchester,003-002,U.S. Congress,01,DEM,"Blane H. Miller, III",12,3,1,1,7
+Dorchester,003-002,U.S. Congress,01,DEM,Blessing T. Oluwadare,15,0,2,2,11
+Dorchester,003-002,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),17,2,3,2,10
+Dorchester,003-002,Democratic Delegates,01,DEM,Matthew Cody (Biden),16,2,3,2,9
+Dorchester,003-002,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),2,0,1,0,1
+Dorchester,003-002,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),18,2,3,2,11
+Dorchester,003-002,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),0,0,0,0,0
+Dorchester,003-002,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),8,2,1,1,4
+Dorchester,003-002,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),31,3,4,6,18
+Dorchester,003-002,Democratic Delegates,01,DEM,Jared Schablein (Biden),8,2,1,1,4
+Dorchester,003-002,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),2,0,1,0,1
+Dorchester,003-003,President - Vice Pres,01,DEM,Joe Biden,0,0,0,0,0
+Dorchester,003-003,President - Vice Pres,01,DEM,Dean Phillips,0,0,0,0,0
+Dorchester,003-003,President - Vice Pres,01,DEM,Marianne Williamson,0,0,0,0,0
+Dorchester,003-003,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,0,0,0,0,0
+Dorchester,003-003,U.S. Senator,,DEM,Angela Alsobrooks,0,0,0,0,0
+Dorchester,003-003,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Dorchester,003-003,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Dorchester,003-003,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Dorchester,003-003,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Dorchester,003-003,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Dorchester,003-003,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Dorchester,003-003,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Dorchester,003-003,U.S. Senator,,DEM,David J. Trone,0,0,0,0,0
+Dorchester,003-003,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Dorchester,003-003,U.S. Congress,01,DEM,"Blane H. Miller, III",0,0,0,0,0
+Dorchester,003-003,U.S. Congress,01,DEM,Blessing T. Oluwadare,0,0,0,0,0
+Dorchester,003-003,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),0,0,0,0,0
+Dorchester,003-003,Democratic Delegates,01,DEM,Matthew Cody (Biden),0,0,0,0,0
+Dorchester,003-003,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),0,0,0,0,0
+Dorchester,003-003,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),0,0,0,0,0
+Dorchester,003-003,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),0,0,0,0,0
+Dorchester,003-003,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),0,0,0,0,0
+Dorchester,003-003,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),0,0,0,0,0
+Dorchester,003-003,Democratic Delegates,01,DEM,Jared Schablein (Biden),0,0,0,0,0
+Dorchester,003-003,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),0,0,0,0,0
+Dorchester,004-001,President - Vice Pres,01,DEM,Joe Biden,14,1,5,5,3
+Dorchester,004-001,President - Vice Pres,01,DEM,Dean Phillips,0,0,0,0,0
+Dorchester,004-001,President - Vice Pres,01,DEM,Marianne Williamson,0,0,0,0,0
+Dorchester,004-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,2,0,0,0,2
+Dorchester,004-001,U.S. Senator,,DEM,Angela Alsobrooks,2,0,2,0,0
+Dorchester,004-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Dorchester,004-001,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Dorchester,004-001,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Dorchester,004-001,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Dorchester,004-001,U.S. Senator,,DEM,Robert K. Houton,2,0,0,2,0
+Dorchester,004-001,U.S. Senator,,DEM,Joseph Perez,1,0,0,0,1
+Dorchester,004-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Dorchester,004-001,U.S. Senator,,DEM,David J. Trone,10,1,3,3,3
+Dorchester,004-001,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Dorchester,004-001,U.S. Congress,01,DEM,"Blane H. Miller, III",9,1,1,5,2
+Dorchester,004-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,4,0,2,0,2
+Dorchester,004-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),11,0,5,5,1
+Dorchester,004-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),11,1,5,5,0
+Dorchester,004-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),1,0,0,0,1
+Dorchester,004-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),13,1,5,5,2
+Dorchester,004-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),0,0,0,0,0
+Dorchester,004-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),10,0,5,5,0
+Dorchester,004-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),11,0,5,5,1
+Dorchester,004-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),9,0,4,5,0
+Dorchester,004-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),1,0,0,0,1
+Dorchester,005-001,President - Vice Pres,01,DEM,Joe Biden,6,1,2,0,3
+Dorchester,005-001,President - Vice Pres,01,DEM,Dean Phillips,0,0,0,0,0
+Dorchester,005-001,President - Vice Pres,01,DEM,Marianne Williamson,1,1,0,0,0
+Dorchester,005-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,5,1,3,0,1
+Dorchester,005-001,U.S. Senator,,DEM,Angela Alsobrooks,2,1,0,0,1
+Dorchester,005-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,1,0,0
+Dorchester,005-001,U.S. Senator,,DEM,Marcellus Crews,1,0,0,0,1
+Dorchester,005-001,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Dorchester,005-001,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Dorchester,005-001,U.S. Senator,,DEM,Robert K. Houton,1,1,0,0,0
+Dorchester,005-001,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Dorchester,005-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Dorchester,005-001,U.S. Senator,,DEM,David J. Trone,4,1,2,0,1
+Dorchester,005-001,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Dorchester,005-001,U.S. Congress,01,DEM,"Blane H. Miller, III",6,2,2,0,2
+Dorchester,005-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,2,0,1,0,1
+Dorchester,005-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),6,1,2,0,3
+Dorchester,005-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),2,0,1,0,1
+Dorchester,005-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),5,2,2,0,1
+Dorchester,005-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),5,0,3,0,2
+Dorchester,005-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),1,0,0,0,1
+Dorchester,005-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),2,0,1,0,1
+Dorchester,005-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),5,0,3,0,2
+Dorchester,005-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),3,0,1,0,2
+Dorchester,005-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),1,0,0,0,1
+Dorchester,006-001,President - Vice Pres,01,DEM,Joe Biden,24,3,7,3,11
+Dorchester,006-001,President - Vice Pres,01,DEM,Dean Phillips,2,0,0,0,2
+Dorchester,006-001,President - Vice Pres,01,DEM,Marianne Williamson,0,0,0,0,0
+Dorchester,006-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,7,1,0,1,5
+Dorchester,006-001,U.S. Senator,,DEM,Angela Alsobrooks,9,1,1,3,4
+Dorchester,006-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Dorchester,006-001,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Dorchester,006-001,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Dorchester,006-001,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Dorchester,006-001,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Dorchester,006-001,U.S. Senator,,DEM,Joseph Perez,2,0,0,0,2
+Dorchester,006-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Dorchester,006-001,U.S. Senator,,DEM,David J. Trone,20,3,5,1,11
+Dorchester,006-001,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Dorchester,006-001,U.S. Congress,01,DEM,"Blane H. Miller, III",17,2,3,3,9
+Dorchester,006-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,8,2,2,1,3
+Dorchester,006-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),23,3,6,3,11
+Dorchester,006-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),21,2,6,3,10
+Dorchester,006-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),9,1,1,1,6
+Dorchester,006-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),24,3,6,3,12
+Dorchester,006-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),2,0,0,0,2
+Dorchester,006-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),20,2,6,3,9
+Dorchester,006-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),24,4,6,3,11
+Dorchester,006-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),17,2,5,3,7
+Dorchester,006-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),0,0,0,0,0
+Dorchester,007-001,President - Vice Pres,01,DEM,Joe Biden,98,15,56,5,22
+Dorchester,007-001,President - Vice Pres,01,DEM,Dean Phillips,0,0,0,0,0
+Dorchester,007-001,President - Vice Pres,01,DEM,Marianne Williamson,4,3,1,0,0
+Dorchester,007-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,12,1,4,0,7
+Dorchester,007-001,U.S. Senator,,DEM,Angela Alsobrooks,41,7,21,0,13
+Dorchester,007-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Dorchester,007-001,U.S. Senator,,DEM,Marcellus Crews,1,0,0,0,1
+Dorchester,007-001,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Dorchester,007-001,U.S. Senator,,DEM,Scottie J. Griffin,3,1,0,0,2
+Dorchester,007-001,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Dorchester,007-001,U.S. Senator,,DEM,Joseph Perez,1,1,0,0,0
+Dorchester,007-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Dorchester,007-001,U.S. Senator,,DEM,David J. Trone,62,7,37,5,13
+Dorchester,007-001,U.S. Senator,,DEM,Andrew Jaye Wildman,3,3,0,0,0
+Dorchester,007-001,U.S. Congress,01,DEM,"Blane H. Miller, III",56,9,35,4,8
+Dorchester,007-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,43,9,16,0,18
+Dorchester,007-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),84,13,47,5,19
+Dorchester,007-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),74,9,45,5,15
+Dorchester,007-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),17,5,4,0,8
+Dorchester,007-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),80,11,45,5,19
+Dorchester,007-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),13,5,3,0,5
+Dorchester,007-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),66,11,38,5,12
+Dorchester,007-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),90,8,52,5,25
+Dorchester,007-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),64,7,40,5,12
+Dorchester,007-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),8,2,1,0,5
+Dorchester,007-002,President - Vice Pres,01,DEM,Joe Biden,353,82,154,10,107
+Dorchester,007-002,President - Vice Pres,01,DEM,Dean Phillips,6,0,3,0,3
+Dorchester,007-002,President - Vice Pres,01,DEM,Marianne Williamson,7,0,3,0,4
+Dorchester,007-002,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,16,4,5,0,7
+Dorchester,007-002,U.S. Senator,,DEM,Angela Alsobrooks,175,33,74,5,63
+Dorchester,007-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",6,2,3,0,1
+Dorchester,007-002,U.S. Senator,,DEM,Marcellus Crews,5,1,3,0,1
+Dorchester,007-002,U.S. Senator,,DEM,Brian E. Frydenborg,5,0,4,0,1
+Dorchester,007-002,U.S. Senator,,DEM,Scottie J. Griffin,5,1,3,0,1
+Dorchester,007-002,U.S. Senator,,DEM,Robert K. Houton,5,1,3,0,1
+Dorchester,007-002,U.S. Senator,,DEM,Joseph Perez,3,2,0,0,1
+Dorchester,007-002,U.S. Senator,,DEM,Steven Henry Seuferer,1,0,0,0,1
+Dorchester,007-002,U.S. Senator,,DEM,David J. Trone,165,43,69,5,48
+Dorchester,007-002,U.S. Senator,,DEM,Andrew Jaye Wildman,4,0,1,0,3
+Dorchester,007-002,U.S. Congress,01,DEM,"Blane H. Miller, III",149,34,57,5,53
+Dorchester,007-002,U.S. Congress,01,DEM,Blessing T. Oluwadare,183,44,75,5,59
+Dorchester,007-002,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),259,66,111,7,75
+Dorchester,007-002,Democratic Delegates,01,DEM,Matthew Cody (Biden),207,54,94,4,55
+Dorchester,007-002,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),31,10,9,1,11
+Dorchester,007-002,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),232,65,100,5,62
+Dorchester,007-002,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),28,10,5,0,13
+Dorchester,007-002,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),194,50,90,5,49
+Dorchester,007-002,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),330,81,146,7,96
+Dorchester,007-002,Democratic Delegates,01,DEM,Jared Schablein (Biden),182,41,95,3,43
+Dorchester,007-002,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),11,3,2,1,5
+Dorchester,007-003,President - Vice Pres,01,DEM,Joe Biden,54,9,26,4,15
+Dorchester,007-003,President - Vice Pres,01,DEM,Dean Phillips,1,0,0,0,1
+Dorchester,007-003,President - Vice Pres,01,DEM,Marianne Williamson,0,0,0,0,0
+Dorchester,007-003,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,5,1,2,1,1
+Dorchester,007-003,U.S. Senator,,DEM,Angela Alsobrooks,12,1,3,0,8
+Dorchester,007-003,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Dorchester,007-003,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Dorchester,007-003,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Dorchester,007-003,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Dorchester,007-003,U.S. Senator,,DEM,Robert K. Houton,1,0,0,0,1
+Dorchester,007-003,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Dorchester,007-003,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Dorchester,007-003,U.S. Senator,,DEM,David J. Trone,45,8,24,5,8
+Dorchester,007-003,U.S. Senator,,DEM,Andrew Jaye Wildman,1,1,0,0,0
+Dorchester,007-003,U.S. Congress,01,DEM,"Blane H. Miller, III",37,5,13,5,14
+Dorchester,007-003,U.S. Congress,01,DEM,Blessing T. Oluwadare,13,5,7,0,1
+Dorchester,007-003,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),47,9,21,4,13
+Dorchester,007-003,Democratic Delegates,01,DEM,Matthew Cody (Biden),46,8,21,4,13
+Dorchester,007-003,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),3,1,1,0,1
+Dorchester,007-003,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),45,8,21,4,12
+Dorchester,007-003,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),3,1,0,0,2
+Dorchester,007-003,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),44,8,19,4,13
+Dorchester,007-003,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),48,9,22,4,13
+Dorchester,007-003,Democratic Delegates,01,DEM,Jared Schablein (Biden),40,6,20,3,11
+Dorchester,007-003,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),4,1,1,1,1
+Dorchester,007-004,President - Vice Pres,01,DEM,Joe Biden,48,8,22,5,13
+Dorchester,007-004,President - Vice Pres,01,DEM,Dean Phillips,1,0,0,0,1
+Dorchester,007-004,President - Vice Pres,01,DEM,Marianne Williamson,1,0,0,1,0
+Dorchester,007-004,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,3,1,0,0,2
+Dorchester,007-004,U.S. Senator,,DEM,Angela Alsobrooks,17,2,7,3,5
+Dorchester,007-004,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Dorchester,007-004,U.S. Senator,,DEM,Marcellus Crews,2,0,2,0,0
+Dorchester,007-004,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Dorchester,007-004,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Dorchester,007-004,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Dorchester,007-004,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Dorchester,007-004,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Dorchester,007-004,U.S. Senator,,DEM,David J. Trone,31,5,13,3,10
+Dorchester,007-004,U.S. Senator,,DEM,Andrew Jaye Wildman,2,2,0,0,0
+Dorchester,007-004,U.S. Congress,01,DEM,"Blane H. Miller, III",20,4,7,2,7
+Dorchester,007-004,U.S. Congress,01,DEM,Blessing T. Oluwadare,26,5,11,4,6
+Dorchester,007-004,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),42,9,20,6,7
+Dorchester,007-004,Democratic Delegates,01,DEM,Matthew Cody (Biden),29,6,10,5,8
+Dorchester,007-004,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),6,0,3,0,3
+Dorchester,007-004,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),37,7,17,5,8
+Dorchester,007-004,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),6,1,3,0,2
+Dorchester,007-004,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),24,5,10,5,4
+Dorchester,007-004,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),43,7,19,5,12
+Dorchester,007-004,Democratic Delegates,01,DEM,Jared Schablein (Biden),21,5,9,5,2
+Dorchester,007-004,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),6,1,2,0,3
+Dorchester,007-005,President - Vice Pres,01,DEM,Joe Biden,20,4,9,5,2
+Dorchester,007-005,President - Vice Pres,01,DEM,Dean Phillips,0,0,0,0,0
+Dorchester,007-005,President - Vice Pres,01,DEM,Marianne Williamson,1,0,0,0,1
+Dorchester,007-005,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,2,0,2,0,0
+Dorchester,007-005,U.S. Senator,,DEM,Angela Alsobrooks,4,2,0,0,2
+Dorchester,007-005,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",3,0,1,2,0
+Dorchester,007-005,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Dorchester,007-005,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Dorchester,007-005,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Dorchester,007-005,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Dorchester,007-005,U.S. Senator,,DEM,Joseph Perez,1,1,0,0,0
+Dorchester,007-005,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Dorchester,007-005,U.S. Senator,,DEM,David J. Trone,16,1,10,3,2
+Dorchester,007-005,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Dorchester,007-005,U.S. Congress,01,DEM,"Blane H. Miller, III",9,1,5,1,2
+Dorchester,007-005,U.S. Congress,01,DEM,Blessing T. Oluwadare,8,3,1,3,1
+Dorchester,007-005,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),12,4,4,3,1
+Dorchester,007-005,Democratic Delegates,01,DEM,Matthew Cody (Biden),9,3,3,3,0
+Dorchester,007-005,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),2,1,0,0,1
+Dorchester,007-005,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),11,4,3,3,1
+Dorchester,007-005,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),3,1,1,0,1
+Dorchester,007-005,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),5,3,1,1,0
+Dorchester,007-005,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),21,4,9,4,4
+Dorchester,007-005,Democratic Delegates,01,DEM,Jared Schablein (Biden),6,3,2,1,0
+Dorchester,007-005,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),1,0,0,0,1
+Dorchester,007-006,President - Vice Pres,01,DEM,Joe Biden,323,63,158,7,95
+Dorchester,007-006,President - Vice Pres,01,DEM,Dean Phillips,4,1,1,0,2
+Dorchester,007-006,President - Vice Pres,01,DEM,Marianne Williamson,7,1,2,0,4
+Dorchester,007-006,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,35,2,17,3,13
+Dorchester,007-006,U.S. Senator,,DEM,Angela Alsobrooks,125,18,52,3,52
+Dorchester,007-006,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",2,0,1,0,1
+Dorchester,007-006,U.S. Senator,,DEM,Marcellus Crews,4,0,2,0,2
+Dorchester,007-006,U.S. Senator,,DEM,Brian E. Frydenborg,7,1,4,1,1
+Dorchester,007-006,U.S. Senator,,DEM,Scottie J. Griffin,2,1,1,0,0
+Dorchester,007-006,U.S. Senator,,DEM,Robert K. Houton,4,0,2,0,2
+Dorchester,007-006,U.S. Senator,,DEM,Joseph Perez,3,0,2,0,1
+Dorchester,007-006,U.S. Senator,,DEM,Steven Henry Seuferer,1,0,0,0,1
+Dorchester,007-006,U.S. Senator,,DEM,David J. Trone,210,44,109,5,52
+Dorchester,007-006,U.S. Senator,,DEM,Andrew Jaye Wildman,3,0,2,0,1
+Dorchester,007-006,U.S. Congress,01,DEM,"Blane H. Miller, III",196,37,96,6,57
+Dorchester,007-006,U.S. Congress,01,DEM,Blessing T. Oluwadare,116,17,48,4,47
+Dorchester,007-006,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),304,58,146,7,93
+Dorchester,007-006,Democratic Delegates,01,DEM,Matthew Cody (Biden),273,54,131,5,83
+Dorchester,007-006,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),39,6,13,3,17
+Dorchester,007-006,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),292,57,140,7,88
+Dorchester,007-006,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),36,5,13,2,16
+Dorchester,007-006,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),255,50,123,5,77
+Dorchester,007-006,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),298,55,146,9,88
+Dorchester,007-006,Democratic Delegates,01,DEM,Jared Schablein (Biden),244,49,123,6,66
+Dorchester,007-006,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),27,6,8,2,11
+Dorchester,007-007,President - Vice Pres,01,DEM,Joe Biden,70,12,38,4,16
+Dorchester,007-007,President - Vice Pres,01,DEM,Dean Phillips,4,0,4,0,0
+Dorchester,007-007,President - Vice Pres,01,DEM,Marianne Williamson,0,0,0,0,0
+Dorchester,007-007,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,2,1,0,1,0
+Dorchester,007-007,U.S. Senator,,DEM,Angela Alsobrooks,33,6,17,1,9
+Dorchester,007-007,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Dorchester,007-007,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Dorchester,007-007,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Dorchester,007-007,U.S. Senator,,DEM,Scottie J. Griffin,2,0,2,0,0
+Dorchester,007-007,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Dorchester,007-007,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Dorchester,007-007,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Dorchester,007-007,U.S. Senator,,DEM,David J. Trone,39,7,20,5,7
+Dorchester,007-007,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,1,0,0
+Dorchester,007-007,U.S. Congress,01,DEM,"Blane H. Miller, III",32,3,21,2,6
+Dorchester,007-007,U.S. Congress,01,DEM,Blessing T. Oluwadare,37,9,15,4,9
+Dorchester,007-007,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),56,8,31,4,13
+Dorchester,007-007,Democratic Delegates,01,DEM,Matthew Cody (Biden),48,7,26,4,11
+Dorchester,007-007,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),4,2,2,0,0
+Dorchester,007-007,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),50,6,28,4,12
+Dorchester,007-007,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),7,3,3,0,1
+Dorchester,007-007,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),46,6,25,4,11
+Dorchester,007-007,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),68,11,36,6,15
+Dorchester,007-007,Democratic Delegates,01,DEM,Jared Schablein (Biden),45,6,25,4,10
+Dorchester,007-007,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),6,2,3,1,0
+Dorchester,007-008,President - Vice Pres,01,DEM,Joe Biden,66,8,26,6,26
+Dorchester,007-008,President - Vice Pres,01,DEM,Dean Phillips,0,0,0,0,0
+Dorchester,007-008,President - Vice Pres,01,DEM,Marianne Williamson,3,2,1,0,0
+Dorchester,007-008,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,6,2,3,1,0
+Dorchester,007-008,U.S. Senator,,DEM,Angela Alsobrooks,36,4,12,0,20
+Dorchester,007-008,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",3,0,2,0,1
+Dorchester,007-008,U.S. Senator,,DEM,Marcellus Crews,1,1,0,0,0
+Dorchester,007-008,U.S. Senator,,DEM,Brian E. Frydenborg,1,1,0,0,0
+Dorchester,007-008,U.S. Senator,,DEM,Scottie J. Griffin,1,1,0,0,0
+Dorchester,007-008,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Dorchester,007-008,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Dorchester,007-008,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Dorchester,007-008,U.S. Senator,,DEM,David J. Trone,32,5,15,7,5
+Dorchester,007-008,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,1,0,0
+Dorchester,007-008,U.S. Congress,01,DEM,"Blane H. Miller, III",30,5,12,2,11
+Dorchester,007-008,U.S. Congress,01,DEM,Blessing T. Oluwadare,34,6,11,4,13
+Dorchester,007-008,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),55,8,24,4,19
+Dorchester,007-008,Democratic Delegates,01,DEM,Matthew Cody (Biden),41,5,16,5,15
+Dorchester,007-008,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),6,3,2,1,0
+Dorchester,007-008,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),47,8,21,4,14
+Dorchester,007-008,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),6,1,3,1,1
+Dorchester,007-008,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),34,4,17,3,10
+Dorchester,007-008,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),69,9,29,7,24
+Dorchester,007-008,Democratic Delegates,01,DEM,Jared Schablein (Biden),37,5,18,3,11
+Dorchester,007-008,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),6,3,2,1,0
+Dorchester,007-009,President - Vice Pres,01,DEM,Joe Biden,63,15,19,4,25
+Dorchester,007-009,President - Vice Pres,01,DEM,Dean Phillips,2,2,0,0,0
+Dorchester,007-009,President - Vice Pres,01,DEM,Marianne Williamson,4,2,2,0,0
+Dorchester,007-009,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,3,0,2,1,0
+Dorchester,007-009,U.S. Senator,,DEM,Angela Alsobrooks,25,2,7,2,14
+Dorchester,007-009,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",2,0,1,0,1
+Dorchester,007-009,U.S. Senator,,DEM,Marcellus Crews,1,0,1,0,0
+Dorchester,007-009,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Dorchester,007-009,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Dorchester,007-009,U.S. Senator,,DEM,Robert K. Houton,1,0,1,0,0
+Dorchester,007-009,U.S. Senator,,DEM,Joseph Perez,1,1,0,0,0
+Dorchester,007-009,U.S. Senator,,DEM,Steven Henry Seuferer,2,0,1,0,1
+Dorchester,007-009,U.S. Senator,,DEM,David J. Trone,36,16,11,2,7
+Dorchester,007-009,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,0,0,1
+Dorchester,007-009,U.S. Congress,01,DEM,"Blane H. Miller, III",28,10,7,4,7
+Dorchester,007-009,U.S. Congress,01,DEM,Blessing T. Oluwadare,35,7,11,1,16
+Dorchester,007-009,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),50,12,15,3,20
+Dorchester,007-009,Democratic Delegates,01,DEM,Matthew Cody (Biden),42,12,14,2,14
+Dorchester,007-009,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),7,3,3,1,0
+Dorchester,007-009,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),43,11,13,2,17
+Dorchester,007-009,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),10,3,3,0,4
+Dorchester,007-009,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),36,10,11,2,13
+Dorchester,007-009,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),59,14,20,5,20
+Dorchester,007-009,Democratic Delegates,01,DEM,Jared Schablein (Biden),35,10,12,2,11
+Dorchester,007-009,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),6,2,3,0,1
+Dorchester,007-010,President - Vice Pres,01,DEM,Joe Biden,27,0,10,5,12
+Dorchester,007-010,President - Vice Pres,01,DEM,Dean Phillips,0,0,0,0,0
+Dorchester,007-010,President - Vice Pres,01,DEM,Marianne Williamson,1,0,0,0,1
+Dorchester,007-010,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,2,0,0,0,2
+Dorchester,007-010,U.S. Senator,,DEM,Angela Alsobrooks,13,0,4,1,8
+Dorchester,007-010,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,0,1,0
+Dorchester,007-010,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Dorchester,007-010,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Dorchester,007-010,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Dorchester,007-010,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Dorchester,007-010,U.S. Senator,,DEM,Joseph Perez,1,0,0,1,0
+Dorchester,007-010,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Dorchester,007-010,U.S. Senator,,DEM,David J. Trone,15,0,6,2,7
+Dorchester,007-010,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Dorchester,007-010,U.S. Congress,01,DEM,"Blane H. Miller, III",14,0,5,3,6
+Dorchester,007-010,U.S. Congress,01,DEM,Blessing T. Oluwadare,12,0,1,2,9
+Dorchester,007-010,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),20,0,5,3,12
+Dorchester,007-010,Democratic Delegates,01,DEM,Matthew Cody (Biden),19,0,5,3,11
+Dorchester,007-010,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),1,0,0,0,1
+Dorchester,007-010,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),19,0,5,3,11
+Dorchester,007-010,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),2,0,0,0,2
+Dorchester,007-010,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),20,0,5,3,12
+Dorchester,007-010,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),27,0,10,5,12
+Dorchester,007-010,Democratic Delegates,01,DEM,Jared Schablein (Biden),15,0,4,3,8
+Dorchester,007-010,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),2,0,0,0,2
+Dorchester,007-011,President - Vice Pres,01,DEM,Joe Biden,11,1,4,6,0
+Dorchester,007-011,President - Vice Pres,01,DEM,Dean Phillips,0,0,0,0,0
+Dorchester,007-011,President - Vice Pres,01,DEM,Marianne Williamson,0,0,0,0,0
+Dorchester,007-011,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,0,0,0,0,0
+Dorchester,007-011,U.S. Senator,,DEM,Angela Alsobrooks,2,1,1,0,0
+Dorchester,007-011,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Dorchester,007-011,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Dorchester,007-011,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Dorchester,007-011,U.S. Senator,,DEM,Scottie J. Griffin,1,0,0,1,0
+Dorchester,007-011,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Dorchester,007-011,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Dorchester,007-011,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Dorchester,007-011,U.S. Senator,,DEM,David J. Trone,8,0,3,5,0
+Dorchester,007-011,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Dorchester,007-011,U.S. Congress,01,DEM,"Blane H. Miller, III",5,0,2,3,0
+Dorchester,007-011,U.S. Congress,01,DEM,Blessing T. Oluwadare,3,1,0,2,0
+Dorchester,007-011,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),10,0,4,6,0
+Dorchester,007-011,Democratic Delegates,01,DEM,Matthew Cody (Biden),10,0,4,6,0
+Dorchester,007-011,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),0,0,0,0,0
+Dorchester,007-011,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),10,0,4,6,0
+Dorchester,007-011,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),1,0,0,1,0
+Dorchester,007-011,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),10,0,4,6,0
+Dorchester,007-011,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),11,1,4,6,0
+Dorchester,007-011,Democratic Delegates,01,DEM,Jared Schablein (Biden),9,0,4,5,0
+Dorchester,007-011,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),0,0,0,0,0
+Dorchester,007-012,President - Vice Pres,01,DEM,Joe Biden,0,0,0,0,0
+Dorchester,007-012,President - Vice Pres,01,DEM,Dean Phillips,0,0,0,0,0
+Dorchester,007-012,President - Vice Pres,01,DEM,Marianne Williamson,0,0,0,0,0
+Dorchester,007-012,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,0,0,0,0,0
+Dorchester,007-012,U.S. Senator,,DEM,Angela Alsobrooks,0,0,0,0,0
+Dorchester,007-012,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Dorchester,007-012,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Dorchester,007-012,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Dorchester,007-012,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Dorchester,007-012,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Dorchester,007-012,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Dorchester,007-012,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Dorchester,007-012,U.S. Senator,,DEM,David J. Trone,0,0,0,0,0
+Dorchester,007-012,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Dorchester,007-012,U.S. Congress,01,DEM,"Blane H. Miller, III",0,0,0,0,0
+Dorchester,007-012,U.S. Congress,01,DEM,Blessing T. Oluwadare,0,0,0,0,0
+Dorchester,007-012,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),0,0,0,0,0
+Dorchester,007-012,Democratic Delegates,01,DEM,Matthew Cody (Biden),0,0,0,0,0
+Dorchester,007-012,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),0,0,0,0,0
+Dorchester,007-012,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),0,0,0,0,0
+Dorchester,007-012,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),0,0,0,0,0
+Dorchester,007-012,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),0,0,0,0,0
+Dorchester,007-012,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),0,0,0,0,0
+Dorchester,007-012,Democratic Delegates,01,DEM,Jared Schablein (Biden),0,0,0,0,0
+Dorchester,007-012,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),0,0,0,0,0
+Dorchester,008-001,President - Vice Pres,01,DEM,Joe Biden,73,8,29,7,29
+Dorchester,008-001,President - Vice Pres,01,DEM,Dean Phillips,1,0,1,0,0
+Dorchester,008-001,President - Vice Pres,01,DEM,Marianne Williamson,1,0,0,0,1
+Dorchester,008-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,5,0,1,0,4
+Dorchester,008-001,U.S. Senator,,DEM,Angela Alsobrooks,27,1,12,2,12
+Dorchester,008-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Dorchester,008-001,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Dorchester,008-001,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,1,0,0
+Dorchester,008-001,U.S. Senator,,DEM,Scottie J. Griffin,2,0,1,0,1
+Dorchester,008-001,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Dorchester,008-001,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Dorchester,008-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Dorchester,008-001,U.S. Senator,,DEM,David J. Trone,44,6,16,3,19
+Dorchester,008-001,U.S. Senator,,DEM,Andrew Jaye Wildman,2,1,0,0,1
+Dorchester,008-001,U.S. Congress,01,DEM,"Blane H. Miller, III",52,7,18,5,22
+Dorchester,008-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,18,0,9,0,9
+Dorchester,008-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),68,7,27,7,27
+Dorchester,008-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),64,7,24,7,26
+Dorchester,008-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),11,1,3,2,5
+Dorchester,008-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),65,7,27,7,24
+Dorchester,008-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),7,0,2,1,4
+Dorchester,008-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),58,8,22,5,23
+Dorchester,008-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),65,6,26,7,26
+Dorchester,008-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),54,7,23,6,18
+Dorchester,008-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),5,0,2,0,3
+Dorchester,009-001,President - Vice Pres,01,DEM,Joe Biden,36,4,11,5,16
+Dorchester,009-001,President - Vice Pres,01,DEM,Dean Phillips,2,1,1,0,0
+Dorchester,009-001,President - Vice Pres,01,DEM,Marianne Williamson,1,1,0,0,0
+Dorchester,009-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,3,1,0,0,2
+Dorchester,009-001,U.S. Senator,,DEM,Angela Alsobrooks,7,1,3,0,3
+Dorchester,009-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,1,0,0,0
+Dorchester,009-001,U.S. Senator,,DEM,Marcellus Crews,2,0,2,0,0
+Dorchester,009-001,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Dorchester,009-001,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Dorchester,009-001,U.S. Senator,,DEM,Robert K. Houton,1,1,0,0,0
+Dorchester,009-001,U.S. Senator,,DEM,Joseph Perez,1,0,0,0,1
+Dorchester,009-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Dorchester,009-001,U.S. Senator,,DEM,David J. Trone,28,4,6,5,13
+Dorchester,009-001,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Dorchester,009-001,U.S. Congress,01,DEM,"Blane H. Miller, III",21,5,6,0,10
+Dorchester,009-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,12,1,2,3,6
+Dorchester,009-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),33,4,12,4,13
+Dorchester,009-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),34,5,11,3,15
+Dorchester,009-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),6,4,0,0,2
+Dorchester,009-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),33,5,11,4,13
+Dorchester,009-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),3,3,0,0,0
+Dorchester,009-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),32,5,10,3,14
+Dorchester,009-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),33,4,12,4,13
+Dorchester,009-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),29,4,11,3,11
+Dorchester,009-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),2,2,0,0,0
+Dorchester,010-001,President - Vice Pres,01,DEM,Joe Biden,12,2,2,5,3
+Dorchester,010-001,President - Vice Pres,01,DEM,Dean Phillips,0,0,0,0,0
+Dorchester,010-001,President - Vice Pres,01,DEM,Marianne Williamson,0,0,0,0,0
+Dorchester,010-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,4,0,3,0,1
+Dorchester,010-001,U.S. Senator,,DEM,Angela Alsobrooks,0,0,0,0,0
+Dorchester,010-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Dorchester,010-001,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Dorchester,010-001,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Dorchester,010-001,U.S. Senator,,DEM,Scottie J. Griffin,1,0,0,0,1
+Dorchester,010-001,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Dorchester,010-001,U.S. Senator,,DEM,Joseph Perez,1,0,0,1,0
+Dorchester,010-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Dorchester,010-001,U.S. Senator,,DEM,David J. Trone,13,2,5,3,3
+Dorchester,010-001,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Dorchester,010-001,U.S. Congress,01,DEM,"Blane H. Miller, III",6,2,0,2,2
+Dorchester,010-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,4,0,1,2,1
+Dorchester,010-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),13,2,4,4,3
+Dorchester,010-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),9,2,2,3,2
+Dorchester,010-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),2,0,1,0,1
+Dorchester,010-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),10,2,1,4,3
+Dorchester,010-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),1,0,1,0,0
+Dorchester,010-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),10,2,1,4,3
+Dorchester,010-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),10,2,2,3,3
+Dorchester,010-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),10,2,1,4,3
+Dorchester,010-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),1,0,1,0,0
+Dorchester,011-001,President - Vice Pres,01,DEM,Joe Biden,2,1,0,0,1
+Dorchester,011-001,President - Vice Pres,01,DEM,Dean Phillips,0,0,0,0,0
+Dorchester,011-001,President - Vice Pres,01,DEM,Marianne Williamson,0,0,0,0,0
+Dorchester,011-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,1,0,0,0,1
+Dorchester,011-001,U.S. Senator,,DEM,Angela Alsobrooks,0,0,0,0,0
+Dorchester,011-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Dorchester,011-001,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Dorchester,011-001,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Dorchester,011-001,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Dorchester,011-001,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Dorchester,011-001,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Dorchester,011-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Dorchester,011-001,U.S. Senator,,DEM,David J. Trone,3,1,0,0,2
+Dorchester,011-001,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Dorchester,011-001,U.S. Congress,01,DEM,"Blane H. Miller, III",1,1,0,0,0
+Dorchester,011-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,1,0,0,0,1
+Dorchester,011-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),2,1,0,0,1
+Dorchester,011-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),2,1,0,0,1
+Dorchester,011-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),0,0,0,0,0
+Dorchester,011-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),2,1,0,0,1
+Dorchester,011-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),1,0,0,0,1
+Dorchester,011-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),1,1,0,0,0
+Dorchester,011-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),2,1,0,0,1
+Dorchester,011-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),2,1,0,0,1
+Dorchester,011-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),0,0,0,0,0
+Dorchester,012-001,President - Vice Pres,01,DEM,Joe Biden,13,1,3,5,4
+Dorchester,012-001,President - Vice Pres,01,DEM,Dean Phillips,2,0,2,0,0
+Dorchester,012-001,President - Vice Pres,01,DEM,Marianne Williamson,1,0,1,0,0
+Dorchester,012-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,0,0,0,0,0
+Dorchester,012-001,U.S. Senator,,DEM,Angela Alsobrooks,5,0,0,4,1
+Dorchester,012-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,0,0,1
+Dorchester,012-001,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Dorchester,012-001,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Dorchester,012-001,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Dorchester,012-001,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Dorchester,012-001,U.S. Senator,,DEM,Joseph Perez,2,0,2,0,0
+Dorchester,012-001,U.S. Senator,,DEM,Steven Henry Seuferer,1,0,1,0,0
+Dorchester,012-001,U.S. Senator,,DEM,David J. Trone,8,1,3,1,3
+Dorchester,012-001,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Dorchester,012-001,U.S. Congress,01,DEM,"Blane H. Miller, III",10,1,5,1,3
+Dorchester,012-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,5,0,0,4,1
+Dorchester,012-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),12,0,4,5,3
+Dorchester,012-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),11,1,5,4,1
+Dorchester,012-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),4,0,3,1,0
+Dorchester,012-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),13,0,6,4,3
+Dorchester,012-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),3,0,3,0,0
+Dorchester,012-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),6,1,2,2,1
+Dorchester,012-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),13,0,5,5,3
+Dorchester,012-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),7,1,2,3,1
+Dorchester,012-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),3,0,3,0,0
+Dorchester,012-002,President - Vice Pres,01,DEM,Joe Biden,39,0,24,6,9
+Dorchester,012-002,President - Vice Pres,01,DEM,Dean Phillips,0,0,0,0,0
+Dorchester,012-002,President - Vice Pres,01,DEM,Marianne Williamson,1,0,1,0,0
+Dorchester,012-002,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,0,0,0,0,0
+Dorchester,012-002,U.S. Senator,,DEM,Angela Alsobrooks,21,0,11,5,5
+Dorchester,012-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Dorchester,012-002,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Dorchester,012-002,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Dorchester,012-002,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Dorchester,012-002,U.S. Senator,,DEM,Robert K. Houton,1,0,1,0,0
+Dorchester,012-002,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Dorchester,012-002,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Dorchester,012-002,U.S. Senator,,DEM,David J. Trone,15,0,11,0,4
+Dorchester,012-002,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Dorchester,012-002,U.S. Congress,01,DEM,"Blane H. Miller, III",14,0,9,1,4
+Dorchester,012-002,U.S. Congress,01,DEM,Blessing T. Oluwadare,21,0,15,3,3
+Dorchester,012-002,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),26,0,15,5,6
+Dorchester,012-002,Democratic Delegates,01,DEM,Matthew Cody (Biden),23,0,12,5,6
+Dorchester,012-002,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),0,0,0,0,0
+Dorchester,012-002,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),26,0,16,4,6
+Dorchester,012-002,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),4,0,3,0,1
+Dorchester,012-002,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),24,0,15,4,5
+Dorchester,012-002,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),39,0,25,6,8
+Dorchester,012-002,Democratic Delegates,01,DEM,Jared Schablein (Biden),23,0,15,4,4
+Dorchester,012-002,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),3,0,3,0,0
+Dorchester,013-001,President - Vice Pres,01,DEM,Joe Biden,9,1,0,2,6
+Dorchester,013-001,President - Vice Pres,01,DEM,Dean Phillips,0,0,0,0,0
+Dorchester,013-001,President - Vice Pres,01,DEM,Marianne Williamson,0,0,0,0,0
+Dorchester,013-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,3,1,0,1,1
+Dorchester,013-001,U.S. Senator,,DEM,Angela Alsobrooks,0,0,0,0,0
+Dorchester,013-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Dorchester,013-001,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Dorchester,013-001,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Dorchester,013-001,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Dorchester,013-001,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Dorchester,013-001,U.S. Senator,,DEM,Joseph Perez,2,2,0,0,0
+Dorchester,013-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Dorchester,013-001,U.S. Senator,,DEM,David J. Trone,9,0,0,2,7
+Dorchester,013-001,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Dorchester,013-001,U.S. Congress,01,DEM,"Blane H. Miller, III",7,2,0,2,3
+Dorchester,013-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,3,0,0,0,3
+Dorchester,013-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),7,2,0,2,3
+Dorchester,013-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),4,1,0,1,2
+Dorchester,013-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),2,1,0,0,1
+Dorchester,013-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),3,1,0,1,1
+Dorchester,013-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),4,1,0,0,3
+Dorchester,013-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),3,1,0,1,1
+Dorchester,013-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),8,1,0,2,5
+Dorchester,013-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),4,1,0,1,2
+Dorchester,013-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),2,1,0,0,1
+Dorchester,013-002,President - Vice Pres,01,DEM,Joe Biden,18,1,8,5,4
+Dorchester,013-002,President - Vice Pres,01,DEM,Dean Phillips,1,0,0,0,1
+Dorchester,013-002,President - Vice Pres,01,DEM,Marianne Williamson,1,0,0,0,1
+Dorchester,013-002,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,2,0,1,0,1
+Dorchester,013-002,U.S. Senator,,DEM,Angela Alsobrooks,4,0,2,0,2
+Dorchester,013-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Dorchester,013-002,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Dorchester,013-002,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Dorchester,013-002,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Dorchester,013-002,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Dorchester,013-002,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Dorchester,013-002,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Dorchester,013-002,U.S. Senator,,DEM,David J. Trone,16,1,5,5,5
+Dorchester,013-002,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Dorchester,013-002,U.S. Congress,01,DEM,"Blane H. Miller, III",7,0,1,3,3
+Dorchester,013-002,U.S. Congress,01,DEM,Blessing T. Oluwadare,11,1,4,2,4
+Dorchester,013-002,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),16,1,6,5,4
+Dorchester,013-002,Democratic Delegates,01,DEM,Matthew Cody (Biden),16,1,7,4,4
+Dorchester,013-002,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),4,0,0,1,3
+Dorchester,013-002,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),17,1,7,4,5
+Dorchester,013-002,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),3,0,0,0,3
+Dorchester,013-002,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),12,1,6,2,3
+Dorchester,013-002,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),17,1,8,5,3
+Dorchester,013-002,Democratic Delegates,01,DEM,Jared Schablein (Biden),11,1,5,2,3
+Dorchester,013-002,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),3,0,1,0,2
+Dorchester,014-001,President - Vice Pres,01,DEM,Joe Biden,106,20,56,6,24
+Dorchester,014-001,President - Vice Pres,01,DEM,Dean Phillips,2,1,1,0,0
+Dorchester,014-001,President - Vice Pres,01,DEM,Marianne Williamson,3,0,0,0,3
+Dorchester,014-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,16,4,7,0,5
+Dorchester,014-001,U.S. Senator,,DEM,Angela Alsobrooks,31,5,17,0,9
+Dorchester,014-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Dorchester,014-001,U.S. Senator,,DEM,Marcellus Crews,3,2,1,0,0
+Dorchester,014-001,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Dorchester,014-001,U.S. Senator,,DEM,Scottie J. Griffin,6,1,4,0,1
+Dorchester,014-001,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Dorchester,014-001,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Dorchester,014-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Dorchester,014-001,U.S. Senator,,DEM,David J. Trone,82,17,38,6,21
+Dorchester,014-001,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,0,0,1
+Dorchester,014-001,U.S. Congress,01,DEM,"Blane H. Miller, III",75,14,40,1,20
+Dorchester,014-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,23,8,7,1,7
+Dorchester,014-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),88,19,46,3,20
+Dorchester,014-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),78,18,41,2,17
+Dorchester,014-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),16,5,4,0,7
+Dorchester,014-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),84,17,46,2,19
+Dorchester,014-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),12,5,1,0,6
+Dorchester,014-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),73,15,39,2,17
+Dorchester,014-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),94,20,46,4,24
+Dorchester,014-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),67,14,37,2,14
+Dorchester,014-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),7,2,2,0,3
+Dorchester,014-002,President - Vice Pres,01,DEM,Joe Biden,6,2,4,0,0
+Dorchester,014-002,President - Vice Pres,01,DEM,Dean Phillips,0,0,0,0,0
+Dorchester,014-002,President - Vice Pres,01,DEM,Marianne Williamson,0,0,0,0,0
+Dorchester,014-002,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,1,0,0,0,1
+Dorchester,014-002,U.S. Senator,,DEM,Angela Alsobrooks,2,0,2,0,0
+Dorchester,014-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Dorchester,014-002,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Dorchester,014-002,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Dorchester,014-002,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Dorchester,014-002,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Dorchester,014-002,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Dorchester,014-002,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Dorchester,014-002,U.S. Senator,,DEM,David J. Trone,5,2,2,0,1
+Dorchester,014-002,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Dorchester,014-002,U.S. Congress,01,DEM,"Blane H. Miller, III",1,1,0,0,0
+Dorchester,014-002,U.S. Congress,01,DEM,Blessing T. Oluwadare,4,1,3,0,0
+Dorchester,014-002,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),3,2,1,0,0
+Dorchester,014-002,Democratic Delegates,01,DEM,Matthew Cody (Biden),3,2,1,0,0
+Dorchester,014-002,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),0,0,0,0,0
+Dorchester,014-002,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),2,2,0,0,0
+Dorchester,014-002,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),0,0,0,0,0
+Dorchester,014-002,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),2,2,0,0,0
+Dorchester,014-002,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),7,2,4,0,1
+Dorchester,014-002,Democratic Delegates,01,DEM,Jared Schablein (Biden),2,2,0,0,0
+Dorchester,014-002,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),0,0,0,0,0
+Dorchester,014-003,President - Vice Pres,01,DEM,Joe Biden,17,8,5,0,4
+Dorchester,014-003,President - Vice Pres,01,DEM,Dean Phillips,0,0,0,0,0
+Dorchester,014-003,President - Vice Pres,01,DEM,Marianne Williamson,1,1,0,0,0
+Dorchester,014-003,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,3,1,0,0,2
+Dorchester,014-003,U.S. Senator,,DEM,Angela Alsobrooks,6,3,1,0,2
+Dorchester,014-003,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,1,0,0
+Dorchester,014-003,U.S. Senator,,DEM,Marcellus Crews,1,0,1,0,0
+Dorchester,014-003,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Dorchester,014-003,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Dorchester,014-003,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Dorchester,014-003,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Dorchester,014-003,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Dorchester,014-003,U.S. Senator,,DEM,David J. Trone,12,6,2,0,4
+Dorchester,014-003,U.S. Senator,,DEM,Andrew Jaye Wildman,1,1,0,0,0
+Dorchester,014-003,U.S. Congress,01,DEM,"Blane H. Miller, III",12,4,2,0,6
+Dorchester,014-003,U.S. Congress,01,DEM,Blessing T. Oluwadare,7,5,2,0,0
+Dorchester,014-003,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),13,6,3,0,4
+Dorchester,014-003,Democratic Delegates,01,DEM,Matthew Cody (Biden),9,2,4,0,3
+Dorchester,014-003,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),4,2,0,0,2
+Dorchester,014-003,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),10,4,4,0,2
+Dorchester,014-003,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),5,3,0,0,2
+Dorchester,014-003,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),6,0,4,0,2
+Dorchester,014-003,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),14,7,4,0,3
+Dorchester,014-003,Democratic Delegates,01,DEM,Jared Schablein (Biden),7,1,4,0,2
+Dorchester,014-003,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),2,1,0,0,1
+Dorchester,014-004,President - Vice Pres,01,DEM,Joe Biden,8,3,3,0,2
+Dorchester,014-004,President - Vice Pres,01,DEM,Dean Phillips,0,0,0,0,0
+Dorchester,014-004,President - Vice Pres,01,DEM,Marianne Williamson,0,0,0,0,0
+Dorchester,014-004,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,1,0,1,0,0
+Dorchester,014-004,U.S. Senator,,DEM,Angela Alsobrooks,3,2,1,0,0
+Dorchester,014-004,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,1,0,0
+Dorchester,014-004,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Dorchester,014-004,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Dorchester,014-004,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Dorchester,014-004,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Dorchester,014-004,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Dorchester,014-004,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Dorchester,014-004,U.S. Senator,,DEM,David J. Trone,5,1,2,0,2
+Dorchester,014-004,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Dorchester,014-004,U.S. Congress,01,DEM,"Blane H. Miller, III",4,2,1,0,1
+Dorchester,014-004,U.S. Congress,01,DEM,Blessing T. Oluwadare,5,1,3,0,1
+Dorchester,014-004,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),6,2,2,0,2
+Dorchester,014-004,Democratic Delegates,01,DEM,Matthew Cody (Biden),8,3,3,0,2
+Dorchester,014-004,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),2,1,1,0,0
+Dorchester,014-004,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),8,3,3,0,2
+Dorchester,014-004,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),0,0,0,0,0
+Dorchester,014-004,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),7,2,3,0,2
+Dorchester,014-004,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),8,3,3,0,2
+Dorchester,014-004,Democratic Delegates,01,DEM,Jared Schablein (Biden),7,3,3,0,1
+Dorchester,014-004,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),1,1,0,0,0
+Dorchester,015-001,President - Vice Pres,01,DEM,Joe Biden,69,11,31,7,20
+Dorchester,015-001,President - Vice Pres,01,DEM,Dean Phillips,1,0,1,0,0
+Dorchester,015-001,President - Vice Pres,01,DEM,Marianne Williamson,3,0,1,1,1
+Dorchester,015-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,3,0,1,0,2
+Dorchester,015-001,U.S. Senator,,DEM,Angela Alsobrooks,19,1,6,3,9
+Dorchester,015-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,0,0,1
+Dorchester,015-001,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Dorchester,015-001,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Dorchester,015-001,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Dorchester,015-001,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Dorchester,015-001,U.S. Senator,,DEM,Joseph Perez,1,0,1,0,0
+Dorchester,015-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Dorchester,015-001,U.S. Senator,,DEM,David J. Trone,53,10,25,5,13
+Dorchester,015-001,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Dorchester,015-001,U.S. Congress,01,DEM,"Blane H. Miller, III",35,7,11,6,11
+Dorchester,015-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,34,4,16,2,12
+Dorchester,015-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),62,10,29,6,17
+Dorchester,015-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),56,9,23,6,18
+Dorchester,015-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),7,1,2,0,4
+Dorchester,015-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),60,9,27,8,16
+Dorchester,015-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),6,2,3,0,1
+Dorchester,015-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),54,10,21,6,17
+Dorchester,015-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),68,10,31,7,20
+Dorchester,015-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),48,8,21,7,12
+Dorchester,015-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),2,0,1,0,1
+Dorchester,015-002,President - Vice Pres,01,DEM,Joe Biden,3,0,0,3,0
+Dorchester,015-002,President - Vice Pres,01,DEM,Dean Phillips,0,0,0,0,0
+Dorchester,015-002,President - Vice Pres,01,DEM,Marianne Williamson,0,0,0,0,0
+Dorchester,015-002,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,3,1,0,2,0
+Dorchester,015-002,U.S. Senator,,DEM,Angela Alsobrooks,1,0,0,1,0
+Dorchester,015-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Dorchester,015-002,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Dorchester,015-002,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Dorchester,015-002,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Dorchester,015-002,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Dorchester,015-002,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Dorchester,015-002,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Dorchester,015-002,U.S. Senator,,DEM,David J. Trone,5,1,0,4,0
+Dorchester,015-002,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Dorchester,015-002,U.S. Congress,01,DEM,"Blane H. Miller, III",5,1,0,4,0
+Dorchester,015-002,U.S. Congress,01,DEM,Blessing T. Oluwadare,1,0,0,1,0
+Dorchester,015-002,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),3,0,0,3,0
+Dorchester,015-002,Democratic Delegates,01,DEM,Matthew Cody (Biden),3,0,0,3,0
+Dorchester,015-002,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),2,1,0,1,0
+Dorchester,015-002,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),2,0,0,2,0
+Dorchester,015-002,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),0,0,0,0,0
+Dorchester,015-002,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),2,0,0,2,0
+Dorchester,015-002,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),5,0,0,5,0
+Dorchester,015-002,Democratic Delegates,01,DEM,Jared Schablein (Biden),2,0,0,2,0
+Dorchester,015-002,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),0,0,0,0,0
+Dorchester,015-003,President - Vice Pres,01,DEM,Joe Biden,141,10,67,6,58
+Dorchester,015-003,President - Vice Pres,01,DEM,Dean Phillips,2,0,2,0,0
+Dorchester,015-003,President - Vice Pres,01,DEM,Marianne Williamson,8,0,6,0,2
+Dorchester,015-003,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,8,4,4,0,0
+Dorchester,015-003,U.S. Senator,,DEM,Angela Alsobrooks,47,2,26,2,17
+Dorchester,015-003,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",4,0,4,0,0
+Dorchester,015-003,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Dorchester,015-003,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,1,0,0
+Dorchester,015-003,U.S. Senator,,DEM,Scottie J. Griffin,1,1,0,0,0
+Dorchester,015-003,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Dorchester,015-003,U.S. Senator,,DEM,Joseph Perez,1,0,0,0,1
+Dorchester,015-003,U.S. Senator,,DEM,Steven Henry Seuferer,1,0,0,0,1
+Dorchester,015-003,U.S. Senator,,DEM,David J. Trone,101,11,45,4,41
+Dorchester,015-003,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Dorchester,015-003,U.S. Congress,01,DEM,"Blane H. Miller, III",61,5,32,1,23
+Dorchester,015-003,U.S. Congress,01,DEM,Blessing T. Oluwadare,78,8,36,2,32
+Dorchester,015-003,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),117,11,55,5,46
+Dorchester,015-003,Democratic Delegates,01,DEM,Matthew Cody (Biden),85,7,42,5,31
+Dorchester,015-003,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),19,4,10,0,5
+Dorchester,015-003,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),111,10,53,5,43
+Dorchester,015-003,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),12,3,4,0,5
+Dorchester,015-003,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),79,6,37,5,31
+Dorchester,015-003,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),138,8,68,6,56
+Dorchester,015-003,Democratic Delegates,01,DEM,Jared Schablein (Biden),74,4,38,5,27
+Dorchester,015-003,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),11,4,5,0,2
+Dorchester,015-004,President - Vice Pres,01,DEM,Joe Biden,0,0,0,0,0
+Dorchester,015-004,President - Vice Pres,01,DEM,Dean Phillips,1,0,0,0,1
+Dorchester,015-004,President - Vice Pres,01,DEM,Marianne Williamson,0,0,0,0,0
+Dorchester,015-004,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,0,0,0,0,0
+Dorchester,015-004,U.S. Senator,,DEM,Angela Alsobrooks,0,0,0,0,0
+Dorchester,015-004,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Dorchester,015-004,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Dorchester,015-004,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Dorchester,015-004,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Dorchester,015-004,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Dorchester,015-004,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Dorchester,015-004,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Dorchester,015-004,U.S. Senator,,DEM,David J. Trone,0,0,0,0,0
+Dorchester,015-004,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,0,0,1
+Dorchester,015-004,U.S. Congress,01,DEM,"Blane H. Miller, III",0,0,0,0,0
+Dorchester,015-004,U.S. Congress,01,DEM,Blessing T. Oluwadare,1,0,0,0,1
+Dorchester,015-004,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),0,0,0,0,0
+Dorchester,015-004,Democratic Delegates,01,DEM,Matthew Cody (Biden),0,0,0,0,0
+Dorchester,015-004,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),1,0,0,0,1
+Dorchester,015-004,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),0,0,0,0,0
+Dorchester,015-004,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),1,0,0,0,1
+Dorchester,015-004,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),0,0,0,0,0
+Dorchester,015-004,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),0,0,0,0,0
+Dorchester,015-004,Democratic Delegates,01,DEM,Jared Schablein (Biden),0,0,0,0,0
+Dorchester,015-004,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),1,0,0,0,1
+Dorchester,016-001,President - Vice Pres,01,DEM,Joe Biden,29,1,13,2,13
+Dorchester,016-001,President - Vice Pres,01,DEM,Dean Phillips,2,0,0,1,1
+Dorchester,016-001,President - Vice Pres,01,DEM,Marianne Williamson,2,0,0,0,2
+Dorchester,016-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,7,0,1,2,4
+Dorchester,016-001,U.S. Senator,,DEM,Angela Alsobrooks,12,0,5,0,7
+Dorchester,016-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,0,0,1
+Dorchester,016-001,U.S. Senator,,DEM,Marcellus Crews,1,0,0,0,1
+Dorchester,016-001,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,1,0,0
+Dorchester,016-001,U.S. Senator,,DEM,Scottie J. Griffin,1,0,0,0,1
+Dorchester,016-001,U.S. Senator,,DEM,Robert K. Houton,1,0,0,1,0
+Dorchester,016-001,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Dorchester,016-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Dorchester,016-001,U.S. Senator,,DEM,David J. Trone,22,1,8,4,9
+Dorchester,016-001,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Dorchester,016-001,U.S. Congress,01,DEM,"Blane H. Miller, III",21,1,8,2,10
+Dorchester,016-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,8,0,2,1,5
+Dorchester,016-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),28,1,14,2,11
+Dorchester,016-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),23,1,13,2,7
+Dorchester,016-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),7,0,1,1,5
+Dorchester,016-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),28,1,14,2,11
+Dorchester,016-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),5,0,0,1,4
+Dorchester,016-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),25,1,12,2,10
+Dorchester,016-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),28,1,14,1,12
+Dorchester,016-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),25,1,13,2,9
+Dorchester,016-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),1,0,0,1,0
+Dorchester,017-001,President - Vice Pres,01,DEM,Joe Biden,9,2,3,0,4
+Dorchester,017-001,President - Vice Pres,01,DEM,Dean Phillips,2,0,0,0,2
+Dorchester,017-001,President - Vice Pres,01,DEM,Marianne Williamson,1,0,1,0,0
+Dorchester,017-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,1,0,0,0,1
+Dorchester,017-001,U.S. Senator,,DEM,Angela Alsobrooks,3,0,0,0,3
+Dorchester,017-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Dorchester,017-001,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Dorchester,017-001,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Dorchester,017-001,U.S. Senator,,DEM,Scottie J. Griffin,1,0,0,0,1
+Dorchester,017-001,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Dorchester,017-001,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Dorchester,017-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Dorchester,017-001,U.S. Senator,,DEM,David J. Trone,8,2,4,0,2
+Dorchester,017-001,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Dorchester,017-001,U.S. Congress,01,DEM,"Blane H. Miller, III",6,1,1,0,4
+Dorchester,017-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,6,1,2,0,3
+Dorchester,017-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),6,2,1,0,3
+Dorchester,017-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),5,1,1,0,3
+Dorchester,017-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),4,0,2,0,2
+Dorchester,017-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),5,1,1,0,3
+Dorchester,017-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),3,0,2,0,1
+Dorchester,017-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),4,1,1,0,2
+Dorchester,017-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),9,2,3,0,4
+Dorchester,017-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),5,1,1,0,3
+Dorchester,017-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),2,0,1,0,1
+Dorchester,017-002,President - Vice Pres,01,DEM,Joe Biden,1,0,0,0,1
+Dorchester,017-002,President - Vice Pres,01,DEM,Dean Phillips,0,0,0,0,0
+Dorchester,017-002,President - Vice Pres,01,DEM,Marianne Williamson,0,0,0,0,0
+Dorchester,017-002,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,0,0,0,0,0
+Dorchester,017-002,U.S. Senator,,DEM,Angela Alsobrooks,0,0,0,0,0
+Dorchester,017-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Dorchester,017-002,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Dorchester,017-002,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Dorchester,017-002,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Dorchester,017-002,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Dorchester,017-002,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Dorchester,017-002,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Dorchester,017-002,U.S. Senator,,DEM,David J. Trone,1,0,0,0,1
+Dorchester,017-002,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Dorchester,017-002,U.S. Congress,01,DEM,"Blane H. Miller, III",1,0,0,0,1
+Dorchester,017-002,U.S. Congress,01,DEM,Blessing T. Oluwadare,0,0,0,0,0
+Dorchester,017-002,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),1,0,0,0,1
+Dorchester,017-002,Democratic Delegates,01,DEM,Matthew Cody (Biden),0,0,0,0,0
+Dorchester,017-002,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),0,0,0,0,0
+Dorchester,017-002,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),0,0,0,0,0
+Dorchester,017-002,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),0,0,0,0,0
+Dorchester,017-002,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),0,0,0,0,0
+Dorchester,017-002,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),0,0,0,0,0
+Dorchester,017-002,Democratic Delegates,01,DEM,Jared Schablein (Biden),0,0,0,0,0
+Dorchester,017-002,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),0,0,0,0,0
+Dorchester,018-001,President - Vice Pres,01,DEM,Joe Biden,4,0,1,0,3
+Dorchester,018-001,President - Vice Pres,01,DEM,Dean Phillips,0,0,0,0,0
+Dorchester,018-001,President - Vice Pres,01,DEM,Marianne Williamson,0,0,0,0,0
+Dorchester,018-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,1,0,0,0,1
+Dorchester,018-001,U.S. Senator,,DEM,Angela Alsobrooks,0,0,0,0,0
+Dorchester,018-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Dorchester,018-001,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Dorchester,018-001,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Dorchester,018-001,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Dorchester,018-001,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Dorchester,018-001,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Dorchester,018-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Dorchester,018-001,U.S. Senator,,DEM,David J. Trone,4,0,1,0,3
+Dorchester,018-001,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Dorchester,018-001,U.S. Congress,01,DEM,"Blane H. Miller, III",1,0,1,0,0
+Dorchester,018-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,2,0,0,0,2
+Dorchester,018-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),4,0,1,0,3
+Dorchester,018-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),3,0,1,0,2
+Dorchester,018-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),0,0,0,0,0
+Dorchester,018-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),4,0,1,0,3
+Dorchester,018-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),0,0,0,0,0
+Dorchester,018-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),3,0,1,0,2
+Dorchester,018-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),4,0,1,0,3
+Dorchester,018-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),3,0,1,0,2
+Dorchester,018-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),0,0,0,0,0
+Dorchester,001-001,President - Vice Pres,01,REP,Nikki R. Haley,15,0,3,1,11
+Dorchester,001-001,President - Vice Pres,01,REP,Donald J. Trump,191,6,22,4,159
+Dorchester,001-001,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Dorchester,001-001,U.S. Senator,,REP,Chris Chaffee,10,0,0,0,10
+Dorchester,001-001,U.S. Senator,,REP,Robin Ficker,103,3,11,2,87
+Dorchester,001-001,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Dorchester,001-001,U.S. Senator,,REP,Larry Hogan,89,4,14,2,69
+Dorchester,001-001,U.S. Senator,,REP,John A. Myrick,6,0,0,1,5
+Dorchester,001-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,001-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",17,0,2,1,14
+Dorchester,001-001,U.S. Congress,01,REP,Andy Harris,181,7,21,4,149
+Dorchester,001-001,U.S. Congress,01,REP,Michael Scott Lemon,7,0,1,0,6
+Dorchester,001-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),23,0,3,1,19
+Dorchester,001-001,REP Delegates,01,REP,Julie Giordano (Trump),164,6,19,4,135
+Dorchester,001-001,REP Delegates,01,REP,Danielle Hornberger (Trump),166,6,19,4,137
+Dorchester,001-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",23,0,2,1,20
+Dorchester,001-001,REP Delegates,01,REP,Nate Sansom (Haley),16,0,2,1,13
+Dorchester,001-001,REP Delegates,01,REP,Kathy Szeliga (Trump),160,6,18,4,132
+Dorchester,001-001,REP Alternates,01,REP,Lauren Arikan (Trump),166,6,19,4,137
+Dorchester,001-001,REP Alternates,01,REP,Casi Boyer (Haley),19,0,3,1,15
+Dorchester,001-001,REP Alternates,01,REP,Barry Donadio (Trump),164,7,20,4,133
+Dorchester,001-001,REP Alternates,01,REP,Jeffery McBride (Trump),165,6,19,4,136
+Dorchester,001-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),23,0,2,1,20
+Dorchester,001-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),19,0,2,1,16
+Dorchester,002-001,President - Vice Pres,01,REP,Nikki R. Haley,13,1,2,1,9
+Dorchester,002-001,President - Vice Pres,01,REP,Donald J. Trump,149,14,15,5,115
+Dorchester,002-001,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Dorchester,002-001,U.S. Senator,,REP,Chris Chaffee,11,0,2,0,9
+Dorchester,002-001,U.S. Senator,,REP,Robin Ficker,91,11,5,2,73
+Dorchester,002-001,U.S. Senator,,REP,Lorie R. Friend,1,0,0,0,1
+Dorchester,002-001,U.S. Senator,,REP,Larry Hogan,51,4,8,4,35
+Dorchester,002-001,U.S. Senator,,REP,John A. Myrick,5,0,1,0,4
+Dorchester,002-001,U.S. Senator,,REP,Laban Y. Seyoum,1,0,0,0,1
+Dorchester,002-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",21,2,4,1,14
+Dorchester,002-001,U.S. Congress,01,REP,Andy Harris,139,12,12,5,110
+Dorchester,002-001,U.S. Congress,01,REP,Michael Scott Lemon,0,0,0,0,0
+Dorchester,002-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),15,1,2,1,11
+Dorchester,002-001,REP Delegates,01,REP,Julie Giordano (Trump),132,13,13,4,102
+Dorchester,002-001,REP Delegates,01,REP,Danielle Hornberger (Trump),123,12,13,3,95
+Dorchester,002-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",15,2,3,1,9
+Dorchester,002-001,REP Delegates,01,REP,Nate Sansom (Haley),11,2,2,1,6
+Dorchester,002-001,REP Delegates,01,REP,Kathy Szeliga (Trump),121,13,11,4,93
+Dorchester,002-001,REP Alternates,01,REP,Lauren Arikan (Trump),128,13,12,3,100
+Dorchester,002-001,REP Alternates,01,REP,Casi Boyer (Haley),11,2,2,1,6
+Dorchester,002-001,REP Alternates,01,REP,Barry Donadio (Trump),123,12,12,2,97
+Dorchester,002-001,REP Alternates,01,REP,Jeffery McBride (Trump),124,12,12,2,98
+Dorchester,002-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),12,2,2,1,7
+Dorchester,002-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),10,2,2,1,5
+Dorchester,002-002,President - Vice Pres,01,REP,Nikki R. Haley,6,1,2,1,2
+Dorchester,002-002,President - Vice Pres,01,REP,Donald J. Trump,51,11,3,4,33
+Dorchester,002-002,U.S. Senator,,REP,Moe H. Barakat,1,1,0,0,0
+Dorchester,002-002,U.S. Senator,,REP,Chris Chaffee,6,2,2,0,2
+Dorchester,002-002,U.S. Senator,,REP,Robin Ficker,23,5,1,1,16
+Dorchester,002-002,U.S. Senator,,REP,Lorie R. Friend,3,1,0,2,0
+Dorchester,002-002,U.S. Senator,,REP,Larry Hogan,22,3,2,1,16
+Dorchester,002-002,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Dorchester,002-002,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,002-002,U.S. Congress,01,REP,"Chris Bruneau, Sr.",7,1,1,0,5
+Dorchester,002-002,U.S. Congress,01,REP,Andy Harris,45,9,2,4,30
+Dorchester,002-002,U.S. Congress,01,REP,Michael Scott Lemon,3,1,2,0,0
+Dorchester,002-002,REP Delegates,01,REP,Pamela Joyce Craig (Haley),7,1,1,0,5
+Dorchester,002-002,REP Delegates,01,REP,Julie Giordano (Trump),49,11,3,5,30
+Dorchester,002-002,REP Delegates,01,REP,Danielle Hornberger (Trump),48,11,3,4,30
+Dorchester,002-002,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",6,0,2,1,3
+Dorchester,002-002,REP Delegates,01,REP,Nate Sansom (Haley),4,0,2,0,2
+Dorchester,002-002,REP Delegates,01,REP,Kathy Szeliga (Trump),47,10,4,5,28
+Dorchester,002-002,REP Alternates,01,REP,Lauren Arikan (Trump),52,11,3,5,33
+Dorchester,002-002,REP Alternates,01,REP,Casi Boyer (Haley),5,0,2,0,3
+Dorchester,002-002,REP Alternates,01,REP,Barry Donadio (Trump),49,11,3,5,30
+Dorchester,002-002,REP Alternates,01,REP,Jeffery McBride (Trump),46,11,3,4,28
+Dorchester,002-002,REP Alternates,01,REP,Lauren Paige Strauss (Haley),6,0,2,1,3
+Dorchester,002-002,REP Alternates,01,REP,Marsha W. Swezey (Haley),4,0,2,0,2
+Dorchester,002-003,President - Vice Pres,01,REP,Nikki R. Haley,3,0,2,1,0
+Dorchester,002-003,President - Vice Pres,01,REP,Donald J. Trump,24,2,1,4,17
+Dorchester,002-003,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Dorchester,002-003,U.S. Senator,,REP,Chris Chaffee,0,0,0,0,0
+Dorchester,002-003,U.S. Senator,,REP,Robin Ficker,11,0,1,0,10
+Dorchester,002-003,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Dorchester,002-003,U.S. Senator,,REP,Larry Hogan,13,2,2,3,6
+Dorchester,002-003,U.S. Senator,,REP,John A. Myrick,1,0,0,1,0
+Dorchester,002-003,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,002-003,U.S. Congress,01,REP,"Chris Bruneau, Sr.",2,0,0,0,2
+Dorchester,002-003,U.S. Congress,01,REP,Andy Harris,26,2,3,5,16
+Dorchester,002-003,U.S. Congress,01,REP,Michael Scott Lemon,0,0,0,0,0
+Dorchester,002-003,REP Delegates,01,REP,Pamela Joyce Craig (Haley),4,0,2,1,1
+Dorchester,002-003,REP Delegates,01,REP,Julie Giordano (Trump),16,2,1,4,9
+Dorchester,002-003,REP Delegates,01,REP,Danielle Hornberger (Trump),18,0,1,4,13
+Dorchester,002-003,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",4,0,2,1,1
+Dorchester,002-003,REP Delegates,01,REP,Nate Sansom (Haley),4,0,2,1,1
+Dorchester,002-003,REP Delegates,01,REP,Kathy Szeliga (Trump),14,0,1,3,10
+Dorchester,002-003,REP Alternates,01,REP,Lauren Arikan (Trump),19,1,1,4,13
+Dorchester,002-003,REP Alternates,01,REP,Casi Boyer (Haley),4,0,2,1,1
+Dorchester,002-003,REP Alternates,01,REP,Barry Donadio (Trump),17,1,1,4,11
+Dorchester,002-003,REP Alternates,01,REP,Jeffery McBride (Trump),16,2,1,3,10
+Dorchester,002-003,REP Alternates,01,REP,Lauren Paige Strauss (Haley),3,0,2,1,0
+Dorchester,002-003,REP Alternates,01,REP,Marsha W. Swezey (Haley),3,0,2,1,0
+Dorchester,002-004,President - Vice Pres,01,REP,Nikki R. Haley,2,0,0,0,2
+Dorchester,002-004,President - Vice Pres,01,REP,Donald J. Trump,25,1,4,0,20
+Dorchester,002-004,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Dorchester,002-004,U.S. Senator,,REP,Chris Chaffee,0,0,0,0,0
+Dorchester,002-004,U.S. Senator,,REP,Robin Ficker,14,1,3,0,10
+Dorchester,002-004,U.S. Senator,,REP,Lorie R. Friend,4,0,0,0,4
+Dorchester,002-004,U.S. Senator,,REP,Larry Hogan,10,1,1,0,8
+Dorchester,002-004,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Dorchester,002-004,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,002-004,U.S. Congress,01,REP,"Chris Bruneau, Sr.",3,0,0,0,3
+Dorchester,002-004,U.S. Congress,01,REP,Andy Harris,25,2,4,0,19
+Dorchester,002-004,U.S. Congress,01,REP,Michael Scott Lemon,0,0,0,0,0
+Dorchester,002-004,REP Delegates,01,REP,Pamela Joyce Craig (Haley),2,0,0,0,2
+Dorchester,002-004,REP Delegates,01,REP,Julie Giordano (Trump),26,2,4,0,20
+Dorchester,002-004,REP Delegates,01,REP,Danielle Hornberger (Trump),25,2,4,0,19
+Dorchester,002-004,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",2,0,0,0,2
+Dorchester,002-004,REP Delegates,01,REP,Nate Sansom (Haley),1,0,0,0,1
+Dorchester,002-004,REP Delegates,01,REP,Kathy Szeliga (Trump),25,2,4,0,19
+Dorchester,002-004,REP Alternates,01,REP,Lauren Arikan (Trump),25,2,4,0,19
+Dorchester,002-004,REP Alternates,01,REP,Casi Boyer (Haley),2,0,0,0,2
+Dorchester,002-004,REP Alternates,01,REP,Barry Donadio (Trump),23,1,4,0,18
+Dorchester,002-004,REP Alternates,01,REP,Jeffery McBride (Trump),24,2,4,0,18
+Dorchester,002-004,REP Alternates,01,REP,Lauren Paige Strauss (Haley),2,0,0,0,2
+Dorchester,002-004,REP Alternates,01,REP,Marsha W. Swezey (Haley),1,0,0,0,1
+Dorchester,002-005,President - Vice Pres,01,REP,Nikki R. Haley,1,0,0,0,1
+Dorchester,002-005,President - Vice Pres,01,REP,Donald J. Trump,24,1,3,0,20
+Dorchester,002-005,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Dorchester,002-005,U.S. Senator,,REP,Chris Chaffee,0,0,0,0,0
+Dorchester,002-005,U.S. Senator,,REP,Robin Ficker,14,0,0,0,14
+Dorchester,002-005,U.S. Senator,,REP,Lorie R. Friend,1,0,0,0,1
+Dorchester,002-005,U.S. Senator,,REP,Larry Hogan,10,1,3,0,6
+Dorchester,002-005,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Dorchester,002-005,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,002-005,U.S. Congress,01,REP,"Chris Bruneau, Sr.",2,0,0,0,2
+Dorchester,002-005,U.S. Congress,01,REP,Andy Harris,20,1,2,0,17
+Dorchester,002-005,U.S. Congress,01,REP,Michael Scott Lemon,0,0,0,0,0
+Dorchester,002-005,REP Delegates,01,REP,Pamela Joyce Craig (Haley),1,0,0,0,1
+Dorchester,002-005,REP Delegates,01,REP,Julie Giordano (Trump),16,1,2,0,13
+Dorchester,002-005,REP Delegates,01,REP,Danielle Hornberger (Trump),21,1,3,0,17
+Dorchester,002-005,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",2,0,0,0,2
+Dorchester,002-005,REP Delegates,01,REP,Nate Sansom (Haley),2,0,0,0,2
+Dorchester,002-005,REP Delegates,01,REP,Kathy Szeliga (Trump),15,1,2,0,12
+Dorchester,002-005,REP Alternates,01,REP,Lauren Arikan (Trump),18,1,2,0,15
+Dorchester,002-005,REP Alternates,01,REP,Casi Boyer (Haley),1,0,0,0,1
+Dorchester,002-005,REP Alternates,01,REP,Barry Donadio (Trump),18,1,2,0,15
+Dorchester,002-005,REP Alternates,01,REP,Jeffery McBride (Trump),20,1,3,0,16
+Dorchester,002-005,REP Alternates,01,REP,Lauren Paige Strauss (Haley),1,0,0,0,1
+Dorchester,002-005,REP Alternates,01,REP,Marsha W. Swezey (Haley),2,0,0,0,2
+Dorchester,003-001,President - Vice Pres,01,REP,Nikki R. Haley,5,0,0,3,2
+Dorchester,003-001,President - Vice Pres,01,REP,Donald J. Trump,39,2,2,2,33
+Dorchester,003-001,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Dorchester,003-001,U.S. Senator,,REP,Chris Chaffee,4,0,0,0,4
+Dorchester,003-001,U.S. Senator,,REP,Robin Ficker,21,0,1,0,20
+Dorchester,003-001,U.S. Senator,,REP,Lorie R. Friend,1,0,0,0,1
+Dorchester,003-001,U.S. Senator,,REP,Larry Hogan,18,3,1,4,10
+Dorchester,003-001,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Dorchester,003-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,003-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",12,0,0,2,10
+Dorchester,003-001,U.S. Congress,01,REP,Andy Harris,30,2,2,2,24
+Dorchester,003-001,U.S. Congress,01,REP,Michael Scott Lemon,1,0,0,0,1
+Dorchester,003-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),9,1,0,3,5
+Dorchester,003-001,REP Delegates,01,REP,Julie Giordano (Trump),38,3,2,2,31
+Dorchester,003-001,REP Delegates,01,REP,Danielle Hornberger (Trump),30,2,1,1,26
+Dorchester,003-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",6,1,0,3,2
+Dorchester,003-001,REP Delegates,01,REP,Nate Sansom (Haley),5,0,0,3,2
+Dorchester,003-001,REP Delegates,01,REP,Kathy Szeliga (Trump),33,2,2,2,27
+Dorchester,003-001,REP Alternates,01,REP,Lauren Arikan (Trump),33,2,1,2,28
+Dorchester,003-001,REP Alternates,01,REP,Casi Boyer (Haley),5,0,0,3,2
+Dorchester,003-001,REP Alternates,01,REP,Barry Donadio (Trump),34,2,2,2,28
+Dorchester,003-001,REP Alternates,01,REP,Jeffery McBride (Trump),34,2,2,1,29
+Dorchester,003-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),6,0,0,3,3
+Dorchester,003-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),5,0,0,3,2
+Dorchester,003-002,President - Vice Pres,01,REP,Nikki R. Haley,4,0,0,1,3
+Dorchester,003-002,President - Vice Pres,01,REP,Donald J. Trump,42,5,2,4,31
+Dorchester,003-002,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Dorchester,003-002,U.S. Senator,,REP,Chris Chaffee,2,1,0,1,0
+Dorchester,003-002,U.S. Senator,,REP,Robin Ficker,22,1,2,1,18
+Dorchester,003-002,U.S. Senator,,REP,Lorie R. Friend,1,0,0,1,0
+Dorchester,003-002,U.S. Senator,,REP,Larry Hogan,20,2,0,3,15
+Dorchester,003-002,U.S. Senator,,REP,John A. Myrick,3,1,0,0,2
+Dorchester,003-002,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,003-002,U.S. Congress,01,REP,"Chris Bruneau, Sr.",9,1,2,0,6
+Dorchester,003-002,U.S. Congress,01,REP,Andy Harris,35,3,0,4,28
+Dorchester,003-002,U.S. Congress,01,REP,Michael Scott Lemon,3,1,0,1,1
+Dorchester,003-002,REP Delegates,01,REP,Pamela Joyce Craig (Haley),7,0,0,2,5
+Dorchester,003-002,REP Delegates,01,REP,Julie Giordano (Trump),37,4,2,4,27
+Dorchester,003-002,REP Delegates,01,REP,Danielle Hornberger (Trump),38,5,2,4,27
+Dorchester,003-002,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",6,0,0,2,4
+Dorchester,003-002,REP Delegates,01,REP,Nate Sansom (Haley),5,0,0,2,3
+Dorchester,003-002,REP Delegates,01,REP,Kathy Szeliga (Trump),34,4,2,4,24
+Dorchester,003-002,REP Alternates,01,REP,Lauren Arikan (Trump),37,5,2,4,26
+Dorchester,003-002,REP Alternates,01,REP,Casi Boyer (Haley),6,0,0,2,4
+Dorchester,003-002,REP Alternates,01,REP,Barry Donadio (Trump),36,5,2,4,25
+Dorchester,003-002,REP Alternates,01,REP,Jeffery McBride (Trump),38,5,2,4,27
+Dorchester,003-002,REP Alternates,01,REP,Lauren Paige Strauss (Haley),4,0,0,1,3
+Dorchester,003-002,REP Alternates,01,REP,Marsha W. Swezey (Haley),5,0,0,2,3
+Dorchester,003-003,President - Vice Pres,01,REP,Nikki R. Haley,0,0,0,0,0
+Dorchester,003-003,President - Vice Pres,01,REP,Donald J. Trump,5,0,0,0,5
+Dorchester,003-003,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Dorchester,003-003,U.S. Senator,,REP,Chris Chaffee,0,0,0,0,0
+Dorchester,003-003,U.S. Senator,,REP,Robin Ficker,5,0,0,0,5
+Dorchester,003-003,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Dorchester,003-003,U.S. Senator,,REP,Larry Hogan,0,0,0,0,0
+Dorchester,003-003,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Dorchester,003-003,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,003-003,U.S. Congress,01,REP,"Chris Bruneau, Sr.",0,0,0,0,0
+Dorchester,003-003,U.S. Congress,01,REP,Andy Harris,5,0,0,0,5
+Dorchester,003-003,U.S. Congress,01,REP,Michael Scott Lemon,0,0,0,0,0
+Dorchester,003-003,REP Delegates,01,REP,Pamela Joyce Craig (Haley),0,0,0,0,0
+Dorchester,003-003,REP Delegates,01,REP,Julie Giordano (Trump),5,0,0,0,5
+Dorchester,003-003,REP Delegates,01,REP,Danielle Hornberger (Trump),5,0,0,0,5
+Dorchester,003-003,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",0,0,0,0,0
+Dorchester,003-003,REP Delegates,01,REP,Nate Sansom (Haley),0,0,0,0,0
+Dorchester,003-003,REP Delegates,01,REP,Kathy Szeliga (Trump),5,0,0,0,5
+Dorchester,003-003,REP Alternates,01,REP,Lauren Arikan (Trump),5,0,0,0,5
+Dorchester,003-003,REP Alternates,01,REP,Casi Boyer (Haley),0,0,0,0,0
+Dorchester,003-003,REP Alternates,01,REP,Barry Donadio (Trump),5,0,0,0,5
+Dorchester,003-003,REP Alternates,01,REP,Jeffery McBride (Trump),5,0,0,0,5
+Dorchester,003-003,REP Alternates,01,REP,Lauren Paige Strauss (Haley),0,0,0,0,0
+Dorchester,003-003,REP Alternates,01,REP,Marsha W. Swezey (Haley),0,0,0,0,0
+Dorchester,004-001,President - Vice Pres,01,REP,Nikki R. Haley,9,0,3,0,6
+Dorchester,004-001,President - Vice Pres,01,REP,Donald J. Trump,41,3,3,0,35
+Dorchester,004-001,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Dorchester,004-001,U.S. Senator,,REP,Chris Chaffee,0,0,0,0,0
+Dorchester,004-001,U.S. Senator,,REP,Robin Ficker,24,3,2,0,19
+Dorchester,004-001,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Dorchester,004-001,U.S. Senator,,REP,Larry Hogan,25,0,4,0,21
+Dorchester,004-001,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Dorchester,004-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,004-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",3,0,0,0,3
+Dorchester,004-001,U.S. Congress,01,REP,Andy Harris,43,3,4,0,36
+Dorchester,004-001,U.S. Congress,01,REP,Michael Scott Lemon,5,0,2,0,3
+Dorchester,004-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),9,0,3,0,6
+Dorchester,004-001,REP Delegates,01,REP,Julie Giordano (Trump),33,1,3,0,29
+Dorchester,004-001,REP Delegates,01,REP,Danielle Hornberger (Trump),31,3,2,0,26
+Dorchester,004-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",8,0,1,0,7
+Dorchester,004-001,REP Delegates,01,REP,Nate Sansom (Haley),7,0,2,0,5
+Dorchester,004-001,REP Delegates,01,REP,Kathy Szeliga (Trump),27,1,1,0,25
+Dorchester,004-001,REP Alternates,01,REP,Lauren Arikan (Trump),35,1,3,0,31
+Dorchester,004-001,REP Alternates,01,REP,Casi Boyer (Haley),10,0,3,0,7
+Dorchester,004-001,REP Alternates,01,REP,Barry Donadio (Trump),28,3,1,0,24
+Dorchester,004-001,REP Alternates,01,REP,Jeffery McBride (Trump),29,1,1,0,27
+Dorchester,004-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),6,0,1,0,5
+Dorchester,004-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),7,0,2,0,5
+Dorchester,005-001,President - Vice Pres,01,REP,Nikki R. Haley,1,1,0,0,0
+Dorchester,005-001,President - Vice Pres,01,REP,Donald J. Trump,44,4,4,0,36
+Dorchester,005-001,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Dorchester,005-001,U.S. Senator,,REP,Chris Chaffee,2,0,0,0,2
+Dorchester,005-001,U.S. Senator,,REP,Robin Ficker,21,2,2,0,17
+Dorchester,005-001,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Dorchester,005-001,U.S. Senator,,REP,Larry Hogan,22,2,2,0,18
+Dorchester,005-001,U.S. Senator,,REP,John A. Myrick,1,1,0,0,0
+Dorchester,005-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,005-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",5,2,0,0,3
+Dorchester,005-001,U.S. Congress,01,REP,Andy Harris,38,3,3,0,32
+Dorchester,005-001,U.S. Congress,01,REP,Michael Scott Lemon,2,0,1,0,1
+Dorchester,005-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),1,1,0,0,0
+Dorchester,005-001,REP Delegates,01,REP,Julie Giordano (Trump),39,3,4,0,32
+Dorchester,005-001,REP Delegates,01,REP,Danielle Hornberger (Trump),39,3,4,0,32
+Dorchester,005-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",0,0,0,0,0
+Dorchester,005-001,REP Delegates,01,REP,Nate Sansom (Haley),1,1,0,0,0
+Dorchester,005-001,REP Delegates,01,REP,Kathy Szeliga (Trump),38,3,4,0,31
+Dorchester,005-001,REP Alternates,01,REP,Lauren Arikan (Trump),42,4,4,0,34
+Dorchester,005-001,REP Alternates,01,REP,Casi Boyer (Haley),1,1,0,0,0
+Dorchester,005-001,REP Alternates,01,REP,Barry Donadio (Trump),40,4,4,0,32
+Dorchester,005-001,REP Alternates,01,REP,Jeffery McBride (Trump),41,4,4,0,33
+Dorchester,005-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),0,0,0,0,0
+Dorchester,005-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),0,0,0,0,0
+Dorchester,006-001,President - Vice Pres,01,REP,Nikki R. Haley,6,1,2,1,2
+Dorchester,006-001,President - Vice Pres,01,REP,Donald J. Trump,64,10,1,2,51
+Dorchester,006-001,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Dorchester,006-001,U.S. Senator,,REP,Chris Chaffee,4,1,0,0,3
+Dorchester,006-001,U.S. Senator,,REP,Robin Ficker,34,3,1,0,30
+Dorchester,006-001,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Dorchester,006-001,U.S. Senator,,REP,Larry Hogan,30,7,2,3,18
+Dorchester,006-001,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Dorchester,006-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,006-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",5,0,2,1,2
+Dorchester,006-001,U.S. Congress,01,REP,Andy Harris,66,11,1,3,51
+Dorchester,006-001,U.S. Congress,01,REP,Michael Scott Lemon,0,0,0,0,0
+Dorchester,006-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),7,1,2,1,3
+Dorchester,006-001,REP Delegates,01,REP,Julie Giordano (Trump),56,7,1,1,47
+Dorchester,006-001,REP Delegates,01,REP,Danielle Hornberger (Trump),51,6,1,2,42
+Dorchester,006-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",6,1,2,1,2
+Dorchester,006-001,REP Delegates,01,REP,Nate Sansom (Haley),5,1,2,1,1
+Dorchester,006-001,REP Delegates,01,REP,Kathy Szeliga (Trump),51,7,1,1,42
+Dorchester,006-001,REP Alternates,01,REP,Lauren Arikan (Trump),53,5,1,2,45
+Dorchester,006-001,REP Alternates,01,REP,Casi Boyer (Haley),6,1,2,1,2
+Dorchester,006-001,REP Alternates,01,REP,Barry Donadio (Trump),49,6,1,1,41
+Dorchester,006-001,REP Alternates,01,REP,Jeffery McBride (Trump),53,7,1,1,44
+Dorchester,006-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),7,1,2,1,3
+Dorchester,006-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),6,1,2,1,2
+Dorchester,007-001,President - Vice Pres,01,REP,Nikki R. Haley,30,6,6,4,14
+Dorchester,007-001,President - Vice Pres,01,REP,Donald J. Trump,123,28,27,2,66
+Dorchester,007-001,U.S. Senator,,REP,Moe H. Barakat,1,0,1,0,0
+Dorchester,007-001,U.S. Senator,,REP,Chris Chaffee,10,1,3,1,5
+Dorchester,007-001,U.S. Senator,,REP,Robin Ficker,53,14,8,1,30
+Dorchester,007-001,U.S. Senator,,REP,Lorie R. Friend,2,1,1,0,0
+Dorchester,007-001,U.S. Senator,,REP,Larry Hogan,85,19,20,4,42
+Dorchester,007-001,U.S. Senator,,REP,John A. Myrick,2,0,0,0,2
+Dorchester,007-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,007-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",27,6,4,2,15
+Dorchester,007-001,U.S. Congress,01,REP,Andy Harris,118,25,26,4,63
+Dorchester,007-001,U.S. Congress,01,REP,Michael Scott Lemon,5,2,2,0,1
+Dorchester,007-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),30,6,7,4,13
+Dorchester,007-001,REP Delegates,01,REP,Julie Giordano (Trump),111,27,24,2,58
+Dorchester,007-001,REP Delegates,01,REP,Danielle Hornberger (Trump),100,25,21,1,53
+Dorchester,007-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",31,6,9,4,12
+Dorchester,007-001,REP Delegates,01,REP,Nate Sansom (Haley),29,5,9,4,11
+Dorchester,007-001,REP Delegates,01,REP,Kathy Szeliga (Trump),100,26,20,1,53
+Dorchester,007-001,REP Alternates,01,REP,Lauren Arikan (Trump),108,26,22,1,59
+Dorchester,007-001,REP Alternates,01,REP,Casi Boyer (Haley),29,4,8,4,13
+Dorchester,007-001,REP Alternates,01,REP,Barry Donadio (Trump),104,27,21,1,55
+Dorchester,007-001,REP Alternates,01,REP,Jeffery McBride (Trump),109,28,23,1,57
+Dorchester,007-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),28,4,7,4,13
+Dorchester,007-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),30,5,9,4,12
+Dorchester,007-002,President - Vice Pres,01,REP,Nikki R. Haley,12,3,3,1,5
+Dorchester,007-002,President - Vice Pres,01,REP,Donald J. Trump,52,12,14,3,23
+Dorchester,007-002,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Dorchester,007-002,U.S. Senator,,REP,Chris Chaffee,3,2,0,1,0
+Dorchester,007-002,U.S. Senator,,REP,Robin Ficker,32,5,8,0,19
+Dorchester,007-002,U.S. Senator,,REP,Lorie R. Friend,2,0,0,1,1
+Dorchester,007-002,U.S. Senator,,REP,Larry Hogan,28,10,9,2,7
+Dorchester,007-002,U.S. Senator,,REP,John A. Myrick,1,0,1,0,0
+Dorchester,007-002,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,007-002,U.S. Congress,01,REP,"Chris Bruneau, Sr.",12,3,3,1,5
+Dorchester,007-002,U.S. Congress,01,REP,Andy Harris,50,12,13,3,22
+Dorchester,007-002,U.S. Congress,01,REP,Michael Scott Lemon,2,1,0,0,1
+Dorchester,007-002,REP Delegates,01,REP,Pamela Joyce Craig (Haley),13,3,3,1,6
+Dorchester,007-002,REP Delegates,01,REP,Julie Giordano (Trump),42,11,9,3,19
+Dorchester,007-002,REP Delegates,01,REP,Danielle Hornberger (Trump),39,8,11,3,17
+Dorchester,007-002,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",10,4,4,1,1
+Dorchester,007-002,REP Delegates,01,REP,Nate Sansom (Haley),7,1,3,1,2
+Dorchester,007-002,REP Delegates,01,REP,Kathy Szeliga (Trump),41,8,11,3,19
+Dorchester,007-002,REP Alternates,01,REP,Lauren Arikan (Trump),45,12,10,3,20
+Dorchester,007-002,REP Alternates,01,REP,Casi Boyer (Haley),10,2,3,1,4
+Dorchester,007-002,REP Alternates,01,REP,Barry Donadio (Trump),42,9,12,3,18
+Dorchester,007-002,REP Alternates,01,REP,Jeffery McBride (Trump),41,10,10,3,18
+Dorchester,007-002,REP Alternates,01,REP,Lauren Paige Strauss (Haley),11,2,3,1,5
+Dorchester,007-002,REP Alternates,01,REP,Marsha W. Swezey (Haley),11,2,3,1,5
+Dorchester,007-003,President - Vice Pres,01,REP,Nikki R. Haley,18,5,9,1,3
+Dorchester,007-003,President - Vice Pres,01,REP,Donald J. Trump,110,27,15,2,66
+Dorchester,007-003,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Dorchester,007-003,U.S. Senator,,REP,Chris Chaffee,3,0,0,0,3
+Dorchester,007-003,U.S. Senator,,REP,Robin Ficker,58,15,3,0,40
+Dorchester,007-003,U.S. Senator,,REP,Lorie R. Friend,2,0,0,0,2
+Dorchester,007-003,U.S. Senator,,REP,Larry Hogan,66,17,21,5,23
+Dorchester,007-003,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Dorchester,007-003,U.S. Senator,,REP,Laban Y. Seyoum,1,0,0,0,1
+Dorchester,007-003,U.S. Congress,01,REP,"Chris Bruneau, Sr.",17,6,5,0,6
+Dorchester,007-003,U.S. Congress,01,REP,Andy Harris,106,24,16,4,62
+Dorchester,007-003,U.S. Congress,01,REP,Michael Scott Lemon,2,0,0,0,2
+Dorchester,007-003,REP Delegates,01,REP,Pamela Joyce Craig (Haley),22,7,10,1,4
+Dorchester,007-003,REP Delegates,01,REP,Julie Giordano (Trump),96,21,11,3,61
+Dorchester,007-003,REP Delegates,01,REP,Danielle Hornberger (Trump),87,20,10,3,54
+Dorchester,007-003,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",19,5,9,1,4
+Dorchester,007-003,REP Delegates,01,REP,Nate Sansom (Haley),19,4,10,1,4
+Dorchester,007-003,REP Delegates,01,REP,Kathy Szeliga (Trump),88,19,9,3,57
+Dorchester,007-003,REP Alternates,01,REP,Lauren Arikan (Trump),87,19,10,3,55
+Dorchester,007-003,REP Alternates,01,REP,Casi Boyer (Haley),17,6,7,1,3
+Dorchester,007-003,REP Alternates,01,REP,Barry Donadio (Trump),86,19,10,3,54
+Dorchester,007-003,REP Alternates,01,REP,Jeffery McBride (Trump),91,19,9,3,60
+Dorchester,007-003,REP Alternates,01,REP,Lauren Paige Strauss (Haley),18,7,8,1,2
+Dorchester,007-003,REP Alternates,01,REP,Marsha W. Swezey (Haley),18,6,7,1,4
+Dorchester,007-004,President - Vice Pres,01,REP,Nikki R. Haley,3,1,2,0,0
+Dorchester,007-004,President - Vice Pres,01,REP,Donald J. Trump,50,24,8,5,13
+Dorchester,007-004,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Dorchester,007-004,U.S. Senator,,REP,Chris Chaffee,8,4,1,0,3
+Dorchester,007-004,U.S. Senator,,REP,Robin Ficker,23,12,3,1,7
+Dorchester,007-004,U.S. Senator,,REP,Lorie R. Friend,1,1,0,0,0
+Dorchester,007-004,U.S. Senator,,REP,Larry Hogan,18,7,6,2,3
+Dorchester,007-004,U.S. Senator,,REP,John A. Myrick,2,0,1,1,0
+Dorchester,007-004,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,007-004,U.S. Congress,01,REP,"Chris Bruneau, Sr.",8,5,0,1,2
+Dorchester,007-004,U.S. Congress,01,REP,Andy Harris,42,20,8,4,10
+Dorchester,007-004,U.S. Congress,01,REP,Michael Scott Lemon,2,0,1,0,1
+Dorchester,007-004,REP Delegates,01,REP,Pamela Joyce Craig (Haley),2,1,1,0,0
+Dorchester,007-004,REP Delegates,01,REP,Julie Giordano (Trump),44,21,7,4,12
+Dorchester,007-004,REP Delegates,01,REP,Danielle Hornberger (Trump),45,24,7,3,11
+Dorchester,007-004,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",2,1,1,0,0
+Dorchester,007-004,REP Delegates,01,REP,Nate Sansom (Haley),1,1,0,0,0
+Dorchester,007-004,REP Delegates,01,REP,Kathy Szeliga (Trump),42,21,8,3,10
+Dorchester,007-004,REP Alternates,01,REP,Lauren Arikan (Trump),41,20,6,3,12
+Dorchester,007-004,REP Alternates,01,REP,Casi Boyer (Haley),4,1,2,0,1
+Dorchester,007-004,REP Alternates,01,REP,Barry Donadio (Trump),43,22,7,4,10
+Dorchester,007-004,REP Alternates,01,REP,Jeffery McBride (Trump),41,21,7,3,10
+Dorchester,007-004,REP Alternates,01,REP,Lauren Paige Strauss (Haley),4,2,1,0,1
+Dorchester,007-004,REP Alternates,01,REP,Marsha W. Swezey (Haley),4,1,2,0,1
+Dorchester,007-005,President - Vice Pres,01,REP,Nikki R. Haley,0,0,0,0,0
+Dorchester,007-005,President - Vice Pres,01,REP,Donald J. Trump,9,2,3,0,4
+Dorchester,007-005,U.S. Senator,,REP,Moe H. Barakat,1,1,0,0,0
+Dorchester,007-005,U.S. Senator,,REP,Chris Chaffee,0,0,0,0,0
+Dorchester,007-005,U.S. Senator,,REP,Robin Ficker,6,1,2,0,3
+Dorchester,007-005,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Dorchester,007-005,U.S. Senator,,REP,Larry Hogan,2,0,1,0,1
+Dorchester,007-005,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Dorchester,007-005,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,007-005,U.S. Congress,01,REP,"Chris Bruneau, Sr.",2,2,0,0,0
+Dorchester,007-005,U.S. Congress,01,REP,Andy Harris,7,0,3,0,4
+Dorchester,007-005,U.S. Congress,01,REP,Michael Scott Lemon,0,0,0,0,0
+Dorchester,007-005,REP Delegates,01,REP,Pamela Joyce Craig (Haley),1,1,0,0,0
+Dorchester,007-005,REP Delegates,01,REP,Julie Giordano (Trump),8,1,3,0,4
+Dorchester,007-005,REP Delegates,01,REP,Danielle Hornberger (Trump),8,2,2,0,4
+Dorchester,007-005,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",0,0,0,0,0
+Dorchester,007-005,REP Delegates,01,REP,Nate Sansom (Haley),0,0,0,0,0
+Dorchester,007-005,REP Delegates,01,REP,Kathy Szeliga (Trump),8,2,2,0,4
+Dorchester,007-005,REP Alternates,01,REP,Lauren Arikan (Trump),8,2,2,0,4
+Dorchester,007-005,REP Alternates,01,REP,Casi Boyer (Haley),0,0,0,0,0
+Dorchester,007-005,REP Alternates,01,REP,Barry Donadio (Trump),8,2,2,0,4
+Dorchester,007-005,REP Alternates,01,REP,Jeffery McBride (Trump),9,2,3,0,4
+Dorchester,007-005,REP Alternates,01,REP,Lauren Paige Strauss (Haley),0,0,0,0,0
+Dorchester,007-005,REP Alternates,01,REP,Marsha W. Swezey (Haley),0,0,0,0,0
+Dorchester,007-006,President - Vice Pres,01,REP,Nikki R. Haley,59,7,26,2,24
+Dorchester,007-006,President - Vice Pres,01,REP,Donald J. Trump,264,59,53,4,148
+Dorchester,007-006,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Dorchester,007-006,U.S. Senator,,REP,Chris Chaffee,15,7,0,0,8
+Dorchester,007-006,U.S. Senator,,REP,Robin Ficker,147,34,21,1,91
+Dorchester,007-006,U.S. Senator,,REP,Lorie R. Friend,4,1,0,0,3
+Dorchester,007-006,U.S. Senator,,REP,Larry Hogan,148,22,58,5,63
+Dorchester,007-006,U.S. Senator,,REP,John A. Myrick,5,2,1,0,2
+Dorchester,007-006,U.S. Senator,,REP,Laban Y. Seyoum,1,0,0,0,1
+Dorchester,007-006,U.S. Congress,01,REP,"Chris Bruneau, Sr.",67,8,19,2,38
+Dorchester,007-006,U.S. Congress,01,REP,Andy Harris,233,55,53,2,123
+Dorchester,007-006,U.S. Congress,01,REP,Michael Scott Lemon,13,1,5,2,5
+Dorchester,007-006,REP Delegates,01,REP,Pamela Joyce Craig (Haley),53,6,19,2,26
+Dorchester,007-006,REP Delegates,01,REP,Julie Giordano (Trump),227,55,39,4,129
+Dorchester,007-006,REP Delegates,01,REP,Danielle Hornberger (Trump),208,49,38,3,118
+Dorchester,007-006,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",58,8,21,2,27
+Dorchester,007-006,REP Delegates,01,REP,Nate Sansom (Haley),48,6,18,3,21
+Dorchester,007-006,REP Delegates,01,REP,Kathy Szeliga (Trump),203,50,39,2,112
+Dorchester,007-006,REP Alternates,01,REP,Lauren Arikan (Trump),211,51,38,2,120
+Dorchester,007-006,REP Alternates,01,REP,Casi Boyer (Haley),52,7,18,3,24
+Dorchester,007-006,REP Alternates,01,REP,Barry Donadio (Trump),217,52,37,2,126
+Dorchester,007-006,REP Alternates,01,REP,Jeffery McBride (Trump),212,50,39,1,122
+Dorchester,007-006,REP Alternates,01,REP,Lauren Paige Strauss (Haley),55,6,22,3,24
+Dorchester,007-006,REP Alternates,01,REP,Marsha W. Swezey (Haley),51,6,19,2,24
+Dorchester,007-007,President - Vice Pres,01,REP,Nikki R. Haley,1,0,0,1,0
+Dorchester,007-007,President - Vice Pres,01,REP,Donald J. Trump,13,3,4,5,1
+Dorchester,007-007,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Dorchester,007-007,U.S. Senator,,REP,Chris Chaffee,1,1,0,0,0
+Dorchester,007-007,U.S. Senator,,REP,Robin Ficker,9,2,4,2,1
+Dorchester,007-007,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Dorchester,007-007,U.S. Senator,,REP,Larry Hogan,4,0,0,4,0
+Dorchester,007-007,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Dorchester,007-007,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,007-007,U.S. Congress,01,REP,"Chris Bruneau, Sr.",1,0,1,0,0
+Dorchester,007-007,U.S. Congress,01,REP,Andy Harris,9,2,3,3,1
+Dorchester,007-007,U.S. Congress,01,REP,Michael Scott Lemon,1,0,0,1,0
+Dorchester,007-007,REP Delegates,01,REP,Pamela Joyce Craig (Haley),3,0,1,2,0
+Dorchester,007-007,REP Delegates,01,REP,Julie Giordano (Trump),11,3,3,4,1
+Dorchester,007-007,REP Delegates,01,REP,Danielle Hornberger (Trump),9,3,2,3,1
+Dorchester,007-007,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",2,0,0,2,0
+Dorchester,007-007,REP Delegates,01,REP,Nate Sansom (Haley),2,0,1,1,0
+Dorchester,007-007,REP Delegates,01,REP,Kathy Szeliga (Trump),11,3,3,4,1
+Dorchester,007-007,REP Alternates,01,REP,Lauren Arikan (Trump),11,3,3,4,1
+Dorchester,007-007,REP Alternates,01,REP,Casi Boyer (Haley),1,0,0,1,0
+Dorchester,007-007,REP Alternates,01,REP,Barry Donadio (Trump),11,3,3,4,1
+Dorchester,007-007,REP Alternates,01,REP,Jeffery McBride (Trump),11,3,3,4,1
+Dorchester,007-007,REP Alternates,01,REP,Lauren Paige Strauss (Haley),1,0,0,1,0
+Dorchester,007-007,REP Alternates,01,REP,Marsha W. Swezey (Haley),2,0,1,1,0
+Dorchester,007-008,President - Vice Pres,01,REP,Nikki R. Haley,5,1,0,3,1
+Dorchester,007-008,President - Vice Pres,01,REP,Donald J. Trump,31,15,1,3,12
+Dorchester,007-008,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Dorchester,007-008,U.S. Senator,,REP,Chris Chaffee,2,1,0,1,0
+Dorchester,007-008,U.S. Senator,,REP,Robin Ficker,17,6,0,1,10
+Dorchester,007-008,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Dorchester,007-008,U.S. Senator,,REP,Larry Hogan,18,9,1,4,4
+Dorchester,007-008,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Dorchester,007-008,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,007-008,U.S. Congress,01,REP,"Chris Bruneau, Sr.",3,1,0,1,1
+Dorchester,007-008,U.S. Congress,01,REP,Andy Harris,33,14,1,5,13
+Dorchester,007-008,U.S. Congress,01,REP,Michael Scott Lemon,1,1,0,0,0
+Dorchester,007-008,REP Delegates,01,REP,Pamela Joyce Craig (Haley),6,1,1,3,1
+Dorchester,007-008,REP Delegates,01,REP,Julie Giordano (Trump),27,12,1,1,13
+Dorchester,007-008,REP Delegates,01,REP,Danielle Hornberger (Trump),26,14,0,2,10
+Dorchester,007-008,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",6,1,0,4,1
+Dorchester,007-008,REP Delegates,01,REP,Nate Sansom (Haley),4,1,0,2,1
+Dorchester,007-008,REP Delegates,01,REP,Kathy Szeliga (Trump),22,11,0,1,10
+Dorchester,007-008,REP Alternates,01,REP,Lauren Arikan (Trump),26,12,0,2,12
+Dorchester,007-008,REP Alternates,01,REP,Casi Boyer (Haley),4,1,0,2,1
+Dorchester,007-008,REP Alternates,01,REP,Barry Donadio (Trump),24,11,0,1,12
+Dorchester,007-008,REP Alternates,01,REP,Jeffery McBride (Trump),25,12,1,1,11
+Dorchester,007-008,REP Alternates,01,REP,Lauren Paige Strauss (Haley),5,1,0,3,1
+Dorchester,007-008,REP Alternates,01,REP,Marsha W. Swezey (Haley),5,1,0,3,1
+Dorchester,007-009,President - Vice Pres,01,REP,Nikki R. Haley,3,3,0,0,0
+Dorchester,007-009,President - Vice Pres,01,REP,Donald J. Trump,53,23,11,3,16
+Dorchester,007-009,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Dorchester,007-009,U.S. Senator,,REP,Chris Chaffee,3,1,1,0,1
+Dorchester,007-009,U.S. Senator,,REP,Robin Ficker,29,11,6,1,11
+Dorchester,007-009,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Dorchester,007-009,U.S. Senator,,REP,Larry Hogan,29,14,5,5,5
+Dorchester,007-009,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Dorchester,007-009,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,007-009,U.S. Congress,01,REP,"Chris Bruneau, Sr.",8,6,1,1,0
+Dorchester,007-009,U.S. Congress,01,REP,Andy Harris,48,18,10,4,16
+Dorchester,007-009,U.S. Congress,01,REP,Michael Scott Lemon,2,0,0,1,1
+Dorchester,007-009,REP Delegates,01,REP,Pamela Joyce Craig (Haley),4,3,0,1,0
+Dorchester,007-009,REP Delegates,01,REP,Julie Giordano (Trump),48,22,8,3,15
+Dorchester,007-009,REP Delegates,01,REP,Danielle Hornberger (Trump),47,19,9,3,16
+Dorchester,007-009,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",6,4,0,2,0
+Dorchester,007-009,REP Delegates,01,REP,Nate Sansom (Haley),5,3,0,2,0
+Dorchester,007-009,REP Delegates,01,REP,Kathy Szeliga (Trump),45,19,8,3,15
+Dorchester,007-009,REP Alternates,01,REP,Lauren Arikan (Trump),46,23,7,3,13
+Dorchester,007-009,REP Alternates,01,REP,Casi Boyer (Haley),5,3,0,2,0
+Dorchester,007-009,REP Alternates,01,REP,Barry Donadio (Trump),44,21,8,3,12
+Dorchester,007-009,REP Alternates,01,REP,Jeffery McBride (Trump),47,21,7,3,16
+Dorchester,007-009,REP Alternates,01,REP,Lauren Paige Strauss (Haley),4,3,0,1,0
+Dorchester,007-009,REP Alternates,01,REP,Marsha W. Swezey (Haley),5,2,0,2,1
+Dorchester,007-010,President - Vice Pres,01,REP,Nikki R. Haley,4,0,2,0,2
+Dorchester,007-010,President - Vice Pres,01,REP,Donald J. Trump,19,1,4,0,14
+Dorchester,007-010,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Dorchester,007-010,U.S. Senator,,REP,Chris Chaffee,0,0,0,0,0
+Dorchester,007-010,U.S. Senator,,REP,Robin Ficker,13,1,0,0,12
+Dorchester,007-010,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Dorchester,007-010,U.S. Senator,,REP,Larry Hogan,10,0,6,0,4
+Dorchester,007-010,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Dorchester,007-010,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,007-010,U.S. Congress,01,REP,"Chris Bruneau, Sr.",3,0,2,0,1
+Dorchester,007-010,U.S. Congress,01,REP,Andy Harris,19,1,3,0,15
+Dorchester,007-010,U.S. Congress,01,REP,Michael Scott Lemon,0,0,0,0,0
+Dorchester,007-010,REP Delegates,01,REP,Pamela Joyce Craig (Haley),7,0,2,0,5
+Dorchester,007-010,REP Delegates,01,REP,Julie Giordano (Trump),16,1,3,0,12
+Dorchester,007-010,REP Delegates,01,REP,Danielle Hornberger (Trump),14,1,3,0,10
+Dorchester,007-010,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",3,0,2,0,1
+Dorchester,007-010,REP Delegates,01,REP,Nate Sansom (Haley),3,0,2,0,1
+Dorchester,007-010,REP Delegates,01,REP,Kathy Szeliga (Trump),15,1,4,0,10
+Dorchester,007-010,REP Alternates,01,REP,Lauren Arikan (Trump),16,1,3,0,12
+Dorchester,007-010,REP Alternates,01,REP,Casi Boyer (Haley),4,0,2,0,2
+Dorchester,007-010,REP Alternates,01,REP,Barry Donadio (Trump),13,1,3,0,9
+Dorchester,007-010,REP Alternates,01,REP,Jeffery McBride (Trump),14,1,3,0,10
+Dorchester,007-010,REP Alternates,01,REP,Lauren Paige Strauss (Haley),4,0,2,0,2
+Dorchester,007-010,REP Alternates,01,REP,Marsha W. Swezey (Haley),3,0,2,0,1
+Dorchester,007-011,President - Vice Pres,01,REP,Nikki R. Haley,3,0,1,0,2
+Dorchester,007-011,President - Vice Pres,01,REP,Donald J. Trump,13,7,1,0,5
+Dorchester,007-011,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Dorchester,007-011,U.S. Senator,,REP,Chris Chaffee,2,1,0,0,1
+Dorchester,007-011,U.S. Senator,,REP,Robin Ficker,4,3,0,0,1
+Dorchester,007-011,U.S. Senator,,REP,Lorie R. Friend,3,0,0,0,3
+Dorchester,007-011,U.S. Senator,,REP,Larry Hogan,7,3,2,0,2
+Dorchester,007-011,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Dorchester,007-011,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,007-011,U.S. Congress,01,REP,"Chris Bruneau, Sr.",4,0,0,0,4
+Dorchester,007-011,U.S. Congress,01,REP,Andy Harris,10,7,1,0,2
+Dorchester,007-011,U.S. Congress,01,REP,Michael Scott Lemon,2,0,1,0,1
+Dorchester,007-011,REP Delegates,01,REP,Pamela Joyce Craig (Haley),3,0,1,0,2
+Dorchester,007-011,REP Delegates,01,REP,Julie Giordano (Trump),12,7,1,0,4
+Dorchester,007-011,REP Delegates,01,REP,Danielle Hornberger (Trump),11,7,1,0,3
+Dorchester,007-011,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",3,0,1,0,2
+Dorchester,007-011,REP Delegates,01,REP,Nate Sansom (Haley),3,0,1,0,2
+Dorchester,007-011,REP Delegates,01,REP,Kathy Szeliga (Trump),13,7,1,0,5
+Dorchester,007-011,REP Alternates,01,REP,Lauren Arikan (Trump),12,7,0,0,5
+Dorchester,007-011,REP Alternates,01,REP,Casi Boyer (Haley),3,0,1,0,2
+Dorchester,007-011,REP Alternates,01,REP,Barry Donadio (Trump),13,7,1,0,5
+Dorchester,007-011,REP Alternates,01,REP,Jeffery McBride (Trump),12,7,0,0,5
+Dorchester,007-011,REP Alternates,01,REP,Lauren Paige Strauss (Haley),3,0,1,0,2
+Dorchester,007-011,REP Alternates,01,REP,Marsha W. Swezey (Haley),3,0,1,0,2
+Dorchester,007-012,President - Vice Pres,01,REP,Nikki R. Haley,0,0,0,0,0
+Dorchester,007-012,President - Vice Pres,01,REP,Donald J. Trump,2,1,0,0,1
+Dorchester,007-012,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Dorchester,007-012,U.S. Senator,,REP,Chris Chaffee,0,0,0,0,0
+Dorchester,007-012,U.S. Senator,,REP,Robin Ficker,2,1,0,0,1
+Dorchester,007-012,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Dorchester,007-012,U.S. Senator,,REP,Larry Hogan,0,0,0,0,0
+Dorchester,007-012,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Dorchester,007-012,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,007-012,U.S. Congress,01,REP,"Chris Bruneau, Sr.",0,0,0,0,0
+Dorchester,007-012,U.S. Congress,01,REP,Andy Harris,2,1,0,0,1
+Dorchester,007-012,U.S. Congress,01,REP,Michael Scott Lemon,0,0,0,0,0
+Dorchester,007-012,REP Delegates,01,REP,Pamela Joyce Craig (Haley),0,0,0,0,0
+Dorchester,007-012,REP Delegates,01,REP,Julie Giordano (Trump),2,1,0,0,1
+Dorchester,007-012,REP Delegates,01,REP,Danielle Hornberger (Trump),2,1,0,0,1
+Dorchester,007-012,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",0,0,0,0,0
+Dorchester,007-012,REP Delegates,01,REP,Nate Sansom (Haley),0,0,0,0,0
+Dorchester,007-012,REP Delegates,01,REP,Kathy Szeliga (Trump),2,1,0,0,1
+Dorchester,007-012,REP Alternates,01,REP,Lauren Arikan (Trump),2,1,0,0,1
+Dorchester,007-012,REP Alternates,01,REP,Casi Boyer (Haley),0,0,0,0,0
+Dorchester,007-012,REP Alternates,01,REP,Barry Donadio (Trump),2,1,0,0,1
+Dorchester,007-012,REP Alternates,01,REP,Jeffery McBride (Trump),2,1,0,0,1
+Dorchester,007-012,REP Alternates,01,REP,Lauren Paige Strauss (Haley),0,0,0,0,0
+Dorchester,007-012,REP Alternates,01,REP,Marsha W. Swezey (Haley),0,0,0,0,0
+Dorchester,008-001,President - Vice Pres,01,REP,Nikki R. Haley,16,4,3,0,9
+Dorchester,008-001,President - Vice Pres,01,REP,Donald J. Trump,131,16,19,5,91
+Dorchester,008-001,U.S. Senator,,REP,Moe H. Barakat,1,0,1,0,0
+Dorchester,008-001,U.S. Senator,,REP,Chris Chaffee,12,1,0,1,10
+Dorchester,008-001,U.S. Senator,,REP,Robin Ficker,71,10,11,1,49
+Dorchester,008-001,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Dorchester,008-001,U.S. Senator,,REP,Larry Hogan,59,8,10,3,38
+Dorchester,008-001,U.S. Senator,,REP,John A. Myrick,4,1,0,0,3
+Dorchester,008-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,008-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",26,7,3,0,16
+Dorchester,008-001,U.S. Congress,01,REP,Andy Harris,111,13,15,5,78
+Dorchester,008-001,U.S. Congress,01,REP,Michael Scott Lemon,6,0,1,0,5
+Dorchester,008-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),18,5,2,0,11
+Dorchester,008-001,REP Delegates,01,REP,Julie Giordano (Trump),111,15,15,4,77
+Dorchester,008-001,REP Delegates,01,REP,Danielle Hornberger (Trump),109,14,11,4,80
+Dorchester,008-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",16,5,2,0,9
+Dorchester,008-001,REP Delegates,01,REP,Nate Sansom (Haley),14,5,2,0,7
+Dorchester,008-001,REP Delegates,01,REP,Kathy Szeliga (Trump),105,14,10,5,76
+Dorchester,008-001,REP Alternates,01,REP,Lauren Arikan (Trump),109,13,12,5,79
+Dorchester,008-001,REP Alternates,01,REP,Casi Boyer (Haley),17,6,2,0,9
+Dorchester,008-001,REP Alternates,01,REP,Barry Donadio (Trump),106,13,10,4,79
+Dorchester,008-001,REP Alternates,01,REP,Jeffery McBride (Trump),110,15,14,4,77
+Dorchester,008-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),15,5,2,0,8
+Dorchester,008-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),16,6,2,0,8
+Dorchester,009-001,President - Vice Pres,01,REP,Nikki R. Haley,15,1,4,2,8
+Dorchester,009-001,President - Vice Pres,01,REP,Donald J. Trump,104,8,9,3,84
+Dorchester,009-001,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Dorchester,009-001,U.S. Senator,,REP,Chris Chaffee,3,0,0,0,3
+Dorchester,009-001,U.S. Senator,,REP,Robin Ficker,59,7,5,0,47
+Dorchester,009-001,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Dorchester,009-001,U.S. Senator,,REP,Larry Hogan,53,2,8,5,38
+Dorchester,009-001,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Dorchester,009-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,009-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",13,0,1,0,12
+Dorchester,009-001,U.S. Congress,01,REP,Andy Harris,103,8,13,5,77
+Dorchester,009-001,U.S. Congress,01,REP,Michael Scott Lemon,2,1,0,0,1
+Dorchester,009-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),24,1,5,1,17
+Dorchester,009-001,REP Delegates,01,REP,Julie Giordano (Trump),80,6,9,3,62
+Dorchester,009-001,REP Delegates,01,REP,Danielle Hornberger (Trump),83,5,8,3,67
+Dorchester,009-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",14,1,5,0,8
+Dorchester,009-001,REP Delegates,01,REP,Nate Sansom (Haley),12,1,4,0,7
+Dorchester,009-001,REP Delegates,01,REP,Kathy Szeliga (Trump),85,8,8,3,66
+Dorchester,009-001,REP Alternates,01,REP,Lauren Arikan (Trump),87,7,8,3,69
+Dorchester,009-001,REP Alternates,01,REP,Casi Boyer (Haley),14,1,5,1,7
+Dorchester,009-001,REP Alternates,01,REP,Barry Donadio (Trump),78,6,8,3,61
+Dorchester,009-001,REP Alternates,01,REP,Jeffery McBride (Trump),83,6,8,3,66
+Dorchester,009-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),16,1,5,0,10
+Dorchester,009-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),13,1,4,0,8
+Dorchester,010-001,President - Vice Pres,01,REP,Nikki R. Haley,3,0,1,0,2
+Dorchester,010-001,President - Vice Pres,01,REP,Donald J. Trump,39,2,3,0,34
+Dorchester,010-001,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Dorchester,010-001,U.S. Senator,,REP,Chris Chaffee,2,0,0,0,2
+Dorchester,010-001,U.S. Senator,,REP,Robin Ficker,19,0,2,0,17
+Dorchester,010-001,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Dorchester,010-001,U.S. Senator,,REP,Larry Hogan,19,2,2,0,15
+Dorchester,010-001,U.S. Senator,,REP,John A. Myrick,1,0,0,0,1
+Dorchester,010-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,010-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",3,1,1,0,1
+Dorchester,010-001,U.S. Congress,01,REP,Andy Harris,39,1,3,0,35
+Dorchester,010-001,U.S. Congress,01,REP,Michael Scott Lemon,0,0,0,0,0
+Dorchester,010-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),6,0,1,0,5
+Dorchester,010-001,REP Delegates,01,REP,Julie Giordano (Trump),28,2,1,0,25
+Dorchester,010-001,REP Delegates,01,REP,Danielle Hornberger (Trump),31,2,1,0,28
+Dorchester,010-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",5,1,0,0,4
+Dorchester,010-001,REP Delegates,01,REP,Nate Sansom (Haley),3,0,0,0,3
+Dorchester,010-001,REP Delegates,01,REP,Kathy Szeliga (Trump),27,1,1,0,25
+Dorchester,010-001,REP Alternates,01,REP,Lauren Arikan (Trump),30,2,1,0,27
+Dorchester,010-001,REP Alternates,01,REP,Casi Boyer (Haley),4,0,1,0,3
+Dorchester,010-001,REP Alternates,01,REP,Barry Donadio (Trump),28,2,1,0,25
+Dorchester,010-001,REP Alternates,01,REP,Jeffery McBride (Trump),31,2,1,0,28
+Dorchester,010-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),3,0,1,0,2
+Dorchester,010-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),3,0,1,0,2
+Dorchester,011-001,President - Vice Pres,01,REP,Nikki R. Haley,1,0,0,0,1
+Dorchester,011-001,President - Vice Pres,01,REP,Donald J. Trump,11,1,1,0,9
+Dorchester,011-001,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Dorchester,011-001,U.S. Senator,,REP,Chris Chaffee,2,1,0,0,1
+Dorchester,011-001,U.S. Senator,,REP,Robin Ficker,6,0,1,0,5
+Dorchester,011-001,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Dorchester,011-001,U.S. Senator,,REP,Larry Hogan,4,0,0,0,4
+Dorchester,011-001,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Dorchester,011-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,011-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",0,0,0,0,0
+Dorchester,011-001,U.S. Congress,01,REP,Andy Harris,12,1,1,0,10
+Dorchester,011-001,U.S. Congress,01,REP,Michael Scott Lemon,0,0,0,0,0
+Dorchester,011-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),1,0,0,0,1
+Dorchester,011-001,REP Delegates,01,REP,Julie Giordano (Trump),11,1,1,0,9
+Dorchester,011-001,REP Delegates,01,REP,Danielle Hornberger (Trump),10,1,1,0,8
+Dorchester,011-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",1,0,0,0,1
+Dorchester,011-001,REP Delegates,01,REP,Nate Sansom (Haley),1,0,0,0,1
+Dorchester,011-001,REP Delegates,01,REP,Kathy Szeliga (Trump),10,1,1,0,8
+Dorchester,011-001,REP Alternates,01,REP,Lauren Arikan (Trump),10,1,1,0,8
+Dorchester,011-001,REP Alternates,01,REP,Casi Boyer (Haley),0,0,0,0,0
+Dorchester,011-001,REP Alternates,01,REP,Barry Donadio (Trump),10,1,1,0,8
+Dorchester,011-001,REP Alternates,01,REP,Jeffery McBride (Trump),12,1,1,0,10
+Dorchester,011-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),0,0,0,0,0
+Dorchester,011-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),1,0,0,0,1
+Dorchester,012-001,President - Vice Pres,01,REP,Nikki R. Haley,3,0,1,1,1
+Dorchester,012-001,President - Vice Pres,01,REP,Donald J. Trump,23,1,2,5,15
+Dorchester,012-001,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Dorchester,012-001,U.S. Senator,,REP,Chris Chaffee,0,0,0,0,0
+Dorchester,012-001,U.S. Senator,,REP,Robin Ficker,12,1,0,3,8
+Dorchester,012-001,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Dorchester,012-001,U.S. Senator,,REP,Larry Hogan,11,0,3,3,5
+Dorchester,012-001,U.S. Senator,,REP,John A. Myrick,2,0,0,0,2
+Dorchester,012-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,012-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",2,1,0,0,1
+Dorchester,012-001,U.S. Congress,01,REP,Andy Harris,20,0,0,6,14
+Dorchester,012-001,U.S. Congress,01,REP,Michael Scott Lemon,3,0,3,0,0
+Dorchester,012-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),4,0,1,1,2
+Dorchester,012-001,REP Delegates,01,REP,Julie Giordano (Trump),19,1,2,5,11
+Dorchester,012-001,REP Delegates,01,REP,Danielle Hornberger (Trump),18,0,2,4,12
+Dorchester,012-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",2,0,0,1,1
+Dorchester,012-001,REP Delegates,01,REP,Nate Sansom (Haley),1,0,0,0,1
+Dorchester,012-001,REP Delegates,01,REP,Kathy Szeliga (Trump),18,0,2,5,11
+Dorchester,012-001,REP Alternates,01,REP,Lauren Arikan (Trump),20,1,2,6,11
+Dorchester,012-001,REP Alternates,01,REP,Casi Boyer (Haley),3,0,1,0,2
+Dorchester,012-001,REP Alternates,01,REP,Barry Donadio (Trump),18,1,2,4,11
+Dorchester,012-001,REP Alternates,01,REP,Jeffery McBride (Trump),19,1,2,4,12
+Dorchester,012-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),3,0,1,1,1
+Dorchester,012-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),2,0,1,0,1
+Dorchester,012-002,President - Vice Pres,01,REP,Nikki R. Haley,4,0,1,0,3
+Dorchester,012-002,President - Vice Pres,01,REP,Donald J. Trump,9,2,2,0,5
+Dorchester,012-002,U.S. Senator,,REP,Moe H. Barakat,1,0,1,0,0
+Dorchester,012-002,U.S. Senator,,REP,Chris Chaffee,1,0,0,0,1
+Dorchester,012-002,U.S. Senator,,REP,Robin Ficker,3,1,0,0,2
+Dorchester,012-002,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Dorchester,012-002,U.S. Senator,,REP,Larry Hogan,7,1,1,0,5
+Dorchester,012-002,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Dorchester,012-002,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,012-002,U.S. Congress,01,REP,"Chris Bruneau, Sr.",0,0,0,0,0
+Dorchester,012-002,U.S. Congress,01,REP,Andy Harris,12,2,2,0,8
+Dorchester,012-002,U.S. Congress,01,REP,Michael Scott Lemon,0,0,0,0,0
+Dorchester,012-002,REP Delegates,01,REP,Pamela Joyce Craig (Haley),3,0,1,0,2
+Dorchester,012-002,REP Delegates,01,REP,Julie Giordano (Trump),9,2,1,0,6
+Dorchester,012-002,REP Delegates,01,REP,Danielle Hornberger (Trump),7,2,1,0,4
+Dorchester,012-002,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",3,0,0,0,3
+Dorchester,012-002,REP Delegates,01,REP,Nate Sansom (Haley),2,0,1,0,1
+Dorchester,012-002,REP Delegates,01,REP,Kathy Szeliga (Trump),8,2,2,0,4
+Dorchester,012-002,REP Alternates,01,REP,Lauren Arikan (Trump),6,1,1,0,4
+Dorchester,012-002,REP Alternates,01,REP,Casi Boyer (Haley),3,0,1,0,2
+Dorchester,012-002,REP Alternates,01,REP,Barry Donadio (Trump),6,2,1,0,3
+Dorchester,012-002,REP Alternates,01,REP,Jeffery McBride (Trump),6,1,1,0,4
+Dorchester,012-002,REP Alternates,01,REP,Lauren Paige Strauss (Haley),4,0,1,0,3
+Dorchester,012-002,REP Alternates,01,REP,Marsha W. Swezey (Haley),4,0,1,0,3
+Dorchester,013-001,President - Vice Pres,01,REP,Nikki R. Haley,8,2,1,0,5
+Dorchester,013-001,President - Vice Pres,01,REP,Donald J. Trump,56,12,2,0,42
+Dorchester,013-001,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Dorchester,013-001,U.S. Senator,,REP,Chris Chaffee,2,0,1,0,1
+Dorchester,013-001,U.S. Senator,,REP,Robin Ficker,38,4,1,0,33
+Dorchester,013-001,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Dorchester,013-001,U.S. Senator,,REP,Larry Hogan,20,9,1,0,10
+Dorchester,013-001,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Dorchester,013-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,013-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",13,0,1,0,12
+Dorchester,013-001,U.S. Congress,01,REP,Andy Harris,49,13,2,0,34
+Dorchester,013-001,U.S. Congress,01,REP,Michael Scott Lemon,1,1,0,0,0
+Dorchester,013-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),9,2,2,0,5
+Dorchester,013-001,REP Delegates,01,REP,Julie Giordano (Trump),49,11,2,0,36
+Dorchester,013-001,REP Delegates,01,REP,Danielle Hornberger (Trump),49,10,1,0,38
+Dorchester,013-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",5,1,0,0,4
+Dorchester,013-001,REP Delegates,01,REP,Nate Sansom (Haley),6,1,1,0,4
+Dorchester,013-001,REP Delegates,01,REP,Kathy Szeliga (Trump),45,10,1,0,34
+Dorchester,013-001,REP Alternates,01,REP,Lauren Arikan (Trump),46,11,1,0,34
+Dorchester,013-001,REP Alternates,01,REP,Casi Boyer (Haley),6,1,1,0,4
+Dorchester,013-001,REP Alternates,01,REP,Barry Donadio (Trump),47,11,2,0,34
+Dorchester,013-001,REP Alternates,01,REP,Jeffery McBride (Trump),48,10,1,0,37
+Dorchester,013-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),7,0,1,0,6
+Dorchester,013-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),6,1,0,0,5
+Dorchester,013-002,President - Vice Pres,01,REP,Nikki R. Haley,1,0,0,1,0
+Dorchester,013-002,President - Vice Pres,01,REP,Donald J. Trump,6,1,0,1,4
+Dorchester,013-002,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Dorchester,013-002,U.S. Senator,,REP,Chris Chaffee,0,0,0,0,0
+Dorchester,013-002,U.S. Senator,,REP,Robin Ficker,5,1,0,1,3
+Dorchester,013-002,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Dorchester,013-002,U.S. Senator,,REP,Larry Hogan,2,0,0,1,1
+Dorchester,013-002,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Dorchester,013-002,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,013-002,U.S. Congress,01,REP,"Chris Bruneau, Sr.",1,1,0,0,0
+Dorchester,013-002,U.S. Congress,01,REP,Andy Harris,5,0,0,1,4
+Dorchester,013-002,U.S. Congress,01,REP,Michael Scott Lemon,1,0,0,1,0
+Dorchester,013-002,REP Delegates,01,REP,Pamela Joyce Craig (Haley),1,0,0,1,0
+Dorchester,013-002,REP Delegates,01,REP,Julie Giordano (Trump),5,1,0,1,3
+Dorchester,013-002,REP Delegates,01,REP,Danielle Hornberger (Trump),5,1,0,1,3
+Dorchester,013-002,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",1,0,0,1,0
+Dorchester,013-002,REP Delegates,01,REP,Nate Sansom (Haley),1,0,0,1,0
+Dorchester,013-002,REP Delegates,01,REP,Kathy Szeliga (Trump),6,1,0,1,4
+Dorchester,013-002,REP Alternates,01,REP,Lauren Arikan (Trump),5,1,0,1,3
+Dorchester,013-002,REP Alternates,01,REP,Casi Boyer (Haley),1,0,0,1,0
+Dorchester,013-002,REP Alternates,01,REP,Barry Donadio (Trump),5,1,0,1,3
+Dorchester,013-002,REP Alternates,01,REP,Jeffery McBride (Trump),6,1,0,1,4
+Dorchester,013-002,REP Alternates,01,REP,Lauren Paige Strauss (Haley),1,0,0,1,0
+Dorchester,013-002,REP Alternates,01,REP,Marsha W. Swezey (Haley),1,0,0,1,0
+Dorchester,014-001,President - Vice Pres,01,REP,Nikki R. Haley,28,2,7,1,18
+Dorchester,014-001,President - Vice Pres,01,REP,Donald J. Trump,237,54,37,6,140
+Dorchester,014-001,U.S. Senator,,REP,Moe H. Barakat,6,2,2,0,2
+Dorchester,014-001,U.S. Senator,,REP,Chris Chaffee,12,2,1,1,8
+Dorchester,014-001,U.S. Senator,,REP,Robin Ficker,130,32,13,2,83
+Dorchester,014-001,U.S. Senator,,REP,Lorie R. Friend,3,0,1,0,2
+Dorchester,014-001,U.S. Senator,,REP,Larry Hogan,111,20,25,4,62
+Dorchester,014-001,U.S. Senator,,REP,John A. Myrick,4,1,1,0,2
+Dorchester,014-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,014-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",32,4,12,1,15
+Dorchester,014-001,U.S. Congress,01,REP,Andy Harris,228,53,32,5,138
+Dorchester,014-001,U.S. Congress,01,REP,Michael Scott Lemon,2,0,0,0,2
+Dorchester,014-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),33,5,10,1,17
+Dorchester,014-001,REP Delegates,01,REP,Julie Giordano (Trump),217,50,30,5,132
+Dorchester,014-001,REP Delegates,01,REP,Danielle Hornberger (Trump),206,46,28,6,126
+Dorchester,014-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",23,2,7,1,13
+Dorchester,014-001,REP Delegates,01,REP,Nate Sansom (Haley),26,3,7,1,15
+Dorchester,014-001,REP Delegates,01,REP,Kathy Szeliga (Trump),195,42,25,5,123
+Dorchester,014-001,REP Alternates,01,REP,Lauren Arikan (Trump),214,48,28,5,133
+Dorchester,014-001,REP Alternates,01,REP,Casi Boyer (Haley),34,4,9,1,20
+Dorchester,014-001,REP Alternates,01,REP,Barry Donadio (Trump),210,48,33,5,124
+Dorchester,014-001,REP Alternates,01,REP,Jeffery McBride (Trump),204,47,28,6,123
+Dorchester,014-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),26,2,7,1,16
+Dorchester,014-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),22,2,7,1,12
+Dorchester,014-002,President - Vice Pres,01,REP,Nikki R. Haley,0,0,0,0,0
+Dorchester,014-002,President - Vice Pres,01,REP,Donald J. Trump,8,1,0,0,7
+Dorchester,014-002,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Dorchester,014-002,U.S. Senator,,REP,Chris Chaffee,0,0,0,0,0
+Dorchester,014-002,U.S. Senator,,REP,Robin Ficker,7,1,0,0,6
+Dorchester,014-002,U.S. Senator,,REP,Lorie R. Friend,1,0,0,0,1
+Dorchester,014-002,U.S. Senator,,REP,Larry Hogan,0,0,0,0,0
+Dorchester,014-002,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Dorchester,014-002,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,014-002,U.S. Congress,01,REP,"Chris Bruneau, Sr.",4,0,0,0,4
+Dorchester,014-002,U.S. Congress,01,REP,Andy Harris,4,1,0,0,3
+Dorchester,014-002,U.S. Congress,01,REP,Michael Scott Lemon,0,0,0,0,0
+Dorchester,014-002,REP Delegates,01,REP,Pamela Joyce Craig (Haley),0,0,0,0,0
+Dorchester,014-002,REP Delegates,01,REP,Julie Giordano (Trump),8,1,0,0,7
+Dorchester,014-002,REP Delegates,01,REP,Danielle Hornberger (Trump),7,1,0,0,6
+Dorchester,014-002,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",0,0,0,0,0
+Dorchester,014-002,REP Delegates,01,REP,Nate Sansom (Haley),0,0,0,0,0
+Dorchester,014-002,REP Delegates,01,REP,Kathy Szeliga (Trump),7,1,0,0,6
+Dorchester,014-002,REP Alternates,01,REP,Lauren Arikan (Trump),7,1,0,0,6
+Dorchester,014-002,REP Alternates,01,REP,Casi Boyer (Haley),0,0,0,0,0
+Dorchester,014-002,REP Alternates,01,REP,Barry Donadio (Trump),8,1,0,0,7
+Dorchester,014-002,REP Alternates,01,REP,Jeffery McBride (Trump),7,1,0,0,6
+Dorchester,014-002,REP Alternates,01,REP,Lauren Paige Strauss (Haley),0,0,0,0,0
+Dorchester,014-002,REP Alternates,01,REP,Marsha W. Swezey (Haley),0,0,0,0,0
+Dorchester,014-003,President - Vice Pres,01,REP,Nikki R. Haley,7,1,3,3,0
+Dorchester,014-003,President - Vice Pres,01,REP,Donald J. Trump,39,15,8,2,14
+Dorchester,014-003,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Dorchester,014-003,U.S. Senator,,REP,Chris Chaffee,0,0,0,0,0
+Dorchester,014-003,U.S. Senator,,REP,Robin Ficker,26,14,3,1,8
+Dorchester,014-003,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Dorchester,014-003,U.S. Senator,,REP,Larry Hogan,18,2,5,4,7
+Dorchester,014-003,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Dorchester,014-003,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,014-003,U.S. Congress,01,REP,"Chris Bruneau, Sr.",10,4,2,3,1
+Dorchester,014-003,U.S. Congress,01,REP,Andy Harris,31,12,4,2,13
+Dorchester,014-003,U.S. Congress,01,REP,Michael Scott Lemon,3,0,2,0,1
+Dorchester,014-003,REP Delegates,01,REP,Pamela Joyce Craig (Haley),10,1,3,4,2
+Dorchester,014-003,REP Delegates,01,REP,Julie Giordano (Trump),31,12,6,1,12
+Dorchester,014-003,REP Delegates,01,REP,Danielle Hornberger (Trump),33,14,6,1,12
+Dorchester,014-003,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",7,0,3,4,0
+Dorchester,014-003,REP Delegates,01,REP,Nate Sansom (Haley),9,1,3,4,1
+Dorchester,014-003,REP Delegates,01,REP,Kathy Szeliga (Trump),30,12,6,1,11
+Dorchester,014-003,REP Alternates,01,REP,Lauren Arikan (Trump),33,14,7,1,11
+Dorchester,014-003,REP Alternates,01,REP,Casi Boyer (Haley),9,1,3,4,1
+Dorchester,014-003,REP Alternates,01,REP,Barry Donadio (Trump),32,12,6,1,13
+Dorchester,014-003,REP Alternates,01,REP,Jeffery McBride (Trump),28,11,5,1,11
+Dorchester,014-003,REP Alternates,01,REP,Lauren Paige Strauss (Haley),9,1,3,4,1
+Dorchester,014-003,REP Alternates,01,REP,Marsha W. Swezey (Haley),7,0,3,4,0
+Dorchester,014-004,President - Vice Pres,01,REP,Nikki R. Haley,2,0,1,0,1
+Dorchester,014-004,President - Vice Pres,01,REP,Donald J. Trump,11,2,4,0,5
+Dorchester,014-004,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Dorchester,014-004,U.S. Senator,,REP,Chris Chaffee,2,1,0,0,1
+Dorchester,014-004,U.S. Senator,,REP,Robin Ficker,6,0,2,0,4
+Dorchester,014-004,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Dorchester,014-004,U.S. Senator,,REP,Larry Hogan,5,1,3,0,1
+Dorchester,014-004,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Dorchester,014-004,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,014-004,U.S. Congress,01,REP,"Chris Bruneau, Sr.",1,1,0,0,0
+Dorchester,014-004,U.S. Congress,01,REP,Andy Harris,11,1,4,0,6
+Dorchester,014-004,U.S. Congress,01,REP,Michael Scott Lemon,0,0,0,0,0
+Dorchester,014-004,REP Delegates,01,REP,Pamela Joyce Craig (Haley),3,0,1,0,2
+Dorchester,014-004,REP Delegates,01,REP,Julie Giordano (Trump),11,2,4,0,5
+Dorchester,014-004,REP Delegates,01,REP,Danielle Hornberger (Trump),10,2,4,0,4
+Dorchester,014-004,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",2,0,1,0,1
+Dorchester,014-004,REP Delegates,01,REP,Nate Sansom (Haley),1,0,1,0,0
+Dorchester,014-004,REP Delegates,01,REP,Kathy Szeliga (Trump),9,2,4,0,3
+Dorchester,014-004,REP Alternates,01,REP,Lauren Arikan (Trump),11,2,4,0,5
+Dorchester,014-004,REP Alternates,01,REP,Casi Boyer (Haley),3,0,1,0,2
+Dorchester,014-004,REP Alternates,01,REP,Barry Donadio (Trump),10,2,3,0,5
+Dorchester,014-004,REP Alternates,01,REP,Jeffery McBride (Trump),8,2,3,0,3
+Dorchester,014-004,REP Alternates,01,REP,Lauren Paige Strauss (Haley),1,0,1,0,0
+Dorchester,014-004,REP Alternates,01,REP,Marsha W. Swezey (Haley),1,0,1,0,0
+Dorchester,015-001,President - Vice Pres,01,REP,Nikki R. Haley,23,1,10,0,12
+Dorchester,015-001,President - Vice Pres,01,REP,Donald J. Trump,169,22,42,6,99
+Dorchester,015-001,U.S. Senator,,REP,Moe H. Barakat,1,0,0,0,1
+Dorchester,015-001,U.S. Senator,,REP,Chris Chaffee,13,3,4,0,6
+Dorchester,015-001,U.S. Senator,,REP,Robin Ficker,74,10,13,1,50
+Dorchester,015-001,U.S. Senator,,REP,Lorie R. Friend,9,0,4,0,5
+Dorchester,015-001,U.S. Senator,,REP,Larry Hogan,91,9,29,5,48
+Dorchester,015-001,U.S. Senator,,REP,John A. Myrick,3,0,2,0,1
+Dorchester,015-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,015-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",23,1,8,0,14
+Dorchester,015-001,U.S. Congress,01,REP,Andy Harris,156,21,40,6,89
+Dorchester,015-001,U.S. Congress,01,REP,Michael Scott Lemon,12,0,4,0,8
+Dorchester,015-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),31,3,11,2,15
+Dorchester,015-001,REP Delegates,01,REP,Julie Giordano (Trump),151,18,40,3,90
+Dorchester,015-001,REP Delegates,01,REP,Danielle Hornberger (Trump),145,17,39,3,86
+Dorchester,015-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",21,1,8,0,12
+Dorchester,015-001,REP Delegates,01,REP,Nate Sansom (Haley),19,0,8,1,10
+Dorchester,015-001,REP Delegates,01,REP,Kathy Szeliga (Trump),136,16,39,4,77
+Dorchester,015-001,REP Alternates,01,REP,Lauren Arikan (Trump),148,17,39,5,87
+Dorchester,015-001,REP Alternates,01,REP,Casi Boyer (Haley),25,2,10,0,13
+Dorchester,015-001,REP Alternates,01,REP,Barry Donadio (Trump),150,20,39,3,88
+Dorchester,015-001,REP Alternates,01,REP,Jeffery McBride (Trump),149,17,39,4,89
+Dorchester,015-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),21,1,9,0,11
+Dorchester,015-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),18,2,7,0,9
+Dorchester,015-002,President - Vice Pres,01,REP,Nikki R. Haley,0,0,0,0,0
+Dorchester,015-002,President - Vice Pres,01,REP,Donald J. Trump,16,3,3,0,10
+Dorchester,015-002,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Dorchester,015-002,U.S. Senator,,REP,Chris Chaffee,0,0,0,0,0
+Dorchester,015-002,U.S. Senator,,REP,Robin Ficker,11,2,0,0,9
+Dorchester,015-002,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Dorchester,015-002,U.S. Senator,,REP,Larry Hogan,6,1,4,0,1
+Dorchester,015-002,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Dorchester,015-002,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,015-002,U.S. Congress,01,REP,"Chris Bruneau, Sr.",1,0,1,0,0
+Dorchester,015-002,U.S. Congress,01,REP,Andy Harris,16,3,3,0,10
+Dorchester,015-002,U.S. Congress,01,REP,Michael Scott Lemon,0,0,0,0,0
+Dorchester,015-002,REP Delegates,01,REP,Pamela Joyce Craig (Haley),0,0,0,0,0
+Dorchester,015-002,REP Delegates,01,REP,Julie Giordano (Trump),14,2,3,0,9
+Dorchester,015-002,REP Delegates,01,REP,Danielle Hornberger (Trump),14,3,2,0,9
+Dorchester,015-002,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",0,0,0,0,0
+Dorchester,015-002,REP Delegates,01,REP,Nate Sansom (Haley),0,0,0,0,0
+Dorchester,015-002,REP Delegates,01,REP,Kathy Szeliga (Trump),14,3,2,0,9
+Dorchester,015-002,REP Alternates,01,REP,Lauren Arikan (Trump),15,3,3,0,9
+Dorchester,015-002,REP Alternates,01,REP,Casi Boyer (Haley),0,0,0,0,0
+Dorchester,015-002,REP Alternates,01,REP,Barry Donadio (Trump),14,3,2,0,9
+Dorchester,015-002,REP Alternates,01,REP,Jeffery McBride (Trump),13,3,2,0,8
+Dorchester,015-002,REP Alternates,01,REP,Lauren Paige Strauss (Haley),0,0,0,0,0
+Dorchester,015-002,REP Alternates,01,REP,Marsha W. Swezey (Haley),0,0,0,0,0
+Dorchester,015-003,President - Vice Pres,01,REP,Nikki R. Haley,16,5,3,2,6
+Dorchester,015-003,President - Vice Pres,01,REP,Donald J. Trump,100,4,15,3,78
+Dorchester,015-003,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Dorchester,015-003,U.S. Senator,,REP,Chris Chaffee,6,1,0,0,5
+Dorchester,015-003,U.S. Senator,,REP,Robin Ficker,59,3,8,0,48
+Dorchester,015-003,U.S. Senator,,REP,Lorie R. Friend,1,1,0,0,0
+Dorchester,015-003,U.S. Senator,,REP,Larry Hogan,48,4,9,5,30
+Dorchester,015-003,U.S. Senator,,REP,John A. Myrick,1,0,1,0,0
+Dorchester,015-003,U.S. Senator,,REP,Laban Y. Seyoum,2,0,0,0,2
+Dorchester,015-003,U.S. Congress,01,REP,"Chris Bruneau, Sr.",23,3,2,0,18
+Dorchester,015-003,U.S. Congress,01,REP,Andy Harris,85,6,13,5,61
+Dorchester,015-003,U.S. Congress,01,REP,Michael Scott Lemon,5,0,3,0,2
+Dorchester,015-003,REP Delegates,01,REP,Pamela Joyce Craig (Haley),17,4,3,2,8
+Dorchester,015-003,REP Delegates,01,REP,Julie Giordano (Trump),84,4,12,3,65
+Dorchester,015-003,REP Delegates,01,REP,Danielle Hornberger (Trump),77,4,12,2,59
+Dorchester,015-003,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",17,5,3,2,7
+Dorchester,015-003,REP Delegates,01,REP,Nate Sansom (Haley),15,4,4,2,5
+Dorchester,015-003,REP Delegates,01,REP,Kathy Szeliga (Trump),79,4,12,2,61
+Dorchester,015-003,REP Alternates,01,REP,Lauren Arikan (Trump),79,4,11,2,62
+Dorchester,015-003,REP Alternates,01,REP,Casi Boyer (Haley),16,5,3,2,6
+Dorchester,015-003,REP Alternates,01,REP,Barry Donadio (Trump),80,4,11,3,62
+Dorchester,015-003,REP Alternates,01,REP,Jeffery McBride (Trump),83,4,15,2,62
+Dorchester,015-003,REP Alternates,01,REP,Lauren Paige Strauss (Haley),15,4,3,2,6
+Dorchester,015-003,REP Alternates,01,REP,Marsha W. Swezey (Haley),15,4,3,2,6
+Dorchester,015-004,President - Vice Pres,01,REP,Nikki R. Haley,0,0,0,0,0
+Dorchester,015-004,President - Vice Pres,01,REP,Donald J. Trump,2,0,0,0,2
+Dorchester,015-004,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Dorchester,015-004,U.S. Senator,,REP,Chris Chaffee,0,0,0,0,0
+Dorchester,015-004,U.S. Senator,,REP,Robin Ficker,2,0,0,0,2
+Dorchester,015-004,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Dorchester,015-004,U.S. Senator,,REP,Larry Hogan,0,0,0,0,0
+Dorchester,015-004,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Dorchester,015-004,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,015-004,U.S. Congress,01,REP,"Chris Bruneau, Sr.",2,0,0,0,2
+Dorchester,015-004,U.S. Congress,01,REP,Andy Harris,0,0,0,0,0
+Dorchester,015-004,U.S. Congress,01,REP,Michael Scott Lemon,0,0,0,0,0
+Dorchester,015-004,REP Delegates,01,REP,Pamela Joyce Craig (Haley),0,0,0,0,0
+Dorchester,015-004,REP Delegates,01,REP,Julie Giordano (Trump),2,0,0,0,2
+Dorchester,015-004,REP Delegates,01,REP,Danielle Hornberger (Trump),2,0,0,0,2
+Dorchester,015-004,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",0,0,0,0,0
+Dorchester,015-004,REP Delegates,01,REP,Nate Sansom (Haley),0,0,0,0,0
+Dorchester,015-004,REP Delegates,01,REP,Kathy Szeliga (Trump),2,0,0,0,2
+Dorchester,015-004,REP Alternates,01,REP,Lauren Arikan (Trump),2,0,0,0,2
+Dorchester,015-004,REP Alternates,01,REP,Casi Boyer (Haley),0,0,0,0,0
+Dorchester,015-004,REP Alternates,01,REP,Barry Donadio (Trump),2,0,0,0,2
+Dorchester,015-004,REP Alternates,01,REP,Jeffery McBride (Trump),2,0,0,0,2
+Dorchester,015-004,REP Alternates,01,REP,Lauren Paige Strauss (Haley),0,0,0,0,0
+Dorchester,015-004,REP Alternates,01,REP,Marsha W. Swezey (Haley),0,0,0,0,0
+Dorchester,016-001,President - Vice Pres,01,REP,Nikki R. Haley,13,0,6,0,7
+Dorchester,016-001,President - Vice Pres,01,REP,Donald J. Trump,83,11,8,5,59
+Dorchester,016-001,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Dorchester,016-001,U.S. Senator,,REP,Chris Chaffee,3,0,0,0,3
+Dorchester,016-001,U.S. Senator,,REP,Robin Ficker,41,5,2,1,33
+Dorchester,016-001,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Dorchester,016-001,U.S. Senator,,REP,Larry Hogan,53,5,12,4,32
+Dorchester,016-001,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Dorchester,016-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,016-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",14,1,2,0,11
+Dorchester,016-001,U.S. Congress,01,REP,Andy Harris,81,10,9,5,57
+Dorchester,016-001,U.S. Congress,01,REP,Michael Scott Lemon,3,0,3,0,0
+Dorchester,016-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),17,0,5,1,11
+Dorchester,016-001,REP Delegates,01,REP,Julie Giordano (Trump),72,11,8,3,50
+Dorchester,016-001,REP Delegates,01,REP,Danielle Hornberger (Trump),67,9,7,4,47
+Dorchester,016-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",18,2,6,0,10
+Dorchester,016-001,REP Delegates,01,REP,Nate Sansom (Haley),14,0,6,0,8
+Dorchester,016-001,REP Delegates,01,REP,Kathy Szeliga (Trump),63,9,7,4,43
+Dorchester,016-001,REP Alternates,01,REP,Lauren Arikan (Trump),70,9,5,4,52
+Dorchester,016-001,REP Alternates,01,REP,Casi Boyer (Haley),13,0,5,0,8
+Dorchester,016-001,REP Alternates,01,REP,Barry Donadio (Trump),63,9,5,3,46
+Dorchester,016-001,REP Alternates,01,REP,Jeffery McBride (Trump),64,9,6,4,45
+Dorchester,016-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),15,0,5,0,10
+Dorchester,016-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),13,0,5,0,8
+Dorchester,017-001,President - Vice Pres,01,REP,Nikki R. Haley,5,0,0,0,5
+Dorchester,017-001,President - Vice Pres,01,REP,Donald J. Trump,31,0,6,0,25
+Dorchester,017-001,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Dorchester,017-001,U.S. Senator,,REP,Chris Chaffee,4,1,0,0,3
+Dorchester,017-001,U.S. Senator,,REP,Robin Ficker,19,0,2,0,17
+Dorchester,017-001,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Dorchester,017-001,U.S. Senator,,REP,Larry Hogan,10,0,0,0,10
+Dorchester,017-001,U.S. Senator,,REP,John A. Myrick,2,0,2,0,0
+Dorchester,017-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,017-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",13,1,0,0,12
+Dorchester,017-001,U.S. Congress,01,REP,Andy Harris,23,0,6,0,17
+Dorchester,017-001,U.S. Congress,01,REP,Michael Scott Lemon,1,0,0,0,1
+Dorchester,017-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),5,0,0,0,5
+Dorchester,017-001,REP Delegates,01,REP,Julie Giordano (Trump),24,0,6,0,18
+Dorchester,017-001,REP Delegates,01,REP,Danielle Hornberger (Trump),22,0,6,0,16
+Dorchester,017-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",5,0,0,0,5
+Dorchester,017-001,REP Delegates,01,REP,Nate Sansom (Haley),4,0,0,0,4
+Dorchester,017-001,REP Delegates,01,REP,Kathy Szeliga (Trump),23,0,6,0,17
+Dorchester,017-001,REP Alternates,01,REP,Lauren Arikan (Trump),23,0,4,0,19
+Dorchester,017-001,REP Alternates,01,REP,Casi Boyer (Haley),6,1,0,0,5
+Dorchester,017-001,REP Alternates,01,REP,Barry Donadio (Trump),22,0,4,0,18
+Dorchester,017-001,REP Alternates,01,REP,Jeffery McBride (Trump),20,0,4,0,16
+Dorchester,017-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),7,1,0,0,6
+Dorchester,017-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),6,1,0,0,5
+Dorchester,017-002,President - Vice Pres,01,REP,Nikki R. Haley,1,0,0,0,1
+Dorchester,017-002,President - Vice Pres,01,REP,Donald J. Trump,2,0,0,0,2
+Dorchester,017-002,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Dorchester,017-002,U.S. Senator,,REP,Chris Chaffee,0,0,0,0,0
+Dorchester,017-002,U.S. Senator,,REP,Robin Ficker,2,0,0,0,2
+Dorchester,017-002,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Dorchester,017-002,U.S. Senator,,REP,Larry Hogan,1,0,0,0,1
+Dorchester,017-002,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Dorchester,017-002,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,017-002,U.S. Congress,01,REP,"Chris Bruneau, Sr.",2,0,0,0,2
+Dorchester,017-002,U.S. Congress,01,REP,Andy Harris,0,0,0,0,0
+Dorchester,017-002,U.S. Congress,01,REP,Michael Scott Lemon,1,0,0,0,1
+Dorchester,017-002,REP Delegates,01,REP,Pamela Joyce Craig (Haley),1,0,0,0,1
+Dorchester,017-002,REP Delegates,01,REP,Julie Giordano (Trump),2,0,0,0,2
+Dorchester,017-002,REP Delegates,01,REP,Danielle Hornberger (Trump),2,0,0,0,2
+Dorchester,017-002,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",1,0,0,0,1
+Dorchester,017-002,REP Delegates,01,REP,Nate Sansom (Haley),1,0,0,0,1
+Dorchester,017-002,REP Delegates,01,REP,Kathy Szeliga (Trump),2,0,0,0,2
+Dorchester,017-002,REP Alternates,01,REP,Lauren Arikan (Trump),2,0,0,0,2
+Dorchester,017-002,REP Alternates,01,REP,Casi Boyer (Haley),1,0,0,0,1
+Dorchester,017-002,REP Alternates,01,REP,Barry Donadio (Trump),2,0,0,0,2
+Dorchester,017-002,REP Alternates,01,REP,Jeffery McBride (Trump),2,0,0,0,2
+Dorchester,017-002,REP Alternates,01,REP,Lauren Paige Strauss (Haley),1,0,0,0,1
+Dorchester,017-002,REP Alternates,01,REP,Marsha W. Swezey (Haley),1,0,0,0,1
+Dorchester,018-001,President - Vice Pres,01,REP,Nikki R. Haley,0,0,0,0,0
+Dorchester,018-001,President - Vice Pres,01,REP,Donald J. Trump,14,0,0,0,14
+Dorchester,018-001,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Dorchester,018-001,U.S. Senator,,REP,Chris Chaffee,0,0,0,0,0
+Dorchester,018-001,U.S. Senator,,REP,Robin Ficker,11,0,0,0,11
+Dorchester,018-001,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Dorchester,018-001,U.S. Senator,,REP,Larry Hogan,3,0,0,0,3
+Dorchester,018-001,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Dorchester,018-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Dorchester,018-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",2,0,0,0,2
+Dorchester,018-001,U.S. Congress,01,REP,Andy Harris,11,0,0,0,11
+Dorchester,018-001,U.S. Congress,01,REP,Michael Scott Lemon,0,0,0,0,0
+Dorchester,018-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),0,0,0,0,0
+Dorchester,018-001,REP Delegates,01,REP,Julie Giordano (Trump),10,0,0,0,10
+Dorchester,018-001,REP Delegates,01,REP,Danielle Hornberger (Trump),11,0,0,0,11
+Dorchester,018-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",0,0,0,0,0
+Dorchester,018-001,REP Delegates,01,REP,Nate Sansom (Haley),0,0,0,0,0
+Dorchester,018-001,REP Delegates,01,REP,Kathy Szeliga (Trump),9,0,0,0,9
+Dorchester,018-001,REP Alternates,01,REP,Lauren Arikan (Trump),10,0,0,0,10
+Dorchester,018-001,REP Alternates,01,REP,Casi Boyer (Haley),0,0,0,0,0
+Dorchester,018-001,REP Alternates,01,REP,Barry Donadio (Trump),11,0,0,0,11
+Dorchester,018-001,REP Alternates,01,REP,Jeffery McBride (Trump),9,0,0,0,9
+Dorchester,018-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),0,0,0,0,0
+Dorchester,018-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),0,0,0,0,0
+Dorchester,001-001,Board of Education,005,NPA,Jerome J. Harris,37,2,10,4,21
+Dorchester,001-001,Board of Education,005,NPA,Michael Hartford,35,0,3,2,30
+Dorchester,001-001,Board of Education,005,NPA,Christopher M. Wheedleton,165,4,28,4,129
+Dorchester,002-003,Board of Education,005,NPA,Jerome J. Harris,4,1,2,0,1
+Dorchester,002-003,Board of Education,005,NPA,Michael Hartford,3,1,1,0,1
+Dorchester,002-003,Board of Education,005,NPA,Christopher M. Wheedleton,21,2,3,1,15
+Dorchester,002-004,Board of Education,005,NPA,Jerome J. Harris,4,0,3,0,1
+Dorchester,002-004,Board of Education,005,NPA,Michael Hartford,13,1,1,0,11
+Dorchester,002-004,Board of Education,005,NPA,Christopher M. Wheedleton,15,1,2,0,12
+Dorchester,003-001,Board of Education,005,NPA,Jerome J. Harris,7,1,0,2,4
+Dorchester,003-001,Board of Education,005,NPA,Michael Hartford,23,2,4,0,17
+Dorchester,003-001,Board of Education,005,NPA,Christopher M. Wheedleton,29,2,1,5,21
+Dorchester,003-002,Board of Education,005,NPA,Jerome J. Harris,29,3,2,4,20
+Dorchester,003-002,Board of Education,005,NPA,Michael Hartford,11,2,0,1,8
+Dorchester,003-002,Board of Education,005,NPA,Christopher M. Wheedleton,45,3,6,5,31
+Dorchester,003-003,Board of Education,005,NPA,Jerome J. Harris,1,0,0,0,1
+Dorchester,003-003,Board of Education,005,NPA,Michael Hartford,0,0,0,0,0
+Dorchester,003-003,Board of Education,005,NPA,Christopher M. Wheedleton,4,0,0,0,4
+Dorchester,004-001,Board of Education,001,NPA,Brandy Dawson Cumberland,27,1,6,3,17
+Dorchester,004-001,Board of Education,001,NPA,"Michael D. Diaz, Sr.",26,2,2,0,22
+Dorchester,004-001,Board of Education,001,NPA,Lucas A. Thorpe,10,0,2,1,7
+Dorchester,005-001,Board of Education,001,NPA,Brandy Dawson Cumberland,38,4,5,0,29
+Dorchester,005-001,Board of Education,001,NPA,"Michael D. Diaz, Sr.",8,2,2,0,4
+Dorchester,005-001,Board of Education,001,NPA,Lucas A. Thorpe,9,1,3,0,5
+Dorchester,006-001,Board of Education,001,NPA,Brandy Dawson Cumberland,54,7,4,4,39
+Dorchester,006-001,Board of Education,001,NPA,"Michael D. Diaz, Sr.",23,5,2,2,14
+Dorchester,006-001,Board of Education,001,NPA,Lucas A. Thorpe,17,1,2,1,13
+Dorchester,007-003,Board of Education,001,NPA,Brandy Dawson Cumberland,42,8,14,0,20
+Dorchester,007-003,Board of Education,001,NPA,"Michael D. Diaz, Sr.",76,20,9,5,42
+Dorchester,007-003,Board of Education,001,NPA,Lucas A. Thorpe,43,5,16,3,19
+Dorchester,007-004,Board of Education,001,NPA,Brandy Dawson Cumberland,32,12,7,6,7
+Dorchester,007-004,Board of Education,001,NPA,"Michael D. Diaz, Sr.",31,9,7,3,12
+Dorchester,007-004,Board of Education,001,NPA,Lucas A. Thorpe,29,7,10,0,12
+Dorchester,007-010,Board of Education,001,NPA,Brandy Dawson Cumberland,16,0,8,2,6
+Dorchester,007-010,Board of Education,001,NPA,"Michael D. Diaz, Sr.",15,1,1,2,11
+Dorchester,007-010,Board of Education,001,NPA,Lucas A. Thorpe,16,0,5,0,11
+Dorchester,007-011,Board of Education,001,NPA,Brandy Dawson Cumberland,8,3,2,1,2
+Dorchester,007-011,Board of Education,001,NPA,"Michael D. Diaz, Sr.",13,4,2,1,6
+Dorchester,007-011,Board of Education,001,NPA,Lucas A. Thorpe,5,1,1,2,1
+Dorchester,007-012,Board of Education,001,NPA,Brandy Dawson Cumberland,0,0,0,0,0
+Dorchester,007-012,Board of Education,001,NPA,"Michael D. Diaz, Sr.",0,0,0,0,0
+Dorchester,007-012,Board of Education,001,NPA,Lucas A. Thorpe,1,0,0,0,1
+Dorchester,008-001,Board of Education,001,NPA,Brandy Dawson Cumberland,51,7,18,4,22
+Dorchester,008-001,Board of Education,001,NPA,"Michael D. Diaz, Sr.",100,12,9,6,73
+Dorchester,008-001,Board of Education,001,NPA,Lucas A. Thorpe,52,5,15,5,27
+Dorchester,009-001,Board of Education,001,NPA,Brandy Dawson Cumberland,53,7,8,5,33
+Dorchester,009-001,Board of Education,001,NPA,"Michael D. Diaz, Sr.",61,2,10,0,49
+Dorchester,009-001,Board of Education,001,NPA,Lucas A. Thorpe,25,3,3,2,17
+Dorchester,010-001,Board of Education,001,NPA,Brandy Dawson Cumberland,56,4,13,2,37
+Dorchester,010-001,Board of Education,001,NPA,"Michael D. Diaz, Sr.",2,0,0,1,1
+Dorchester,010-001,Board of Education,001,NPA,Lucas A. Thorpe,6,0,0,1,5
+Dorchester,011-001,Board of Education,001,NPA,Brandy Dawson Cumberland,3,0,0,0,3
+Dorchester,011-001,Board of Education,001,NPA,"Michael D. Diaz, Sr.",5,1,0,0,4
+Dorchester,011-001,Board of Education,001,NPA,Lucas A. Thorpe,7,1,1,0,5
+Dorchester,012-001,Board of Education,005,NPA,Jerome J. Harris,11,1,3,4,3
+Dorchester,012-001,Board of Education,005,NPA,Michael Hartford,9,0,3,3,3
+Dorchester,012-001,Board of Education,005,NPA,Christopher M. Wheedleton,13,1,3,3,6
+Dorchester,012-002,Board of Education,005,NPA,Jerome J. Harris,34,1,18,5,10
+Dorchester,012-002,Board of Education,005,NPA,Michael Hartford,4,1,2,0,1
+Dorchester,012-002,Board of Education,005,NPA,Christopher M. Wheedleton,12,0,4,1,7
+Dorchester,013-001,Board of Education,001,NPA,Brandy Dawson Cumberland,20,7,0,0,13
+Dorchester,013-001,Board of Education,001,NPA,"Michael D. Diaz, Sr.",25,5,1,1,18
+Dorchester,013-001,Board of Education,001,NPA,Lucas A. Thorpe,20,1,2,1,16
+Dorchester,013-002,Board of Education,001,NPA,Brandy Dawson Cumberland,13,2,3,4,4
+Dorchester,013-002,Board of Education,001,NPA,"Michael D. Diaz, Sr.",5,0,0,1,4
+Dorchester,013-002,Board of Education,001,NPA,Lucas A. Thorpe,10,0,5,2,3
+Dorchester,014-001,Board of Education,005,NPA,Jerome J. Harris,66,14,17,3,32
+Dorchester,014-001,Board of Education,005,NPA,Michael Hartford,74,13,17,3,41
+Dorchester,014-001,Board of Education,005,NPA,Christopher M. Wheedleton,198,49,51,9,89
+Dorchester,014-002,Board of Education,005,NPA,Jerome J. Harris,6,2,4,0,0
+Dorchester,014-002,Board of Education,005,NPA,Michael Hartford,4,1,0,0,3
+Dorchester,014-002,Board of Education,005,NPA,Christopher M. Wheedleton,5,0,0,0,5
+Dorchester,014-003,Board of Education,001,NPA,Brandy Dawson Cumberland,20,8,5,2,5
+Dorchester,014-003,Board of Education,001,NPA,"Michael D. Diaz, Sr.",21,9,5,2,5
+Dorchester,014-003,Board of Education,001,NPA,Lucas A. Thorpe,20,6,3,1,10
+Dorchester,014-004,Board of Education,001,NPA,Brandy Dawson Cumberland,5,1,2,0,2
+Dorchester,014-004,Board of Education,001,NPA,"Michael D. Diaz, Sr.",9,3,3,0,3
+Dorchester,014-004,Board of Education,001,NPA,Lucas A. Thorpe,4,1,2,0,1
+Dorchester,015-002,Board of Education,005,NPA,Jerome J. Harris,6,1,0,2,3
+Dorchester,015-002,Board of Education,005,NPA,Michael Hartford,2,0,0,1,1
+Dorchester,015-002,Board of Education,005,NPA,Christopher M. Wheedleton,12,1,4,2,5
+Dorchester,016-001,Board of Education,001,NPA,Brandy Dawson Cumberland,41,5,8,3,25
+Dorchester,016-001,Board of Education,001,NPA,"Michael D. Diaz, Sr.",48,4,8,4,32
+Dorchester,016-001,Board of Education,001,NPA,Lucas A. Thorpe,36,1,7,1,27
+Dorchester,017-001,Board of Education,005,NPA,Jerome J. Harris,10,2,1,0,7
+Dorchester,017-001,Board of Education,005,NPA,Michael Hartford,8,0,3,0,5
+Dorchester,017-001,Board of Education,005,NPA,Christopher M. Wheedleton,27,1,3,0,23
+Dorchester,017-002,Board of Education,005,NPA,Jerome J. Harris,1,0,0,0,1
+Dorchester,017-002,Board of Education,005,NPA,Michael Hartford,0,0,0,0,0
+Dorchester,017-002,Board of Education,005,NPA,Christopher M. Wheedleton,3,0,0,0,3
+Dorchester,018-001,Board of Education,001,NPA,Brandy Dawson Cumberland,8,0,0,0,8
+Dorchester,018-001,Board of Education,001,NPA,"Michael D. Diaz, Sr.",6,0,1,0,5
+Dorchester,018-001,Board of Education,001,NPA,Lucas A. Thorpe,1,0,0,0,1

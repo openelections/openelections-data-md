@@ -1,0 +1,1837 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Charles,001-001,President - Vice Pres,05,DEM,Joe Biden,1111,153,532,26,400
+Charles,001-001,President - Vice Pres,05,DEM,Dean Phillips,20,4,3,1,12
+Charles,001-001,President - Vice Pres,05,DEM,Marianne Williamson,14,1,6,1,6
+Charles,001-001,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,102,7,47,4,44
+Charles,001-001,U.S. Senator,,DEM,Angela Alsobrooks,654,87,263,24,280
+Charles,001-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",9,0,7,1,1
+Charles,001-001,U.S. Senator,,DEM,Marcellus Crews,7,1,4,1,1
+Charles,001-001,U.S. Senator,,DEM,Brian E. Frydenborg,8,1,5,0,2
+Charles,001-001,U.S. Senator,,DEM,Scottie J. Griffin,7,0,6,0,1
+Charles,001-001,U.S. Senator,,DEM,Robert K. Houton,4,1,1,1,1
+Charles,001-001,U.S. Senator,,DEM,Joseph Perez,6,1,2,0,3
+Charles,001-001,U.S. Senator,,DEM,Steven Henry Seuferer,6,0,2,0,4
+Charles,001-001,U.S. Senator,,DEM,David J. Trone,517,72,275,5,165
+Charles,001-001,U.S. Senator,,DEM,Andrew Jaye Wildman,4,0,2,0,2
+Charles,001-001,U.S. Congress,05,DEM,Quincy Bareebe,93,21,41,1,30
+Charles,001-001,U.S. Congress,05,DEM,Andrea L. Crooms,85,9,35,3,38
+Charles,001-001,U.S. Congress,05,DEM,Steny Hoyer,882,118,427,15,322
+Charles,001-001,U.S. Congress,05,DEM,McKayla Wilkes,160,14,66,13,67
+Charles,001-001,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),151,18,67,8,58
+Charles,001-001,Democratic Delegates,05,DEM,Adrian Boafo (Biden),783,121,379,13,270
+Charles,001-001,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),940,136,436,20,348
+Charles,001-001,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),910,133,441,14,322
+Charles,001-001,Democratic Delegates,05,DEM,Zina Humphries (Biden),890,134,424,17,315
+Charles,001-001,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),846,127,402,14,303
+Charles,001-001,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),742,112,369,9,252
+Charles,001-001,Democratic Delegates,05,DEM,David M. Salazar (Biden),777,114,396,11,256
+Charles,001-001,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),961,133,466,17,345
+Charles,001-001,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),852,130,421,13,288
+Charles,001-002,President - Vice Pres,05,DEM,Joe Biden,587,84,274,12,217
+Charles,001-002,President - Vice Pres,05,DEM,Dean Phillips,19,2,4,2,11
+Charles,001-002,President - Vice Pres,05,DEM,Marianne Williamson,15,2,2,1,10
+Charles,001-002,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,91,16,25,4,46
+Charles,001-002,U.S. Senator,,DEM,Angela Alsobrooks,301,48,113,11,129
+Charles,001-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",10,1,3,1,5
+Charles,001-002,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Charles,001-002,U.S. Senator,,DEM,Brian E. Frydenborg,3,0,3,0,0
+Charles,001-002,U.S. Senator,,DEM,Scottie J. Griffin,10,3,1,2,4
+Charles,001-002,U.S. Senator,,DEM,Robert K. Houton,2,0,1,1,0
+Charles,001-002,U.S. Senator,,DEM,Joseph Perez,4,0,0,1,3
+Charles,001-002,U.S. Senator,,DEM,Steven Henry Seuferer,2,0,0,0,2
+Charles,001-002,U.S. Senator,,DEM,David J. Trone,366,49,178,3,136
+Charles,001-002,U.S. Senator,,DEM,Andrew Jaye Wildman,3,0,0,0,3
+Charles,001-002,U.S. Congress,05,DEM,Quincy Bareebe,48,17,11,1,19
+Charles,001-002,U.S. Congress,05,DEM,Andrea L. Crooms,37,5,13,1,18
+Charles,001-002,U.S. Congress,05,DEM,Steny Hoyer,549,77,248,14,210
+Charles,001-002,U.S. Congress,05,DEM,McKayla Wilkes,57,2,25,2,28
+Charles,001-002,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),107,16,27,6,58
+Charles,001-002,Democratic Delegates,05,DEM,Adrian Boafo (Biden),405,68,183,11,143
+Charles,001-002,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),482,76,218,14,174
+Charles,001-002,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),477,71,224,12,170
+Charles,001-002,Democratic Delegates,05,DEM,Zina Humphries (Biden),462,73,213,14,162
+Charles,001-002,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),445,71,199,14,161
+Charles,001-002,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),402,66,201,11,124
+Charles,001-002,Democratic Delegates,05,DEM,David M. Salazar (Biden),408,65,187,12,144
+Charles,001-002,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),486,76,231,14,165
+Charles,001-002,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),459,77,217,12,153
+Charles,002-001,President - Vice Pres,05,DEM,Joe Biden,148,17,65,3,63
+Charles,002-001,President - Vice Pres,05,DEM,Dean Phillips,2,0,0,0,2
+Charles,002-001,President - Vice Pres,05,DEM,Marianne Williamson,7,1,0,1,5
+Charles,002-001,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,21,1,8,1,11
+Charles,002-001,U.S. Senator,,DEM,Angela Alsobrooks,83,10,31,1,41
+Charles,002-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",5,2,1,1,1
+Charles,002-001,U.S. Senator,,DEM,Marcellus Crews,2,0,0,0,2
+Charles,002-001,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,1,0,0
+Charles,002-001,U.S. Senator,,DEM,Scottie J. Griffin,3,0,1,0,2
+Charles,002-001,U.S. Senator,,DEM,Robert K. Houton,1,0,0,0,1
+Charles,002-001,U.S. Senator,,DEM,Joseph Perez,1,0,0,0,1
+Charles,002-001,U.S. Senator,,DEM,Steven Henry Seuferer,1,1,0,0,0
+Charles,002-001,U.S. Senator,,DEM,David J. Trone,74,6,36,3,29
+Charles,002-001,U.S. Senator,,DEM,Andrew Jaye Wildman,2,0,0,0,2
+Charles,002-001,U.S. Congress,05,DEM,Quincy Bareebe,7,1,2,0,4
+Charles,002-001,U.S. Congress,05,DEM,Andrea L. Crooms,11,1,1,0,9
+Charles,002-001,U.S. Congress,05,DEM,Steny Hoyer,138,14,58,5,61
+Charles,002-001,U.S. Congress,05,DEM,McKayla Wilkes,18,3,9,0,6
+Charles,002-001,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),21,1,6,3,11
+Charles,002-001,Democratic Delegates,05,DEM,Adrian Boafo (Biden),103,13,50,3,37
+Charles,002-001,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),123,15,53,3,52
+Charles,002-001,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),121,13,57,3,48
+Charles,002-001,Democratic Delegates,05,DEM,Zina Humphries (Biden),113,13,52,3,45
+Charles,002-001,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),125,15,56,3,51
+Charles,002-001,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),97,12,48,2,35
+Charles,002-001,Democratic Delegates,05,DEM,David M. Salazar (Biden),108,13,48,3,44
+Charles,002-001,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),118,14,54,3,47
+Charles,002-001,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),101,14,46,2,39
+Charles,003-001,President - Vice Pres,05,DEM,Joe Biden,235,20,119,5,91
+Charles,003-001,President - Vice Pres,05,DEM,Dean Phillips,5,2,0,0,3
+Charles,003-001,President - Vice Pres,05,DEM,Marianne Williamson,8,0,4,0,4
+Charles,003-001,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,36,2,17,0,17
+Charles,003-001,U.S. Senator,,DEM,Angela Alsobrooks,163,16,68,2,77
+Charles,003-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Charles,003-001,U.S. Senator,,DEM,Marcellus Crews,2,0,1,0,1
+Charles,003-001,U.S. Senator,,DEM,Brian E. Frydenborg,2,0,0,0,2
+Charles,003-001,U.S. Senator,,DEM,Scottie J. Griffin,2,1,0,0,1
+Charles,003-001,U.S. Senator,,DEM,Robert K. Houton,2,0,1,0,1
+Charles,003-001,U.S. Senator,,DEM,Joseph Perez,2,0,2,0,0
+Charles,003-001,U.S. Senator,,DEM,Steven Henry Seuferer,2,0,1,0,1
+Charles,003-001,U.S. Senator,,DEM,David J. Trone,106,8,66,3,29
+Charles,003-001,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Charles,003-001,U.S. Congress,05,DEM,Quincy Bareebe,21,2,9,0,10
+Charles,003-001,U.S. Congress,05,DEM,Andrea L. Crooms,14,1,9,0,4
+Charles,003-001,U.S. Congress,05,DEM,Steny Hoyer,223,19,109,4,91
+Charles,003-001,U.S. Congress,05,DEM,McKayla Wilkes,25,2,12,1,10
+Charles,003-001,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),48,4,20,0,24
+Charles,003-001,Democratic Delegates,05,DEM,Adrian Boafo (Biden),147,12,71,3,61
+Charles,003-001,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),187,16,89,4,78
+Charles,003-001,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),168,15,81,3,69
+Charles,003-001,Democratic Delegates,05,DEM,Zina Humphries (Biden),159,14,75,2,68
+Charles,003-001,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),169,13,78,3,75
+Charles,003-001,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),145,13,76,1,55
+Charles,003-001,Democratic Delegates,05,DEM,David M. Salazar (Biden),139,12,69,2,56
+Charles,003-001,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),177,14,86,2,75
+Charles,003-001,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),156,15,78,1,62
+Charles,004-001,President - Vice Pres,05,DEM,Joe Biden,143,22,67,3,51
+Charles,004-001,President - Vice Pres,05,DEM,Dean Phillips,3,0,0,0,3
+Charles,004-001,President - Vice Pres,05,DEM,Marianne Williamson,4,1,0,0,3
+Charles,004-001,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,25,3,7,0,15
+Charles,004-001,U.S. Senator,,DEM,Angela Alsobrooks,74,4,33,0,37
+Charles,004-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",3,0,0,0,3
+Charles,004-001,U.S. Senator,,DEM,Marcellus Crews,1,0,1,0,0
+Charles,004-001,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Charles,004-001,U.S. Senator,,DEM,Scottie J. Griffin,1,0,0,0,1
+Charles,004-001,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Charles,004-001,U.S. Senator,,DEM,Joseph Perez,2,1,0,0,1
+Charles,004-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Charles,004-001,U.S. Senator,,DEM,David J. Trone,93,20,41,3,29
+Charles,004-001,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,0,0,1
+Charles,004-001,U.S. Congress,05,DEM,Quincy Bareebe,11,4,0,0,7
+Charles,004-001,U.S. Congress,05,DEM,Andrea L. Crooms,9,1,3,0,5
+Charles,004-001,U.S. Congress,05,DEM,Steny Hoyer,126,19,62,1,44
+Charles,004-001,U.S. Congress,05,DEM,McKayla Wilkes,27,0,10,2,15
+Charles,004-001,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),37,7,8,2,20
+Charles,004-001,Democratic Delegates,05,DEM,Adrian Boafo (Biden),105,14,50,2,39
+Charles,004-001,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),118,15,51,3,49
+Charles,004-001,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),115,14,50,1,50
+Charles,004-001,Democratic Delegates,05,DEM,Zina Humphries (Biden),109,16,47,3,43
+Charles,004-001,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),117,14,52,3,48
+Charles,004-001,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),94,12,43,2,37
+Charles,004-001,Democratic Delegates,05,DEM,David M. Salazar (Biden),101,14,49,3,35
+Charles,004-001,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),124,18,55,3,48
+Charles,004-001,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),114,16,49,3,46
+Charles,004-002,President - Vice Pres,05,DEM,Joe Biden,130,18,59,7,46
+Charles,004-002,President - Vice Pres,05,DEM,Dean Phillips,0,0,0,0,0
+Charles,004-002,President - Vice Pres,05,DEM,Marianne Williamson,3,1,0,0,2
+Charles,004-002,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,22,0,8,1,13
+Charles,004-002,U.S. Senator,,DEM,Angela Alsobrooks,65,7,25,4,29
+Charles,004-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,0,0,1
+Charles,004-002,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Charles,004-002,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Charles,004-002,U.S. Senator,,DEM,Scottie J. Griffin,1,0,1,0,0
+Charles,004-002,U.S. Senator,,DEM,Robert K. Houton,1,1,0,0,0
+Charles,004-002,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Charles,004-002,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Charles,004-002,U.S. Senator,,DEM,David J. Trone,87,11,44,4,28
+Charles,004-002,U.S. Senator,,DEM,Andrew Jaye Wildman,2,0,0,0,2
+Charles,004-002,U.S. Congress,05,DEM,Quincy Bareebe,11,3,3,1,4
+Charles,004-002,U.S. Congress,05,DEM,Andrea L. Crooms,8,1,3,2,2
+Charles,004-002,U.S. Congress,05,DEM,Steny Hoyer,112,14,52,3,43
+Charles,004-002,U.S. Congress,05,DEM,McKayla Wilkes,16,0,4,2,10
+Charles,004-002,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),22,1,7,1,13
+Charles,004-002,Democratic Delegates,05,DEM,Adrian Boafo (Biden),85,11,37,5,32
+Charles,004-002,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),94,14,34,6,40
+Charles,004-002,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),93,12,33,6,42
+Charles,004-002,Democratic Delegates,05,DEM,Zina Humphries (Biden),90,12,34,6,38
+Charles,004-002,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),87,15,32,5,35
+Charles,004-002,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),78,9,35,5,29
+Charles,004-002,Democratic Delegates,05,DEM,David M. Salazar (Biden),78,11,32,4,31
+Charles,004-002,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),99,13,40,6,40
+Charles,004-002,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),89,11,32,7,39
+Charles,005-001,President - Vice Pres,05,DEM,Joe Biden,287,38,131,4,114
+Charles,005-001,President - Vice Pres,05,DEM,Dean Phillips,6,0,1,0,5
+Charles,005-001,President - Vice Pres,05,DEM,Marianne Williamson,7,2,3,0,2
+Charles,005-001,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,52,3,25,0,24
+Charles,005-001,U.S. Senator,,DEM,Angela Alsobrooks,135,21,53,0,61
+Charles,005-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",6,0,2,1,3
+Charles,005-001,U.S. Senator,,DEM,Marcellus Crews,2,1,0,0,1
+Charles,005-001,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,1,0,0
+Charles,005-001,U.S. Senator,,DEM,Scottie J. Griffin,4,1,0,0,3
+Charles,005-001,U.S. Senator,,DEM,Robert K. Houton,3,1,1,0,1
+Charles,005-001,U.S. Senator,,DEM,Joseph Perez,2,0,1,0,1
+Charles,005-001,U.S. Senator,,DEM,Steven Henry Seuferer,2,0,1,0,1
+Charles,005-001,U.S. Senator,,DEM,David J. Trone,186,18,97,3,68
+Charles,005-001,U.S. Senator,,DEM,Andrew Jaye Wildman,2,0,1,0,1
+Charles,005-001,U.S. Congress,05,DEM,Quincy Bareebe,15,3,6,0,6
+Charles,005-001,U.S. Congress,05,DEM,Andrea L. Crooms,42,4,19,1,18
+Charles,005-001,U.S. Congress,05,DEM,Steny Hoyer,253,29,129,3,92
+Charles,005-001,U.S. Congress,05,DEM,McKayla Wilkes,32,4,6,0,22
+Charles,005-001,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),49,4,20,1,24
+Charles,005-001,Democratic Delegates,05,DEM,Adrian Boafo (Biden),192,27,86,4,75
+Charles,005-001,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),229,31,104,3,91
+Charles,005-001,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),224,30,102,4,88
+Charles,005-001,Democratic Delegates,05,DEM,Zina Humphries (Biden),214,29,96,3,86
+Charles,005-001,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),213,29,96,4,84
+Charles,005-001,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),189,24,92,4,69
+Charles,005-001,Democratic Delegates,05,DEM,David M. Salazar (Biden),192,26,92,4,70
+Charles,005-001,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),237,30,111,4,92
+Charles,005-001,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),210,30,96,4,80
+Charles,006-001,President - Vice Pres,05,DEM,Joe Biden,1202,232,421,26,523
+Charles,006-001,President - Vice Pres,05,DEM,Dean Phillips,13,2,6,0,5
+Charles,006-001,President - Vice Pres,05,DEM,Marianne Williamson,33,10,10,2,11
+Charles,006-001,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,82,16,20,0,46
+Charles,006-001,U.S. Senator,,DEM,Angela Alsobrooks,852,170,278,21,383
+Charles,006-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",6,0,1,0,5
+Charles,006-001,U.S. Senator,,DEM,Marcellus Crews,9,2,3,1,3
+Charles,006-001,U.S. Senator,,DEM,Brian E. Frydenborg,2,0,0,0,2
+Charles,006-001,U.S. Senator,,DEM,Scottie J. Griffin,4,1,2,0,1
+Charles,006-001,U.S. Senator,,DEM,Robert K. Houton,4,2,0,0,2
+Charles,006-001,U.S. Senator,,DEM,Joseph Perez,6,1,4,0,1
+Charles,006-001,U.S. Senator,,DEM,Steven Henry Seuferer,4,0,2,0,2
+Charles,006-001,U.S. Senator,,DEM,David J. Trone,427,83,157,5,182
+Charles,006-001,U.S. Senator,,DEM,Andrew Jaye Wildman,6,1,2,1,2
+Charles,006-001,U.S. Congress,05,DEM,Quincy Bareebe,82,22,17,3,40
+Charles,006-001,U.S. Congress,05,DEM,Andrea L. Crooms,93,17,21,4,51
+Charles,006-001,U.S. Congress,05,DEM,Steny Hoyer,914,181,327,15,391
+Charles,006-001,U.S. Congress,05,DEM,McKayla Wilkes,212,37,79,5,91
+Charles,006-001,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),199,41,51,5,102
+Charles,006-001,Democratic Delegates,05,DEM,Adrian Boafo (Biden),864,179,291,16,378
+Charles,006-001,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),1051,212,353,24,462
+Charles,006-001,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),1004,200,350,19,435
+Charles,006-001,Democratic Delegates,05,DEM,Zina Humphries (Biden),981,193,344,16,428
+Charles,006-001,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),930,191,309,18,412
+Charles,006-001,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),812,160,286,15,351
+Charles,006-001,Democratic Delegates,05,DEM,David M. Salazar (Biden),858,181,293,17,367
+Charles,006-001,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),1015,192,356,19,448
+Charles,006-001,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),934,187,323,18,406
+Charles,006-002,President - Vice Pres,05,DEM,Joe Biden,781,139,358,12,272
+Charles,006-002,President - Vice Pres,05,DEM,Dean Phillips,7,1,5,0,1
+Charles,006-002,President - Vice Pres,05,DEM,Marianne Williamson,6,1,0,0,5
+Charles,006-002,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,54,8,24,0,22
+Charles,006-002,U.S. Senator,,DEM,Angela Alsobrooks,520,95,218,7,200
+Charles,006-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",4,1,1,0,2
+Charles,006-002,U.S. Senator,,DEM,Marcellus Crews,5,0,2,0,3
+Charles,006-002,U.S. Senator,,DEM,Brian E. Frydenborg,7,2,1,0,4
+Charles,006-002,U.S. Senator,,DEM,Scottie J. Griffin,2,0,1,0,1
+Charles,006-002,U.S. Senator,,DEM,Robert K. Houton,1,0,0,0,1
+Charles,006-002,U.S. Senator,,DEM,Joseph Perez,3,1,1,0,1
+Charles,006-002,U.S. Senator,,DEM,Steven Henry Seuferer,1,1,0,0,0
+Charles,006-002,U.S. Senator,,DEM,David J. Trone,297,49,155,5,88
+Charles,006-002,U.S. Senator,,DEM,Andrew Jaye Wildman,2,0,1,0,1
+Charles,006-002,U.S. Congress,05,DEM,Quincy Bareebe,111,26,19,1,65
+Charles,006-002,U.S. Congress,05,DEM,Andrea L. Crooms,30,2,18,0,10
+Charles,006-002,U.S. Congress,05,DEM,Steny Hoyer,620,107,311,10,192
+Charles,006-002,U.S. Congress,05,DEM,McKayla Wilkes,78,13,31,0,34
+Charles,006-002,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),99,20,39,0,40
+Charles,006-002,Democratic Delegates,05,DEM,Adrian Boafo (Biden),545,100,259,6,180
+Charles,006-002,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),676,123,307,10,236
+Charles,006-002,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),616,110,295,9,202
+Charles,006-002,Democratic Delegates,05,DEM,Zina Humphries (Biden),618,112,295,10,201
+Charles,006-002,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),621,114,296,8,203
+Charles,006-002,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),506,85,253,7,161
+Charles,006-002,Democratic Delegates,05,DEM,David M. Salazar (Biden),529,93,264,7,165
+Charles,006-002,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),642,115,310,8,209
+Charles,006-002,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),580,105,286,8,181
+Charles,006-003,President - Vice Pres,05,DEM,Joe Biden,897,157,282,21,437
+Charles,006-003,President - Vice Pres,05,DEM,Dean Phillips,9,2,1,0,6
+Charles,006-003,President - Vice Pres,05,DEM,Marianne Williamson,17,3,4,2,8
+Charles,006-003,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,56,13,13,2,28
+Charles,006-003,U.S. Senator,,DEM,Angela Alsobrooks,643,103,179,19,342
+Charles,006-003,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",9,2,4,1,2
+Charles,006-003,U.S. Senator,,DEM,Marcellus Crews,9,2,2,0,5
+Charles,006-003,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,0,0,1
+Charles,006-003,U.S. Senator,,DEM,Scottie J. Griffin,2,0,0,0,2
+Charles,006-003,U.S. Senator,,DEM,Robert K. Houton,2,0,2,0,0
+Charles,006-003,U.S. Senator,,DEM,Joseph Perez,4,0,0,1,3
+Charles,006-003,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Charles,006-003,U.S. Senator,,DEM,David J. Trone,303,68,111,4,120
+Charles,006-003,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,1,0,0
+Charles,006-003,U.S. Congress,05,DEM,Quincy Bareebe,135,26,12,4,93
+Charles,006-003,U.S. Congress,05,DEM,Andrea L. Crooms,45,8,8,4,25
+Charles,006-003,U.S. Congress,05,DEM,Steny Hoyer,632,121,223,13,275
+Charles,006-003,U.S. Congress,05,DEM,McKayla Wilkes,149,18,49,3,79
+Charles,006-003,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),146,22,40,5,79
+Charles,006-003,Democratic Delegates,05,DEM,Adrian Boafo (Biden),684,118,226,12,328
+Charles,006-003,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),806,144,242,15,405
+Charles,006-003,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),767,133,245,14,375
+Charles,006-003,Democratic Delegates,05,DEM,Zina Humphries (Biden),751,131,239,13,368
+Charles,006-003,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),709,126,221,13,349
+Charles,006-003,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),583,100,190,9,284
+Charles,006-003,Democratic Delegates,05,DEM,David M. Salazar (Biden),646,114,211,11,310
+Charles,006-003,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),774,136,249,16,373
+Charles,006-003,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),700,125,223,11,341
+Charles,006-004,President - Vice Pres,05,DEM,Joe Biden,893,151,282,27,433
+Charles,006-004,President - Vice Pres,05,DEM,Dean Phillips,13,2,7,0,4
+Charles,006-004,President - Vice Pres,05,DEM,Marianne Williamson,15,2,5,2,6
+Charles,006-004,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,62,8,12,3,39
+Charles,006-004,U.S. Senator,,DEM,Angela Alsobrooks,666,107,194,22,343
+Charles,006-004,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",4,2,0,0,2
+Charles,006-004,U.S. Senator,,DEM,Marcellus Crews,9,1,2,1,5
+Charles,006-004,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,0,0,1
+Charles,006-004,U.S. Senator,,DEM,Scottie J. Griffin,3,0,2,0,1
+Charles,006-004,U.S. Senator,,DEM,Robert K. Houton,3,0,1,0,2
+Charles,006-004,U.S. Senator,,DEM,Joseph Perez,4,0,1,0,3
+Charles,006-004,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Charles,006-004,U.S. Senator,,DEM,David J. Trone,291,52,105,9,125
+Charles,006-004,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Charles,006-004,U.S. Congress,05,DEM,Quincy Bareebe,236,31,14,11,180
+Charles,006-004,U.S. Congress,05,DEM,Andrea L. Crooms,53,10,18,2,23
+Charles,006-004,U.S. Congress,05,DEM,Steny Hoyer,572,104,218,15,235
+Charles,006-004,U.S. Congress,05,DEM,McKayla Wilkes,109,18,46,4,41
+Charles,006-004,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),116,18,33,6,59
+Charles,006-004,Democratic Delegates,05,DEM,Adrian Boafo (Biden),667,121,222,14,310
+Charles,006-004,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),797,144,240,23,390
+Charles,006-004,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),761,138,243,19,361
+Charles,006-004,Democratic Delegates,05,DEM,Zina Humphries (Biden),757,134,244,21,358
+Charles,006-004,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),707,135,231,16,325
+Charles,006-004,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),609,117,210,13,269
+Charles,006-004,Democratic Delegates,05,DEM,David M. Salazar (Biden),645,119,221,14,291
+Charles,006-004,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),754,134,250,20,350
+Charles,006-004,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),692,126,229,16,321
+Charles,006-005,President - Vice Pres,05,DEM,Joe Biden,536,86,200,18,232
+Charles,006-005,President - Vice Pres,05,DEM,Dean Phillips,4,0,2,0,2
+Charles,006-005,President - Vice Pres,05,DEM,Marianne Williamson,8,3,2,1,2
+Charles,006-005,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,35,0,11,2,22
+Charles,006-005,U.S. Senator,,DEM,Angela Alsobrooks,415,58,147,14,196
+Charles,006-005,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",3,0,2,0,1
+Charles,006-005,U.S. Senator,,DEM,Marcellus Crews,2,1,0,0,1
+Charles,006-005,U.S. Senator,,DEM,Brian E. Frydenborg,2,0,1,0,1
+Charles,006-005,U.S. Senator,,DEM,Scottie J. Griffin,1,0,1,0,0
+Charles,006-005,U.S. Senator,,DEM,Robert K. Houton,1,1,0,0,0
+Charles,006-005,U.S. Senator,,DEM,Joseph Perez,1,0,1,0,0
+Charles,006-005,U.S. Senator,,DEM,Steven Henry Seuferer,2,0,0,0,2
+Charles,006-005,U.S. Senator,,DEM,David J. Trone,154,29,62,7,56
+Charles,006-005,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,0,0,1
+Charles,006-005,U.S. Congress,05,DEM,Quincy Bareebe,59,16,12,2,29
+Charles,006-005,U.S. Congress,05,DEM,Andrea L. Crooms,41,3,11,3,24
+Charles,006-005,U.S. Congress,05,DEM,Steny Hoyer,374,60,149,12,153
+Charles,006-005,U.S. Congress,05,DEM,McKayla Wilkes,96,10,35,3,48
+Charles,006-005,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),74,12,15,6,41
+Charles,006-005,Democratic Delegates,05,DEM,Adrian Boafo (Biden),372,59,144,14,155
+Charles,006-005,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),466,70,166,17,213
+Charles,006-005,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),435,70,161,17,187
+Charles,006-005,Democratic Delegates,05,DEM,Zina Humphries (Biden),422,65,158,17,182
+Charles,006-005,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),408,69,150,15,174
+Charles,006-005,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),342,55,139,12,136
+Charles,006-005,Democratic Delegates,05,DEM,David M. Salazar (Biden),350,59,138,13,140
+Charles,006-005,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),440,66,166,17,191
+Charles,006-005,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),392,64,146,17,165
+Charles,006-006,President - Vice Pres,05,DEM,Joe Biden,393,57,173,9,154
+Charles,006-006,President - Vice Pres,05,DEM,Dean Phillips,4,0,3,0,1
+Charles,006-006,President - Vice Pres,05,DEM,Marianne Williamson,13,1,3,0,9
+Charles,006-006,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,29,1,11,0,17
+Charles,006-006,U.S. Senator,,DEM,Angela Alsobrooks,267,35,109,5,118
+Charles,006-006,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",2,1,0,1,0
+Charles,006-006,U.S. Senator,,DEM,Marcellus Crews,2,0,0,0,2
+Charles,006-006,U.S. Senator,,DEM,Brian E. Frydenborg,2,0,1,0,1
+Charles,006-006,U.S. Senator,,DEM,Scottie J. Griffin,2,0,0,0,2
+Charles,006-006,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Charles,006-006,U.S. Senator,,DEM,Joseph Perez,1,0,0,0,1
+Charles,006-006,U.S. Senator,,DEM,Steven Henry Seuferer,1,0,0,0,1
+Charles,006-006,U.S. Senator,,DEM,David J. Trone,159,23,78,3,55
+Charles,006-006,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Charles,006-006,U.S. Congress,05,DEM,Quincy Bareebe,34,5,9,1,19
+Charles,006-006,U.S. Congress,05,DEM,Andrea L. Crooms,28,1,10,1,16
+Charles,006-006,U.S. Congress,05,DEM,Steny Hoyer,305,45,148,6,106
+Charles,006-006,U.S. Congress,05,DEM,McKayla Wilkes,67,8,20,1,38
+Charles,006-006,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),59,7,20,1,31
+Charles,006-006,Democratic Delegates,05,DEM,Adrian Boafo (Biden),292,45,129,5,113
+Charles,006-006,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),341,48,144,7,142
+Charles,006-006,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),334,50,144,7,133
+Charles,006-006,Democratic Delegates,05,DEM,Zina Humphries (Biden),318,46,139,5,128
+Charles,006-006,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),307,42,129,6,130
+Charles,006-006,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),264,37,125,3,99
+Charles,006-006,Democratic Delegates,05,DEM,David M. Salazar (Biden),278,40,124,4,110
+Charles,006-006,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),331,48,149,4,130
+Charles,006-006,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),301,47,128,6,120
+Charles,006-007,President - Vice Pres,05,DEM,Joe Biden,413,69,162,17,165
+Charles,006-007,President - Vice Pres,05,DEM,Dean Phillips,10,0,7,0,3
+Charles,006-007,President - Vice Pres,05,DEM,Marianne Williamson,9,0,3,1,5
+Charles,006-007,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,41,1,14,2,24
+Charles,006-007,U.S. Senator,,DEM,Angela Alsobrooks,286,36,100,12,138
+Charles,006-007,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",6,0,2,0,4
+Charles,006-007,U.S. Senator,,DEM,Marcellus Crews,5,2,1,0,2
+Charles,006-007,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,0,1,0
+Charles,006-007,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Charles,006-007,U.S. Senator,,DEM,Robert K. Houton,2,0,1,1,0
+Charles,006-007,U.S. Senator,,DEM,Joseph Perez,2,0,1,0,1
+Charles,006-007,U.S. Senator,,DEM,Steven Henry Seuferer,6,1,0,1,4
+Charles,006-007,U.S. Senator,,DEM,David J. Trone,157,30,75,5,47
+Charles,006-007,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,0,0,1
+Charles,006-007,U.S. Congress,05,DEM,Quincy Bareebe,36,12,5,2,17
+Charles,006-007,U.S. Congress,05,DEM,Andrea L. Crooms,31,1,17,2,11
+Charles,006-007,U.S. Congress,05,DEM,Steny Hoyer,300,47,124,13,116
+Charles,006-007,U.S. Congress,05,DEM,McKayla Wilkes,87,8,31,3,45
+Charles,006-007,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),69,6,26,2,35
+Charles,006-007,Democratic Delegates,05,DEM,Adrian Boafo (Biden),310,47,119,13,131
+Charles,006-007,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),367,58,135,14,160
+Charles,006-007,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),345,54,136,12,143
+Charles,006-007,Democratic Delegates,05,DEM,Zina Humphries (Biden),336,52,128,12,144
+Charles,006-007,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),330,56,123,15,136
+Charles,006-007,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),285,44,115,13,113
+Charles,006-007,Democratic Delegates,05,DEM,David M. Salazar (Biden),287,42,116,14,115
+Charles,006-007,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),356,51,139,15,151
+Charles,006-007,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),307,43,125,14,125
+Charles,006-008,President - Vice Pres,05,DEM,Joe Biden,476,76,171,7,222
+Charles,006-008,President - Vice Pres,05,DEM,Dean Phillips,5,0,1,0,4
+Charles,006-008,President - Vice Pres,05,DEM,Marianne Williamson,17,1,4,1,11
+Charles,006-008,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,39,5,8,0,26
+Charles,006-008,U.S. Senator,,DEM,Angela Alsobrooks,317,46,88,5,178
+Charles,006-008,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",3,0,1,1,1
+Charles,006-008,U.S. Senator,,DEM,Marcellus Crews,3,0,0,1,2
+Charles,006-008,U.S. Senator,,DEM,Brian E. Frydenborg,3,1,1,0,1
+Charles,006-008,U.S. Senator,,DEM,Scottie J. Griffin,2,0,0,0,2
+Charles,006-008,U.S. Senator,,DEM,Robert K. Houton,3,0,2,0,1
+Charles,006-008,U.S. Senator,,DEM,Joseph Perez,5,2,2,0,1
+Charles,006-008,U.S. Senator,,DEM,Steven Henry Seuferer,5,2,2,0,1
+Charles,006-008,U.S. Senator,,DEM,David J. Trone,190,31,87,0,72
+Charles,006-008,U.S. Senator,,DEM,Andrew Jaye Wildman,2,0,1,0,1
+Charles,006-008,U.S. Congress,05,DEM,Quincy Bareebe,46,8,13,0,25
+Charles,006-008,U.S. Congress,05,DEM,Andrea L. Crooms,41,7,7,0,27
+Charles,006-008,U.S. Congress,05,DEM,Steny Hoyer,350,58,133,5,154
+Charles,006-008,U.S. Congress,05,DEM,McKayla Wilkes,83,8,27,1,47
+Charles,006-008,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),86,12,20,3,51
+Charles,006-008,Democratic Delegates,05,DEM,Adrian Boafo (Biden),336,52,128,4,152
+Charles,006-008,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),411,63,147,6,195
+Charles,006-008,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),368,59,139,4,166
+Charles,006-008,Democratic Delegates,05,DEM,Zina Humphries (Biden),371,57,145,5,164
+Charles,006-008,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),371,62,134,5,170
+Charles,006-008,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),292,49,118,4,121
+Charles,006-008,Democratic Delegates,05,DEM,David M. Salazar (Biden),316,53,124,4,135
+Charles,006-008,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),391,61,152,5,173
+Charles,006-008,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),330,53,132,3,142
+Charles,006-009,President - Vice Pres,05,DEM,Joe Biden,333,48,115,7,163
+Charles,006-009,President - Vice Pres,05,DEM,Dean Phillips,2,0,0,0,2
+Charles,006-009,President - Vice Pres,05,DEM,Marianne Williamson,4,0,1,0,3
+Charles,006-009,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,25,1,6,2,16
+Charles,006-009,U.S. Senator,,DEM,Angela Alsobrooks,209,30,69,6,104
+Charles,006-009,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",3,0,1,1,1
+Charles,006-009,U.S. Senator,,DEM,Marcellus Crews,5,0,1,0,4
+Charles,006-009,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,1,0,0
+Charles,006-009,U.S. Senator,,DEM,Scottie J. Griffin,2,0,1,0,1
+Charles,006-009,U.S. Senator,,DEM,Robert K. Houton,1,0,0,0,1
+Charles,006-009,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Charles,006-009,U.S. Senator,,DEM,Steven Henry Seuferer,1,0,0,0,1
+Charles,006-009,U.S. Senator,,DEM,David J. Trone,138,18,47,2,71
+Charles,006-009,U.S. Senator,,DEM,Andrew Jaye Wildman,1,1,0,0,0
+Charles,006-009,U.S. Congress,05,DEM,Quincy Bareebe,32,9,5,4,14
+Charles,006-009,U.S. Congress,05,DEM,Andrea L. Crooms,21,1,5,1,14
+Charles,006-009,U.S. Congress,05,DEM,Steny Hoyer,240,34,92,3,111
+Charles,006-009,U.S. Congress,05,DEM,McKayla Wilkes,63,5,16,1,41
+Charles,006-009,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),47,8,15,2,22
+Charles,006-009,Democratic Delegates,05,DEM,Adrian Boafo (Biden),228,31,88,8,101
+Charles,006-009,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),288,38,104,8,138
+Charles,006-009,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),270,39,98,8,125
+Charles,006-009,Democratic Delegates,05,DEM,Zina Humphries (Biden),264,40,101,8,115
+Charles,006-009,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),256,39,94,8,115
+Charles,006-009,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),215,26,83,8,98
+Charles,006-009,Democratic Delegates,05,DEM,David M. Salazar (Biden),226,30,89,8,99
+Charles,006-009,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),279,41,103,8,127
+Charles,006-009,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),242,34,96,6,106
+Charles,006-010,President - Vice Pres,05,DEM,Joe Biden,1283,206,473,48,556
+Charles,006-010,President - Vice Pres,05,DEM,Dean Phillips,8,1,2,0,5
+Charles,006-010,President - Vice Pres,05,DEM,Marianne Williamson,17,4,2,0,11
+Charles,006-010,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,61,6,18,1,36
+Charles,006-010,U.S. Senator,,DEM,Angela Alsobrooks,956,133,319,32,472
+Charles,006-010,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",8,0,2,2,4
+Charles,006-010,U.S. Senator,,DEM,Marcellus Crews,8,1,3,1,3
+Charles,006-010,U.S. Senator,,DEM,Brian E. Frydenborg,2,0,1,0,1
+Charles,006-010,U.S. Senator,,DEM,Scottie J. Griffin,4,0,1,0,3
+Charles,006-010,U.S. Senator,,DEM,Robert K. Houton,2,1,0,0,1
+Charles,006-010,U.S. Senator,,DEM,Joseph Perez,4,2,2,0,0
+Charles,006-010,U.S. Senator,,DEM,Steven Henry Seuferer,2,0,0,1,1
+Charles,006-010,U.S. Senator,,DEM,David J. Trone,372,78,161,12,121
+Charles,006-010,U.S. Senator,,DEM,Andrew Jaye Wildman,4,0,1,2,1
+Charles,006-010,U.S. Congress,05,DEM,Quincy Bareebe,207,40,28,5,134
+Charles,006-010,U.S. Congress,05,DEM,Andrea L. Crooms,78,9,24,11,34
+Charles,006-010,U.S. Congress,05,DEM,Steny Hoyer,899,146,383,28,342
+Charles,006-010,U.S. Congress,05,DEM,McKayla Wilkes,169,20,55,5,89
+Charles,006-010,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),169,36,49,4,80
+Charles,006-010,Democratic Delegates,05,DEM,Adrian Boafo (Biden),951,165,351,28,407
+Charles,006-010,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),1093,179,394,33,487
+Charles,006-010,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),1030,170,382,33,445
+Charles,006-010,Democratic Delegates,05,DEM,Zina Humphries (Biden),1021,168,382,30,441
+Charles,006-010,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),983,171,364,31,417
+Charles,006-010,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),856,139,337,25,355
+Charles,006-010,Democratic Delegates,05,DEM,David M. Salazar (Biden),896,148,352,26,370
+Charles,006-010,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),1061,180,406,34,441
+Charles,006-010,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),943,164,352,30,397
+Charles,006-011,President - Vice Pres,05,DEM,Joe Biden,1250,234,440,33,543
+Charles,006-011,President - Vice Pres,05,DEM,Dean Phillips,10,0,4,0,6
+Charles,006-011,President - Vice Pres,05,DEM,Marianne Williamson,28,3,10,3,12
+Charles,006-011,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,96,14,19,3,60
+Charles,006-011,U.S. Senator,,DEM,Angela Alsobrooks,899,163,280,30,426
+Charles,006-011,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",9,0,3,0,6
+Charles,006-011,U.S. Senator,,DEM,Marcellus Crews,7,1,2,0,4
+Charles,006-011,U.S. Senator,,DEM,Brian E. Frydenborg,3,1,1,0,1
+Charles,006-011,U.S. Senator,,DEM,Scottie J. Griffin,3,0,2,0,1
+Charles,006-011,U.S. Senator,,DEM,Robert K. Houton,1,0,1,0,0
+Charles,006-011,U.S. Senator,,DEM,Joseph Perez,7,1,3,0,3
+Charles,006-011,U.S. Senator,,DEM,Steven Henry Seuferer,9,3,0,0,6
+Charles,006-011,U.S. Senator,,DEM,David J. Trone,435,82,172,9,172
+Charles,006-011,U.S. Senator,,DEM,Andrew Jaye Wildman,2,1,1,0,0
+Charles,006-011,U.S. Congress,05,DEM,Quincy Bareebe,142,41,44,7,50
+Charles,006-011,U.S. Congress,05,DEM,Andrea L. Crooms,82,10,19,3,50
+Charles,006-011,U.S. Congress,05,DEM,Steny Hoyer,921,183,341,18,379
+Charles,006-011,U.S. Congress,05,DEM,McKayla Wilkes,219,14,61,10,134
+Charles,006-011,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),175,29,46,5,95
+Charles,006-011,Democratic Delegates,05,DEM,Adrian Boafo (Biden),934,171,348,24,391
+Charles,006-011,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),1111,201,377,34,499
+Charles,006-011,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),1036,189,365,30,452
+Charles,006-011,Democratic Delegates,05,DEM,Zina Humphries (Biden),1032,184,366,30,452
+Charles,006-011,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),970,181,344,24,421
+Charles,006-011,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),846,150,323,21,352
+Charles,006-011,Democratic Delegates,05,DEM,David M. Salazar (Biden),894,165,338,26,365
+Charles,006-011,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),1057,191,378,32,456
+Charles,006-011,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),925,174,340,27,384
+Charles,006-012,President - Vice Pres,05,DEM,Joe Biden,193,27,68,7,91
+Charles,006-012,President - Vice Pres,05,DEM,Dean Phillips,3,1,0,0,2
+Charles,006-012,President - Vice Pres,05,DEM,Marianne Williamson,2,0,0,0,2
+Charles,006-012,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,12,1,3,1,7
+Charles,006-012,U.S. Senator,,DEM,Angela Alsobrooks,125,18,38,4,65
+Charles,006-012,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,1,0,0
+Charles,006-012,U.S. Senator,,DEM,Marcellus Crews,5,2,1,0,2
+Charles,006-012,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Charles,006-012,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Charles,006-012,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Charles,006-012,U.S. Senator,,DEM,Joseph Perez,1,0,0,0,1
+Charles,006-012,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Charles,006-012,U.S. Senator,,DEM,David J. Trone,75,9,31,3,32
+Charles,006-012,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Charles,006-012,U.S. Congress,05,DEM,Quincy Bareebe,23,5,8,4,6
+Charles,006-012,U.S. Congress,05,DEM,Andrea L. Crooms,13,6,3,0,4
+Charles,006-012,U.S. Congress,05,DEM,Steny Hoyer,146,18,53,2,73
+Charles,006-012,U.S. Congress,05,DEM,McKayla Wilkes,26,0,6,1,19
+Charles,006-012,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),20,1,6,1,12
+Charles,006-012,Democratic Delegates,05,DEM,Adrian Boafo (Biden),137,17,53,5,62
+Charles,006-012,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),147,21,48,5,73
+Charles,006-012,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),150,19,54,5,72
+Charles,006-012,Democratic Delegates,05,DEM,Zina Humphries (Biden),150,17,53,5,75
+Charles,006-012,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),144,21,48,5,70
+Charles,006-012,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),114,16,45,5,48
+Charles,006-012,Democratic Delegates,05,DEM,David M. Salazar (Biden),125,17,44,5,59
+Charles,006-012,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),145,20,55,5,65
+Charles,006-012,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),129,17,45,5,62
+Charles,006-013,President - Vice Pres,05,DEM,Joe Biden,697,111,170,18,398
+Charles,006-013,President - Vice Pres,05,DEM,Dean Phillips,9,0,2,1,6
+Charles,006-013,President - Vice Pres,05,DEM,Marianne Williamson,4,0,0,0,4
+Charles,006-013,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,41,1,14,3,23
+Charles,006-013,U.S. Senator,,DEM,Angela Alsobrooks,547,78,139,10,320
+Charles,006-013,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",6,2,1,0,3
+Charles,006-013,U.S. Senator,,DEM,Marcellus Crews,5,0,2,1,2
+Charles,006-013,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,0,1,0
+Charles,006-013,U.S. Senator,,DEM,Scottie J. Griffin,3,0,1,0,2
+Charles,006-013,U.S. Senator,,DEM,Robert K. Houton,3,0,1,1,1
+Charles,006-013,U.S. Senator,,DEM,Joseph Perez,6,0,4,0,2
+Charles,006-013,U.S. Senator,,DEM,Steven Henry Seuferer,1,0,0,0,1
+Charles,006-013,U.S. Senator,,DEM,David J. Trone,176,32,37,9,98
+Charles,006-013,U.S. Senator,,DEM,Andrew Jaye Wildman,2,0,1,0,1
+Charles,006-013,U.S. Congress,05,DEM,Quincy Bareebe,148,20,20,6,102
+Charles,006-013,U.S. Congress,05,DEM,Andrea L. Crooms,41,3,10,1,27
+Charles,006-013,U.S. Congress,05,DEM,Steny Hoyer,441,75,119,13,234
+Charles,006-013,U.S. Congress,05,DEM,McKayla Wilkes,115,13,34,2,66
+Charles,006-013,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),92,9,26,3,54
+Charles,006-013,Democratic Delegates,05,DEM,Adrian Boafo (Biden),511,84,130,14,283
+Charles,006-013,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),611,90,148,16,357
+Charles,006-013,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),567,90,146,12,319
+Charles,006-013,Democratic Delegates,05,DEM,Zina Humphries (Biden),570,86,141,16,327
+Charles,006-013,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),542,86,128,16,312
+Charles,006-013,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),444,70,114,11,249
+Charles,006-013,Democratic Delegates,05,DEM,David M. Salazar (Biden),473,77,124,14,258
+Charles,006-013,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),572,89,144,14,325
+Charles,006-013,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),504,75,138,13,278
+Charles,006-014,President - Vice Pres,05,DEM,Joe Biden,421,83,120,17,201
+Charles,006-014,President - Vice Pres,05,DEM,Dean Phillips,8,1,3,2,2
+Charles,006-014,President - Vice Pres,05,DEM,Marianne Williamson,4,0,3,0,1
+Charles,006-014,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,33,5,5,2,21
+Charles,006-014,U.S. Senator,,DEM,Angela Alsobrooks,299,48,85,13,153
+Charles,006-014,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",3,1,0,0,2
+Charles,006-014,U.S. Senator,,DEM,Marcellus Crews,1,0,0,0,1
+Charles,006-014,U.S. Senator,,DEM,Brian E. Frydenborg,3,0,1,1,1
+Charles,006-014,U.S. Senator,,DEM,Scottie J. Griffin,1,1,0,0,0
+Charles,006-014,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Charles,006-014,U.S. Senator,,DEM,Joseph Perez,3,0,0,1,2
+Charles,006-014,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Charles,006-014,U.S. Senator,,DEM,David J. Trone,153,39,42,6,66
+Charles,006-014,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Charles,006-014,U.S. Congress,05,DEM,Quincy Bareebe,91,12,9,4,66
+Charles,006-014,U.S. Congress,05,DEM,Andrea L. Crooms,15,4,4,0,7
+Charles,006-014,U.S. Congress,05,DEM,Steny Hoyer,305,61,100,15,129
+Charles,006-014,U.S. Congress,05,DEM,McKayla Wilkes,47,12,13,2,20
+Charles,006-014,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),74,12,14,3,45
+Charles,006-014,Democratic Delegates,05,DEM,Adrian Boafo (Biden),322,70,89,16,147
+Charles,006-014,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),376,81,90,18,187
+Charles,006-014,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),361,76,95,17,173
+Charles,006-014,Democratic Delegates,05,DEM,Zina Humphries (Biden),357,77,92,18,170
+Charles,006-014,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),342,76,90,15,161
+Charles,006-014,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),294,68,78,14,134
+Charles,006-014,Democratic Delegates,05,DEM,David M. Salazar (Biden),314,69,90,15,140
+Charles,006-014,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),360,78,98,15,169
+Charles,006-014,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),313,66,83,16,148
+Charles,006-015,President - Vice Pres,05,DEM,Joe Biden,213,57,58,5,93
+Charles,006-015,President - Vice Pres,05,DEM,Dean Phillips,6,0,3,0,3
+Charles,006-015,President - Vice Pres,05,DEM,Marianne Williamson,8,3,3,1,1
+Charles,006-015,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,16,4,2,0,10
+Charles,006-015,U.S. Senator,,DEM,Angela Alsobrooks,150,46,32,5,67
+Charles,006-015,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Charles,006-015,U.S. Senator,,DEM,Marcellus Crews,1,0,0,0,1
+Charles,006-015,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,0,0,1
+Charles,006-015,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Charles,006-015,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Charles,006-015,U.S. Senator,,DEM,Joseph Perez,1,1,0,0,0
+Charles,006-015,U.S. Senator,,DEM,Steven Henry Seuferer,2,0,1,0,1
+Charles,006-015,U.S. Senator,,DEM,David J. Trone,85,17,31,1,36
+Charles,006-015,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Charles,006-015,U.S. Congress,05,DEM,Quincy Bareebe,25,14,4,1,6
+Charles,006-015,U.S. Congress,05,DEM,Andrea L. Crooms,18,1,5,0,12
+Charles,006-015,U.S. Congress,05,DEM,Steny Hoyer,153,40,46,3,64
+Charles,006-015,U.S. Congress,05,DEM,McKayla Wilkes,44,9,10,2,23
+Charles,006-015,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),39,9,11,3,16
+Charles,006-015,Democratic Delegates,05,DEM,Adrian Boafo (Biden),169,46,49,3,71
+Charles,006-015,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),202,55,55,4,88
+Charles,006-015,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),191,52,54,4,81
+Charles,006-015,Democratic Delegates,05,DEM,Zina Humphries (Biden),194,54,53,3,84
+Charles,006-015,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),180,48,46,4,82
+Charles,006-015,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),162,46,47,3,66
+Charles,006-015,Democratic Delegates,05,DEM,David M. Salazar (Biden),164,46,47,3,68
+Charles,006-015,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),182,49,55,4,74
+Charles,006-015,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),174,48,52,4,70
+Charles,006-016,President - Vice Pres,05,DEM,Joe Biden,292,54,110,13,115
+Charles,006-016,President - Vice Pres,05,DEM,Dean Phillips,2,1,0,0,1
+Charles,006-016,President - Vice Pres,05,DEM,Marianne Williamson,6,0,2,0,4
+Charles,006-016,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,21,2,5,4,10
+Charles,006-016,U.S. Senator,,DEM,Angela Alsobrooks,216,37,79,8,92
+Charles,006-016,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",2,0,1,1,0
+Charles,006-016,U.S. Senator,,DEM,Marcellus Crews,1,0,0,1,0
+Charles,006-016,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Charles,006-016,U.S. Senator,,DEM,Scottie J. Griffin,1,0,1,0,0
+Charles,006-016,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Charles,006-016,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Charles,006-016,U.S. Senator,,DEM,Steven Henry Seuferer,3,0,0,0,3
+Charles,006-016,U.S. Senator,,DEM,David J. Trone,99,20,36,7,36
+Charles,006-016,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Charles,006-016,U.S. Congress,05,DEM,Quincy Bareebe,36,7,9,3,17
+Charles,006-016,U.S. Congress,05,DEM,Andrea L. Crooms,21,2,4,1,14
+Charles,006-016,U.S. Congress,05,DEM,Steny Hoyer,212,40,89,7,76
+Charles,006-016,U.S. Congress,05,DEM,McKayla Wilkes,44,8,13,5,18
+Charles,006-016,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),42,5,13,2,22
+Charles,006-016,Democratic Delegates,05,DEM,Adrian Boafo (Biden),197,37,69,10,81
+Charles,006-016,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),241,43,84,11,103
+Charles,006-016,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),236,38,87,10,101
+Charles,006-016,Democratic Delegates,05,DEM,Zina Humphries (Biden),229,40,84,10,95
+Charles,006-016,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),216,40,73,12,91
+Charles,006-016,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),179,33,67,9,70
+Charles,006-016,Democratic Delegates,05,DEM,David M. Salazar (Biden),205,36,72,9,88
+Charles,006-016,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),238,43,88,11,96
+Charles,006-016,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),218,37,78,12,91
+Charles,007-001,President - Vice Pres,05,DEM,Joe Biden,115,12,55,2,46
+Charles,007-001,President - Vice Pres,05,DEM,Dean Phillips,2,0,2,0,0
+Charles,007-001,President - Vice Pres,05,DEM,Marianne Williamson,3,0,0,1,2
+Charles,007-001,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,12,1,5,0,6
+Charles,007-001,U.S. Senator,,DEM,Angela Alsobrooks,62,9,26,3,24
+Charles,007-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,1,0,0
+Charles,007-001,U.S. Senator,,DEM,Marcellus Crews,1,0,0,0,1
+Charles,007-001,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Charles,007-001,U.S. Senator,,DEM,Scottie J. Griffin,2,0,1,0,1
+Charles,007-001,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Charles,007-001,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Charles,007-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Charles,007-001,U.S. Senator,,DEM,David J. Trone,68,4,36,0,28
+Charles,007-001,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Charles,007-001,U.S. Congress,05,DEM,Quincy Bareebe,4,1,2,0,1
+Charles,007-001,U.S. Congress,05,DEM,Andrea L. Crooms,10,0,4,0,6
+Charles,007-001,U.S. Congress,05,DEM,Steny Hoyer,105,11,55,2,37
+Charles,007-001,U.S. Congress,05,DEM,McKayla Wilkes,12,1,2,0,9
+Charles,007-001,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),22,3,10,1,8
+Charles,007-001,Democratic Delegates,05,DEM,Adrian Boafo (Biden),81,9,40,1,31
+Charles,007-001,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),96,10,46,1,39
+Charles,007-001,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),92,12,43,1,36
+Charles,007-001,Democratic Delegates,05,DEM,Zina Humphries (Biden),87,10,43,1,33
+Charles,007-001,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),83,10,39,1,33
+Charles,007-001,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),75,9,35,1,30
+Charles,007-001,Democratic Delegates,05,DEM,David M. Salazar (Biden),83,9,43,1,30
+Charles,007-001,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),92,12,43,1,36
+Charles,007-001,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),85,11,40,1,33
+Charles,007-002,President - Vice Pres,05,DEM,Joe Biden,302,21,98,13,170
+Charles,007-002,President - Vice Pres,05,DEM,Dean Phillips,6,0,2,0,4
+Charles,007-002,President - Vice Pres,05,DEM,Marianne Williamson,6,2,1,0,3
+Charles,007-002,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,20,1,3,0,16
+Charles,007-002,U.S. Senator,,DEM,Angela Alsobrooks,179,10,48,7,114
+Charles,007-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",6,1,3,0,2
+Charles,007-002,U.S. Senator,,DEM,Marcellus Crews,3,1,1,1,0
+Charles,007-002,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,0,0,1
+Charles,007-002,U.S. Senator,,DEM,Scottie J. Griffin,2,1,0,0,1
+Charles,007-002,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Charles,007-002,U.S. Senator,,DEM,Joseph Perez,2,0,1,0,1
+Charles,007-002,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Charles,007-002,U.S. Senator,,DEM,David J. Trone,138,11,49,5,73
+Charles,007-002,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Charles,007-002,U.S. Congress,05,DEM,Quincy Bareebe,16,2,3,0,11
+Charles,007-002,U.S. Congress,05,DEM,Andrea L. Crooms,24,0,4,1,19
+Charles,007-002,U.S. Congress,05,DEM,Steny Hoyer,243,21,78,11,133
+Charles,007-002,U.S. Congress,05,DEM,McKayla Wilkes,49,1,16,1,31
+Charles,007-002,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),46,2,13,2,29
+Charles,007-002,Democratic Delegates,05,DEM,Adrian Boafo (Biden),204,16,63,7,118
+Charles,007-002,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),250,20,75,8,147
+Charles,007-002,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),230,19,76,5,130
+Charles,007-002,Democratic Delegates,05,DEM,Zina Humphries (Biden),223,18,72,6,127
+Charles,007-002,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),225,20,73,10,122
+Charles,007-002,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),190,15,64,5,106
+Charles,007-002,Democratic Delegates,05,DEM,David M. Salazar (Biden),208,19,71,5,113
+Charles,007-002,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),234,20,78,6,130
+Charles,007-002,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),210,17,72,7,114
+Charles,007-003,President - Vice Pres,05,DEM,Joe Biden,1111,139,406,26,540
+Charles,007-003,President - Vice Pres,05,DEM,Dean Phillips,12,2,4,2,4
+Charles,007-003,President - Vice Pres,05,DEM,Marianne Williamson,12,1,5,0,6
+Charles,007-003,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,63,6,12,2,43
+Charles,007-003,U.S. Senator,,DEM,Angela Alsobrooks,813,92,266,24,431
+Charles,007-003,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",11,1,2,0,8
+Charles,007-003,U.S. Senator,,DEM,Marcellus Crews,5,3,0,1,1
+Charles,007-003,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,1,0,0
+Charles,007-003,U.S. Senator,,DEM,Scottie J. Griffin,7,2,0,0,5
+Charles,007-003,U.S. Senator,,DEM,Robert K. Houton,2,1,1,0,0
+Charles,007-003,U.S. Senator,,DEM,Joseph Perez,2,0,1,0,1
+Charles,007-003,U.S. Senator,,DEM,Steven Henry Seuferer,2,2,0,0,0
+Charles,007-003,U.S. Senator,,DEM,David J. Trone,351,48,152,5,146
+Charles,007-003,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,1,0,0
+Charles,007-003,U.S. Congress,05,DEM,Quincy Bareebe,127,21,19,8,79
+Charles,007-003,U.S. Congress,05,DEM,Andrea L. Crooms,62,5,13,3,41
+Charles,007-003,U.S. Congress,05,DEM,Steny Hoyer,830,103,325,13,389
+Charles,007-003,U.S. Congress,05,DEM,McKayla Wilkes,162,19,59,6,78
+Charles,007-003,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),156,22,43,7,84
+Charles,007-003,Democratic Delegates,05,DEM,Adrian Boafo (Biden),800,98,314,25,363
+Charles,007-003,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),954,120,348,24,462
+Charles,007-003,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),911,108,355,25,423
+Charles,007-003,Democratic Delegates,05,DEM,Zina Humphries (Biden),882,114,327,25,416
+Charles,007-003,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),868,107,335,26,400
+Charles,007-003,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),728,92,287,21,328
+Charles,007-003,Democratic Delegates,05,DEM,David M. Salazar (Biden),761,95,312,21,333
+Charles,007-003,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),923,113,348,26,436
+Charles,007-003,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),811,97,318,22,374
+Charles,008-001,President - Vice Pres,05,DEM,Joe Biden,320,38,161,11,110
+Charles,008-001,President - Vice Pres,05,DEM,Dean Phillips,4,0,4,0,0
+Charles,008-001,President - Vice Pres,05,DEM,Marianne Williamson,7,1,3,0,3
+Charles,008-001,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,28,7,6,2,13
+Charles,008-001,U.S. Senator,,DEM,Angela Alsobrooks,176,21,70,8,77
+Charles,008-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",4,1,3,0,0
+Charles,008-001,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Charles,008-001,U.S. Senator,,DEM,Brian E. Frydenborg,2,0,1,0,1
+Charles,008-001,U.S. Senator,,DEM,Scottie J. Griffin,1,0,1,0,0
+Charles,008-001,U.S. Senator,,DEM,Robert K. Houton,1,0,1,0,0
+Charles,008-001,U.S. Senator,,DEM,Joseph Perez,4,1,3,0,0
+Charles,008-001,U.S. Senator,,DEM,Steven Henry Seuferer,2,0,1,0,1
+Charles,008-001,U.S. Senator,,DEM,David J. Trone,162,22,89,5,46
+Charles,008-001,U.S. Senator,,DEM,Andrew Jaye Wildman,2,0,1,0,1
+Charles,008-001,U.S. Congress,05,DEM,Quincy Bareebe,39,8,5,1,25
+Charles,008-001,U.S. Congress,05,DEM,Andrea L. Crooms,20,1,10,1,8
+Charles,008-001,U.S. Congress,05,DEM,Steny Hoyer,263,32,148,8,75
+Charles,008-001,U.S. Congress,05,DEM,McKayla Wilkes,29,4,7,2,16
+Charles,008-001,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),40,4,18,1,17
+Charles,008-001,Democratic Delegates,05,DEM,Adrian Boafo (Biden),244,27,125,6,86
+Charles,008-001,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),269,31,130,6,102
+Charles,008-001,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),253,26,126,5,96
+Charles,008-001,Democratic Delegates,05,DEM,Zina Humphries (Biden),261,31,130,5,95
+Charles,008-001,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),258,28,130,5,95
+Charles,008-001,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),229,25,116,5,83
+Charles,008-001,Democratic Delegates,05,DEM,David M. Salazar (Biden),243,28,126,7,82
+Charles,008-001,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),286,29,146,5,106
+Charles,008-001,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),253,29,129,4,91
+Charles,008-002,President - Vice Pres,05,DEM,Joe Biden,622,81,279,11,251
+Charles,008-002,President - Vice Pres,05,DEM,Dean Phillips,6,2,1,0,3
+Charles,008-002,President - Vice Pres,05,DEM,Marianne Williamson,11,2,1,2,6
+Charles,008-002,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,34,2,19,0,13
+Charles,008-002,U.S. Senator,,DEM,Angela Alsobrooks,383,52,149,10,172
+Charles,008-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",4,0,1,0,3
+Charles,008-002,U.S. Senator,,DEM,Marcellus Crews,4,0,2,0,2
+Charles,008-002,U.S. Senator,,DEM,Brian E. Frydenborg,4,1,1,0,2
+Charles,008-002,U.S. Senator,,DEM,Scottie J. Griffin,2,0,2,0,0
+Charles,008-002,U.S. Senator,,DEM,Robert K. Houton,2,0,1,1,0
+Charles,008-002,U.S. Senator,,DEM,Joseph Perez,3,1,1,0,1
+Charles,008-002,U.S. Senator,,DEM,Steven Henry Seuferer,2,0,0,0,2
+Charles,008-002,U.S. Senator,,DEM,David J. Trone,266,33,140,2,91
+Charles,008-002,U.S. Senator,,DEM,Andrew Jaye Wildman,3,1,1,0,1
+Charles,008-002,U.S. Congress,05,DEM,Quincy Bareebe,44,13,16,2,13
+Charles,008-002,U.S. Congress,05,DEM,Andrea L. Crooms,30,4,8,1,17
+Charles,008-002,U.S. Congress,05,DEM,Steny Hoyer,514,69,241,6,198
+Charles,008-002,U.S. Congress,05,DEM,McKayla Wilkes,81,3,32,4,42
+Charles,008-002,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),72,9,25,2,36
+Charles,008-002,Democratic Delegates,05,DEM,Adrian Boafo (Biden),425,63,203,5,154
+Charles,008-002,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),504,77,220,8,199
+Charles,008-002,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),483,67,224,7,185
+Charles,008-002,Democratic Delegates,05,DEM,Zina Humphries (Biden),464,64,215,8,177
+Charles,008-002,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),447,67,214,5,161
+Charles,008-002,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),398,58,209,5,126
+Charles,008-002,Democratic Delegates,05,DEM,David M. Salazar (Biden),424,66,206,6,146
+Charles,008-002,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),504,62,242,8,192
+Charles,008-002,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),440,60,214,7,159
+Charles,008-003,President - Vice Pres,05,DEM,Joe Biden,1009,139,339,30,501
+Charles,008-003,President - Vice Pres,05,DEM,Dean Phillips,8,1,1,1,5
+Charles,008-003,President - Vice Pres,05,DEM,Marianne Williamson,17,1,5,0,11
+Charles,008-003,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,95,5,21,3,66
+Charles,008-003,U.S. Senator,,DEM,Angela Alsobrooks,811,104,234,24,449
+Charles,008-003,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",9,0,0,0,9
+Charles,008-003,U.S. Senator,,DEM,Marcellus Crews,8,2,4,0,2
+Charles,008-003,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Charles,008-003,U.S. Senator,,DEM,Scottie J. Griffin,4,0,1,0,3
+Charles,008-003,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Charles,008-003,U.S. Senator,,DEM,Joseph Perez,2,1,0,0,1
+Charles,008-003,U.S. Senator,,DEM,Steven Henry Seuferer,2,1,0,0,1
+Charles,008-003,U.S. Senator,,DEM,David J. Trone,286,38,120,9,119
+Charles,008-003,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,0,1,0
+Charles,008-003,U.S. Congress,05,DEM,Quincy Bareebe,240,13,35,13,179
+Charles,008-003,U.S. Congress,05,DEM,Andrea L. Crooms,91,8,19,3,61
+Charles,008-003,U.S. Congress,05,DEM,Steny Hoyer,639,105,240,14,280
+Charles,008-003,U.S. Congress,05,DEM,McKayla Wilkes,140,20,60,4,56
+Charles,008-003,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),150,11,34,7,98
+Charles,008-003,Democratic Delegates,05,DEM,Adrian Boafo (Biden),744,103,261,16,364
+Charles,008-003,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),864,121,274,24,445
+Charles,008-003,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),842,111,286,21,424
+Charles,008-003,Democratic Delegates,05,DEM,Zina Humphries (Biden),812,108,277,23,404
+Charles,008-003,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),777,108,263,21,385
+Charles,008-003,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),645,94,228,18,305
+Charles,008-003,Democratic Delegates,05,DEM,David M. Salazar (Biden),689,103,239,21,326
+Charles,008-003,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),852,118,292,26,416
+Charles,008-003,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),763,103,271,20,369
+Charles,008-004,President - Vice Pres,05,DEM,Joe Biden,278,44,123,3,108
+Charles,008-004,President - Vice Pres,05,DEM,Dean Phillips,3,0,0,0,3
+Charles,008-004,President - Vice Pres,05,DEM,Marianne Williamson,4,0,3,0,1
+Charles,008-004,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,22,2,10,0,10
+Charles,008-004,U.S. Senator,,DEM,Angela Alsobrooks,179,29,66,3,81
+Charles,008-004,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Charles,008-004,U.S. Senator,,DEM,Marcellus Crews,1,0,0,0,1
+Charles,008-004,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Charles,008-004,U.S. Senator,,DEM,Scottie J. Griffin,2,0,1,0,1
+Charles,008-004,U.S. Senator,,DEM,Robert K. Houton,1,0,1,0,0
+Charles,008-004,U.S. Senator,,DEM,Joseph Perez,1,1,0,0,0
+Charles,008-004,U.S. Senator,,DEM,Steven Henry Seuferer,1,0,1,0,0
+Charles,008-004,U.S. Senator,,DEM,David J. Trone,122,16,68,0,38
+Charles,008-004,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Charles,008-004,U.S. Congress,05,DEM,Quincy Bareebe,39,5,10,2,22
+Charles,008-004,U.S. Congress,05,DEM,Andrea L. Crooms,13,1,5,0,7
+Charles,008-004,U.S. Congress,05,DEM,Steny Hoyer,232,36,113,1,82
+Charles,008-004,U.S. Congress,05,DEM,McKayla Wilkes,19,2,8,0,9
+Charles,008-004,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),28,3,11,0,14
+Charles,008-004,Democratic Delegates,05,DEM,Adrian Boafo (Biden),193,27,95,3,68
+Charles,008-004,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),227,34,99,3,91
+Charles,008-004,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),217,34,101,3,79
+Charles,008-004,Democratic Delegates,05,DEM,Zina Humphries (Biden),205,32,96,3,74
+Charles,008-004,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),213,34,98,3,78
+Charles,008-004,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),182,27,84,3,68
+Charles,008-004,Democratic Delegates,05,DEM,David M. Salazar (Biden),193,33,92,3,65
+Charles,008-004,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),216,31,97,3,85
+Charles,008-004,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),198,28,95,3,72
+Charles,008-005,President - Vice Pres,05,DEM,Joe Biden,128,22,54,1,51
+Charles,008-005,President - Vice Pres,05,DEM,Dean Phillips,2,0,1,0,1
+Charles,008-005,President - Vice Pres,05,DEM,Marianne Williamson,2,0,0,0,2
+Charles,008-005,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,5,2,0,0,3
+Charles,008-005,U.S. Senator,,DEM,Angela Alsobrooks,58,8,19,0,31
+Charles,008-005,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,1,0,0,0
+Charles,008-005,U.S. Senator,,DEM,Marcellus Crews,1,0,1,0,0
+Charles,008-005,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Charles,008-005,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Charles,008-005,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Charles,008-005,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Charles,008-005,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Charles,008-005,U.S. Senator,,DEM,David J. Trone,74,15,34,1,24
+Charles,008-005,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,0,0,1
+Charles,008-005,U.S. Congress,05,DEM,Quincy Bareebe,13,2,1,0,10
+Charles,008-005,U.S. Congress,05,DEM,Andrea L. Crooms,9,0,3,0,6
+Charles,008-005,U.S. Congress,05,DEM,Steny Hoyer,101,19,43,1,38
+Charles,008-005,U.S. Congress,05,DEM,McKayla Wilkes,12,2,7,0,3
+Charles,008-005,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),15,2,5,0,8
+Charles,008-005,Democratic Delegates,05,DEM,Adrian Boafo (Biden),100,21,35,1,43
+Charles,008-005,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),104,19,39,0,46
+Charles,008-005,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),98,17,37,0,44
+Charles,008-005,Democratic Delegates,05,DEM,Zina Humphries (Biden),101,19,38,1,43
+Charles,008-005,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),96,18,36,1,41
+Charles,008-005,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),89,18,34,1,36
+Charles,008-005,Democratic Delegates,05,DEM,David M. Salazar (Biden),94,19,35,1,39
+Charles,008-005,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),102,20,38,0,44
+Charles,008-005,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),93,15,36,0,42
+Charles,009-001,President - Vice Pres,05,DEM,Joe Biden,440,89,164,5,182
+Charles,009-001,President - Vice Pres,05,DEM,Dean Phillips,3,0,0,0,3
+Charles,009-001,President - Vice Pres,05,DEM,Marianne Williamson,4,0,3,0,1
+Charles,009-001,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,26,2,14,2,8
+Charles,009-001,U.S. Senator,,DEM,Angela Alsobrooks,307,58,111,4,134
+Charles,009-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",2,0,1,0,1
+Charles,009-001,U.S. Senator,,DEM,Marcellus Crews,4,0,2,0,2
+Charles,009-001,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Charles,009-001,U.S. Senator,,DEM,Scottie J. Griffin,1,0,1,0,0
+Charles,009-001,U.S. Senator,,DEM,Robert K. Houton,4,0,2,0,2
+Charles,009-001,U.S. Senator,,DEM,Joseph Perez,1,0,1,0,0
+Charles,009-001,U.S. Senator,,DEM,Steven Henry Seuferer,3,0,0,0,3
+Charles,009-001,U.S. Senator,,DEM,David J. Trone,145,32,58,2,53
+Charles,009-001,U.S. Senator,,DEM,Andrew Jaye Wildman,2,1,0,1,0
+Charles,009-001,U.S. Congress,05,DEM,Quincy Bareebe,33,13,10,1,9
+Charles,009-001,U.S. Congress,05,DEM,Andrea L. Crooms,26,0,8,2,16
+Charles,009-001,U.S. Congress,05,DEM,Steny Hoyer,360,72,143,4,141
+Charles,009-001,U.S. Congress,05,DEM,McKayla Wilkes,47,6,14,0,27
+Charles,009-001,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),65,10,23,1,31
+Charles,009-001,Democratic Delegates,05,DEM,Adrian Boafo (Biden),321,65,123,6,127
+Charles,009-001,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),353,72,131,4,146
+Charles,009-001,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),343,68,132,5,138
+Charles,009-001,Democratic Delegates,05,DEM,Zina Humphries (Biden),341,69,132,4,136
+Charles,009-001,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),337,70,128,4,135
+Charles,009-001,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),282,58,110,3,111
+Charles,009-001,Democratic Delegates,05,DEM,David M. Salazar (Biden),296,60,116,3,117
+Charles,009-001,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),351,68,140,3,140
+Charles,009-001,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),305,63,121,3,118
+Charles,009-002,President - Vice Pres,05,DEM,Joe Biden,246,37,95,8,106
+Charles,009-002,President - Vice Pres,05,DEM,Dean Phillips,4,0,2,0,2
+Charles,009-002,President - Vice Pres,05,DEM,Marianne Williamson,4,1,1,0,2
+Charles,009-002,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,26,1,9,0,16
+Charles,009-002,U.S. Senator,,DEM,Angela Alsobrooks,156,18,50,6,82
+Charles,009-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",3,0,1,0,2
+Charles,009-002,U.S. Senator,,DEM,Marcellus Crews,2,0,0,0,2
+Charles,009-002,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Charles,009-002,U.S. Senator,,DEM,Scottie J. Griffin,2,0,1,0,1
+Charles,009-002,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Charles,009-002,U.S. Senator,,DEM,Joseph Perez,4,1,2,0,1
+Charles,009-002,U.S. Senator,,DEM,Steven Henry Seuferer,1,0,0,0,1
+Charles,009-002,U.S. Senator,,DEM,David J. Trone,102,19,46,2,35
+Charles,009-002,U.S. Senator,,DEM,Andrew Jaye Wildman,3,0,2,0,1
+Charles,009-002,U.S. Congress,05,DEM,Quincy Bareebe,19,7,4,0,8
+Charles,009-002,U.S. Congress,05,DEM,Andrea L. Crooms,22,1,7,1,13
+Charles,009-002,U.S. Congress,05,DEM,Steny Hoyer,201,28,85,4,84
+Charles,009-002,U.S. Congress,05,DEM,McKayla Wilkes,31,1,7,3,20
+Charles,009-002,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),43,9,7,1,26
+Charles,009-002,Democratic Delegates,05,DEM,Adrian Boafo (Biden),176,23,74,5,74
+Charles,009-002,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),211,29,82,8,92
+Charles,009-002,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),208,30,81,7,90
+Charles,009-002,Democratic Delegates,05,DEM,Zina Humphries (Biden),201,29,78,7,87
+Charles,009-002,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),192,30,74,6,82
+Charles,009-002,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),171,29,71,6,65
+Charles,009-002,Democratic Delegates,05,DEM,David M. Salazar (Biden),178,28,74,6,70
+Charles,009-002,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),206,30,80,7,89
+Charles,009-002,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),195,25,79,7,84
+Charles,010-001,President - Vice Pres,05,DEM,Joe Biden,391,50,155,9,177
+Charles,010-001,President - Vice Pres,05,DEM,Dean Phillips,5,0,1,0,4
+Charles,010-001,President - Vice Pres,05,DEM,Marianne Williamson,6,1,2,0,3
+Charles,010-001,President - Vice Pres,05,DEM,Uncommitted to any Presidential Candidate,36,0,10,1,25
+Charles,010-001,U.S. Senator,,DEM,Angela Alsobrooks,276,31,89,8,148
+Charles,010-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,1,0,0
+Charles,010-001,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Charles,010-001,U.S. Senator,,DEM,Brian E. Frydenborg,3,0,2,0,1
+Charles,010-001,U.S. Senator,,DEM,Scottie J. Griffin,1,0,1,0,0
+Charles,010-001,U.S. Senator,,DEM,Robert K. Houton,2,0,1,0,1
+Charles,010-001,U.S. Senator,,DEM,Joseph Perez,4,0,1,0,3
+Charles,010-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Charles,010-001,U.S. Senator,,DEM,David J. Trone,140,21,66,2,51
+Charles,010-001,U.S. Senator,,DEM,Andrew Jaye Wildman,3,0,1,0,2
+Charles,010-001,U.S. Congress,05,DEM,Quincy Bareebe,21,5,5,1,10
+Charles,010-001,U.S. Congress,05,DEM,Andrea L. Crooms,18,1,8,0,9
+Charles,010-001,U.S. Congress,05,DEM,Steny Hoyer,344,43,136,8,157
+Charles,010-001,U.S. Congress,05,DEM,McKayla Wilkes,46,3,13,1,29
+Charles,010-001,Democratic Delegates,05,DEM,Shukoor Ahmed (Uncommitted),61,3,15,2,41
+Charles,010-001,Democratic Delegates,05,DEM,Adrian Boafo (Biden),259,34,99,7,119
+Charles,010-001,Democratic Delegates,05,DEM,Tiffany A. Carlock (Biden),317,40,120,9,148
+Charles,010-001,Democratic Delegates,05,DEM,Courtney Finklea Green (Biden),295,34,113,9,139
+Charles,010-001,Democratic Delegates,05,DEM,Zina Humphries (Biden),286,35,113,8,130
+Charles,010-001,Democratic Delegates,05,DEM,Edward I. Lewis (Biden),296,39,116,7,134
+Charles,010-001,Democratic Delegates,05,DEM,Andrew C. Pruski (Biden),235,28,100,7,100
+Charles,010-001,Democratic Delegates,05,DEM,David M. Salazar (Biden),244,30,101,7,106
+Charles,010-001,Democratic Delegates,05,DEM,Ashley N. Sharp (Biden),313,39,128,8,138
+Charles,010-001,Democratic Delegates,05,DEM,Cindy L. Yoe (Biden),279,38,114,8,119
+Charles,001-001,President - Vice Pres,05,REP,Nikki R. Haley,117,11,63,6,37
+Charles,001-001,President - Vice Pres,05,REP,Donald J. Trump,369,55,95,7,212
+Charles,001-001,U.S. Senator,,REP,Moe H. Barakat,1,1,0,0,0
+Charles,001-001,U.S. Senator,,REP,Chris Chaffee,28,1,10,1,16
+Charles,001-001,U.S. Senator,,REP,Robin Ficker,128,29,16,2,81
+Charles,001-001,U.S. Senator,,REP,Lorie R. Friend,15,4,5,0,6
+Charles,001-001,U.S. Senator,,REP,Larry Hogan,305,31,126,8,140
+Charles,001-001,U.S. Senator,,REP,John A. Myrick,10,2,3,1,4
+Charles,001-001,U.S. Senator,,REP,Laban Y. Seyoum,1,0,0,0,1
+Charles,001-001,U.S. Congress,05,REP,Michelle Talkington,345,47,113,7,178
+Charles,001-001,REP Delegates,05,REP,Deena B. Fisher (Trump),340,51,85,6,198
+Charles,001-001,REP Delegates,05,REP,Dirk Haire (Trump),316,49,77,5,185
+Charles,001-001,REP Delegates,05,REP,J. T. Mastranadi (Trump),317,49,80,4,184
+Charles,001-001,REP Delegates,05,REP,Deb Rey,85,11,49,2,23
+Charles,001-001,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),120,11,61,5,43
+Charles,001-001,REP Alternates,05,REP,James Emerson Ashburn (Trump),328,51,79,5,193
+Charles,001-001,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),325,47,82,5,191
+Charles,001-001,REP Alternates,05,REP,Daniel Paul Creighton (Haley),105,9,57,5,34
+Charles,001-001,REP Alternates,05,REP,Brendan D. O'Leary (Haley),112,12,56,5,39
+Charles,001-001,REP Alternates,05,REP,Robert Tyler Seawell (Haley),95,8,52,3,32
+Charles,001-001,REP Alternates,05,REP,Jason Trott (Trump),318,52,77,4,185
+Charles,001-002,President - Vice Pres,05,REP,Nikki R. Haley,98,19,33,2,44
+Charles,001-002,President - Vice Pres,05,REP,Donald J. Trump,474,105,105,10,254
+Charles,001-002,U.S. Senator,,REP,Moe H. Barakat,5,1,2,1,1
+Charles,001-002,U.S. Senator,,REP,Chris Chaffee,14,4,1,1,8
+Charles,001-002,U.S. Senator,,REP,Robin Ficker,181,42,24,3,112
+Charles,001-002,U.S. Senator,,REP,Lorie R. Friend,9,2,1,0,6
+Charles,001-002,U.S. Senator,,REP,Larry Hogan,351,72,107,7,165
+Charles,001-002,U.S. Senator,,REP,John A. Myrick,10,3,2,0,5
+Charles,001-002,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Charles,001-002,U.S. Congress,05,REP,Michelle Talkington,386,87,90,7,202
+Charles,001-002,REP Delegates,05,REP,Deena B. Fisher (Trump),420,98,95,7,220
+Charles,001-002,REP Delegates,05,REP,Dirk Haire (Trump),410,90,87,9,224
+Charles,001-002,REP Delegates,05,REP,J. T. Mastranadi (Trump),406,95,90,7,214
+Charles,001-002,REP Delegates,05,REP,Deb Rey,66,17,23,2,24
+Charles,001-002,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),96,20,30,2,44
+Charles,001-002,REP Alternates,05,REP,James Emerson Ashburn (Trump),408,90,94,8,216
+Charles,001-002,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),417,91,92,8,226
+Charles,001-002,REP Alternates,05,REP,Daniel Paul Creighton (Haley),91,22,28,2,39
+Charles,001-002,REP Alternates,05,REP,Brendan D. O'Leary (Haley),87,17,31,3,36
+Charles,001-002,REP Alternates,05,REP,Robert Tyler Seawell (Haley),82,21,26,2,33
+Charles,001-002,REP Alternates,05,REP,Jason Trott (Trump),385,86,88,8,203
+Charles,002-001,President - Vice Pres,05,REP,Nikki R. Haley,27,2,7,0,18
+Charles,002-001,President - Vice Pres,05,REP,Donald J. Trump,108,16,21,4,67
+Charles,002-001,U.S. Senator,,REP,Moe H. Barakat,1,1,0,0,0
+Charles,002-001,U.S. Senator,,REP,Chris Chaffee,6,0,5,0,1
+Charles,002-001,U.S. Senator,,REP,Robin Ficker,49,10,4,2,33
+Charles,002-001,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Charles,002-001,U.S. Senator,,REP,Larry Hogan,83,8,23,2,50
+Charles,002-001,U.S. Senator,,REP,John A. Myrick,2,0,1,0,1
+Charles,002-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Charles,002-001,U.S. Congress,05,REP,Michelle Talkington,88,11,15,2,60
+Charles,002-001,REP Delegates,05,REP,Deena B. Fisher (Trump),94,13,18,2,61
+Charles,002-001,REP Delegates,05,REP,Dirk Haire (Trump),88,10,17,3,58
+Charles,002-001,REP Delegates,05,REP,J. T. Mastranadi (Trump),87,10,15,3,59
+Charles,002-001,REP Delegates,05,REP,Deb Rey,20,3,5,0,12
+Charles,002-001,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),30,4,7,0,19
+Charles,002-001,REP Alternates,05,REP,James Emerson Ashburn (Trump),94,11,19,2,62
+Charles,002-001,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),89,13,15,2,59
+Charles,002-001,REP Alternates,05,REP,Daniel Paul Creighton (Haley),30,3,7,0,20
+Charles,002-001,REP Alternates,05,REP,Brendan D. O'Leary (Haley),30,3,8,1,18
+Charles,002-001,REP Alternates,05,REP,Robert Tyler Seawell (Haley),21,2,7,0,12
+Charles,002-001,REP Alternates,05,REP,Jason Trott (Trump),83,12,13,3,55
+Charles,003-001,President - Vice Pres,05,REP,Nikki R. Haley,23,2,7,0,14
+Charles,003-001,President - Vice Pres,05,REP,Donald J. Trump,144,7,37,3,97
+Charles,003-001,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Charles,003-001,U.S. Senator,,REP,Chris Chaffee,2,0,2,0,0
+Charles,003-001,U.S. Senator,,REP,Robin Ficker,78,3,12,1,62
+Charles,003-001,U.S. Senator,,REP,Lorie R. Friend,1,0,0,1,0
+Charles,003-001,U.S. Senator,,REP,Larry Hogan,82,6,28,1,47
+Charles,003-001,U.S. Senator,,REP,John A. Myrick,3,0,1,0,2
+Charles,003-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Charles,003-001,U.S. Congress,05,REP,Michelle Talkington,115,5,26,2,82
+Charles,003-001,REP Delegates,05,REP,Deena B. Fisher (Trump),131,7,33,2,89
+Charles,003-001,REP Delegates,05,REP,Dirk Haire (Trump),119,6,29,2,82
+Charles,003-001,REP Delegates,05,REP,J. T. Mastranadi (Trump),113,6,29,3,75
+Charles,003-001,REP Delegates,05,REP,Deb Rey,13,1,2,0,10
+Charles,003-001,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),24,2,5,0,17
+Charles,003-001,REP Alternates,05,REP,James Emerson Ashburn (Trump),122,6,33,2,81
+Charles,003-001,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),126,6,31,3,86
+Charles,003-001,REP Alternates,05,REP,Daniel Paul Creighton (Haley),24,2,5,0,17
+Charles,003-001,REP Alternates,05,REP,Brendan D. O'Leary (Haley),21,2,5,0,14
+Charles,003-001,REP Alternates,05,REP,Robert Tyler Seawell (Haley),18,2,5,0,11
+Charles,003-001,REP Alternates,05,REP,Jason Trott (Trump),115,6,28,2,79
+Charles,004-001,President - Vice Pres,05,REP,Nikki R. Haley,44,3,21,0,20
+Charles,004-001,President - Vice Pres,05,REP,Donald J. Trump,274,29,43,3,199
+Charles,004-001,U.S. Senator,,REP,Moe H. Barakat,3,0,2,0,1
+Charles,004-001,U.S. Senator,,REP,Chris Chaffee,24,4,6,0,14
+Charles,004-001,U.S. Senator,,REP,Robin Ficker,111,18,4,1,88
+Charles,004-001,U.S. Senator,,REP,Lorie R. Friend,4,0,1,1,2
+Charles,004-001,U.S. Senator,,REP,Larry Hogan,167,9,47,1,110
+Charles,004-001,U.S. Senator,,REP,John A. Myrick,8,1,3,0,4
+Charles,004-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Charles,004-001,U.S. Congress,05,REP,Michelle Talkington,226,20,44,3,159
+Charles,004-001,REP Delegates,05,REP,Deena B. Fisher (Trump),254,29,40,2,183
+Charles,004-001,REP Delegates,05,REP,Dirk Haire (Trump),243,28,37,2,176
+Charles,004-001,REP Delegates,05,REP,J. T. Mastranadi (Trump),240,26,37,2,175
+Charles,004-001,REP Delegates,05,REP,Deb Rey,32,3,16,0,13
+Charles,004-001,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),45,3,20,0,22
+Charles,004-001,REP Alternates,05,REP,James Emerson Ashburn (Trump),252,27,39,2,184
+Charles,004-001,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),246,29,36,2,179
+Charles,004-001,REP Alternates,05,REP,Daniel Paul Creighton (Haley),42,3,19,0,20
+Charles,004-001,REP Alternates,05,REP,Brendan D. O'Leary (Haley),40,3,18,0,19
+Charles,004-001,REP Alternates,05,REP,Robert Tyler Seawell (Haley),38,3,18,0,17
+Charles,004-001,REP Alternates,05,REP,Jason Trott (Trump),238,26,36,2,174
+Charles,004-002,President - Vice Pres,05,REP,Nikki R. Haley,35,6,13,0,16
+Charles,004-002,President - Vice Pres,05,REP,Donald J. Trump,216,30,40,1,145
+Charles,004-002,U.S. Senator,,REP,Moe H. Barakat,2,0,1,0,1
+Charles,004-002,U.S. Senator,,REP,Chris Chaffee,17,5,4,0,8
+Charles,004-002,U.S. Senator,,REP,Robin Ficker,85,13,6,0,66
+Charles,004-002,U.S. Senator,,REP,Lorie R. Friend,7,0,2,0,5
+Charles,004-002,U.S. Senator,,REP,Larry Hogan,144,17,41,1,85
+Charles,004-002,U.S. Senator,,REP,John A. Myrick,2,0,2,0,0
+Charles,004-002,U.S. Senator,,REP,Laban Y. Seyoum,1,0,1,0,0
+Charles,004-002,U.S. Congress,05,REP,Michelle Talkington,171,24,24,1,122
+Charles,004-002,REP Delegates,05,REP,Deena B. Fisher (Trump),193,26,35,1,131
+Charles,004-002,REP Delegates,05,REP,Dirk Haire (Trump),180,24,33,1,122
+Charles,004-002,REP Delegates,05,REP,J. T. Mastranadi (Trump),186,27,34,1,124
+Charles,004-002,REP Delegates,05,REP,Deb Rey,25,4,8,0,13
+Charles,004-002,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),38,7,13,0,18
+Charles,004-002,REP Alternates,05,REP,James Emerson Ashburn (Trump),188,28,30,1,129
+Charles,004-002,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),188,24,32,1,131
+Charles,004-002,REP Alternates,05,REP,Daniel Paul Creighton (Haley),28,6,10,0,12
+Charles,004-002,REP Alternates,05,REP,Brendan D. O'Leary (Haley),34,7,12,0,15
+Charles,004-002,REP Alternates,05,REP,Robert Tyler Seawell (Haley),28,6,12,0,10
+Charles,004-002,REP Alternates,05,REP,Jason Trott (Trump),181,24,31,1,125
+Charles,005-001,President - Vice Pres,05,REP,Nikki R. Haley,47,2,24,1,20
+Charles,005-001,President - Vice Pres,05,REP,Donald J. Trump,302,26,62,2,212
+Charles,005-001,U.S. Senator,,REP,Moe H. Barakat,2,2,0,0,0
+Charles,005-001,U.S. Senator,,REP,Chris Chaffee,18,2,7,0,9
+Charles,005-001,U.S. Senator,,REP,Robin Ficker,121,9,18,2,92
+Charles,005-001,U.S. Senator,,REP,Lorie R. Friend,7,0,0,1,6
+Charles,005-001,U.S. Senator,,REP,Larry Hogan,202,15,64,0,123
+Charles,005-001,U.S. Senator,,REP,John A. Myrick,3,0,0,0,3
+Charles,005-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Charles,005-001,U.S. Congress,05,REP,Michelle Talkington,255,24,57,3,171
+Charles,005-001,REP Delegates,05,REP,Deena B. Fisher (Trump),280,24,60,3,193
+Charles,005-001,REP Delegates,05,REP,Dirk Haire (Trump),266,19,58,2,187
+Charles,005-001,REP Delegates,05,REP,J. T. Mastranadi (Trump),252,18,52,3,179
+Charles,005-001,REP Delegates,05,REP,Deb Rey,39,5,15,0,19
+Charles,005-001,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),53,4,27,1,21
+Charles,005-001,REP Alternates,05,REP,James Emerson Ashburn (Trump),266,20,55,2,189
+Charles,005-001,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),266,24,54,3,185
+Charles,005-001,REP Alternates,05,REP,Daniel Paul Creighton (Haley),50,4,26,1,19
+Charles,005-001,REP Alternates,05,REP,Brendan D. O'Leary (Haley),51,5,25,0,21
+Charles,005-001,REP Alternates,05,REP,Robert Tyler Seawell (Haley),42,3,22,0,17
+Charles,005-001,REP Alternates,05,REP,Jason Trott (Trump),255,20,48,3,184
+Charles,006-001,President - Vice Pres,05,REP,Nikki R. Haley,84,13,29,0,42
+Charles,006-001,President - Vice Pres,05,REP,Donald J. Trump,316,91,74,3,148
+Charles,006-001,U.S. Senator,,REP,Moe H. Barakat,2,1,0,0,1
+Charles,006-001,U.S. Senator,,REP,Chris Chaffee,23,7,8,0,8
+Charles,006-001,U.S. Senator,,REP,Robin Ficker,130,48,14,0,68
+Charles,006-001,U.S. Senator,,REP,Lorie R. Friend,5,3,1,1,0
+Charles,006-001,U.S. Senator,,REP,Larry Hogan,240,46,79,2,113
+Charles,006-001,U.S. Senator,,REP,John A. Myrick,2,0,0,0,2
+Charles,006-001,U.S. Senator,,REP,Laban Y. Seyoum,2,1,1,0,0
+Charles,006-001,U.S. Congress,05,REP,Michelle Talkington,290,80,70,3,137
+Charles,006-001,REP Delegates,05,REP,Deena B. Fisher (Trump),298,87,70,2,139
+Charles,006-001,REP Delegates,05,REP,Dirk Haire (Trump),287,86,66,2,133
+Charles,006-001,REP Delegates,05,REP,J. T. Mastranadi (Trump),283,86,64,2,131
+Charles,006-001,REP Delegates,05,REP,Deb Rey,55,9,17,0,29
+Charles,006-001,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),85,18,27,0,40
+Charles,006-001,REP Alternates,05,REP,James Emerson Ashburn (Trump),295,88,66,2,139
+Charles,006-001,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),286,89,66,2,129
+Charles,006-001,REP Alternates,05,REP,Daniel Paul Creighton (Haley),80,14,26,0,40
+Charles,006-001,REP Alternates,05,REP,Brendan D. O'Leary (Haley),82,14,29,0,39
+Charles,006-001,REP Alternates,05,REP,Robert Tyler Seawell (Haley),74,14,25,0,35
+Charles,006-001,REP Alternates,05,REP,Jason Trott (Trump),287,88,64,2,133
+Charles,006-002,President - Vice Pres,05,REP,Nikki R. Haley,50,11,23,1,15
+Charles,006-002,President - Vice Pres,05,REP,Donald J. Trump,184,31,53,4,96
+Charles,006-002,U.S. Senator,,REP,Moe H. Barakat,4,0,1,0,3
+Charles,006-002,U.S. Senator,,REP,Chris Chaffee,8,1,0,0,7
+Charles,006-002,U.S. Senator,,REP,Robin Ficker,66,11,16,1,38
+Charles,006-002,U.S. Senator,,REP,Lorie R. Friend,2,0,1,0,1
+Charles,006-002,U.S. Senator,,REP,Larry Hogan,156,31,60,4,61
+Charles,006-002,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Charles,006-002,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Charles,006-002,U.S. Congress,05,REP,Michelle Talkington,170,28,54,4,84
+Charles,006-002,REP Delegates,05,REP,Deena B. Fisher (Trump),172,26,54,4,88
+Charles,006-002,REP Delegates,05,REP,Dirk Haire (Trump),161,26,50,3,82
+Charles,006-002,REP Delegates,05,REP,J. T. Mastranadi (Trump),154,25,48,3,78
+Charles,006-002,REP Delegates,05,REP,Deb Rey,43,11,17,0,15
+Charles,006-002,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),54,11,25,1,17
+Charles,006-002,REP Alternates,05,REP,James Emerson Ashburn (Trump),168,28,50,4,86
+Charles,006-002,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),165,27,51,3,84
+Charles,006-002,REP Alternates,05,REP,Daniel Paul Creighton (Haley),55,12,24,1,18
+Charles,006-002,REP Alternates,05,REP,Brendan D. O'Leary (Haley),50,10,23,1,16
+Charles,006-002,REP Alternates,05,REP,Robert Tyler Seawell (Haley),46,9,24,1,12
+Charles,006-002,REP Alternates,05,REP,Jason Trott (Trump),159,27,49,3,80
+Charles,006-003,President - Vice Pres,05,REP,Nikki R. Haley,25,4,14,0,7
+Charles,006-003,President - Vice Pres,05,REP,Donald J. Trump,88,16,20,2,50
+Charles,006-003,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Charles,006-003,U.S. Senator,,REP,Chris Chaffee,2,1,0,0,1
+Charles,006-003,U.S. Senator,,REP,Robin Ficker,39,10,3,1,25
+Charles,006-003,U.S. Senator,,REP,Lorie R. Friend,1,0,1,0,0
+Charles,006-003,U.S. Senator,,REP,Larry Hogan,64,7,28,1,28
+Charles,006-003,U.S. Senator,,REP,John A. Myrick,2,1,1,0,0
+Charles,006-003,U.S. Senator,,REP,Laban Y. Seyoum,2,0,0,0,2
+Charles,006-003,U.S. Congress,05,REP,Michelle Talkington,80,15,24,2,39
+Charles,006-003,REP Delegates,05,REP,Deena B. Fisher (Trump),81,16,17,2,46
+Charles,006-003,REP Delegates,05,REP,Dirk Haire (Trump),75,16,17,2,40
+Charles,006-003,REP Delegates,05,REP,J. T. Mastranadi (Trump),77,16,20,2,39
+Charles,006-003,REP Delegates,05,REP,Deb Rey,16,2,11,0,3
+Charles,006-003,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),27,4,15,0,8
+Charles,006-003,REP Alternates,05,REP,James Emerson Ashburn (Trump),80,16,18,2,44
+Charles,006-003,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),76,16,19,2,39
+Charles,006-003,REP Alternates,05,REP,Daniel Paul Creighton (Haley),22,4,12,0,6
+Charles,006-003,REP Alternates,05,REP,Brendan D. O'Leary (Haley),24,4,13,0,7
+Charles,006-003,REP Alternates,05,REP,Robert Tyler Seawell (Haley),23,4,13,0,6
+Charles,006-003,REP Alternates,05,REP,Jason Trott (Trump),77,16,18,2,41
+Charles,006-004,President - Vice Pres,05,REP,Nikki R. Haley,36,9,12,1,14
+Charles,006-004,President - Vice Pres,05,REP,Donald J. Trump,99,20,34,0,45
+Charles,006-004,U.S. Senator,,REP,Moe H. Barakat,2,0,2,0,0
+Charles,006-004,U.S. Senator,,REP,Chris Chaffee,13,2,7,0,4
+Charles,006-004,U.S. Senator,,REP,Robin Ficker,20,7,1,0,12
+Charles,006-004,U.S. Senator,,REP,Lorie R. Friend,3,1,2,0,0
+Charles,006-004,U.S. Senator,,REP,Larry Hogan,97,19,35,2,41
+Charles,006-004,U.S. Senator,,REP,John A. Myrick,1,0,0,0,1
+Charles,006-004,U.S. Senator,,REP,Laban Y. Seyoum,2,0,0,0,2
+Charles,006-004,U.S. Congress,05,REP,Michelle Talkington,103,19,32,1,51
+Charles,006-004,REP Delegates,05,REP,Deena B. Fisher (Trump),97,20,35,0,42
+Charles,006-004,REP Delegates,05,REP,Dirk Haire (Trump),89,17,34,0,38
+Charles,006-004,REP Delegates,05,REP,J. T. Mastranadi (Trump),83,15,32,0,36
+Charles,006-004,REP Delegates,05,REP,Deb Rey,24,5,9,0,10
+Charles,006-004,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),35,8,11,1,15
+Charles,006-004,REP Alternates,05,REP,James Emerson Ashburn (Trump),87,18,33,0,36
+Charles,006-004,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),89,14,34,0,41
+Charles,006-004,REP Alternates,05,REP,Daniel Paul Creighton (Haley),32,9,10,0,13
+Charles,006-004,REP Alternates,05,REP,Brendan D. O'Leary (Haley),32,7,12,1,12
+Charles,006-004,REP Alternates,05,REP,Robert Tyler Seawell (Haley),31,8,8,0,15
+Charles,006-004,REP Alternates,05,REP,Jason Trott (Trump),82,15,33,0,34
+Charles,006-005,President - Vice Pres,05,REP,Nikki R. Haley,8,1,5,0,2
+Charles,006-005,President - Vice Pres,05,REP,Donald J. Trump,34,13,8,1,12
+Charles,006-005,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Charles,006-005,U.S. Senator,,REP,Chris Chaffee,1,0,1,0,0
+Charles,006-005,U.S. Senator,,REP,Robin Ficker,15,7,1,1,6
+Charles,006-005,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Charles,006-005,U.S. Senator,,REP,Larry Hogan,25,6,10,0,9
+Charles,006-005,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Charles,006-005,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Charles,006-005,U.S. Congress,05,REP,Michelle Talkington,33,11,9,0,13
+Charles,006-005,REP Delegates,05,REP,Deena B. Fisher (Trump),29,12,6,1,10
+Charles,006-005,REP Delegates,05,REP,Dirk Haire (Trump),28,12,6,1,9
+Charles,006-005,REP Delegates,05,REP,J. T. Mastranadi (Trump),27,10,6,1,10
+Charles,006-005,REP Delegates,05,REP,Deb Rey,5,1,3,0,1
+Charles,006-005,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),11,1,6,0,4
+Charles,006-005,REP Alternates,05,REP,James Emerson Ashburn (Trump),29,12,6,1,10
+Charles,006-005,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),24,10,6,1,7
+Charles,006-005,REP Alternates,05,REP,Daniel Paul Creighton (Haley),8,1,4,0,3
+Charles,006-005,REP Alternates,05,REP,Brendan D. O'Leary (Haley),11,1,5,0,5
+Charles,006-005,REP Alternates,05,REP,Robert Tyler Seawell (Haley),9,1,6,0,2
+Charles,006-005,REP Alternates,05,REP,Jason Trott (Trump),28,11,7,1,9
+Charles,006-006,President - Vice Pres,05,REP,Nikki R. Haley,24,3,10,0,11
+Charles,006-006,President - Vice Pres,05,REP,Donald J. Trump,117,16,28,1,72
+Charles,006-006,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Charles,006-006,U.S. Senator,,REP,Chris Chaffee,8,1,5,0,2
+Charles,006-006,U.S. Senator,,REP,Robin Ficker,49,5,6,0,38
+Charles,006-006,U.S. Senator,,REP,Lorie R. Friend,5,0,2,0,3
+Charles,006-006,U.S. Senator,,REP,Larry Hogan,80,13,27,0,40
+Charles,006-006,U.S. Senator,,REP,John A. Myrick,2,0,0,1,1
+Charles,006-006,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Charles,006-006,U.S. Congress,05,REP,Michelle Talkington,110,16,35,1,58
+Charles,006-006,REP Delegates,05,REP,Deena B. Fisher (Trump),104,16,27,1,60
+Charles,006-006,REP Delegates,05,REP,Dirk Haire (Trump),100,13,28,1,58
+Charles,006-006,REP Delegates,05,REP,J. T. Mastranadi (Trump),100,14,25,1,60
+Charles,006-006,REP Delegates,05,REP,Deb Rey,25,6,11,0,8
+Charles,006-006,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),30,6,11,0,13
+Charles,006-006,REP Alternates,05,REP,James Emerson Ashburn (Trump),98,15,26,1,56
+Charles,006-006,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),105,16,29,1,59
+Charles,006-006,REP Alternates,05,REP,Daniel Paul Creighton (Haley),26,5,9,0,12
+Charles,006-006,REP Alternates,05,REP,Brendan D. O'Leary (Haley),28,4,11,0,13
+Charles,006-006,REP Alternates,05,REP,Robert Tyler Seawell (Haley),21,3,10,0,8
+Charles,006-006,REP Alternates,05,REP,Jason Trott (Trump),95,13,23,1,58
+Charles,006-007,President - Vice Pres,05,REP,Nikki R. Haley,13,2,4,0,7
+Charles,006-007,President - Vice Pres,05,REP,Donald J. Trump,71,9,22,1,39
+Charles,006-007,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Charles,006-007,U.S. Senator,,REP,Chris Chaffee,5,0,3,0,2
+Charles,006-007,U.S. Senator,,REP,Robin Ficker,35,7,5,1,22
+Charles,006-007,U.S. Senator,,REP,Lorie R. Friend,1,0,0,0,1
+Charles,006-007,U.S. Senator,,REP,Larry Hogan,41,4,16,0,21
+Charles,006-007,U.S. Senator,,REP,John A. Myrick,3,0,2,0,1
+Charles,006-007,U.S. Senator,,REP,Laban Y. Seyoum,1,1,0,0,0
+Charles,006-007,U.S. Congress,05,REP,Michelle Talkington,62,10,17,1,34
+Charles,006-007,REP Delegates,05,REP,Deena B. Fisher (Trump),59,9,17,1,32
+Charles,006-007,REP Delegates,05,REP,Dirk Haire (Trump),55,8,17,1,29
+Charles,006-007,REP Delegates,05,REP,J. T. Mastranadi (Trump),60,9,16,1,34
+Charles,006-007,REP Delegates,05,REP,Deb Rey,12,3,1,0,8
+Charles,006-007,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),19,1,5,0,13
+Charles,006-007,REP Alternates,05,REP,James Emerson Ashburn (Trump),56,9,16,1,30
+Charles,006-007,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),58,10,17,1,30
+Charles,006-007,REP Alternates,05,REP,Daniel Paul Creighton (Haley),14,3,1,0,10
+Charles,006-007,REP Alternates,05,REP,Brendan D. O'Leary (Haley),18,3,4,0,11
+Charles,006-007,REP Alternates,05,REP,Robert Tyler Seawell (Haley),14,1,3,0,10
+Charles,006-007,REP Alternates,05,REP,Jason Trott (Trump),59,8,17,1,33
+Charles,006-008,President - Vice Pres,05,REP,Nikki R. Haley,28,9,9,0,10
+Charles,006-008,President - Vice Pres,05,REP,Donald J. Trump,79,16,18,3,42
+Charles,006-008,U.S. Senator,,REP,Moe H. Barakat,1,0,1,0,0
+Charles,006-008,U.S. Senator,,REP,Chris Chaffee,9,2,4,0,3
+Charles,006-008,U.S. Senator,,REP,Robin Ficker,22,3,5,0,14
+Charles,006-008,U.S. Senator,,REP,Lorie R. Friend,3,1,1,0,1
+Charles,006-008,U.S. Senator,,REP,Larry Hogan,66,15,15,3,33
+Charles,006-008,U.S. Senator,,REP,John A. Myrick,4,1,2,0,1
+Charles,006-008,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Charles,006-008,U.S. Congress,05,REP,Michelle Talkington,83,18,18,3,44
+Charles,006-008,REP Delegates,05,REP,Deena B. Fisher (Trump),71,14,13,3,41
+Charles,006-008,REP Delegates,05,REP,Dirk Haire (Trump),72,15,13,3,41
+Charles,006-008,REP Delegates,05,REP,J. T. Mastranadi (Trump),72,16,16,3,37
+Charles,006-008,REP Delegates,05,REP,Deb Rey,21,7,6,0,8
+Charles,006-008,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),27,9,8,0,10
+Charles,006-008,REP Alternates,05,REP,James Emerson Ashburn (Trump),67,15,14,3,35
+Charles,006-008,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),70,14,14,3,39
+Charles,006-008,REP Alternates,05,REP,Daniel Paul Creighton (Haley),26,7,7,0,12
+Charles,006-008,REP Alternates,05,REP,Brendan D. O'Leary (Haley),24,7,5,0,12
+Charles,006-008,REP Alternates,05,REP,Robert Tyler Seawell (Haley),25,9,7,0,9
+Charles,006-008,REP Alternates,05,REP,Jason Trott (Trump),70,13,16,3,38
+Charles,006-009,President - Vice Pres,05,REP,Nikki R. Haley,7,0,0,0,7
+Charles,006-009,President - Vice Pres,05,REP,Donald J. Trump,34,3,16,1,14
+Charles,006-009,U.S. Senator,,REP,Moe H. Barakat,1,0,1,0,0
+Charles,006-009,U.S. Senator,,REP,Chris Chaffee,1,0,0,0,1
+Charles,006-009,U.S. Senator,,REP,Robin Ficker,16,2,3,1,10
+Charles,006-009,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Charles,006-009,U.S. Senator,,REP,Larry Hogan,21,0,12,0,9
+Charles,006-009,U.S. Senator,,REP,John A. Myrick,2,1,0,0,1
+Charles,006-009,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Charles,006-009,U.S. Congress,05,REP,Michelle Talkington,26,3,9,0,14
+Charles,006-009,REP Delegates,05,REP,Deena B. Fisher (Trump),31,3,15,0,13
+Charles,006-009,REP Delegates,05,REP,Dirk Haire (Trump),29,3,13,0,13
+Charles,006-009,REP Delegates,05,REP,J. T. Mastranadi (Trump),32,3,15,0,14
+Charles,006-009,REP Delegates,05,REP,Deb Rey,4,0,0,0,4
+Charles,006-009,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),8,0,0,0,8
+Charles,006-009,REP Alternates,05,REP,James Emerson Ashburn (Trump),30,3,15,0,12
+Charles,006-009,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),29,3,14,0,12
+Charles,006-009,REP Alternates,05,REP,Daniel Paul Creighton (Haley),8,0,1,0,7
+Charles,006-009,REP Alternates,05,REP,Brendan D. O'Leary (Haley),8,0,0,0,8
+Charles,006-009,REP Alternates,05,REP,Robert Tyler Seawell (Haley),7,0,0,0,7
+Charles,006-009,REP Alternates,05,REP,Jason Trott (Trump),30,3,14,0,13
+Charles,006-010,President - Vice Pres,05,REP,Nikki R. Haley,25,4,11,1,9
+Charles,006-010,President - Vice Pres,05,REP,Donald J. Trump,83,20,29,2,32
+Charles,006-010,U.S. Senator,,REP,Moe H. Barakat,1,0,1,0,0
+Charles,006-010,U.S. Senator,,REP,Chris Chaffee,9,1,2,1,5
+Charles,006-010,U.S. Senator,,REP,Robin Ficker,25,8,6,1,10
+Charles,006-010,U.S. Senator,,REP,Lorie R. Friend,1,0,0,0,1
+Charles,006-010,U.S. Senator,,REP,Larry Hogan,72,16,29,2,25
+Charles,006-010,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Charles,006-010,U.S. Senator,,REP,Laban Y. Seyoum,1,0,1,0,0
+Charles,006-010,U.S. Congress,05,REP,Michelle Talkington,91,23,30,3,35
+Charles,006-010,REP Delegates,05,REP,Deena B. Fisher (Trump),73,17,22,3,31
+Charles,006-010,REP Delegates,05,REP,Dirk Haire (Trump),68,14,23,3,28
+Charles,006-010,REP Delegates,05,REP,J. T. Mastranadi (Trump),74,16,25,3,30
+Charles,006-010,REP Delegates,05,REP,Deb Rey,24,5,11,1,7
+Charles,006-010,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),27,6,11,1,9
+Charles,006-010,REP Alternates,05,REP,James Emerson Ashburn (Trump),72,16,24,3,29
+Charles,006-010,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),73,15,24,3,31
+Charles,006-010,REP Alternates,05,REP,Daniel Paul Creighton (Haley),24,6,11,1,6
+Charles,006-010,REP Alternates,05,REP,Brendan D. O'Leary (Haley),31,7,15,1,8
+Charles,006-010,REP Alternates,05,REP,Robert Tyler Seawell (Haley),25,6,10,1,8
+Charles,006-010,REP Alternates,05,REP,Jason Trott (Trump),70,17,20,3,30
+Charles,006-011,President - Vice Pres,05,REP,Nikki R. Haley,43,14,18,0,11
+Charles,006-011,President - Vice Pres,05,REP,Donald J. Trump,156,44,41,3,68
+Charles,006-011,U.S. Senator,,REP,Moe H. Barakat,1,0,1,0,0
+Charles,006-011,U.S. Senator,,REP,Chris Chaffee,4,2,0,0,2
+Charles,006-011,U.S. Senator,,REP,Robin Ficker,63,23,8,2,30
+Charles,006-011,U.S. Senator,,REP,Lorie R. Friend,1,0,0,0,1
+Charles,006-011,U.S. Senator,,REP,Larry Hogan,126,31,51,1,43
+Charles,006-011,U.S. Senator,,REP,John A. Myrick,6,3,0,0,3
+Charles,006-011,U.S. Senator,,REP,Laban Y. Seyoum,2,0,1,0,1
+Charles,006-011,U.S. Congress,05,REP,Michelle Talkington,159,45,44,1,69
+Charles,006-011,REP Delegates,05,REP,Deena B. Fisher (Trump),148,47,35,3,63
+Charles,006-011,REP Delegates,05,REP,Dirk Haire (Trump),136,42,31,2,61
+Charles,006-011,REP Delegates,05,REP,J. T. Mastranadi (Trump),139,43,28,3,65
+Charles,006-011,REP Delegates,05,REP,Deb Rey,40,9,19,0,12
+Charles,006-011,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),46,13,20,0,13
+Charles,006-011,REP Alternates,05,REP,James Emerson Ashburn (Trump),143,46,32,3,62
+Charles,006-011,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),142,42,33,3,64
+Charles,006-011,REP Alternates,05,REP,Daniel Paul Creighton (Haley),54,14,24,0,16
+Charles,006-011,REP Alternates,05,REP,Brendan D. O'Leary (Haley),48,13,21,0,14
+Charles,006-011,REP Alternates,05,REP,Robert Tyler Seawell (Haley),40,13,19,0,8
+Charles,006-011,REP Alternates,05,REP,Jason Trott (Trump),126,40,25,2,59
+Charles,006-012,President - Vice Pres,05,REP,Nikki R. Haley,7,2,2,0,3
+Charles,006-012,President - Vice Pres,05,REP,Donald J. Trump,31,10,8,0,13
+Charles,006-012,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Charles,006-012,U.S. Senator,,REP,Chris Chaffee,1,0,0,0,1
+Charles,006-012,U.S. Senator,,REP,Robin Ficker,11,5,0,0,6
+Charles,006-012,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Charles,006-012,U.S. Senator,,REP,Larry Hogan,26,7,10,0,9
+Charles,006-012,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Charles,006-012,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Charles,006-012,U.S. Congress,05,REP,Michelle Talkington,28,9,9,0,10
+Charles,006-012,REP Delegates,05,REP,Deena B. Fisher (Trump),29,10,6,0,13
+Charles,006-012,REP Delegates,05,REP,Dirk Haire (Trump),24,9,5,0,10
+Charles,006-012,REP Delegates,05,REP,J. T. Mastranadi (Trump),25,10,5,0,10
+Charles,006-012,REP Delegates,05,REP,Deb Rey,7,3,2,0,2
+Charles,006-012,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),6,1,2,0,3
+Charles,006-012,REP Alternates,05,REP,James Emerson Ashburn (Trump),24,11,4,0,9
+Charles,006-012,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),25,9,6,0,10
+Charles,006-012,REP Alternates,05,REP,Daniel Paul Creighton (Haley),6,1,2,0,3
+Charles,006-012,REP Alternates,05,REP,Brendan D. O'Leary (Haley),6,1,2,0,3
+Charles,006-012,REP Alternates,05,REP,Robert Tyler Seawell (Haley),7,1,2,0,4
+Charles,006-012,REP Alternates,05,REP,Jason Trott (Trump),25,10,6,0,9
+Charles,006-013,President - Vice Pres,05,REP,Nikki R. Haley,12,2,1,0,9
+Charles,006-013,President - Vice Pres,05,REP,Donald J. Trump,38,6,12,0,20
+Charles,006-013,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Charles,006-013,U.S. Senator,,REP,Chris Chaffee,0,0,0,0,0
+Charles,006-013,U.S. Senator,,REP,Robin Ficker,6,1,1,0,4
+Charles,006-013,U.S. Senator,,REP,Lorie R. Friend,2,0,2,0,0
+Charles,006-013,U.S. Senator,,REP,Larry Hogan,42,7,10,0,25
+Charles,006-013,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Charles,006-013,U.S. Senator,,REP,Laban Y. Seyoum,1,0,0,0,1
+Charles,006-013,U.S. Congress,05,REP,Michelle Talkington,37,7,9,0,21
+Charles,006-013,REP Delegates,05,REP,Deena B. Fisher (Trump),37,8,10,0,19
+Charles,006-013,REP Delegates,05,REP,Dirk Haire (Trump),35,6,11,0,18
+Charles,006-013,REP Delegates,05,REP,J. T. Mastranadi (Trump),36,8,11,0,17
+Charles,006-013,REP Delegates,05,REP,Deb Rey,8,0,1,0,7
+Charles,006-013,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),10,2,0,0,8
+Charles,006-013,REP Alternates,05,REP,James Emerson Ashburn (Trump),36,6,10,0,20
+Charles,006-013,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),36,7,12,0,17
+Charles,006-013,REP Alternates,05,REP,Daniel Paul Creighton (Haley),9,1,1,0,7
+Charles,006-013,REP Alternates,05,REP,Brendan D. O'Leary (Haley),10,2,1,0,7
+Charles,006-013,REP Alternates,05,REP,Robert Tyler Seawell (Haley),9,1,1,0,7
+Charles,006-013,REP Alternates,05,REP,Jason Trott (Trump),34,7,10,0,17
+Charles,006-014,President - Vice Pres,05,REP,Nikki R. Haley,22,2,6,1,13
+Charles,006-014,President - Vice Pres,05,REP,Donald J. Trump,87,26,26,0,35
+Charles,006-014,U.S. Senator,,REP,Moe H. Barakat,1,0,1,0,0
+Charles,006-014,U.S. Senator,,REP,Chris Chaffee,2,0,2,0,0
+Charles,006-014,U.S. Senator,,REP,Robin Ficker,33,10,4,0,19
+Charles,006-014,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Charles,006-014,U.S. Senator,,REP,Larry Hogan,67,17,22,1,27
+Charles,006-014,U.S. Senator,,REP,John A. Myrick,7,0,5,0,2
+Charles,006-014,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Charles,006-014,U.S. Congress,05,REP,Michelle Talkington,94,27,25,1,41
+Charles,006-014,REP Delegates,05,REP,Deena B. Fisher (Trump),86,27,24,0,35
+Charles,006-014,REP Delegates,05,REP,Dirk Haire (Trump),77,25,20,0,32
+Charles,006-014,REP Delegates,05,REP,J. T. Mastranadi (Trump),77,26,18,1,32
+Charles,006-014,REP Delegates,05,REP,Deb Rey,16,0,6,1,9
+Charles,006-014,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),27,4,7,1,15
+Charles,006-014,REP Alternates,05,REP,James Emerson Ashburn (Trump),76,26,19,0,31
+Charles,006-014,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),80,27,22,0,31
+Charles,006-014,REP Alternates,05,REP,Daniel Paul Creighton (Haley),18,2,6,1,9
+Charles,006-014,REP Alternates,05,REP,Brendan D. O'Leary (Haley),23,1,6,1,15
+Charles,006-014,REP Alternates,05,REP,Robert Tyler Seawell (Haley),22,2,7,1,12
+Charles,006-014,REP Alternates,05,REP,Jason Trott (Trump),78,26,21,0,31
+Charles,006-015,President - Vice Pres,05,REP,Nikki R. Haley,12,5,4,0,3
+Charles,006-015,President - Vice Pres,05,REP,Donald J. Trump,38,10,4,0,24
+Charles,006-015,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Charles,006-015,U.S. Senator,,REP,Chris Chaffee,2,0,0,0,2
+Charles,006-015,U.S. Senator,,REP,Robin Ficker,18,6,0,0,12
+Charles,006-015,U.S. Senator,,REP,Lorie R. Friend,1,0,0,0,1
+Charles,006-015,U.S. Senator,,REP,Larry Hogan,27,8,8,0,11
+Charles,006-015,U.S. Senator,,REP,John A. Myrick,2,2,0,0,0
+Charles,006-015,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Charles,006-015,U.S. Congress,05,REP,Michelle Talkington,46,16,4,0,26
+Charles,006-015,REP Delegates,05,REP,Deena B. Fisher (Trump),40,12,4,0,24
+Charles,006-015,REP Delegates,05,REP,Dirk Haire (Trump),33,10,3,0,20
+Charles,006-015,REP Delegates,05,REP,J. T. Mastranadi (Trump),31,10,3,0,18
+Charles,006-015,REP Delegates,05,REP,Deb Rey,7,2,3,0,2
+Charles,006-015,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),12,3,4,0,5
+Charles,006-015,REP Alternates,05,REP,James Emerson Ashburn (Trump),36,11,4,0,21
+Charles,006-015,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),34,10,4,0,20
+Charles,006-015,REP Alternates,05,REP,Daniel Paul Creighton (Haley),12,3,4,0,5
+Charles,006-015,REP Alternates,05,REP,Brendan D. O'Leary (Haley),10,3,4,0,3
+Charles,006-015,REP Alternates,05,REP,Robert Tyler Seawell (Haley),11,3,4,0,4
+Charles,006-015,REP Alternates,05,REP,Jason Trott (Trump),34,10,4,0,20
+Charles,006-016,President - Vice Pres,05,REP,Nikki R. Haley,6,1,2,0,3
+Charles,006-016,President - Vice Pres,05,REP,Donald J. Trump,24,6,7,1,10
+Charles,006-016,U.S. Senator,,REP,Moe H. Barakat,1,0,0,0,1
+Charles,006-016,U.S. Senator,,REP,Chris Chaffee,2,0,0,0,2
+Charles,006-016,U.S. Senator,,REP,Robin Ficker,12,4,3,1,4
+Charles,006-016,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Charles,006-016,U.S. Senator,,REP,Larry Hogan,13,2,4,0,7
+Charles,006-016,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Charles,006-016,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Charles,006-016,U.S. Congress,05,REP,Michelle Talkington,21,7,4,0,10
+Charles,006-016,REP Delegates,05,REP,Deena B. Fisher (Trump),24,7,7,0,10
+Charles,006-016,REP Delegates,05,REP,Dirk Haire (Trump),20,4,7,1,8
+Charles,006-016,REP Delegates,05,REP,J. T. Mastranadi (Trump),20,4,7,0,9
+Charles,006-016,REP Delegates,05,REP,Deb Rey,7,1,1,1,4
+Charles,006-016,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),5,1,0,1,3
+Charles,006-016,REP Alternates,05,REP,James Emerson Ashburn (Trump),21,5,7,0,9
+Charles,006-016,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),21,4,7,1,9
+Charles,006-016,REP Alternates,05,REP,Daniel Paul Creighton (Haley),6,1,1,1,3
+Charles,006-016,REP Alternates,05,REP,Brendan D. O'Leary (Haley),5,1,1,0,3
+Charles,006-016,REP Alternates,05,REP,Robert Tyler Seawell (Haley),4,0,1,0,3
+Charles,006-016,REP Alternates,05,REP,Jason Trott (Trump),21,4,7,1,9
+Charles,007-001,President - Vice Pres,05,REP,Nikki R. Haley,12,1,7,0,4
+Charles,007-001,President - Vice Pres,05,REP,Donald J. Trump,84,7,18,1,58
+Charles,007-001,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Charles,007-001,U.S. Senator,,REP,Chris Chaffee,3,1,2,0,0
+Charles,007-001,U.S. Senator,,REP,Robin Ficker,39,4,8,1,26
+Charles,007-001,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Charles,007-001,U.S. Senator,,REP,Larry Hogan,53,3,15,0,35
+Charles,007-001,U.S. Senator,,REP,John A. Myrick,2,0,1,0,1
+Charles,007-001,U.S. Senator,,REP,Laban Y. Seyoum,1,0,0,0,1
+Charles,007-001,U.S. Congress,05,REP,Michelle Talkington,68,7,16,1,44
+Charles,007-001,REP Delegates,05,REP,Deena B. Fisher (Trump),71,4,17,0,50
+Charles,007-001,REP Delegates,05,REP,Dirk Haire (Trump),66,5,17,0,44
+Charles,007-001,REP Delegates,05,REP,J. T. Mastranadi (Trump),66,6,17,0,43
+Charles,007-001,REP Delegates,05,REP,Deb Rey,15,2,5,0,8
+Charles,007-001,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),16,1,7,0,8
+Charles,007-001,REP Alternates,05,REP,James Emerson Ashburn (Trump),73,6,16,0,51
+Charles,007-001,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),69,7,16,0,46
+Charles,007-001,REP Alternates,05,REP,Daniel Paul Creighton (Haley),14,1,7,0,6
+Charles,007-001,REP Alternates,05,REP,Brendan D. O'Leary (Haley),13,2,6,0,5
+Charles,007-001,REP Alternates,05,REP,Robert Tyler Seawell (Haley),13,1,6,0,6
+Charles,007-001,REP Alternates,05,REP,Jason Trott (Trump),62,4,15,0,43
+Charles,007-002,President - Vice Pres,05,REP,Nikki R. Haley,17,1,9,1,6
+Charles,007-002,President - Vice Pres,05,REP,Donald J. Trump,60,8,16,0,36
+Charles,007-002,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Charles,007-002,U.S. Senator,,REP,Chris Chaffee,3,1,1,0,1
+Charles,007-002,U.S. Senator,,REP,Robin Ficker,25,3,4,0,18
+Charles,007-002,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Charles,007-002,U.S. Senator,,REP,Larry Hogan,48,5,19,1,23
+Charles,007-002,U.S. Senator,,REP,John A. Myrick,1,0,1,0,0
+Charles,007-002,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Charles,007-002,U.S. Congress,05,REP,Michelle Talkington,67,9,22,1,35
+Charles,007-002,REP Delegates,05,REP,Deena B. Fisher (Trump),56,8,17,0,31
+Charles,007-002,REP Delegates,05,REP,Dirk Haire (Trump),52,7,15,0,30
+Charles,007-002,REP Delegates,05,REP,J. T. Mastranadi (Trump),53,7,15,0,31
+Charles,007-002,REP Delegates,05,REP,Deb Rey,10,1,7,0,2
+Charles,007-002,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),17,1,10,0,6
+Charles,007-002,REP Alternates,05,REP,James Emerson Ashburn (Trump),50,7,16,0,27
+Charles,007-002,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),55,8,16,0,31
+Charles,007-002,REP Alternates,05,REP,Daniel Paul Creighton (Haley),18,1,11,0,6
+Charles,007-002,REP Alternates,05,REP,Brendan D. O'Leary (Haley),15,1,9,0,5
+Charles,007-002,REP Alternates,05,REP,Robert Tyler Seawell (Haley),17,1,9,0,7
+Charles,007-002,REP Alternates,05,REP,Jason Trott (Trump),51,7,13,0,31
+Charles,007-003,President - Vice Pres,05,REP,Nikki R. Haley,36,2,13,0,21
+Charles,007-003,President - Vice Pres,05,REP,Donald J. Trump,191,38,35,3,115
+Charles,007-003,U.S. Senator,,REP,Moe H. Barakat,1,0,0,0,1
+Charles,007-003,U.S. Senator,,REP,Chris Chaffee,13,3,2,0,8
+Charles,007-003,U.S. Senator,,REP,Robin Ficker,84,16,12,2,54
+Charles,007-003,U.S. Senator,,REP,Lorie R. Friend,3,1,1,0,1
+Charles,007-003,U.S. Senator,,REP,Larry Hogan,122,18,34,1,69
+Charles,007-003,U.S. Senator,,REP,John A. Myrick,4,3,0,0,1
+Charles,007-003,U.S. Senator,,REP,Laban Y. Seyoum,1,0,0,0,1
+Charles,007-003,U.S. Congress,05,REP,Michelle Talkington,174,32,34,3,105
+Charles,007-003,REP Delegates,05,REP,Deena B. Fisher (Trump),174,37,31,3,103
+Charles,007-003,REP Delegates,05,REP,Dirk Haire (Trump),155,32,27,3,93
+Charles,007-003,REP Delegates,05,REP,J. T. Mastranadi (Trump),155,33,29,3,90
+Charles,007-003,REP Delegates,05,REP,Deb Rey,32,4,8,0,20
+Charles,007-003,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),39,4,12,0,23
+Charles,007-003,REP Alternates,05,REP,James Emerson Ashburn (Trump),165,33,33,3,96
+Charles,007-003,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),164,31,30,3,100
+Charles,007-003,REP Alternates,05,REP,Daniel Paul Creighton (Haley),35,6,12,0,17
+Charles,007-003,REP Alternates,05,REP,Brendan D. O'Leary (Haley),31,4,9,0,18
+Charles,007-003,REP Alternates,05,REP,Robert Tyler Seawell (Haley),30,4,11,0,15
+Charles,007-003,REP Alternates,05,REP,Jason Trott (Trump),150,31,27,3,89
+Charles,008-001,President - Vice Pres,05,REP,Nikki R. Haley,47,6,21,0,20
+Charles,008-001,President - Vice Pres,05,REP,Donald J. Trump,193,36,60,2,95
+Charles,008-001,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Charles,008-001,U.S. Senator,,REP,Chris Chaffee,12,1,3,0,8
+Charles,008-001,U.S. Senator,,REP,Robin Ficker,82,22,13,1,46
+Charles,008-001,U.S. Senator,,REP,Lorie R. Friend,3,0,2,0,1
+Charles,008-001,U.S. Senator,,REP,Larry Hogan,143,18,68,1,56
+Charles,008-001,U.S. Senator,,REP,John A. Myrick,3,1,0,0,2
+Charles,008-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Charles,008-001,U.S. Congress,05,REP,Michelle Talkington,162,33,52,1,76
+Charles,008-001,REP Delegates,05,REP,Deena B. Fisher (Trump),183,36,49,2,96
+Charles,008-001,REP Delegates,05,REP,Dirk Haire (Trump),166,30,52,2,82
+Charles,008-001,REP Delegates,05,REP,J. T. Mastranadi (Trump),162,29,46,2,85
+Charles,008-001,REP Delegates,05,REP,Deb Rey,37,8,13,0,16
+Charles,008-001,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),49,7,22,0,20
+Charles,008-001,REP Alternates,05,REP,James Emerson Ashburn (Trump),168,31,48,2,87
+Charles,008-001,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),170,33,49,2,86
+Charles,008-001,REP Alternates,05,REP,Daniel Paul Creighton (Haley),49,5,23,0,21
+Charles,008-001,REP Alternates,05,REP,Brendan D. O'Leary (Haley),48,6,20,0,22
+Charles,008-001,REP Alternates,05,REP,Robert Tyler Seawell (Haley),39,6,17,0,16
+Charles,008-001,REP Alternates,05,REP,Jason Trott (Trump),158,31,46,2,79
+Charles,008-002,President - Vice Pres,05,REP,Nikki R. Haley,44,4,24,1,15
+Charles,008-002,President - Vice Pres,05,REP,Donald J. Trump,182,60,32,0,90
+Charles,008-002,U.S. Senator,,REP,Moe H. Barakat,1,0,0,0,1
+Charles,008-002,U.S. Senator,,REP,Chris Chaffee,8,3,3,0,2
+Charles,008-002,U.S. Senator,,REP,Robin Ficker,82,29,12,1,40
+Charles,008-002,U.S. Senator,,REP,Lorie R. Friend,4,0,4,0,0
+Charles,008-002,U.S. Senator,,REP,Larry Hogan,136,30,43,1,62
+Charles,008-002,U.S. Senator,,REP,John A. Myrick,3,2,1,0,0
+Charles,008-002,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Charles,008-002,U.S. Congress,05,REP,Michelle Talkington,175,50,44,1,80
+Charles,008-002,REP Delegates,05,REP,Deena B. Fisher (Trump),171,54,34,0,83
+Charles,008-002,REP Delegates,05,REP,Dirk Haire (Trump),165,48,33,0,84
+Charles,008-002,REP Delegates,05,REP,J. T. Mastranadi (Trump),168,52,32,0,84
+Charles,008-002,REP Delegates,05,REP,Deb Rey,31,3,18,0,10
+Charles,008-002,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),47,5,24,0,18
+Charles,008-002,REP Alternates,05,REP,James Emerson Ashburn (Trump),164,53,33,0,78
+Charles,008-002,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),159,49,29,0,81
+Charles,008-002,REP Alternates,05,REP,Daniel Paul Creighton (Haley),39,6,16,0,17
+Charles,008-002,REP Alternates,05,REP,Brendan D. O'Leary (Haley),40,5,20,0,15
+Charles,008-002,REP Alternates,05,REP,Robert Tyler Seawell (Haley),36,4,16,0,16
+Charles,008-002,REP Alternates,05,REP,Jason Trott (Trump),156,52,27,0,77
+Charles,008-003,President - Vice Pres,05,REP,Nikki R. Haley,26,2,12,1,11
+Charles,008-003,President - Vice Pres,05,REP,Donald J. Trump,126,21,26,1,78
+Charles,008-003,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Charles,008-003,U.S. Senator,,REP,Chris Chaffee,4,1,1,0,2
+Charles,008-003,U.S. Senator,,REP,Robin Ficker,57,13,5,0,39
+Charles,008-003,U.S. Senator,,REP,Lorie R. Friend,4,1,2,0,1
+Charles,008-003,U.S. Senator,,REP,Larry Hogan,87,8,31,2,46
+Charles,008-003,U.S. Senator,,REP,John A. Myrick,1,0,0,0,1
+Charles,008-003,U.S. Senator,,REP,Laban Y. Seyoum,1,0,0,0,1
+Charles,008-003,U.S. Congress,05,REP,Michelle Talkington,101,15,29,0,57
+Charles,008-003,REP Delegates,05,REP,Deena B. Fisher (Trump),119,21,26,1,71
+Charles,008-003,REP Delegates,05,REP,Dirk Haire (Trump),115,20,26,1,68
+Charles,008-003,REP Delegates,05,REP,J. T. Mastranadi (Trump),116,20,26,0,70
+Charles,008-003,REP Delegates,05,REP,Deb Rey,18,2,7,0,9
+Charles,008-003,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),25,2,12,0,11
+Charles,008-003,REP Alternates,05,REP,James Emerson Ashburn (Trump),111,21,26,0,64
+Charles,008-003,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),116,20,28,1,67
+Charles,008-003,REP Alternates,05,REP,Daniel Paul Creighton (Haley),24,1,12,1,10
+Charles,008-003,REP Alternates,05,REP,Brendan D. O'Leary (Haley),27,2,13,1,11
+Charles,008-003,REP Alternates,05,REP,Robert Tyler Seawell (Haley),21,1,12,0,8
+Charles,008-003,REP Alternates,05,REP,Jason Trott (Trump),111,18,26,0,67
+Charles,008-004,President - Vice Pres,05,REP,Nikki R. Haley,26,5,13,0,8
+Charles,008-004,President - Vice Pres,05,REP,Donald J. Trump,136,32,38,6,60
+Charles,008-004,U.S. Senator,,REP,Moe H. Barakat,1,0,0,0,1
+Charles,008-004,U.S. Senator,,REP,Chris Chaffee,8,0,0,0,8
+Charles,008-004,U.S. Senator,,REP,Robin Ficker,48,9,10,1,28
+Charles,008-004,U.S. Senator,,REP,Lorie R. Friend,4,2,1,0,1
+Charles,008-004,U.S. Senator,,REP,Larry Hogan,95,25,40,5,25
+Charles,008-004,U.S. Senator,,REP,John A. Myrick,1,0,0,0,1
+Charles,008-004,U.S. Senator,,REP,Laban Y. Seyoum,1,0,0,0,1
+Charles,008-004,U.S. Congress,05,REP,Michelle Talkington,102,21,34,2,45
+Charles,008-004,REP Delegates,05,REP,Deena B. Fisher (Trump),116,29,30,5,52
+Charles,008-004,REP Delegates,05,REP,Dirk Haire (Trump),100,25,28,5,42
+Charles,008-004,REP Delegates,05,REP,J. T. Mastranadi (Trump),105,26,29,5,45
+Charles,008-004,REP Delegates,05,REP,Deb Rey,27,9,7,0,11
+Charles,008-004,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),20,4,8,0,8
+Charles,008-004,REP Alternates,05,REP,James Emerson Ashburn (Trump),120,28,33,5,54
+Charles,008-004,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),109,29,29,5,46
+Charles,008-004,REP Alternates,05,REP,Daniel Paul Creighton (Haley),23,8,7,0,8
+Charles,008-004,REP Alternates,05,REP,Brendan D. O'Leary (Haley),18,5,6,0,7
+Charles,008-004,REP Alternates,05,REP,Robert Tyler Seawell (Haley),19,4,9,0,6
+Charles,008-004,REP Alternates,05,REP,Jason Trott (Trump),98,23,28,5,42
+Charles,008-005,President - Vice Pres,05,REP,Nikki R. Haley,15,2,7,0,6
+Charles,008-005,President - Vice Pres,05,REP,Donald J. Trump,53,8,17,0,28
+Charles,008-005,U.S. Senator,,REP,Moe H. Barakat,2,1,1,0,0
+Charles,008-005,U.S. Senator,,REP,Chris Chaffee,2,0,1,0,1
+Charles,008-005,U.S. Senator,,REP,Robin Ficker,27,7,6,0,14
+Charles,008-005,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Charles,008-005,U.S. Senator,,REP,Larry Hogan,36,2,15,0,19
+Charles,008-005,U.S. Senator,,REP,John A. Myrick,0,0,0,0,0
+Charles,008-005,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Charles,008-005,U.S. Congress,05,REP,Michelle Talkington,50,7,17,0,26
+Charles,008-005,REP Delegates,05,REP,Deena B. Fisher (Trump),44,6,13,0,25
+Charles,008-005,REP Delegates,05,REP,Dirk Haire (Trump),41,6,14,0,21
+Charles,008-005,REP Delegates,05,REP,J. T. Mastranadi (Trump),42,7,14,0,21
+Charles,008-005,REP Delegates,05,REP,Deb Rey,12,3,4,0,5
+Charles,008-005,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),18,2,8,0,8
+Charles,008-005,REP Alternates,05,REP,James Emerson Ashburn (Trump),43,6,13,0,24
+Charles,008-005,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),41,7,12,0,22
+Charles,008-005,REP Alternates,05,REP,Daniel Paul Creighton (Haley),19,3,8,0,8
+Charles,008-005,REP Alternates,05,REP,Brendan D. O'Leary (Haley),13,3,6,0,4
+Charles,008-005,REP Alternates,05,REP,Robert Tyler Seawell (Haley),11,2,5,0,4
+Charles,008-005,REP Alternates,05,REP,Jason Trott (Trump),38,6,13,0,19
+Charles,009-001,President - Vice Pres,05,REP,Nikki R. Haley,28,3,14,0,11
+Charles,009-001,President - Vice Pres,05,REP,Donald J. Trump,174,23,35,1,115
+Charles,009-001,U.S. Senator,,REP,Moe H. Barakat,3,0,3,0,0
+Charles,009-001,U.S. Senator,,REP,Chris Chaffee,7,2,1,0,4
+Charles,009-001,U.S. Senator,,REP,Robin Ficker,78,9,11,1,57
+Charles,009-001,U.S. Senator,,REP,Lorie R. Friend,7,0,1,0,6
+Charles,009-001,U.S. Senator,,REP,Larry Hogan,112,16,34,0,62
+Charles,009-001,U.S. Senator,,REP,John A. Myrick,1,0,1,0,0
+Charles,009-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Charles,009-001,U.S. Congress,05,REP,Michelle Talkington,146,20,31,0,95
+Charles,009-001,REP Delegates,05,REP,Deena B. Fisher (Trump),164,18,37,0,109
+Charles,009-001,REP Delegates,05,REP,Dirk Haire (Trump),159,22,35,1,101
+Charles,009-001,REP Delegates,05,REP,J. T. Mastranadi (Trump),157,19,37,0,101
+Charles,009-001,REP Delegates,05,REP,Deb Rey,25,4,7,0,14
+Charles,009-001,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),26,3,13,0,10
+Charles,009-001,REP Alternates,05,REP,James Emerson Ashburn (Trump),159,22,34,1,102
+Charles,009-001,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),159,20,34,1,104
+Charles,009-001,REP Alternates,05,REP,Daniel Paul Creighton (Haley),29,2,12,0,15
+Charles,009-001,REP Alternates,05,REP,Brendan D. O'Leary (Haley),24,3,12,0,9
+Charles,009-001,REP Alternates,05,REP,Robert Tyler Seawell (Haley),23,2,12,0,9
+Charles,009-001,REP Alternates,05,REP,Jason Trott (Trump),159,23,34,0,102
+Charles,009-002,President - Vice Pres,05,REP,Nikki R. Haley,29,4,10,0,15
+Charles,009-002,President - Vice Pres,05,REP,Donald J. Trump,193,14,40,3,136
+Charles,009-002,U.S. Senator,,REP,Moe H. Barakat,1,0,0,0,1
+Charles,009-002,U.S. Senator,,REP,Chris Chaffee,7,1,1,0,5
+Charles,009-002,U.S. Senator,,REP,Robin Ficker,97,7,7,1,82
+Charles,009-002,U.S. Senator,,REP,Lorie R. Friend,2,0,0,1,1
+Charles,009-002,U.S. Senator,,REP,Larry Hogan,114,9,39,2,64
+Charles,009-002,U.S. Senator,,REP,John A. Myrick,4,0,3,0,1
+Charles,009-002,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Charles,009-002,U.S. Congress,05,REP,Michelle Talkington,164,15,34,3,112
+Charles,009-002,REP Delegates,05,REP,Deena B. Fisher (Trump),171,13,32,3,123
+Charles,009-002,REP Delegates,05,REP,Dirk Haire (Trump),156,10,26,2,118
+Charles,009-002,REP Delegates,05,REP,J. T. Mastranadi (Trump),154,13,25,2,114
+Charles,009-002,REP Delegates,05,REP,Deb Rey,31,4,11,0,16
+Charles,009-002,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),34,3,12,0,19
+Charles,009-002,REP Alternates,05,REP,James Emerson Ashburn (Trump),164,12,33,2,117
+Charles,009-002,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),175,13,35,3,124
+Charles,009-002,REP Alternates,05,REP,Daniel Paul Creighton (Haley),34,3,9,1,21
+Charles,009-002,REP Alternates,05,REP,Brendan D. O'Leary (Haley),29,2,13,0,14
+Charles,009-002,REP Alternates,05,REP,Robert Tyler Seawell (Haley),25,2,11,0,12
+Charles,009-002,REP Alternates,05,REP,Jason Trott (Trump),152,12,28,2,110
+Charles,010-001,President - Vice Pres,05,REP,Nikki R. Haley,27,1,12,0,14
+Charles,010-001,President - Vice Pres,05,REP,Donald J. Trump,130,16,25,1,88
+Charles,010-001,U.S. Senator,,REP,Moe H. Barakat,2,0,1,0,1
+Charles,010-001,U.S. Senator,,REP,Chris Chaffee,8,1,3,0,4
+Charles,010-001,U.S. Senator,,REP,Robin Ficker,51,11,4,1,35
+Charles,010-001,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Charles,010-001,U.S. Senator,,REP,Larry Hogan,91,5,29,0,57
+Charles,010-001,U.S. Senator,,REP,John A. Myrick,3,1,0,0,2
+Charles,010-001,U.S. Senator,,REP,Laban Y. Seyoum,1,0,0,0,1
+Charles,010-001,U.S. Congress,05,REP,Michelle Talkington,108,11,27,0,70
+Charles,010-001,REP Delegates,05,REP,Deena B. Fisher (Trump),125,16,22,1,86
+Charles,010-001,REP Delegates,05,REP,Dirk Haire (Trump),116,15,20,0,81
+Charles,010-001,REP Delegates,05,REP,J. T. Mastranadi (Trump),114,15,22,1,76
+Charles,010-001,REP Delegates,05,REP,Deb Rey,16,1,7,0,8
+Charles,010-001,REP Delegates,05,REP,Crystal Michelle Zorbaugh (Haley),28,2,11,0,15
+Charles,010-001,REP Alternates,05,REP,James Emerson Ashburn (Trump),122,16,21,1,84
+Charles,010-001,REP Alternates,05,REP,Jennifer Hayden Boyd (Trump),118,15,20,0,83
+Charles,010-001,REP Alternates,05,REP,Daniel Paul Creighton (Haley),26,2,11,0,13
+Charles,010-001,REP Alternates,05,REP,Brendan D. O'Leary (Haley),21,1,9,0,11
+Charles,010-001,REP Alternates,05,REP,Robert Tyler Seawell (Haley),22,0,12,0,10
+Charles,010-001,REP Alternates,05,REP,Jason Trott (Trump),114,14,21,1,78
+Charles,001-001,Board of Ed at Large,,NPA,Christopher O. J. Alberts,189,18,83,1,87
+Charles,001-001,Board of Ed at Large,,NPA,"Andre R. Griggs, Jr.",111,13,41,4,53
+Charles,001-001,Board of Ed at Large,,NPA,"Michael ""Mike"" Lukas",816,120,343,11,342
+Charles,001-001,Board of Ed at Large,,NPA,Pascale D. Small,152,17,58,4,73
+Charles,001-001,Board of Ed at Large,,NPA,Letonya Smalls,368,48,167,18,135
+Charles,001-002,Board of Ed at Large,,NPA,Christopher O. J. Alberts,92,17,34,3,38
+Charles,001-002,Board of Ed at Large,,NPA,"Andre R. Griggs, Jr.",64,10,20,2,32
+Charles,001-002,Board of Ed at Large,,NPA,"Michael ""Mike"" Lukas",739,134,244,17,344
+Charles,001-002,Board of Ed at Large,,NPA,Pascale D. Small,74,12,29,2,31
+Charles,001-002,Board of Ed at Large,,NPA,Letonya Smalls,215,38,77,4,96
+Charles,002-001,Board of Ed at Large,,NPA,Christopher O. J. Alberts,27,5,6,0,16
+Charles,002-001,Board of Ed at Large,,NPA,"Andre R. Griggs, Jr.",19,1,5,2,11
+Charles,002-001,Board of Ed at Large,,NPA,"Michael ""Mike"" Lukas",180,22,55,3,100
+Charles,002-001,Board of Ed at Large,,NPA,Pascale D. Small,17,2,7,0,8
+Charles,002-001,Board of Ed at Large,,NPA,Letonya Smalls,47,6,17,3,21
+Charles,003-001,Board of Ed at Large,,NPA,Christopher O. J. Alberts,34,1,14,1,18
+Charles,003-001,Board of Ed at Large,,NPA,"Andre R. Griggs, Jr.",26,1,9,0,16
+Charles,003-001,Board of Ed at Large,,NPA,"Michael ""Mike"" Lukas",217,18,84,3,112
+Charles,003-001,Board of Ed at Large,,NPA,Pascale D. Small,25,0,12,0,13
+Charles,003-001,Board of Ed at Large,,NPA,Letonya Smalls,90,8,36,1,45
+Charles,004-001,Board of Ed at Large,,NPA,Christopher O. J. Alberts,56,9,16,0,31
+Charles,004-001,Board of Ed at Large,,NPA,"Andre R. Griggs, Jr.",29,7,4,1,17
+Charles,004-001,Board of Ed at Large,,NPA,"Michael ""Mike"" Lukas",298,25,90,0,183
+Charles,004-001,Board of Ed at Large,,NPA,Pascale D. Small,26,6,10,0,10
+Charles,004-001,Board of Ed at Large,,NPA,Letonya Smalls,48,2,14,3,29
+Charles,004-002,Board of Ed at Large,,NPA,Christopher O. J. Alberts,27,3,6,2,16
+Charles,004-002,Board of Ed at Large,,NPA,"Andre R. Griggs, Jr.",26,6,5,1,14
+Charles,004-002,Board of Ed at Large,,NPA,"Michael ""Mike"" Lukas",255,26,75,1,153
+Charles,004-002,Board of Ed at Large,,NPA,Pascale D. Small,18,3,9,1,5
+Charles,004-002,Board of Ed at Large,,NPA,Letonya Smalls,42,7,13,3,19
+Charles,005-001,Board of Ed at Large,,NPA,Christopher O. J. Alberts,64,9,24,3,28
+Charles,005-001,Board of Ed at Large,,NPA,"Andre R. Griggs, Jr.",28,1,7,0,20
+Charles,005-001,Board of Ed at Large,,NPA,"Michael ""Mike"" Lukas",386,38,125,2,221
+Charles,005-001,Board of Ed at Large,,NPA,Pascale D. Small,51,7,21,0,23
+Charles,005-001,Board of Ed at Large,,NPA,Letonya Smalls,97,15,41,2,39
+Charles,006-001,Board of Ed at Large,,NPA,Christopher O. J. Alberts,191,57,68,5,61
+Charles,006-001,Board of Ed at Large,,NPA,"Andre R. Griggs, Jr.",140,19,31,2,88
+Charles,006-001,Board of Ed at Large,,NPA,"Michael ""Mike"" Lukas",645,169,192,10,274
+Charles,006-001,Board of Ed at Large,,NPA,Pascale D. Small,140,20,57,1,62
+Charles,006-001,Board of Ed at Large,,NPA,Letonya Smalls,554,94,209,9,242
+Charles,006-002,Board of Ed at Large,,NPA,Christopher O. J. Alberts,187,25,54,2,106
+Charles,006-002,Board of Ed at Large,,NPA,"Andre R. Griggs, Jr.",55,9,27,1,18
+Charles,006-002,Board of Ed at Large,,NPA,"Michael ""Mike"" Lukas",357,59,146,4,148
+Charles,006-002,Board of Ed at Large,,NPA,Pascale D. Small,95,14,36,3,42
+Charles,006-002,Board of Ed at Large,,NPA,Letonya Smalls,300,66,151,5,78
+Charles,006-003,Board of Ed at Large,,NPA,Christopher O. J. Alberts,264,37,50,10,167
+Charles,006-003,Board of Ed at Large,,NPA,"Andre R. Griggs, Jr.",68,5,13,1,49
+Charles,006-003,Board of Ed at Large,,NPA,"Michael ""Mike"" Lukas",270,69,75,5,121
+Charles,006-003,Board of Ed at Large,,NPA,Pascale D. Small,103,19,34,0,50
+Charles,006-003,Board of Ed at Large,,NPA,Letonya Smalls,389,62,145,8,174
+Charles,006-004,Board of Ed at Large,,NPA,Christopher O. J. Alberts,146,44,48,5,49
+Charles,006-004,Board of Ed at Large,,NPA,"Andre R. Griggs, Jr.",85,11,12,2,60
+Charles,006-004,Board of Ed at Large,,NPA,"Michael ""Mike"" Lukas",302,53,86,6,157
+Charles,006-004,Board of Ed at Large,,NPA,Pascale D. Small,101,18,31,3,49
+Charles,006-004,Board of Ed at Large,,NPA,Letonya Smalls,438,58,142,13,225
+Charles,006-005,Board of Ed at Large,,NPA,Christopher O. J. Alberts,91,22,39,2,28
+Charles,006-005,Board of Ed at Large,,NPA,"Andre R. Griggs, Jr.",39,4,8,2,25
+Charles,006-005,Board of Ed at Large,,NPA,"Michael ""Mike"" Lukas",169,39,49,5,76
+Charles,006-005,Board of Ed at Large,,NPA,Pascale D. Small,39,12,15,2,10
+Charles,006-005,Board of Ed at Large,,NPA,Letonya Smalls,270,31,96,8,135
+Charles,006-006,Board of Ed at Large,,NPA,Christopher O. J. Alberts,71,13,33,4,21
+Charles,006-006,Board of Ed at Large,,NPA,"Andre R. Griggs, Jr.",40,6,13,0,21
+Charles,006-006,Board of Ed at Large,,NPA,"Michael ""Mike"" Lukas",226,34,88,3,101
+Charles,006-006,Board of Ed at Large,,NPA,Pascale D. Small,32,4,11,2,15
+Charles,006-006,Board of Ed at Large,,NPA,Letonya Smalls,159,20,60,3,76
+Charles,006-007,Board of Ed at Large,,NPA,Christopher O. J. Alberts,72,27,15,1,29
+Charles,006-007,Board of Ed at Large,,NPA,"Andre R. Griggs, Jr.",45,8,12,0,25
+Charles,006-007,Board of Ed at Large,,NPA,"Michael ""Mike"" Lukas",158,26,63,6,63
+Charles,006-007,Board of Ed at Large,,NPA,Pascale D. Small,52,7,24,5,16
+Charles,006-007,Board of Ed at Large,,NPA,Letonya Smalls,205,13,77,8,107
+Charles,006-008,Board of Ed at Large,,NPA,Christopher O. J. Alberts,68,15,17,2,34
+Charles,006-008,Board of Ed at Large,,NPA,"Andre R. Griggs, Jr.",57,9,9,0,39
+Charles,006-008,Board of Ed at Large,,NPA,"Michael ""Mike"" Lukas",238,46,83,3,106
+Charles,006-008,Board of Ed at Large,,NPA,Pascale D. Small,47,5,17,0,25
+Charles,006-008,Board of Ed at Large,,NPA,Letonya Smalls,206,22,74,5,105
+Charles,006-009,Board of Ed at Large,,NPA,Christopher O. J. Alberts,47,12,18,2,15
+Charles,006-009,Board of Ed at Large,,NPA,"Andre R. Griggs, Jr.",28,3,6,0,19
+Charles,006-009,Board of Ed at Large,,NPA,"Michael ""Mike"" Lukas",118,12,39,2,65
+Charles,006-009,Board of Ed at Large,,NPA,Pascale D. Small,17,5,4,0,8
+Charles,006-009,Board of Ed at Large,,NPA,Letonya Smalls,188,21,63,5,99
+Charles,006-010,Board of Ed at Large,,NPA,Christopher O. J. Alberts,325,58,72,11,184
+Charles,006-010,Board of Ed at Large,,NPA,"Andre R. Griggs, Jr.",99,4,38,8,49
+Charles,006-010,Board of Ed at Large,,NPA,"Michael ""Mike"" Lukas",335,73,111,13,138
+Charles,006-010,Board of Ed at Large,,NPA,Pascale D. Small,114,26,46,1,41
+Charles,006-010,Board of Ed at Large,,NPA,Letonya Smalls,544,70,226,25,223
+Charles,006-011,Board of Ed at Large,,NPA,Christopher O. J. Alberts,202,52,94,6,50
+Charles,006-011,Board of Ed at Large,,NPA,"Andre R. Griggs, Jr.",99,23,32,5,39
+Charles,006-011,Board of Ed at Large,,NPA,"Michael ""Mike"" Lukas",700,119,168,18,395
+Charles,006-011,Board of Ed at Large,,NPA,Pascale D. Small,112,26,41,3,42
+Charles,006-011,Board of Ed at Large,,NPA,Letonya Smalls,443,73,176,11,183
+Charles,006-012,Board of Ed at Large,,NPA,Christopher O. J. Alberts,37,4,9,4,20
+Charles,006-012,Board of Ed at Large,,NPA,"Andre R. Griggs, Jr.",15,3,3,0,9
+Charles,006-012,Board of Ed at Large,,NPA,"Michael ""Mike"" Lukas",92,22,34,2,34
+Charles,006-012,Board of Ed at Large,,NPA,Pascale D. Small,10,1,1,1,7
+Charles,006-012,Board of Ed at Large,,NPA,Letonya Smalls,83,9,28,2,44
+Charles,006-013,Board of Ed at Large,,NPA,Christopher O. J. Alberts,109,25,31,4,49
+Charles,006-013,Board of Ed at Large,,NPA,"Andre R. Griggs, Jr.",69,8,16,4,41
+Charles,006-013,Board of Ed at Large,,NPA,"Michael ""Mike"" Lukas",162,29,39,4,90
+Charles,006-013,Board of Ed at Large,,NPA,Pascale D. Small,78,15,10,3,50
+Charles,006-013,Board of Ed at Large,,NPA,Letonya Smalls,380,41,100,10,229
+Charles,006-014,Board of Ed at Large,,NPA,Christopher O. J. Alberts,90,21,21,7,41
+Charles,006-014,Board of Ed at Large,,NPA,"Andre R. Griggs, Jr.",42,4,8,2,28
+Charles,006-014,Board of Ed at Large,,NPA,"Michael ""Mike"" Lukas",187,47,51,6,83
+Charles,006-014,Board of Ed at Large,,NPA,Pascale D. Small,58,20,14,4,20
+Charles,006-014,Board of Ed at Large,,NPA,Letonya Smalls,191,21,65,3,102
+Charles,006-015,Board of Ed at Large,,NPA,Christopher O. J. Alberts,35,12,9,1,13
+Charles,006-015,Board of Ed at Large,,NPA,"Andre R. Griggs, Jr.",21,6,5,0,10
+Charles,006-015,Board of Ed at Large,,NPA,"Michael ""Mike"" Lukas",108,21,31,0,56
+Charles,006-015,Board of Ed at Large,,NPA,Pascale D. Small,28,9,5,0,14
+Charles,006-015,Board of Ed at Large,,NPA,Letonya Smalls,98,27,25,4,42
+Charles,006-016,Board of Ed at Large,,NPA,Christopher O. J. Alberts,77,18,21,5,33
+Charles,006-016,Board of Ed at Large,,NPA,"Andre R. Griggs, Jr.",25,2,8,0,15
+Charles,006-016,Board of Ed at Large,,NPA,"Michael ""Mike"" Lukas",78,13,27,6,32
+Charles,006-016,Board of Ed at Large,,NPA,Pascale D. Small,28,8,9,2,9
+Charles,006-016,Board of Ed at Large,,NPA,Letonya Smalls,135,20,52,6,57
+Charles,007-001,Board of Ed at Large,,NPA,Christopher O. J. Alberts,28,4,13,1,10
+Charles,007-001,Board of Ed at Large,,NPA,"Andre R. Griggs, Jr.",14,0,2,1,11
+Charles,007-001,Board of Ed at Large,,NPA,"Michael ""Mike"" Lukas",96,8,37,1,50
+Charles,007-001,Board of Ed at Large,,NPA,Pascale D. Small,30,5,15,0,10
+Charles,007-001,Board of Ed at Large,,NPA,Letonya Smalls,44,2,16,0,26
+Charles,007-002,Board of Ed at Large,,NPA,Christopher O. J. Alberts,37,5,12,1,19
+Charles,007-002,Board of Ed at Large,,NPA,"Andre R. Griggs, Jr.",25,0,5,2,18
+Charles,007-002,Board of Ed at Large,,NPA,"Michael ""Mike"" Lukas",163,17,60,4,82
+Charles,007-002,Board of Ed at Large,,NPA,Pascale D. Small,25,4,8,0,13
+Charles,007-002,Board of Ed at Large,,NPA,Letonya Smalls,144,8,44,6,86
+Charles,007-003,Board of Ed at Large,,NPA,Christopher O. J. Alberts,161,21,53,5,82
+Charles,007-003,Board of Ed at Large,,NPA,"Andre R. Griggs, Jr.",112,12,20,8,72
+Charles,007-003,Board of Ed at Large,,NPA,"Michael ""Mike"" Lukas",426,71,140,7,208
+Charles,007-003,Board of Ed at Large,,NPA,Pascale D. Small,123,16,41,5,61
+Charles,007-003,Board of Ed at Large,,NPA,Letonya Smalls,530,63,181,12,274
+Charles,008-001,Board of Ed at Large,,NPA,Christopher O. J. Alberts,104,10,22,3,69
+Charles,008-001,Board of Ed at Large,,NPA,"Andre R. Griggs, Jr.",42,8,12,0,22
+Charles,008-001,Board of Ed at Large,,NPA,"Michael ""Mike"" Lukas",253,46,114,5,88
+Charles,008-001,Board of Ed at Large,,NPA,Pascale D. Small,44,6,20,0,18
+Charles,008-001,Board of Ed at Large,,NPA,Letonya Smalls,93,10,49,4,30
+Charles,008-002,Board of Ed at Large,,NPA,Christopher O. J. Alberts,108,25,28,1,54
+Charles,008-002,Board of Ed at Large,,NPA,"Andre R. Griggs, Jr.",47,10,16,1,20
+Charles,008-002,Board of Ed at Large,,NPA,"Michael ""Mike"" Lukas",374,65,144,3,162
+Charles,008-002,Board of Ed at Large,,NPA,Pascale D. Small,70,14,24,0,32
+Charles,008-002,Board of Ed at Large,,NPA,Letonya Smalls,242,23,118,7,94
+Charles,008-003,Board of Ed at Large,,NPA,Christopher O. J. Alberts,335,43,58,15,219
+Charles,008-003,Board of Ed at Large,,NPA,"Andre R. Griggs, Jr.",100,11,26,2,61
+Charles,008-003,Board of Ed at Large,,NPA,"Michael ""Mike"" Lukas",267,31,96,5,135
+Charles,008-003,Board of Ed at Large,,NPA,Pascale D. Small,169,15,26,2,126
+Charles,008-003,Board of Ed at Large,,NPA,Letonya Smalls,388,67,168,11,142
+Charles,008-004,Board of Ed at Large,,NPA,Christopher O. J. Alberts,73,9,20,1,43
+Charles,008-004,Board of Ed at Large,,NPA,"Andre R. Griggs, Jr.",41,6,6,0,29
+Charles,008-004,Board of Ed at Large,,NPA,"Michael ""Mike"" Lukas",175,46,67,2,60
+Charles,008-004,Board of Ed at Large,,NPA,Pascale D. Small,45,6,13,0,26
+Charles,008-004,Board of Ed at Large,,NPA,Letonya Smalls,106,11,60,3,32
+Charles,008-005,Board of Ed at Large,,NPA,Christopher O. J. Alberts,45,8,9,0,28
+Charles,008-005,Board of Ed at Large,,NPA,"Andre R. Griggs, Jr.",14,4,4,0,6
+Charles,008-005,Board of Ed at Large,,NPA,"Michael ""Mike"" Lukas",79,14,35,1,29
+Charles,008-005,Board of Ed at Large,,NPA,Pascale D. Small,21,4,6,0,11
+Charles,008-005,Board of Ed at Large,,NPA,Letonya Smalls,28,2,14,0,12
+Charles,009-001,Board of Ed at Large,,NPA,Christopher O. J. Alberts,73,18,21,4,30
+Charles,009-001,Board of Ed at Large,,NPA,"Andre R. Griggs, Jr.",69,11,12,0,46
+Charles,009-001,Board of Ed at Large,,NPA,"Michael ""Mike"" Lukas",251,45,78,3,125
+Charles,009-001,Board of Ed at Large,,NPA,Pascale D. Small,37,7,11,0,19
+Charles,009-001,Board of Ed at Large,,NPA,Letonya Smalls,199,32,76,0,91
+Charles,009-002,Board of Ed at Large,,NPA,Christopher O. J. Alberts,54,9,21,0,24
+Charles,009-002,Board of Ed at Large,,NPA,"Andre R. Griggs, Jr.",31,2,11,1,17
+Charles,009-002,Board of Ed at Large,,NPA,"Michael ""Mike"" Lukas",216,20,54,6,136
+Charles,009-002,Board of Ed at Large,,NPA,Pascale D. Small,30,3,8,1,18
+Charles,009-002,Board of Ed at Large,,NPA,Letonya Smalls,120,15,41,3,61
+Charles,010-001,Board of Ed at Large,,NPA,Christopher O. J. Alberts,40,4,16,0,20
+Charles,010-001,Board of Ed at Large,,NPA,"Andre R. Griggs, Jr.",51,10,7,1,33
+Charles,010-001,Board of Ed at Large,,NPA,"Michael ""Mike"" Lukas",221,27,76,4,114
+Charles,010-001,Board of Ed at Large,,NPA,Pascale D. Small,44,5,18,1,20
+Charles,010-001,Board of Ed at Large,,NPA,Letonya Smalls,167,16,55,6,90

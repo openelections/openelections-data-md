@@ -1,0 +1,1979 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Charles,001-001,President - Vice Pres,,REP,Donald J. Trump,1064,565,271,67,161
+Charles,001-001,President - Vice Pres,,DEM,Joe Biden,1871,540,984,222,125
+Charles,001-001,President - Vice Pres,,LIB,Jo Jorgensen,33,19,9,1,4
+Charles,001-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,18,10,2,1,5
+Charles,001-001,President - Vice Pres,,BAR,Jerome M. Segal,5,3,0,1,1
+Charles,001-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,001-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,001-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,001-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,001-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,001-001,President - Vice Pres,,OTH,Brian Carroll,3,0,3,0,0
+Charles,001-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,001-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Charles,001-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,001-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,1,0,1,0,0
+Charles,001-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,001-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,001-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,001-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,001-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,001-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,001-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,001-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,001-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,001-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Charles,001-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,001-001,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Charles,001-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,001-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,001-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,001-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,001-001,President - Vice Pres,,BOT,Other Write-Ins,8,2,6,0,0
+Charles,001-001,Representative in Congress,05,REP,Chris Palombi,1093,584,301,50,158
+Charles,001-001,Representative in Congress,05,DEM,Steny H. Hoyer,1810,547,964,164,135
+Charles,001-001,Representative in Congress,05,BOT,Other Write-Ins,5,3,1,1,0
+Charles,001-001,Judge of the Circuit Court,07,BOT,Patrick Devine,1421,668,526,45,182
+Charles,001-001,Judge of the Circuit Court,07,BOT,Makeba Gibbs,1288,434,641,107,106
+Charles,001-001,Judge of the Circuit Court,07,BOT,Other Write-Ins,7,5,1,1,0
+Charles,001-001,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,1929,777,826,111,215
+Charles,001-001,Judge Court of Appeals,05,BOT,Jonathan Biran - No,543,218,224,56,45
+Charles,001-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,2143,809,945,174,215
+Charles,001-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,412,180,117,70,45
+Charles,001-002,President - Vice Pres,,REP,Donald J. Trump,1218,715,282,26,195
+Charles,001-002,President - Vice Pres,,DEM,Joe Biden,963,274,589,29,71
+Charles,001-002,President - Vice Pres,,LIB,Jo Jorgensen,30,7,18,1,4
+Charles,001-002,President - Vice Pres,,GRN,Howie Gresham Hawkins,9,6,2,0,1
+Charles,001-002,President - Vice Pres,,BAR,Jerome M. Segal,0,0,0,0,0
+Charles,001-002,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,001-002,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,001-002,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,001-002,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,001-002,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,001-002,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Charles,001-002,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,001-002,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Charles,001-002,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,001-002,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,001-002,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,001-002,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,001-002,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,001-002,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,001-002,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,001-002,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,001-002,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,001-002,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,001-002,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,001-002,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Charles,001-002,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,001-002,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Charles,001-002,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,001-002,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,001-002,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,001-002,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,001-002,President - Vice Pres,,BOT,Other Write-Ins,13,5,7,0,1
+Charles,001-002,Representative in Congress,05,REP,Chris Palombi,1227,710,304,24,189
+Charles,001-002,Representative in Congress,05,DEM,Steny H. Hoyer,988,293,585,30,80
+Charles,001-002,Representative in Congress,05,BOT,Other Write-Ins,3,0,2,0,1
+Charles,001-002,Judge of the Circuit Court,07,BOT,Patrick Devine,1496,760,514,26,196
+Charles,001-002,Judge of the Circuit Court,07,BOT,Makeba Gibbs,631,207,340,24,60
+Charles,001-002,Judge of the Circuit Court,07,BOT,Other Write-Ins,4,2,1,0,1
+Charles,001-002,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,1557,692,644,36,185
+Charles,001-002,Judge Court of Appeals,05,BOT,Jonathan Biran - No,350,175,115,9,51
+Charles,001-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1613,709,685,37,182
+Charles,001-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,302,164,76,7,55
+Charles,001-003,President - Vice Pres,,REP,Donald J. Trump,1066,674,230,27,135
+Charles,001-003,President - Vice Pres,,DEM,Joe Biden,1447,451,847,52,97
+Charles,001-003,President - Vice Pres,,LIB,Jo Jorgensen,39,23,10,0,6
+Charles,001-003,President - Vice Pres,,GRN,Howie Gresham Hawkins,14,6,3,0,5
+Charles,001-003,President - Vice Pres,,BAR,Jerome M. Segal,3,1,0,0,2
+Charles,001-003,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,001-003,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,001-003,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,001-003,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,001-003,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,001-003,President - Vice Pres,,OTH,Brian Carroll,1,1,0,0,0
+Charles,001-003,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,001-003,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Charles,001-003,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,001-003,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,001-003,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,001-003,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,001-003,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,001-003,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,001-003,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,001-003,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,001-003,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,001-003,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,001-003,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,001-003,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Charles,001-003,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,001-003,President - Vice Pres,,OTH,Kanye West,3,3,0,0,0
+Charles,001-003,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,001-003,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,001-003,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,001-003,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,001-003,President - Vice Pres,,BOT,Other Write-Ins,15,0,11,0,4
+Charles,001-003,Representative in Congress,05,REP,Chris Palombi,1109,677,269,24,139
+Charles,001-003,Representative in Congress,05,DEM,Steny H. Hoyer,1442,471,815,52,104
+Charles,001-003,Representative in Congress,05,BOT,Other Write-Ins,6,2,3,1,0
+Charles,001-003,Judge of the Circuit Court,07,BOT,Patrick Devine,1533,796,528,36,173
+Charles,001-003,Judge of the Circuit Court,07,BOT,Makeba Gibbs,936,321,511,40,64
+Charles,001-003,Judge of the Circuit Court,07,BOT,Other Write-Ins,2,1,0,0,1
+Charles,001-003,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,1851,857,767,46,181
+Charles,001-003,Judge Court of Appeals,05,BOT,Jonathan Biran - No,398,164,176,19,39
+Charles,001-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1944,876,831,49,188
+Charles,001-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,297,140,108,16,33
+Charles,001-004,President - Vice Pres,,REP,Donald J. Trump,996,555,205,19,217
+Charles,001-004,President - Vice Pres,,DEM,Joe Biden,866,248,527,17,74
+Charles,001-004,President - Vice Pres,,LIB,Jo Jorgensen,41,20,15,1,5
+Charles,001-004,President - Vice Pres,,GRN,Howie Gresham Hawkins,6,2,2,0,2
+Charles,001-004,President - Vice Pres,,BAR,Jerome M. Segal,5,2,1,0,2
+Charles,001-004,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,001-004,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,001-004,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,001-004,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,001-004,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,001-004,President - Vice Pres,,OTH,Brian Carroll,1,0,1,0,0
+Charles,001-004,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,001-004,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Charles,001-004,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,001-004,President - Vice Pres,,OTH,Roque Rocky De La Fuente,1,0,0,0,1
+Charles,001-004,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,001-004,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,001-004,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,001-004,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,001-004,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,001-004,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,001-004,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,001-004,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,001-004,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,001-004,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Charles,001-004,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,001-004,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Charles,001-004,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,001-004,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,001-004,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,001-004,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,001-004,President - Vice Pres,,BOT,Other Write-Ins,13,4,7,0,2
+Charles,001-004,Representative in Congress,05,REP,Chris Palombi,992,548,211,18,215
+Charles,001-004,Representative in Congress,05,DEM,Steny H. Hoyer,911,268,543,18,82
+Charles,001-004,Representative in Congress,05,BOT,Other Write-Ins,5,0,4,0,1
+Charles,001-004,Judge of the Circuit Court,07,BOT,Patrick Devine,1296,637,420,20,219
+Charles,001-004,Judge of the Circuit Court,07,BOT,Makeba Gibbs,538,160,288,17,73
+Charles,001-004,Judge of the Circuit Court,07,BOT,Other Write-Ins,3,1,1,0,1
+Charles,001-004,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,1330,544,552,20,214
+Charles,001-004,Judge Court of Appeals,05,BOT,Jonathan Biran - No,264,132,70,10,52
+Charles,001-004,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1378,554,580,25,219
+Charles,001-004,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,210,120,42,5,43
+Charles,002-001,President - Vice Pres,,REP,Donald J. Trump,681,388,136,9,148
+Charles,002-001,President - Vice Pres,,DEM,Joe Biden,492,148,278,24,42
+Charles,002-001,President - Vice Pres,,LIB,Jo Jorgensen,21,13,3,1,4
+Charles,002-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,5,4,1,0,0
+Charles,002-001,President - Vice Pres,,BAR,Jerome M. Segal,4,4,0,0,0
+Charles,002-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,002-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,002-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,002-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,002-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,002-001,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Charles,002-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,002-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Charles,002-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,002-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,002-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,002-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,002-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,002-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,002-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,002-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,002-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,002-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,002-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,002-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Charles,002-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,002-001,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Charles,002-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,002-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,002-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,002-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,002-001,President - Vice Pres,,BOT,Other Write-Ins,1,0,1,0,0
+Charles,002-001,Representative in Congress,05,REP,Chris Palombi,696,405,135,12,144
+Charles,002-001,Representative in Congress,05,DEM,Steny H. Hoyer,483,152,264,19,48
+Charles,002-001,Representative in Congress,05,BOT,Other Write-Ins,0,0,0,0,0
+Charles,002-001,Judge of the Circuit Court,07,BOT,Patrick Devine,799,404,223,17,155
+Charles,002-001,Judge of the Circuit Court,07,BOT,Makeba Gibbs,326,127,154,15,30
+Charles,002-001,Judge of the Circuit Court,07,BOT,Other Write-Ins,1,1,0,0,0
+Charles,002-001,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,810,387,279,17,127
+Charles,002-001,Judge Court of Appeals,05,BOT,Jonathan Biran - No,197,93,61,12,31
+Charles,002-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,822,390,288,18,126
+Charles,002-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,170,88,45,9,28
+Charles,003-001,President - Vice Pres,,REP,Donald J. Trump,842,466,170,9,197
+Charles,003-001,President - Vice Pres,,DEM,Joe Biden,767,224,419,17,107
+Charles,003-001,President - Vice Pres,,LIB,Jo Jorgensen,14,3,2,2,7
+Charles,003-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,7,4,1,0,2
+Charles,003-001,President - Vice Pres,,BAR,Jerome M. Segal,5,2,2,0,1
+Charles,003-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,003-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,003-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,003-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,003-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,003-001,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Charles,003-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,003-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Charles,003-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,003-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,003-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,003-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,003-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,003-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,003-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,003-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,003-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,003-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,003-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,003-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Charles,003-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,003-001,President - Vice Pres,,OTH,Kanye West,2,0,1,0,1
+Charles,003-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,003-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,003-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,003-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,003-001,President - Vice Pres,,BOT,Other Write-Ins,8,2,6,0,0
+Charles,003-001,Representative in Congress,05,REP,Chris Palombi,833,456,172,10,195
+Charles,003-001,Representative in Congress,05,DEM,Steny H. Hoyer,792,241,421,18,112
+Charles,003-001,Representative in Congress,05,BOT,Other Write-Ins,2,0,2,0,0
+Charles,003-001,Judge of the Circuit Court,07,BOT,Patrick Devine,993,484,295,16,198
+Charles,003-001,Judge of the Circuit Court,07,BOT,Makeba Gibbs,547,181,259,9,98
+Charles,003-001,Judge of the Circuit Court,07,BOT,Other Write-Ins,5,1,2,0,2
+Charles,003-001,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,1078,444,405,20,209
+Charles,003-001,Judge Court of Appeals,05,BOT,Jonathan Biran - No,277,137,78,2,60
+Charles,003-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1116,449,433,20,214
+Charles,003-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,239,130,53,3,53
+Charles,004-001,President - Vice Pres,,REP,Donald J. Trump,1210,709,223,15,263
+Charles,004-001,President - Vice Pres,,DEM,Joe Biden,526,157,321,11,37
+Charles,004-001,President - Vice Pres,,LIB,Jo Jorgensen,27,12,7,1,7
+Charles,004-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,8,3,2,0,3
+Charles,004-001,President - Vice Pres,,BAR,Jerome M. Segal,2,0,0,0,2
+Charles,004-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,004-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,004-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,004-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,004-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,004-001,President - Vice Pres,,OTH,Brian Carroll,2,0,0,0,2
+Charles,004-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,004-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Charles,004-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,004-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,004-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,004-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,004-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,004-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,004-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,004-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,004-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,004-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,004-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,004-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Charles,004-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,004-001,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Charles,004-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,004-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,004-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,004-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,004-001,President - Vice Pres,,BOT,Other Write-Ins,10,3,6,0,1
+Charles,004-001,Representative in Congress,05,REP,Chris Palombi,1222,717,233,14,258
+Charles,004-001,Representative in Congress,05,DEM,Steny H. Hoyer,554,168,321,12,53
+Charles,004-001,Representative in Congress,05,BOT,Other Write-Ins,0,0,0,0,0
+Charles,004-001,Judge of the Circuit Court,07,BOT,Patrick Devine,1337,716,342,19,260
+Charles,004-001,Judge of the Circuit Court,07,BOT,Makeba Gibbs,326,117,168,6,35
+Charles,004-001,Judge of the Circuit Court,07,BOT,Other Write-Ins,2,1,1,0,0
+Charles,004-001,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,1214,611,366,20,217
+Charles,004-001,Judge Court of Appeals,05,BOT,Jonathan Biran - No,266,134,80,2,50
+Charles,004-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1242,613,391,21,217
+Charles,004-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,239,136,53,1,49
+Charles,004-002,President - Vice Pres,,REP,Donald J. Trump,948,549,184,15,200
+Charles,004-002,President - Vice Pres,,DEM,Joe Biden,474,154,276,11,33
+Charles,004-002,President - Vice Pres,,LIB,Jo Jorgensen,15,8,3,0,4
+Charles,004-002,President - Vice Pres,,GRN,Howie Gresham Hawkins,7,4,1,0,2
+Charles,004-002,President - Vice Pres,,BAR,Jerome M. Segal,0,0,0,0,0
+Charles,004-002,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,004-002,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,004-002,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,004-002,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,004-002,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,004-002,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Charles,004-002,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,004-002,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Charles,004-002,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,004-002,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,004-002,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,004-002,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,004-002,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,004-002,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,004-002,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,004-002,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,004-002,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,004-002,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,004-002,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,004-002,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Charles,004-002,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,004-002,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Charles,004-002,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,004-002,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,004-002,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,004-002,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,004-002,President - Vice Pres,,BOT,Other Write-Ins,7,1,5,0,1
+Charles,004-002,Representative in Congress,05,REP,Chris Palombi,928,535,181,12,200
+Charles,004-002,Representative in Congress,05,DEM,Steny H. Hoyer,503,172,280,13,38
+Charles,004-002,Representative in Congress,05,BOT,Other Write-Ins,0,0,0,0,0
+Charles,004-002,Judge of the Circuit Court,07,BOT,Patrick Devine,1067,568,290,15,194
+Charles,004-002,Judge of the Circuit Court,07,BOT,Makeba Gibbs,300,102,159,9,30
+Charles,004-002,Judge of the Circuit Court,07,BOT,Other Write-Ins,2,1,1,0,0
+Charles,004-002,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,1005,490,332,14,169
+Charles,004-002,Judge Court of Appeals,05,BOT,Jonathan Biran - No,210,106,67,5,32
+Charles,004-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1052,498,364,15,175
+Charles,004-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,161,96,33,4,28
+Charles,005-001,President - Vice Pres,,REP,Donald J. Trump,1484,597,326,31,530
+Charles,005-001,President - Vice Pres,,DEM,Joe Biden,913,214,547,25,127
+Charles,005-001,President - Vice Pres,,LIB,Jo Jorgensen,27,5,13,1,8
+Charles,005-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,12,10,0,0,2
+Charles,005-001,President - Vice Pres,,BAR,Jerome M. Segal,2,0,0,0,2
+Charles,005-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,005-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,005-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,005-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,005-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,005-001,President - Vice Pres,,OTH,Brian Carroll,2,0,2,0,0
+Charles,005-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,005-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Charles,005-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,005-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,005-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,005-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,005-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,005-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,005-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,005-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,005-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,005-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,005-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,005-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Charles,005-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,005-001,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Charles,005-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,005-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,005-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,005-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,005-001,President - Vice Pres,,BOT,Other Write-Ins,13,2,9,0,2
+Charles,005-001,Representative in Congress,05,REP,Chris Palombi,1452,586,324,30,512
+Charles,005-001,Representative in Congress,05,DEM,Steny H. Hoyer,966,229,566,26,145
+Charles,005-001,Representative in Congress,05,BOT,Other Write-Ins,5,1,4,0,0
+Charles,005-001,Judge of the Circuit Court,07,BOT,Patrick Devine,1732,615,550,39,528
+Charles,005-001,Judge of the Circuit Court,07,BOT,Makeba Gibbs,592,180,296,17,99
+Charles,005-001,Judge of the Circuit Court,07,BOT,Other Write-Ins,6,2,2,0,2
+Charles,005-001,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,1732,589,641,40,462
+Charles,005-001,Judge Court of Appeals,05,BOT,Jonathan Biran - No,343,117,116,9,101
+Charles,005-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1765,602,658,41,464
+Charles,005-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,311,106,95,8,102
+Charles,006-001,President - Vice Pres,,REP,Donald J. Trump,841,442,170,16,213
+Charles,006-001,President - Vice Pres,,DEM,Joe Biden,943,256,555,22,110
+Charles,006-001,President - Vice Pres,,LIB,Jo Jorgensen,21,5,5,0,11
+Charles,006-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,10,2,4,0,4
+Charles,006-001,President - Vice Pres,,BAR,Jerome M. Segal,5,2,0,0,3
+Charles,006-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,006-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,006-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,006-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,006-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,006-001,President - Vice Pres,,OTH,Brian Carroll,1,0,1,0,0
+Charles,006-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,006-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Charles,006-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,006-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,006-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,006-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,006-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,006-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,006-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,006-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,006-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,006-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,006-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,006-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Charles,006-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,006-001,President - Vice Pres,,OTH,Kanye West,1,0,1,0,0
+Charles,006-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,006-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,006-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,006-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,006-001,President - Vice Pres,,BOT,Other Write-Ins,18,0,14,0,4
+Charles,006-001,Representative in Congress,05,REP,Chris Palombi,869,438,200,15,216
+Charles,006-001,Representative in Congress,05,DEM,Steny H. Hoyer,942,262,538,22,120
+Charles,006-001,Representative in Congress,05,BOT,Other Write-Ins,7,0,4,0,3
+Charles,006-001,Judge of the Circuit Court,07,BOT,Patrick Devine,1086,476,350,21,239
+Charles,006-001,Judge of the Circuit Court,07,BOT,Makeba Gibbs,666,212,344,17,93
+Charles,006-001,Judge of the Circuit Court,07,BOT,Other Write-Ins,4,0,2,0,2
+Charles,006-001,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,1255,494,506,24,231
+Charles,006-001,Judge Court of Appeals,05,BOT,Jonathan Biran - No,317,134,103,11,69
+Charles,006-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1323,511,551,28,233
+Charles,006-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,249,113,63,7,66
+Charles,006-002,President - Vice Pres,,REP,Donald J. Trump,953,526,269,14,144
+Charles,006-002,President - Vice Pres,,DEM,Joe Biden,2195,695,1306,76,118
+Charles,006-002,President - Vice Pres,,LIB,Jo Jorgensen,22,4,13,0,5
+Charles,006-002,President - Vice Pres,,GRN,Howie Gresham Hawkins,17,6,7,2,2
+Charles,006-002,President - Vice Pres,,BAR,Jerome M. Segal,4,0,2,0,2
+Charles,006-002,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,006-002,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,006-002,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,006-002,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,006-002,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,006-002,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Charles,006-002,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,006-002,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Charles,006-002,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,006-002,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,006-002,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,006-002,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,006-002,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,006-002,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,006-002,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,006-002,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,006-002,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,006-002,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,006-002,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,006-002,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Charles,006-002,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,006-002,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Charles,006-002,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,006-002,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,006-002,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,006-002,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,006-002,President - Vice Pres,,BOT,Other Write-Ins,11,2,7,0,2
+Charles,006-002,Representative in Congress,05,REP,Chris Palombi,929,500,270,14,145
+Charles,006-002,Representative in Congress,05,DEM,Steny H. Hoyer,2261,717,1343,75,126
+Charles,006-002,Representative in Congress,05,BOT,Other Write-Ins,11,2,8,0,1
+Charles,006-002,Judge of the Circuit Court,07,BOT,Patrick Devine,1369,600,572,34,163
+Charles,006-002,Judge of the Circuit Court,07,BOT,Makeba Gibbs,1713,598,961,52,102
+Charles,006-002,Judge of the Circuit Court,07,BOT,Other Write-Ins,10,4,4,1,1
+Charles,006-002,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,2133,803,1090,59,181
+Charles,006-002,Judge Court of Appeals,05,BOT,Jonathan Biran - No,687,292,304,25,66
+Charles,006-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,2369,850,1261,67,191
+Charles,006-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,457,240,144,16,57
+Charles,006-003,President - Vice Pres,,REP,Donald J. Trump,310,151,71,8,80
+Charles,006-003,President - Vice Pres,,DEM,Joe Biden,1920,785,924,71,140
+Charles,006-003,President - Vice Pres,,LIB,Jo Jorgensen,10,6,4,0,0
+Charles,006-003,President - Vice Pres,,GRN,Howie Gresham Hawkins,4,1,1,0,2
+Charles,006-003,President - Vice Pres,,BAR,Jerome M. Segal,5,3,0,0,2
+Charles,006-003,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,006-003,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,006-003,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,006-003,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,006-003,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,006-003,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Charles,006-003,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,006-003,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Charles,006-003,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,006-003,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,006-003,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,006-003,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,006-003,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,006-003,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,006-003,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,006-003,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,006-003,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,006-003,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,006-003,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,006-003,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Charles,006-003,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,006-003,President - Vice Pres,,OTH,Kanye West,2,1,1,0,0
+Charles,006-003,President - Vice Pres,,UNF,Gloria La Riva,1,1,0,0,0
+Charles,006-003,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,006-003,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,006-003,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,006-003,President - Vice Pres,,BOT,Other Write-Ins,6,3,2,1,0
+Charles,006-003,Representative in Congress,05,REP,Chris Palombi,325,155,82,9,79
+Charles,006-003,Representative in Congress,05,DEM,Steny H. Hoyer,1912,787,913,71,141
+Charles,006-003,Representative in Congress,05,BOT,Other Write-Ins,5,5,0,0,0
+Charles,006-003,Judge of the Circuit Court,07,BOT,Patrick Devine,545,240,176,18,111
+Charles,006-003,Judge of the Circuit Court,07,BOT,Makeba Gibbs,1656,703,785,61,107
+Charles,006-003,Judge of the Circuit Court,07,BOT,Other Write-Ins,2,0,1,0,1
+Charles,006-003,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,1443,646,606,38,153
+Charles,006-003,Judge Court of Appeals,05,BOT,Jonathan Biran - No,626,241,291,37,57
+Charles,006-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1690,691,799,43,157
+Charles,006-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,382,193,106,31,52
+Charles,006-004,President - Vice Pres,,REP,Donald J. Trump,375,177,106,12,80
+Charles,006-004,President - Vice Pres,,DEM,Joe Biden,2481,928,1227,102,224
+Charles,006-004,President - Vice Pres,,LIB,Jo Jorgensen,20,6,8,1,5
+Charles,006-004,President - Vice Pres,,GRN,Howie Gresham Hawkins,17,9,1,0,7
+Charles,006-004,President - Vice Pres,,BAR,Jerome M. Segal,4,3,0,0,1
+Charles,006-004,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,006-004,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,006-004,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,006-004,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,006-004,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,006-004,President - Vice Pres,,OTH,Brian Carroll,4,0,2,0,2
+Charles,006-004,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,006-004,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Charles,006-004,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,006-004,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,006-004,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,006-004,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,006-004,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,006-004,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,006-004,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,006-004,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,006-004,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,006-004,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,006-004,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,006-004,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Charles,006-004,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,006-004,President - Vice Pres,,OTH,Kanye West,1,1,0,0,0
+Charles,006-004,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,006-004,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,006-004,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,006-004,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,006-004,President - Vice Pres,,BOT,Other Write-Ins,11,4,4,0,3
+Charles,006-004,Representative in Congress,05,REP,Chris Palombi,399,187,123,15,74
+Charles,006-004,Representative in Congress,05,DEM,Steny H. Hoyer,2489,930,1218,99,242
+Charles,006-004,Representative in Congress,05,BOT,Other Write-Ins,4,0,2,1,1
+Charles,006-004,Judge of the Circuit Court,07,BOT,Patrick Devine,644,269,247,24,104
+Charles,006-004,Judge of the Circuit Court,07,BOT,Makeba Gibbs,2191,839,1049,93,210
+Charles,006-004,Judge of the Circuit Court,07,BOT,Other Write-Ins,1,0,0,0,1
+Charles,006-004,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,1845,736,842,68,199
+Charles,006-004,Judge Court of Appeals,05,BOT,Jonathan Biran - No,800,301,366,42,91
+Charles,006-004,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,2120,797,1051,72,200
+Charles,006-004,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,533,240,167,37,89
+Charles,006-005,President - Vice Pres,,REP,Donald J. Trump,289,145,77,11,56
+Charles,006-005,President - Vice Pres,,DEM,Joe Biden,2764,992,1436,121,215
+Charles,006-005,President - Vice Pres,,LIB,Jo Jorgensen,14,6,6,0,2
+Charles,006-005,President - Vice Pres,,GRN,Howie Gresham Hawkins,15,4,7,1,3
+Charles,006-005,President - Vice Pres,,BAR,Jerome M. Segal,4,0,2,0,2
+Charles,006-005,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,006-005,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,006-005,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,006-005,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,006-005,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,006-005,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Charles,006-005,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,006-005,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Charles,006-005,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,006-005,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,006-005,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,006-005,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,006-005,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,006-005,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,006-005,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,006-005,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,006-005,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,006-005,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,006-005,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,006-005,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Charles,006-005,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,006-005,President - Vice Pres,,OTH,Kanye West,2,0,0,0,2
+Charles,006-005,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,006-005,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,006-005,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,006-005,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,006-005,President - Vice Pres,,BOT,Other Write-Ins,12,1,5,1,5
+Charles,006-005,Representative in Congress,05,REP,Chris Palombi,306,144,92,15,55
+Charles,006-005,Representative in Congress,05,DEM,Steny H. Hoyer,2762,990,1431,118,223
+Charles,006-005,Representative in Congress,05,BOT,Other Write-Ins,7,3,1,1,2
+Charles,006-005,Judge of the Circuit Court,07,BOT,Patrick Devine,576,244,235,29,68
+Charles,006-005,Judge of the Circuit Court,07,BOT,Makeba Gibbs,2441,887,1252,104,198
+Charles,006-005,Judge of the Circuit Court,07,BOT,Other Write-Ins,6,3,0,1,2
+Charles,006-005,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,1996,772,963,92,169
+Charles,006-005,Judge Court of Appeals,05,BOT,Jonathan Biran - No,879,304,454,34,87
+Charles,006-005,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,2332,833,1220,92,187
+Charles,006-005,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,550,234,210,34,72
+Charles,006-006,President - Vice Pres,,REP,Donald J. Trump,580,307,146,16,111
+Charles,006-006,President - Vice Pres,,DEM,Joe Biden,1656,587,850,67,152
+Charles,006-006,President - Vice Pres,,LIB,Jo Jorgensen,22,14,5,0,3
+Charles,006-006,President - Vice Pres,,GRN,Howie Gresham Hawkins,18,7,4,1,6
+Charles,006-006,President - Vice Pres,,BAR,Jerome M. Segal,3,2,0,0,1
+Charles,006-006,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,006-006,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,006-006,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,006-006,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,006-006,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,006-006,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Charles,006-006,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,006-006,President - Vice Pres,,OTH,Mark Charles,1,0,1,0,0
+Charles,006-006,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,006-006,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,006-006,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,006-006,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,006-006,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,006-006,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,006-006,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,006-006,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,006-006,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,006-006,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,006-006,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,006-006,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Charles,006-006,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,006-006,President - Vice Pres,,OTH,Kanye West,1,0,0,0,1
+Charles,006-006,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,006-006,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,006-006,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,006-006,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,006-006,President - Vice Pres,,BOT,Other Write-Ins,4,2,2,0,0
+Charles,006-006,Representative in Congress,05,REP,Chris Palombi,579,307,147,17,108
+Charles,006-006,Representative in Congress,05,DEM,Steny H. Hoyer,1683,601,852,67,163
+Charles,006-006,Representative in Congress,05,BOT,Other Write-Ins,10,3,5,2,0
+Charles,006-006,Judge of the Circuit Court,07,BOT,Patrick Devine,847,383,316,26,122
+Charles,006-006,Judge of the Circuit Court,07,BOT,Makeba Gibbs,1340,506,636,60,138
+Charles,006-006,Judge of the Circuit Court,07,BOT,Other Write-Ins,3,2,0,0,1
+Charles,006-006,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,1568,630,686,52,200
+Charles,006-006,Judge Court of Appeals,05,BOT,Jonathan Biran - No,489,199,210,28,52
+Charles,006-006,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1707,656,790,58,203
+Charles,006-006,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,355,172,113,23,47
+Charles,006-007,President - Vice Pres,,REP,Donald J. Trump,364,161,104,16,83
+Charles,006-007,President - Vice Pres,,DEM,Joe Biden,1894,665,914,60,255
+Charles,006-007,President - Vice Pres,,LIB,Jo Jorgensen,17,2,6,2,7
+Charles,006-007,President - Vice Pres,,GRN,Howie Gresham Hawkins,12,4,3,1,4
+Charles,006-007,President - Vice Pres,,BAR,Jerome M. Segal,5,2,1,0,2
+Charles,006-007,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,006-007,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,006-007,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,006-007,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,006-007,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,006-007,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Charles,006-007,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,006-007,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Charles,006-007,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,006-007,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,006-007,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,006-007,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,006-007,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,006-007,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,006-007,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,006-007,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,006-007,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,006-007,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,006-007,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,006-007,President - Vice Pres,,OTH,Jade Simmons,1,0,1,0,0
+Charles,006-007,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,006-007,President - Vice Pres,,OTH,Kanye West,1,1,0,0,0
+Charles,006-007,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,006-007,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,006-007,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,006-007,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,006-007,President - Vice Pres,,BOT,Other Write-Ins,8,0,6,1,1
+Charles,006-007,Representative in Congress,05,REP,Chris Palombi,378,167,111,16,84
+Charles,006-007,Representative in Congress,05,DEM,Steny H. Hoyer,1899,653,920,61,265
+Charles,006-007,Representative in Congress,05,BOT,Other Write-Ins,5,0,3,0,2
+Charles,006-007,Judge of the Circuit Court,07,BOT,Patrick Devine,634,224,268,23,119
+Charles,006-007,Judge of the Circuit Court,07,BOT,Makeba Gibbs,1576,587,710,54,225
+Charles,006-007,Judge of the Circuit Court,07,BOT,Other Write-Ins,2,2,0,0,0
+Charles,006-007,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,1484,521,691,51,221
+Charles,006-007,Judge Court of Appeals,05,BOT,Jonathan Biran - No,592,233,222,21,116
+Charles,006-007,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1663,575,799,50,239
+Charles,006-007,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,423,185,118,22,98
+Charles,006-008,President - Vice Pres,,REP,Donald J. Trump,215,117,48,5,45
+Charles,006-008,President - Vice Pres,,DEM,Joe Biden,1118,383,561,56,118
+Charles,006-008,President - Vice Pres,,LIB,Jo Jorgensen,10,6,2,0,2
+Charles,006-008,President - Vice Pres,,GRN,Howie Gresham Hawkins,9,1,1,0,7
+Charles,006-008,President - Vice Pres,,BAR,Jerome M. Segal,2,0,1,1,0
+Charles,006-008,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,006-008,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,006-008,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,006-008,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,006-008,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,006-008,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Charles,006-008,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,006-008,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Charles,006-008,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,006-008,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,006-008,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,006-008,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,006-008,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,006-008,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,006-008,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,006-008,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,006-008,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,006-008,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,006-008,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,006-008,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Charles,006-008,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,006-008,President - Vice Pres,,OTH,Kanye West,2,0,0,1,1
+Charles,006-008,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,006-008,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,006-008,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,006-008,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,006-008,President - Vice Pres,,BOT,Other Write-Ins,1,1,0,0,0
+Charles,006-008,Representative in Congress,05,REP,Chris Palombi,232,125,52,5,50
+Charles,006-008,Representative in Congress,05,DEM,Steny H. Hoyer,1115,380,555,60,120
+Charles,006-008,Representative in Congress,05,BOT,Other Write-Ins,3,3,0,0,0
+Charles,006-008,Judge of the Circuit Court,07,BOT,Patrick Devine,384,171,147,11,55
+Charles,006-008,Judge of the Circuit Court,07,BOT,Makeba Gibbs,927,326,434,54,113
+Charles,006-008,Judge of the Circuit Court,07,BOT,Other Write-Ins,1,0,0,0,1
+Charles,006-008,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,859,337,378,35,109
+Charles,006-008,Judge Court of Appeals,05,BOT,Jonathan Biran - No,376,135,165,25,51
+Charles,006-008,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,988,359,469,38,122
+Charles,006-008,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,245,111,75,20,39
+Charles,006-009,President - Vice Pres,,REP,Donald J. Trump,209,87,80,3,39
+Charles,006-009,President - Vice Pres,,DEM,Joe Biden,1517,611,694,58,154
+Charles,006-009,President - Vice Pres,,LIB,Jo Jorgensen,14,5,6,0,3
+Charles,006-009,President - Vice Pres,,GRN,Howie Gresham Hawkins,13,3,4,3,3
+Charles,006-009,President - Vice Pres,,BAR,Jerome M. Segal,3,1,1,0,1
+Charles,006-009,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,006-009,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,006-009,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,006-009,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,006-009,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,006-009,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Charles,006-009,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,006-009,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Charles,006-009,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,006-009,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,006-009,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,006-009,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,006-009,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,006-009,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,006-009,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,006-009,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,006-009,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,006-009,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,006-009,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,006-009,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Charles,006-009,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,006-009,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Charles,006-009,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,006-009,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,006-009,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,006-009,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,006-009,President - Vice Pres,,BOT,Other Write-Ins,5,0,3,0,2
+Charles,006-009,Representative in Congress,05,REP,Chris Palombi,229,92,93,6,38
+Charles,006-009,Representative in Congress,05,DEM,Steny H. Hoyer,1514,606,692,56,160
+Charles,006-009,Representative in Congress,05,BOT,Other Write-Ins,4,1,3,0,0
+Charles,006-009,Judge of the Circuit Court,07,BOT,Patrick Devine,433,174,179,12,68
+Charles,006-009,Judge of the Circuit Court,07,BOT,Makeba Gibbs,1287,522,586,52,127
+Charles,006-009,Judge of the Circuit Court,07,BOT,Other Write-Ins,3,0,2,0,1
+Charles,006-009,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,1116,440,512,42,122
+Charles,006-009,Judge Court of Appeals,05,BOT,Jonathan Biran - No,496,211,209,18,58
+Charles,006-009,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1293,499,622,42,130
+Charles,006-009,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,318,152,95,19,52
+Charles,006-010,President - Vice Pres,,REP,Donald J. Trump,324,150,102,9,63
+Charles,006-010,President - Vice Pres,,DEM,Joe Biden,2745,926,1508,102,209
+Charles,006-010,President - Vice Pres,,LIB,Jo Jorgensen,15,5,5,1,4
+Charles,006-010,President - Vice Pres,,GRN,Howie Gresham Hawkins,8,2,2,1,3
+Charles,006-010,President - Vice Pres,,BAR,Jerome M. Segal,6,1,3,0,2
+Charles,006-010,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,006-010,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,006-010,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,006-010,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,006-010,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,006-010,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Charles,006-010,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,006-010,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Charles,006-010,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,006-010,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,006-010,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,006-010,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,006-010,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,006-010,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,006-010,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,006-010,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,006-010,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,006-010,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,006-010,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,006-010,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Charles,006-010,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,006-010,President - Vice Pres,,OTH,Kanye West,1,0,0,0,1
+Charles,006-010,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,006-010,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,006-010,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,006-010,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,006-010,President - Vice Pres,,BOT,Other Write-Ins,17,6,8,0,3
+Charles,006-010,Representative in Congress,05,REP,Chris Palombi,347,155,115,10,67
+Charles,006-010,Representative in Congress,05,DEM,Steny H. Hoyer,2736,924,1499,104,209
+Charles,006-010,Representative in Congress,05,BOT,Other Write-Ins,6,1,4,0,1
+Charles,006-010,Judge of the Circuit Court,07,BOT,Patrick Devine,680,246,330,23,81
+Charles,006-010,Judge of the Circuit Court,07,BOT,Makeba Gibbs,2332,830,1218,90,194
+Charles,006-010,Judge of the Circuit Court,07,BOT,Other Write-Ins,7,0,3,0,4
+Charles,006-010,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,2034,705,1063,73,193
+Charles,006-010,Judge Court of Appeals,05,BOT,Jonathan Biran - No,825,308,410,33,74
+Charles,006-010,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,2399,765,1341,85,208
+Charles,006-010,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,478,247,150,21,60
+Charles,006-011,President - Vice Pres,,REP,Donald J. Trump,305,130,114,6,55
+Charles,006-011,President - Vice Pres,,DEM,Joe Biden,1528,566,772,52,138
+Charles,006-011,President - Vice Pres,,LIB,Jo Jorgensen,8,2,3,1,2
+Charles,006-011,President - Vice Pres,,GRN,Howie Gresham Hawkins,8,4,2,1,1
+Charles,006-011,President - Vice Pres,,BAR,Jerome M. Segal,1,0,0,0,1
+Charles,006-011,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,006-011,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,006-011,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,006-011,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,006-011,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,006-011,President - Vice Pres,,OTH,Brian Carroll,1,0,1,0,0
+Charles,006-011,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,006-011,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Charles,006-011,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,006-011,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,006-011,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,006-011,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,006-011,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,006-011,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,006-011,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,006-011,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,006-011,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,006-011,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,006-011,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,006-011,President - Vice Pres,,OTH,Jade Simmons,1,1,0,0,0
+Charles,006-011,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,006-011,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Charles,006-011,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,006-011,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,006-011,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,006-011,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,006-011,President - Vice Pres,,BOT,Other Write-Ins,6,0,5,0,1
+Charles,006-011,Representative in Congress,05,REP,Chris Palombi,319,135,118,9,57
+Charles,006-011,Representative in Congress,05,DEM,Steny H. Hoyer,1523,563,773,53,134
+Charles,006-011,Representative in Congress,05,BOT,Other Write-Ins,4,0,4,0,0
+Charles,006-011,Judge of the Circuit Court,07,BOT,Patrick Devine,499,197,221,12,69
+Charles,006-011,Judge of the Circuit Court,07,BOT,Makeba Gibbs,1312,500,638,49,125
+Charles,006-011,Judge of the Circuit Court,07,BOT,Other Write-Ins,3,0,2,0,1
+Charles,006-011,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,1271,494,608,32,137
+Charles,006-011,Judge Court of Appeals,05,BOT,Jonathan Biran - No,426,165,196,19,46
+Charles,006-011,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1407,519,710,38,140
+Charles,006-011,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,294,139,102,13,40
+Charles,006-012,President - Vice Pres,,REP,Donald J. Trump,204,125,40,7,32
+Charles,006-012,President - Vice Pres,,DEM,Joe Biden,821,305,401,26,89
+Charles,006-012,President - Vice Pres,,LIB,Jo Jorgensen,8,1,3,0,4
+Charles,006-012,President - Vice Pres,,GRN,Howie Gresham Hawkins,2,0,1,0,1
+Charles,006-012,President - Vice Pres,,BAR,Jerome M. Segal,3,1,2,0,0
+Charles,006-012,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,006-012,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,006-012,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,006-012,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,006-012,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,006-012,President - Vice Pres,,OTH,Brian Carroll,2,0,0,0,2
+Charles,006-012,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,006-012,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Charles,006-012,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,006-012,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,006-012,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,006-012,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,006-012,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,006-012,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,006-012,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,006-012,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,006-012,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,006-012,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,006-012,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,006-012,President - Vice Pres,,OTH,Jade Simmons,1,1,0,0,0
+Charles,006-012,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,006-012,President - Vice Pres,,OTH,Kanye West,1,1,0,0,0
+Charles,006-012,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,006-012,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,006-012,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,006-012,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,006-012,President - Vice Pres,,BOT,Other Write-Ins,2,1,0,1,0
+Charles,006-012,Representative in Congress,05,REP,Chris Palombi,212,121,52,8,31
+Charles,006-012,Representative in Congress,05,DEM,Steny H. Hoyer,828,304,403,26,95
+Charles,006-012,Representative in Congress,05,BOT,Other Write-Ins,2,1,1,0,0
+Charles,006-012,Judge of the Circuit Court,07,BOT,Patrick Devine,341,177,118,10,36
+Charles,006-012,Judge of the Circuit Court,07,BOT,Makeba Gibbs,676,248,321,22,85
+Charles,006-012,Judge of the Circuit Court,07,BOT,Other Write-Ins,2,1,0,0,1
+Charles,006-012,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,703,298,312,20,73
+Charles,006-012,Judge Court of Appeals,05,BOT,Jonathan Biran - No,249,94,103,9,43
+Charles,006-012,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,784,315,362,23,84
+Charles,006-012,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,169,75,56,7,31
+Charles,006-013,President - Vice Pres,,REP,Donald J. Trump,531,253,164,22,92
+Charles,006-013,President - Vice Pres,,DEM,Joe Biden,2368,846,1260,82,180
+Charles,006-013,President - Vice Pres,,LIB,Jo Jorgensen,19,5,10,0,4
+Charles,006-013,President - Vice Pres,,GRN,Howie Gresham Hawkins,16,7,6,0,3
+Charles,006-013,President - Vice Pres,,BAR,Jerome M. Segal,7,4,1,0,2
+Charles,006-013,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,006-013,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,006-013,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,006-013,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,006-013,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,006-013,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Charles,006-013,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,006-013,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Charles,006-013,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,006-013,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,006-013,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,006-013,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,006-013,President - Vice Pres,,OTH,Tom Hoefling,1,0,1,0,0
+Charles,006-013,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,006-013,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,006-013,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,006-013,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,006-013,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,006-013,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,006-013,President - Vice Pres,,OTH,Jade Simmons,1,0,1,0,0
+Charles,006-013,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,006-013,President - Vice Pres,,OTH,Kanye West,2,2,0,0,0
+Charles,006-013,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,006-013,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,006-013,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,006-013,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,006-013,President - Vice Pres,,BOT,Other Write-Ins,10,5,4,0,1
+Charles,006-013,Representative in Congress,05,REP,Chris Palombi,537,249,176,24,88
+Charles,006-013,Representative in Congress,05,DEM,Steny H. Hoyer,2401,863,1268,81,189
+Charles,006-013,Representative in Congress,05,BOT,Other Write-Ins,7,4,2,0,1
+Charles,006-013,Judge of the Circuit Court,07,BOT,Patrick Devine,808,328,332,28,120
+Charles,006-013,Judge of the Circuit Court,07,BOT,Makeba Gibbs,2052,767,1058,74,153
+Charles,006-013,Judge of the Circuit Court,07,BOT,Other Write-Ins,10,6,3,1,0
+Charles,006-013,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,2000,793,959,55,193
+Charles,006-013,Judge Court of Appeals,05,BOT,Jonathan Biran - No,694,244,346,40,64
+Charles,006-013,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,2258,846,1150,67,195
+Charles,006-013,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,433,185,163,27,58
+Charles,006-014,President - Vice Pres,,REP,Donald J. Trump,637,332,178,16,111
+Charles,006-014,President - Vice Pres,,DEM,Joe Biden,2883,1021,1549,100,213
+Charles,006-014,President - Vice Pres,,LIB,Jo Jorgensen,31,14,11,2,4
+Charles,006-014,President - Vice Pres,,GRN,Howie Gresham Hawkins,17,6,7,0,4
+Charles,006-014,President - Vice Pres,,BAR,Jerome M. Segal,4,3,1,0,0
+Charles,006-014,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,006-014,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,006-014,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,006-014,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,006-014,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,006-014,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Charles,006-014,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,006-014,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Charles,006-014,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,006-014,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,006-014,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,006-014,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,006-014,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,006-014,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,006-014,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,006-014,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,006-014,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,006-014,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,006-014,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,006-014,President - Vice Pres,,OTH,Jade Simmons,1,0,0,0,1
+Charles,006-014,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,006-014,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Charles,006-014,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,006-014,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,006-014,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,006-014,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,006-014,President - Vice Pres,,BOT,Other Write-Ins,13,3,8,1,1
+Charles,006-014,Representative in Congress,05,REP,Chris Palombi,687,335,219,18,115
+Charles,006-014,Representative in Congress,05,DEM,Steny H. Hoyer,2878,1035,1528,97,218
+Charles,006-014,Representative in Congress,05,BOT,Other Write-Ins,5,1,4,0,0
+Charles,006-014,Judge of the Circuit Court,07,BOT,Patrick Devine,1001,432,397,31,141
+Charles,006-014,Judge of the Circuit Court,07,BOT,Makeba Gibbs,2512,923,1319,85,185
+Charles,006-014,Judge of the Circuit Court,07,BOT,Other Write-Ins,1,1,0,0,0
+Charles,006-014,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,2363,926,1134,69,234
+Charles,006-014,Judge Court of Appeals,05,BOT,Jonathan Biran - No,929,349,460,43,77
+Charles,006-014,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,2749,1009,1420,78,242
+Charles,006-014,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,570,267,202,33,68
+Charles,006-015,President - Vice Pres,,REP,Donald J. Trump,186,87,51,7,41
+Charles,006-015,President - Vice Pres,,DEM,Joe Biden,1422,533,687,66,136
+Charles,006-015,President - Vice Pres,,LIB,Jo Jorgensen,8,4,3,0,1
+Charles,006-015,President - Vice Pres,,GRN,Howie Gresham Hawkins,7,4,2,0,1
+Charles,006-015,President - Vice Pres,,BAR,Jerome M. Segal,2,1,0,0,1
+Charles,006-015,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,006-015,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,006-015,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,006-015,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,006-015,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,006-015,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Charles,006-015,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,006-015,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Charles,006-015,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,006-015,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,006-015,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,006-015,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,006-015,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,006-015,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,006-015,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,006-015,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,006-015,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,006-015,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,006-015,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,006-015,President - Vice Pres,,OTH,Jade Simmons,1,0,0,0,1
+Charles,006-015,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,006-015,President - Vice Pres,,OTH,Kanye West,1,0,0,0,1
+Charles,006-015,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,006-015,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,006-015,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,006-015,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,006-015,President - Vice Pres,,BOT,Other Write-Ins,4,1,2,0,1
+Charles,006-015,Representative in Congress,05,REP,Chris Palombi,188,92,54,4,38
+Charles,006-015,Representative in Congress,05,DEM,Steny H. Hoyer,1432,531,688,71,142
+Charles,006-015,Representative in Congress,05,BOT,Other Write-Ins,6,2,4,0,0
+Charles,006-015,Judge of the Circuit Court,07,BOT,Patrick Devine,395,162,164,14,55
+Charles,006-015,Judge of the Circuit Court,07,BOT,Makeba Gibbs,1165,447,535,60,123
+Charles,006-015,Judge of the Circuit Court,07,BOT,Other Write-Ins,2,1,1,0,0
+Charles,006-015,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,1027,395,469,51,112
+Charles,006-015,Judge Court of Appeals,05,BOT,Jonathan Biran - No,447,183,187,18,59
+Charles,006-015,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1211,448,580,54,129
+Charles,006-015,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,267,127,82,15,43
+Charles,006-016,President - Vice Pres,,REP,Donald J. Trump,239,123,52,7,57
+Charles,006-016,President - Vice Pres,,DEM,Joe Biden,1078,405,550,34,89
+Charles,006-016,President - Vice Pres,,LIB,Jo Jorgensen,13,1,7,0,5
+Charles,006-016,President - Vice Pres,,GRN,Howie Gresham Hawkins,8,4,3,0,1
+Charles,006-016,President - Vice Pres,,BAR,Jerome M. Segal,3,3,0,0,0
+Charles,006-016,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,006-016,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,006-016,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,006-016,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,006-016,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,006-016,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Charles,006-016,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,006-016,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Charles,006-016,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,006-016,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,006-016,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,006-016,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,006-016,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,006-016,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,006-016,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,006-016,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,006-016,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,006-016,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,006-016,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,006-016,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Charles,006-016,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,006-016,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Charles,006-016,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,006-016,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,006-016,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,006-016,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,006-016,President - Vice Pres,,BOT,Other Write-Ins,5,0,3,0,2
+Charles,006-016,Representative in Congress,05,REP,Chris Palombi,271,132,70,8,61
+Charles,006-016,Representative in Congress,05,DEM,Steny H. Hoyer,1078,399,552,34,93
+Charles,006-016,Representative in Congress,05,BOT,Other Write-Ins,3,0,3,0,0
+Charles,006-016,Judge of the Circuit Court,07,BOT,Patrick Devine,404,169,147,17,71
+Charles,006-016,Judge of the Circuit Court,07,BOT,Makeba Gibbs,901,357,443,25,76
+Charles,006-016,Judge of the Circuit Court,07,BOT,Other Write-Ins,0,0,0,0,0
+Charles,006-016,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,923,371,414,31,107
+Charles,006-016,Judge Court of Appeals,05,BOT,Jonathan Biran - No,318,126,149,9,34
+Charles,006-016,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1047,412,493,33,109
+Charles,006-016,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,201,89,74,7,31
+Charles,006-017,President - Vice Pres,,REP,Donald J. Trump,237,108,73,5,51
+Charles,006-017,President - Vice Pres,,DEM,Joe Biden,974,351,501,33,89
+Charles,006-017,President - Vice Pres,,LIB,Jo Jorgensen,4,2,2,0,0
+Charles,006-017,President - Vice Pres,,GRN,Howie Gresham Hawkins,4,0,2,0,2
+Charles,006-017,President - Vice Pres,,BAR,Jerome M. Segal,1,0,0,0,1
+Charles,006-017,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,006-017,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,006-017,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,006-017,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,006-017,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,006-017,President - Vice Pres,,OTH,Brian Carroll,2,0,1,0,1
+Charles,006-017,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,006-017,President - Vice Pres,,OTH,Mark Charles,1,0,1,0,0
+Charles,006-017,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,006-017,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,006-017,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,006-017,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,006-017,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,006-017,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,006-017,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,006-017,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,006-017,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,006-017,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,006-017,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,006-017,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Charles,006-017,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,006-017,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Charles,006-017,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,006-017,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,006-017,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,006-017,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,006-017,President - Vice Pres,,BOT,Other Write-Ins,2,2,0,0,0
+Charles,006-017,Representative in Congress,05,REP,Chris Palombi,240,112,74,4,50
+Charles,006-017,Representative in Congress,05,DEM,Steny H. Hoyer,973,343,504,33,93
+Charles,006-017,Representative in Congress,05,BOT,Other Write-Ins,1,0,1,0,0
+Charles,006-017,Judge of the Circuit Court,07,BOT,Patrick Devine,395,158,169,9,59
+Charles,006-017,Judge of the Circuit Court,07,BOT,Makeba Gibbs,795,295,391,28,81
+Charles,006-017,Judge of the Circuit Court,07,BOT,Other Write-Ins,1,1,0,0,0
+Charles,006-017,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,807,292,381,25,109
+Charles,006-017,Judge Court of Appeals,05,BOT,Jonathan Biran - No,295,120,139,9,27
+Charles,006-017,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,912,318,458,24,112
+Charles,006-017,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,192,92,67,9,24
+Charles,006-018,President - Vice Pres,,REP,Donald J. Trump,239,117,61,10,51
+Charles,006-018,President - Vice Pres,,DEM,Joe Biden,2786,1136,1370,111,169
+Charles,006-018,President - Vice Pres,,LIB,Jo Jorgensen,6,3,1,0,2
+Charles,006-018,President - Vice Pres,,GRN,Howie Gresham Hawkins,9,6,3,0,0
+Charles,006-018,President - Vice Pres,,BAR,Jerome M. Segal,4,2,1,0,1
+Charles,006-018,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,006-018,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,006-018,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,006-018,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,006-018,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,006-018,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Charles,006-018,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,006-018,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Charles,006-018,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,006-018,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,006-018,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,006-018,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,006-018,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,006-018,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,006-018,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,006-018,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,006-018,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,006-018,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,006-018,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,006-018,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Charles,006-018,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,006-018,President - Vice Pres,,OTH,Kanye West,3,1,1,0,1
+Charles,006-018,President - Vice Pres,,UNF,Gloria La Riva,1,0,1,0,0
+Charles,006-018,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,006-018,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,006-018,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,006-018,President - Vice Pres,,BOT,Other Write-Ins,15,3,10,0,2
+Charles,006-018,Representative in Congress,05,REP,Chris Palombi,268,126,82,10,50
+Charles,006-018,Representative in Congress,05,DEM,Steny H. Hoyer,2778,1132,1364,111,171
+Charles,006-018,Representative in Congress,05,BOT,Other Write-Ins,10,2,7,0,1
+Charles,006-018,Judge of the Circuit Court,07,BOT,Patrick Devine,489,225,190,22,52
+Charles,006-018,Judge of the Circuit Court,07,BOT,Makeba Gibbs,2528,1027,1237,98,166
+Charles,006-018,Judge of the Circuit Court,07,BOT,Other Write-Ins,4,2,2,0,0
+Charles,006-018,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,1935,848,875,74,138
+Charles,006-018,Judge Court of Appeals,05,BOT,Jonathan Biran - No,912,353,461,38,60
+Charles,006-018,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,2344,963,1146,89,146
+Charles,006-018,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,518,243,198,24,53
+Charles,006-019,President - Vice Pres,,REP,Donald J. Trump,462,221,147,4,90
+Charles,006-019,President - Vice Pres,,DEM,Joe Biden,1543,510,878,43,112
+Charles,006-019,President - Vice Pres,,LIB,Jo Jorgensen,26,4,14,2,6
+Charles,006-019,President - Vice Pres,,GRN,Howie Gresham Hawkins,5,3,2,0,0
+Charles,006-019,President - Vice Pres,,BAR,Jerome M. Segal,4,3,1,0,0
+Charles,006-019,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,006-019,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,006-019,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,006-019,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,006-019,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,006-019,President - Vice Pres,,OTH,Brian Carroll,2,2,0,0,0
+Charles,006-019,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,006-019,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Charles,006-019,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,006-019,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,006-019,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,006-019,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,006-019,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,006-019,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,006-019,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,006-019,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,006-019,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,006-019,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,006-019,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,006-019,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Charles,006-019,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,006-019,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Charles,006-019,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,006-019,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,006-019,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,006-019,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,006-019,President - Vice Pres,,BOT,Other Write-Ins,7,3,3,1,0
+Charles,006-019,Representative in Congress,05,REP,Chris Palombi,482,222,163,6,91
+Charles,006-019,Representative in Congress,05,DEM,Steny H. Hoyer,1544,519,867,43,115
+Charles,006-019,Representative in Congress,05,BOT,Other Write-Ins,1,0,0,1,0
+Charles,006-019,Judge of the Circuit Court,07,BOT,Patrick Devine,724,277,312,19,116
+Charles,006-019,Judge of the Circuit Court,07,BOT,Makeba Gibbs,1252,453,684,27,88
+Charles,006-019,Judge of the Circuit Court,07,BOT,Other Write-Ins,0,0,0,0,0
+Charles,006-019,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,1351,509,655,31,156
+Charles,006-019,Judge Court of Appeals,05,BOT,Jonathan Biran - No,498,178,269,11,40
+Charles,006-019,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1523,538,805,28,152
+Charles,006-019,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,326,146,124,13,43
+Charles,006-020,President - Vice Pres,,REP,Donald J. Trump,239,134,54,4,47
+Charles,006-020,President - Vice Pres,,DEM,Joe Biden,828,274,461,32,61
+Charles,006-020,President - Vice Pres,,LIB,Jo Jorgensen,11,3,5,0,3
+Charles,006-020,President - Vice Pres,,GRN,Howie Gresham Hawkins,5,1,2,0,2
+Charles,006-020,President - Vice Pres,,BAR,Jerome M. Segal,2,1,0,0,1
+Charles,006-020,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,006-020,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,006-020,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,006-020,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,006-020,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,006-020,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Charles,006-020,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,006-020,President - Vice Pres,,OTH,Mark Charles,1,0,1,0,0
+Charles,006-020,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,006-020,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,006-020,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,006-020,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,006-020,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,006-020,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,006-020,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,006-020,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,006-020,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,006-020,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,006-020,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,006-020,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Charles,006-020,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,006-020,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Charles,006-020,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,006-020,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,006-020,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,006-020,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,006-020,President - Vice Pres,,BOT,Other Write-Ins,3,1,1,0,1
+Charles,006-020,Representative in Congress,05,REP,Chris Palombi,249,133,63,3,50
+Charles,006-020,Representative in Congress,05,DEM,Steny H. Hoyer,824,278,450,32,64
+Charles,006-020,Representative in Congress,05,BOT,Other Write-Ins,1,0,1,0,0
+Charles,006-020,Judge of the Circuit Court,07,BOT,Patrick Devine,371,171,132,6,62
+Charles,006-020,Judge of the Circuit Court,07,BOT,Makeba Gibbs,654,225,356,28,45
+Charles,006-020,Judge of the Circuit Court,07,BOT,Other Write-Ins,3,1,1,0,1
+Charles,006-020,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,690,276,314,20,80
+Charles,006-020,Judge Court of Appeals,05,BOT,Jonathan Biran - No,276,94,144,14,24
+Charles,006-020,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,787,293,393,23,78
+Charles,006-020,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,172,74,61,11,26
+Charles,006-021,President - Vice Pres,,REP,Donald J. Trump,223,99,75,3,46
+Charles,006-021,President - Vice Pres,,DEM,Joe Biden,1110,397,602,45,66
+Charles,006-021,President - Vice Pres,,LIB,Jo Jorgensen,12,4,5,0,3
+Charles,006-021,President - Vice Pres,,GRN,Howie Gresham Hawkins,8,2,5,0,1
+Charles,006-021,President - Vice Pres,,BAR,Jerome M. Segal,1,1,0,0,0
+Charles,006-021,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,006-021,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,006-021,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,006-021,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,006-021,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,006-021,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Charles,006-021,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,006-021,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Charles,006-021,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,006-021,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,006-021,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,006-021,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,006-021,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,006-021,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,006-021,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,006-021,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,006-021,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,006-021,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,006-021,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,006-021,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Charles,006-021,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,006-021,President - Vice Pres,,OTH,Kanye West,1,0,1,0,0
+Charles,006-021,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,006-021,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,006-021,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,006-021,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,006-021,President - Vice Pres,,BOT,Other Write-Ins,4,0,3,0,1
+Charles,006-021,Representative in Congress,05,REP,Chris Palombi,245,97,95,3,50
+Charles,006-021,Representative in Congress,05,DEM,Steny H. Hoyer,1095,401,583,45,66
+Charles,006-021,Representative in Congress,05,BOT,Other Write-Ins,6,3,1,0,2
+Charles,006-021,Judge of the Circuit Court,07,BOT,Patrick Devine,433,165,193,9,66
+Charles,006-021,Judge of the Circuit Court,07,BOT,Makeba Gibbs,874,330,456,38,50
+Charles,006-021,Judge of the Circuit Court,07,BOT,Other Write-Ins,3,1,1,0,1
+Charles,006-021,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,883,326,454,26,77
+Charles,006-021,Judge Court of Appeals,05,BOT,Jonathan Biran - No,349,143,155,17,34
+Charles,006-021,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1031,379,539,31,82
+Charles,006-021,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,210,93,75,12,30
+Charles,006-022,President - Vice Pres,,REP,Donald J. Trump,164,81,35,3,45
+Charles,006-022,President - Vice Pres,,DEM,Joe Biden,1461,531,678,92,160
+Charles,006-022,President - Vice Pres,,LIB,Jo Jorgensen,14,4,4,2,4
+Charles,006-022,President - Vice Pres,,GRN,Howie Gresham Hawkins,12,6,2,1,3
+Charles,006-022,President - Vice Pres,,BAR,Jerome M. Segal,3,0,1,0,2
+Charles,006-022,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,006-022,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,006-022,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,006-022,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,006-022,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,006-022,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Charles,006-022,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,006-022,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Charles,006-022,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,006-022,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,006-022,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,006-022,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,006-022,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,006-022,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,006-022,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,006-022,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,006-022,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,006-022,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,006-022,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,006-022,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Charles,006-022,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,006-022,President - Vice Pres,,OTH,Kanye West,4,4,0,0,0
+Charles,006-022,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,006-022,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,006-022,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,006-022,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,006-022,President - Vice Pres,,BOT,Other Write-Ins,4,3,0,0,1
+Charles,006-022,Representative in Congress,05,REP,Chris Palombi,180,86,46,3,45
+Charles,006-022,Representative in Congress,05,DEM,Steny H. Hoyer,1472,535,678,94,165
+Charles,006-022,Representative in Congress,05,BOT,Other Write-Ins,5,1,3,0,1
+Charles,006-022,Judge of the Circuit Court,07,BOT,Patrick Devine,347,129,131,18,69
+Charles,006-022,Judge of the Circuit Court,07,BOT,Makeba Gibbs,1267,484,566,77,140
+Charles,006-022,Judge of the Circuit Court,07,BOT,Other Write-Ins,0,0,0,0,0
+Charles,006-022,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,1052,410,445,59,138
+Charles,006-022,Judge Court of Appeals,05,BOT,Jonathan Biran - No,459,170,197,30,62
+Charles,006-022,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1228,440,574,76,138
+Charles,006-022,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,293,140,80,16,57
+Charles,007-001,President - Vice Pres,,REP,Donald J. Trump,462,202,104,16,140
+Charles,007-001,President - Vice Pres,,DEM,Joe Biden,403,101,252,13,37
+Charles,007-001,President - Vice Pres,,LIB,Jo Jorgensen,11,4,4,1,2
+Charles,007-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,2,0,1,0,1
+Charles,007-001,President - Vice Pres,,BAR,Jerome M. Segal,2,2,0,0,0
+Charles,007-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,007-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,007-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,007-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,007-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,007-001,President - Vice Pres,,OTH,Brian Carroll,4,2,2,0,0
+Charles,007-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,007-001,President - Vice Pres,,OTH,Mark Charles,1,0,0,0,1
+Charles,007-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,007-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,007-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,007-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,007-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,007-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,007-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,007-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,007-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,007-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,007-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,007-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Charles,007-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,007-001,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Charles,007-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,007-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,007-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,007-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,007-001,President - Vice Pres,,BOT,Other Write-Ins,9,1,4,1,3
+Charles,007-001,Representative in Congress,05,REP,Chris Palombi,452,196,109,15,132
+Charles,007-001,Representative in Congress,05,DEM,Steny H. Hoyer,426,110,256,14,46
+Charles,007-001,Representative in Congress,05,BOT,Other Write-Ins,2,0,1,1,0
+Charles,007-001,Judge of the Circuit Court,07,BOT,Patrick Devine,550,217,179,17,137
+Charles,007-001,Judge of the Circuit Court,07,BOT,Makeba Gibbs,287,80,161,12,34
+Charles,007-001,Judge of the Circuit Court,07,BOT,Other Write-Ins,0,0,0,0,0
+Charles,007-001,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,585,215,240,17,113
+Charles,007-001,Judge Court of Appeals,05,BOT,Jonathan Biran - No,183,62,67,9,45
+Charles,007-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,628,218,271,15,124
+Charles,007-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,140,59,36,10,35
+Charles,007-002,President - Vice Pres,,REP,Donald J. Trump,341,155,69,8,109
+Charles,007-002,President - Vice Pres,,DEM,Joe Biden,1402,471,627,61,243
+Charles,007-002,President - Vice Pres,,LIB,Jo Jorgensen,19,6,4,0,9
+Charles,007-002,President - Vice Pres,,GRN,Howie Gresham Hawkins,18,9,4,1,4
+Charles,007-002,President - Vice Pres,,BAR,Jerome M. Segal,4,4,0,0,0
+Charles,007-002,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,007-002,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,007-002,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,007-002,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,007-002,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,007-002,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Charles,007-002,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,007-002,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Charles,007-002,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,007-002,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,007-002,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,007-002,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,007-002,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,007-002,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,007-002,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,007-002,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,007-002,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,007-002,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,007-002,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,007-002,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Charles,007-002,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,007-002,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Charles,007-002,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,007-002,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,007-002,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,007-002,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,007-002,President - Vice Pres,,BOT,Other Write-Ins,5,1,4,0,0
+Charles,007-002,Representative in Congress,05,REP,Chris Palombi,338,153,71,8,106
+Charles,007-002,Representative in Congress,05,DEM,Steny H. Hoyer,1429,476,638,62,253
+Charles,007-002,Representative in Congress,05,BOT,Other Write-Ins,7,2,3,0,2
+Charles,007-002,Judge of the Circuit Court,07,BOT,Patrick Devine,597,225,202,19,151
+Charles,007-002,Judge of the Circuit Court,07,BOT,Makeba Gibbs,1113,395,474,48,196
+Charles,007-002,Judge of the Circuit Court,07,BOT,Other Write-Ins,4,0,2,0,2
+Charles,007-002,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,1196,437,465,46,248
+Charles,007-002,Judge Court of Appeals,05,BOT,Jonathan Biran - No,412,143,158,20,91
+Charles,007-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1318,457,548,47,266
+Charles,007-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,296,124,80,19,73
+Charles,007-003,President - Vice Pres,,REP,Donald J. Trump,568,306,108,10,144
+Charles,007-003,President - Vice Pres,,DEM,Joe Biden,1804,547,991,62,204
+Charles,007-003,President - Vice Pres,,LIB,Jo Jorgensen,18,3,11,0,4
+Charles,007-003,President - Vice Pres,,GRN,Howie Gresham Hawkins,7,4,2,0,1
+Charles,007-003,President - Vice Pres,,BAR,Jerome M. Segal,1,1,0,0,0
+Charles,007-003,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,007-003,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,007-003,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,007-003,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,007-003,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,007-003,President - Vice Pres,,OTH,Brian Carroll,1,0,1,0,0
+Charles,007-003,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,007-003,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Charles,007-003,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,007-003,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,007-003,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,007-003,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,007-003,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,007-003,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,007-003,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,007-003,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,007-003,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,007-003,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,007-003,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,007-003,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Charles,007-003,President - Vice Pres,,OTH,Kasey Wells,1,1,0,0,0
+Charles,007-003,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Charles,007-003,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,007-003,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,007-003,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,007-003,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,007-003,President - Vice Pres,,BOT,Other Write-Ins,6,0,3,0,3
+Charles,007-003,Representative in Congress,05,REP,Chris Palombi,593,309,128,11,145
+Charles,007-003,Representative in Congress,05,DEM,Steny H. Hoyer,1786,547,972,60,207
+Charles,007-003,Representative in Congress,05,BOT,Other Write-Ins,8,0,7,0,1
+Charles,007-003,Judge of the Circuit Court,07,BOT,Patrick Devine,879,359,311,17,192
+Charles,007-003,Judge of the Circuit Court,07,BOT,Makeba Gibbs,1430,471,753,52,154
+Charles,007-003,Judge of the Circuit Court,07,BOT,Other Write-Ins,5,1,3,0,1
+Charles,007-003,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,1581,575,721,51,234
+Charles,007-003,Judge Court of Appeals,05,BOT,Jonathan Biran - No,541,198,243,15,85
+Charles,007-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1764,610,849,56,249
+Charles,007-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,371,161,126,13,71
+Charles,007-004,President - Vice Pres,,REP,Donald J. Trump,373,175,86,11,101
+Charles,007-004,President - Vice Pres,,DEM,Joe Biden,2013,717,1011,89,196
+Charles,007-004,President - Vice Pres,,LIB,Jo Jorgensen,11,7,2,0,2
+Charles,007-004,President - Vice Pres,,GRN,Howie Gresham Hawkins,9,2,3,0,4
+Charles,007-004,President - Vice Pres,,BAR,Jerome M. Segal,4,2,1,1,0
+Charles,007-004,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,007-004,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,007-004,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,007-004,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,007-004,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,007-004,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Charles,007-004,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,007-004,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Charles,007-004,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,007-004,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,007-004,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,007-004,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,007-004,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,007-004,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,007-004,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,007-004,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,007-004,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,007-004,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,007-004,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,007-004,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Charles,007-004,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,007-004,President - Vice Pres,,OTH,Kanye West,1,0,1,0,0
+Charles,007-004,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,007-004,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,007-004,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,007-004,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,007-004,President - Vice Pres,,BOT,Other Write-Ins,5,2,2,0,1
+Charles,007-004,Representative in Congress,05,REP,Chris Palombi,385,189,86,11,99
+Charles,007-004,Representative in Congress,05,DEM,Steny H. Hoyer,2030,711,1026,91,202
+Charles,007-004,Representative in Congress,05,BOT,Other Write-Ins,9,3,6,0,0
+Charles,007-004,Judge of the Circuit Court,07,BOT,Patrick Devine,611,240,222,18,131
+Charles,007-004,Judge of the Circuit Court,07,BOT,Makeba Gibbs,1728,643,837,84,164
+Charles,007-004,Judge of the Circuit Court,07,BOT,Other Write-Ins,6,3,3,0,0
+Charles,007-004,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,1517,544,717,60,196
+Charles,007-004,Judge Court of Appeals,05,BOT,Jonathan Biran - No,691,284,282,37,88
+Charles,007-004,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1808,635,895,68,210
+Charles,007-004,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,406,192,112,28,74
+Charles,008-001,President - Vice Pres,,REP,Donald J. Trump,1522,897,358,28,239
+Charles,008-001,President - Vice Pres,,DEM,Joe Biden,1443,448,889,20,86
+Charles,008-001,President - Vice Pres,,LIB,Jo Jorgensen,32,14,9,1,8
+Charles,008-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,10,3,4,0,3
+Charles,008-001,President - Vice Pres,,BAR,Jerome M. Segal,1,1,0,0,0
+Charles,008-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,008-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,008-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,008-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,008-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,008-001,President - Vice Pres,,OTH,Brian Carroll,1,0,1,0,0
+Charles,008-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,008-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Charles,008-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,008-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,008-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,008-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,008-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,008-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,008-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,008-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,008-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,008-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,008-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,008-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Charles,008-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,008-001,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Charles,008-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,008-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,008-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,008-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,008-001,President - Vice Pres,,BOT,Other Write-Ins,24,2,21,0,1
+Charles,008-001,Representative in Congress,05,REP,Chris Palombi,1554,897,386,31,240
+Charles,008-001,Representative in Congress,05,DEM,Steny H. Hoyer,1446,455,880,19,92
+Charles,008-001,Representative in Congress,05,BOT,Other Write-Ins,6,1,5,0,0
+Charles,008-001,Judge of the Circuit Court,07,BOT,Patrick Devine,1862,977,615,34,236
+Charles,008-001,Judge of the Circuit Court,07,BOT,Makeba Gibbs,1009,330,579,15,85
+Charles,008-001,Judge of the Circuit Court,07,BOT,Other Write-Ins,2,2,0,0,0
+Charles,008-001,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,2056,944,820,40,252
+Charles,008-001,Judge Court of Appeals,05,BOT,Jonathan Biran - No,564,252,249,4,59
+Charles,008-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,2250,987,969,43,251
+Charles,008-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,383,215,108,1,59
+Charles,008-002,President - Vice Pres,,REP,Donald J. Trump,575,315,130,9,121
+Charles,008-002,President - Vice Pres,,DEM,Joe Biden,1091,343,623,33,92
+Charles,008-002,President - Vice Pres,,LIB,Jo Jorgensen,17,5,8,0,4
+Charles,008-002,President - Vice Pres,,GRN,Howie Gresham Hawkins,7,1,4,0,2
+Charles,008-002,President - Vice Pres,,BAR,Jerome M. Segal,5,3,1,0,1
+Charles,008-002,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,008-002,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,008-002,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,008-002,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,008-002,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,008-002,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Charles,008-002,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,008-002,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Charles,008-002,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,008-002,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,008-002,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,008-002,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,008-002,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,008-002,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,008-002,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,008-002,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,008-002,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,008-002,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,008-002,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,008-002,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Charles,008-002,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,008-002,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Charles,008-002,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,008-002,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,008-002,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,008-002,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,008-002,President - Vice Pres,,BOT,Other Write-Ins,6,4,2,0,0
+Charles,008-002,Representative in Congress,05,REP,Chris Palombi,589,310,146,12,121
+Charles,008-002,Representative in Congress,05,DEM,Steny H. Hoyer,1094,352,615,30,97
+Charles,008-002,Representative in Congress,05,BOT,Other Write-Ins,2,1,1,0,0
+Charles,008-002,Judge of the Circuit Court,07,BOT,Patrick Devine,779,350,281,11,137
+Charles,008-002,Judge of the Circuit Court,07,BOT,Makeba Gibbs,851,301,450,29,71
+Charles,008-002,Judge of the Circuit Court,07,BOT,Other Write-Ins,4,0,1,0,3
+Charles,008-002,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,1139,476,475,28,160
+Charles,008-002,Judge Court of Appeals,05,BOT,Jonathan Biran - No,348,125,178,9,36
+Charles,008-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1259,494,573,33,159
+Charles,008-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,232,102,86,6,38
+Charles,008-003,President - Vice Pres,,REP,Donald J. Trump,351,169,109,5,68
+Charles,008-003,President - Vice Pres,,DEM,Joe Biden,962,296,537,30,99
+Charles,008-003,President - Vice Pres,,LIB,Jo Jorgensen,11,2,3,1,5
+Charles,008-003,President - Vice Pres,,GRN,Howie Gresham Hawkins,5,4,0,0,1
+Charles,008-003,President - Vice Pres,,BAR,Jerome M. Segal,1,0,0,0,1
+Charles,008-003,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,008-003,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,008-003,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,008-003,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,008-003,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,008-003,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Charles,008-003,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,008-003,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Charles,008-003,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,008-003,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,008-003,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,008-003,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,008-003,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,008-003,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,008-003,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,008-003,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,008-003,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,008-003,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,008-003,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,008-003,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Charles,008-003,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,008-003,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Charles,008-003,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,008-003,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,008-003,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,008-003,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,008-003,President - Vice Pres,,BOT,Other Write-Ins,5,0,5,0,0
+Charles,008-003,Representative in Congress,05,REP,Chris Palombi,388,173,130,5,80
+Charles,008-003,Representative in Congress,05,DEM,Steny H. Hoyer,938,297,521,30,90
+Charles,008-003,Representative in Congress,05,BOT,Other Write-Ins,6,0,4,0,2
+Charles,008-003,Judge of the Circuit Court,07,BOT,Patrick Devine,523,198,239,6,80
+Charles,008-003,Judge of the Circuit Court,07,BOT,Makeba Gibbs,757,262,385,29,81
+Charles,008-003,Judge of the Circuit Court,07,BOT,Other Write-Ins,5,0,1,0,4
+Charles,008-003,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,915,335,450,18,112
+Charles,008-003,Judge Court of Appeals,05,BOT,Jonathan Biran - No,263,94,123,10,36
+Charles,008-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1011,356,514,18,123
+Charles,008-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,179,76,67,10,26
+Charles,008-004,President - Vice Pres,,REP,Donald J. Trump,979,544,279,31,125
+Charles,008-004,President - Vice Pres,,DEM,Joe Biden,3144,1175,1666,137,166
+Charles,008-004,President - Vice Pres,,LIB,Jo Jorgensen,22,7,12,0,3
+Charles,008-004,President - Vice Pres,,GRN,Howie Gresham Hawkins,20,12,6,0,2
+Charles,008-004,President - Vice Pres,,BAR,Jerome M. Segal,4,1,3,0,0
+Charles,008-004,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,008-004,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,008-004,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,008-004,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,008-004,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,008-004,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Charles,008-004,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,008-004,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Charles,008-004,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,008-004,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,008-004,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,008-004,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,008-004,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,008-004,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,008-004,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,008-004,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,008-004,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,008-004,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,008-004,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,008-004,President - Vice Pres,,OTH,Jade Simmons,1,1,0,0,0
+Charles,008-004,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,008-004,President - Vice Pres,,OTH,Kanye West,3,2,1,0,0
+Charles,008-004,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,008-004,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,008-004,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,008-004,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,008-004,President - Vice Pres,,BOT,Other Write-Ins,21,10,9,0,2
+Charles,008-004,Representative in Congress,05,REP,Chris Palombi,999,555,294,33,117
+Charles,008-004,Representative in Congress,05,DEM,Steny H. Hoyer,3134,1177,1653,133,171
+Charles,008-004,Representative in Congress,05,BOT,Other Write-Ins,12,1,10,0,1
+Charles,008-004,Judge of the Circuit Court,07,BOT,Patrick Devine,1396,663,562,44,127
+Charles,008-004,Judge of the Circuit Court,07,BOT,Makeba Gibbs,2653,1054,1322,119,158
+Charles,008-004,Judge of the Circuit Court,07,BOT,Other Write-Ins,2,0,0,0,2
+Charles,008-004,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,2685,1152,1241,103,189
+Charles,008-004,Judge Court of Appeals,05,BOT,Jonathan Biran - No,1083,448,510,48,77
+Charles,008-004,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,3109,1259,1537,115,198
+Charles,008-004,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,665,348,218,35,64
+Charles,008-005,President - Vice Pres,,REP,Donald J. Trump,218,104,55,6,53
+Charles,008-005,President - Vice Pres,,DEM,Joe Biden,181,63,93,6,19
+Charles,008-005,President - Vice Pres,,LIB,Jo Jorgensen,3,0,1,0,2
+Charles,008-005,President - Vice Pres,,GRN,Howie Gresham Hawkins,2,1,0,0,1
+Charles,008-005,President - Vice Pres,,BAR,Jerome M. Segal,0,0,0,0,0
+Charles,008-005,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,008-005,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,008-005,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,008-005,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,008-005,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,008-005,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Charles,008-005,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,008-005,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Charles,008-005,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,008-005,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,008-005,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,008-005,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,008-005,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,008-005,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,008-005,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,008-005,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,008-005,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,008-005,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,008-005,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,008-005,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Charles,008-005,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,008-005,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Charles,008-005,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,008-005,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,008-005,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,008-005,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,008-005,President - Vice Pres,,BOT,Other Write-Ins,1,0,1,0,0
+Charles,008-005,Representative in Congress,05,REP,Chris Palombi,206,100,48,5,53
+Charles,008-005,Representative in Congress,05,DEM,Steny H. Hoyer,193,68,97,7,21
+Charles,008-005,Representative in Congress,05,BOT,Other Write-Ins,0,0,0,0,0
+Charles,008-005,Judge of the Circuit Court,07,BOT,Patrick Devine,244,110,71,7,56
+Charles,008-005,Judge of the Circuit Court,07,BOT,Makeba Gibbs,129,49,59,5,16
+Charles,008-005,Judge of the Circuit Court,07,BOT,Other Write-Ins,2,1,1,0,0
+Charles,008-005,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,270,111,98,8,53
+Charles,008-005,Judge Court of Appeals,05,BOT,Jonathan Biran - No,78,37,25,3,13
+Charles,008-005,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,287,115,112,7,53
+Charles,008-005,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,59,33,9,4,13
+Charles,009-001,President - Vice Pres,,REP,Donald J. Trump,785,512,137,13,123
+Charles,009-001,President - Vice Pres,,DEM,Joe Biden,1229,433,691,27,78
+Charles,009-001,President - Vice Pres,,LIB,Jo Jorgensen,15,7,6,1,1
+Charles,009-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,5,2,0,0,3
+Charles,009-001,President - Vice Pres,,BAR,Jerome M. Segal,4,2,2,0,0
+Charles,009-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,009-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,009-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,009-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,009-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,009-001,President - Vice Pres,,OTH,Brian Carroll,1,0,1,0,0
+Charles,009-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,009-001,President - Vice Pres,,OTH,Mark Charles,3,0,3,0,0
+Charles,009-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,009-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,009-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,009-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,009-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,009-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,009-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,009-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,009-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,009-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,009-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,009-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Charles,009-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,009-001,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Charles,009-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,009-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,009-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,009-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,009-001,President - Vice Pres,,BOT,Other Write-Ins,7,4,3,0,0
+Charles,009-001,Representative in Congress,05,REP,Chris Palombi,821,519,163,15,124
+Charles,009-001,Representative in Congress,05,DEM,Steny H. Hoyer,1208,435,673,24,76
+Charles,009-001,Representative in Congress,05,BOT,Other Write-Ins,2,0,2,0,0
+Charles,009-001,Judge of the Circuit Court,07,BOT,Patrick Devine,959,545,278,12,124
+Charles,009-001,Judge of the Circuit Court,07,BOT,Makeba Gibbs,995,379,519,27,70
+Charles,009-001,Judge of the Circuit Court,07,BOT,Other Write-Ins,3,2,1,0,0
+Charles,009-001,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,1344,640,534,27,143
+Charles,009-001,Judge Court of Appeals,05,BOT,Jonathan Biran - No,454,200,202,12,40
+Charles,009-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1499,676,645,24,154
+Charles,009-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,315,165,104,14,32
+Charles,009-002,President - Vice Pres,,REP,Donald J. Trump,1019,597,216,9,197
+Charles,009-002,President - Vice Pres,,DEM,Joe Biden,873,272,516,23,62
+Charles,009-002,President - Vice Pres,,LIB,Jo Jorgensen,19,7,3,2,7
+Charles,009-002,President - Vice Pres,,GRN,Howie Gresham Hawkins,8,4,1,0,3
+Charles,009-002,President - Vice Pres,,BAR,Jerome M. Segal,3,1,2,0,0
+Charles,009-002,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,009-002,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,009-002,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,009-002,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,009-002,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,009-002,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Charles,009-002,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,009-002,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Charles,009-002,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,009-002,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,009-002,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,009-002,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,009-002,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,009-002,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,009-002,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,009-002,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,009-002,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,009-002,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,009-002,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,009-002,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Charles,009-002,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,009-002,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Charles,009-002,President - Vice Pres,,UNF,Gloria La Riva,1,0,0,0,1
+Charles,009-002,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,009-002,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,009-002,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,009-002,President - Vice Pres,,BOT,Other Write-Ins,5,3,2,0,0
+Charles,009-002,Representative in Congress,05,REP,Chris Palombi,1005,579,223,11,192
+Charles,009-002,Representative in Congress,05,DEM,Steny H. Hoyer,913,296,517,25,75
+Charles,009-002,Representative in Congress,05,BOT,Other Write-Ins,2,2,0,0,0
+Charles,009-002,Judge of the Circuit Court,07,BOT,Patrick Devine,1126,597,333,13,183
+Charles,009-002,Judge of the Circuit Court,07,BOT,Makeba Gibbs,660,236,341,22,61
+Charles,009-002,Judge of the Circuit Court,07,BOT,Other Write-Ins,5,1,1,0,3
+Charles,009-002,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,1314,610,499,31,174
+Charles,009-002,Judge Court of Appeals,05,BOT,Jonathan Biran - No,342,152,129,4,57
+Charles,009-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1399,628,564,27,180
+Charles,009-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,252,130,67,6,49
+Charles,010-001,President - Vice Pres,,REP,Donald J. Trump,751,311,177,22,241
+Charles,010-001,President - Vice Pres,,DEM,Joe Biden,1272,354,709,43,166
+Charles,010-001,President - Vice Pres,,LIB,Jo Jorgensen,19,4,6,1,8
+Charles,010-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,5,1,2,0,2
+Charles,010-001,President - Vice Pres,,BAR,Jerome M. Segal,5,1,1,1,2
+Charles,010-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Charles,010-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Charles,010-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Charles,010-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Charles,010-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Charles,010-001,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Charles,010-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Charles,010-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Charles,010-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Charles,010-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Charles,010-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Charles,010-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Charles,010-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Charles,010-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Charles,010-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Charles,010-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Charles,010-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Charles,010-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Charles,010-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Charles,010-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Charles,010-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Charles,010-001,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Charles,010-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Charles,010-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Charles,010-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Charles,010-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Charles,010-001,President - Vice Pres,,BOT,Other Write-Ins,4,1,2,0,1
+Charles,010-001,Representative in Congress,05,REP,Chris Palombi,738,305,182,17,234
+Charles,010-001,Representative in Congress,05,DEM,Steny H. Hoyer,1306,362,717,46,181
+Charles,010-001,Representative in Congress,05,BOT,Other Write-Ins,0,0,0,0,0
+Charles,010-001,Judge of the Circuit Court,07,BOT,Patrick Devine,986,372,335,22,257
+Charles,010-001,Judge of the Circuit Court,07,BOT,Makeba Gibbs,987,281,527,41,138
+Charles,010-001,Judge of the Circuit Court,07,BOT,Other Write-Ins,3,0,1,0,2
+Charles,010-001,Judge Court of Appeals,05,BOT,Jonathan Biran - Yes,1370,481,571,38,280
+Charles,010-001,Judge Court of Appeals,05,BOT,Jonathan Biran - No,449,123,210,22,94
+Charles,010-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1481,499,660,45,277
+Charles,010-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,330,100,124,13,93
+Charles,001-001,Ballot Question 1,,,Yes,1792,566,881,184,161
+Charles,001-001,Ballot Question 1,,,No,968,510,271,69,118
+Charles,001-001,Ballot Question 2,,,Yes,1951,731,788,224,208
+Charles,001-001,Ballot Question 2,,,No,921,369,423,50,79
+Charles,001-002,Ballot Question 1,,,Yes,1224,448,610,32,134
+Charles,001-002,Ballot Question 1,,,No,867,495,227,17,128
+Charles,001-002,Ballot Question 2,,,Yes,1337,599,543,35,160
+Charles,001-002,Ballot Question 2,,,No,793,357,321,14,101
+Charles,001-003,Ballot Question 1,,,Yes,1563,582,784,48,149
+Charles,001-003,Ballot Question 1,,,No,864,516,246,19,83
+Charles,001-003,Ballot Question 2,,,Yes,1676,767,687,54,168
+Charles,001-003,Ballot Question 2,,,No,806,346,371,18,71
+Charles,001-004,Ballot Question 1,,,Yes,1072,387,511,20,154
+Charles,001-004,Ballot Question 1,,,No,695,372,175,13,135
+Charles,001-004,Ballot Question 2,,,Yes,1210,499,491,22,198
+Charles,001-004,Ballot Question 2,,,No,628,284,232,10,102
+Charles,002-001,Ballot Question 1,,,Yes,626,270,261,20,75
+Charles,002-001,Ballot Question 1,,,No,476,260,99,11,106
+Charles,002-001,Ballot Question 2,,,Yes,768,351,267,24,126
+Charles,002-001,Ballot Question 2,,,No,371,186,119,8,58
+Charles,003-001,Ballot Question 1,,,Yes,895,306,419,12,158
+Charles,003-001,Ballot Question 1,,,No,583,323,118,10,132
+Charles,003-001,Ballot Question 2,,,Yes,992,407,359,12,214
+Charles,003-001,Ballot Question 2,,,No,537,244,200,11,82
+Charles,004-001,Ballot Question 1,,,Yes,879,358,368,12,141
+Charles,004-001,Ballot Question 1,,,No,761,461,139,12,149
+Charles,004-001,Ballot Question 2,,,Yes,1068,527,348,16,177
+Charles,004-001,Ballot Question 2,,,No,630,320,179,10,121
+Charles,004-002,Ballot Question 1,,,Yes,692,287,294,12,99
+Charles,004-002,Ballot Question 1,,,No,626,377,128,8,113
+Charles,004-002,Ballot Question 2,,,Yes,891,414,306,13,158
+Charles,004-002,Ballot Question 2,,,No,481,265,137,8,71
+Charles,005-001,Ballot Question 1,,,Yes,1290,365,587,36,302
+Charles,005-001,Ballot Question 1,,,No,976,416,225,17,318
+Charles,005-001,Ballot Question 2,,,Yes,1592,532,582,46,432
+Charles,005-001,Ballot Question 2,,,No,744,265,266,9,204
+Charles,006-001,Ballot Question 1,,,Yes,1066,337,504,21,204
+Charles,006-001,Ballot Question 1,,,No,649,336,174,15,124
+Charles,006-001,Ballot Question 2,,,Yes,1103,397,459,22,225
+Charles,006-001,Ballot Question 2,,,No,659,288,248,14,109
+Charles,006-002,Ballot Question 1,,,Yes,2112,725,1167,55,165
+Charles,006-002,Ballot Question 1,,,No,895,443,328,31,93
+Charles,006-002,Ballot Question 2,,,Yes,2043,780,1026,65,172
+Charles,006-002,Ballot Question 2,,,No,1049,405,532,24,88
+Charles,006-003,Ballot Question 1,,,Yes,1598,661,740,50,147
+Charles,006-003,Ballot Question 1,,,No,528,246,196,27,59
+Charles,006-003,Ballot Question 2,,,Yes,1563,679,675,55,154
+Charles,006-003,Ballot Question 2,,,No,611,235,293,24,59
+Charles,006-004,Ballot Question 1,,,Yes,2126,793,1040,84,209
+Charles,006-004,Ballot Question 1,,,No,603,264,231,27,81
+Charles,006-004,Ballot Question 2,,,Yes,2041,800,917,85,239
+Charles,006-004,Ballot Question 2,,,No,758,279,390,26,63
+Charles,006-005,Ballot Question 1,,,Yes,2276,829,1167,99,181
+Charles,006-005,Ballot Question 1,,,No,630,244,285,23,78
+Charles,006-005,Ballot Question 2,,,Yes,2178,806,1074,99,199
+Charles,006-005,Ballot Question 2,,,No,784,284,407,25,68
+Charles,006-006,Ballot Question 1,,,Yes,1599,598,760,61,180
+Charles,006-006,Ballot Question 1,,,No,531,254,183,20,74
+Charles,006-006,Ballot Question 2,,,Yes,1514,610,670,60,174
+Charles,006-006,Ballot Question 2,,,No,665,260,302,21,82
+Charles,006-007,Ballot Question 1,,,Yes,1612,557,759,52,244
+Charles,006-007,Ballot Question 1,,,No,521,206,202,21,92
+Charles,006-007,Ballot Question 2,,,Yes,1577,570,692,58,257
+Charles,006-007,Ballot Question 2,,,No,604,211,290,17,86
+Charles,006-008,Ballot Question 1,,,Yes,978,352,461,52,113
+Charles,006-008,Ballot Question 1,,,No,293,127,113,8,45
+Charles,006-008,Ballot Question 2,,,Yes,944,346,422,51,125
+Charles,006-008,Ballot Question 2,,,No,352,140,164,11,37
+Charles,006-009,Ballot Question 1,,,Yes,1270,501,585,49,135
+Charles,006-009,Ballot Question 1,,,No,373,163,148,13,49
+Charles,006-009,Ballot Question 2,,,Yes,1247,518,542,49,138
+Charles,006-009,Ballot Question 2,,,No,443,156,226,13,48
+Charles,006-010,Ballot Question 1,,,Yes,2353,800,1261,87,205
+Charles,006-010,Ballot Question 1,,,No,604,241,286,19,58
+Charles,006-010,Ballot Question 2,,,Yes,2154,766,1112,82,194
+Charles,006-010,Ballot Question 2,,,No,868,295,473,26,74
+Charles,006-011,Ballot Question 1,,,Yes,1321,469,670,40,142
+Charles,006-011,Ballot Question 1,,,No,429,200,168,13,48
+Charles,006-011,Ballot Question 2,,,Yes,1209,457,569,48,135
+Charles,006-011,Ballot Question 2,,,No,578,220,294,9,55
+Charles,006-012,Ballot Question 1,,,Yes,722,273,338,27,84
+Charles,006-012,Ballot Question 1,,,No,256,130,84,7,35
+Charles,006-012,Ballot Question 2,,,Yes,736,302,318,27,89
+Charles,006-012,Ballot Question 2,,,No,268,109,119,7,33
+Charles,006-013,Ballot Question 1,,,Yes,2123,756,1100,70,197
+Charles,006-013,Ballot Question 1,,,No,667,318,262,27,60
+Charles,006-013,Ballot Question 2,,,Yes,2020,771,959,81,209
+Charles,006-013,Ballot Question 2,,,No,846,321,451,17,57
+Charles,006-014,Ballot Question 1,,,Yes,2598,914,1364,86,234
+Charles,006-014,Ballot Question 1,,,No,823,401,311,27,84
+Charles,006-014,Ballot Question 2,,,Yes,2372,907,1144,81,240
+Charles,006-014,Ballot Question 2,,,No,1123,427,582,32,82
+Charles,006-015,Ballot Question 1,,,Yes,1164,418,566,55,125
+Charles,006-015,Ballot Question 1,,,No,330,158,115,14,43
+Charles,006-015,Ballot Question 2,,,Yes,1136,431,509,60,136
+Charles,006-015,Ballot Question 2,,,No,409,162,203,9,35
+Charles,006-016,Ballot Question 1,,,Yes,983,364,484,25,110
+Charles,006-016,Ballot Question 1,,,No,283,138,103,12,30
+Charles,006-016,Ballot Question 2,,,Yes,895,355,401,29,110
+Charles,006-016,Ballot Question 2,,,No,406,156,207,7,36
+Charles,006-017,Ballot Question 1,,,Yes,860,296,438,27,99
+Charles,006-017,Ballot Question 1,,,No,274,132,100,9,33
+Charles,006-017,Ballot Question 2,,,Yes,853,306,423,31,93
+Charles,006-017,Ballot Question 2,,,No,325,133,143,6,43
+Charles,006-018,Ballot Question 1,,,Yes,2321,974,1116,82,149
+Charles,006-018,Ballot Question 1,,,No,584,239,251,28,66
+Charles,006-018,Ballot Question 2,,,Yes,2156,909,1002,89,156
+Charles,006-018,Ballot Question 2,,,No,801,311,407,21,62
+Charles,006-019,Ballot Question 1,,,Yes,1442,485,786,37,134
+Charles,006-019,Ballot Question 1,,,No,490,214,196,9,71
+Charles,006-019,Ballot Question 2,,,Yes,1368,498,689,33,148
+Charles,006-019,Ballot Question 2,,,No,607,215,319,15,58
+Charles,006-020,Ballot Question 1,,,Yes,766,250,415,26,75
+Charles,006-020,Ballot Question 1,,,No,254,134,80,8,32
+Charles,006-020,Ballot Question 2,,,Yes,724,267,360,24,73
+Charles,006-020,Ballot Question 2,,,No,319,127,149,10,33
+Charles,006-021,Ballot Question 1,,,Yes,986,362,510,35,79
+Charles,006-021,Ballot Question 1,,,No,295,121,127,11,36
+Charles,006-021,Ballot Question 2,,,Yes,920,335,470,33,82
+Charles,006-021,Ballot Question 2,,,No,398,155,194,14,35
+Charles,006-022,Ballot Question 1,,,Yes,1198,440,545,71,142
+Charles,006-022,Ballot Question 1,,,No,347,148,122,19,58
+Charles,006-022,Ballot Question 2,,,Yes,1202,463,510,74,155
+Charles,006-022,Ballot Question 2,,,No,387,130,193,15,49
+Charles,007-001,Ballot Question 1,,,Yes,513,145,261,18,89
+Charles,007-001,Ballot Question 1,,,No,310,154,75,11,70
+Charles,007-001,Ballot Question 2,,,Yes,531,170,223,16,122
+Charles,007-001,Ballot Question 2,,,No,314,133,124,11,46
+Charles,007-002,Ballot Question 1,,,Yes,1187,409,525,48,205
+Charles,007-002,Ballot Question 1,,,No,481,192,122,16,151
+Charles,007-002,Ballot Question 2,,,Yes,1273,439,512,48,274
+Charles,007-002,Ballot Question 2,,,No,442,176,171,15,80
+Charles,007-003,Ballot Question 1,,,Yes,1566,496,818,49,203
+Charles,007-003,Ballot Question 1,,,No,683,316,211,15,141
+Charles,007-003,Ballot Question 2,,,Yes,1593,561,748,49,235
+Charles,007-003,Ballot Question 2,,,No,720,265,324,16,115
+Charles,007-004,Ballot Question 1,,,Yes,1671,595,836,63,177
+Charles,007-004,Ballot Question 1,,,No,623,264,214,35,110
+Charles,007-004,Ballot Question 2,,,Yes,1650,614,749,76,211
+Charles,007-004,Ballot Question 2,,,No,696,257,339,23,77
+Charles,008-001,Ballot Question 1,,,Yes,1716,679,841,25,171
+Charles,008-001,Ballot Question 1,,,No,1101,595,330,21,155
+Charles,008-001,Ballot Question 2,,,Yes,1884,845,783,33,223
+Charles,008-001,Ballot Question 2,,,No,1009,459,432,13,105
+Charles,008-002,Ballot Question 1,,,Yes,1131,409,555,27,140
+Charles,008-002,Ballot Question 1,,,No,451,210,162,15,64
+Charles,008-002,Ballot Question 2,,,Yes,1094,404,506,27,157
+Charles,008-002,Ballot Question 2,,,No,537,238,232,15,52
+Charles,008-003,Ballot Question 1,,,Yes,915,310,475,24,106
+Charles,008-003,Ballot Question 1,,,No,320,139,128,6,47
+Charles,008-003,Ballot Question 2,,,Yes,882,321,428,26,107
+Charles,008-003,Ballot Question 2,,,No,388,133,196,6,53
+Charles,008-004,Ballot Question 1,,,Yes,2813,1073,1434,117,189
+Charles,008-004,Ballot Question 1,,,No,1110,579,404,40,87
+Charles,008-004,Ballot Question 2,,,Yes,2858,1163,1355,116,224
+Charles,008-004,Ballot Question 2,,,No,1155,520,532,44,59
+Charles,008-005,Ballot Question 1,,,Yes,256,101,101,6,48
+Charles,008-005,Ballot Question 1,,,No,115,58,34,5,18
+Charles,008-005,Ballot Question 2,,,Yes,262,114,85,7,56
+Charles,008-005,Ballot Question 2,,,No,129,51,59,5,14
+Charles,009-001,Ballot Question 1,,,Yes,1258,518,589,30,121
+Charles,009-001,Ballot Question 1,,,No,644,381,186,8,69
+Charles,009-001,Ballot Question 2,,,Yes,1244,568,511,29,136
+Charles,009-001,Ballot Question 2,,,No,715,349,298,9,59
+Charles,009-002,Ballot Question 1,,,Yes,1067,447,466,20,134
+Charles,009-002,Ballot Question 1,,,No,708,360,215,12,121
+Charles,009-002,Ballot Question 2,,,Yes,1163,513,452,22,176
+Charles,009-002,Ballot Question 2,,,No,683,327,257,14,85
+Charles,010-001,Ballot Question 1,,,Yes,1250,377,634,36,203
+Charles,010-001,Ballot Question 1,,,No,660,252,196,22,190
+Charles,010-001,Ballot Question 2,,,Yes,1277,415,552,39,271
+Charles,010-001,Ballot Question 2,,,No,702,224,320,22,136

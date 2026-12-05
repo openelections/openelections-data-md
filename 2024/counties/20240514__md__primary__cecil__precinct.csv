@@ -1,0 +1,1681 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Cecil,001-001,President - Vice Pres,01,DEM,Joe Biden,222,21,131,1,69
+Cecil,001-001,President - Vice Pres,01,DEM,Dean Phillips,5,0,2,0,3
+Cecil,001-001,President - Vice Pres,01,DEM,Marianne Williamson,14,0,10,0,4
+Cecil,001-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,46,4,14,0,28
+Cecil,001-001,U.S. Senator,,DEM,Angela Alsobrooks,81,4,34,1,42
+Cecil,001-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",6,1,2,0,3
+Cecil,001-001,U.S. Senator,,DEM,Marcellus Crews,2,0,1,0,1
+Cecil,001-001,U.S. Senator,,DEM,Brian E. Frydenborg,3,0,3,0,0
+Cecil,001-001,U.S. Senator,,DEM,Scottie J. Griffin,5,1,3,0,1
+Cecil,001-001,U.S. Senator,,DEM,Robert K. Houton,4,0,4,0,0
+Cecil,001-001,U.S. Senator,,DEM,Joseph Perez,6,1,2,0,3
+Cecil,001-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Cecil,001-001,U.S. Senator,,DEM,David J. Trone,172,17,106,0,49
+Cecil,001-001,U.S. Senator,,DEM,Andrew Jaye Wildman,3,1,2,0,0
+Cecil,001-001,U.S. Congress,01,DEM,"Blane H. Miller, III",185,15,106,0,64
+Cecil,001-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,66,10,32,0,24
+Cecil,001-001,County Executive,,DEM,William Bill Kilby,232,21,123,0,88
+Cecil,001-001,County Council,001,DEM,Michelle Ravert,220,19,119,0,82
+Cecil,001-001,County Council,005,DEM,Russ Melrath,213,19,112,0,82
+Cecil,001-001,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Cameron A. Brown,223,22,118,0,83
+Cecil,001-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),216,18,130,0,68
+Cecil,001-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),183,16,113,0,54
+Cecil,001-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),61,6,26,0,29
+Cecil,001-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),190,19,115,0,56
+Cecil,001-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),38,4,18,0,16
+Cecil,001-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),167,16,103,0,48
+Cecil,001-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),188,15,115,0,58
+Cecil,001-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),151,13,95,0,43
+Cecil,001-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),26,2,14,0,10
+Cecil,002-001,President - Vice Pres,01,DEM,Joe Biden,145,16,78,4,47
+Cecil,002-001,President - Vice Pres,01,DEM,Dean Phillips,4,0,1,1,2
+Cecil,002-001,President - Vice Pres,01,DEM,Marianne Williamson,5,0,1,0,4
+Cecil,002-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,16,3,4,1,8
+Cecil,002-001,U.S. Senator,,DEM,Angela Alsobrooks,54,5,25,3,21
+Cecil,002-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",2,1,0,0,1
+Cecil,002-001,U.S. Senator,,DEM,Marcellus Crews,2,1,1,0,0
+Cecil,002-001,U.S. Senator,,DEM,Brian E. Frydenborg,2,0,1,0,1
+Cecil,002-001,U.S. Senator,,DEM,Scottie J. Griffin,4,1,1,0,2
+Cecil,002-001,U.S. Senator,,DEM,Robert K. Houton,1,0,0,0,1
+Cecil,002-001,U.S. Senator,,DEM,Joseph Perez,1,0,0,0,1
+Cecil,002-001,U.S. Senator,,DEM,Steven Henry Seuferer,2,0,0,0,2
+Cecil,002-001,U.S. Senator,,DEM,David J. Trone,99,11,52,3,33
+Cecil,002-001,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,0,0,1
+Cecil,002-001,U.S. Congress,01,DEM,"Blane H. Miller, III",115,11,52,4,48
+Cecil,002-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,31,7,13,2,9
+Cecil,002-001,County Executive,,DEM,William Bill Kilby,138,16,58,5,59
+Cecil,002-001,County Council,001,DEM,Michelle Ravert,126,15,52,5,54
+Cecil,002-001,County Council,005,DEM,Russ Melrath,128,13,54,6,55
+Cecil,002-001,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Cameron A. Brown,129,13,55,6,55
+Cecil,002-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),139,14,76,5,44
+Cecil,002-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),116,8,70,5,33
+Cecil,002-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),23,3,3,2,15
+Cecil,002-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),130,14,72,4,40
+Cecil,002-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),15,3,2,1,9
+Cecil,002-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),114,12,69,4,29
+Cecil,002-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),121,12,73,4,32
+Cecil,002-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),105,8,67,5,25
+Cecil,002-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),11,1,2,1,7
+Cecil,002-002,President - Vice Pres,01,DEM,Joe Biden,157,25,82,2,48
+Cecil,002-002,President - Vice Pres,01,DEM,Dean Phillips,3,1,1,0,1
+Cecil,002-002,President - Vice Pres,01,DEM,Marianne Williamson,4,3,0,0,1
+Cecil,002-002,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,25,2,7,0,16
+Cecil,002-002,U.S. Senator,,DEM,Angela Alsobrooks,48,12,18,0,18
+Cecil,002-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",5,1,1,0,3
+Cecil,002-002,U.S. Senator,,DEM,Marcellus Crews,1,1,0,0,0
+Cecil,002-002,U.S. Senator,,DEM,Brian E. Frydenborg,3,0,1,0,2
+Cecil,002-002,U.S. Senator,,DEM,Scottie J. Griffin,2,0,1,0,1
+Cecil,002-002,U.S. Senator,,DEM,Robert K. Houton,6,0,1,1,4
+Cecil,002-002,U.S. Senator,,DEM,Joseph Perez,3,1,1,0,1
+Cecil,002-002,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Cecil,002-002,U.S. Senator,,DEM,David J. Trone,114,15,63,1,35
+Cecil,002-002,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,0,0,1
+Cecil,002-002,U.S. Congress,01,DEM,"Blane H. Miller, III",123,23,51,1,48
+Cecil,002-002,U.S. Congress,01,DEM,Blessing T. Oluwadare,38,7,14,1,16
+Cecil,002-002,County Executive,,DEM,William Bill Kilby,157,30,68,2,57
+Cecil,002-002,County Council,001,DEM,Michelle Ravert,147,26,62,2,57
+Cecil,002-002,County Council,005,DEM,Russ Melrath,147,27,61,2,57
+Cecil,002-002,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Cameron A. Brown,148,27,61,2,58
+Cecil,002-002,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),153,24,77,2,50
+Cecil,002-002,Democratic Delegates,01,DEM,Matthew Cody (Biden),139,22,72,2,43
+Cecil,002-002,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),34,3,11,0,20
+Cecil,002-002,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),147,25,72,2,48
+Cecil,002-002,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),23,4,3,0,16
+Cecil,002-002,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),133,21,69,2,41
+Cecil,002-002,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),136,22,70,2,42
+Cecil,002-002,Democratic Delegates,01,DEM,Jared Schablein (Biden),120,21,68,1,30
+Cecil,002-002,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),18,3,5,1,9
+Cecil,003-001,President - Vice Pres,01,DEM,Joe Biden,259,42,128,1,88
+Cecil,003-001,President - Vice Pres,01,DEM,Dean Phillips,8,1,1,0,6
+Cecil,003-001,President - Vice Pres,01,DEM,Marianne Williamson,9,0,3,0,6
+Cecil,003-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,36,7,15,0,14
+Cecil,003-001,U.S. Senator,,DEM,Angela Alsobrooks,115,21,52,0,42
+Cecil,003-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",6,0,1,0,5
+Cecil,003-001,U.S. Senator,,DEM,Marcellus Crews,1,0,0,0,1
+Cecil,003-001,U.S. Senator,,DEM,Brian E. Frydenborg,2,0,2,0,0
+Cecil,003-001,U.S. Senator,,DEM,Scottie J. Griffin,7,1,1,0,5
+Cecil,003-001,U.S. Senator,,DEM,Robert K. Houton,1,0,0,0,1
+Cecil,003-001,U.S. Senator,,DEM,Joseph Perez,5,1,0,0,4
+Cecil,003-001,U.S. Senator,,DEM,Steven Henry Seuferer,1,0,0,0,1
+Cecil,003-001,U.S. Senator,,DEM,David J. Trone,165,25,86,1,53
+Cecil,003-001,U.S. Senator,,DEM,Andrew Jaye Wildman,2,2,0,0,0
+Cecil,003-001,U.S. Congress,01,DEM,"Blane H. Miller, III",149,27,69,0,53
+Cecil,003-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,126,20,53,1,52
+Cecil,003-001,County Executive,,DEM,William Bill Kilby,253,41,116,2,94
+Cecil,003-001,County Council,001,DEM,Michelle Ravert,247,40,112,1,94
+Cecil,003-001,County Council,005,DEM,Russ Melrath,249,39,117,2,91
+Cecil,003-001,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Cameron A. Brown,251,40,117,1,93
+Cecil,003-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),252,36,129,1,86
+Cecil,003-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),225,37,116,1,71
+Cecil,003-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),48,8,22,1,17
+Cecil,003-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),234,36,121,1,76
+Cecil,003-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),39,6,15,0,18
+Cecil,003-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),210,34,109,1,66
+Cecil,003-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),236,38,126,1,71
+Cecil,003-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),198,31,112,1,54
+Cecil,003-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),30,3,12,0,15
+Cecil,003-002,President - Vice Pres,01,DEM,Joe Biden,197,32,113,2,50
+Cecil,003-002,President - Vice Pres,01,DEM,Dean Phillips,4,2,1,0,1
+Cecil,003-002,President - Vice Pres,01,DEM,Marianne Williamson,10,1,3,0,6
+Cecil,003-002,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,24,7,3,0,14
+Cecil,003-002,U.S. Senator,,DEM,Angela Alsobrooks,75,12,26,1,36
+Cecil,003-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",3,1,1,0,1
+Cecil,003-002,U.S. Senator,,DEM,Marcellus Crews,1,0,1,0,0
+Cecil,003-002,U.S. Senator,,DEM,Brian E. Frydenborg,2,0,1,0,1
+Cecil,003-002,U.S. Senator,,DEM,Scottie J. Griffin,2,0,1,0,1
+Cecil,003-002,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Cecil,003-002,U.S. Senator,,DEM,Joseph Perez,4,1,1,0,2
+Cecil,003-002,U.S. Senator,,DEM,Steven Henry Seuferer,3,2,0,0,1
+Cecil,003-002,U.S. Senator,,DEM,David J. Trone,132,24,80,1,27
+Cecil,003-002,U.S. Senator,,DEM,Andrew Jaye Wildman,2,0,1,0,1
+Cecil,003-002,U.S. Congress,01,DEM,"Blane H. Miller, III",113,23,53,0,37
+Cecil,003-002,U.S. Congress,01,DEM,Blessing T. Oluwadare,74,14,34,1,25
+Cecil,003-002,County Executive,,DEM,William Bill Kilby,175,37,81,0,57
+Cecil,003-002,County Council,001,DEM,Michelle Ravert,161,34,74,0,53
+Cecil,003-002,County Council,005,DEM,Russ Melrath,162,35,73,0,54
+Cecil,003-002,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Cameron A. Brown,171,33,81,0,57
+Cecil,003-002,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),166,25,95,2,44
+Cecil,003-002,Democratic Delegates,01,DEM,Matthew Cody (Biden),152,25,83,1,43
+Cecil,003-002,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),46,12,13,0,21
+Cecil,003-002,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),154,22,86,1,45
+Cecil,003-002,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),36,7,9,0,20
+Cecil,003-002,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),137,24,76,1,36
+Cecil,003-002,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),148,22,86,1,39
+Cecil,003-002,Democratic Delegates,01,DEM,Jared Schablein (Biden),129,21,77,1,30
+Cecil,003-002,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),28,8,7,0,13
+Cecil,003-003,President - Vice Pres,01,DEM,Joe Biden,249,69,127,1,52
+Cecil,003-003,President - Vice Pres,01,DEM,Dean Phillips,3,1,1,0,1
+Cecil,003-003,President - Vice Pres,01,DEM,Marianne Williamson,9,0,4,0,5
+Cecil,003-003,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,44,11,18,0,15
+Cecil,003-003,U.S. Senator,,DEM,Angela Alsobrooks,100,22,47,1,30
+Cecil,003-003,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",5,4,1,0,0
+Cecil,003-003,U.S. Senator,,DEM,Marcellus Crews,8,4,3,0,1
+Cecil,003-003,U.S. Senator,,DEM,Brian E. Frydenborg,2,1,0,0,1
+Cecil,003-003,U.S. Senator,,DEM,Scottie J. Griffin,2,1,1,0,0
+Cecil,003-003,U.S. Senator,,DEM,Robert K. Houton,4,1,2,0,1
+Cecil,003-003,U.S. Senator,,DEM,Joseph Perez,6,3,2,0,1
+Cecil,003-003,U.S. Senator,,DEM,Steven Henry Seuferer,2,2,0,0,0
+Cecil,003-003,U.S. Senator,,DEM,David J. Trone,160,41,86,0,33
+Cecil,003-003,U.S. Senator,,DEM,Andrew Jaye Wildman,2,0,1,0,1
+Cecil,003-003,U.S. Congress,01,DEM,"Blane H. Miller, III",139,37,75,0,27
+Cecil,003-003,U.S. Congress,01,DEM,Blessing T. Oluwadare,119,37,49,1,32
+Cecil,003-003,County Executive,,DEM,William Bill Kilby,229,68,104,1,56
+Cecil,003-003,County Council,001,DEM,Michelle Ravert,223,69,101,1,52
+Cecil,003-003,County Council,005,DEM,Russ Melrath,223,68,101,1,53
+Cecil,003-003,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Cameron A. Brown,230,73,101,1,55
+Cecil,003-003,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),242,65,125,1,51
+Cecil,003-003,Democratic Delegates,01,DEM,Matthew Cody (Biden),196,47,105,1,43
+Cecil,003-003,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),55,15,21,0,19
+Cecil,003-003,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),226,54,116,1,55
+Cecil,003-003,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),51,14,15,1,21
+Cecil,003-003,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),185,41,105,0,39
+Cecil,003-003,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),209,54,114,1,40
+Cecil,003-003,Democratic Delegates,01,DEM,Jared Schablein (Biden),167,39,96,1,31
+Cecil,003-003,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),35,8,14,0,13
+Cecil,003-004,President - Vice Pres,01,DEM,Joe Biden,82,12,34,2,34
+Cecil,003-004,President - Vice Pres,01,DEM,Dean Phillips,2,0,0,0,2
+Cecil,003-004,President - Vice Pres,01,DEM,Marianne Williamson,8,2,1,0,5
+Cecil,003-004,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,25,4,11,1,9
+Cecil,003-004,U.S. Senator,,DEM,Angela Alsobrooks,34,5,8,2,19
+Cecil,003-004,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,0,0,1
+Cecil,003-004,U.S. Senator,,DEM,Marcellus Crews,5,0,5,0,0
+Cecil,003-004,U.S. Senator,,DEM,Brian E. Frydenborg,3,1,1,1,0
+Cecil,003-004,U.S. Senator,,DEM,Scottie J. Griffin,3,1,1,0,1
+Cecil,003-004,U.S. Senator,,DEM,Robert K. Houton,1,1,0,0,0
+Cecil,003-004,U.S. Senator,,DEM,Joseph Perez,2,0,0,0,2
+Cecil,003-004,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Cecil,003-004,U.S. Senator,,DEM,David J. Trone,58,11,21,0,26
+Cecil,003-004,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,0,0,1
+Cecil,003-004,U.S. Congress,01,DEM,"Blane H. Miller, III",69,11,23,1,34
+Cecil,003-004,U.S. Congress,01,DEM,Blessing T. Oluwadare,31,5,13,0,13
+Cecil,003-004,County Executive,,DEM,William Bill Kilby,97,14,33,3,47
+Cecil,003-004,County Council,001,DEM,Michelle Ravert,93,13,31,3,46
+Cecil,003-004,County Council,005,DEM,Russ Melrath,94,14,31,3,46
+Cecil,003-004,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Cameron A. Brown,89,12,29,3,45
+Cecil,003-004,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),87,13,33,2,39
+Cecil,003-004,Democratic Delegates,01,DEM,Matthew Cody (Biden),74,9,29,1,35
+Cecil,003-004,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),21,5,6,0,10
+Cecil,003-004,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),82,12,31,2,37
+Cecil,003-004,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),16,3,6,1,6
+Cecil,003-004,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),69,10,29,1,29
+Cecil,003-004,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),78,11,30,1,36
+Cecil,003-004,Democratic Delegates,01,DEM,Jared Schablein (Biden),64,7,28,1,28
+Cecil,003-004,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),9,3,3,1,2
+Cecil,003-005,President - Vice Pres,01,DEM,Joe Biden,17,0,7,1,9
+Cecil,003-005,President - Vice Pres,01,DEM,Dean Phillips,2,1,0,0,1
+Cecil,003-005,President - Vice Pres,01,DEM,Marianne Williamson,1,0,0,0,1
+Cecil,003-005,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,6,0,1,0,5
+Cecil,003-005,U.S. Senator,,DEM,Angela Alsobrooks,8,0,4,1,3
+Cecil,003-005,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Cecil,003-005,U.S. Senator,,DEM,Marcellus Crews,1,0,0,0,1
+Cecil,003-005,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,0,0,1
+Cecil,003-005,U.S. Senator,,DEM,Scottie J. Griffin,2,0,0,0,2
+Cecil,003-005,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Cecil,003-005,U.S. Senator,,DEM,Joseph Perez,1,0,1,0,0
+Cecil,003-005,U.S. Senator,,DEM,Steven Henry Seuferer,2,0,0,0,2
+Cecil,003-005,U.S. Senator,,DEM,David J. Trone,9,1,1,0,7
+Cecil,003-005,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Cecil,003-005,U.S. Congress,01,DEM,"Blane H. Miller, III",17,1,5,0,11
+Cecil,003-005,U.S. Congress,01,DEM,Blessing T. Oluwadare,6,0,1,1,4
+Cecil,003-005,County Executive,,DEM,William Bill Kilby,19,1,5,1,12
+Cecil,003-005,County Council,001,DEM,Michelle Ravert,16,1,3,1,11
+Cecil,003-005,County Council,005,DEM,Russ Melrath,18,1,4,1,12
+Cecil,003-005,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Cameron A. Brown,17,1,4,1,11
+Cecil,003-005,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),14,0,5,1,8
+Cecil,003-005,Democratic Delegates,01,DEM,Matthew Cody (Biden),14,1,5,0,8
+Cecil,003-005,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),5,0,1,0,4
+Cecil,003-005,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),12,0,5,0,7
+Cecil,003-005,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),2,0,1,0,1
+Cecil,003-005,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),11,1,5,0,5
+Cecil,003-005,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),12,0,5,0,7
+Cecil,003-005,Democratic Delegates,01,DEM,Jared Schablein (Biden),12,1,6,0,5
+Cecil,003-005,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),3,0,1,0,2
+Cecil,004-001,President - Vice Pres,01,DEM,Joe Biden,226,26,122,3,75
+Cecil,004-001,President - Vice Pres,01,DEM,Dean Phillips,3,0,1,0,2
+Cecil,004-001,President - Vice Pres,01,DEM,Marianne Williamson,5,0,3,0,2
+Cecil,004-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,19,1,8,0,10
+Cecil,004-001,U.S. Senator,,DEM,Angela Alsobrooks,109,6,59,1,43
+Cecil,004-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",4,1,2,0,1
+Cecil,004-001,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Cecil,004-001,U.S. Senator,,DEM,Brian E. Frydenborg,4,0,2,0,2
+Cecil,004-001,U.S. Senator,,DEM,Scottie J. Griffin,4,0,2,0,2
+Cecil,004-001,U.S. Senator,,DEM,Robert K. Houton,1,0,0,0,1
+Cecil,004-001,U.S. Senator,,DEM,Joseph Perez,3,0,1,0,2
+Cecil,004-001,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Cecil,004-001,U.S. Senator,,DEM,David J. Trone,115,18,61,2,34
+Cecil,004-001,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Cecil,004-001,U.S. Congress,01,DEM,"Blane H. Miller, III",148,15,75,1,57
+Cecil,004-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,61,5,32,1,23
+Cecil,004-001,County Executive,,DEM,William Bill Kilby,203,21,101,3,78
+Cecil,004-001,County Council,001,DEM,Michelle Ravert,194,21,94,3,76
+Cecil,004-001,County Council,005,DEM,Russ Melrath,189,21,91,3,74
+Cecil,004-001,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Cameron A. Brown,179,19,87,3,70
+Cecil,004-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),218,23,117,3,75
+Cecil,004-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),194,21,110,1,62
+Cecil,004-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),27,1,7,0,19
+Cecil,004-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),210,23,114,2,71
+Cecil,004-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),24,2,7,0,15
+Cecil,004-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),184,23,104,1,56
+Cecil,004-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),195,21,110,2,62
+Cecil,004-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),179,20,102,1,56
+Cecil,004-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),18,1,10,0,7
+Cecil,004-002,President - Vice Pres,01,DEM,Joe Biden,134,13,67,1,53
+Cecil,004-002,President - Vice Pres,01,DEM,Dean Phillips,3,0,2,0,1
+Cecil,004-002,President - Vice Pres,01,DEM,Marianne Williamson,5,0,4,0,1
+Cecil,004-002,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,22,0,5,0,17
+Cecil,004-002,U.S. Senator,,DEM,Angela Alsobrooks,69,4,29,0,36
+Cecil,004-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",3,0,1,0,2
+Cecil,004-002,U.S. Senator,,DEM,Marcellus Crews,3,0,0,0,3
+Cecil,004-002,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,1,0,0
+Cecil,004-002,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Cecil,004-002,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Cecil,004-002,U.S. Senator,,DEM,Joseph Perez,3,0,0,0,3
+Cecil,004-002,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Cecil,004-002,U.S. Senator,,DEM,David J. Trone,78,9,41,1,27
+Cecil,004-002,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Cecil,004-002,U.S. Congress,01,DEM,"Blane H. Miller, III",70,7,36,0,27
+Cecil,004-002,U.S. Congress,01,DEM,Blessing T. Oluwadare,70,4,29,1,36
+Cecil,004-002,County Executive,,DEM,William Bill Kilby,123,10,52,1,60
+Cecil,004-002,County Council,001,DEM,Michelle Ravert,114,10,48,1,55
+Cecil,004-002,County Council,005,DEM,Russ Melrath,116,10,49,1,56
+Cecil,004-002,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Cameron A. Brown,117,10,51,1,55
+Cecil,004-002,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),132,12,65,1,54
+Cecil,004-002,Democratic Delegates,01,DEM,Matthew Cody (Biden),108,10,56,0,42
+Cecil,004-002,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),20,2,6,0,12
+Cecil,004-002,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),124,11,63,0,50
+Cecil,004-002,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),25,2,6,0,17
+Cecil,004-002,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),97,9,50,0,38
+Cecil,004-002,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),123,12,65,0,46
+Cecil,004-002,Democratic Delegates,01,DEM,Jared Schablein (Biden),95,8,50,1,36
+Cecil,004-002,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),21,2,8,0,11
+Cecil,004-003,President - Vice Pres,01,DEM,Joe Biden,69,9,40,2,18
+Cecil,004-003,President - Vice Pres,01,DEM,Dean Phillips,2,0,1,0,1
+Cecil,004-003,President - Vice Pres,01,DEM,Marianne Williamson,1,0,0,0,1
+Cecil,004-003,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,12,2,3,0,7
+Cecil,004-003,U.S. Senator,,DEM,Angela Alsobrooks,21,2,7,0,12
+Cecil,004-003,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,0,0,1
+Cecil,004-003,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Cecil,004-003,U.S. Senator,,DEM,Brian E. Frydenborg,2,0,0,0,2
+Cecil,004-003,U.S. Senator,,DEM,Scottie J. Griffin,1,1,0,0,0
+Cecil,004-003,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Cecil,004-003,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Cecil,004-003,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Cecil,004-003,U.S. Senator,,DEM,David J. Trone,50,9,28,2,11
+Cecil,004-003,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,1,0,0
+Cecil,004-003,U.S. Congress,01,DEM,"Blane H. Miller, III",46,5,24,2,15
+Cecil,004-003,U.S. Congress,01,DEM,Blessing T. Oluwadare,23,4,8,0,11
+Cecil,004-003,County Executive,,DEM,William Bill Kilby,77,11,38,2,26
+Cecil,004-003,County Council,001,DEM,Michelle Ravert,59,10,25,2,22
+Cecil,004-003,County Council,005,DEM,Russ Melrath,59,11,25,2,21
+Cecil,004-003,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Cameron A. Brown,57,8,27,2,20
+Cecil,004-003,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),63,10,35,1,17
+Cecil,004-003,Democratic Delegates,01,DEM,Matthew Cody (Biden),57,8,34,2,13
+Cecil,004-003,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),17,4,3,1,9
+Cecil,004-003,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),63,10,36,2,15
+Cecil,004-003,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),8,2,2,1,3
+Cecil,004-003,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),57,9,33,2,13
+Cecil,004-003,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),61,9,34,1,17
+Cecil,004-003,Democratic Delegates,01,DEM,Jared Schablein (Biden),53,7,33,1,12
+Cecil,004-003,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),4,1,2,0,1
+Cecil,005-001,President - Vice Pres,01,DEM,Joe Biden,48,4,36,0,8
+Cecil,005-001,President - Vice Pres,01,DEM,Dean Phillips,1,0,0,0,1
+Cecil,005-001,President - Vice Pres,01,DEM,Marianne Williamson,0,0,0,0,0
+Cecil,005-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,7,1,3,0,3
+Cecil,005-001,U.S. Senator,,DEM,Angela Alsobrooks,17,2,13,0,2
+Cecil,005-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",4,0,3,0,1
+Cecil,005-001,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Cecil,005-001,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Cecil,005-001,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Cecil,005-001,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Cecil,005-001,U.S. Senator,,DEM,Joseph Perez,1,0,0,0,1
+Cecil,005-001,U.S. Senator,,DEM,Steven Henry Seuferer,1,0,0,0,1
+Cecil,005-001,U.S. Senator,,DEM,David J. Trone,31,3,21,0,7
+Cecil,005-001,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Cecil,005-001,U.S. Congress,01,DEM,"Blane H. Miller, III",36,4,25,0,7
+Cecil,005-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,13,1,7,0,5
+Cecil,005-001,County Executive,,DEM,William Bill Kilby,42,5,25,0,12
+Cecil,005-001,County Council,001,DEM,Michelle Ravert,41,5,25,0,11
+Cecil,005-001,County Council,005,DEM,Russ Melrath,41,5,25,0,11
+Cecil,005-001,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Cameron A. Brown,43,5,26,0,12
+Cecil,005-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),42,4,32,0,6
+Cecil,005-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),42,4,30,0,8
+Cecil,005-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),8,1,2,0,5
+Cecil,005-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),43,4,31,0,8
+Cecil,005-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),3,0,1,0,2
+Cecil,005-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),39,4,28,0,7
+Cecil,005-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),43,5,31,0,7
+Cecil,005-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),36,4,28,0,4
+Cecil,005-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),6,1,2,0,3
+Cecil,005-002,President - Vice Pres,01,DEM,Joe Biden,214,23,116,2,73
+Cecil,005-002,President - Vice Pres,01,DEM,Dean Phillips,3,0,1,0,2
+Cecil,005-002,President - Vice Pres,01,DEM,Marianne Williamson,7,0,1,0,6
+Cecil,005-002,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,39,3,10,0,26
+Cecil,005-002,U.S. Senator,,DEM,Angela Alsobrooks,106,9,50,0,47
+Cecil,005-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",3,0,2,0,1
+Cecil,005-002,U.S. Senator,,DEM,Marcellus Crews,1,1,0,0,0
+Cecil,005-002,U.S. Senator,,DEM,Brian E. Frydenborg,4,0,1,0,3
+Cecil,005-002,U.S. Senator,,DEM,Scottie J. Griffin,2,0,0,0,2
+Cecil,005-002,U.S. Senator,,DEM,Robert K. Houton,3,0,0,0,3
+Cecil,005-002,U.S. Senator,,DEM,Joseph Perez,6,0,4,0,2
+Cecil,005-002,U.S. Senator,,DEM,Steven Henry Seuferer,3,1,1,0,1
+Cecil,005-002,U.S. Senator,,DEM,David J. Trone,116,14,59,1,42
+Cecil,005-002,U.S. Senator,,DEM,Andrew Jaye Wildman,4,1,2,0,1
+Cecil,005-002,U.S. Congress,01,DEM,"Blane H. Miller, III",139,14,66,1,58
+Cecil,005-002,U.S. Congress,01,DEM,Blessing T. Oluwadare,87,12,38,0,37
+Cecil,005-002,County Executive,,DEM,William Bill Kilby,194,20,92,1,81
+Cecil,005-002,County Council,001,DEM,Michelle Ravert,184,20,83,1,80
+Cecil,005-002,County Council,005,DEM,Russ Melrath,188,20,86,2,80
+Cecil,005-002,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Cameron A. Brown,186,21,84,2,79
+Cecil,005-002,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),194,22,101,0,71
+Cecil,005-002,Democratic Delegates,01,DEM,Matthew Cody (Biden),177,21,92,0,64
+Cecil,005-002,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),39,2,16,0,21
+Cecil,005-002,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),188,23,98,0,67
+Cecil,005-002,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),33,4,12,0,17
+Cecil,005-002,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),158,19,90,0,49
+Cecil,005-002,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),186,22,94,1,69
+Cecil,005-002,Democratic Delegates,01,DEM,Jared Schablein (Biden),144,19,86,0,39
+Cecil,005-002,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),29,3,11,0,15
+Cecil,005-003,President - Vice Pres,01,DEM,Joe Biden,256,33,136,3,84
+Cecil,005-003,President - Vice Pres,01,DEM,Dean Phillips,3,0,1,0,2
+Cecil,005-003,President - Vice Pres,01,DEM,Marianne Williamson,5,1,1,0,3
+Cecil,005-003,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,36,3,14,0,19
+Cecil,005-003,U.S. Senator,,DEM,Angela Alsobrooks,88,8,39,1,40
+Cecil,005-003,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",6,0,0,0,6
+Cecil,005-003,U.S. Senator,,DEM,Marcellus Crews,3,1,1,0,1
+Cecil,005-003,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,1,0,0
+Cecil,005-003,U.S. Senator,,DEM,Scottie J. Griffin,2,0,0,0,2
+Cecil,005-003,U.S. Senator,,DEM,Robert K. Houton,2,1,0,0,1
+Cecil,005-003,U.S. Senator,,DEM,Joseph Perez,9,1,3,0,5
+Cecil,005-003,U.S. Senator,,DEM,Steven Henry Seuferer,1,0,1,0,0
+Cecil,005-003,U.S. Senator,,DEM,David J. Trone,180,25,103,2,50
+Cecil,005-003,U.S. Senator,,DEM,Andrew Jaye Wildman,4,0,2,0,2
+Cecil,005-003,U.S. Congress,01,DEM,"Blane H. Miller, III",179,22,88,2,67
+Cecil,005-003,U.S. Congress,01,DEM,Blessing T. Oluwadare,79,8,39,1,31
+Cecil,005-003,County Executive,,DEM,William Bill Kilby,252,32,117,3,100
+Cecil,005-003,County Council,001,DEM,Michelle Ravert,234,28,106,3,97
+Cecil,005-003,County Council,005,DEM,Russ Melrath,242,31,111,3,97
+Cecil,005-003,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Cameron A. Brown,239,28,111,3,97
+Cecil,005-003,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),241,32,131,2,76
+Cecil,005-003,Democratic Delegates,01,DEM,Matthew Cody (Biden),220,29,124,2,65
+Cecil,005-003,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),53,4,22,1,26
+Cecil,005-003,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),227,30,122,3,72
+Cecil,005-003,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),38,2,11,1,24
+Cecil,005-003,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),198,28,112,1,57
+Cecil,005-003,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),217,27,122,1,67
+Cecil,005-003,Democratic Delegates,01,DEM,Jared Schablein (Biden),189,27,105,0,57
+Cecil,005-003,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),32,3,12,0,17
+Cecil,005-004,President - Vice Pres,01,DEM,Joe Biden,187,34,86,6,61
+Cecil,005-004,President - Vice Pres,01,DEM,Dean Phillips,7,1,1,0,5
+Cecil,005-004,President - Vice Pres,01,DEM,Marianne Williamson,9,2,3,0,4
+Cecil,005-004,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,33,6,13,0,14
+Cecil,005-004,U.S. Senator,,DEM,Angela Alsobrooks,68,18,20,2,28
+Cecil,005-004,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",2,0,0,0,2
+Cecil,005-004,U.S. Senator,,DEM,Marcellus Crews,3,1,0,0,2
+Cecil,005-004,U.S. Senator,,DEM,Brian E. Frydenborg,3,1,0,0,2
+Cecil,005-004,U.S. Senator,,DEM,Scottie J. Griffin,7,0,4,0,3
+Cecil,005-004,U.S. Senator,,DEM,Robert K. Houton,3,1,0,1,1
+Cecil,005-004,U.S. Senator,,DEM,Joseph Perez,2,1,1,0,0
+Cecil,005-004,U.S. Senator,,DEM,Steven Henry Seuferer,1,1,0,0,0
+Cecil,005-004,U.S. Senator,,DEM,David J. Trone,138,19,74,2,43
+Cecil,005-004,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,0,0,1
+Cecil,005-004,U.S. Congress,01,DEM,"Blane H. Miller, III",117,28,47,2,40
+Cecil,005-004,U.S. Congress,01,DEM,Blessing T. Oluwadare,91,11,38,3,39
+Cecil,005-004,County Executive,,DEM,William Bill Kilby,201,34,84,5,78
+Cecil,005-004,County Council,001,DEM,Michelle Ravert,195,34,80,5,76
+Cecil,005-004,County Council,005,DEM,Russ Melrath,198,34,86,5,73
+Cecil,005-004,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Cameron A. Brown,197,34,85,6,72
+Cecil,005-004,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),178,37,79,5,57
+Cecil,005-004,Democratic Delegates,01,DEM,Matthew Cody (Biden),150,27,70,5,48
+Cecil,005-004,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),33,7,12,0,14
+Cecil,005-004,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),158,28,74,4,52
+Cecil,005-004,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),28,6,10,0,12
+Cecil,005-004,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),130,25,63,4,38
+Cecil,005-004,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),150,28,73,3,46
+Cecil,005-004,Democratic Delegates,01,DEM,Jared Schablein (Biden),121,22,60,4,35
+Cecil,005-004,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),25,4,8,0,13
+Cecil,005-005,President - Vice Pres,01,DEM,Joe Biden,148,12,77,1,58
+Cecil,005-005,President - Vice Pres,01,DEM,Dean Phillips,7,1,1,0,5
+Cecil,005-005,President - Vice Pres,01,DEM,Marianne Williamson,9,3,1,0,5
+Cecil,005-005,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,27,4,9,0,14
+Cecil,005-005,U.S. Senator,,DEM,Angela Alsobrooks,61,8,28,0,25
+Cecil,005-005,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,0,0,1
+Cecil,005-005,U.S. Senator,,DEM,Marcellus Crews,3,1,1,0,1
+Cecil,005-005,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,1,0,0
+Cecil,005-005,U.S. Senator,,DEM,Scottie J. Griffin,7,1,1,0,5
+Cecil,005-005,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Cecil,005-005,U.S. Senator,,DEM,Joseph Perez,2,0,0,1,1
+Cecil,005-005,U.S. Senator,,DEM,Steven Henry Seuferer,2,0,1,0,1
+Cecil,005-005,U.S. Senator,,DEM,David J. Trone,103,8,50,0,45
+Cecil,005-005,U.S. Senator,,DEM,Andrew Jaye Wildman,2,1,1,0,0
+Cecil,005-005,U.S. Congress,01,DEM,"Blane H. Miller, III",104,12,46,1,45
+Cecil,005-005,U.S. Congress,01,DEM,Blessing T. Oluwadare,56,7,21,0,28
+Cecil,005-005,County Executive,,DEM,William Bill Kilby,162,20,67,1,74
+Cecil,005-005,County Council,001,DEM,Michelle Ravert,154,18,64,1,71
+Cecil,005-005,County Council,005,DEM,Russ Melrath,149,18,60,0,71
+Cecil,005-005,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Cameron A. Brown,151,18,62,0,71
+Cecil,005-005,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),150,12,72,1,65
+Cecil,005-005,Democratic Delegates,01,DEM,Matthew Cody (Biden),125,8,68,0,49
+Cecil,005-005,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),38,7,7,0,24
+Cecil,005-005,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),138,10,70,1,57
+Cecil,005-005,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),20,4,3,0,13
+Cecil,005-005,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),119,7,63,1,48
+Cecil,005-005,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),128,10,68,1,49
+Cecil,005-005,Democratic Delegates,01,DEM,Jared Schablein (Biden),108,7,62,1,38
+Cecil,005-005,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),20,5,4,0,11
+Cecil,005-006,President - Vice Pres,01,DEM,Joe Biden,64,14,33,0,17
+Cecil,005-006,President - Vice Pres,01,DEM,Dean Phillips,5,0,3,0,2
+Cecil,005-006,President - Vice Pres,01,DEM,Marianne Williamson,1,0,0,0,1
+Cecil,005-006,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,5,2,0,0,3
+Cecil,005-006,U.S. Senator,,DEM,Angela Alsobrooks,28,4,12,0,12
+Cecil,005-006,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Cecil,005-006,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Cecil,005-006,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Cecil,005-006,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Cecil,005-006,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Cecil,005-006,U.S. Senator,,DEM,Joseph Perez,2,0,1,0,1
+Cecil,005-006,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Cecil,005-006,U.S. Senator,,DEM,David J. Trone,43,12,22,0,9
+Cecil,005-006,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Cecil,005-006,U.S. Congress,01,DEM,"Blane H. Miller, III",34,8,14,0,12
+Cecil,005-006,U.S. Congress,01,DEM,Blessing T. Oluwadare,30,6,14,0,10
+Cecil,005-006,County Executive,,DEM,William Bill Kilby,62,15,28,0,19
+Cecil,005-006,County Council,001,DEM,Michelle Ravert,60,14,26,0,20
+Cecil,005-006,County Council,005,DEM,Russ Melrath,61,15,26,0,20
+Cecil,005-006,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Cameron A. Brown,60,14,25,0,21
+Cecil,005-006,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),60,12,28,0,20
+Cecil,005-006,Democratic Delegates,01,DEM,Matthew Cody (Biden),52,12,27,0,13
+Cecil,005-006,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),10,4,3,0,3
+Cecil,005-006,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),58,13,29,0,16
+Cecil,005-006,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),9,2,1,0,6
+Cecil,005-006,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),50,13,25,0,12
+Cecil,005-006,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),59,13,29,0,17
+Cecil,005-006,Democratic Delegates,01,DEM,Jared Schablein (Biden),47,10,25,0,12
+Cecil,005-006,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),8,2,3,0,3
+Cecil,006-001,President - Vice Pres,01,DEM,Joe Biden,122,13,79,1,29
+Cecil,006-001,President - Vice Pres,01,DEM,Dean Phillips,8,2,2,0,4
+Cecil,006-001,President - Vice Pres,01,DEM,Marianne Williamson,8,2,4,0,2
+Cecil,006-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,31,6,7,0,18
+Cecil,006-001,U.S. Senator,,DEM,Angela Alsobrooks,54,9,29,0,16
+Cecil,006-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Cecil,006-001,U.S. Senator,,DEM,Marcellus Crews,1,0,1,0,0
+Cecil,006-001,U.S. Senator,,DEM,Brian E. Frydenborg,2,0,0,0,2
+Cecil,006-001,U.S. Senator,,DEM,Scottie J. Griffin,1,0,1,0,0
+Cecil,006-001,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Cecil,006-001,U.S. Senator,,DEM,Joseph Perez,4,0,0,0,4
+Cecil,006-001,U.S. Senator,,DEM,Steven Henry Seuferer,1,0,1,0,0
+Cecil,006-001,U.S. Senator,,DEM,David J. Trone,97,13,58,1,25
+Cecil,006-001,U.S. Senator,,DEM,Andrew Jaye Wildman,3,1,0,0,2
+Cecil,006-001,U.S. Congress,01,DEM,"Blane H. Miller, III",103,17,58,0,28
+Cecil,006-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,37,3,16,1,17
+Cecil,006-001,County Executive,,DEM,William Bill Kilby,135,19,68,1,47
+Cecil,006-001,County Council,001,DEM,Michelle Ravert,122,20,62,1,39
+Cecil,006-001,County Council,005,DEM,Russ Melrath,126,18,67,1,40
+Cecil,006-001,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Cameron A. Brown,121,18,63,1,39
+Cecil,006-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),115,14,74,1,26
+Cecil,006-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),98,12,67,0,19
+Cecil,006-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),42,8,9,1,24
+Cecil,006-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),112,14,73,1,24
+Cecil,006-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),29,7,5,1,16
+Cecil,006-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),92,12,61,0,19
+Cecil,006-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),100,10,68,1,21
+Cecil,006-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),85,8,62,0,15
+Cecil,006-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),26,6,3,1,16
+Cecil,006-002,President - Vice Pres,01,DEM,Joe Biden,108,13,57,3,35
+Cecil,006-002,President - Vice Pres,01,DEM,Dean Phillips,4,1,0,0,3
+Cecil,006-002,President - Vice Pres,01,DEM,Marianne Williamson,9,3,2,0,4
+Cecil,006-002,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,33,8,10,0,15
+Cecil,006-002,U.S. Senator,,DEM,Angela Alsobrooks,59,9,29,2,19
+Cecil,006-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",3,0,1,0,2
+Cecil,006-002,U.S. Senator,,DEM,Marcellus Crews,1,1,0,0,0
+Cecil,006-002,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,0,0,1
+Cecil,006-002,U.S. Senator,,DEM,Scottie J. Griffin,4,2,1,0,1
+Cecil,006-002,U.S. Senator,,DEM,Robert K. Houton,2,0,0,0,2
+Cecil,006-002,U.S. Senator,,DEM,Joseph Perez,2,0,1,0,1
+Cecil,006-002,U.S. Senator,,DEM,Steven Henry Seuferer,1,0,0,0,1
+Cecil,006-002,U.S. Senator,,DEM,David J. Trone,76,11,36,1,28
+Cecil,006-002,U.S. Senator,,DEM,Andrew Jaye Wildman,1,1,0,0,0
+Cecil,006-002,U.S. Congress,01,DEM,"Blane H. Miller, III",91,14,40,0,37
+Cecil,006-002,U.S. Congress,01,DEM,Blessing T. Oluwadare,39,8,17,1,13
+Cecil,006-002,County Executive,,DEM,William Bill Kilby,131,22,53,2,54
+Cecil,006-002,County Council,001,DEM,Michelle Ravert,116,20,46,1,49
+Cecil,006-002,County Council,005,DEM,Russ Melrath,119,22,47,2,48
+Cecil,006-002,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Cameron A. Brown,120,21,46,2,51
+Cecil,006-002,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),102,15,51,2,34
+Cecil,006-002,Democratic Delegates,01,DEM,Matthew Cody (Biden),88,12,51,1,24
+Cecil,006-002,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),31,9,10,0,12
+Cecil,006-002,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),98,13,53,1,31
+Cecil,006-002,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),22,6,8,0,8
+Cecil,006-002,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),83,12,48,1,22
+Cecil,006-002,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),95,16,51,1,27
+Cecil,006-002,Democratic Delegates,01,DEM,Jared Schablein (Biden),79,10,46,1,22
+Cecil,006-002,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),23,4,9,0,10
+Cecil,006-003,President - Vice Pres,01,DEM,Joe Biden,36,5,19,1,11
+Cecil,006-003,President - Vice Pres,01,DEM,Dean Phillips,2,0,0,0,2
+Cecil,006-003,President - Vice Pres,01,DEM,Marianne Williamson,2,1,0,0,1
+Cecil,006-003,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,15,1,4,0,10
+Cecil,006-003,U.S. Senator,,DEM,Angela Alsobrooks,11,2,3,0,6
+Cecil,006-003,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,0,0,1
+Cecil,006-003,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Cecil,006-003,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Cecil,006-003,U.S. Senator,,DEM,Scottie J. Griffin,3,2,0,0,1
+Cecil,006-003,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Cecil,006-003,U.S. Senator,,DEM,Joseph Perez,1,0,0,0,1
+Cecil,006-003,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Cecil,006-003,U.S. Senator,,DEM,David J. Trone,32,3,17,1,11
+Cecil,006-003,U.S. Senator,,DEM,Andrew Jaye Wildman,2,0,0,0,2
+Cecil,006-003,U.S. Congress,01,DEM,"Blane H. Miller, III",35,7,12,1,15
+Cecil,006-003,U.S. Congress,01,DEM,Blessing T. Oluwadare,11,0,5,0,6
+Cecil,006-003,County Executive,,DEM,William Bill Kilby,44,6,16,1,21
+Cecil,006-003,County Council,001,DEM,Michelle Ravert,40,6,15,1,18
+Cecil,006-003,County Council,005,DEM,Russ Melrath,44,6,15,1,22
+Cecil,006-003,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Cameron A. Brown,43,5,15,1,22
+Cecil,006-003,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),39,5,17,1,16
+Cecil,006-003,Democratic Delegates,01,DEM,Matthew Cody (Biden),33,4,17,1,11
+Cecil,006-003,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),13,5,2,0,6
+Cecil,006-003,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),35,4,16,1,14
+Cecil,006-003,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),7,1,3,0,3
+Cecil,006-003,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),18,3,8,1,6
+Cecil,006-003,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),31,4,15,1,11
+Cecil,006-003,Democratic Delegates,01,DEM,Jared Schablein (Biden),21,1,12,1,7
+Cecil,006-003,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),5,0,0,0,5
+Cecil,006-004,President - Vice Pres,01,DEM,Joe Biden,17,3,9,1,4
+Cecil,006-004,President - Vice Pres,01,DEM,Dean Phillips,4,2,2,0,0
+Cecil,006-004,President - Vice Pres,01,DEM,Marianne Williamson,0,0,0,0,0
+Cecil,006-004,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,6,1,5,0,0
+Cecil,006-004,U.S. Senator,,DEM,Angela Alsobrooks,6,1,3,0,2
+Cecil,006-004,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,1,0,0
+Cecil,006-004,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Cecil,006-004,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Cecil,006-004,U.S. Senator,,DEM,Scottie J. Griffin,1,1,0,0,0
+Cecil,006-004,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Cecil,006-004,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Cecil,006-004,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Cecil,006-004,U.S. Senator,,DEM,David J. Trone,16,4,9,1,2
+Cecil,006-004,U.S. Senator,,DEM,Andrew Jaye Wildman,3,0,3,0,0
+Cecil,006-004,U.S. Congress,01,DEM,"Blane H. Miller, III",13,1,9,1,2
+Cecil,006-004,U.S. Congress,01,DEM,Blessing T. Oluwadare,10,3,5,0,2
+Cecil,006-004,County Executive,,DEM,William Bill Kilby,25,5,15,1,4
+Cecil,006-004,County Council,001,DEM,Michelle Ravert,21,3,13,1,4
+Cecil,006-004,County Council,005,DEM,Russ Melrath,20,4,12,1,3
+Cecil,006-004,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Cameron A. Brown,20,4,12,1,3
+Cecil,006-004,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),16,1,11,1,3
+Cecil,006-004,Democratic Delegates,01,DEM,Matthew Cody (Biden),14,2,10,1,1
+Cecil,006-004,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),8,3,5,0,0
+Cecil,006-004,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),15,1,10,1,3
+Cecil,006-004,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),5,1,4,0,0
+Cecil,006-004,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),12,2,8,1,1
+Cecil,006-004,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),16,1,11,1,3
+Cecil,006-004,Democratic Delegates,01,DEM,Jared Schablein (Biden),10,1,8,1,0
+Cecil,006-004,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),5,1,4,0,0
+Cecil,007-001,President - Vice Pres,01,DEM,Joe Biden,183,20,106,5,52
+Cecil,007-001,President - Vice Pres,01,DEM,Dean Phillips,9,0,5,0,4
+Cecil,007-001,President - Vice Pres,01,DEM,Marianne Williamson,12,2,5,0,5
+Cecil,007-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,25,6,10,1,8
+Cecil,007-001,U.S. Senator,,DEM,Angela Alsobrooks,70,8,29,4,29
+Cecil,007-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,0,0,1
+Cecil,007-001,U.S. Senator,,DEM,Marcellus Crews,1,0,0,0,1
+Cecil,007-001,U.S. Senator,,DEM,Brian E. Frydenborg,2,0,2,0,0
+Cecil,007-001,U.S. Senator,,DEM,Scottie J. Griffin,2,1,1,0,0
+Cecil,007-001,U.S. Senator,,DEM,Robert K. Houton,1,0,1,0,0
+Cecil,007-001,U.S. Senator,,DEM,Joseph Perez,2,1,1,0,0
+Cecil,007-001,U.S. Senator,,DEM,Steven Henry Seuferer,1,1,0,0,0
+Cecil,007-001,U.S. Senator,,DEM,David J. Trone,138,18,86,1,33
+Cecil,007-001,U.S. Senator,,DEM,Andrew Jaye Wildman,3,0,0,0,3
+Cecil,007-001,U.S. Congress,01,DEM,"Blane H. Miller, III",136,20,74,2,40
+Cecil,007-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,49,6,23,1,19
+Cecil,007-001,County Executive,,DEM,William Bill Kilby,193,23,109,6,55
+Cecil,007-001,County Council,001,DEM,Michelle Ravert,172,23,94,4,51
+Cecil,007-001,County Council,005,DEM,Russ Melrath,173,22,95,4,52
+Cecil,007-001,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Cameron A. Brown,173,23,93,4,53
+Cecil,007-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),175,19,105,4,47
+Cecil,007-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),154,18,92,3,41
+Cecil,007-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),45,11,17,1,16
+Cecil,007-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),167,18,102,3,44
+Cecil,007-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),30,6,10,1,13
+Cecil,007-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),133,17,80,1,35
+Cecil,007-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),165,16,98,4,47
+Cecil,007-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),133,16,80,1,36
+Cecil,007-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),26,4,9,1,12
+Cecil,007-002,President - Vice Pres,01,DEM,Joe Biden,264,13,126,1,124
+Cecil,007-002,President - Vice Pres,01,DEM,Dean Phillips,13,3,2,0,8
+Cecil,007-002,President - Vice Pres,01,DEM,Marianne Williamson,8,1,2,0,5
+Cecil,007-002,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,41,0,15,0,26
+Cecil,007-002,U.S. Senator,,DEM,Angela Alsobrooks,107,7,39,0,61
+Cecil,007-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",5,1,1,0,3
+Cecil,007-002,U.S. Senator,,DEM,Marcellus Crews,5,0,1,0,4
+Cecil,007-002,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,0,0,1
+Cecil,007-002,U.S. Senator,,DEM,Scottie J. Griffin,4,0,2,0,2
+Cecil,007-002,U.S. Senator,,DEM,Robert K. Houton,2,0,0,0,2
+Cecil,007-002,U.S. Senator,,DEM,Joseph Perez,5,0,1,0,4
+Cecil,007-002,U.S. Senator,,DEM,Steven Henry Seuferer,2,0,1,0,1
+Cecil,007-002,U.S. Senator,,DEM,David J. Trone,181,9,94,0,78
+Cecil,007-002,U.S. Senator,,DEM,Andrew Jaye Wildman,4,0,1,0,3
+Cecil,007-002,U.S. Congress,01,DEM,"Blane H. Miller, III",179,13,77,1,88
+Cecil,007-002,U.S. Congress,01,DEM,Blessing T. Oluwadare,104,3,43,0,58
+Cecil,007-002,County Executive,,DEM,William Bill Kilby,253,16,101,0,136
+Cecil,007-002,County Council,001,DEM,Michelle Ravert,240,15,93,0,132
+Cecil,007-002,County Council,005,DEM,Russ Melrath,241,13,95,0,133
+Cecil,007-002,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Cameron A. Brown,237,15,92,0,130
+Cecil,007-002,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),238,14,114,0,110
+Cecil,007-002,Democratic Delegates,01,DEM,Matthew Cody (Biden),207,12,101,1,93
+Cecil,007-002,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),56,4,23,1,28
+Cecil,007-002,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),226,13,105,1,107
+Cecil,007-002,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),53,3,16,0,34
+Cecil,007-002,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),185,12,93,1,79
+Cecil,007-002,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),204,12,103,0,89
+Cecil,007-002,Democratic Delegates,01,DEM,Jared Schablein (Biden),171,11,88,0,72
+Cecil,007-002,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),38,0,17,0,21
+Cecil,007-003,President - Vice Pres,01,DEM,Joe Biden,22,3,14,1,4
+Cecil,007-003,President - Vice Pres,01,DEM,Dean Phillips,0,0,0,0,0
+Cecil,007-003,President - Vice Pres,01,DEM,Marianne Williamson,0,0,0,0,0
+Cecil,007-003,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,3,0,1,1,1
+Cecil,007-003,U.S. Senator,,DEM,Angela Alsobrooks,10,1,6,2,1
+Cecil,007-003,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Cecil,007-003,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Cecil,007-003,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Cecil,007-003,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Cecil,007-003,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Cecil,007-003,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Cecil,007-003,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Cecil,007-003,U.S. Senator,,DEM,David J. Trone,14,2,9,0,3
+Cecil,007-003,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Cecil,007-003,U.S. Congress,01,DEM,"Blane H. Miller, III",15,2,9,1,3
+Cecil,007-003,U.S. Congress,01,DEM,Blessing T. Oluwadare,6,1,3,1,1
+Cecil,007-003,County Executive,,DEM,William Bill Kilby,22,3,13,2,4
+Cecil,007-003,County Council,001,DEM,Michelle Ravert,21,3,12,2,4
+Cecil,007-003,County Council,005,DEM,Russ Melrath,21,3,12,2,4
+Cecil,007-003,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Cameron A. Brown,19,3,10,2,4
+Cecil,007-003,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),20,3,13,1,3
+Cecil,007-003,Democratic Delegates,01,DEM,Matthew Cody (Biden),18,3,11,1,3
+Cecil,007-003,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),3,1,1,1,0
+Cecil,007-003,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),18,3,11,1,3
+Cecil,007-003,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),2,0,1,1,0
+Cecil,007-003,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),16,3,9,1,3
+Cecil,007-003,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),17,3,10,1,3
+Cecil,007-003,Democratic Delegates,01,DEM,Jared Schablein (Biden),17,2,10,1,4
+Cecil,007-003,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),2,0,1,1,0
+Cecil,007-004,President - Vice Pres,01,DEM,Joe Biden,14,5,5,0,4
+Cecil,007-004,President - Vice Pres,01,DEM,Dean Phillips,0,0,0,0,0
+Cecil,007-004,President - Vice Pres,01,DEM,Marianne Williamson,2,0,1,1,0
+Cecil,007-004,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,3,0,2,0,1
+Cecil,007-004,U.S. Senator,,DEM,Angela Alsobrooks,8,3,2,0,3
+Cecil,007-004,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",0,0,0,0,0
+Cecil,007-004,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Cecil,007-004,U.S. Senator,,DEM,Brian E. Frydenborg,0,0,0,0,0
+Cecil,007-004,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Cecil,007-004,U.S. Senator,,DEM,Robert K. Houton,1,0,1,0,0
+Cecil,007-004,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Cecil,007-004,U.S. Senator,,DEM,Steven Henry Seuferer,0,0,0,0,0
+Cecil,007-004,U.S. Senator,,DEM,David J. Trone,8,2,4,1,1
+Cecil,007-004,U.S. Senator,,DEM,Andrew Jaye Wildman,1,0,0,0,1
+Cecil,007-004,U.S. Congress,01,DEM,"Blane H. Miller, III",10,3,5,0,2
+Cecil,007-004,U.S. Congress,01,DEM,Blessing T. Oluwadare,7,2,2,0,3
+Cecil,007-004,County Executive,,DEM,William Bill Kilby,16,2,8,1,5
+Cecil,007-004,County Council,001,DEM,Michelle Ravert,17,2,8,1,6
+Cecil,007-004,County Council,005,DEM,Russ Melrath,17,2,8,1,6
+Cecil,007-004,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Cameron A. Brown,17,2,8,1,6
+Cecil,007-004,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),15,5,6,0,4
+Cecil,007-004,Democratic Delegates,01,DEM,Matthew Cody (Biden),12,4,4,0,4
+Cecil,007-004,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),5,0,4,0,1
+Cecil,007-004,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),14,5,5,0,4
+Cecil,007-004,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),3,0,3,0,0
+Cecil,007-004,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),12,4,5,0,3
+Cecil,007-004,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),14,5,5,0,4
+Cecil,007-004,Democratic Delegates,01,DEM,Jared Schablein (Biden),13,5,4,0,4
+Cecil,007-004,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),4,0,4,0,0
+Cecil,008-001,President - Vice Pres,01,DEM,Joe Biden,90,11,50,1,28
+Cecil,008-001,President - Vice Pres,01,DEM,Dean Phillips,3,1,0,0,2
+Cecil,008-001,President - Vice Pres,01,DEM,Marianne Williamson,7,0,1,1,5
+Cecil,008-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,27,2,12,0,13
+Cecil,008-001,U.S. Senator,,DEM,Angela Alsobrooks,34,6,12,2,14
+Cecil,008-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,0,0,1
+Cecil,008-001,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Cecil,008-001,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,1,0,0
+Cecil,008-001,U.S. Senator,,DEM,Scottie J. Griffin,2,0,1,0,1
+Cecil,008-001,U.S. Senator,,DEM,Robert K. Houton,1,1,0,0,0
+Cecil,008-001,U.S. Senator,,DEM,Joseph Perez,0,0,0,0,0
+Cecil,008-001,U.S. Senator,,DEM,Steven Henry Seuferer,4,0,1,0,3
+Cecil,008-001,U.S. Senator,,DEM,David J. Trone,74,6,46,0,22
+Cecil,008-001,U.S. Senator,,DEM,Andrew Jaye Wildman,3,0,1,0,2
+Cecil,008-001,U.S. Congress,01,DEM,"Blane H. Miller, III",66,7,34,0,25
+Cecil,008-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,36,6,14,2,14
+Cecil,008-001,County Executive,,DEM,William Bill Kilby,89,10,39,1,39
+Cecil,008-001,County Council,001,DEM,Michelle Ravert,84,10,33,1,40
+Cecil,008-001,County Council,005,DEM,Russ Melrath,85,10,37,1,37
+Cecil,008-001,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Cameron A. Brown,87,10,35,1,41
+Cecil,008-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),92,11,48,1,32
+Cecil,008-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),75,8,42,1,24
+Cecil,008-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),31,3,12,0,16
+Cecil,008-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),86,8,46,2,30
+Cecil,008-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),17,2,7,0,8
+Cecil,008-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),69,8,40,1,20
+Cecil,008-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),77,6,43,1,27
+Cecil,008-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),64,5,39,1,19
+Cecil,008-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),17,2,7,0,8
+Cecil,009-001,President - Vice Pres,01,DEM,Joe Biden,78,9,36,1,32
+Cecil,009-001,President - Vice Pres,01,DEM,Dean Phillips,3,0,0,0,3
+Cecil,009-001,President - Vice Pres,01,DEM,Marianne Williamson,4,0,2,0,2
+Cecil,009-001,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,11,3,5,1,2
+Cecil,009-001,U.S. Senator,,DEM,Angela Alsobrooks,30,3,14,1,12
+Cecil,009-001,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",1,0,0,0,1
+Cecil,009-001,U.S. Senator,,DEM,Marcellus Crews,1,1,0,0,0
+Cecil,009-001,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,1,0,0
+Cecil,009-001,U.S. Senator,,DEM,Scottie J. Griffin,3,0,1,0,2
+Cecil,009-001,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Cecil,009-001,U.S. Senator,,DEM,Joseph Perez,1,0,1,0,0
+Cecil,009-001,U.S. Senator,,DEM,Steven Henry Seuferer,1,0,0,1,0
+Cecil,009-001,U.S. Senator,,DEM,David J. Trone,53,9,23,0,21
+Cecil,009-001,U.S. Senator,,DEM,Andrew Jaye Wildman,3,0,2,0,1
+Cecil,009-001,U.S. Congress,01,DEM,"Blane H. Miller, III",61,10,28,2,21
+Cecil,009-001,U.S. Congress,01,DEM,Blessing T. Oluwadare,23,2,8,0,13
+Cecil,009-001,County Executive,,DEM,William Bill Kilby,84,12,32,2,38
+Cecil,009-001,County Council,001,DEM,Michelle Ravert,76,10,29,2,35
+Cecil,009-001,County Council,005,DEM,Russ Melrath,79,9,31,2,37
+Cecil,009-001,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Cameron A. Brown,77,11,28,2,36
+Cecil,009-001,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),74,9,34,2,29
+Cecil,009-001,Democratic Delegates,01,DEM,Matthew Cody (Biden),59,9,28,1,21
+Cecil,009-001,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),17,4,6,1,6
+Cecil,009-001,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),70,10,34,1,25
+Cecil,009-001,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),13,2,6,0,5
+Cecil,009-001,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),58,9,31,1,17
+Cecil,009-001,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),66,8,34,1,23
+Cecil,009-001,Democratic Delegates,01,DEM,Jared Schablein (Biden),47,7,28,2,10
+Cecil,009-001,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),10,2,5,0,3
+Cecil,009-002,President - Vice Pres,01,DEM,Joe Biden,63,9,28,1,25
+Cecil,009-002,President - Vice Pres,01,DEM,Dean Phillips,1,0,0,0,1
+Cecil,009-002,President - Vice Pres,01,DEM,Marianne Williamson,6,0,2,0,4
+Cecil,009-002,President - Vice Pres,01,DEM,Uncommitted to any Presidential Candidate,12,0,7,0,5
+Cecil,009-002,U.S. Senator,,DEM,Angela Alsobrooks,25,2,13,0,10
+Cecil,009-002,U.S. Senator,,DEM,"Michael W. Cobb, Sr.",3,0,2,0,1
+Cecil,009-002,U.S. Senator,,DEM,Marcellus Crews,0,0,0,0,0
+Cecil,009-002,U.S. Senator,,DEM,Brian E. Frydenborg,1,0,0,0,1
+Cecil,009-002,U.S. Senator,,DEM,Scottie J. Griffin,0,0,0,0,0
+Cecil,009-002,U.S. Senator,,DEM,Robert K. Houton,0,0,0,0,0
+Cecil,009-002,U.S. Senator,,DEM,Joseph Perez,1,0,0,0,1
+Cecil,009-002,U.S. Senator,,DEM,Steven Henry Seuferer,1,1,0,0,0
+Cecil,009-002,U.S. Senator,,DEM,David J. Trone,47,6,19,0,22
+Cecil,009-002,U.S. Senator,,DEM,Andrew Jaye Wildman,0,0,0,0,0
+Cecil,009-002,U.S. Congress,01,DEM,"Blane H. Miller, III",49,4,21,0,24
+Cecil,009-002,U.S. Congress,01,DEM,Blessing T. Oluwadare,20,4,8,0,8
+Cecil,009-002,County Executive,,DEM,William Bill Kilby,68,6,29,0,33
+Cecil,009-002,County Council,001,DEM,Michelle Ravert,63,6,26,0,31
+Cecil,009-002,County Council,005,DEM,Russ Melrath,63,6,26,0,31
+Cecil,009-002,Judge Circuit Court,Cecil County Circuit Court 02,DEM,Cameron A. Brown,62,6,25,0,31
+Cecil,009-002,Democratic Delegates,01,DEM,Laurie Anne Brittingham (Biden),59,8,25,0,26
+Cecil,009-002,Democratic Delegates,01,DEM,Matthew Cody (Biden),51,6,22,0,23
+Cecil,009-002,Democratic Delegates,01,DEM,Mike Comeau (Uncommitted),15,0,5,0,10
+Cecil,009-002,Democratic Delegates,01,DEM,Michele W. Dappert (Biden),53,7,23,0,23
+Cecil,009-002,Democratic Delegates,01,DEM,Mohammad Idrees Munir (Uncommitted),12,0,4,0,8
+Cecil,009-002,Democratic Delegates,01,DEM,Connor A. Romblad (Biden),44,6,21,0,17
+Cecil,009-002,Democratic Delegates,01,DEM,Sheree Sample-Hughes (Biden),50,6,23,0,21
+Cecil,009-002,Democratic Delegates,01,DEM,Jared Schablein (Biden),44,5,21,0,18
+Cecil,009-002,Democratic Delegates,01,DEM,Qudrat U. Tariq (Uncommitted),8,0,3,0,5
+Cecil,001-001,President - Vice Pres,01,REP,Nikki R. Haley,157,27,47,7,76
+Cecil,001-001,President - Vice Pres,01,REP,Donald J. Trump,600,76,101,9,414
+Cecil,001-001,U.S. Senator,,REP,Moe H. Barakat,6,0,0,0,6
+Cecil,001-001,U.S. Senator,,REP,Chris Chaffee,33,5,9,1,18
+Cecil,001-001,U.S. Senator,,REP,Robin Ficker,161,21,22,0,118
+Cecil,001-001,U.S. Senator,,REP,Lorie R. Friend,14,1,5,1,7
+Cecil,001-001,U.S. Senator,,REP,Larry Hogan,521,73,116,15,317
+Cecil,001-001,U.S. Senator,,REP,John A. Myrick,13,2,2,0,9
+Cecil,001-001,U.S. Senator,,REP,Laban Y. Seyoum,3,1,1,0,1
+Cecil,001-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",192,36,50,5,101
+Cecil,001-001,U.S. Congress,01,REP,Andy Harris,474,59,89,6,320
+Cecil,001-001,U.S. Congress,01,REP,Michael Scott Lemon,58,6,10,4,38
+Cecil,001-001,County Executive,,REP,Danielle Hornberger,329,42,79,2,206
+Cecil,001-001,County Executive,,REP,Adam Streight,437,65,73,12,287
+Cecil,001-001,County Council,001,REP,Bob Meffley,597,93,119,12,373
+Cecil,001-001,County Council,001,REP,Sandra D. Ward,142,12,24,2,104
+Cecil,001-001,County Council,005,REP,Dawn Branch,385,58,69,11,247
+Cecil,001-001,County Council,005,REP,Jackie Gregory,331,46,69,2,214
+Cecil,001-001,Judge Circuit Court,Cecil County Circuit Court 02,REP,Cameron A. Brown,592,85,112,9,386
+Cecil,001-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),185,31,52,6,96
+Cecil,001-001,REP Delegates,01,REP,Julie Giordano (Trump),472,61,88,5,318
+Cecil,001-001,REP Delegates,01,REP,Danielle Hornberger (Trump),379,42,87,5,245
+Cecil,001-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",163,31,41,8,83
+Cecil,001-001,REP Delegates,01,REP,Nate Sansom (Haley),138,25,45,8,60
+Cecil,001-001,REP Delegates,01,REP,Kathy Szeliga (Trump),432,59,80,6,287
+Cecil,001-001,REP Alternates,01,REP,Lauren Arikan (Trump),454,57,87,5,305
+Cecil,001-001,REP Alternates,01,REP,Casi Boyer (Haley),143,23,46,6,68
+Cecil,001-001,REP Alternates,01,REP,Barry Donadio (Trump),416,59,77,6,274
+Cecil,001-001,REP Alternates,01,REP,Jeffery McBride (Trump),452,60,81,5,306
+Cecil,001-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),151,27,42,8,74
+Cecil,001-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),137,21,43,6,67
+Cecil,002-001,President - Vice Pres,01,REP,Nikki R. Haley,107,16,26,3,62
+Cecil,002-001,President - Vice Pres,01,REP,Donald J. Trump,318,40,51,6,221
+Cecil,002-001,U.S. Senator,,REP,Moe H. Barakat,3,0,0,0,3
+Cecil,002-001,U.S. Senator,,REP,Chris Chaffee,23,2,3,0,18
+Cecil,002-001,U.S. Senator,,REP,Robin Ficker,114,15,12,1,86
+Cecil,002-001,U.S. Senator,,REP,Lorie R. Friend,1,0,1,0,0
+Cecil,002-001,U.S. Senator,,REP,Larry Hogan,259,33,61,8,157
+Cecil,002-001,U.S. Senator,,REP,John A. Myrick,10,0,4,0,6
+Cecil,002-001,U.S. Senator,,REP,Laban Y. Seyoum,3,2,0,0,1
+Cecil,002-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",98,18,18,1,61
+Cecil,002-001,U.S. Congress,01,REP,Andy Harris,264,29,44,5,186
+Cecil,002-001,U.S. Congress,01,REP,Michael Scott Lemon,44,5,9,3,27
+Cecil,002-001,County Executive,,REP,Danielle Hornberger,183,22,35,2,124
+Cecil,002-001,County Executive,,REP,Adam Streight,247,34,45,7,161
+Cecil,002-001,County Council,001,REP,Bob Meffley,337,44,67,9,217
+Cecil,002-001,County Council,001,REP,Sandra D. Ward,91,12,15,0,64
+Cecil,002-001,County Council,005,REP,Dawn Branch,227,30,44,6,147
+Cecil,002-001,County Council,005,REP,Jackie Gregory,181,25,28,3,125
+Cecil,002-001,Judge Circuit Court,Cecil County Circuit Court 02,REP,Cameron A. Brown,322,45,51,9,217
+Cecil,002-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),124,20,29,3,72
+Cecil,002-001,REP Delegates,01,REP,Julie Giordano (Trump),251,33,45,5,168
+Cecil,002-001,REP Delegates,01,REP,Danielle Hornberger (Trump),196,25,28,4,139
+Cecil,002-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",107,16,26,2,63
+Cecil,002-001,REP Delegates,01,REP,Nate Sansom (Haley),102,15,26,1,60
+Cecil,002-001,REP Delegates,01,REP,Kathy Szeliga (Trump),225,30,39,6,150
+Cecil,002-001,REP Alternates,01,REP,Lauren Arikan (Trump),237,31,35,6,165
+Cecil,002-001,REP Alternates,01,REP,Casi Boyer (Haley),98,17,26,2,53
+Cecil,002-001,REP Alternates,01,REP,Barry Donadio (Trump),223,35,36,4,148
+Cecil,002-001,REP Alternates,01,REP,Jeffery McBride (Trump),241,32,37,5,167
+Cecil,002-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),98,16,24,1,57
+Cecil,002-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),88,14,24,0,50
+Cecil,002-002,President - Vice Pres,01,REP,Nikki R. Haley,106,27,35,1,43
+Cecil,002-002,President - Vice Pres,01,REP,Donald J. Trump,317,85,41,6,185
+Cecil,002-002,U.S. Senator,,REP,Moe H. Barakat,3,0,0,0,3
+Cecil,002-002,U.S. Senator,,REP,Chris Chaffee,25,4,7,1,13
+Cecil,002-002,U.S. Senator,,REP,Robin Ficker,100,27,6,2,65
+Cecil,002-002,U.S. Senator,,REP,Lorie R. Friend,7,0,1,0,6
+Cecil,002-002,U.S. Senator,,REP,Larry Hogan,273,79,58,4,132
+Cecil,002-002,U.S. Senator,,REP,John A. Myrick,12,3,4,0,5
+Cecil,002-002,U.S. Senator,,REP,Laban Y. Seyoum,1,0,0,0,1
+Cecil,002-002,U.S. Congress,01,REP,"Chris Bruneau, Sr.",104,23,25,2,54
+Cecil,002-002,U.S. Congress,01,REP,Andy Harris,267,78,39,5,145
+Cecil,002-002,U.S. Congress,01,REP,Michael Scott Lemon,39,11,7,0,21
+Cecil,002-002,County Executive,,REP,Danielle Hornberger,190,57,23,3,107
+Cecil,002-002,County Executive,,REP,Adam Streight,243,59,56,4,124
+Cecil,002-002,County Council,001,REP,Bob Meffley,331,79,64,7,181
+Cecil,002-002,County Council,001,REP,Sandra D. Ward,94,33,14,0,47
+Cecil,002-002,County Council,005,REP,Dawn Branch,221,47,50,5,119
+Cecil,002-002,County Council,005,REP,Jackie Gregory,199,66,26,2,105
+Cecil,002-002,Judge Circuit Court,Cecil County Circuit Court 02,REP,Cameron A. Brown,331,78,53,7,193
+Cecil,002-002,REP Delegates,01,REP,Pamela Joyce Craig (Haley),112,29,29,2,52
+Cecil,002-002,REP Delegates,01,REP,Julie Giordano (Trump),253,69,34,3,147
+Cecil,002-002,REP Delegates,01,REP,Danielle Hornberger (Trump),209,59,26,3,121
+Cecil,002-002,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",111,25,30,1,55
+Cecil,002-002,REP Delegates,01,REP,Nate Sansom (Haley),89,23,25,0,41
+Cecil,002-002,REP Delegates,01,REP,Kathy Szeliga (Trump),236,65,31,3,137
+Cecil,002-002,REP Alternates,01,REP,Lauren Arikan (Trump),242,62,32,3,145
+Cecil,002-002,REP Alternates,01,REP,Casi Boyer (Haley),91,23,27,0,41
+Cecil,002-002,REP Alternates,01,REP,Barry Donadio (Trump),234,63,32,1,138
+Cecil,002-002,REP Alternates,01,REP,Jeffery McBride (Trump),243,66,31,3,143
+Cecil,002-002,REP Alternates,01,REP,Lauren Paige Strauss (Haley),87,22,23,1,41
+Cecil,002-002,REP Alternates,01,REP,Marsha W. Swezey (Haley),85,21,26,0,38
+Cecil,003-001,President - Vice Pres,01,REP,Nikki R. Haley,117,29,39,0,49
+Cecil,003-001,President - Vice Pres,01,REP,Donald J. Trump,382,106,63,3,210
+Cecil,003-001,U.S. Senator,,REP,Moe H. Barakat,2,0,0,0,2
+Cecil,003-001,U.S. Senator,,REP,Chris Chaffee,29,9,4,1,15
+Cecil,003-001,U.S. Senator,,REP,Robin Ficker,127,37,20,0,70
+Cecil,003-001,U.S. Senator,,REP,Lorie R. Friend,13,2,5,0,6
+Cecil,003-001,U.S. Senator,,REP,Larry Hogan,318,84,70,2,162
+Cecil,003-001,U.S. Senator,,REP,John A. Myrick,6,2,2,0,2
+Cecil,003-001,U.S. Senator,,REP,Laban Y. Seyoum,3,0,3,0,0
+Cecil,003-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",85,29,19,2,35
+Cecil,003-001,U.S. Congress,01,REP,Andy Harris,346,96,59,0,191
+Cecil,003-001,U.S. Congress,01,REP,Michael Scott Lemon,51,8,15,1,27
+Cecil,003-001,County Executive,,REP,Danielle Hornberger,248,75,46,1,126
+Cecil,003-001,County Executive,,REP,Adam Streight,260,64,56,2,138
+Cecil,003-001,County Council,001,REP,Bob Meffley,324,89,66,3,166
+Cecil,003-001,County Council,001,REP,Sandra D. Ward,172,46,33,0,93
+Cecil,003-001,County Council,005,REP,Dawn Branch,244,56,55,2,131
+Cecil,003-001,County Council,005,REP,Jackie Gregory,245,76,42,1,126
+Cecil,003-001,Judge Circuit Court,Cecil County Circuit Court 02,REP,Cameron A. Brown,398,109,68,3,218
+Cecil,003-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),132,36,42,0,54
+Cecil,003-001,REP Delegates,01,REP,Julie Giordano (Trump),296,82,50,1,163
+Cecil,003-001,REP Delegates,01,REP,Danielle Hornberger (Trump),287,85,54,2,146
+Cecil,003-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",120,29,39,0,52
+Cecil,003-001,REP Delegates,01,REP,Nate Sansom (Haley),112,27,34,0,51
+Cecil,003-001,REP Delegates,01,REP,Kathy Szeliga (Trump),282,80,50,0,152
+Cecil,003-001,REP Alternates,01,REP,Lauren Arikan (Trump),287,86,54,1,146
+Cecil,003-001,REP Alternates,01,REP,Casi Boyer (Haley),107,26,36,0,45
+Cecil,003-001,REP Alternates,01,REP,Barry Donadio (Trump),283,82,51,1,149
+Cecil,003-001,REP Alternates,01,REP,Jeffery McBride (Trump),297,86,54,2,155
+Cecil,003-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),112,30,35,0,47
+Cecil,003-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),98,24,31,0,43
+Cecil,003-002,President - Vice Pres,01,REP,Nikki R. Haley,148,36,42,4,66
+Cecil,003-002,President - Vice Pres,01,REP,Donald J. Trump,434,126,62,11,235
+Cecil,003-002,U.S. Senator,,REP,Moe H. Barakat,13,1,3,1,8
+Cecil,003-002,U.S. Senator,,REP,Chris Chaffee,31,11,3,1,16
+Cecil,003-002,U.S. Senator,,REP,Robin Ficker,166,57,13,3,93
+Cecil,003-002,U.S. Senator,,REP,Lorie R. Friend,18,6,5,0,7
+Cecil,003-002,U.S. Senator,,REP,Larry Hogan,321,81,72,9,159
+Cecil,003-002,U.S. Senator,,REP,John A. Myrick,19,5,3,0,11
+Cecil,003-002,U.S. Senator,,REP,Laban Y. Seyoum,3,0,0,0,3
+Cecil,003-002,U.S. Congress,01,REP,"Chris Bruneau, Sr.",137,38,27,2,70
+Cecil,003-002,U.S. Congress,01,REP,Andy Harris,352,105,60,6,181
+Cecil,003-002,U.S. Congress,01,REP,Michael Scott Lemon,60,17,9,4,30
+Cecil,003-002,County Executive,,REP,Danielle Hornberger,268,80,50,6,132
+Cecil,003-002,County Executive,,REP,Adam Streight,320,87,51,8,174
+Cecil,003-002,County Council,001,REP,Bob Meffley,391,108,66,10,207
+Cecil,003-002,County Council,001,REP,Sandra D. Ward,171,54,25,3,89
+Cecil,003-002,County Council,005,REP,Dawn Branch,297,78,53,4,162
+Cecil,003-002,County Council,005,REP,Jackie Gregory,268,85,39,7,137
+Cecil,003-002,Judge Circuit Court,Cecil County Circuit Court 02,REP,Cameron A. Brown,450,132,74,11,233
+Cecil,003-002,REP Delegates,01,REP,Pamela Joyce Craig (Haley),160,41,42,5,72
+Cecil,003-002,REP Delegates,01,REP,Julie Giordano (Trump),342,97,47,7,191
+Cecil,003-002,REP Delegates,01,REP,Danielle Hornberger (Trump),300,90,50,8,152
+Cecil,003-002,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",142,35,39,3,65
+Cecil,003-002,REP Delegates,01,REP,Nate Sansom (Haley),132,33,38,3,58
+Cecil,003-002,REP Delegates,01,REP,Kathy Szeliga (Trump),317,94,47,7,169
+Cecil,003-002,REP Alternates,01,REP,Lauren Arikan (Trump),348,106,46,6,190
+Cecil,003-002,REP Alternates,01,REP,Casi Boyer (Haley),137,34,40,2,61
+Cecil,003-002,REP Alternates,01,REP,Barry Donadio (Trump),310,94,43,6,167
+Cecil,003-002,REP Alternates,01,REP,Jeffery McBride (Trump),346,104,50,7,185
+Cecil,003-002,REP Alternates,01,REP,Lauren Paige Strauss (Haley),142,34,41,3,64
+Cecil,003-002,REP Alternates,01,REP,Marsha W. Swezey (Haley),125,31,36,3,55
+Cecil,003-003,President - Vice Pres,01,REP,Nikki R. Haley,137,38,39,4,56
+Cecil,003-003,President - Vice Pres,01,REP,Donald J. Trump,643,177,97,11,358
+Cecil,003-003,U.S. Senator,,REP,Moe H. Barakat,9,4,3,0,2
+Cecil,003-003,U.S. Senator,,REP,Chris Chaffee,46,12,7,0,27
+Cecil,003-003,U.S. Senator,,REP,Robin Ficker,227,69,31,2,125
+Cecil,003-003,U.S. Senator,,REP,Lorie R. Friend,20,5,1,1,13
+Cecil,003-003,U.S. Senator,,REP,Larry Hogan,439,118,85,12,224
+Cecil,003-003,U.S. Senator,,REP,John A. Myrick,14,4,3,0,7
+Cecil,003-003,U.S. Senator,,REP,Laban Y. Seyoum,3,1,1,0,1
+Cecil,003-003,U.S. Congress,01,REP,"Chris Bruneau, Sr.",149,41,23,1,84
+Cecil,003-003,U.S. Congress,01,REP,Andy Harris,530,153,88,10,279
+Cecil,003-003,U.S. Congress,01,REP,Michael Scott Lemon,67,14,14,2,37
+Cecil,003-003,County Executive,,REP,Danielle Hornberger,375,122,67,4,182
+Cecil,003-003,County Executive,,REP,Adam Streight,416,96,71,11,238
+Cecil,003-003,County Council,001,REP,Bob Meffley,481,137,83,11,250
+Cecil,003-003,County Council,001,REP,Sandra D. Ward,278,76,40,4,158
+Cecil,003-003,County Council,005,REP,Dawn Branch,355,89,64,7,195
+Cecil,003-003,County Council,005,REP,Jackie Gregory,403,121,61,7,214
+Cecil,003-003,Judge Circuit Court,Cecil County Circuit Court 02,REP,Cameron A. Brown,611,168,101,14,328
+Cecil,003-003,REP Delegates,01,REP,Pamela Joyce Craig (Haley),169,44,42,5,78
+Cecil,003-003,REP Delegates,01,REP,Julie Giordano (Trump),498,136,82,6,274
+Cecil,003-003,REP Delegates,01,REP,Danielle Hornberger (Trump),441,135,70,6,230
+Cecil,003-003,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",145,45,33,2,65
+Cecil,003-003,REP Delegates,01,REP,Nate Sansom (Haley),131,40,31,1,59
+Cecil,003-003,REP Delegates,01,REP,Kathy Szeliga (Trump),474,134,75,4,261
+Cecil,003-003,REP Alternates,01,REP,Lauren Arikan (Trump),503,147,78,6,272
+Cecil,003-003,REP Alternates,01,REP,Casi Boyer (Haley),133,37,35,3,58
+Cecil,003-003,REP Alternates,01,REP,Barry Donadio (Trump),462,138,71,6,247
+Cecil,003-003,REP Alternates,01,REP,Jeffery McBride (Trump),483,144,71,9,259
+Cecil,003-003,REP Alternates,01,REP,Lauren Paige Strauss (Haley),125,41,32,1,51
+Cecil,003-003,REP Alternates,01,REP,Marsha W. Swezey (Haley),119,39,33,1,46
+Cecil,003-004,President - Vice Pres,01,REP,Nikki R. Haley,107,23,36,1,47
+Cecil,003-004,President - Vice Pres,01,REP,Donald J. Trump,335,66,48,2,219
+Cecil,003-004,U.S. Senator,,REP,Moe H. Barakat,5,0,1,0,4
+Cecil,003-004,U.S. Senator,,REP,Chris Chaffee,31,6,5,1,19
+Cecil,003-004,U.S. Senator,,REP,Robin Ficker,133,28,21,0,84
+Cecil,003-004,U.S. Senator,,REP,Lorie R. Friend,10,1,3,0,6
+Cecil,003-004,U.S. Senator,,REP,Larry Hogan,239,48,52,2,137
+Cecil,003-004,U.S. Senator,,REP,John A. Myrick,9,2,1,0,6
+Cecil,003-004,U.S. Senator,,REP,Laban Y. Seyoum,1,1,0,0,0
+Cecil,003-004,U.S. Congress,01,REP,"Chris Bruneau, Sr.",112,18,23,0,71
+Cecil,003-004,U.S. Congress,01,REP,Andy Harris,258,53,45,3,157
+Cecil,003-004,U.S. Congress,01,REP,Michael Scott Lemon,47,14,9,0,24
+Cecil,003-004,County Executive,,REP,Danielle Hornberger,180,37,39,3,101
+Cecil,003-004,County Executive,,REP,Adam Streight,263,53,45,0,165
+Cecil,003-004,County Council,001,REP,Bob Meffley,306,62,58,2,184
+Cecil,003-004,County Council,001,REP,Sandra D. Ward,112,24,19,1,68
+Cecil,003-004,County Council,005,REP,Dawn Branch,249,49,51,0,149
+Cecil,003-004,County Council,005,REP,Jackie Gregory,177,37,29,3,108
+Cecil,003-004,Judge Circuit Court,Cecil County Circuit Court 02,REP,Cameron A. Brown,330,64,59,3,204
+Cecil,003-004,REP Delegates,01,REP,Pamela Joyce Craig (Haley),120,24,35,1,60
+Cecil,003-004,REP Delegates,01,REP,Julie Giordano (Trump),263,53,48,2,160
+Cecil,003-004,REP Delegates,01,REP,Danielle Hornberger (Trump),212,42,41,3,126
+Cecil,003-004,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",108,22,34,1,51
+Cecil,003-004,REP Delegates,01,REP,Nate Sansom (Haley),100,22,32,0,46
+Cecil,003-004,REP Delegates,01,REP,Kathy Szeliga (Trump),239,51,46,2,140
+Cecil,003-004,REP Alternates,01,REP,Lauren Arikan (Trump),242,45,48,3,146
+Cecil,003-004,REP Alternates,01,REP,Casi Boyer (Haley),98,21,34,0,43
+Cecil,003-004,REP Alternates,01,REP,Barry Donadio (Trump),224,49,44,2,129
+Cecil,003-004,REP Alternates,01,REP,Jeffery McBride (Trump),248,51,46,2,149
+Cecil,003-004,REP Alternates,01,REP,Lauren Paige Strauss (Haley),105,22,33,1,49
+Cecil,003-004,REP Alternates,01,REP,Marsha W. Swezey (Haley),91,22,29,1,39
+Cecil,003-005,President - Vice Pres,01,REP,Nikki R. Haley,12,5,3,0,4
+Cecil,003-005,President - Vice Pres,01,REP,Donald J. Trump,86,15,16,1,54
+Cecil,003-005,U.S. Senator,,REP,Moe H. Barakat,1,0,0,0,1
+Cecil,003-005,U.S. Senator,,REP,Chris Chaffee,3,1,0,0,2
+Cecil,003-005,U.S. Senator,,REP,Robin Ficker,31,4,7,0,20
+Cecil,003-005,U.S. Senator,,REP,Lorie R. Friend,3,1,0,0,2
+Cecil,003-005,U.S. Senator,,REP,Larry Hogan,51,14,12,0,25
+Cecil,003-005,U.S. Senator,,REP,John A. Myrick,4,0,0,0,4
+Cecil,003-005,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Cecil,003-005,U.S. Congress,01,REP,"Chris Bruneau, Sr.",11,4,3,0,4
+Cecil,003-005,U.S. Congress,01,REP,Andy Harris,70,13,15,1,41
+Cecil,003-005,U.S. Congress,01,REP,Michael Scott Lemon,9,2,1,0,6
+Cecil,003-005,County Executive,,REP,Danielle Hornberger,46,10,6,0,30
+Cecil,003-005,County Executive,,REP,Adam Streight,53,10,13,1,29
+Cecil,003-005,County Council,001,REP,Bob Meffley,56,13,10,1,32
+Cecil,003-005,County Council,001,REP,Sandra D. Ward,36,7,7,0,22
+Cecil,003-005,County Council,005,REP,Dawn Branch,48,11,12,1,24
+Cecil,003-005,County Council,005,REP,Jackie Gregory,46,8,5,0,33
+Cecil,003-005,Judge Circuit Court,Cecil County Circuit Court 02,REP,Cameron A. Brown,78,17,12,0,49
+Cecil,003-005,REP Delegates,01,REP,Pamela Joyce Craig (Haley),16,5,4,0,7
+Cecil,003-005,REP Delegates,01,REP,Julie Giordano (Trump),67,11,15,0,41
+Cecil,003-005,REP Delegates,01,REP,Danielle Hornberger (Trump),48,9,8,0,31
+Cecil,003-005,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",13,6,3,0,4
+Cecil,003-005,REP Delegates,01,REP,Nate Sansom (Haley),13,6,2,0,5
+Cecil,003-005,REP Delegates,01,REP,Kathy Szeliga (Trump),59,12,12,1,34
+Cecil,003-005,REP Alternates,01,REP,Lauren Arikan (Trump),63,13,15,0,35
+Cecil,003-005,REP Alternates,01,REP,Casi Boyer (Haley),14,4,2,0,8
+Cecil,003-005,REP Alternates,01,REP,Barry Donadio (Trump),58,11,13,0,34
+Cecil,003-005,REP Alternates,01,REP,Jeffery McBride (Trump),67,12,13,1,41
+Cecil,003-005,REP Alternates,01,REP,Lauren Paige Strauss (Haley),11,5,2,0,4
+Cecil,003-005,REP Alternates,01,REP,Marsha W. Swezey (Haley),12,4,2,0,6
+Cecil,004-001,President - Vice Pres,01,REP,Nikki R. Haley,150,20,66,3,61
+Cecil,004-001,President - Vice Pres,01,REP,Donald J. Trump,395,90,53,4,248
+Cecil,004-001,U.S. Senator,,REP,Moe H. Barakat,3,0,0,0,3
+Cecil,004-001,U.S. Senator,,REP,Chris Chaffee,31,9,2,1,19
+Cecil,004-001,U.S. Senator,,REP,Robin Ficker,134,43,15,2,74
+Cecil,004-001,U.S. Senator,,REP,Lorie R. Friend,11,2,2,0,7
+Cecil,004-001,U.S. Senator,,REP,Larry Hogan,346,54,97,4,191
+Cecil,004-001,U.S. Senator,,REP,John A. Myrick,7,2,1,0,4
+Cecil,004-001,U.S. Senator,,REP,Laban Y. Seyoum,2,0,0,0,2
+Cecil,004-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",126,24,40,3,59
+Cecil,004-001,U.S. Congress,01,REP,Andy Harris,348,75,58,4,211
+Cecil,004-001,U.S. Congress,01,REP,Michael Scott Lemon,47,9,13,0,25
+Cecil,004-001,County Executive,,REP,Danielle Hornberger,252,61,48,3,140
+Cecil,004-001,County Executive,,REP,Adam Streight,296,51,75,4,166
+Cecil,004-001,County Council,001,REP,Bob Meffley,361,71,83,3,204
+Cecil,004-001,County Council,001,REP,Sandra D. Ward,164,36,26,3,99
+Cecil,004-001,County Council,005,REP,Dawn Branch,280,62,66,4,148
+Cecil,004-001,County Council,005,REP,Jackie Gregory,236,42,44,3,147
+Cecil,004-001,Judge Circuit Court,Cecil County Circuit Court 02,REP,Cameron A. Brown,418,88,88,5,237
+Cecil,004-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),158,24,63,2,69
+Cecil,004-001,REP Delegates,01,REP,Julie Giordano (Trump),291,73,37,3,178
+Cecil,004-001,REP Delegates,01,REP,Danielle Hornberger (Trump),281,64,44,3,170
+Cecil,004-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",151,25,62,2,62
+Cecil,004-001,REP Delegates,01,REP,Nate Sansom (Haley),135,19,57,2,57
+Cecil,004-001,REP Delegates,01,REP,Kathy Szeliga (Trump),277,71,37,3,166
+Cecil,004-001,REP Alternates,01,REP,Lauren Arikan (Trump),291,71,40,4,176
+Cecil,004-001,REP Alternates,01,REP,Casi Boyer (Haley),139,22,57,2,58
+Cecil,004-001,REP Alternates,01,REP,Barry Donadio (Trump),264,65,32,3,164
+Cecil,004-001,REP Alternates,01,REP,Jeffery McBride (Trump),297,75,41,3,178
+Cecil,004-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),139,19,58,2,60
+Cecil,004-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),119,15,52,2,50
+Cecil,004-002,President - Vice Pres,01,REP,Nikki R. Haley,56,12,12,1,31
+Cecil,004-002,President - Vice Pres,01,REP,Donald J. Trump,150,33,14,3,100
+Cecil,004-002,U.S. Senator,,REP,Moe H. Barakat,1,0,0,0,1
+Cecil,004-002,U.S. Senator,,REP,Chris Chaffee,12,2,0,0,10
+Cecil,004-002,U.S. Senator,,REP,Robin Ficker,56,15,4,1,36
+Cecil,004-002,U.S. Senator,,REP,Lorie R. Friend,9,3,2,1,3
+Cecil,004-002,U.S. Senator,,REP,Larry Hogan,117,22,15,1,79
+Cecil,004-002,U.S. Senator,,REP,John A. Myrick,4,1,3,0,0
+Cecil,004-002,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Cecil,004-002,U.S. Congress,01,REP,"Chris Bruneau, Sr.",45,12,10,3,20
+Cecil,004-002,U.S. Congress,01,REP,Andy Harris,139,29,15,1,94
+Cecil,004-002,U.S. Congress,01,REP,Michael Scott Lemon,21,3,1,0,17
+Cecil,004-002,County Executive,,REP,Danielle Hornberger,100,28,11,2,59
+Cecil,004-002,County Executive,,REP,Adam Streight,113,17,16,2,78
+Cecil,004-002,County Council,001,REP,Bob Meffley,140,24,15,3,98
+Cecil,004-002,County Council,001,REP,Sandra D. Ward,63,19,9,1,34
+Cecil,004-002,County Council,005,REP,Dawn Branch,109,20,14,2,73
+Cecil,004-002,County Council,005,REP,Jackie Gregory,95,22,11,1,61
+Cecil,004-002,Judge Circuit Court,Cecil County Circuit Court 02,REP,Cameron A. Brown,161,35,19,2,105
+Cecil,004-002,REP Delegates,01,REP,Pamela Joyce Craig (Haley),54,10,11,1,32
+Cecil,004-002,REP Delegates,01,REP,Julie Giordano (Trump),113,22,11,2,78
+Cecil,004-002,REP Delegates,01,REP,Danielle Hornberger (Trump),114,30,11,2,71
+Cecil,004-002,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",57,10,13,1,33
+Cecil,004-002,REP Delegates,01,REP,Nate Sansom (Haley),54,9,12,1,32
+Cecil,004-002,REP Delegates,01,REP,Kathy Szeliga (Trump),107,20,10,2,75
+Cecil,004-002,REP Alternates,01,REP,Lauren Arikan (Trump),110,23,11,2,74
+Cecil,004-002,REP Alternates,01,REP,Casi Boyer (Haley),48,9,11,1,27
+Cecil,004-002,REP Alternates,01,REP,Barry Donadio (Trump),112,25,11,2,74
+Cecil,004-002,REP Alternates,01,REP,Jeffery McBride (Trump),118,23,11,2,82
+Cecil,004-002,REP Alternates,01,REP,Lauren Paige Strauss (Haley),52,10,11,1,30
+Cecil,004-002,REP Alternates,01,REP,Marsha W. Swezey (Haley),44,9,10,1,24
+Cecil,004-003,President - Vice Pres,01,REP,Nikki R. Haley,81,18,18,1,44
+Cecil,004-003,President - Vice Pres,01,REP,Donald J. Trump,216,47,34,4,131
+Cecil,004-003,U.S. Senator,,REP,Moe H. Barakat,3,1,0,0,2
+Cecil,004-003,U.S. Senator,,REP,Chris Chaffee,15,4,3,0,8
+Cecil,004-003,U.S. Senator,,REP,Robin Ficker,52,13,3,1,35
+Cecil,004-003,U.S. Senator,,REP,Lorie R. Friend,7,0,4,0,3
+Cecil,004-003,U.S. Senator,,REP,Larry Hogan,208,43,45,3,117
+Cecil,004-003,U.S. Senator,,REP,John A. Myrick,6,2,1,1,2
+Cecil,004-003,U.S. Senator,,REP,Laban Y. Seyoum,1,0,0,0,1
+Cecil,004-003,U.S. Congress,01,REP,"Chris Bruneau, Sr.",80,18,19,1,42
+Cecil,004-003,U.S. Congress,01,REP,Andy Harris,189,44,29,4,112
+Cecil,004-003,U.S. Congress,01,REP,Michael Scott Lemon,20,4,1,0,15
+Cecil,004-003,County Executive,,REP,Danielle Hornberger,134,31,18,0,85
+Cecil,004-003,County Executive,,REP,Adam Streight,175,36,39,5,95
+Cecil,004-003,County Council,001,REP,Bob Meffley,211,51,43,3,114
+Cecil,004-003,County Council,001,REP,Sandra D. Ward,87,16,11,1,59
+Cecil,004-003,County Council,005,REP,Dawn Branch,165,31,36,4,94
+Cecil,004-003,County Council,005,REP,Jackie Gregory,130,36,19,0,75
+Cecil,004-003,Judge Circuit Court,Cecil County Circuit Court 02,REP,Cameron A. Brown,226,53,42,3,128
+Cecil,004-003,REP Delegates,01,REP,Pamela Joyce Craig (Haley),85,24,16,1,44
+Cecil,004-003,REP Delegates,01,REP,Julie Giordano (Trump),168,35,28,3,102
+Cecil,004-003,REP Delegates,01,REP,Danielle Hornberger (Trump),146,35,22,0,89
+Cecil,004-003,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",80,20,17,1,42
+Cecil,004-003,REP Delegates,01,REP,Nate Sansom (Haley),68,18,12,2,36
+Cecil,004-003,REP Delegates,01,REP,Kathy Szeliga (Trump),154,34,24,2,94
+Cecil,004-003,REP Alternates,01,REP,Lauren Arikan (Trump),156,34,29,2,91
+Cecil,004-003,REP Alternates,01,REP,Casi Boyer (Haley),79,20,15,2,42
+Cecil,004-003,REP Alternates,01,REP,Barry Donadio (Trump),149,30,26,2,91
+Cecil,004-003,REP Alternates,01,REP,Jeffery McBride (Trump),158,36,26,3,93
+Cecil,004-003,REP Alternates,01,REP,Lauren Paige Strauss (Haley),74,22,13,1,38
+Cecil,004-003,REP Alternates,01,REP,Marsha W. Swezey (Haley),65,19,12,1,33
+Cecil,005-001,President - Vice Pres,01,REP,Nikki R. Haley,22,3,11,1,7
+Cecil,005-001,President - Vice Pres,01,REP,Donald J. Trump,167,45,40,2,80
+Cecil,005-001,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Cecil,005-001,U.S. Senator,,REP,Chris Chaffee,6,2,3,0,1
+Cecil,005-001,U.S. Senator,,REP,Robin Ficker,68,22,13,0,33
+Cecil,005-001,U.S. Senator,,REP,Lorie R. Friend,6,2,4,0,0
+Cecil,005-001,U.S. Senator,,REP,Larry Hogan,102,22,29,3,48
+Cecil,005-001,U.S. Senator,,REP,John A. Myrick,3,1,1,0,1
+Cecil,005-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Cecil,005-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",27,9,7,0,11
+Cecil,005-001,U.S. Congress,01,REP,Andy Harris,148,38,39,3,68
+Cecil,005-001,U.S. Congress,01,REP,Michael Scott Lemon,8,2,5,0,1
+Cecil,005-001,County Executive,,REP,Danielle Hornberger,114,32,33,1,48
+Cecil,005-001,County Executive,,REP,Adam Streight,74,18,19,2,35
+Cecil,005-001,County Council,001,REP,Bob Meffley,121,35,39,2,45
+Cecil,005-001,County Council,001,REP,Sandra D. Ward,57,13,9,1,34
+Cecil,005-001,County Council,005,REP,Dawn Branch,67,14,20,3,30
+Cecil,005-001,County Council,005,REP,Jackie Gregory,112,35,26,0,51
+Cecil,005-001,Judge Circuit Court,Cecil County Circuit Court 02,REP,Cameron A. Brown,155,43,41,3,68
+Cecil,005-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),31,9,13,1,8
+Cecil,005-001,REP Delegates,01,REP,Julie Giordano (Trump),133,32,32,2,67
+Cecil,005-001,REP Delegates,01,REP,Danielle Hornberger (Trump),127,36,34,2,55
+Cecil,005-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",31,7,15,1,8
+Cecil,005-001,REP Delegates,01,REP,Nate Sansom (Haley),22,4,11,1,6
+Cecil,005-001,REP Delegates,01,REP,Kathy Szeliga (Trump),136,38,31,2,65
+Cecil,005-001,REP Alternates,01,REP,Lauren Arikan (Trump),144,38,38,2,66
+Cecil,005-001,REP Alternates,01,REP,Casi Boyer (Haley),23,5,12,1,5
+Cecil,005-001,REP Alternates,01,REP,Barry Donadio (Trump),130,34,33,2,61
+Cecil,005-001,REP Alternates,01,REP,Jeffery McBride (Trump),137,37,32,2,66
+Cecil,005-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),23,5,12,1,5
+Cecil,005-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),23,5,9,1,8
+Cecil,005-002,President - Vice Pres,01,REP,Nikki R. Haley,127,16,38,1,72
+Cecil,005-002,President - Vice Pres,01,REP,Donald J. Trump,426,59,65,4,298
+Cecil,005-002,U.S. Senator,,REP,Moe H. Barakat,8,1,2,0,5
+Cecil,005-002,U.S. Senator,,REP,Chris Chaffee,16,1,3,0,12
+Cecil,005-002,U.S. Senator,,REP,Robin Ficker,132,24,13,0,95
+Cecil,005-002,U.S. Senator,,REP,Lorie R. Friend,13,1,6,0,6
+Cecil,005-002,U.S. Senator,,REP,Larry Hogan,353,46,73,3,231
+Cecil,005-002,U.S. Senator,,REP,John A. Myrick,20,3,5,1,11
+Cecil,005-002,U.S. Senator,,REP,Laban Y. Seyoum,2,0,1,0,1
+Cecil,005-002,U.S. Congress,01,REP,"Chris Bruneau, Sr.",124,19,25,1,79
+Cecil,005-002,U.S. Congress,01,REP,Andy Harris,346,49,57,2,238
+Cecil,005-002,U.S. Congress,01,REP,Michael Scott Lemon,40,1,14,1,24
+Cecil,005-002,County Executive,,REP,Danielle Hornberger,264,35,51,0,178
+Cecil,005-002,County Executive,,REP,Adam Streight,289,39,52,5,193
+Cecil,005-002,County Council,001,REP,Bob Meffley,328,42,63,4,219
+Cecil,005-002,County Council,001,REP,Sandra D. Ward,191,28,22,1,140
+Cecil,005-002,County Council,005,REP,Dawn Branch,277,37,55,4,181
+Cecil,005-002,County Council,005,REP,Jackie Gregory,246,36,35,1,174
+Cecil,005-002,Judge Circuit Court,Cecil County Circuit Court 02,REP,Cameron A. Brown,416,59,64,4,289
+Cecil,005-002,REP Delegates,01,REP,Pamela Joyce Craig (Haley),130,18,35,1,76
+Cecil,005-002,REP Delegates,01,REP,Julie Giordano (Trump),326,47,51,2,226
+Cecil,005-002,REP Delegates,01,REP,Danielle Hornberger (Trump),296,42,55,0,199
+Cecil,005-002,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",118,13,35,1,69
+Cecil,005-002,REP Delegates,01,REP,Nate Sansom (Haley),100,12,33,1,54
+Cecil,005-002,REP Delegates,01,REP,Kathy Szeliga (Trump),312,49,46,0,217
+Cecil,005-002,REP Alternates,01,REP,Lauren Arikan (Trump),335,50,53,0,232
+Cecil,005-002,REP Alternates,01,REP,Casi Boyer (Haley),102,15,31,0,56
+Cecil,005-002,REP Alternates,01,REP,Barry Donadio (Trump),297,48,48,1,200
+Cecil,005-002,REP Alternates,01,REP,Jeffery McBride (Trump),328,50,49,1,228
+Cecil,005-002,REP Alternates,01,REP,Lauren Paige Strauss (Haley),102,10,28,1,63
+Cecil,005-002,REP Alternates,01,REP,Marsha W. Swezey (Haley),92,9,29,0,54
+Cecil,005-003,President - Vice Pres,01,REP,Nikki R. Haley,363,61,128,7,167
+Cecil,005-003,President - Vice Pres,01,REP,Donald J. Trump,888,187,127,5,569
+Cecil,005-003,U.S. Senator,,REP,Moe H. Barakat,17,4,4,0,9
+Cecil,005-003,U.S. Senator,,REP,Chris Chaffee,42,10,5,1,26
+Cecil,005-003,U.S. Senator,,REP,Robin Ficker,301,73,23,3,202
+Cecil,005-003,U.S. Senator,,REP,Lorie R. Friend,29,2,6,0,21
+Cecil,005-003,U.S. Senator,,REP,Larry Hogan,818,149,215,9,445
+Cecil,005-003,U.S. Senator,,REP,John A. Myrick,23,2,9,0,12
+Cecil,005-003,U.S. Senator,,REP,Laban Y. Seyoum,4,1,0,1,2
+Cecil,005-003,U.S. Congress,01,REP,"Chris Bruneau, Sr.",320,63,90,7,160
+Cecil,005-003,U.S. Congress,01,REP,Andy Harris,743,161,111,5,466
+Cecil,005-003,U.S. Congress,01,REP,Michael Scott Lemon,127,14,33,2,78
+Cecil,005-003,County Executive,,REP,Danielle Hornberger,568,137,96,2,333
+Cecil,005-003,County Executive,,REP,Adam Streight,714,111,177,13,413
+Cecil,005-003,County Council,001,REP,Bob Meffley,876,169,198,10,499
+Cecil,005-003,County Council,001,REP,Sandra D. Ward,354,70,55,4,225
+Cecil,005-003,County Council,005,REP,Dawn Branch,636,102,157,12,365
+Cecil,005-003,County Council,005,REP,Jackie Gregory,595,134,98,3,360
+Cecil,005-003,Judge Circuit Court,Cecil County Circuit Court 02,REP,Cameron A. Brown,961,190,185,10,576
+Cecil,005-003,REP Delegates,01,REP,Pamela Joyce Craig (Haley),386,69,131,9,177
+Cecil,005-003,REP Delegates,01,REP,Julie Giordano (Trump),666,140,95,5,426
+Cecil,005-003,REP Delegates,01,REP,Danielle Hornberger (Trump),621,146,90,2,383
+Cecil,005-003,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",368,69,118,8,173
+Cecil,005-003,REP Delegates,01,REP,Nate Sansom (Haley),331,60,116,8,147
+Cecil,005-003,REP Delegates,01,REP,Kathy Szeliga (Trump),646,139,93,5,409
+Cecil,005-003,REP Alternates,01,REP,Lauren Arikan (Trump),670,149,97,4,420
+Cecil,005-003,REP Alternates,01,REP,Casi Boyer (Haley),343,63,108,7,165
+Cecil,005-003,REP Alternates,01,REP,Barry Donadio (Trump),636,144,89,5,398
+Cecil,005-003,REP Alternates,01,REP,Jeffery McBride (Trump),678,145,100,5,428
+Cecil,005-003,REP Alternates,01,REP,Lauren Paige Strauss (Haley),337,62,114,7,154
+Cecil,005-003,REP Alternates,01,REP,Marsha W. Swezey (Haley),314,57,106,6,145
+Cecil,005-004,President - Vice Pres,01,REP,Nikki R. Haley,152,25,47,3,77
+Cecil,005-004,President - Vice Pres,01,REP,Donald J. Trump,426,76,43,11,296
+Cecil,005-004,U.S. Senator,,REP,Moe H. Barakat,10,1,3,1,5
+Cecil,005-004,U.S. Senator,,REP,Chris Chaffee,29,8,3,2,16
+Cecil,005-004,U.S. Senator,,REP,Robin Ficker,152,32,14,5,101
+Cecil,005-004,U.S. Senator,,REP,Lorie R. Friend,19,4,5,1,9
+Cecil,005-004,U.S. Senator,,REP,Larry Hogan,347,56,66,5,220
+Cecil,005-004,U.S. Senator,,REP,John A. Myrick,11,0,2,0,9
+Cecil,005-004,U.S. Senator,,REP,Laban Y. Seyoum,2,0,2,0,0
+Cecil,005-004,U.S. Congress,01,REP,"Chris Bruneau, Sr.",131,24,17,0,90
+Cecil,005-004,U.S. Congress,01,REP,Andy Harris,358,64,58,10,226
+Cecil,005-004,U.S. Congress,01,REP,Michael Scott Lemon,66,11,13,3,39
+Cecil,005-004,County Executive,,REP,Danielle Hornberger,252,56,35,7,154
+Cecil,005-004,County Executive,,REP,Adam Streight,331,47,59,7,218
+Cecil,005-004,County Council,001,REP,Bob Meffley,396,76,61,12,247
+Cecil,005-004,County Council,001,REP,Sandra D. Ward,163,21,28,2,112
+Cecil,005-004,County Council,005,REP,Dawn Branch,306,41,57,6,202
+Cecil,005-004,County Council,005,REP,Jackie Gregory,251,59,31,6,155
+Cecil,005-004,Judge Circuit Court,Cecil County Circuit Court 02,REP,Cameron A. Brown,461,87,69,11,294
+Cecil,005-004,REP Delegates,01,REP,Pamela Joyce Craig (Haley),173,32,48,3,90
+Cecil,005-004,REP Delegates,01,REP,Julie Giordano (Trump),321,59,35,9,218
+Cecil,005-004,REP Delegates,01,REP,Danielle Hornberger (Trump),271,55,36,9,171
+Cecil,005-004,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",154,27,40,3,84
+Cecil,005-004,REP Delegates,01,REP,Nate Sansom (Haley),142,26,38,2,76
+Cecil,005-004,REP Delegates,01,REP,Kathy Szeliga (Trump),304,55,38,6,205
+Cecil,005-004,REP Alternates,01,REP,Lauren Arikan (Trump),306,57,40,9,200
+Cecil,005-004,REP Alternates,01,REP,Casi Boyer (Haley),142,27,40,2,73
+Cecil,005-004,REP Alternates,01,REP,Barry Donadio (Trump),294,58,34,8,194
+Cecil,005-004,REP Alternates,01,REP,Jeffery McBride (Trump),318,58,36,10,214
+Cecil,005-004,REP Alternates,01,REP,Lauren Paige Strauss (Haley),142,26,39,2,75
+Cecil,005-004,REP Alternates,01,REP,Marsha W. Swezey (Haley),137,26,39,2,70
+Cecil,005-005,President - Vice Pres,01,REP,Nikki R. Haley,156,22,46,3,85
+Cecil,005-005,President - Vice Pres,01,REP,Donald J. Trump,626,103,96,6,421
+Cecil,005-005,U.S. Senator,,REP,Moe H. Barakat,8,0,2,0,6
+Cecil,005-005,U.S. Senator,,REP,Chris Chaffee,35,7,5,0,23
+Cecil,005-005,U.S. Senator,,REP,Robin Ficker,206,43,21,2,140
+Cecil,005-005,U.S. Senator,,REP,Lorie R. Friend,30,1,6,0,23
+Cecil,005-005,U.S. Senator,,REP,Larry Hogan,467,72,107,6,282
+Cecil,005-005,U.S. Senator,,REP,John A. Myrick,17,2,3,0,12
+Cecil,005-005,U.S. Senator,,REP,Laban Y. Seyoum,2,1,0,1,0
+Cecil,005-005,U.S. Congress,01,REP,"Chris Bruneau, Sr.",162,26,35,4,97
+Cecil,005-005,U.S. Congress,01,REP,Andy Harris,504,89,89,3,323
+Cecil,005-005,U.S. Congress,01,REP,Michael Scott Lemon,87,10,15,2,60
+Cecil,005-005,County Executive,,REP,Danielle Hornberger,342,66,55,1,220
+Cecil,005-005,County Executive,,REP,Adam Streight,450,62,87,9,292
+Cecil,005-005,County Council,001,REP,Bob Meffley,478,81,86,7,304
+Cecil,005-005,County Council,001,REP,Sandra D. Ward,269,45,46,3,175
+Cecil,005-005,County Council,005,REP,Dawn Branch,405,53,78,7,267
+Cecil,005-005,County Council,005,REP,Jackie Gregory,352,69,55,3,225
+Cecil,005-005,Judge Circuit Court,Cecil County Circuit Court 02,REP,Cameron A. Brown,588,96,97,8,387
+Cecil,005-005,REP Delegates,01,REP,Pamela Joyce Craig (Haley),177,31,56,3,87
+Cecil,005-005,REP Delegates,01,REP,Julie Giordano (Trump),477,80,75,4,318
+Cecil,005-005,REP Delegates,01,REP,Danielle Hornberger (Trump),393,75,63,1,254
+Cecil,005-005,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",170,24,50,3,93
+Cecil,005-005,REP Delegates,01,REP,Nate Sansom (Haley),137,20,45,3,69
+Cecil,005-005,REP Delegates,01,REP,Kathy Szeliga (Trump),445,76,72,2,295
+Cecil,005-005,REP Alternates,01,REP,Lauren Arikan (Trump),476,78,77,2,319
+Cecil,005-005,REP Alternates,01,REP,Casi Boyer (Haley),138,20,44,3,71
+Cecil,005-005,REP Alternates,01,REP,Barry Donadio (Trump),435,75,72,3,285
+Cecil,005-005,REP Alternates,01,REP,Jeffery McBride (Trump),483,85,78,3,317
+Cecil,005-005,REP Alternates,01,REP,Lauren Paige Strauss (Haley),139,20,43,3,73
+Cecil,005-005,REP Alternates,01,REP,Marsha W. Swezey (Haley),124,19,42,3,60
+Cecil,005-006,President - Vice Pres,01,REP,Nikki R. Haley,43,8,17,0,18
+Cecil,005-006,President - Vice Pres,01,REP,Donald J. Trump,148,37,20,2,89
+Cecil,005-006,U.S. Senator,,REP,Moe H. Barakat,1,1,0,0,0
+Cecil,005-006,U.S. Senator,,REP,Chris Chaffee,13,2,1,0,10
+Cecil,005-006,U.S. Senator,,REP,Robin Ficker,40,12,0,0,28
+Cecil,005-006,U.S. Senator,,REP,Lorie R. Friend,4,1,0,0,3
+Cecil,005-006,U.S. Senator,,REP,Larry Hogan,119,25,32,2,60
+Cecil,005-006,U.S. Senator,,REP,John A. Myrick,6,0,2,0,4
+Cecil,005-006,U.S. Senator,,REP,Laban Y. Seyoum,2,0,1,0,1
+Cecil,005-006,U.S. Congress,01,REP,"Chris Bruneau, Sr.",51,15,7,2,27
+Cecil,005-006,U.S. Congress,01,REP,Andy Harris,113,23,24,0,66
+Cecil,005-006,U.S. Congress,01,REP,Michael Scott Lemon,22,6,4,0,12
+Cecil,005-006,County Executive,,REP,Danielle Hornberger,83,15,19,0,49
+Cecil,005-006,County Executive,,REP,Adam Streight,110,30,19,2,59
+Cecil,005-006,County Council,001,REP,Bob Meffley,140,36,29,2,73
+Cecil,005-006,County Council,001,REP,Sandra D. Ward,46,6,8,0,32
+Cecil,005-006,County Council,005,REP,Dawn Branch,100,29,17,2,52
+Cecil,005-006,County Council,005,REP,Jackie Gregory,88,16,20,0,52
+Cecil,005-006,Judge Circuit Court,Cecil County Circuit Court 02,REP,Cameron A. Brown,154,32,28,1,93
+Cecil,005-006,REP Delegates,01,REP,Pamela Joyce Craig (Haley),45,12,16,0,17
+Cecil,005-006,REP Delegates,01,REP,Julie Giordano (Trump),112,23,14,1,74
+Cecil,005-006,REP Delegates,01,REP,Danielle Hornberger (Trump),86,17,15,1,53
+Cecil,005-006,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",57,15,17,0,25
+Cecil,005-006,REP Delegates,01,REP,Nate Sansom (Haley),39,7,13,0,19
+Cecil,005-006,REP Delegates,01,REP,Kathy Szeliga (Trump),99,23,11,1,64
+Cecil,005-006,REP Alternates,01,REP,Lauren Arikan (Trump),104,25,12,1,66
+Cecil,005-006,REP Alternates,01,REP,Casi Boyer (Haley),48,13,15,0,20
+Cecil,005-006,REP Alternates,01,REP,Barry Donadio (Trump),97,25,10,1,61
+Cecil,005-006,REP Alternates,01,REP,Jeffery McBride (Trump),109,25,15,1,68
+Cecil,005-006,REP Alternates,01,REP,Lauren Paige Strauss (Haley),42,9,14,0,19
+Cecil,005-006,REP Alternates,01,REP,Marsha W. Swezey (Haley),39,8,14,0,17
+Cecil,006-001,President - Vice Pres,01,REP,Nikki R. Haley,147,44,35,3,65
+Cecil,006-001,President - Vice Pres,01,REP,Donald J. Trump,683,169,82,6,426
+Cecil,006-001,U.S. Senator,,REP,Moe H. Barakat,9,3,1,0,5
+Cecil,006-001,U.S. Senator,,REP,Chris Chaffee,34,11,0,1,22
+Cecil,006-001,U.S. Senator,,REP,Robin Ficker,261,76,16,2,167
+Cecil,006-001,U.S. Senator,,REP,Lorie R. Friend,19,2,2,0,15
+Cecil,006-001,U.S. Senator,,REP,Larry Hogan,471,110,99,5,257
+Cecil,006-001,U.S. Senator,,REP,John A. Myrick,11,3,1,1,6
+Cecil,006-001,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Cecil,006-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",178,57,26,3,92
+Cecil,006-001,U.S. Congress,01,REP,Andy Harris,554,129,71,6,348
+Cecil,006-001,U.S. Congress,01,REP,Michael Scott Lemon,61,17,14,0,30
+Cecil,006-001,County Executive,,REP,Danielle Hornberger,350,89,47,5,209
+Cecil,006-001,County Executive,,REP,Adam Streight,497,127,79,4,287
+Cecil,006-001,County Council,001,REP,Bob Meffley,542,152,78,7,305
+Cecil,006-001,County Council,001,REP,Sandra D. Ward,262,59,38,2,163
+Cecil,006-001,County Council,005,REP,Dawn Branch,415,105,66,4,240
+Cecil,006-001,County Council,005,REP,Jackie Gregory,393,104,47,5,237
+Cecil,006-001,Judge Circuit Court,Cecil County Circuit Court 02,REP,Cameron A. Brown,627,156,89,6,376
+Cecil,006-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),179,53,40,1,85
+Cecil,006-001,REP Delegates,01,REP,Julie Giordano (Trump),522,136,71,4,311
+Cecil,006-001,REP Delegates,01,REP,Danielle Hornberger (Trump),415,106,53,4,252
+Cecil,006-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",149,49,39,2,59
+Cecil,006-001,REP Delegates,01,REP,Nate Sansom (Haley),129,37,35,2,55
+Cecil,006-001,REP Delegates,01,REP,Kathy Szeliga (Trump),499,123,71,4,301
+Cecil,006-001,REP Alternates,01,REP,Lauren Arikan (Trump),521,130,67,4,320
+Cecil,006-001,REP Alternates,01,REP,Casi Boyer (Haley),137,37,35,2,63
+Cecil,006-001,REP Alternates,01,REP,Barry Donadio (Trump),469,121,67,3,278
+Cecil,006-001,REP Alternates,01,REP,Jeffery McBride (Trump),494,126,63,4,301
+Cecil,006-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),137,41,35,2,59
+Cecil,006-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),124,39,35,2,48
+Cecil,006-002,President - Vice Pres,01,REP,Nikki R. Haley,85,16,18,3,48
+Cecil,006-002,President - Vice Pres,01,REP,Donald J. Trump,555,158,67,5,325
+Cecil,006-002,U.S. Senator,,REP,Moe H. Barakat,7,1,0,0,6
+Cecil,006-002,U.S. Senator,,REP,Chris Chaffee,23,6,4,0,13
+Cecil,006-002,U.S. Senator,,REP,Robin Ficker,219,72,17,3,127
+Cecil,006-002,U.S. Senator,,REP,Lorie R. Friend,4,2,0,0,2
+Cecil,006-002,U.S. Senator,,REP,Larry Hogan,368,91,61,5,211
+Cecil,006-002,U.S. Senator,,REP,John A. Myrick,13,2,2,0,9
+Cecil,006-002,U.S. Senator,,REP,Laban Y. Seyoum,3,0,1,0,2
+Cecil,006-002,U.S. Congress,01,REP,"Chris Bruneau, Sr.",125,35,16,2,72
+Cecil,006-002,U.S. Congress,01,REP,Andy Harris,448,128,55,4,261
+Cecil,006-002,U.S. Congress,01,REP,Michael Scott Lemon,50,9,8,2,31
+Cecil,006-002,County Executive,,REP,Danielle Hornberger,330,102,41,1,186
+Cecil,006-002,County Executive,,REP,Adam Streight,322,74,48,7,193
+Cecil,006-002,County Council,001,REP,Bob Meffley,407,99,49,7,252
+Cecil,006-002,County Council,001,REP,Sandra D. Ward,194,68,22,1,103
+Cecil,006-002,County Council,005,REP,Dawn Branch,309,82,41,7,179
+Cecil,006-002,County Council,005,REP,Jackie Gregory,303,89,31,1,182
+Cecil,006-002,Judge Circuit Court,Cecil County Circuit Court 02,REP,Cameron A. Brown,494,145,56,5,288
+Cecil,006-002,REP Delegates,01,REP,Pamela Joyce Craig (Haley),108,30,14,2,62
+Cecil,006-002,REP Delegates,01,REP,Julie Giordano (Trump),432,119,52,3,258
+Cecil,006-002,REP Delegates,01,REP,Danielle Hornberger (Trump),371,109,46,2,214
+Cecil,006-002,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",98,27,13,1,57
+Cecil,006-002,REP Delegates,01,REP,Nate Sansom (Haley),78,17,15,2,44
+Cecil,006-002,REP Delegates,01,REP,Kathy Szeliga (Trump),408,127,47,4,230
+Cecil,006-002,REP Alternates,01,REP,Lauren Arikan (Trump),431,125,46,4,256
+Cecil,006-002,REP Alternates,01,REP,Casi Boyer (Haley),80,16,16,1,47
+Cecil,006-002,REP Alternates,01,REP,Barry Donadio (Trump),398,123,45,3,227
+Cecil,006-002,REP Alternates,01,REP,Jeffery McBride (Trump),418,121,43,4,250
+Cecil,006-002,REP Alternates,01,REP,Lauren Paige Strauss (Haley),87,20,14,2,51
+Cecil,006-002,REP Alternates,01,REP,Marsha W. Swezey (Haley),65,15,13,1,36
+Cecil,006-003,President - Vice Pres,01,REP,Nikki R. Haley,53,6,12,0,35
+Cecil,006-003,President - Vice Pres,01,REP,Donald J. Trump,309,54,21,3,231
+Cecil,006-003,U.S. Senator,,REP,Moe H. Barakat,5,0,0,0,5
+Cecil,006-003,U.S. Senator,,REP,Chris Chaffee,18,1,2,0,15
+Cecil,006-003,U.S. Senator,,REP,Robin Ficker,132,24,9,0,99
+Cecil,006-003,U.S. Senator,,REP,Lorie R. Friend,5,0,0,0,5
+Cecil,006-003,U.S. Senator,,REP,Larry Hogan,175,30,21,1,123
+Cecil,006-003,U.S. Senator,,REP,John A. Myrick,11,3,0,0,8
+Cecil,006-003,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Cecil,006-003,U.S. Congress,01,REP,"Chris Bruneau, Sr.",65,19,10,0,36
+Cecil,006-003,U.S. Congress,01,REP,Andy Harris,260,35,16,3,206
+Cecil,006-003,U.S. Congress,01,REP,Michael Scott Lemon,17,2,1,0,14
+Cecil,006-003,County Executive,,REP,Danielle Hornberger,201,28,11,3,159
+Cecil,006-003,County Executive,,REP,Adam Streight,158,32,21,0,105
+Cecil,006-003,County Council,001,REP,Bob Meffley,188,30,18,0,140
+Cecil,006-003,County Council,001,REP,Sandra D. Ward,155,25,12,3,115
+Cecil,006-003,County Council,005,REP,Dawn Branch,133,26,18,0,89
+Cecil,006-003,County Council,005,REP,Jackie Gregory,215,32,14,3,166
+Cecil,006-003,Judge Circuit Court,Cecil County Circuit Court 02,REP,Cameron A. Brown,250,50,17,1,182
+Cecil,006-003,REP Delegates,01,REP,Pamela Joyce Craig (Haley),61,10,13,0,38
+Cecil,006-003,REP Delegates,01,REP,Julie Giordano (Trump),221,36,17,3,165
+Cecil,006-003,REP Delegates,01,REP,Danielle Hornberger (Trump),215,30,13,3,169
+Cecil,006-003,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",51,6,10,0,35
+Cecil,006-003,REP Delegates,01,REP,Nate Sansom (Haley),46,7,9,0,30
+Cecil,006-003,REP Delegates,01,REP,Kathy Szeliga (Trump),222,40,18,3,161
+Cecil,006-003,REP Alternates,01,REP,Lauren Arikan (Trump),238,41,16,3,178
+Cecil,006-003,REP Alternates,01,REP,Casi Boyer (Haley),49,10,11,0,28
+Cecil,006-003,REP Alternates,01,REP,Barry Donadio (Trump),218,36,20,3,159
+Cecil,006-003,REP Alternates,01,REP,Jeffery McBride (Trump),210,34,16,3,157
+Cecil,006-003,REP Alternates,01,REP,Lauren Paige Strauss (Haley),41,8,8,0,25
+Cecil,006-003,REP Alternates,01,REP,Marsha W. Swezey (Haley),42,5,9,0,28
+Cecil,006-004,President - Vice Pres,01,REP,Nikki R. Haley,24,5,12,1,6
+Cecil,006-004,President - Vice Pres,01,REP,Donald J. Trump,82,15,10,2,55
+Cecil,006-004,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Cecil,006-004,U.S. Senator,,REP,Chris Chaffee,1,0,1,0,0
+Cecil,006-004,U.S. Senator,,REP,Robin Ficker,27,5,2,0,20
+Cecil,006-004,U.S. Senator,,REP,Lorie R. Friend,0,0,0,0,0
+Cecil,006-004,U.S. Senator,,REP,Larry Hogan,76,16,16,3,41
+Cecil,006-004,U.S. Senator,,REP,John A. Myrick,1,0,0,0,1
+Cecil,006-004,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Cecil,006-004,U.S. Congress,01,REP,"Chris Bruneau, Sr.",23,7,8,1,7
+Cecil,006-004,U.S. Congress,01,REP,Andy Harris,68,10,7,2,49
+Cecil,006-004,U.S. Congress,01,REP,Michael Scott Lemon,7,3,2,0,2
+Cecil,006-004,County Executive,,REP,Danielle Hornberger,58,8,10,2,38
+Cecil,006-004,County Executive,,REP,Adam Streight,46,12,9,1,24
+Cecil,006-004,County Council,001,REP,Bob Meffley,67,16,16,2,33
+Cecil,006-004,County Council,001,REP,Sandra D. Ward,29,4,2,1,22
+Cecil,006-004,County Council,005,REP,Dawn Branch,42,13,11,1,17
+Cecil,006-004,County Council,005,REP,Jackie Gregory,54,8,8,1,37
+Cecil,006-004,Judge Circuit Court,Cecil County Circuit Court 02,REP,Cameron A. Brown,81,16,12,1,52
+Cecil,006-004,REP Delegates,01,REP,Pamela Joyce Craig (Haley),26,7,9,1,9
+Cecil,006-004,REP Delegates,01,REP,Julie Giordano (Trump),52,12,6,1,33
+Cecil,006-004,REP Delegates,01,REP,Danielle Hornberger (Trump),57,9,5,2,41
+Cecil,006-004,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",24,6,11,0,7
+Cecil,006-004,REP Delegates,01,REP,Nate Sansom (Haley),22,6,8,0,8
+Cecil,006-004,REP Delegates,01,REP,Kathy Szeliga (Trump),45,12,4,1,28
+Cecil,006-004,REP Alternates,01,REP,Lauren Arikan (Trump),56,13,4,2,37
+Cecil,006-004,REP Alternates,01,REP,Casi Boyer (Haley),22,6,9,0,7
+Cecil,006-004,REP Alternates,01,REP,Barry Donadio (Trump),47,9,5,1,32
+Cecil,006-004,REP Alternates,01,REP,Jeffery McBride (Trump),50,11,7,1,31
+Cecil,006-004,REP Alternates,01,REP,Lauren Paige Strauss (Haley),22,7,9,0,6
+Cecil,006-004,REP Alternates,01,REP,Marsha W. Swezey (Haley),20,5,9,0,6
+Cecil,007-001,President - Vice Pres,01,REP,Nikki R. Haley,143,19,50,3,71
+Cecil,007-001,President - Vice Pres,01,REP,Donald J. Trump,604,134,85,9,376
+Cecil,007-001,U.S. Senator,,REP,Moe H. Barakat,9,2,3,0,4
+Cecil,007-001,U.S. Senator,,REP,Chris Chaffee,28,2,5,0,21
+Cecil,007-001,U.S. Senator,,REP,Robin Ficker,217,49,22,1,145
+Cecil,007-001,U.S. Senator,,REP,Lorie R. Friend,10,2,1,0,7
+Cecil,007-001,U.S. Senator,,REP,Larry Hogan,445,88,98,10,249
+Cecil,007-001,U.S. Senator,,REP,John A. Myrick,14,5,1,0,8
+Cecil,007-001,U.S. Senator,,REP,Laban Y. Seyoum,4,1,0,0,3
+Cecil,007-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",159,31,32,2,94
+Cecil,007-001,U.S. Congress,01,REP,Andy Harris,493,108,75,7,303
+Cecil,007-001,U.S. Congress,01,REP,Michael Scott Lemon,57,10,11,1,35
+Cecil,007-001,County Executive,,REP,Danielle Hornberger,406,93,57,7,249
+Cecil,007-001,County Executive,,REP,Adam Streight,341,59,76,5,201
+Cecil,007-001,County Council,001,REP,Bob Meffley,407,91,79,7,230
+Cecil,007-001,County Council,001,REP,Sandra D. Ward,289,51,40,3,195
+Cecil,007-001,County Council,005,REP,Dawn Branch,326,59,68,6,193
+Cecil,007-001,County Council,005,REP,Jackie Gregory,390,91,54,6,239
+Cecil,007-001,Judge Circuit Court,Cecil County Circuit Court 02,REP,Cameron A. Brown,540,115,95,6,324
+Cecil,007-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),169,28,51,3,87
+Cecil,007-001,REP Delegates,01,REP,Julie Giordano (Trump),465,105,70,4,286
+Cecil,007-001,REP Delegates,01,REP,Danielle Hornberger (Trump),445,98,72,7,268
+Cecil,007-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",148,25,46,2,75
+Cecil,007-001,REP Delegates,01,REP,Nate Sansom (Haley),141,23,46,2,70
+Cecil,007-001,REP Delegates,01,REP,Kathy Szeliga (Trump),463,106,72,5,280
+Cecil,007-001,REP Alternates,01,REP,Lauren Arikan (Trump),467,109,74,6,278
+Cecil,007-001,REP Alternates,01,REP,Casi Boyer (Haley),139,22,45,2,70
+Cecil,007-001,REP Alternates,01,REP,Barry Donadio (Trump),440,107,69,5,259
+Cecil,007-001,REP Alternates,01,REP,Jeffery McBride (Trump),466,109,74,6,277
+Cecil,007-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),135,20,46,2,67
+Cecil,007-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),123,19,40,2,62
+Cecil,007-002,President - Vice Pres,01,REP,Nikki R. Haley,150,16,32,6,96
+Cecil,007-002,President - Vice Pres,01,REP,Donald J. Trump,523,38,74,11,400
+Cecil,007-002,U.S. Senator,,REP,Moe H. Barakat,17,0,5,1,11
+Cecil,007-002,U.S. Senator,,REP,Chris Chaffee,21,0,3,0,18
+Cecil,007-002,U.S. Senator,,REP,Robin Ficker,172,18,14,4,136
+Cecil,007-002,U.S. Senator,,REP,Lorie R. Friend,13,0,1,0,12
+Cecil,007-002,U.S. Senator,,REP,Larry Hogan,426,33,75,11,307
+Cecil,007-002,U.S. Senator,,REP,John A. Myrick,11,1,4,0,6
+Cecil,007-002,U.S. Senator,,REP,Laban Y. Seyoum,6,2,3,0,1
+Cecil,007-002,U.S. Congress,01,REP,"Chris Bruneau, Sr.",159,17,26,5,111
+Cecil,007-002,U.S. Congress,01,REP,Andy Harris,428,32,62,10,324
+Cecil,007-002,U.S. Congress,01,REP,Michael Scott Lemon,63,5,13,1,44
+Cecil,007-002,County Executive,,REP,Danielle Hornberger,311,26,47,9,229
+Cecil,007-002,County Executive,,REP,Adam Streight,373,29,64,9,271
+Cecil,007-002,County Council,001,REP,Bob Meffley,458,39,73,13,333
+Cecil,007-002,County Council,001,REP,Sandra D. Ward,182,15,28,4,135
+Cecil,007-002,County Council,005,REP,Dawn Branch,340,28,67,7,238
+Cecil,007-002,County Council,005,REP,Jackie Gregory,306,27,32,9,238
+Cecil,007-002,Judge Circuit Court,Cecil County Circuit Court 02,REP,Cameron A. Brown,504,44,76,12,372
+Cecil,007-002,REP Delegates,01,REP,Pamela Joyce Craig (Haley),170,18,34,7,111
+Cecil,007-002,REP Delegates,01,REP,Julie Giordano (Trump),384,31,64,9,280
+Cecil,007-002,REP Delegates,01,REP,Danielle Hornberger (Trump),346,28,50,8,260
+Cecil,007-002,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",142,15,34,5,88
+Cecil,007-002,REP Delegates,01,REP,Nate Sansom (Haley),134,13,34,5,82
+Cecil,007-002,REP Delegates,01,REP,Kathy Szeliga (Trump),373,31,61,6,275
+Cecil,007-002,REP Alternates,01,REP,Lauren Arikan (Trump),397,31,58,8,300
+Cecil,007-002,REP Alternates,01,REP,Casi Boyer (Haley),147,18,36,6,87
+Cecil,007-002,REP Alternates,01,REP,Barry Donadio (Trump),339,30,55,7,247
+Cecil,007-002,REP Alternates,01,REP,Jeffery McBride (Trump),375,29,57,8,281
+Cecil,007-002,REP Alternates,01,REP,Lauren Paige Strauss (Haley),139,16,31,4,88
+Cecil,007-002,REP Alternates,01,REP,Marsha W. Swezey (Haley),127,15,30,4,78
+Cecil,007-003,President - Vice Pres,01,REP,Nikki R. Haley,14,5,5,0,4
+Cecil,007-003,President - Vice Pres,01,REP,Donald J. Trump,115,25,14,2,74
+Cecil,007-003,U.S. Senator,,REP,Moe H. Barakat,0,0,0,0,0
+Cecil,007-003,U.S. Senator,,REP,Chris Chaffee,8,3,0,0,5
+Cecil,007-003,U.S. Senator,,REP,Robin Ficker,56,15,7,2,32
+Cecil,007-003,U.S. Senator,,REP,Lorie R. Friend,2,1,0,0,1
+Cecil,007-003,U.S. Senator,,REP,Larry Hogan,61,12,13,0,36
+Cecil,007-003,U.S. Senator,,REP,John A. Myrick,1,0,0,0,1
+Cecil,007-003,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Cecil,007-003,U.S. Congress,01,REP,"Chris Bruneau, Sr.",15,2,6,0,7
+Cecil,007-003,U.S. Congress,01,REP,Andy Harris,105,26,12,2,65
+Cecil,007-003,U.S. Congress,01,REP,Michael Scott Lemon,5,2,0,0,3
+Cecil,007-003,County Executive,,REP,Danielle Hornberger,84,21,10,2,51
+Cecil,007-003,County Executive,,REP,Adam Streight,47,11,9,0,27
+Cecil,007-003,County Council,001,REP,Bob Meffley,68,20,12,0,36
+Cecil,007-003,County Council,001,REP,Sandra D. Ward,56,10,6,2,38
+Cecil,007-003,County Council,005,REP,Dawn Branch,46,14,8,1,23
+Cecil,007-003,County Council,005,REP,Jackie Gregory,79,17,11,1,50
+Cecil,007-003,Judge Circuit Court,Cecil County Circuit Court 02,REP,Cameron A. Brown,97,22,15,1,59
+Cecil,007-003,REP Delegates,01,REP,Pamela Joyce Craig (Haley),19,5,6,1,7
+Cecil,007-003,REP Delegates,01,REP,Julie Giordano (Trump),92,24,13,1,54
+Cecil,007-003,REP Delegates,01,REP,Danielle Hornberger (Trump),91,22,12,2,55
+Cecil,007-003,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",19,6,6,0,7
+Cecil,007-003,REP Delegates,01,REP,Nate Sansom (Haley),17,4,7,0,6
+Cecil,007-003,REP Delegates,01,REP,Kathy Szeliga (Trump),84,19,12,2,51
+Cecil,007-003,REP Alternates,01,REP,Lauren Arikan (Trump),98,23,14,2,59
+Cecil,007-003,REP Alternates,01,REP,Casi Boyer (Haley),15,4,5,1,5
+Cecil,007-003,REP Alternates,01,REP,Barry Donadio (Trump),86,22,14,1,49
+Cecil,007-003,REP Alternates,01,REP,Jeffery McBride (Trump),92,22,14,2,54
+Cecil,007-003,REP Alternates,01,REP,Lauren Paige Strauss (Haley),14,3,5,0,6
+Cecil,007-003,REP Alternates,01,REP,Marsha W. Swezey (Haley),14,4,5,0,5
+Cecil,007-004,President - Vice Pres,01,REP,Nikki R. Haley,14,2,5,0,7
+Cecil,007-004,President - Vice Pres,01,REP,Donald J. Trump,63,11,5,1,46
+Cecil,007-004,U.S. Senator,,REP,Moe H. Barakat,1,0,0,0,1
+Cecil,007-004,U.S. Senator,,REP,Chris Chaffee,1,1,0,0,0
+Cecil,007-004,U.S. Senator,,REP,Robin Ficker,25,6,1,0,18
+Cecil,007-004,U.S. Senator,,REP,Lorie R. Friend,4,0,0,0,4
+Cecil,007-004,U.S. Senator,,REP,Larry Hogan,40,6,10,0,24
+Cecil,007-004,U.S. Senator,,REP,John A. Myrick,1,0,0,0,1
+Cecil,007-004,U.S. Senator,,REP,Laban Y. Seyoum,0,0,0,0,0
+Cecil,007-004,U.S. Congress,01,REP,"Chris Bruneau, Sr.",18,2,5,0,11
+Cecil,007-004,U.S. Congress,01,REP,Andy Harris,52,12,5,1,34
+Cecil,007-004,U.S. Congress,01,REP,Michael Scott Lemon,7,0,1,0,6
+Cecil,007-004,County Executive,,REP,Danielle Hornberger,33,6,4,1,22
+Cecil,007-004,County Executive,,REP,Adam Streight,46,8,7,0,31
+Cecil,007-004,County Council,001,REP,Bob Meffley,51,9,8,0,34
+Cecil,007-004,County Council,001,REP,Sandra D. Ward,21,3,3,1,14
+Cecil,007-004,County Council,005,REP,Dawn Branch,34,3,6,0,25
+Cecil,007-004,County Council,005,REP,Jackie Gregory,42,9,5,1,27
+Cecil,007-004,Judge Circuit Court,Cecil County Circuit Court 02,REP,Cameron A. Brown,52,8,8,1,35
+Cecil,007-004,REP Delegates,01,REP,Pamela Joyce Craig (Haley),21,2,6,0,13
+Cecil,007-004,REP Delegates,01,REP,Julie Giordano (Trump),50,10,4,0,36
+Cecil,007-004,REP Delegates,01,REP,Danielle Hornberger (Trump),42,7,4,1,30
+Cecil,007-004,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",16,1,5,0,10
+Cecil,007-004,REP Delegates,01,REP,Nate Sansom (Haley),14,3,6,0,5
+Cecil,007-004,REP Delegates,01,REP,Kathy Szeliga (Trump),47,8,4,0,35
+Cecil,007-004,REP Alternates,01,REP,Lauren Arikan (Trump),49,10,3,0,36
+Cecil,007-004,REP Alternates,01,REP,Casi Boyer (Haley),14,2,6,0,6
+Cecil,007-004,REP Alternates,01,REP,Barry Donadio (Trump),43,9,3,0,31
+Cecil,007-004,REP Alternates,01,REP,Jeffery McBride (Trump),45,10,4,1,30
+Cecil,007-004,REP Alternates,01,REP,Lauren Paige Strauss (Haley),15,1,6,0,8
+Cecil,007-004,REP Alternates,01,REP,Marsha W. Swezey (Haley),12,2,6,0,4
+Cecil,008-001,President - Vice Pres,01,REP,Nikki R. Haley,66,15,20,2,29
+Cecil,008-001,President - Vice Pres,01,REP,Donald J. Trump,550,89,75,7,379
+Cecil,008-001,U.S. Senator,,REP,Moe H. Barakat,6,1,1,0,4
+Cecil,008-001,U.S. Senator,,REP,Chris Chaffee,25,10,4,0,11
+Cecil,008-001,U.S. Senator,,REP,Robin Ficker,197,39,10,3,145
+Cecil,008-001,U.S. Senator,,REP,Lorie R. Friend,14,2,5,0,7
+Cecil,008-001,U.S. Senator,,REP,Larry Hogan,332,47,64,6,215
+Cecil,008-001,U.S. Senator,,REP,John A. Myrick,12,3,2,0,7
+Cecil,008-001,U.S. Senator,,REP,Laban Y. Seyoum,3,0,1,0,2
+Cecil,008-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",88,20,17,1,50
+Cecil,008-001,U.S. Congress,01,REP,Andy Harris,464,76,66,6,316
+Cecil,008-001,U.S. Congress,01,REP,Michael Scott Lemon,40,7,8,0,25
+Cecil,008-001,County Executive,,REP,Danielle Hornberger,364,58,55,4,247
+Cecil,008-001,County Executive,,REP,Adam Streight,254,47,40,5,162
+Cecil,008-001,County Council,001,REP,Bob Meffley,323,62,62,5,194
+Cecil,008-001,County Council,001,REP,Sandra D. Ward,253,38,25,2,188
+Cecil,008-001,County Council,005,REP,Dawn Branch,222,39,39,2,142
+Cecil,008-001,County Council,005,REP,Jackie Gregory,369,65,50,6,248
+Cecil,008-001,Judge Circuit Court,Cecil County Circuit Court 02,REP,Cameron A. Brown,444,79,70,7,288
+Cecil,008-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),86,23,18,2,43
+Cecil,008-001,REP Delegates,01,REP,Julie Giordano (Trump),437,70,63,6,298
+Cecil,008-001,REP Delegates,01,REP,Danielle Hornberger (Trump),411,70,61,5,275
+Cecil,008-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",72,18,16,1,37
+Cecil,008-001,REP Delegates,01,REP,Nate Sansom (Haley),66,14,19,1,32
+Cecil,008-001,REP Delegates,01,REP,Kathy Szeliga (Trump),431,70,66,4,291
+Cecil,008-001,REP Alternates,01,REP,Lauren Arikan (Trump),444,66,71,5,302
+Cecil,008-001,REP Alternates,01,REP,Casi Boyer (Haley),63,16,16,1,30
+Cecil,008-001,REP Alternates,01,REP,Barry Donadio (Trump),424,70,64,5,285
+Cecil,008-001,REP Alternates,01,REP,Jeffery McBride (Trump),432,71,64,4,293
+Cecil,008-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),62,14,16,1,31
+Cecil,008-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),55,16,16,1,22
+Cecil,009-001,President - Vice Pres,01,REP,Nikki R. Haley,121,30,27,3,61
+Cecil,009-001,President - Vice Pres,01,REP,Donald J. Trump,505,77,77,4,347
+Cecil,009-001,U.S. Senator,,REP,Moe H. Barakat,4,0,2,0,2
+Cecil,009-001,U.S. Senator,,REP,Chris Chaffee,20,2,4,0,14
+Cecil,009-001,U.S. Senator,,REP,Robin Ficker,176,35,22,0,119
+Cecil,009-001,U.S. Senator,,REP,Lorie R. Friend,9,1,3,0,5
+Cecil,009-001,U.S. Senator,,REP,Larry Hogan,385,60,73,7,245
+Cecil,009-001,U.S. Senator,,REP,John A. Myrick,3,1,1,0,1
+Cecil,009-001,U.S. Senator,,REP,Laban Y. Seyoum,4,3,0,0,1
+Cecil,009-001,U.S. Congress,01,REP,"Chris Bruneau, Sr.",121,28,18,3,72
+Cecil,009-001,U.S. Congress,01,REP,Andy Harris,426,58,70,3,295
+Cecil,009-001,U.S. Congress,01,REP,Michael Scott Lemon,45,11,11,1,22
+Cecil,009-001,County Executive,,REP,Danielle Hornberger,291,41,49,2,199
+Cecil,009-001,County Executive,,REP,Adam Streight,341,64,62,5,210
+Cecil,009-001,County Council,001,REP,Bob Meffley,429,77,84,7,261
+Cecil,009-001,County Council,001,REP,Sandra D. Ward,176,27,20,0,129
+Cecil,009-001,County Council,005,REP,Dawn Branch,302,62,61,5,174
+Cecil,009-001,County Council,005,REP,Jackie Gregory,302,43,41,2,216
+Cecil,009-001,Judge Circuit Court,Cecil County Circuit Court 02,REP,Cameron A. Brown,459,80,82,6,291
+Cecil,009-001,REP Delegates,01,REP,Pamela Joyce Craig (Haley),134,32,32,2,68
+Cecil,009-001,REP Delegates,01,REP,Julie Giordano (Trump),383,62,67,2,252
+Cecil,009-001,REP Delegates,01,REP,Danielle Hornberger (Trump),320,47,50,3,220
+Cecil,009-001,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",125,23,31,2,69
+Cecil,009-001,REP Delegates,01,REP,Nate Sansom (Haley),111,26,29,1,55
+Cecil,009-001,REP Delegates,01,REP,Kathy Szeliga (Trump),361,58,61,1,241
+Cecil,009-001,REP Alternates,01,REP,Lauren Arikan (Trump),361,61,59,1,240
+Cecil,009-001,REP Alternates,01,REP,Casi Boyer (Haley),101,23,26,0,52
+Cecil,009-001,REP Alternates,01,REP,Barry Donadio (Trump),337,56,60,1,220
+Cecil,009-001,REP Alternates,01,REP,Jeffery McBride (Trump),362,60,59,3,240
+Cecil,009-001,REP Alternates,01,REP,Lauren Paige Strauss (Haley),94,24,24,1,45
+Cecil,009-001,REP Alternates,01,REP,Marsha W. Swezey (Haley),85,20,23,1,41
+Cecil,009-002,President - Vice Pres,01,REP,Nikki R. Haley,93,18,28,1,46
+Cecil,009-002,President - Vice Pres,01,REP,Donald J. Trump,313,70,39,2,202
+Cecil,009-002,U.S. Senator,,REP,Moe H. Barakat,6,2,1,0,3
+Cecil,009-002,U.S. Senator,,REP,Chris Chaffee,11,3,1,1,6
+Cecil,009-002,U.S. Senator,,REP,Robin Ficker,111,32,7,1,71
+Cecil,009-002,U.S. Senator,,REP,Lorie R. Friend,6,0,0,0,6
+Cecil,009-002,U.S. Senator,,REP,Larry Hogan,247,47,54,1,145
+Cecil,009-002,U.S. Senator,,REP,John A. Myrick,13,2,1,0,10
+Cecil,009-002,U.S. Senator,,REP,Laban Y. Seyoum,1,0,1,0,0
+Cecil,009-002,U.S. Congress,01,REP,"Chris Bruneau, Sr.",94,11,22,0,61
+Cecil,009-002,U.S. Congress,01,REP,Andy Harris,263,67,36,2,158
+Cecil,009-002,U.S. Congress,01,REP,Michael Scott Lemon,36,9,7,1,19
+Cecil,009-002,County Executive,,REP,Danielle Hornberger,182,57,28,1,96
+Cecil,009-002,County Executive,,REP,Adam Streight,229,31,40,2,156
+Cecil,009-002,County Council,001,REP,Bob Meffley,272,50,45,3,174
+Cecil,009-002,County Council,001,REP,Sandra D. Ward,114,34,18,0,62
+Cecil,009-002,County Council,005,REP,Dawn Branch,210,35,40,0,135
+Cecil,009-002,County Council,005,REP,Jackie Gregory,180,50,24,2,104
+Cecil,009-002,Judge Circuit Court,Cecil County Circuit Court 02,REP,Cameron A. Brown,311,73,47,2,189
+Cecil,009-002,REP Delegates,01,REP,Pamela Joyce Craig (Haley),104,18,27,1,58
+Cecil,009-002,REP Delegates,01,REP,Julie Giordano (Trump),230,53,33,1,143
+Cecil,009-002,REP Delegates,01,REP,Danielle Hornberger (Trump),204,59,30,2,113
+Cecil,009-002,REP Delegates,01,REP,"Christopher John Russo, Jr. (Haley)",101,20,28,0,53
+Cecil,009-002,REP Delegates,01,REP,Nate Sansom (Haley),85,13,26,0,46
+Cecil,009-002,REP Delegates,01,REP,Kathy Szeliga (Trump),209,53,30,2,124
+Cecil,009-002,REP Alternates,01,REP,Lauren Arikan (Trump),211,57,29,2,123
+Cecil,009-002,REP Alternates,01,REP,Casi Boyer (Haley),87,14,28,0,45
+Cecil,009-002,REP Alternates,01,REP,Barry Donadio (Trump),216,57,31,2,126
+Cecil,009-002,REP Alternates,01,REP,Jeffery McBride (Trump),234,57,31,2,144
+Cecil,009-002,REP Alternates,01,REP,Lauren Paige Strauss (Haley),101,21,29,0,51
+Cecil,009-002,REP Alternates,01,REP,Marsha W. Swezey (Haley),85,16,27,0,42

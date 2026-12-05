@@ -1,0 +1,2497 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Wicomico,001-001,President - Vice Pres,,REP,Donald J. Trump,191,13,10,137,31
+Wicomico,001-001,President - Vice Pres,,DEM,Joe Biden,223,2,13,201,7
+Wicomico,001-001,President - Vice Pres,,LIB,Jo Jorgensen,5,0,0,5,0
+Wicomico,001-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,4,0,0,3,1
+Wicomico,001-001,President - Vice Pres,,BAR,Jerome M. Segal,1,0,0,1,0
+Wicomico,001-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,001-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,001-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,001-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,001-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,001-001,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,001-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,001-001,President - Vice Pres,,OTH,Mark Charles,1,0,0,1,0
+Wicomico,001-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,001-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,001-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,001-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,001-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,001-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,001-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,001-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,001-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,001-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,001-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,001-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,001-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,001-001,President - Vice Pres,,OTH,Kanye West,1,0,0,1,0
+Wicomico,001-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,001-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,001-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,001-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,001-001,President - Vice Pres,,BOT,Other Write-Ins,3,0,0,3,0
+Wicomico,001-001,Representative in Congress,01,REP,Andy Harris,138,13,12,79,34
+Wicomico,001-001,Representative in Congress,01,DEM,Mia Mason,107,2,11,89,5
+Wicomico,001-001,Representative in Congress,01,BOT,Other Write-Ins,2,1,0,1,0
+Wicomico,001-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,179,12,20,115,32
+Wicomico,001-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,43,1,0,37,5
+Wicomico,001-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,173,13,20,107,33
+Wicomico,001-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,45,1,0,41,3
+Wicomico,001-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,172,14,20,106,32
+Wicomico,001-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,46,1,0,41,4
+Wicomico,001-002,President - Vice Pres,,REP,Donald J. Trump,498,137,54,23,284
+Wicomico,001-002,President - Vice Pres,,DEM,Joe Biden,240,71,92,10,67
+Wicomico,001-002,President - Vice Pres,,LIB,Jo Jorgensen,7,2,0,2,3
+Wicomico,001-002,President - Vice Pres,,GRN,Howie Gresham Hawkins,3,1,0,0,2
+Wicomico,001-002,President - Vice Pres,,BAR,Jerome M. Segal,2,1,0,0,1
+Wicomico,001-002,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,001-002,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,001-002,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,001-002,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,001-002,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,001-002,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,001-002,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,001-002,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,001-002,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,001-002,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,001-002,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,001-002,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,001-002,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,001-002,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,001-002,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,001-002,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,001-002,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,001-002,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,001-002,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,001-002,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,001-002,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,001-002,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,001-002,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,001-002,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,001-002,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,001-002,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,001-002,President - Vice Pres,,BOT,Other Write-Ins,4,0,1,0,3
+Wicomico,001-002,Representative in Congress,01,REP,Andy Harris,520,143,63,24,290
+Wicomico,001-002,Representative in Congress,01,DEM,Mia Mason,218,66,84,9,59
+Wicomico,001-002,Representative in Congress,01,BOT,Other Write-Ins,3,0,0,1,2
+Wicomico,001-002,County Council,002,REP,Nicole Acle,410,106,50,20,234
+Wicomico,001-002,County Council,002,DEM,Alexander Scott,322,100,97,14,111
+Wicomico,001-002,County Council,002,BOT,Other Write-Ins,1,0,0,0,1
+Wicomico,001-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,542,151,107,27,257
+Wicomico,001-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,120,36,21,6,57
+Wicomico,001-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,561,155,108,28,270
+Wicomico,001-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,101,34,21,4,42
+Wicomico,001-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,552,156,103,27,266
+Wicomico,001-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,111,31,25,5,50
+Wicomico,001-003,President - Vice Pres,,REP,Donald J. Trump,481,128,39,10,304
+Wicomico,001-003,President - Vice Pres,,DEM,Joe Biden,116,26,47,14,29
+Wicomico,001-003,President - Vice Pres,,LIB,Jo Jorgensen,7,1,0,2,4
+Wicomico,001-003,President - Vice Pres,,GRN,Howie Gresham Hawkins,9,3,1,0,5
+Wicomico,001-003,President - Vice Pres,,BAR,Jerome M. Segal,1,0,0,0,1
+Wicomico,001-003,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,001-003,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,001-003,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,001-003,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,001-003,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,001-003,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,001-003,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,001-003,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,001-003,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,001-003,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,001-003,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,001-003,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,001-003,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,001-003,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,001-003,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,001-003,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,001-003,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,001-003,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,001-003,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,001-003,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,001-003,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,001-003,President - Vice Pres,,OTH,Kanye West,1,1,0,0,0
+Wicomico,001-003,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,001-003,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,001-003,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,001-003,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,001-003,President - Vice Pres,,BOT,Other Write-Ins,1,0,1,0,0
+Wicomico,001-003,Representative in Congress,01,REP,Andy Harris,494,131,42,11,310
+Wicomico,001-003,Representative in Congress,01,DEM,Mia Mason,123,29,48,16,30
+Wicomico,001-003,Representative in Congress,01,BOT,Other Write-Ins,0,0,0,0,0
+Wicomico,001-003,County Council,002,REP,Nicole Acle,413,107,37,7,262
+Wicomico,001-003,County Council,002,DEM,Alexander Scott,190,48,50,20,72
+Wicomico,001-003,County Council,002,BOT,Other Write-Ins,1,1,0,0,0
+Wicomico,001-003,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,415,101,52,21,241
+Wicomico,001-003,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,120,34,18,5,63
+Wicomico,001-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,437,107,57,22,251
+Wicomico,001-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,92,29,13,3,47
+Wicomico,001-003,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,435,108,58,21,248
+Wicomico,001-003,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,94,26,13,4,51
+Wicomico,002-001,President - Vice Pres,,REP,Donald J. Trump,857,397,138,30,292
+Wicomico,002-001,President - Vice Pres,,DEM,Joe Biden,526,157,258,26,85
+Wicomico,002-001,President - Vice Pres,,LIB,Jo Jorgensen,15,6,3,1,5
+Wicomico,002-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,6,3,2,0,1
+Wicomico,002-001,President - Vice Pres,,BAR,Jerome M. Segal,3,1,0,0,2
+Wicomico,002-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,002-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,002-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,002-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,002-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,002-001,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,002-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,002-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,002-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,002-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,002-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,002-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,002-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,002-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,002-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,002-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,002-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,002-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,002-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,002-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,002-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,002-001,President - Vice Pres,,OTH,Kanye West,1,1,0,0,0
+Wicomico,002-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,002-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,002-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,002-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,002-001,President - Vice Pres,,BOT,Other Write-Ins,5,4,1,0,0
+Wicomico,002-001,Representative in Congress,01,REP,Andy Harris,924,418,166,30,310
+Wicomico,002-001,Representative in Congress,01,DEM,Mia Mason,481,149,231,28,73
+Wicomico,002-001,Representative in Congress,01,BOT,Other Write-Ins,3,0,2,0,1
+Wicomico,002-001,County Council,002,REP,Nicole Acle,776,342,146,23,265
+Wicomico,002-001,County Council,002,DEM,Alexander Scott,610,224,240,30,116
+Wicomico,002-001,County Council,002,BOT,Other Write-Ins,2,0,0,2,0
+Wicomico,002-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,1016,406,278,41,291
+Wicomico,002-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,191,91,44,4,52
+Wicomico,002-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1034,422,279,42,291
+Wicomico,002-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,177,80,44,2,51
+Wicomico,002-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,1014,409,276,37,292
+Wicomico,002-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,183,80,48,6,49
+Wicomico,004-001,President - Vice Pres,,REP,Donald J. Trump,162,76,23,4,59
+Wicomico,004-001,President - Vice Pres,,DEM,Joe Biden,53,24,18,6,5
+Wicomico,004-001,President - Vice Pres,,LIB,Jo Jorgensen,7,3,1,0,3
+Wicomico,004-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,0,0,0,0,0
+Wicomico,004-001,President - Vice Pres,,BAR,Jerome M. Segal,1,1,0,0,0
+Wicomico,004-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,004-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,004-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,004-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,004-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,004-001,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,004-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,004-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,004-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,004-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,004-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,004-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,004-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,004-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,004-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,004-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,004-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,004-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,004-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,004-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,004-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,004-001,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,004-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,004-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,004-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,004-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,004-001,President - Vice Pres,,BOT,Other Write-Ins,0,0,0,0,0
+Wicomico,004-001,Representative in Congress,01,REP,Andy Harris,171,82,25,5,59
+Wicomico,004-001,Representative in Congress,01,DEM,Mia Mason,51,22,15,5,9
+Wicomico,004-001,Representative in Congress,01,BOT,Other Write-Ins,0,0,0,0,0
+Wicomico,004-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,150,67,26,6,51
+Wicomico,004-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,35,22,3,1,9
+Wicomico,004-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,161,80,19,5,57
+Wicomico,004-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,20,10,6,2,2
+Wicomico,004-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,159,78,19,6,56
+Wicomico,004-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,24,13,6,1,4
+Wicomico,004-001,Board of Education,003,NON,Tonya Laird Lewis,174,89,25,6,54
+Wicomico,004-001,Board of Education,003,NON,Other Write-Ins,3,1,0,0,2
+Wicomico,004-002,President - Vice Pres,,REP,Donald J. Trump,315,135,34,11,135
+Wicomico,004-002,President - Vice Pres,,DEM,Joe Biden,88,29,34,6,19
+Wicomico,004-002,President - Vice Pres,,LIB,Jo Jorgensen,5,3,0,0,2
+Wicomico,004-002,President - Vice Pres,,GRN,Howie Gresham Hawkins,5,4,0,0,1
+Wicomico,004-002,President - Vice Pres,,BAR,Jerome M. Segal,0,0,0,0,0
+Wicomico,004-002,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,004-002,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,004-002,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,004-002,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,004-002,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,004-002,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,004-002,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,004-002,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,004-002,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,004-002,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,004-002,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,004-002,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,004-002,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,004-002,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,004-002,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,004-002,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,004-002,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,004-002,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,004-002,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,004-002,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,004-002,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,004-002,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,004-002,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,004-002,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,004-002,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,004-002,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,004-002,President - Vice Pres,,BOT,Other Write-Ins,0,0,0,0,0
+Wicomico,004-002,Representative in Congress,01,REP,Andy Harris,325,141,35,10,139
+Wicomico,004-002,Representative in Congress,01,DEM,Mia Mason,80,30,28,6,16
+Wicomico,004-002,Representative in Congress,01,BOT,Other Write-Ins,2,0,2,0,0
+Wicomico,004-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,285,121,36,7,121
+Wicomico,004-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,67,34,12,3,18
+Wicomico,004-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,294,130,36,7,121
+Wicomico,004-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,55,24,12,3,16
+Wicomico,004-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,282,122,37,7,116
+Wicomico,004-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,62,29,11,3,19
+Wicomico,004-003,President - Vice Pres,,REP,Donald J. Trump,854,320,88,29,417
+Wicomico,004-003,President - Vice Pres,,DEM,Joe Biden,288,73,138,10,67
+Wicomico,004-003,President - Vice Pres,,LIB,Jo Jorgensen,17,7,2,0,8
+Wicomico,004-003,President - Vice Pres,,GRN,Howie Gresham Hawkins,1,1,0,0,0
+Wicomico,004-003,President - Vice Pres,,BAR,Jerome M. Segal,4,2,0,0,2
+Wicomico,004-003,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,004-003,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,004-003,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,004-003,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,004-003,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,004-003,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,004-003,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,004-003,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,004-003,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,004-003,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,004-003,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,004-003,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,004-003,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,004-003,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,004-003,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,004-003,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,004-003,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,004-003,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,004-003,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,004-003,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,004-003,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,004-003,President - Vice Pres,,OTH,Kanye West,1,0,0,0,1
+Wicomico,004-003,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,004-003,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,004-003,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,004-003,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,004-003,President - Vice Pres,,BOT,Other Write-Ins,1,0,1,0,0
+Wicomico,004-003,Representative in Congress,01,REP,Andy Harris,887,323,105,28,431
+Wicomico,004-003,Representative in Congress,01,DEM,Mia Mason,257,74,119,11,53
+Wicomico,004-003,Representative in Congress,01,BOT,Other Write-Ins,3,0,1,0,2
+Wicomico,004-003,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,819,282,162,32,343
+Wicomico,004-003,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,189,65,29,4,91
+Wicomico,004-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,861,299,170,32,360
+Wicomico,004-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,140,47,22,4,67
+Wicomico,004-003,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,834,289,160,30,355
+Wicomico,004-003,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,168,58,29,6,75
+Wicomico,005-001,President - Vice Pres,,REP,Donald J. Trump,289,156,63,8,62
+Wicomico,005-001,President - Vice Pres,,DEM,Joe Biden,1066,439,354,86,187
+Wicomico,005-001,President - Vice Pres,,LIB,Jo Jorgensen,16,4,5,0,7
+Wicomico,005-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,11,6,1,0,4
+Wicomico,005-001,President - Vice Pres,,BAR,Jerome M. Segal,14,10,1,0,3
+Wicomico,005-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,005-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,005-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,005-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,005-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,005-001,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,005-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,005-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,005-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,005-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,005-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,005-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,005-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,005-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,005-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,005-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,005-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,005-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,005-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,005-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,005-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,005-001,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,005-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,005-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,005-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,005-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,005-001,President - Vice Pres,,BOT,Other Write-Ins,8,0,6,0,2
+Wicomico,005-001,Representative in Congress,01,REP,Andy Harris,380,184,96,12,88
+Wicomico,005-001,Representative in Congress,01,DEM,Mia Mason,1006,423,337,80,166
+Wicomico,005-001,Representative in Congress,01,BOT,Other Write-Ins,2,0,2,0,0
+Wicomico,005-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,988,428,309,66,185
+Wicomico,005-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,254,124,65,16,49
+Wicomico,005-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,971,415,326,62,168
+Wicomico,005-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,269,134,50,20,65
+Wicomico,005-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,924,400,294,61,169
+Wicomico,005-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,293,140,72,20,61
+Wicomico,005-002,President - Vice Pres,,REP,Donald J. Trump,207,115,31,6,55
+Wicomico,005-002,President - Vice Pres,,DEM,Joe Biden,231,104,84,16,27
+Wicomico,005-002,President - Vice Pres,,LIB,Jo Jorgensen,5,2,0,0,3
+Wicomico,005-002,President - Vice Pres,,GRN,Howie Gresham Hawkins,6,6,0,0,0
+Wicomico,005-002,President - Vice Pres,,BAR,Jerome M. Segal,1,0,0,0,1
+Wicomico,005-002,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,005-002,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,005-002,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,005-002,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,005-002,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,005-002,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,005-002,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,005-002,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,005-002,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,005-002,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,005-002,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,005-002,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,005-002,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,005-002,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,005-002,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,005-002,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,005-002,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,005-002,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,005-002,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,005-002,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,005-002,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,005-002,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,005-002,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,005-002,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,005-002,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,005-002,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,005-002,President - Vice Pres,,BOT,Other Write-Ins,1,0,1,0,0
+Wicomico,005-002,Representative in Congress,01,REP,Andy Harris,216,119,34,7,56
+Wicomico,005-002,Representative in Congress,01,DEM,Mia Mason,230,104,82,17,27
+Wicomico,005-002,Representative in Congress,01,BOT,Other Write-Ins,0,0,0,0,0
+Wicomico,005-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,327,169,84,17,57
+Wicomico,005-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,86,40,19,6,21
+Wicomico,005-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,330,171,82,19,58
+Wicomico,005-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,82,38,21,4,19
+Wicomico,005-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,322,169,77,17,59
+Wicomico,005-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,90,39,26,6,19
+Wicomico,005-002,Board of Education,003,NON,Tonya Laird Lewis,377,194,91,22,70
+Wicomico,005-002,Board of Education,003,NON,Other Write-Ins,5,2,0,1,2
+Wicomico,005-003,President - Vice Pres,,REP,Donald J. Trump,548,307,87,26,128
+Wicomico,005-003,President - Vice Pres,,DEM,Joe Biden,599,239,232,42,86
+Wicomico,005-003,President - Vice Pres,,LIB,Jo Jorgensen,12,7,3,0,2
+Wicomico,005-003,President - Vice Pres,,GRN,Howie Gresham Hawkins,9,4,2,0,3
+Wicomico,005-003,President - Vice Pres,,BAR,Jerome M. Segal,3,2,0,0,1
+Wicomico,005-003,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,005-003,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,005-003,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,005-003,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,005-003,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,005-003,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,005-003,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,005-003,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,005-003,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,005-003,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,005-003,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,005-003,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,005-003,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,005-003,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,005-003,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,005-003,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,005-003,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,005-003,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,005-003,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,005-003,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,005-003,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,005-003,President - Vice Pres,,OTH,Kanye West,1,1,0,0,0
+Wicomico,005-003,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,005-003,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,005-003,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,005-003,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,005-003,President - Vice Pres,,BOT,Other Write-Ins,2,2,0,0,0
+Wicomico,005-003,Representative in Congress,01,REP,Andy Harris,581,322,108,25,126
+Wicomico,005-003,Representative in Congress,01,DEM,Mia Mason,556,228,202,39,87
+Wicomico,005-003,Representative in Congress,01,BOT,Other Write-Ins,3,1,2,0,0
+Wicomico,005-003,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,791,388,212,46,145
+Wicomico,005-003,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,186,96,41,10,39
+Wicomico,005-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,779,378,214,42,145
+Wicomico,005-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,187,96,42,14,35
+Wicomico,005-003,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,770,372,205,42,151
+Wicomico,005-003,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,196,99,51,12,34
+Wicomico,005-003,Board of Education,003,NON,Tonya Laird Lewis,947,466,247,50,184
+Wicomico,005-003,Board of Education,003,NON,Other Write-Ins,14,6,4,3,1
+Wicomico,005-004,President - Vice Pres,,REP,Donald J. Trump,1003,609,217,31,146
+Wicomico,005-004,President - Vice Pres,,DEM,Joe Biden,967,376,442,65,84
+Wicomico,005-004,President - Vice Pres,,LIB,Jo Jorgensen,19,8,5,1,5
+Wicomico,005-004,President - Vice Pres,,GRN,Howie Gresham Hawkins,9,2,2,0,5
+Wicomico,005-004,President - Vice Pres,,BAR,Jerome M. Segal,10,6,1,0,3
+Wicomico,005-004,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,005-004,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,005-004,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,005-004,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,005-004,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,005-004,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,005-004,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,005-004,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,005-004,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,005-004,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,005-004,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,005-004,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,005-004,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,005-004,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,005-004,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,005-004,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,005-004,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,005-004,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,005-004,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,005-004,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,005-004,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,005-004,President - Vice Pres,,OTH,Kanye West,2,1,0,0,1
+Wicomico,005-004,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,005-004,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,005-004,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,005-004,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,005-004,President - Vice Pres,,BOT,Other Write-Ins,4,2,1,0,1
+Wicomico,005-004,Representative in Congress,01,REP,Andy Harris,1059,623,241,35,160
+Wicomico,005-004,Representative in Congress,01,DEM,Mia Mason,916,377,396,59,84
+Wicomico,005-004,Representative in Congress,01,BOT,Other Write-Ins,6,2,4,0,0
+Wicomico,005-004,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,1413,730,449,64,170
+Wicomico,005-004,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,305,173,63,15,54
+Wicomico,005-004,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1450,757,448,63,182
+Wicomico,005-004,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,265,143,61,15,46
+Wicomico,005-004,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,1399,738,426,62,173
+Wicomico,005-004,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,293,157,69,16,51
+Wicomico,005-004,Board of Education,003,NON,Tonya Laird Lewis,1574,827,471,66,210
+Wicomico,005-004,Board of Education,003,NON,Other Write-Ins,28,13,9,0,6
+Wicomico,005-005,President - Vice Pres,,REP,Donald J. Trump,1322,688,248,41,345
+Wicomico,005-005,President - Vice Pres,,DEM,Joe Biden,1156,414,548,79,115
+Wicomico,005-005,President - Vice Pres,,LIB,Jo Jorgensen,36,14,16,0,6
+Wicomico,005-005,President - Vice Pres,,GRN,Howie Gresham Hawkins,12,3,3,1,5
+Wicomico,005-005,President - Vice Pres,,BAR,Jerome M. Segal,11,6,3,0,2
+Wicomico,005-005,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,005-005,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,005-005,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,005-005,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,005-005,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,005-005,President - Vice Pres,,OTH,Brian Carroll,2,0,2,0,0
+Wicomico,005-005,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,005-005,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,005-005,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,005-005,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,005-005,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,005-005,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,005-005,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,005-005,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,005-005,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,005-005,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,005-005,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,005-005,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,005-005,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,005-005,President - Vice Pres,,OTH,Jade Simmons,1,0,0,0,1
+Wicomico,005-005,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,005-005,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,005-005,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,005-005,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,005-005,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,005-005,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,005-005,President - Vice Pres,,BOT,Other Write-Ins,11,4,7,0,0
+Wicomico,005-005,Representative in Congress,01,REP,Andy Harris,1397,710,286,45,356
+Wicomico,005-005,Representative in Congress,01,DEM,Mia Mason,1111,405,521,74,111
+Wicomico,005-005,Representative in Congress,01,BOT,Other Write-Ins,5,3,2,0,0
+Wicomico,005-005,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,1803,835,544,85,339
+Wicomico,005-005,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,375,154,112,22,87
+Wicomico,005-005,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1828,838,554,90,346
+Wicomico,005-005,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,337,141,98,16,82
+Wicomico,005-005,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,1767,800,530,87,350
+Wicomico,005-005,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,383,173,118,17,75
+Wicomico,005-006,President - Vice Pres,,REP,Donald J. Trump,610,384,83,19,124
+Wicomico,005-006,President - Vice Pres,,DEM,Joe Biden,567,236,223,37,71
+Wicomico,005-006,President - Vice Pres,,LIB,Jo Jorgensen,17,8,5,1,3
+Wicomico,005-006,President - Vice Pres,,GRN,Howie Gresham Hawkins,11,5,4,1,1
+Wicomico,005-006,President - Vice Pres,,BAR,Jerome M. Segal,4,2,0,0,2
+Wicomico,005-006,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,005-006,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,005-006,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,005-006,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,005-006,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,005-006,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,005-006,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,005-006,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,005-006,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,005-006,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,005-006,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,005-006,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,005-006,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,005-006,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,005-006,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,005-006,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,005-006,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,005-006,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,005-006,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,005-006,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,005-006,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,005-006,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,005-006,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,005-006,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,005-006,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,005-006,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,005-006,President - Vice Pres,,BOT,Other Write-Ins,8,4,0,0,4
+Wicomico,005-006,Representative in Congress,01,REP,Andy Harris,664,398,106,23,137
+Wicomico,005-006,Representative in Congress,01,DEM,Mia Mason,539,234,206,32,67
+Wicomico,005-006,Representative in Congress,01,BOT,Other Write-Ins,3,1,1,1,0
+Wicomico,005-006,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,880,458,222,44,156
+Wicomico,005-006,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,201,112,48,10,31
+Wicomico,005-006,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,913,480,227,45,161
+Wicomico,005-006,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,161,90,40,8,23
+Wicomico,005-006,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,872,458,220,39,155
+Wicomico,005-006,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,195,104,49,13,29
+Wicomico,005-007,President - Vice Pres,,REP,Donald J. Trump,687,369,118,24,176
+Wicomico,005-007,President - Vice Pres,,DEM,Joe Biden,298,94,143,22,39
+Wicomico,005-007,President - Vice Pres,,LIB,Jo Jorgensen,15,6,2,1,6
+Wicomico,005-007,President - Vice Pres,,GRN,Howie Gresham Hawkins,5,2,1,0,2
+Wicomico,005-007,President - Vice Pres,,BAR,Jerome M. Segal,4,1,0,1,2
+Wicomico,005-007,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,005-007,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,005-007,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,005-007,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,005-007,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,005-007,President - Vice Pres,,OTH,Brian Carroll,1,0,1,0,0
+Wicomico,005-007,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,005-007,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,005-007,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,005-007,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,005-007,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,005-007,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,005-007,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,005-007,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,005-007,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,005-007,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,005-007,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,005-007,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,005-007,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,005-007,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,005-007,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,005-007,President - Vice Pres,,OTH,Kanye West,1,0,0,1,0
+Wicomico,005-007,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,005-007,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,005-007,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,005-007,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,005-007,President - Vice Pres,,BOT,Other Write-Ins,6,4,2,0,0
+Wicomico,005-007,Representative in Congress,01,REP,Andy Harris,704,374,126,26,178
+Wicomico,005-007,Representative in Congress,01,DEM,Mia Mason,296,96,133,22,45
+Wicomico,005-007,Representative in Congress,01,BOT,Other Write-Ins,1,1,0,0,0
+Wicomico,005-007,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,703,338,168,32,165
+Wicomico,005-007,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,160,72,45,7,36
+Wicomico,005-007,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,728,342,178,33,175
+Wicomico,005-007,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,135,65,35,6,29
+Wicomico,005-007,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,708,334,175,32,167
+Wicomico,005-007,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,148,72,37,6,33
+Wicomico,005-008,President - Vice Pres,,REP,Donald J. Trump,577,267,72,11,227
+Wicomico,005-008,President - Vice Pres,,DEM,Joe Biden,271,89,119,16,47
+Wicomico,005-008,President - Vice Pres,,LIB,Jo Jorgensen,13,3,0,0,10
+Wicomico,005-008,President - Vice Pres,,GRN,Howie Gresham Hawkins,7,4,0,0,3
+Wicomico,005-008,President - Vice Pres,,BAR,Jerome M. Segal,4,2,1,0,1
+Wicomico,005-008,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,005-008,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,005-008,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,005-008,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,005-008,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,005-008,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,005-008,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,005-008,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,005-008,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,005-008,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,005-008,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,005-008,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,005-008,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,005-008,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,005-008,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,005-008,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,005-008,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,005-008,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,005-008,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,005-008,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,005-008,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,005-008,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,005-008,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,005-008,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,005-008,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,005-008,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,005-008,President - Vice Pres,,BOT,Other Write-Ins,6,1,3,0,2
+Wicomico,005-008,Representative in Congress,01,REP,Andy Harris,600,276,73,13,238
+Wicomico,005-008,Representative in Congress,01,DEM,Mia Mason,261,86,115,13,47
+Wicomico,005-008,Representative in Congress,01,BOT,Other Write-Ins,0,0,0,0,0
+Wicomico,005-008,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,609,257,140,15,197
+Wicomico,005-008,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,138,50,25,8,55
+Wicomico,005-008,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,636,270,145,16,205
+Wicomico,005-008,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,108,33,19,7,49
+Wicomico,005-008,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,610,260,133,17,200
+Wicomico,005-008,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,130,41,28,6,55
+Wicomico,005-009,President - Vice Pres,,REP,Donald J. Trump,165,73,21,6,65
+Wicomico,005-009,President - Vice Pres,,DEM,Joe Biden,71,21,26,8,16
+Wicomico,005-009,President - Vice Pres,,LIB,Jo Jorgensen,2,0,0,0,2
+Wicomico,005-009,President - Vice Pres,,GRN,Howie Gresham Hawkins,3,1,0,0,2
+Wicomico,005-009,President - Vice Pres,,BAR,Jerome M. Segal,0,0,0,0,0
+Wicomico,005-009,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,005-009,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,005-009,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,005-009,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,005-009,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,005-009,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,005-009,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,005-009,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,005-009,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,005-009,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,005-009,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,005-009,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,005-009,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,005-009,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,005-009,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,005-009,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,005-009,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,005-009,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,005-009,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,005-009,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,005-009,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,005-009,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,005-009,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,005-009,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,005-009,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,005-009,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,005-009,President - Vice Pres,,BOT,Other Write-Ins,0,0,0,0,0
+Wicomico,005-009,Representative in Congress,01,REP,Andy Harris,166,75,21,4,66
+Wicomico,005-009,Representative in Congress,01,DEM,Mia Mason,69,19,24,9,17
+Wicomico,005-009,Representative in Congress,01,BOT,Other Write-Ins,0,0,0,0,0
+Wicomico,005-009,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,164,69,33,9,53
+Wicomico,005-009,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,41,14,8,3,16
+Wicomico,005-009,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,166,71,31,8,56
+Wicomico,005-009,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,40,13,10,4,13
+Wicomico,005-009,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,169,72,32,8,57
+Wicomico,005-009,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,38,12,9,4,13
+Wicomico,006-001,President - Vice Pres,,REP,Donald J. Trump,384,156,59,14,155
+Wicomico,006-001,President - Vice Pres,,DEM,Joe Biden,92,18,42,7,25
+Wicomico,006-001,President - Vice Pres,,LIB,Jo Jorgensen,4,1,0,0,3
+Wicomico,006-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,0,0,0,0,0
+Wicomico,006-001,President - Vice Pres,,BAR,Jerome M. Segal,0,0,0,0,0
+Wicomico,006-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,006-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,006-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,006-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,006-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,006-001,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,006-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,006-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,006-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,006-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,006-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,006-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,006-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,006-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,006-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,006-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,006-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,006-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,006-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,006-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,006-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,006-001,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,006-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,006-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,006-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,006-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,006-001,President - Vice Pres,,BOT,Other Write-Ins,0,0,0,0,0
+Wicomico,006-001,Representative in Congress,01,REP,Andy Harris,392,157,63,14,158
+Wicomico,006-001,Representative in Congress,01,DEM,Mia Mason,86,18,39,6,23
+Wicomico,006-001,Representative in Congress,01,BOT,Other Write-Ins,0,0,0,0,0
+Wicomico,006-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,334,115,68,13,138
+Wicomico,006-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,65,24,13,2,26
+Wicomico,006-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,358,123,72,13,150
+Wicomico,006-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,43,17,9,3,14
+Wicomico,006-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,342,113,73,14,142
+Wicomico,006-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,54,26,7,2,19
+Wicomico,006-001,Board of Education,003,NON,Tonya Laird Lewis,383,134,74,15,160
+Wicomico,006-001,Board of Education,003,NON,Other Write-Ins,7,4,1,0,2
+Wicomico,007-001,President - Vice Pres,,REP,Donald J. Trump,665,341,105,22,197
+Wicomico,007-001,President - Vice Pres,,DEM,Joe Biden,371,128,187,30,26
+Wicomico,007-001,President - Vice Pres,,LIB,Jo Jorgensen,6,1,0,2,3
+Wicomico,007-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,6,2,0,0,4
+Wicomico,007-001,President - Vice Pres,,BAR,Jerome M. Segal,0,0,0,0,0
+Wicomico,007-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,007-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,007-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,007-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,007-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,007-001,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,007-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,007-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,007-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,007-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,007-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,007-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,007-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,007-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,007-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,007-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,007-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,007-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,007-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,007-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,007-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,007-001,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,007-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,007-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,007-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,007-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,007-001,President - Vice Pres,,BOT,Other Write-Ins,3,0,2,0,1
+Wicomico,007-001,Representative in Congress,01,REP,Andy Harris,703,354,120,27,202
+Wicomico,007-001,Representative in Congress,01,DEM,Mia Mason,341,115,174,26,26
+Wicomico,007-001,Representative in Congress,01,BOT,Other Write-Ins,2,1,0,0,1
+Wicomico,007-001,County Council,002,REP,Nicole Acle,595,295,108,21,171
+Wicomico,007-001,County Council,002,DEM,Alexander Scott,429,163,184,31,51
+Wicomico,007-001,County Council,002,BOT,Other Write-Ins,4,2,0,0,2
+Wicomico,007-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,724,345,195,32,152
+Wicomico,007-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,153,67,37,5,44
+Wicomico,007-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,740,340,205,28,167
+Wicomico,007-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,134,65,32,8,29
+Wicomico,007-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,720,336,191,31,162
+Wicomico,007-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,155,72,41,6,36
+Wicomico,008-001,President - Vice Pres,,REP,Donald J. Trump,632,365,113,23,131
+Wicomico,008-001,President - Vice Pres,,DEM,Joe Biden,301,95,162,16,28
+Wicomico,008-001,President - Vice Pres,,LIB,Jo Jorgensen,8,3,3,0,2
+Wicomico,008-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,5,2,2,0,1
+Wicomico,008-001,President - Vice Pres,,BAR,Jerome M. Segal,1,1,0,0,0
+Wicomico,008-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,008-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,008-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,008-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,008-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,008-001,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,008-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,008-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,008-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,008-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,008-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,008-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,008-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,008-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,008-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,008-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,008-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,008-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,008-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,008-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,008-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,008-001,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,008-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,008-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,008-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,008-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,008-001,President - Vice Pres,,BOT,Other Write-Ins,4,1,3,0,0
+Wicomico,008-001,Representative in Congress,01,REP,Andy Harris,657,371,135,23,128
+Wicomico,008-001,Representative in Congress,01,DEM,Mia Mason,279,91,140,16,32
+Wicomico,008-001,Representative in Congress,01,BOT,Other Write-Ins,0,0,0,0,0
+Wicomico,008-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,676,336,195,28,117
+Wicomico,008-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,121,75,19,3,24
+Wicomico,008-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,694,352,199,31,112
+Wicomico,008-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,99,53,16,1,29
+Wicomico,008-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,684,349,192,29,114
+Wicomico,008-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,112,62,22,1,27
+Wicomico,008-001,Board of Education,003,NON,Tonya Laird Lewis,731,375,193,28,135
+Wicomico,008-001,Board of Education,003,NON,Other Write-Ins,18,9,4,0,5
+Wicomico,008-002,President - Vice Pres,,REP,Donald J. Trump,1165,735,190,35,205
+Wicomico,008-002,President - Vice Pres,,DEM,Joe Biden,759,234,410,50,65
+Wicomico,008-002,President - Vice Pres,,LIB,Jo Jorgensen,33,13,14,1,5
+Wicomico,008-002,President - Vice Pres,,GRN,Howie Gresham Hawkins,7,3,2,0,2
+Wicomico,008-002,President - Vice Pres,,BAR,Jerome M. Segal,0,0,0,0,0
+Wicomico,008-002,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,008-002,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,008-002,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,008-002,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,008-002,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,008-002,President - Vice Pres,,OTH,Brian Carroll,1,0,1,0,0
+Wicomico,008-002,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,008-002,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,008-002,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,008-002,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,008-002,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,008-002,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,008-002,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,008-002,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,008-002,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,008-002,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,008-002,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,008-002,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,008-002,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,008-002,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,008-002,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,008-002,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,008-002,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,008-002,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,008-002,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,008-002,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,008-002,President - Vice Pres,,BOT,Other Write-Ins,14,5,7,0,2
+Wicomico,008-002,Representative in Congress,01,REP,Andy Harris,1281,772,254,40,215
+Wicomico,008-002,Representative in Congress,01,DEM,Mia Mason,679,211,362,44,62
+Wicomico,008-002,Representative in Congress,01,BOT,Other Write-Ins,1,0,1,0,0
+Wicomico,008-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,1408,716,432,59,201
+Wicomico,008-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,240,136,57,8,39
+Wicomico,008-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1457,747,438,62,210
+Wicomico,008-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,187,102,51,5,29
+Wicomico,008-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,1434,727,432,62,213
+Wicomico,008-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,205,115,58,5,27
+Wicomico,008-002,Board of Education,003,NON,Tonya Laird Lewis,1495,761,441,62,231
+Wicomico,008-002,Board of Education,003,NON,Other Write-Ins,50,27,14,4,5
+Wicomico,008-003,President - Vice Pres,,REP,Donald J. Trump,164,106,21,6,31
+Wicomico,008-003,President - Vice Pres,,DEM,Joe Biden,145,48,73,8,16
+Wicomico,008-003,President - Vice Pres,,LIB,Jo Jorgensen,1,0,0,1,0
+Wicomico,008-003,President - Vice Pres,,GRN,Howie Gresham Hawkins,1,0,0,0,1
+Wicomico,008-003,President - Vice Pres,,BAR,Jerome M. Segal,1,0,0,0,1
+Wicomico,008-003,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,008-003,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,008-003,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,008-003,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,008-003,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,008-003,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,008-003,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,008-003,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,008-003,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,008-003,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,008-003,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,008-003,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,008-003,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,008-003,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,008-003,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,008-003,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,008-003,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,008-003,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,008-003,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,008-003,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,008-003,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,008-003,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,008-003,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,008-003,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,008-003,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,008-003,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,008-003,President - Vice Pres,,BOT,Other Write-Ins,0,0,0,0,0
+Wicomico,008-003,Representative in Congress,01,REP,Andy Harris,171,106,27,7,31
+Wicomico,008-003,Representative in Congress,01,DEM,Mia Mason,143,49,67,9,18
+Wicomico,008-003,Representative in Congress,01,BOT,Other Write-Ins,0,0,0,0,0
+Wicomico,008-003,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,227,120,63,12,32
+Wicomico,008-003,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,46,19,12,3,12
+Wicomico,008-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,231,117,68,12,34
+Wicomico,008-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,43,20,10,3,10
+Wicomico,008-003,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,233,121,65,12,35
+Wicomico,008-003,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,43,18,12,3,10
+Wicomico,008-004,President - Vice Pres,,REP,Donald J. Trump,509,273,150,17,69
+Wicomico,008-004,President - Vice Pres,,DEM,Joe Biden,477,103,309,34,31
+Wicomico,008-004,President - Vice Pres,,LIB,Jo Jorgensen,15,10,2,0,3
+Wicomico,008-004,President - Vice Pres,,GRN,Howie Gresham Hawkins,4,3,1,0,0
+Wicomico,008-004,President - Vice Pres,,BAR,Jerome M. Segal,2,1,0,0,1
+Wicomico,008-004,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,008-004,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,008-004,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,008-004,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,008-004,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,008-004,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,008-004,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,008-004,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,008-004,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,008-004,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,008-004,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,008-004,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,008-004,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,008-004,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,008-004,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,008-004,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,008-004,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,008-004,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,008-004,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,008-004,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,008-004,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,008-004,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,008-004,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,008-004,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,008-004,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,008-004,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,008-004,President - Vice Pres,,BOT,Other Write-Ins,7,0,5,0,2
+Wicomico,008-004,Representative in Congress,01,REP,Andy Harris,560,282,183,19,76
+Wicomico,008-004,Representative in Congress,01,DEM,Mia Mason,422,102,261,31,28
+Wicomico,008-004,Representative in Congress,01,BOT,Other Write-Ins,1,0,1,0,0
+Wicomico,008-004,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,696,271,312,40,73
+Wicomico,008-004,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,106,46,45,2,13
+Wicomico,008-004,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,708,279,316,39,74
+Wicomico,008-004,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,90,38,39,2,11
+Wicomico,008-004,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,695,273,310,38,74
+Wicomico,008-004,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,96,41,41,3,11
+Wicomico,008-004,Board of Education,003,NON,Tonya Laird Lewis,729,288,321,39,81
+Wicomico,008-004,Board of Education,003,NON,Other Write-Ins,22,9,10,1,2
+Wicomico,008-005,President - Vice Pres,,REP,Donald J. Trump,381,231,62,13,75
+Wicomico,008-005,President - Vice Pres,,DEM,Joe Biden,431,169,194,24,44
+Wicomico,008-005,President - Vice Pres,,LIB,Jo Jorgensen,10,5,2,1,2
+Wicomico,008-005,President - Vice Pres,,GRN,Howie Gresham Hawkins,2,0,2,0,0
+Wicomico,008-005,President - Vice Pres,,BAR,Jerome M. Segal,2,1,1,0,0
+Wicomico,008-005,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,008-005,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,008-005,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,008-005,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,008-005,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,008-005,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,008-005,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,008-005,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,008-005,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,008-005,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,008-005,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,008-005,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,008-005,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,008-005,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,008-005,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,008-005,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,008-005,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,008-005,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,008-005,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,008-005,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,008-005,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,008-005,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,008-005,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,008-005,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,008-005,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,008-005,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,008-005,President - Vice Pres,,BOT,Other Write-Ins,9,3,4,0,2
+Wicomico,008-005,Representative in Congress,01,REP,Andy Harris,411,240,79,16,76
+Wicomico,008-005,Representative in Congress,01,DEM,Mia Mason,412,161,184,20,47
+Wicomico,008-005,Representative in Congress,01,BOT,Other Write-Ins,1,0,1,0,0
+Wicomico,008-005,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,577,288,176,24,89
+Wicomico,008-005,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,139,70,42,4,23
+Wicomico,008-005,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,583,283,186,24,90
+Wicomico,008-005,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,136,74,36,5,21
+Wicomico,008-005,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,572,280,179,23,90
+Wicomico,008-005,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,152,79,45,5,23
+Wicomico,009-001,President - Vice Pres,,REP,Donald J. Trump,205,117,46,7,35
+Wicomico,009-001,President - Vice Pres,,DEM,Joe Biden,1105,409,452,71,173
+Wicomico,009-001,President - Vice Pres,,LIB,Jo Jorgensen,5,0,0,1,4
+Wicomico,009-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,9,8,1,0,0
+Wicomico,009-001,President - Vice Pres,,BAR,Jerome M. Segal,4,2,0,0,2
+Wicomico,009-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,009-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,009-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,009-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,009-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,009-001,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,009-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,009-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,009-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,009-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,009-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,009-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,009-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,009-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,009-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,009-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,009-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,009-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,009-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,009-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,009-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,009-001,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,009-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,009-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,009-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,009-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,009-001,President - Vice Pres,,BOT,Other Write-Ins,4,0,2,0,2
+Wicomico,009-001,Representative in Congress,01,REP,Andy Harris,283,144,82,13,44
+Wicomico,009-001,Representative in Congress,01,DEM,Mia Mason,1036,381,425,61,169
+Wicomico,009-001,Representative in Congress,01,BOT,Other Write-Ins,4,2,2,0,0
+Wicomico,009-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,935,385,339,54,157
+Wicomico,009-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,241,106,70,17,48
+Wicomico,009-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,911,364,346,53,148
+Wicomico,009-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,256,123,63,16,54
+Wicomico,009-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,866,355,329,43,139
+Wicomico,009-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,291,131,75,25,60
+Wicomico,009-002,President - Vice Pres,,REP,Donald J. Trump,40,10,12,2,16
+Wicomico,009-002,President - Vice Pres,,DEM,Joe Biden,816,273,281,69,193
+Wicomico,009-002,President - Vice Pres,,LIB,Jo Jorgensen,2,1,0,1,0
+Wicomico,009-002,President - Vice Pres,,GRN,Howie Gresham Hawkins,8,4,0,0,4
+Wicomico,009-002,President - Vice Pres,,BAR,Jerome M. Segal,5,2,0,0,3
+Wicomico,009-002,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,009-002,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,009-002,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,009-002,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,009-002,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,009-002,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,009-002,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,009-002,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,009-002,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,009-002,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,009-002,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,009-002,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,009-002,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,009-002,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,009-002,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,009-002,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,009-002,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,009-002,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,009-002,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,009-002,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,009-002,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,009-002,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,009-002,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,009-002,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,009-002,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,009-002,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,009-002,President - Vice Pres,,BOT,Other Write-Ins,1,0,1,0,0
+Wicomico,009-002,Representative in Congress,01,REP,Andy Harris,90,34,26,9,21
+Wicomico,009-002,Representative in Congress,01,DEM,Mia Mason,777,254,273,62,188
+Wicomico,009-002,Representative in Congress,01,BOT,Other Write-Ins,0,0,0,0,0
+Wicomico,009-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,604,210,188,47,159
+Wicomico,009-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,181,65,61,17,38
+Wicomico,009-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,566,187,191,45,143
+Wicomico,009-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,212,81,57,19,55
+Wicomico,009-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,550,184,189,46,131
+Wicomico,009-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,224,84,60,16,64
+Wicomico,009-003,President - Vice Pres,,REP,Donald J. Trump,165,77,37,10,41
+Wicomico,009-003,President - Vice Pres,,DEM,Joe Biden,662,169,265,58,170
+Wicomico,009-003,President - Vice Pres,,LIB,Jo Jorgensen,6,0,2,2,2
+Wicomico,009-003,President - Vice Pres,,GRN,Howie Gresham Hawkins,13,2,4,1,6
+Wicomico,009-003,President - Vice Pres,,BAR,Jerome M. Segal,7,1,0,0,6
+Wicomico,009-003,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,009-003,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,009-003,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,009-003,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,009-003,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,009-003,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,009-003,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,009-003,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,009-003,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,009-003,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,009-003,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,009-003,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,009-003,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,009-003,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,009-003,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,009-003,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,009-003,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,009-003,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,009-003,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,009-003,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,009-003,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,009-003,President - Vice Pres,,OTH,Kanye West,1,0,0,0,1
+Wicomico,009-003,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,009-003,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,009-003,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,009-003,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,009-003,President - Vice Pres,,BOT,Other Write-Ins,1,1,0,0,0
+Wicomico,009-003,Representative in Congress,01,REP,Andy Harris,215,84,60,16,55
+Wicomico,009-003,Representative in Congress,01,DEM,Mia Mason,620,157,245,53,165
+Wicomico,009-003,Representative in Congress,01,BOT,Other Write-Ins,5,1,4,0,0
+Wicomico,009-003,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,602,173,228,46,155
+Wicomico,009-003,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,152,39,45,15,53
+Wicomico,009-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,568,154,225,43,146
+Wicomico,009-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,176,56,45,16,59
+Wicomico,009-003,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,537,155,212,38,132
+Wicomico,009-003,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,199,54,54,19,72
+Wicomico,009-004,President - Vice Pres,,REP,Donald J. Trump,38,22,4,4,8
+Wicomico,009-004,President - Vice Pres,,DEM,Joe Biden,66,21,26,7,12
+Wicomico,009-004,President - Vice Pres,,LIB,Jo Jorgensen,2,1,1,0,0
+Wicomico,009-004,President - Vice Pres,,GRN,Howie Gresham Hawkins,0,0,0,0,0
+Wicomico,009-004,President - Vice Pres,,BAR,Jerome M. Segal,0,0,0,0,0
+Wicomico,009-004,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,009-004,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,009-004,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,009-004,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,009-004,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,009-004,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,009-004,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,009-004,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,009-004,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,009-004,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,009-004,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,009-004,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,009-004,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,009-004,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,009-004,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,009-004,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,009-004,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,009-004,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,009-004,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,009-004,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,009-004,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,009-004,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,009-004,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,009-004,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,009-004,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,009-004,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,009-004,President - Vice Pres,,BOT,Other Write-Ins,2,0,1,0,1
+Wicomico,009-004,Representative in Congress,01,REP,Andy Harris,41,22,6,3,10
+Wicomico,009-004,Representative in Congress,01,DEM,Mia Mason,64,21,25,8,10
+Wicomico,009-004,Representative in Congress,01,BOT,Other Write-Ins,0,0,0,0,0
+Wicomico,009-004,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,71,28,24,7,12
+Wicomico,009-004,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,24,11,4,4,5
+Wicomico,009-004,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,75,28,25,7,15
+Wicomico,009-004,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,18,10,3,3,2
+Wicomico,009-004,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,67,25,22,7,13
+Wicomico,009-004,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,22,12,5,3,2
+Wicomico,009-005,President - Vice Pres,,REP,Donald J. Trump,164,56,37,6,65
+Wicomico,009-005,President - Vice Pres,,DEM,Joe Biden,193,46,102,11,34
+Wicomico,009-005,President - Vice Pres,,LIB,Jo Jorgensen,4,2,0,0,2
+Wicomico,009-005,President - Vice Pres,,GRN,Howie Gresham Hawkins,2,0,0,0,2
+Wicomico,009-005,President - Vice Pres,,BAR,Jerome M. Segal,3,2,0,0,1
+Wicomico,009-005,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,009-005,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,009-005,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,009-005,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,009-005,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,009-005,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,009-005,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,009-005,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,009-005,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,009-005,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,009-005,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,009-005,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,009-005,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,009-005,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,009-005,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,009-005,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,009-005,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,009-005,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,009-005,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,009-005,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,009-005,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,009-005,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,009-005,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,009-005,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,009-005,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,009-005,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,009-005,President - Vice Pres,,BOT,Other Write-Ins,1,0,0,0,1
+Wicomico,009-005,Representative in Congress,01,REP,Andy Harris,182,59,44,8,71
+Wicomico,009-005,Representative in Congress,01,DEM,Mia Mason,177,48,90,10,29
+Wicomico,009-005,Representative in Congress,01,BOT,Other Write-Ins,0,0,0,0,0
+Wicomico,009-005,County Council,002,REP,Nicole Acle,147,50,38,5,54
+Wicomico,009-005,County Council,002,DEM,Alexander Scott,208,54,97,13,44
+Wicomico,009-005,County Council,002,BOT,Other Write-Ins,1,1,0,0,0
+Wicomico,009-005,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,264,78,90,14,82
+Wicomico,009-005,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,45,16,17,1,11
+Wicomico,009-005,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,259,75,90,14,80
+Wicomico,009-005,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,51,19,19,1,12
+Wicomico,009-005,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,253,74,87,14,78
+Wicomico,009-005,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,55,20,19,1,15
+Wicomico,009-006,President - Vice Pres,,REP,Donald J. Trump,1547,889,257,26,375
+Wicomico,009-006,President - Vice Pres,,DEM,Joe Biden,1234,427,630,65,112
+Wicomico,009-006,President - Vice Pres,,LIB,Jo Jorgensen,32,11,12,1,8
+Wicomico,009-006,President - Vice Pres,,GRN,Howie Gresham Hawkins,11,3,4,0,4
+Wicomico,009-006,President - Vice Pres,,BAR,Jerome M. Segal,3,2,0,0,1
+Wicomico,009-006,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,009-006,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,009-006,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,009-006,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,009-006,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,009-006,President - Vice Pres,,OTH,Brian Carroll,1,1,0,0,0
+Wicomico,009-006,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,009-006,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,009-006,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,009-006,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,009-006,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,009-006,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,009-006,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,009-006,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,009-006,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,009-006,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,009-006,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,009-006,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,009-006,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,009-006,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,009-006,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,009-006,President - Vice Pres,,OTH,Kanye West,2,1,1,0,0
+Wicomico,009-006,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,009-006,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,009-006,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,009-006,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,009-006,President - Vice Pres,,BOT,Other Write-Ins,15,7,5,1,2
+Wicomico,009-006,Representative in Congress,01,REP,Andy Harris,1693,935,329,31,398
+Wicomico,009-006,Representative in Congress,01,DEM,Mia Mason,1122,396,560,63,103
+Wicomico,009-006,Representative in Congress,01,BOT,Other Write-Ins,7,4,3,0,0
+Wicomico,009-006,County Council,002,REP,Nicole Acle,1406,762,304,28,312
+Wicomico,009-006,County Council,002,DEM,Alexander Scott,1357,551,560,62,184
+Wicomico,009-006,County Council,002,BOT,Other Write-Ins,6,5,1,0,0
+Wicomico,009-006,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,2084,1005,644,63,372
+Wicomico,009-006,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,344,165,84,14,81
+Wicomico,009-006,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,2121,1017,652,62,390
+Wicomico,009-006,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,295,150,72,13,60
+Wicomico,009-006,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,2066,994,633,60,379
+Wicomico,009-006,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,342,164,94,14,70
+Wicomico,009-007,President - Vice Pres,,REP,Donald J. Trump,272,165,44,5,58
+Wicomico,009-007,President - Vice Pres,,DEM,Joe Biden,457,186,188,27,56
+Wicomico,009-007,President - Vice Pres,,LIB,Jo Jorgensen,7,0,2,1,4
+Wicomico,009-007,President - Vice Pres,,GRN,Howie Gresham Hawkins,7,1,4,0,2
+Wicomico,009-007,President - Vice Pres,,BAR,Jerome M. Segal,2,0,1,0,1
+Wicomico,009-007,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,009-007,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,009-007,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,009-007,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,009-007,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,009-007,President - Vice Pres,,OTH,Brian Carroll,1,0,0,0,1
+Wicomico,009-007,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,009-007,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,009-007,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,009-007,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,009-007,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,009-007,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,009-007,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,009-007,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,009-007,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,009-007,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,009-007,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,009-007,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,009-007,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,009-007,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,009-007,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,009-007,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,009-007,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,009-007,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,009-007,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,009-007,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,009-007,President - Vice Pres,,BOT,Other Write-Ins,2,1,0,0,1
+Wicomico,009-007,Representative in Congress,01,REP,Andy Harris,296,168,54,6,68
+Wicomico,009-007,Representative in Congress,01,DEM,Mia Mason,438,183,173,28,54
+Wicomico,009-007,Representative in Congress,01,BOT,Other Write-Ins,0,0,0,0,0
+Wicomico,009-007,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,520,256,152,23,89
+Wicomico,009-007,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,120,56,33,5,26
+Wicomico,009-007,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,511,247,147,25,92
+Wicomico,009-007,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,123,63,34,3,23
+Wicomico,009-007,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,515,244,149,26,96
+Wicomico,009-007,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,119,66,33,2,18
+Wicomico,009-008,President - Vice Pres,,REP,Donald J. Trump,398,198,64,13,123
+Wicomico,009-008,President - Vice Pres,,DEM,Joe Biden,463,173,198,27,65
+Wicomico,009-008,President - Vice Pres,,LIB,Jo Jorgensen,8,2,0,0,6
+Wicomico,009-008,President - Vice Pres,,GRN,Howie Gresham Hawkins,3,2,1,0,0
+Wicomico,009-008,President - Vice Pres,,BAR,Jerome M. Segal,0,0,0,0,0
+Wicomico,009-008,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,009-008,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,009-008,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,009-008,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,009-008,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,009-008,President - Vice Pres,,OTH,Brian Carroll,1,0,1,0,0
+Wicomico,009-008,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,009-008,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,009-008,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,009-008,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,009-008,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,009-008,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,009-008,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,009-008,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,009-008,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,009-008,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,009-008,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,009-008,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,009-008,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,009-008,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,009-008,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,009-008,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,009-008,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,009-008,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,009-008,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,009-008,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,009-008,President - Vice Pres,,BOT,Other Write-Ins,6,2,1,0,3
+Wicomico,009-008,Representative in Congress,01,REP,Andy Harris,438,212,76,14,136
+Wicomico,009-008,Representative in Congress,01,DEM,Mia Mason,425,158,184,25,58
+Wicomico,009-008,Representative in Congress,01,BOT,Other Write-Ins,0,0,0,0,0
+Wicomico,009-008,County Council,002,REP,Nicole Acle,361,176,70,15,100
+Wicomico,009-008,County Council,002,DEM,Alexander Scott,485,190,183,24,88
+Wicomico,009-008,County Council,002,BOT,Other Write-Ins,0,0,0,0,0
+Wicomico,009-008,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,657,295,190,30,142
+Wicomico,009-008,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,102,50,19,5,28
+Wicomico,009-008,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,655,295,187,29,144
+Wicomico,009-008,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,105,50,24,6,25
+Wicomico,009-008,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,658,297,185,29,147
+Wicomico,009-008,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,97,47,23,6,21
+Wicomico,010-001,President - Vice Pres,,REP,Donald J. Trump,56,16,6,2,32
+Wicomico,010-001,President - Vice Pres,,DEM,Joe Biden,152,33,59,10,50
+Wicomico,010-001,President - Vice Pres,,LIB,Jo Jorgensen,3,0,0,0,3
+Wicomico,010-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,4,0,0,0,4
+Wicomico,010-001,President - Vice Pres,,BAR,Jerome M. Segal,1,0,0,0,1
+Wicomico,010-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,010-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,010-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,010-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,010-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,010-001,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,010-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,010-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,010-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,010-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,010-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,010-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,010-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,010-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,010-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,010-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,010-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,010-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,010-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,010-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,010-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,010-001,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,010-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,010-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,010-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,010-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,010-001,President - Vice Pres,,BOT,Other Write-Ins,0,0,0,0,0
+Wicomico,010-001,Representative in Congress,01,REP,Andy Harris,79,17,17,2,43
+Wicomico,010-001,Representative in Congress,01,DEM,Mia Mason,136,32,50,10,44
+Wicomico,010-001,Representative in Congress,01,BOT,Other Write-Ins,2,1,0,0,1
+Wicomico,010-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,147,36,47,4,60
+Wicomico,010-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,49,11,11,5,22
+Wicomico,010-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,148,37,47,5,59
+Wicomico,010-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,47,9,11,4,23
+Wicomico,010-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,148,34,48,5,61
+Wicomico,010-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,47,10,11,4,22
+Wicomico,010-002,President - Vice Pres,,REP,Donald J. Trump,35,10,7,1,17
+Wicomico,010-002,President - Vice Pres,,DEM,Joe Biden,16,2,9,4,1
+Wicomico,010-002,President - Vice Pres,,LIB,Jo Jorgensen,1,0,1,0,0
+Wicomico,010-002,President - Vice Pres,,GRN,Howie Gresham Hawkins,0,0,0,0,0
+Wicomico,010-002,President - Vice Pres,,BAR,Jerome M. Segal,0,0,0,0,0
+Wicomico,010-002,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,010-002,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,010-002,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,010-002,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,010-002,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,010-002,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,010-002,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,010-002,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,010-002,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,010-002,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,010-002,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,010-002,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,010-002,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,010-002,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,010-002,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,010-002,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,010-002,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,010-002,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,010-002,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,010-002,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,010-002,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,010-002,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,010-002,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,010-002,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,010-002,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,010-002,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,010-002,President - Vice Pres,,BOT,Other Write-Ins,0,0,0,0,0
+Wicomico,010-002,Representative in Congress,01,REP,Andy Harris,30,8,4,1,17
+Wicomico,010-002,Representative in Congress,01,DEM,Mia Mason,21,3,13,4,1
+Wicomico,010-002,Representative in Congress,01,BOT,Other Write-Ins,0,0,0,0,0
+Wicomico,010-002,County Council,002,REP,Nicole Acle,32,9,3,3,17
+Wicomico,010-002,County Council,002,DEM,Alexander Scott,21,3,14,2,2
+Wicomico,010-002,County Council,002,BOT,Other Write-Ins,0,0,0,0,0
+Wicomico,010-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,44,11,14,3,16
+Wicomico,010-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,5,1,1,0,3
+Wicomico,010-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,44,11,13,3,17
+Wicomico,010-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,3,1,1,0,1
+Wicomico,010-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,41,10,11,3,17
+Wicomico,010-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,6,2,3,0,1
+Wicomico,010-003,President - Vice Pres,,REP,Donald J. Trump,305,116,37,10,142
+Wicomico,010-003,President - Vice Pres,,DEM,Joe Biden,86,23,32,6,25
+Wicomico,010-003,President - Vice Pres,,LIB,Jo Jorgensen,12,7,1,0,4
+Wicomico,010-003,President - Vice Pres,,GRN,Howie Gresham Hawkins,2,1,0,0,1
+Wicomico,010-003,President - Vice Pres,,BAR,Jerome M. Segal,0,0,0,0,0
+Wicomico,010-003,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,010-003,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,010-003,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,010-003,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,010-003,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,010-003,President - Vice Pres,,OTH,Brian Carroll,1,0,1,0,0
+Wicomico,010-003,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,010-003,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,010-003,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,010-003,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,010-003,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,010-003,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,010-003,President - Vice Pres,,OTH,Tom Hoefling,2,0,0,0,2
+Wicomico,010-003,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,010-003,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,010-003,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,010-003,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,010-003,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,010-003,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,010-003,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,010-003,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,010-003,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,010-003,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,010-003,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,010-003,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,010-003,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,010-003,President - Vice Pres,,BOT,Other Write-Ins,2,1,0,0,1
+Wicomico,010-003,Representative in Congress,01,REP,Andy Harris,326,123,44,10,149
+Wicomico,010-003,Representative in Congress,01,DEM,Mia Mason,78,24,24,6,24
+Wicomico,010-003,Representative in Congress,01,BOT,Other Write-Ins,0,0,0,0,0
+Wicomico,010-003,County Council,002,REP,Nicole Acle,280,104,37,10,129
+Wicomico,010-003,County Council,002,DEM,Alexander Scott,114,41,26,5,42
+Wicomico,010-003,County Council,002,BOT,Other Write-Ins,1,1,0,0,0
+Wicomico,010-003,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,289,98,49,9,133
+Wicomico,010-003,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,61,27,6,4,24
+Wicomico,010-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,288,101,47,10,130
+Wicomico,010-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,58,23,7,3,25
+Wicomico,010-003,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,291,100,48,10,133
+Wicomico,010-003,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,58,24,9,3,22
+Wicomico,011-001,President - Vice Pres,,REP,Donald J. Trump,29,19,1,1,8
+Wicomico,011-001,President - Vice Pres,,DEM,Joe Biden,138,47,57,10,24
+Wicomico,011-001,President - Vice Pres,,LIB,Jo Jorgensen,2,0,1,0,1
+Wicomico,011-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,1,0,1,0,0
+Wicomico,011-001,President - Vice Pres,,BAR,Jerome M. Segal,1,1,0,0,0
+Wicomico,011-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,011-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,011-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,011-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,011-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,011-001,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,011-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,011-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,011-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,011-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,011-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,011-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,011-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,011-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,011-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,011-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,011-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,011-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,011-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,011-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,011-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,011-001,President - Vice Pres,,OTH,Kanye West,1,0,0,0,1
+Wicomico,011-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,011-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,011-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,011-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,011-001,President - Vice Pres,,BOT,Other Write-Ins,0,0,0,0,0
+Wicomico,011-001,Representative in Congress,01,REP,Andy Harris,37,20,7,0,10
+Wicomico,011-001,Representative in Congress,01,DEM,Mia Mason,131,46,52,10,23
+Wicomico,011-001,Representative in Congress,01,BOT,Other Write-Ins,0,0,0,0,0
+Wicomico,011-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,116,48,36,9,23
+Wicomico,011-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,41,14,14,2,11
+Wicomico,011-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,109,42,38,9,20
+Wicomico,011-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,46,19,13,1,13
+Wicomico,011-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,103,40,34,9,20
+Wicomico,011-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,48,20,14,1,13
+Wicomico,011-002,President - Vice Pres,,REP,Donald J. Trump,126,71,17,4,34
+Wicomico,011-002,President - Vice Pres,,DEM,Joe Biden,88,30,34,10,14
+Wicomico,011-002,President - Vice Pres,,LIB,Jo Jorgensen,1,0,0,0,1
+Wicomico,011-002,President - Vice Pres,,GRN,Howie Gresham Hawkins,1,0,0,0,1
+Wicomico,011-002,President - Vice Pres,,BAR,Jerome M. Segal,0,0,0,0,0
+Wicomico,011-002,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,011-002,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,011-002,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,011-002,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,011-002,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,011-002,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,011-002,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,011-002,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,011-002,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,011-002,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,011-002,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,011-002,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,011-002,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,011-002,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,011-002,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,011-002,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,011-002,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,011-002,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,011-002,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,011-002,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,011-002,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,011-002,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,011-002,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,011-002,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,011-002,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,011-002,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,011-002,President - Vice Pres,,BOT,Other Write-Ins,2,0,1,0,1
+Wicomico,011-002,Representative in Congress,01,REP,Andy Harris,138,71,23,4,40
+Wicomico,011-002,Representative in Congress,01,DEM,Mia Mason,76,29,28,9,10
+Wicomico,011-002,Representative in Congress,01,BOT,Other Write-Ins,0,0,0,0,0
+Wicomico,011-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,159,77,41,6,35
+Wicomico,011-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,23,11,4,2,6
+Wicomico,011-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,159,78,40,5,36
+Wicomico,011-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,20,8,5,2,5
+Wicomico,011-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,158,74,43,5,36
+Wicomico,011-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,21,12,2,2,5
+Wicomico,011-003,President - Vice Pres,,REP,Donald J. Trump,141,94,19,7,21
+Wicomico,011-003,President - Vice Pres,,DEM,Joe Biden,98,37,36,8,17
+Wicomico,011-003,President - Vice Pres,,LIB,Jo Jorgensen,2,1,0,0,1
+Wicomico,011-003,President - Vice Pres,,GRN,Howie Gresham Hawkins,0,0,0,0,0
+Wicomico,011-003,President - Vice Pres,,BAR,Jerome M. Segal,1,0,0,0,1
+Wicomico,011-003,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,011-003,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,011-003,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,011-003,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,011-003,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,011-003,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,011-003,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,011-003,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,011-003,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,011-003,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,011-003,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,011-003,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,011-003,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,011-003,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,011-003,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,011-003,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,011-003,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,011-003,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,011-003,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,011-003,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,011-003,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,011-003,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,011-003,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,011-003,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,011-003,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,011-003,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,011-003,President - Vice Pres,,BOT,Other Write-Ins,1,0,1,0,0
+Wicomico,011-003,Representative in Congress,01,REP,Andy Harris,149,95,24,8,22
+Wicomico,011-003,Representative in Congress,01,DEM,Mia Mason,94,35,33,7,19
+Wicomico,011-003,Representative in Congress,01,BOT,Other Write-Ins,0,0,0,0,0
+Wicomico,011-003,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,171,92,38,10,31
+Wicomico,011-003,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,40,22,7,3,8
+Wicomico,011-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,168,94,37,9,28
+Wicomico,011-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,42,19,8,4,11
+Wicomico,011-003,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,163,94,35,9,25
+Wicomico,011-003,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,47,19,10,4,14
+Wicomico,011-004,President - Vice Pres,,REP,Donald J. Trump,888,446,170,20,252
+Wicomico,011-004,President - Vice Pres,,DEM,Joe Biden,768,288,342,40,98
+Wicomico,011-004,President - Vice Pres,,LIB,Jo Jorgensen,23,10,4,0,9
+Wicomico,011-004,President - Vice Pres,,GRN,Howie Gresham Hawkins,17,10,3,1,3
+Wicomico,011-004,President - Vice Pres,,BAR,Jerome M. Segal,7,5,1,0,1
+Wicomico,011-004,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,011-004,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,011-004,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,011-004,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,011-004,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,011-004,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,011-004,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,011-004,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,011-004,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,011-004,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,011-004,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,011-004,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,011-004,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,011-004,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,011-004,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,011-004,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,011-004,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,011-004,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,011-004,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,011-004,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,011-004,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,011-004,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,011-004,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,011-004,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,011-004,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,011-004,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,011-004,President - Vice Pres,,BOT,Other Write-Ins,12,0,6,2,4
+Wicomico,011-004,Representative in Congress,01,REP,Andy Harris,980,481,198,24,277
+Wicomico,011-004,Representative in Congress,01,DEM,Mia Mason,716,274,315,39,88
+Wicomico,011-004,Representative in Congress,01,BOT,Other Write-Ins,3,0,3,0,0
+Wicomico,011-004,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,1233,572,358,45,258
+Wicomico,011-004,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,292,111,86,13,82
+Wicomico,011-004,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1243,563,373,44,263
+Wicomico,011-004,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,278,119,73,13,73
+Wicomico,011-004,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,1231,566,359,42,264
+Wicomico,011-004,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,284,115,84,16,69
+Wicomico,013-001,President - Vice Pres,,REP,Donald J. Trump,108,43,26,6,33
+Wicomico,013-001,President - Vice Pres,,DEM,Joe Biden,340,105,145,27,63
+Wicomico,013-001,President - Vice Pres,,LIB,Jo Jorgensen,6,1,3,1,1
+Wicomico,013-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,3,0,3,0,0
+Wicomico,013-001,President - Vice Pres,,BAR,Jerome M. Segal,2,0,2,0,0
+Wicomico,013-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,013-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,013-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,013-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,013-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,013-001,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,013-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,013-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,013-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,013-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,013-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,013-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,013-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,013-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,013-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,013-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,013-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,013-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,013-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,013-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,013-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,013-001,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,013-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,013-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,013-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,013-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,013-001,President - Vice Pres,,BOT,Other Write-Ins,1,1,0,0,0
+Wicomico,013-001,Representative in Congress,01,REP,Andy Harris,122,41,38,9,34
+Wicomico,013-001,Representative in Congress,01,DEM,Mia Mason,333,107,140,24,62
+Wicomico,013-001,Representative in Congress,01,BOT,Other Write-Ins,0,0,0,0,0
+Wicomico,013-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,323,108,130,21,64
+Wicomico,013-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,96,29,38,6,23
+Wicomico,013-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,335,110,148,19,58
+Wicomico,013-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,80,26,20,7,27
+Wicomico,013-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,321,99,138,20,64
+Wicomico,013-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,89,30,30,6,23
+Wicomico,013-002,President - Vice Pres,,REP,Donald J. Trump,417,210,75,23,109
+Wicomico,013-002,President - Vice Pres,,DEM,Joe Biden,1005,383,382,57,183
+Wicomico,013-002,President - Vice Pres,,LIB,Jo Jorgensen,17,5,4,2,6
+Wicomico,013-002,President - Vice Pres,,GRN,Howie Gresham Hawkins,11,5,2,1,3
+Wicomico,013-002,President - Vice Pres,,BAR,Jerome M. Segal,5,2,0,0,3
+Wicomico,013-002,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,013-002,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,013-002,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,013-002,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,013-002,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,013-002,President - Vice Pres,,OTH,Brian Carroll,1,1,0,0,0
+Wicomico,013-002,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,013-002,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,013-002,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,013-002,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,013-002,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,013-002,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,013-002,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,013-002,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,013-002,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,013-002,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,013-002,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,013-002,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,013-002,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,013-002,President - Vice Pres,,OTH,Jade Simmons,1,1,0,0,0
+Wicomico,013-002,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,013-002,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,013-002,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,013-002,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,013-002,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,013-002,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,013-002,President - Vice Pres,,BOT,Other Write-Ins,8,1,3,1,3
+Wicomico,013-002,Representative in Congress,01,REP,Andy Harris,504,240,103,30,131
+Wicomico,013-002,Representative in Congress,01,DEM,Mia Mason,928,356,350,52,170
+Wicomico,013-002,Representative in Congress,01,BOT,Other Write-Ins,4,2,0,1,1
+Wicomico,013-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,993,412,302,59,220
+Wicomico,013-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,294,137,81,16,60
+Wicomico,013-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,995,418,313,61,203
+Wicomico,013-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,284,124,69,12,79
+Wicomico,013-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,946,407,290,50,199
+Wicomico,013-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,321,138,87,19,77
+Wicomico,013-003,President - Vice Pres,,REP,Donald J. Trump,812,445,163,32,172
+Wicomico,013-003,President - Vice Pres,,DEM,Joe Biden,1213,373,667,55,118
+Wicomico,013-003,President - Vice Pres,,LIB,Jo Jorgensen,30,11,10,2,7
+Wicomico,013-003,President - Vice Pres,,GRN,Howie Gresham Hawkins,8,2,1,2,3
+Wicomico,013-003,President - Vice Pres,,BAR,Jerome M. Segal,6,2,1,0,3
+Wicomico,013-003,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,013-003,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,013-003,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,013-003,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,013-003,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,013-003,President - Vice Pres,,OTH,Brian Carroll,2,1,1,0,0
+Wicomico,013-003,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,013-003,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,013-003,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,013-003,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,013-003,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,013-003,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,013-003,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,013-003,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,013-003,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,013-003,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,013-003,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,013-003,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,013-003,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,013-003,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,013-003,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,013-003,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,013-003,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,013-003,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,013-003,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,013-003,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,013-003,President - Vice Pres,,BOT,Other Write-Ins,6,2,3,0,1
+Wicomico,013-003,Representative in Congress,01,REP,Andy Harris,894,468,211,35,180
+Wicomico,013-003,Representative in Congress,01,DEM,Mia Mason,1142,357,615,51,119
+Wicomico,013-003,Representative in Congress,01,BOT,Other Write-Ins,4,3,0,0,1
+Wicomico,013-003,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,1389,573,547,51,218
+Wicomico,013-003,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,286,121,97,19,49
+Wicomico,013-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1376,559,553,52,212
+Wicomico,013-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,279,120,89,19,51
+Wicomico,013-003,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,1385,566,544,51,224
+Wicomico,013-003,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,275,112,100,19,44
+Wicomico,013-004,President - Vice Pres,,REP,Donald J. Trump,282,127,63,20,72
+Wicomico,013-004,President - Vice Pres,,DEM,Joe Biden,598,208,258,44,88
+Wicomico,013-004,President - Vice Pres,,LIB,Jo Jorgensen,19,5,6,1,7
+Wicomico,013-004,President - Vice Pres,,GRN,Howie Gresham Hawkins,10,1,6,1,2
+Wicomico,013-004,President - Vice Pres,,BAR,Jerome M. Segal,7,3,1,0,3
+Wicomico,013-004,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,013-004,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,013-004,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,013-004,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,013-004,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,013-004,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,013-004,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,013-004,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,013-004,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,013-004,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,013-004,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,013-004,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,013-004,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,013-004,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,013-004,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,013-004,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,013-004,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,013-004,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,013-004,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,013-004,President - Vice Pres,,OTH,Jade Simmons,1,0,0,0,1
+Wicomico,013-004,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,013-004,President - Vice Pres,,OTH,Kanye West,1,0,0,0,1
+Wicomico,013-004,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,013-004,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,013-004,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,013-004,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,013-004,President - Vice Pres,,BOT,Other Write-Ins,9,3,2,0,4
+Wicomico,013-004,Representative in Congress,01,REP,Andy Harris,316,145,74,22,75
+Wicomico,013-004,Representative in Congress,01,DEM,Mia Mason,588,195,253,41,99
+Wicomico,013-004,Representative in Congress,01,BOT,Other Write-Ins,1,0,0,0,1
+Wicomico,013-004,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,673,250,240,46,137
+Wicomico,013-004,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,122,58,27,11,26
+Wicomico,013-004,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,627,232,229,43,123
+Wicomico,013-004,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,155,71,35,13,36
+Wicomico,013-004,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,610,232,214,46,118
+Wicomico,013-004,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,168,75,41,10,42
+Wicomico,014-001,President - Vice Pres,,REP,Donald J. Trump,180,43,22,5,110
+Wicomico,014-001,President - Vice Pres,,DEM,Joe Biden,46,10,17,6,13
+Wicomico,014-001,President - Vice Pres,,LIB,Jo Jorgensen,1,0,1,0,0
+Wicomico,014-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,1,1,0,0,0
+Wicomico,014-001,President - Vice Pres,,BAR,Jerome M. Segal,1,1,0,0,0
+Wicomico,014-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,014-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,014-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,014-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,014-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,014-001,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,014-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,014-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,014-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,014-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,014-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,014-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,014-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,014-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,014-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,014-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,014-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,014-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,014-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,014-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,014-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,014-001,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,014-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,014-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,014-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,014-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,014-001,President - Vice Pres,,BOT,Other Write-Ins,2,1,0,0,1
+Wicomico,014-001,Representative in Congress,01,REP,Andy Harris,188,44,23,6,115
+Wicomico,014-001,Representative in Congress,01,DEM,Mia Mason,41,11,17,4,9
+Wicomico,014-001,Representative in Congress,01,BOT,Other Write-Ins,0,0,0,0,0
+Wicomico,014-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,163,41,31,9,82
+Wicomico,014-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,37,7,2,1,27
+Wicomico,014-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,173,43,30,9,91
+Wicomico,014-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,28,6,3,1,18
+Wicomico,014-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,166,42,29,9,86
+Wicomico,014-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,33,6,3,1,23
+Wicomico,014-001,Board of Education,003,NON,Tonya Laird Lewis,192,43,35,9,105
+Wicomico,014-001,Board of Education,003,NON,Other Write-Ins,4,3,0,0,1
+Wicomico,014-002,President - Vice Pres,,REP,Donald J. Trump,606,110,67,19,410
+Wicomico,014-002,President - Vice Pres,,DEM,Joe Biden,200,26,90,17,67
+Wicomico,014-002,President - Vice Pres,,LIB,Jo Jorgensen,11,0,3,0,8
+Wicomico,014-002,President - Vice Pres,,GRN,Howie Gresham Hawkins,5,1,2,0,2
+Wicomico,014-002,President - Vice Pres,,BAR,Jerome M. Segal,1,0,0,0,1
+Wicomico,014-002,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,014-002,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,014-002,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,014-002,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,014-002,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,014-002,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,014-002,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,014-002,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,014-002,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,014-002,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,014-002,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,014-002,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,014-002,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,014-002,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,014-002,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,014-002,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,014-002,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,014-002,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,014-002,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,014-002,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,014-002,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,014-002,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,014-002,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,014-002,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,014-002,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,014-002,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,014-002,President - Vice Pres,,BOT,Other Write-Ins,0,0,0,0,0
+Wicomico,014-002,Representative in Congress,01,REP,Andy Harris,619,111,73,20,415
+Wicomico,014-002,Representative in Congress,01,DEM,Mia Mason,184,24,77,16,67
+Wicomico,014-002,Representative in Congress,01,BOT,Other Write-Ins,1,0,0,0,1
+Wicomico,014-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,587,91,104,27,365
+Wicomico,014-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,127,29,24,6,68
+Wicomico,014-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,600,87,107,28,378
+Wicomico,014-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,114,33,20,4,57
+Wicomico,014-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,591,93,102,23,373
+Wicomico,014-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,121,27,24,9,61
+Wicomico,015-001,President - Vice Pres,,REP,Donald J. Trump,648,223,83,18,324
+Wicomico,015-001,President - Vice Pres,,DEM,Joe Biden,389,94,168,26,101
+Wicomico,015-001,President - Vice Pres,,LIB,Jo Jorgensen,6,3,1,0,2
+Wicomico,015-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,7,1,1,0,5
+Wicomico,015-001,President - Vice Pres,,BAR,Jerome M. Segal,4,0,0,0,4
+Wicomico,015-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,015-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,015-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,015-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,015-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,015-001,President - Vice Pres,,OTH,Brian Carroll,1,1,0,0,0
+Wicomico,015-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,015-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,015-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,015-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,015-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,015-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,015-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,015-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,015-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,015-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,015-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,015-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,015-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,015-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,015-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,015-001,President - Vice Pres,,OTH,Kanye West,2,0,1,0,1
+Wicomico,015-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,015-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,015-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,015-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,015-001,President - Vice Pres,,BOT,Other Write-Ins,5,0,3,0,2
+Wicomico,015-001,Representative in Congress,01,REP,Andy Harris,691,228,105,21,337
+Wicomico,015-001,Representative in Congress,01,DEM,Mia Mason,344,87,149,21,87
+Wicomico,015-001,Representative in Congress,01,BOT,Other Write-Ins,7,3,0,1,3
+Wicomico,015-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,750,222,181,32,315
+Wicomico,015-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,173,61,31,6,75
+Wicomico,015-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,772,226,177,30,339
+Wicomico,015-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,158,58,35,8,57
+Wicomico,015-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,759,230,178,26,325
+Wicomico,015-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,164,54,34,11,65
+Wicomico,015-002,President - Vice Pres,,REP,Donald J. Trump,124,54,12,4,54
+Wicomico,015-002,President - Vice Pres,,DEM,Joe Biden,60,18,26,3,13
+Wicomico,015-002,President - Vice Pres,,LIB,Jo Jorgensen,3,0,0,0,3
+Wicomico,015-002,President - Vice Pres,,GRN,Howie Gresham Hawkins,2,1,0,0,1
+Wicomico,015-002,President - Vice Pres,,BAR,Jerome M. Segal,1,0,0,0,1
+Wicomico,015-002,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,015-002,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,015-002,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,015-002,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,015-002,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,015-002,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,015-002,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,015-002,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,015-002,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,015-002,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,015-002,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,015-002,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,015-002,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,015-002,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,015-002,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,015-002,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,015-002,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,015-002,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,015-002,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,015-002,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,015-002,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,015-002,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,015-002,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,015-002,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,015-002,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,015-002,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,015-002,President - Vice Pres,,BOT,Other Write-Ins,2,1,0,0,1
+Wicomico,015-002,Representative in Congress,01,REP,Andy Harris,132,55,18,4,55
+Wicomico,015-002,Representative in Congress,01,DEM,Mia Mason,58,18,21,3,16
+Wicomico,015-002,Representative in Congress,01,BOT,Other Write-Ins,0,0,0,0,0
+Wicomico,015-002,County Council,002,REP,Nicole Acle,103,37,14,3,49
+Wicomico,015-002,County Council,002,DEM,Alexander Scott,82,37,21,3,21
+Wicomico,015-002,County Council,002,BOT,Other Write-Ins,0,0,0,0,0
+Wicomico,015-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,134,51,24,5,54
+Wicomico,015-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,26,9,5,0,12
+Wicomico,015-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,137,49,27,4,57
+Wicomico,015-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,19,8,2,0,9
+Wicomico,015-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,132,48,25,4,55
+Wicomico,015-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,24,9,4,0,11
+Wicomico,015-003,President - Vice Pres,,REP,Donald J. Trump,430,214,51,11,154
+Wicomico,015-003,President - Vice Pres,,DEM,Joe Biden,193,65,95,7,26
+Wicomico,015-003,President - Vice Pres,,LIB,Jo Jorgensen,6,3,0,0,3
+Wicomico,015-003,President - Vice Pres,,GRN,Howie Gresham Hawkins,3,1,0,0,2
+Wicomico,015-003,President - Vice Pres,,BAR,Jerome M. Segal,1,0,0,0,1
+Wicomico,015-003,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,015-003,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,015-003,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,015-003,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,015-003,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,015-003,President - Vice Pres,,OTH,Brian Carroll,1,0,1,0,0
+Wicomico,015-003,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,015-003,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,015-003,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,015-003,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,015-003,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,015-003,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,015-003,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,015-003,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,015-003,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,015-003,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,015-003,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,015-003,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,015-003,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,015-003,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,015-003,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,015-003,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,015-003,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,015-003,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,015-003,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,015-003,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,015-003,President - Vice Pres,,BOT,Other Write-Ins,3,2,0,0,1
+Wicomico,015-003,Representative in Congress,01,REP,Andy Harris,456,221,62,12,161
+Wicomico,015-003,Representative in Congress,01,DEM,Mia Mason,176,64,83,7,22
+Wicomico,015-003,Representative in Congress,01,BOT,Other Write-Ins,0,0,0,0,0
+Wicomico,015-003,County Council,002,REP,Nicole Acle,379,177,54,9,139
+Wicomico,015-003,County Council,002,DEM,Alexander Scott,247,104,88,9,46
+Wicomico,015-003,County Council,002,BOT,Other Write-Ins,0,0,0,0,0
+Wicomico,015-003,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,463,192,100,15,156
+Wicomico,015-003,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,88,51,15,2,20
+Wicomico,015-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,485,207,107,16,155
+Wicomico,015-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,68,35,12,0,21
+Wicomico,015-003,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,475,205,104,16,150
+Wicomico,015-003,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,77,37,16,0,24
+Wicomico,016-001,President - Vice Pres,,REP,Donald J. Trump,192,105,29,12,46
+Wicomico,016-001,President - Vice Pres,,DEM,Joe Biden,150,49,79,11,11
+Wicomico,016-001,President - Vice Pres,,LIB,Jo Jorgensen,4,1,1,0,2
+Wicomico,016-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,4,2,1,0,1
+Wicomico,016-001,President - Vice Pres,,BAR,Jerome M. Segal,1,0,0,0,1
+Wicomico,016-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,016-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,016-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,016-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,016-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,016-001,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,016-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,016-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,016-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,016-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,016-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,016-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,016-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,016-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,016-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,016-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,016-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,016-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,016-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,016-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,016-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,016-001,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,016-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,016-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,016-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,016-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,016-001,President - Vice Pres,,BOT,Other Write-Ins,3,0,1,0,2
+Wicomico,016-001,Representative in Congress,01,REP,Andy Harris,197,106,34,10,47
+Wicomico,016-001,Representative in Congress,01,DEM,Mia Mason,155,50,77,13,15
+Wicomico,016-001,Representative in Congress,01,BOT,Other Write-Ins,0,0,0,0,0
+Wicomico,016-001,County Council,002,REP,Nicole Acle,173,93,25,12,43
+Wicomico,016-001,County Council,002,DEM,Alexander Scott,168,60,81,11,16
+Wicomico,016-001,County Council,002,BOT,Other Write-Ins,2,1,1,0,0
+Wicomico,016-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,252,117,78,15,42
+Wicomico,016-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,55,26,13,2,14
+Wicomico,016-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,267,120,83,16,48
+Wicomico,016-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,39,19,10,1,9
+Wicomico,016-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,262,119,81,16,46
+Wicomico,016-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,42,19,10,1,12
+Wicomico,016-002,President - Vice Pres,,REP,Donald J. Trump,191,112,26,2,51
+Wicomico,016-002,President - Vice Pres,,DEM,Joe Biden,100,37,37,7,19
+Wicomico,016-002,President - Vice Pres,,LIB,Jo Jorgensen,3,2,1,0,0
+Wicomico,016-002,President - Vice Pres,,GRN,Howie Gresham Hawkins,3,2,1,0,0
+Wicomico,016-002,President - Vice Pres,,BAR,Jerome M. Segal,0,0,0,0,0
+Wicomico,016-002,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,016-002,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,016-002,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,016-002,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,016-002,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,016-002,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,016-002,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,016-002,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,016-002,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,016-002,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,016-002,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,016-002,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,016-002,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,016-002,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,016-002,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,016-002,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,016-002,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,016-002,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,016-002,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,016-002,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,016-002,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,016-002,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,016-002,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,016-002,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,016-002,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,016-002,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,016-002,President - Vice Pres,,BOT,Other Write-Ins,2,0,1,0,1
+Wicomico,016-002,Representative in Congress,01,REP,Andy Harris,204,118,29,3,54
+Wicomico,016-002,Representative in Congress,01,DEM,Mia Mason,87,34,30,6,17
+Wicomico,016-002,Representative in Congress,01,BOT,Other Write-Ins,1,0,1,0,0
+Wicomico,016-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,216,110,49,7,50
+Wicomico,016-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,40,22,5,0,13
+Wicomico,016-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,220,113,48,7,52
+Wicomico,016-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,36,20,6,0,10
+Wicomico,016-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,217,112,48,8,49
+Wicomico,016-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,37,19,6,0,12
+Wicomico,016-002,Board of Education,003,NON,Tonya Laird Lewis,232,119,50,7,56
+Wicomico,016-002,Board of Education,003,NON,Other Write-Ins,5,2,2,0,1
+Wicomico,016-003,President - Vice Pres,,REP,Donald J. Trump,537,259,114,17,147
+Wicomico,016-003,President - Vice Pres,,DEM,Joe Biden,562,187,293,23,59
+Wicomico,016-003,President - Vice Pres,,LIB,Jo Jorgensen,17,5,6,2,4
+Wicomico,016-003,President - Vice Pres,,GRN,Howie Gresham Hawkins,13,5,4,1,3
+Wicomico,016-003,President - Vice Pres,,BAR,Jerome M. Segal,5,1,1,0,3
+Wicomico,016-003,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,016-003,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,016-003,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,016-003,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,016-003,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,016-003,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,016-003,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,016-003,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,016-003,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,016-003,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,016-003,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,016-003,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,016-003,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,016-003,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,016-003,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,016-003,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,016-003,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,016-003,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,016-003,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,016-003,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,016-003,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,016-003,President - Vice Pres,,OTH,Kanye West,1,0,1,0,0
+Wicomico,016-003,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,016-003,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,016-003,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,016-003,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,016-003,President - Vice Pres,,BOT,Other Write-Ins,9,3,5,0,1
+Wicomico,016-003,Representative in Congress,01,REP,Andy Harris,582,273,131,23,155
+Wicomico,016-003,Representative in Congress,01,DEM,Mia Mason,545,180,283,22,60
+Wicomico,016-003,Representative in Congress,01,BOT,Other Write-Ins,4,2,2,0,0
+Wicomico,016-003,County Council,002,REP,Nicole Acle,478,220,113,16,129
+Wicomico,016-003,County Council,002,DEM,Alexander Scott,617,225,283,28,81
+Wicomico,016-003,County Council,002,BOT,Other Write-Ins,5,1,3,0,1
+Wicomico,016-003,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,789,322,287,35,145
+Wicomico,016-003,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,149,71,38,7,33
+Wicomico,016-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,801,321,297,38,145
+Wicomico,016-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,136,71,28,3,34
+Wicomico,016-003,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,796,334,282,37,143
+Wicomico,016-003,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,142,60,42,5,35
+Wicomico,016-004,President - Vice Pres,,REP,Donald J. Trump,226,104,42,13,67
+Wicomico,016-004,President - Vice Pres,,DEM,Joe Biden,278,88,97,28,65
+Wicomico,016-004,President - Vice Pres,,LIB,Jo Jorgensen,3,0,0,1,2
+Wicomico,016-004,President - Vice Pres,,GRN,Howie Gresham Hawkins,3,1,1,0,1
+Wicomico,016-004,President - Vice Pres,,BAR,Jerome M. Segal,1,1,0,0,0
+Wicomico,016-004,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,016-004,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,016-004,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,016-004,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,016-004,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,016-004,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,016-004,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,016-004,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,016-004,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,016-004,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,016-004,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,016-004,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,016-004,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,016-004,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,016-004,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,016-004,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,016-004,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,016-004,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,016-004,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,016-004,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,016-004,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,016-004,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,016-004,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,016-004,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,016-004,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,016-004,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,016-004,President - Vice Pres,,BOT,Other Write-Ins,3,0,2,1,0
+Wicomico,016-004,Representative in Congress,01,REP,Andy Harris,248,111,44,18,75
+Wicomico,016-004,Representative in Congress,01,DEM,Mia Mason,261,82,101,23,55
+Wicomico,016-004,Representative in Congress,01,BOT,Other Write-Ins,0,0,0,0,0
+Wicomico,016-004,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,353,132,93,27,101
+Wicomico,016-004,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,89,40,19,11,19
+Wicomico,016-004,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,355,139,95,28,93
+Wicomico,016-004,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,88,33,17,10,28
+Wicomico,016-004,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,345,133,93,27,92
+Wicomico,016-004,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,92,38,17,11,26
+Wicomico,016-004,Board of Education,003,NON,Tonya Laird Lewis,416,160,109,34,113
+Wicomico,016-004,Board of Education,003,NON,Other Write-Ins,10,1,3,2,4
+Wicomico,016-005,President - Vice Pres,,REP,Donald J. Trump,423,227,43,22,131
+Wicomico,016-005,President - Vice Pres,,DEM,Joe Biden,670,253,265,48,104
+Wicomico,016-005,President - Vice Pres,,LIB,Jo Jorgensen,16,5,6,0,5
+Wicomico,016-005,President - Vice Pres,,GRN,Howie Gresham Hawkins,6,3,0,0,3
+Wicomico,016-005,President - Vice Pres,,BAR,Jerome M. Segal,3,2,0,0,1
+Wicomico,016-005,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,016-005,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,016-005,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,016-005,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,016-005,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,016-005,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,016-005,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,016-005,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,016-005,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,016-005,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,016-005,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,016-005,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,016-005,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,016-005,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,016-005,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,016-005,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,016-005,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,016-005,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,016-005,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,016-005,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,016-005,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,016-005,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,016-005,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,016-005,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,016-005,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,016-005,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,016-005,President - Vice Pres,,BOT,Other Write-Ins,1,1,0,0,0
+Wicomico,016-005,Representative in Congress,01,REP,Andy Harris,481,252,68,22,139
+Wicomico,016-005,Representative in Congress,01,DEM,Mia Mason,618,237,236,44,101
+Wicomico,016-005,Representative in Congress,01,BOT,Other Write-Ins,1,0,0,0,1
+Wicomico,016-005,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,811,366,222,43,180
+Wicomico,016-005,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,177,81,41,13,42
+Wicomico,016-005,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,807,356,232,39,180
+Wicomico,016-005,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,171,84,31,16,40
+Wicomico,016-005,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,797,361,228,36,172
+Wicomico,016-005,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,176,79,35,17,45
+Wicomico,016-005,Board of Education,003,NON,Tonya Laird Lewis,927,419,243,50,215
+Wicomico,016-005,Board of Education,003,NON,Other Write-Ins,20,9,5,1,5
+Wicomico,016-006,President - Vice Pres,,REP,Donald J. Trump,197,93,55,36,13
+Wicomico,016-006,President - Vice Pres,,DEM,Joe Biden,177,31,104,36,6
+Wicomico,016-006,President - Vice Pres,,LIB,Jo Jorgensen,6,2,1,2,1
+Wicomico,016-006,President - Vice Pres,,GRN,Howie Gresham Hawkins,2,0,0,2,0
+Wicomico,016-006,President - Vice Pres,,BAR,Jerome M. Segal,2,0,1,0,1
+Wicomico,016-006,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,016-006,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,016-006,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,016-006,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,016-006,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,016-006,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,016-006,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,016-006,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,016-006,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,016-006,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,016-006,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,016-006,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,016-006,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,016-006,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,016-006,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,016-006,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,016-006,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,016-006,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,016-006,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,016-006,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,016-006,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,016-006,President - Vice Pres,,OTH,Kanye West,1,0,0,1,0
+Wicomico,016-006,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,016-006,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,016-006,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,016-006,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,016-006,President - Vice Pres,,BOT,Other Write-Ins,4,0,3,1,0
+Wicomico,016-006,Representative in Congress,01,REP,Andy Harris,194,95,72,14,13
+Wicomico,016-006,Representative in Congress,01,DEM,Mia Mason,139,31,90,12,6
+Wicomico,016-006,Representative in Congress,01,BOT,Other Write-Ins,2,2,0,0,0
+Wicomico,016-006,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,223,81,109,15,18
+Wicomico,016-006,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,41,19,17,4,1
+Wicomico,016-006,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,228,82,112,16,18
+Wicomico,016-006,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,36,18,13,4,1
+Wicomico,016-006,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,228,82,111,17,18
+Wicomico,016-006,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,39,19,15,4,1
+Wicomico,017-001,President - Vice Pres,,REP,Donald J. Trump,496,238,97,22,139
+Wicomico,017-001,President - Vice Pres,,DEM,Joe Biden,395,102,211,28,54
+Wicomico,017-001,President - Vice Pres,,LIB,Jo Jorgensen,5,1,2,0,2
+Wicomico,017-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,7,3,1,0,3
+Wicomico,017-001,President - Vice Pres,,BAR,Jerome M. Segal,4,2,0,0,2
+Wicomico,017-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Wicomico,017-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Wicomico,017-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Wicomico,017-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Wicomico,017-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Wicomico,017-001,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Wicomico,017-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Wicomico,017-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Wicomico,017-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Wicomico,017-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Wicomico,017-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Wicomico,017-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Wicomico,017-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Wicomico,017-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Wicomico,017-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Wicomico,017-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Wicomico,017-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Wicomico,017-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Wicomico,017-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Wicomico,017-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Wicomico,017-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Wicomico,017-001,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Wicomico,017-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Wicomico,017-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Wicomico,017-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Wicomico,017-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Wicomico,017-001,President - Vice Pres,,BOT,Other Write-Ins,1,0,1,0,0
+Wicomico,017-001,Representative in Congress,01,REP,Andy Harris,518,237,103,23,155
+Wicomico,017-001,Representative in Congress,01,DEM,Mia Mason,379,102,206,27,44
+Wicomico,017-001,Representative in Congress,01,BOT,Other Write-Ins,0,0,0,0,0
+Wicomico,017-001,County Council,002,REP,Nicole Acle,485,217,104,23,141
+Wicomico,017-001,County Council,002,DEM,Alexander Scott,406,122,199,27,58
+Wicomico,017-001,County Council,002,BOT,Other Write-Ins,0,0,0,0,0
+Wicomico,017-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,647,249,226,32,140
+Wicomico,017-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,137,51,38,10,38
+Wicomico,017-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,669,256,233,36,144
+Wicomico,017-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,117,44,35,6,32
+Wicomico,017-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,645,243,227,33,142
+Wicomico,017-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,127,49,39,8,31
+Wicomico,001-001,Ballot Question 1,,,Yes,294,9,14,243,28
+Wicomico,001-001,Ballot Question 1,,,No,84,5,8,61,10
+Wicomico,001-001,Ballot Question 2,,,Yes,325,9,18,275,23
+Wicomico,001-001,Ballot Question 2,,,No,70,6,4,45,15
+Wicomico,001-002,Ballot Question 1,,,Yes,483,132,96,28,227
+Wicomico,001-002,Ballot Question 1,,,No,208,68,40,6,94
+Wicomico,001-002,Ballot Question 2,,,Yes,516,142,93,30,251
+Wicomico,001-002,Ballot Question 2,,,No,192,61,48,4,79
+Wicomico,001-003,Ballot Question 1,,,Yes,402,100,56,20,226
+Wicomico,001-003,Ballot Question 1,,,No,158,48,19,5,86
+Wicomico,001-003,Ballot Question 2,,,Yes,399,99,55,17,228
+Wicomico,001-003,Ballot Question 2,,,No,179,55,26,8,90
+Wicomico,002-001,Ballot Question 1,,,Yes,933,371,259,41,262
+Wicomico,002-001,Ballot Question 1,,,No,373,165,94,9,105
+Wicomico,002-001,Ballot Question 2,,,Yes,919,372,235,41,271
+Wicomico,002-001,Ballot Question 2,,,No,422,172,136,9,105
+Wicomico,004-001,Ballot Question 1,,,Yes,119,47,22,4,46
+Wicomico,004-001,Ballot Question 1,,,No,84,53,8,3,20
+Wicomico,004-001,Ballot Question 2,,,Yes,137,68,17,5,47
+Wicomico,004-001,Ballot Question 2,,,No,75,35,16,3,21
+Wicomico,004-002,Ballot Question 1,,,Yes,254,103,40,8,103
+Wicomico,004-002,Ballot Question 1,,,No,128,63,14,4,47
+Wicomico,004-002,Ballot Question 2,,,Yes,280,111,47,12,110
+Wicomico,004-002,Ballot Question 2,,,No,117,56,16,2,43
+Wicomico,004-003,Ballot Question 1,,,Yes,724,236,161,25,302
+Wicomico,004-003,Ballot Question 1,,,No,352,138,52,11,151
+Wicomico,004-003,Ballot Question 2,,,Yes,811,269,167,26,349
+Wicomico,004-003,Ballot Question 2,,,No,291,116,50,9,116
+Wicomico,005-001,Ballot Question 1,,,Yes,1009,439,318,62,190
+Wicomico,005-001,Ballot Question 1,,,No,283,135,73,19,56
+Wicomico,005-001,Ballot Question 2,,,Yes,1015,445,317,62,191
+Wicomico,005-001,Ballot Question 2,,,No,316,139,92,23,62
+Wicomico,005-002,Ballot Question 1,,,Yes,323,164,84,20,55
+Wicomico,005-002,Ballot Question 1,,,No,101,54,19,3,25
+Wicomico,005-002,Ballot Question 2,,,Yes,328,164,79,21,64
+Wicomico,005-002,Ballot Question 2,,,No,103,53,27,2,21
+Wicomico,005-003,Ballot Question 1,,,Yes,797,364,227,54,152
+Wicomico,005-003,Ballot Question 1,,,No,277,157,61,7,52
+Wicomico,005-003,Ballot Question 2,,,Yes,774,365,206,53,150
+Wicomico,005-003,Ballot Question 2,,,No,319,162,89,10,58
+Wicomico,005-004,Ballot Question 1,,,Yes,1346,647,464,74,161
+Wicomico,005-004,Ballot Question 1,,,No,527,315,127,15,70
+Wicomico,005-004,Ballot Question 2,,,Yes,1339,672,418,68,181
+Wicomico,005-004,Ballot Question 2,,,No,574,301,194,24,55
+Wicomico,005-005,Ballot Question 1,,,Yes,1734,759,573,87,315
+Wicomico,005-005,Ballot Question 1,,,No,632,308,167,25,132
+Wicomico,005-005,Ballot Question 2,,,Yes,1735,756,520,91,368
+Wicomico,005-005,Ballot Question 2,,,No,702,340,252,24,86
+Wicomico,005-006,Ballot Question 1,,,Yes,824,424,216,40,144
+Wicomico,005-006,Ballot Question 1,,,No,301,172,68,14,47
+Wicomico,005-006,Ballot Question 2,,,Yes,820,427,214,38,141
+Wicomico,005-006,Ballot Question 2,,,No,356,196,86,17,57
+Wicomico,005-007,Ballot Question 1,,,Yes,609,277,162,32,138
+Wicomico,005-007,Ballot Question 1,,,No,332,172,74,8,78
+Wicomico,005-007,Ballot Question 2,,,Yes,628,297,143,31,157
+Wicomico,005-007,Ballot Question 2,,,No,345,163,104,14,64
+Wicomico,005-008,Ballot Question 1,,,Yes,577,232,139,18,188
+Wicomico,005-008,Ballot Question 1,,,No,234,105,43,5,81
+Wicomico,005-008,Ballot Question 2,,,Yes,585,251,120,14,200
+Wicomico,005-008,Ballot Question 2,,,No,242,89,63,10,80
+Wicomico,005-009,Ballot Question 1,,,Yes,131,47,30,8,46
+Wicomico,005-009,Ballot Question 1,,,No,89,41,11,6,31
+Wicomico,005-009,Ballot Question 2,,,Yes,162,68,28,10,56
+Wicomico,005-009,Ballot Question 2,,,No,64,22,16,3,23
+Wicomico,006-001,Ballot Question 1,,,Yes,286,93,58,16,119
+Wicomico,006-001,Ballot Question 1,,,No,162,70,34,4,54
+Wicomico,006-001,Ballot Question 2,,,Yes,331,129,54,16,132
+Wicomico,006-001,Ballot Question 2,,,No,130,41,40,5,44
+Wicomico,007-001,Ballot Question 1,,,Yes,683,291,202,35,155
+Wicomico,007-001,Ballot Question 1,,,No,288,154,67,9,58
+Wicomico,007-001,Ballot Question 2,,,Yes,709,331,166,37,175
+Wicomico,007-001,Ballot Question 2,,,No,299,130,112,12,45
+Wicomico,008-001,Ballot Question 1,,,Yes,613,290,192,27,104
+Wicomico,008-001,Ballot Question 1,,,No,261,145,54,12,50
+Wicomico,008-001,Ballot Question 2,,,Yes,581,278,168,24,111
+Wicomico,008-001,Ballot Question 2,,,No,314,166,89,13,46
+Wicomico,008-002,Ballot Question 1,,,Yes,1257,599,414,66,178
+Wicomico,008-002,Ballot Question 1,,,No,564,326,147,13,78
+Wicomico,008-002,Ballot Question 2,,,Yes,1274,626,377,59,212
+Wicomico,008-002,Ballot Question 2,,,No,603,324,202,24,53
+Wicomico,008-003,Ballot Question 1,,,Yes,210,102,64,8,36
+Wicomico,008-003,Ballot Question 1,,,No,88,46,25,5,12
+Wicomico,008-003,Ballot Question 2,,,Yes,196,102,53,9,32
+Wicomico,008-003,Ballot Question 2,,,No,107,50,37,4,16
+Wicomico,008-004,Ballot Question 1,,,Yes,638,236,303,32,67
+Wicomico,008-004,Ballot Question 1,,,No,267,124,104,12,27
+Wicomico,008-004,Ballot Question 2,,,Yes,616,232,271,34,79
+Wicomico,008-004,Ballot Question 2,,,No,314,131,152,11,20
+Wicomico,008-005,Ballot Question 1,,,Yes,553,261,184,24,84
+Wicomico,008-005,Ballot Question 1,,,No,226,128,55,8,35
+Wicomico,008-005,Ballot Question 2,,,Yes,573,270,179,22,102
+Wicomico,008-005,Ballot Question 2,,,No,225,126,68,12,19
+Wicomico,009-001,Ballot Question 1,,,Yes,954,395,352,56,151
+Wicomico,009-001,Ballot Question 1,,,No,254,109,80,13,52
+Wicomico,009-001,Ballot Question 2,,,Yes,938,370,339,51,178
+Wicomico,009-001,Ballot Question 2,,,No,306,141,115,21,29
+Wicomico,009-002,Ballot Question 1,,,Yes,635,218,213,50,154
+Wicomico,009-002,Ballot Question 1,,,No,176,58,53,19,46
+Wicomico,009-002,Ballot Question 2,,,Yes,641,221,200,46,174
+Wicomico,009-002,Ballot Question 2,,,No,185,59,76,21,29
+Wicomico,009-003,Ballot Question 1,,,Yes,628,167,232,52,177
+Wicomico,009-003,Ballot Question 1,,,No,148,61,45,9,33
+Wicomico,009-003,Ballot Question 2,,,Yes,599,166,207,46,180
+Wicomico,009-003,Ballot Question 2,,,No,187,64,75,15,33
+Wicomico,009-004,Ballot Question 1,,,Yes,71,26,24,8,13
+Wicomico,009-004,Ballot Question 1,,,No,24,12,4,2,6
+Wicomico,009-004,Ballot Question 2,,,Yes,68,24,20,8,16
+Wicomico,009-004,Ballot Question 2,,,No,30,15,8,3,4
+Wicomico,009-005,Ballot Question 1,,,Yes,258,74,95,10,79
+Wicomico,009-005,Ballot Question 1,,,No,71,25,23,6,17
+Wicomico,009-005,Ballot Question 2,,,Yes,233,71,77,12,73
+Wicomico,009-005,Ballot Question 2,,,No,106,30,43,4,29
+Wicomico,009-006,Ballot Question 1,,,Yes,1885,871,609,66,339
+Wicomico,009-006,Ballot Question 1,,,No,791,406,223,18,144
+Wicomico,009-006,Ballot Question 2,,,Yes,1868,871,572,52,373
+Wicomico,009-006,Ballot Question 2,,,No,869,431,285,33,120
+Wicomico,009-007,Ballot Question 1,,,Yes,504,241,148,24,91
+Wicomico,009-007,Ballot Question 1,,,No,179,96,51,4,28
+Wicomico,009-007,Ballot Question 2,,,Yes,493,245,134,19,95
+Wicomico,009-007,Ballot Question 2,,,No,206,98,72,10,26
+Wicomico,009-008,Ballot Question 1,,,Yes,590,236,193,27,134
+Wicomico,009-008,Ballot Question 1,,,No,226,127,42,9,48
+Wicomico,009-008,Ballot Question 2,,,Yes,571,250,167,23,131
+Wicomico,009-008,Ballot Question 2,,,No,253,114,71,13,55
+Wicomico,010-001,Ballot Question 1,,,Yes,161,42,47,9,63
+Wicomico,010-001,Ballot Question 1,,,No,47,9,14,2,22
+Wicomico,010-001,Ballot Question 2,,,Yes,153,36,47,6,64
+Wicomico,010-001,Ballot Question 2,,,No,55,15,13,6,21
+Wicomico,010-002,Ballot Question 1,,,Yes,37,9,14,3,11
+Wicomico,010-002,Ballot Question 1,,,No,12,3,2,0,7
+Wicomico,010-002,Ballot Question 2,,,Yes,45,10,17,5,13
+Wicomico,010-002,Ballot Question 2,,,No,8,2,1,0,5
+Wicomico,010-003,Ballot Question 1,,,Yes,244,70,49,9,116
+Wicomico,010-003,Ballot Question 1,,,No,131,67,11,5,48
+Wicomico,010-003,Ballot Question 2,,,Yes,267,96,34,12,125
+Wicomico,010-003,Ballot Question 2,,,No,122,47,29,2,44
+Wicomico,011-001,Ballot Question 1,,,Yes,132,54,45,8,25
+Wicomico,011-001,Ballot Question 1,,,No,29,10,10,3,6
+Wicomico,011-001,Ballot Question 2,,,Yes,132,56,40,8,28
+Wicomico,011-001,Ballot Question 2,,,No,32,10,14,3,5
+Wicomico,011-002,Ballot Question 1,,,Yes,148,69,33,10,36
+Wicomico,011-002,Ballot Question 1,,,No,50,27,11,4,8
+Wicomico,011-002,Ballot Question 2,,,Yes,148,75,33,5,35
+Wicomico,011-002,Ballot Question 2,,,No,54,23,13,8,10
+Wicomico,011-003,Ballot Question 1,,,Yes,166,90,38,7,31
+Wicomico,011-003,Ballot Question 1,,,No,63,35,15,6,7
+Wicomico,011-003,Ballot Question 2,,,Yes,174,98,38,7,31
+Wicomico,011-003,Ballot Question 2,,,No,59,26,16,7,10
+Wicomico,011-004,Ballot Question 1,,,Yes,1168,504,373,47,244
+Wicomico,011-004,Ballot Question 1,,,No,432,213,101,13,105
+Wicomico,011-004,Ballot Question 2,,,Yes,1210,526,341,50,293
+Wicomico,011-004,Ballot Question 2,,,No,431,200,151,11,69
+Wicomico,013-001,Ballot Question 1,,,Yes,342,110,133,26,73
+Wicomico,013-001,Ballot Question 1,,,No,92,31,36,5,20
+Wicomico,013-001,Ballot Question 2,,,Yes,322,100,128,26,68
+Wicomico,013-001,Ballot Question 2,,,No,125,45,47,6,27
+Wicomico,013-002,Ballot Question 1,,,Yes,1023,412,327,58,226
+Wicomico,013-002,Ballot Question 1,,,No,324,158,86,16,64
+Wicomico,013-002,Ballot Question 2,,,Yes,1042,425,317,56,244
+Wicomico,013-002,Ballot Question 2,,,No,338,154,107,20,57
+Wicomico,013-003,Ballot Question 1,,,Yes,1347,495,590,54,208
+Wicomico,013-003,Ballot Question 1,,,No,542,285,149,24,84
+Wicomico,013-003,Ballot Question 2,,,Yes,1275,494,501,58,222
+Wicomico,013-003,Ballot Question 2,,,No,652,300,259,19,74
+Wicomico,013-004,Ballot Question 1,,,Yes,665,247,235,47,136
+Wicomico,013-004,Ballot Question 1,,,No,162,71,44,12,35
+Wicomico,013-004,Ballot Question 2,,,Yes,675,247,232,54,142
+Wicomico,013-004,Ballot Question 2,,,No,192,82,69,8,33
+Wicomico,014-001,Ballot Question 1,,,Yes,141,29,32,7,73
+Wicomico,014-001,Ballot Question 1,,,No,69,21,3,3,42
+Wicomico,014-001,Ballot Question 2,,,Yes,166,40,26,9,91
+Wicomico,014-001,Ballot Question 2,,,No,58,14,13,1,30
+Wicomico,014-002,Ballot Question 1,,,Yes,501,87,96,25,293
+Wicomico,014-002,Ballot Question 1,,,No,251,44,32,10,165
+Wicomico,014-002,Ballot Question 2,,,Yes,574,96,101,26,351
+Wicomico,014-002,Ballot Question 2,,,No,195,36,36,10,113
+Wicomico,015-001,Ballot Question 1,,,Yes,718,208,188,30,292
+Wicomico,015-001,Ballot Question 1,,,No,270,95,42,11,122
+Wicomico,015-001,Ballot Question 2,,,Yes,700,199,154,29,318
+Wicomico,015-001,Ballot Question 2,,,No,304,107,83,11,103
+Wicomico,015-002,Ballot Question 1,,,Yes,134,43,30,5,56
+Wicomico,015-002,Ballot Question 1,,,No,44,27,6,0,11
+Wicomico,015-002,Ballot Question 2,,,Yes,131,50,24,2,55
+Wicomico,015-002,Ballot Question 2,,,No,55,22,13,4,16
+Wicomico,015-003,Ballot Question 1,,,Yes,409,170,95,11,133
+Wicomico,015-003,Ballot Question 1,,,No,185,92,39,6,48
+Wicomico,015-003,Ballot Question 2,,,Yes,416,175,93,17,131
+Wicomico,015-003,Ballot Question 2,,,No,198,97,47,1,53
+Wicomico,016-001,Ballot Question 1,,,Yes,215,93,65,12,45
+Wicomico,016-001,Ballot Question 1,,,No,115,57,36,8,14
+Wicomico,016-001,Ballot Question 2,,,Yes,224,98,74,11,41
+Wicomico,016-001,Ballot Question 2,,,No,113,55,29,10,19
+Wicomico,016-002,Ballot Question 1,,,Yes,194,83,50,8,53
+Wicomico,016-002,Ballot Question 1,,,No,88,65,11,0,12
+Wicomico,016-002,Ballot Question 2,,,Yes,182,90,37,7,48
+Wicomico,016-002,Ballot Question 2,,,No,108,61,25,1,21
+Wicomico,016-003,Ballot Question 1,,,Yes,755,291,296,35,133
+Wicomico,016-003,Ballot Question 1,,,No,298,146,79,8,65
+Wicomico,016-003,Ballot Question 2,,,Yes,751,297,260,36,158
+Wicomico,016-003,Ballot Question 2,,,No,331,146,131,8,46
+Wicomico,016-004,Ballot Question 1,,,Yes,372,150,103,27,92
+Wicomico,016-004,Ballot Question 1,,,No,111,35,28,11,37
+Wicomico,016-004,Ballot Question 2,,,Yes,356,136,94,28,98
+Wicomico,016-004,Ballot Question 2,,,No,136,52,42,10,32
+Wicomico,016-005,Ballot Question 1,,,Yes,804,339,232,53,180
+Wicomico,016-005,Ballot Question 1,,,No,241,124,56,13,48
+Wicomico,016-005,Ballot Question 2,,,Yes,815,351,221,52,191
+Wicomico,016-005,Ballot Question 2,,,No,257,123,75,14,45
+Wicomico,016-006,Ballot Question 1,,,Yes,246,70,108,50,18
+Wicomico,016-006,Ballot Question 1,,,No,102,46,38,17,1
+Wicomico,016-006,Ballot Question 2,,,Yes,240,76,93,57,14
+Wicomico,016-006,Ballot Question 2,,,No,117,46,55,11,5
+Wicomico,017-001,Ballot Question 1,,,Yes,613,214,230,31,138
+Wicomico,017-001,Ballot Question 1,,,No,227,101,63,15,48
+Wicomico,017-001,Ballot Question 2,,,Yes,574,216,184,37,137
+Wicomico,017-001,Ballot Question 2,,,No,294,113,117,11,53

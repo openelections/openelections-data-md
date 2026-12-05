@@ -1,0 +1,2504 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Carroll,001-001,Governor / Lt. Governor,,REP,Larry Hogan,1450,0,0,0,1450
+Carroll,001-001,Governor / Lt. Governor,,DEM,Ben Jealous,178,0,0,0,178
+Carroll,001-001,Governor / Lt. Governor,,LIB,Shawn Quinn,14,0,0,0,14
+Carroll,001-001,Governor / Lt. Governor,,GRN,Ian Schlakman,8,0,0,0,8
+Carroll,001-001,Governor / Lt. Governor,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,001-001,Comptroller,,REP,Anjali Reed Phukan,852,0,0,0,852
+Carroll,001-001,Comptroller,,DEM,Peter Franchot,730,0,0,0,730
+Carroll,001-001,Comptroller,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,001-001,Attorney General,,REP,Craig Wolf,1132,0,0,0,1132
+Carroll,001-001,Attorney General,,DEM,Brian E. Frosh,487,0,0,0,487
+Carroll,001-001,Attorney General,,BOT,Other Write-Ins,3,0,0,0,3
+Carroll,001-001,U.S. Senator,,REP,Tony Campbell,1030,0,0,0,1030
+Carroll,001-001,U.S. Senator,,DEM,Ben Cardin,463,0,0,0,463
+Carroll,001-001,U.S. Senator,,LIB,Arvin Vohra,21,0,0,0,21
+Carroll,001-001,U.S. Senator,,UNF,Neal Simon,123,0,0,0,123
+Carroll,001-001,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Carroll,001-001,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Carroll,001-001,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Carroll,001-001,U.S. Senator,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,001-001,Representative in Congress,1,REP,Andy Harris,1168,0,0,0,1168
+Carroll,001-001,Representative in Congress,1,DEM,Jesse Colvin,425,0,0,0,425
+Carroll,001-001,Representative in Congress,1,LIB,Jenica Martin,49,0,0,0,49
+Carroll,001-001,Representative in Congress,1,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,001-001,State Senator,5,REP,Justin Ready,1225,0,0,0,1225
+Carroll,001-001,State Senator,5,DEM,Jamie O'Marr,387,0,0,0,387
+Carroll,001-001,State Senator,5,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,001-001,House of Delegates,5,REP,Susan Krebs,1219,0,0,0,1219
+Carroll,001-001,House of Delegates,5,REP,April Rose,1060,0,0,0,1060
+Carroll,001-001,House of Delegates,5,REP,Haven Shoemaker,1045,0,0,0,1045
+Carroll,001-001,House of Delegates,5,DEM,Emily Shank,462,0,0,0,462
+Carroll,001-001,House of Delegates,5,BOT,Other Write-Ins,13,0,0,0,13
+Carroll,001-001,County Commissioner,1,REP,Stephen Albert Wantz,1450,0,0,0,1450
+Carroll,001-001,County Commissioner,1,BOT,Other Write-Ins,24,0,0,0,24
+Carroll,001-001,Judge of the Circuit Court,5,BOT,Maria L. Oesterreicher,760,0,0,0,760
+Carroll,001-001,Judge of the Circuit Court,5,BOT,Richard R. Titus,641,0,0,0,641
+Carroll,001-001,Judge of the Circuit Court,5,BOT,Other Write-Ins,8,0,0,0,8
+Carroll,001-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,1208,0,0,0,1208
+Carroll,001-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,207,0,0,0,207
+Carroll,001-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,1158,0,0,0,1158
+Carroll,001-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,217,0,0,0,217
+Carroll,001-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,1128,0,0,0,1128
+Carroll,001-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,193,0,0,0,193
+Carroll,001-001,State's Attorney,,REP,Brian DeLeonardo,1381,0,0,0,1381
+Carroll,001-001,State's Attorney,,BOT,Other Write-Ins,26,0,0,0,26
+Carroll,001-001,Clerk Circuit Court,,REP,Heather DeWees,1138,0,0,0,1138
+Carroll,001-001,Clerk Circuit Court,,DEM,Terrie Connolly,419,0,0,0,419
+Carroll,001-001,Clerk Circuit Court,,BOT,Other Write-Ins,12,0,0,0,12
+Carroll,001-001,Register of Wills,,REP,Paul G. Zimmermann,1374,0,0,0,1374
+Carroll,001-001,Register of Wills,,BOT,Other Write-Ins,16,0,0,0,16
+Carroll,001-001,Judge Orphans Court,,REP,Margaret Peggy Bair,1051,0,0,0,1051
+Carroll,001-001,Judge Orphans Court,,REP,"Charles M. Coles, Jr.",930,0,0,0,930
+Carroll,001-001,Judge Orphans Court,,REP,"Donald Sealing, II",984,0,0,0,984
+Carroll,001-001,Judge Orphans Court,,DEM,Charles E. Harrison,349,0,0,0,349
+Carroll,001-001,Judge Orphans Court,,DEM,Frank Henry Rammes,276,0,0,0,276
+Carroll,001-001,Judge Orphans Court,,DEM,Anita Riley,365,0,0,0,365
+Carroll,001-001,Judge Orphans Court,,BOT,Other Write-Ins,3,0,0,0,3
+Carroll,001-001,Sheriff,,REP,Jim DeWees,1368,0,0,0,1368
+Carroll,001-001,Sheriff,,BOT,Other Write-Ins,21,0,0,0,21
+Carroll,001-001,Board of Education,,NON,Tara Battaglia,567,0,0,0,567
+Carroll,001-001,Board of Education,,NON,Patricia Ann Dorsey,771,0,0,0,771
+Carroll,001-001,Board of Education,,NON,Doug Howard,469,0,0,0,469
+Carroll,001-001,Board of Education,,NON,Kenneth A. Kiler,579,0,0,0,579
+Carroll,001-001,Board of Education,,NON,Mary Kowalski,484,0,0,0,484
+Carroll,001-001,Board of Education,,NON,Bob Lord,476,0,0,0,476
+Carroll,001-001,Board of Education,,NON,Other Write-Ins,6,0,0,0,6
+Carroll,001-002,Governor / Lt. Governor,,REP,Larry Hogan,1010,0,0,0,1010
+Carroll,001-002,Governor / Lt. Governor,,DEM,Ben Jealous,151,0,0,0,151
+Carroll,001-002,Governor / Lt. Governor,,LIB,Shawn Quinn,5,0,0,0,5
+Carroll,001-002,Governor / Lt. Governor,,GRN,Ian Schlakman,1,0,0,0,1
+Carroll,001-002,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,001-002,Comptroller,,REP,Anjali Reed Phukan,636,0,0,0,636
+Carroll,001-002,Comptroller,,DEM,Peter Franchot,483,0,0,0,483
+Carroll,001-002,Comptroller,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,001-002,Attorney General,,REP,Craig Wolf,806,0,0,0,806
+Carroll,001-002,Attorney General,,DEM,Brian E. Frosh,328,0,0,0,328
+Carroll,001-002,Attorney General,,BOT,Other Write-Ins,3,0,0,0,3
+Carroll,001-002,U.S. Senator,,REP,Tony Campbell,721,0,0,0,721
+Carroll,001-002,U.S. Senator,,DEM,Ben Cardin,347,0,0,0,347
+Carroll,001-002,U.S. Senator,,LIB,Arvin Vohra,12,0,0,0,12
+Carroll,001-002,U.S. Senator,,UNF,Neal Simon,65,0,0,0,65
+Carroll,001-002,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Carroll,001-002,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Carroll,001-002,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Carroll,001-002,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,001-002,Representative in Congress,1,REP,Andy Harris,799,0,0,0,799
+Carroll,001-002,Representative in Congress,1,DEM,Jesse Colvin,320,0,0,0,320
+Carroll,001-002,Representative in Congress,1,LIB,Jenica Martin,30,0,0,0,30
+Carroll,001-002,Representative in Congress,1,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,001-002,State Senator,5,REP,Justin Ready,861,0,0,0,861
+Carroll,001-002,State Senator,5,DEM,Jamie O'Marr,271,0,0,0,271
+Carroll,001-002,State Senator,5,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,001-002,House of Delegates,5,REP,Susan Krebs,836,0,0,0,836
+Carroll,001-002,House of Delegates,5,REP,April Rose,699,0,0,0,699
+Carroll,001-002,House of Delegates,5,REP,Haven Shoemaker,736,0,0,0,736
+Carroll,001-002,House of Delegates,5,DEM,Emily Shank,333,0,0,0,333
+Carroll,001-002,House of Delegates,5,BOT,Other Write-Ins,5,0,0,0,5
+Carroll,001-002,County Commissioner,1,REP,Stephen Albert Wantz,1017,0,0,0,1017
+Carroll,001-002,County Commissioner,1,BOT,Other Write-Ins,21,0,0,0,21
+Carroll,001-002,Judge of the Circuit Court,5,BOT,Maria L. Oesterreicher,602,0,0,0,602
+Carroll,001-002,Judge of the Circuit Court,5,BOT,Richard R. Titus,389,0,0,0,389
+Carroll,001-002,Judge of the Circuit Court,5,BOT,Other Write-Ins,4,0,0,0,4
+Carroll,001-002,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,844,0,0,0,844
+Carroll,001-002,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,133,0,0,0,133
+Carroll,001-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,820,0,0,0,820
+Carroll,001-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,137,0,0,0,137
+Carroll,001-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,804,0,0,0,804
+Carroll,001-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,132,0,0,0,132
+Carroll,001-002,State's Attorney,,REP,Brian DeLeonardo,985,0,0,0,985
+Carroll,001-002,State's Attorney,,BOT,Other Write-Ins,15,0,0,0,15
+Carroll,001-002,Clerk Circuit Court,,REP,Heather DeWees,795,0,0,0,795
+Carroll,001-002,Clerk Circuit Court,,DEM,Terrie Connolly,326,0,0,0,326
+Carroll,001-002,Clerk Circuit Court,,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,001-002,Register of Wills,,REP,Paul G. Zimmermann,977,0,0,0,977
+Carroll,001-002,Register of Wills,,BOT,Other Write-Ins,9,0,0,0,9
+Carroll,001-002,Judge Orphans Court,,REP,Margaret Peggy Bair,737,0,0,0,737
+Carroll,001-002,Judge Orphans Court,,REP,"Charles M. Coles, Jr.",642,0,0,0,642
+Carroll,001-002,Judge Orphans Court,,REP,"Donald Sealing, II",667,0,0,0,667
+Carroll,001-002,Judge Orphans Court,,DEM,Charles E. Harrison,258,0,0,0,258
+Carroll,001-002,Judge Orphans Court,,DEM,Frank Henry Rammes,196,0,0,0,196
+Carroll,001-002,Judge Orphans Court,,DEM,Anita Riley,271,0,0,0,271
+Carroll,001-002,Judge Orphans Court,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,001-002,Sheriff,,REP,Jim DeWees,963,0,0,0,963
+Carroll,001-002,Sheriff,,BOT,Other Write-Ins,16,0,0,0,16
+Carroll,001-002,Board of Education,,NON,Tara Battaglia,453,0,0,0,453
+Carroll,001-002,Board of Education,,NON,Patricia Ann Dorsey,538,0,0,0,538
+Carroll,001-002,Board of Education,,NON,Doug Howard,352,0,0,0,352
+Carroll,001-002,Board of Education,,NON,Kenneth A. Kiler,340,0,0,0,340
+Carroll,001-002,Board of Education,,NON,Mary Kowalski,379,0,0,0,379
+Carroll,001-002,Board of Education,,NON,Bob Lord,307,0,0,0,307
+Carroll,001-002,Board of Education,,NON,Other Write-Ins,4,0,0,0,4
+Carroll,002-001,Governor / Lt. Governor,,REP,Larry Hogan,637,0,0,0,637
+Carroll,002-001,Governor / Lt. Governor,,DEM,Ben Jealous,82,0,0,0,82
+Carroll,002-001,Governor / Lt. Governor,,LIB,Shawn Quinn,3,0,0,0,3
+Carroll,002-001,Governor / Lt. Governor,,GRN,Ian Schlakman,2,0,0,0,2
+Carroll,002-001,Governor / Lt. Governor,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,002-001,Comptroller,,REP,Anjali Reed Phukan,365,0,0,0,365
+Carroll,002-001,Comptroller,,DEM,Peter Franchot,331,0,0,0,331
+Carroll,002-001,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,002-001,Attorney General,,REP,Craig Wolf,511,0,0,0,511
+Carroll,002-001,Attorney General,,DEM,Brian E. Frosh,200,0,0,0,200
+Carroll,002-001,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,002-001,U.S. Senator,,REP,Tony Campbell,462,0,0,0,462
+Carroll,002-001,U.S. Senator,,DEM,Ben Cardin,211,0,0,0,211
+Carroll,002-001,U.S. Senator,,LIB,Arvin Vohra,2,0,0,0,2
+Carroll,002-001,U.S. Senator,,UNF,Neal Simon,47,0,0,0,47
+Carroll,002-001,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Carroll,002-001,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Carroll,002-001,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Carroll,002-001,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,002-001,Representative in Congress,8,REP,John Walsh,508,0,0,0,508
+Carroll,002-001,Representative in Congress,8,DEM,Jamie Raskin,186,0,0,0,186
+Carroll,002-001,Representative in Congress,8,LIB,Jasen Wunder,11,0,0,0,11
+Carroll,002-001,Representative in Congress,8,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,002-001,State Senator,5,REP,Justin Ready,547,0,0,0,547
+Carroll,002-001,State Senator,5,DEM,Jamie O'Marr,166,0,0,0,166
+Carroll,002-001,State Senator,5,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,002-001,House of Delegates,5,REP,Susan Krebs,546,0,0,0,546
+Carroll,002-001,House of Delegates,5,REP,April Rose,470,0,0,0,470
+Carroll,002-001,House of Delegates,5,REP,Haven Shoemaker,459,0,0,0,459
+Carroll,002-001,House of Delegates,5,DEM,Emily Shank,209,0,0,0,209
+Carroll,002-001,House of Delegates,5,BOT,Other Write-Ins,6,0,0,0,6
+Carroll,002-001,County Commissioner,1,REP,Stephen Albert Wantz,637,0,0,0,637
+Carroll,002-001,County Commissioner,1,BOT,Other Write-Ins,8,0,0,0,8
+Carroll,002-001,Judge of the Circuit Court,5,BOT,Maria L. Oesterreicher,250,0,0,0,250
+Carroll,002-001,Judge of the Circuit Court,5,BOT,Richard R. Titus,330,0,0,0,330
+Carroll,002-001,Judge of the Circuit Court,5,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,002-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,552,0,0,0,552
+Carroll,002-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,67,0,0,0,67
+Carroll,002-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,494,0,0,0,494
+Carroll,002-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,82,0,0,0,82
+Carroll,002-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,480,0,0,0,480
+Carroll,002-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,69,0,0,0,69
+Carroll,002-001,State's Attorney,,REP,Brian DeLeonardo,609,0,0,0,609
+Carroll,002-001,State's Attorney,,BOT,Other Write-Ins,6,0,0,0,6
+Carroll,002-001,Clerk Circuit Court,,REP,Heather DeWees,455,0,0,0,455
+Carroll,002-001,Clerk Circuit Court,,DEM,Terrie Connolly,225,0,0,0,225
+Carroll,002-001,Clerk Circuit Court,,BOT,Other Write-Ins,13,0,0,0,13
+Carroll,002-001,Register of Wills,,REP,Paul G. Zimmermann,607,0,0,0,607
+Carroll,002-001,Register of Wills,,BOT,Other Write-Ins,5,0,0,0,5
+Carroll,002-001,Judge Orphans Court,,REP,Margaret Peggy Bair,471,0,0,0,471
+Carroll,002-001,Judge Orphans Court,,REP,"Charles M. Coles, Jr.",400,0,0,0,400
+Carroll,002-001,Judge Orphans Court,,REP,"Donald Sealing, II",422,0,0,0,422
+Carroll,002-001,Judge Orphans Court,,DEM,Charles E. Harrison,169,0,0,0,169
+Carroll,002-001,Judge Orphans Court,,DEM,Frank Henry Rammes,117,0,0,0,117
+Carroll,002-001,Judge Orphans Court,,DEM,Anita Riley,157,0,0,0,157
+Carroll,002-001,Judge Orphans Court,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,002-001,Sheriff,,REP,Jim DeWees,574,0,0,0,574
+Carroll,002-001,Sheriff,,BOT,Other Write-Ins,9,0,0,0,9
+Carroll,002-001,Board of Education,,NON,Tara Battaglia,221,0,0,0,221
+Carroll,002-001,Board of Education,,NON,Patricia Ann Dorsey,327,0,0,0,327
+Carroll,002-001,Board of Education,,NON,Doug Howard,206,0,0,0,206
+Carroll,002-001,Board of Education,,NON,Kenneth A. Kiler,281,0,0,0,281
+Carroll,002-001,Board of Education,,NON,Mary Kowalski,198,0,0,0,198
+Carroll,002-001,Board of Education,,NON,Bob Lord,216,0,0,0,216
+Carroll,002-001,Board of Education,,NON,Other Write-Ins,5,0,0,0,5
+Carroll,002-002,Governor / Lt. Governor,,REP,Larry Hogan,775,0,0,0,775
+Carroll,002-002,Governor / Lt. Governor,,DEM,Ben Jealous,99,0,0,0,99
+Carroll,002-002,Governor / Lt. Governor,,LIB,Shawn Quinn,5,0,0,0,5
+Carroll,002-002,Governor / Lt. Governor,,GRN,Ian Schlakman,4,0,0,0,4
+Carroll,002-002,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,002-002,Comptroller,,REP,Anjali Reed Phukan,441,0,0,0,441
+Carroll,002-002,Comptroller,,DEM,Peter Franchot,411,0,0,0,411
+Carroll,002-002,Comptroller,,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,002-002,Attorney General,,REP,Craig Wolf,635,0,0,0,635
+Carroll,002-002,Attorney General,,DEM,Brian E. Frosh,223,0,0,0,223
+Carroll,002-002,Attorney General,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,002-002,U.S. Senator,,REP,Tony Campbell,576,0,0,0,576
+Carroll,002-002,U.S. Senator,,DEM,Ben Cardin,234,0,0,0,234
+Carroll,002-002,U.S. Senator,,LIB,Arvin Vohra,8,0,0,0,8
+Carroll,002-002,U.S. Senator,,UNF,Neal Simon,55,0,0,0,55
+Carroll,002-002,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Carroll,002-002,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Carroll,002-002,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Carroll,002-002,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,002-002,Representative in Congress,1,REP,Andy Harris,642,0,0,0,642
+Carroll,002-002,Representative in Congress,1,DEM,Jesse Colvin,211,0,0,0,211
+Carroll,002-002,Representative in Congress,1,LIB,Jenica Martin,18,0,0,0,18
+Carroll,002-002,Representative in Congress,1,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,002-002,State Senator,5,REP,Justin Ready,668,0,0,0,668
+Carroll,002-002,State Senator,5,DEM,Jamie O'Marr,194,0,0,0,194
+Carroll,002-002,State Senator,5,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,002-002,House of Delegates,5,REP,Susan Krebs,656,0,0,0,656
+Carroll,002-002,House of Delegates,5,REP,April Rose,568,0,0,0,568
+Carroll,002-002,House of Delegates,5,REP,Haven Shoemaker,563,0,0,0,563
+Carroll,002-002,House of Delegates,5,DEM,Emily Shank,240,0,0,0,240
+Carroll,002-002,House of Delegates,5,BOT,Other Write-Ins,5,0,0,0,5
+Carroll,002-002,County Commissioner,1,REP,Stephen Albert Wantz,786,0,0,0,786
+Carroll,002-002,County Commissioner,1,BOT,Other Write-Ins,10,0,0,0,10
+Carroll,002-002,Judge of the Circuit Court,5,BOT,Maria L. Oesterreicher,290,0,0,0,290
+Carroll,002-002,Judge of the Circuit Court,5,BOT,Richard R. Titus,489,0,0,0,489
+Carroll,002-002,Judge of the Circuit Court,5,BOT,Other Write-Ins,3,0,0,0,3
+Carroll,002-002,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,697,0,0,0,697
+Carroll,002-002,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,80,0,0,0,80
+Carroll,002-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,654,0,0,0,654
+Carroll,002-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,91,0,0,0,91
+Carroll,002-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,640,0,0,0,640
+Carroll,002-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,83,0,0,0,83
+Carroll,002-002,State's Attorney,,REP,Brian DeLeonardo,750,0,0,0,750
+Carroll,002-002,State's Attorney,,BOT,Other Write-Ins,9,0,0,0,9
+Carroll,002-002,Clerk Circuit Court,,REP,Heather DeWees,594,0,0,0,594
+Carroll,002-002,Clerk Circuit Court,,DEM,Terrie Connolly,252,0,0,0,252
+Carroll,002-002,Clerk Circuit Court,,BOT,Other Write-Ins,5,0,0,0,5
+Carroll,002-002,Register of Wills,,REP,Paul G. Zimmermann,766,0,0,0,766
+Carroll,002-002,Register of Wills,,BOT,Other Write-Ins,7,0,0,0,7
+Carroll,002-002,Judge Orphans Court,,REP,Margaret Peggy Bair,593,0,0,0,593
+Carroll,002-002,Judge Orphans Court,,REP,"Charles M. Coles, Jr.",507,0,0,0,507
+Carroll,002-002,Judge Orphans Court,,REP,"Donald Sealing, II",527,0,0,0,527
+Carroll,002-002,Judge Orphans Court,,DEM,Charles E. Harrison,185,0,0,0,185
+Carroll,002-002,Judge Orphans Court,,DEM,Frank Henry Rammes,143,0,0,0,143
+Carroll,002-002,Judge Orphans Court,,DEM,Anita Riley,190,0,0,0,190
+Carroll,002-002,Judge Orphans Court,,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,002-002,Sheriff,,REP,Jim DeWees,747,0,0,0,747
+Carroll,002-002,Sheriff,,BOT,Other Write-Ins,10,0,0,0,10
+Carroll,002-002,Board of Education,,NON,Tara Battaglia,304,0,0,0,304
+Carroll,002-002,Board of Education,,NON,Patricia Ann Dorsey,414,0,0,0,414
+Carroll,002-002,Board of Education,,NON,Doug Howard,266,0,0,0,266
+Carroll,002-002,Board of Education,,NON,Kenneth A. Kiler,294,0,0,0,294
+Carroll,002-002,Board of Education,,NON,Mary Kowalski,257,0,0,0,257
+Carroll,002-002,Board of Education,,NON,Bob Lord,277,0,0,0,277
+Carroll,002-002,Board of Education,,NON,Other Write-Ins,11,0,0,0,11
+Carroll,003-001,Governor / Lt. Governor,,REP,Larry Hogan,1499,0,0,0,1499
+Carroll,003-001,Governor / Lt. Governor,,DEM,Ben Jealous,157,0,0,0,157
+Carroll,003-001,Governor / Lt. Governor,,LIB,Shawn Quinn,15,0,0,0,15
+Carroll,003-001,Governor / Lt. Governor,,GRN,Ian Schlakman,7,0,0,0,7
+Carroll,003-001,Governor / Lt. Governor,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,003-001,Comptroller,,REP,Anjali Reed Phukan,988,0,0,0,988
+Carroll,003-001,Comptroller,,DEM,Peter Franchot,638,0,0,0,638
+Carroll,003-001,Comptroller,,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,003-001,Attorney General,,REP,Craig Wolf,1286,0,0,0,1286
+Carroll,003-001,Attorney General,,DEM,Brian E. Frosh,365,0,0,0,365
+Carroll,003-001,Attorney General,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,003-001,U.S. Senator,,REP,Tony Campbell,1167,0,0,0,1167
+Carroll,003-001,U.S. Senator,,DEM,Ben Cardin,367,0,0,0,367
+Carroll,003-001,U.S. Senator,,LIB,Arvin Vohra,30,0,0,0,30
+Carroll,003-001,U.S. Senator,,UNF,Neal Simon,100,0,0,0,100
+Carroll,003-001,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Carroll,003-001,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Carroll,003-001,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Carroll,003-001,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,003-001,Representative in Congress,1,REP,Andy Harris,1270,0,0,0,1270
+Carroll,003-001,Representative in Congress,1,DEM,Jesse Colvin,344,0,0,0,344
+Carroll,003-001,Representative in Congress,1,LIB,Jenica Martin,50,0,0,0,50
+Carroll,003-001,Representative in Congress,1,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,003-001,State Senator,5,REP,Justin Ready,1348,0,0,0,1348
+Carroll,003-001,State Senator,5,DEM,Jamie O'Marr,301,0,0,0,301
+Carroll,003-001,State Senator,5,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,003-001,House of Delegates,5,REP,Susan Krebs,1308,0,0,0,1308
+Carroll,003-001,House of Delegates,5,REP,April Rose,1180,0,0,0,1180
+Carroll,003-001,House of Delegates,5,REP,Haven Shoemaker,1175,0,0,0,1175
+Carroll,003-001,House of Delegates,5,DEM,Emily Shank,387,0,0,0,387
+Carroll,003-001,House of Delegates,5,BOT,Other Write-Ins,6,0,0,0,6
+Carroll,003-001,County Commissioner,1,REP,Stephen Albert Wantz,1487,0,0,0,1487
+Carroll,003-001,County Commissioner,1,BOT,Other Write-Ins,24,0,0,0,24
+Carroll,003-001,Judge of the Circuit Court,5,BOT,Maria L. Oesterreicher,649,0,0,0,649
+Carroll,003-001,Judge of the Circuit Court,5,BOT,Richard R. Titus,779,0,0,0,779
+Carroll,003-001,Judge of the Circuit Court,5,BOT,Other Write-Ins,5,0,0,0,5
+Carroll,003-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,1256,0,0,0,1256
+Carroll,003-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,187,0,0,0,187
+Carroll,003-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,1188,0,0,0,1188
+Carroll,003-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,202,0,0,0,202
+Carroll,003-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,1178,0,0,0,1178
+Carroll,003-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,189,0,0,0,189
+Carroll,003-001,State's Attorney,,REP,Brian DeLeonardo,1464,0,0,0,1464
+Carroll,003-001,State's Attorney,,BOT,Other Write-Ins,17,0,0,0,17
+Carroll,003-001,Clerk Circuit Court,,REP,Heather DeWees,1255,0,0,0,1255
+Carroll,003-001,Clerk Circuit Court,,DEM,Terrie Connolly,373,0,0,0,373
+Carroll,003-001,Clerk Circuit Court,,BOT,Other Write-Ins,5,0,0,0,5
+Carroll,003-001,Register of Wills,,REP,Paul G. Zimmermann,1473,0,0,0,1473
+Carroll,003-001,Register of Wills,,BOT,Other Write-Ins,8,0,0,0,8
+Carroll,003-001,Judge Orphans Court,,REP,Margaret Peggy Bair,1197,0,0,0,1197
+Carroll,003-001,Judge Orphans Court,,REP,"Charles M. Coles, Jr.",1066,0,0,0,1066
+Carroll,003-001,Judge Orphans Court,,REP,"Donald Sealing, II",1077,0,0,0,1077
+Carroll,003-001,Judge Orphans Court,,DEM,Charles E. Harrison,327,0,0,0,327
+Carroll,003-001,Judge Orphans Court,,DEM,Frank Henry Rammes,234,0,0,0,234
+Carroll,003-001,Judge Orphans Court,,DEM,Anita Riley,324,0,0,0,324
+Carroll,003-001,Judge Orphans Court,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,003-001,Sheriff,,REP,Jim DeWees,1439,0,0,0,1439
+Carroll,003-001,Sheriff,,BOT,Other Write-Ins,18,0,0,0,18
+Carroll,003-001,Board of Education,,NON,Tara Battaglia,691,0,0,0,691
+Carroll,003-001,Board of Education,,NON,Patricia Ann Dorsey,686,0,0,0,686
+Carroll,003-001,Board of Education,,NON,Doug Howard,492,0,0,0,492
+Carroll,003-001,Board of Education,,NON,Kenneth A. Kiler,641,0,0,0,641
+Carroll,003-001,Board of Education,,NON,Mary Kowalski,468,0,0,0,468
+Carroll,003-001,Board of Education,,NON,Bob Lord,424,0,0,0,424
+Carroll,003-001,Board of Education,,NON,Other Write-Ins,18,0,0,0,18
+Carroll,004-001,Governor / Lt. Governor,,REP,Larry Hogan,2301,0,0,0,2301
+Carroll,004-001,Governor / Lt. Governor,,DEM,Ben Jealous,357,0,0,0,357
+Carroll,004-001,Governor / Lt. Governor,,LIB,Shawn Quinn,20,0,0,0,20
+Carroll,004-001,Governor / Lt. Governor,,GRN,Ian Schlakman,11,0,0,0,11
+Carroll,004-001,Governor / Lt. Governor,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,004-001,Comptroller,,REP,Anjali Reed Phukan,1331,0,0,0,1331
+Carroll,004-001,Comptroller,,DEM,Peter Franchot,1237,0,0,0,1237
+Carroll,004-001,Comptroller,,BOT,Other Write-Ins,3,0,0,0,3
+Carroll,004-001,Attorney General,,REP,Craig Wolf,1805,0,0,0,1805
+Carroll,004-001,Attorney General,,DEM,Brian E. Frosh,817,0,0,0,817
+Carroll,004-001,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,004-001,U.S. Senator,,REP,Tony Campbell,1580,0,0,0,1580
+Carroll,004-001,U.S. Senator,,DEM,Ben Cardin,836,0,0,0,836
+Carroll,004-001,U.S. Senator,,LIB,Arvin Vohra,40,0,0,0,40
+Carroll,004-001,U.S. Senator,,UNF,Neal Simon,191,0,0,0,191
+Carroll,004-001,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Carroll,004-001,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Carroll,004-001,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Carroll,004-001,U.S. Senator,,BOT,Other Write-Ins,3,0,0,0,3
+Carroll,004-001,Representative in Congress,1,REP,Andy Harris,1805,0,0,0,1805
+Carroll,004-001,Representative in Congress,1,DEM,Jesse Colvin,783,0,0,0,783
+Carroll,004-001,Representative in Congress,1,LIB,Jenica Martin,66,0,0,0,66
+Carroll,004-001,Representative in Congress,1,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,004-001,State Senator,5,REP,Justin Ready,1945,0,0,0,1945
+Carroll,004-001,State Senator,5,DEM,Jamie O'Marr,669,0,0,0,669
+Carroll,004-001,State Senator,5,BOT,Other Write-Ins,3,0,0,0,3
+Carroll,004-001,House of Delegates,5,REP,Susan Krebs,1849,0,0,0,1849
+Carroll,004-001,House of Delegates,5,REP,April Rose,1590,0,0,0,1590
+Carroll,004-001,House of Delegates,5,REP,Haven Shoemaker,1585,0,0,0,1585
+Carroll,004-001,House of Delegates,5,DEM,Emily Shank,814,0,0,0,814
+Carroll,004-001,House of Delegates,5,BOT,Other Write-Ins,28,0,0,0,28
+Carroll,004-001,County Commissioner,2,REP,C. Richard Weaver,2202,0,0,0,2202
+Carroll,004-001,County Commissioner,2,BOT,Other Write-Ins,47,0,0,0,47
+Carroll,004-001,Judge of the Circuit Court,5,BOT,Maria L. Oesterreicher,1242,0,0,0,1242
+Carroll,004-001,Judge of the Circuit Court,5,BOT,Richard R. Titus,964,0,0,0,964
+Carroll,004-001,Judge of the Circuit Court,5,BOT,Other Write-Ins,3,0,0,0,3
+Carroll,004-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,1869,0,0,0,1869
+Carroll,004-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,311,0,0,0,311
+Carroll,004-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,1777,0,0,0,1777
+Carroll,004-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,325,0,0,0,325
+Carroll,004-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,1754,0,0,0,1754
+Carroll,004-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,309,0,0,0,309
+Carroll,004-001,State's Attorney,,REP,Brian DeLeonardo,2153,0,0,0,2153
+Carroll,004-001,State's Attorney,,BOT,Other Write-Ins,41,0,0,0,41
+Carroll,004-001,Clerk Circuit Court,,REP,Heather DeWees,1766,0,0,0,1766
+Carroll,004-001,Clerk Circuit Court,,DEM,Terrie Connolly,731,0,0,0,731
+Carroll,004-001,Clerk Circuit Court,,BOT,Other Write-Ins,5,0,0,0,5
+Carroll,004-001,Register of Wills,,REP,Paul G. Zimmermann,2156,0,0,0,2156
+Carroll,004-001,Register of Wills,,BOT,Other Write-Ins,27,0,0,0,27
+Carroll,004-001,Judge Orphans Court,,REP,Margaret Peggy Bair,1636,0,0,0,1636
+Carroll,004-001,Judge Orphans Court,,REP,"Charles M. Coles, Jr.",1396,0,0,0,1396
+Carroll,004-001,Judge Orphans Court,,REP,"Donald Sealing, II",1434,0,0,0,1434
+Carroll,004-001,Judge Orphans Court,,DEM,Charles E. Harrison,615,0,0,0,615
+Carroll,004-001,Judge Orphans Court,,DEM,Frank Henry Rammes,517,0,0,0,517
+Carroll,004-001,Judge Orphans Court,,DEM,Anita Riley,668,0,0,0,668
+Carroll,004-001,Judge Orphans Court,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,004-001,Sheriff,,REP,Jim DeWees,2143,0,0,0,2143
+Carroll,004-001,Sheriff,,BOT,Other Write-Ins,50,0,0,0,50
+Carroll,004-001,Board of Education,,NON,Tara Battaglia,1004,0,0,0,1004
+Carroll,004-001,Board of Education,,NON,Patricia Ann Dorsey,1094,0,0,0,1094
+Carroll,004-001,Board of Education,,NON,Doug Howard,678,0,0,0,678
+Carroll,004-001,Board of Education,,NON,Kenneth A. Kiler,791,0,0,0,791
+Carroll,004-001,Board of Education,,NON,Mary Kowalski,856,0,0,0,856
+Carroll,004-001,Board of Education,,NON,Bob Lord,648,0,0,0,648
+Carroll,004-001,Board of Education,,NON,Other Write-Ins,20,0,0,0,20
+Carroll,004-002,Governor / Lt. Governor,,REP,Larry Hogan,990,0,0,0,990
+Carroll,004-002,Governor / Lt. Governor,,DEM,Ben Jealous,124,0,0,0,124
+Carroll,004-002,Governor / Lt. Governor,,LIB,Shawn Quinn,7,0,0,0,7
+Carroll,004-002,Governor / Lt. Governor,,GRN,Ian Schlakman,1,0,0,0,1
+Carroll,004-002,Governor / Lt. Governor,,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,004-002,Comptroller,,REP,Anjali Reed Phukan,614,0,0,0,614
+Carroll,004-002,Comptroller,,DEM,Peter Franchot,471,0,0,0,471
+Carroll,004-002,Comptroller,,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,004-002,Attorney General,,REP,Craig Wolf,788,0,0,0,788
+Carroll,004-002,Attorney General,,DEM,Brian E. Frosh,317,0,0,0,317
+Carroll,004-002,Attorney General,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,004-002,U.S. Senator,,REP,Tony Campbell,711,0,0,0,711
+Carroll,004-002,U.S. Senator,,DEM,Ben Cardin,315,0,0,0,315
+Carroll,004-002,U.S. Senator,,LIB,Arvin Vohra,19,0,0,0,19
+Carroll,004-002,U.S. Senator,,UNF,Neal Simon,69,0,0,0,69
+Carroll,004-002,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Carroll,004-002,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Carroll,004-002,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Carroll,004-002,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,004-002,Representative in Congress,1,REP,Andy Harris,780,0,0,0,780
+Carroll,004-002,Representative in Congress,1,DEM,Jesse Colvin,307,0,0,0,307
+Carroll,004-002,Representative in Congress,1,LIB,Jenica Martin,21,0,0,0,21
+Carroll,004-002,Representative in Congress,1,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,004-002,State Senator,5,REP,Justin Ready,836,0,0,0,836
+Carroll,004-002,State Senator,5,DEM,Jamie O'Marr,258,0,0,0,258
+Carroll,004-002,State Senator,5,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,004-002,House of Delegates,5,REP,Susan Krebs,856,0,0,0,856
+Carroll,004-002,House of Delegates,5,REP,April Rose,725,0,0,0,725
+Carroll,004-002,House of Delegates,5,REP,Haven Shoemaker,730,0,0,0,730
+Carroll,004-002,House of Delegates,5,DEM,Emily Shank,350,0,0,0,350
+Carroll,004-002,House of Delegates,5,BOT,Other Write-Ins,9,0,0,0,9
+Carroll,004-002,County Commissioner,2,REP,C. Richard Weaver,946,0,0,0,946
+Carroll,004-002,County Commissioner,2,BOT,Other Write-Ins,15,0,0,0,15
+Carroll,004-002,Judge of the Circuit Court,5,BOT,Maria L. Oesterreicher,459,0,0,0,459
+Carroll,004-002,Judge of the Circuit Court,5,BOT,Richard R. Titus,472,0,0,0,472
+Carroll,004-002,Judge of the Circuit Court,5,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,004-002,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,803,0,0,0,803
+Carroll,004-002,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,130,0,0,0,130
+Carroll,004-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,759,0,0,0,759
+Carroll,004-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,141,0,0,0,141
+Carroll,004-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,752,0,0,0,752
+Carroll,004-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,136,0,0,0,136
+Carroll,004-002,State's Attorney,,REP,Brian DeLeonardo,953,0,0,0,953
+Carroll,004-002,State's Attorney,,BOT,Other Write-Ins,10,0,0,0,10
+Carroll,004-002,Clerk Circuit Court,,REP,Heather DeWees,782,0,0,0,782
+Carroll,004-002,Clerk Circuit Court,,DEM,Terrie Connolly,292,0,0,0,292
+Carroll,004-002,Clerk Circuit Court,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,004-002,Register of Wills,,REP,Paul G. Zimmermann,940,0,0,0,940
+Carroll,004-002,Register of Wills,,BOT,Other Write-Ins,8,0,0,0,8
+Carroll,004-002,Judge Orphans Court,,REP,Margaret Peggy Bair,733,0,0,0,733
+Carroll,004-002,Judge Orphans Court,,REP,"Charles M. Coles, Jr.",651,0,0,0,651
+Carroll,004-002,Judge Orphans Court,,REP,"Donald Sealing, II",658,0,0,0,658
+Carroll,004-002,Judge Orphans Court,,DEM,Charles E. Harrison,253,0,0,0,253
+Carroll,004-002,Judge Orphans Court,,DEM,Frank Henry Rammes,211,0,0,0,211
+Carroll,004-002,Judge Orphans Court,,DEM,Anita Riley,278,0,0,0,278
+Carroll,004-002,Judge Orphans Court,,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,004-002,Sheriff,,REP,Jim DeWees,936,0,0,0,936
+Carroll,004-002,Sheriff,,BOT,Other Write-Ins,16,0,0,0,16
+Carroll,004-002,Board of Education,,NON,Tara Battaglia,356,0,0,0,356
+Carroll,004-002,Board of Education,,NON,Patricia Ann Dorsey,469,0,0,0,469
+Carroll,004-002,Board of Education,,NON,Doug Howard,360,0,0,0,360
+Carroll,004-002,Board of Education,,NON,Kenneth A. Kiler,374,0,0,0,374
+Carroll,004-002,Board of Education,,NON,Mary Kowalski,368,0,0,0,368
+Carroll,004-002,Board of Education,,NON,Bob Lord,393,0,0,0,393
+Carroll,004-002,Board of Education,,NON,Other Write-Ins,12,0,0,0,12
+Carroll,004-003,Governor / Lt. Governor,,REP,Larry Hogan,1855,0,0,0,1855
+Carroll,004-003,Governor / Lt. Governor,,DEM,Ben Jealous,252,0,0,0,252
+Carroll,004-003,Governor / Lt. Governor,,LIB,Shawn Quinn,17,0,0,0,17
+Carroll,004-003,Governor / Lt. Governor,,GRN,Ian Schlakman,8,0,0,0,8
+Carroll,004-003,Governor / Lt. Governor,,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,004-003,Comptroller,,REP,Anjali Reed Phukan,1118,0,0,0,1118
+Carroll,004-003,Comptroller,,DEM,Peter Franchot,962,0,0,0,962
+Carroll,004-003,Comptroller,,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,004-003,Attorney General,,REP,Craig Wolf,1482,0,0,0,1482
+Carroll,004-003,Attorney General,,DEM,Brian E. Frosh,615,0,0,0,615
+Carroll,004-003,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,004-003,U.S. Senator,,REP,Tony Campbell,1334,0,0,0,1334
+Carroll,004-003,U.S. Senator,,DEM,Ben Cardin,627,0,0,0,627
+Carroll,004-003,U.S. Senator,,LIB,Arvin Vohra,29,0,0,0,29
+Carroll,004-003,U.S. Senator,,UNF,Neal Simon,132,0,0,0,132
+Carroll,004-003,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Carroll,004-003,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Carroll,004-003,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Carroll,004-003,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,004-003,Representative in Congress,1,REP,Andy Harris,1461,0,0,0,1461
+Carroll,004-003,Representative in Congress,1,DEM,Jesse Colvin,600,0,0,0,600
+Carroll,004-003,Representative in Congress,1,LIB,Jenica Martin,62,0,0,0,62
+Carroll,004-003,Representative in Congress,1,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,004-003,State Senator,5,REP,Justin Ready,1564,0,0,0,1564
+Carroll,004-003,State Senator,5,DEM,Jamie O'Marr,509,0,0,0,509
+Carroll,004-003,State Senator,5,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,004-003,House of Delegates,5,REP,Susan Krebs,1582,0,0,0,1582
+Carroll,004-003,House of Delegates,5,REP,April Rose,1339,0,0,0,1339
+Carroll,004-003,House of Delegates,5,REP,Haven Shoemaker,1347,0,0,0,1347
+Carroll,004-003,House of Delegates,5,DEM,Emily Shank,626,0,0,0,626
+Carroll,004-003,House of Delegates,5,BOT,Other Write-Ins,10,0,0,0,10
+Carroll,004-003,County Commissioner,2,REP,C. Richard Weaver,1750,0,0,0,1750
+Carroll,004-003,County Commissioner,2,BOT,Other Write-Ins,34,0,0,0,34
+Carroll,004-003,Judge of the Circuit Court,5,BOT,Maria L. Oesterreicher,863,0,0,0,863
+Carroll,004-003,Judge of the Circuit Court,5,BOT,Richard R. Titus,918,0,0,0,918
+Carroll,004-003,Judge of the Circuit Court,5,BOT,Other Write-Ins,4,0,0,0,4
+Carroll,004-003,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,1529,0,0,0,1529
+Carroll,004-003,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,236,0,0,0,236
+Carroll,004-003,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,1489,0,0,0,1489
+Carroll,004-003,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,243,0,0,0,243
+Carroll,004-003,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,1496,0,0,0,1496
+Carroll,004-003,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,207,0,0,0,207
+Carroll,004-003,State's Attorney,,REP,Brian DeLeonardo,1754,0,0,0,1754
+Carroll,004-003,State's Attorney,,BOT,Other Write-Ins,25,0,0,0,25
+Carroll,004-003,Clerk Circuit Court,,REP,Heather DeWees,1477,0,0,0,1477
+Carroll,004-003,Clerk Circuit Court,,DEM,Terrie Connolly,554,0,0,0,554
+Carroll,004-003,Clerk Circuit Court,,BOT,Other Write-Ins,4,0,0,0,4
+Carroll,004-003,Register of Wills,,REP,Paul G. Zimmermann,1738,0,0,0,1738
+Carroll,004-003,Register of Wills,,BOT,Other Write-Ins,23,0,0,0,23
+Carroll,004-003,Judge Orphans Court,,REP,Margaret Peggy Bair,1386,0,0,0,1386
+Carroll,004-003,Judge Orphans Court,,REP,"Charles M. Coles, Jr.",1231,0,0,0,1231
+Carroll,004-003,Judge Orphans Court,,REP,"Donald Sealing, II",1250,0,0,0,1250
+Carroll,004-003,Judge Orphans Court,,DEM,Charles E. Harrison,480,0,0,0,480
+Carroll,004-003,Judge Orphans Court,,DEM,Frank Henry Rammes,385,0,0,0,385
+Carroll,004-003,Judge Orphans Court,,DEM,Anita Riley,532,0,0,0,532
+Carroll,004-003,Judge Orphans Court,,BOT,Other Write-Ins,4,0,0,0,4
+Carroll,004-003,Sheriff,,REP,Jim DeWees,1722,0,0,0,1722
+Carroll,004-003,Sheriff,,BOT,Other Write-Ins,32,0,0,0,32
+Carroll,004-003,Board of Education,,NON,Tara Battaglia,738,0,0,0,738
+Carroll,004-003,Board of Education,,NON,Patricia Ann Dorsey,929,0,0,0,929
+Carroll,004-003,Board of Education,,NON,Doug Howard,554,0,0,0,554
+Carroll,004-003,Board of Education,,NON,Kenneth A. Kiler,677,0,0,0,677
+Carroll,004-003,Board of Education,,NON,Mary Kowalski,713,0,0,0,713
+Carroll,004-003,Board of Education,,NON,Bob Lord,666,0,0,0,666
+Carroll,004-003,Board of Education,,NON,Other Write-Ins,14,0,0,0,14
+Carroll,005-001,Governor / Lt. Governor,,REP,Larry Hogan,1209,0,0,0,1209
+Carroll,005-001,Governor / Lt. Governor,,DEM,Ben Jealous,320,0,0,0,320
+Carroll,005-001,Governor / Lt. Governor,,LIB,Shawn Quinn,13,0,0,0,13
+Carroll,005-001,Governor / Lt. Governor,,GRN,Ian Schlakman,3,0,0,0,3
+Carroll,005-001,Governor / Lt. Governor,,BOT,Other Write-Ins,4,0,0,0,4
+Carroll,005-001,Comptroller,,REP,Anjali Reed Phukan,657,0,0,0,657
+Carroll,005-001,Comptroller,,DEM,Peter Franchot,850,0,0,0,850
+Carroll,005-001,Comptroller,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,005-001,Attorney General,,REP,Craig Wolf,879,0,0,0,879
+Carroll,005-001,Attorney General,,DEM,Brian E. Frosh,639,0,0,0,639
+Carroll,005-001,Attorney General,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,005-001,U.S. Senator,,REP,Tony Campbell,760,0,0,0,760
+Carroll,005-001,U.S. Senator,,DEM,Ben Cardin,662,0,0,0,662
+Carroll,005-001,U.S. Senator,,LIB,Arvin Vohra,26,0,0,0,26
+Carroll,005-001,U.S. Senator,,UNF,Neal Simon,92,0,0,0,92
+Carroll,005-001,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Carroll,005-001,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Carroll,005-001,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Carroll,005-001,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,005-001,Representative in Congress,8,REP,John Walsh,862,0,0,0,862
+Carroll,005-001,Representative in Congress,8,DEM,Jamie Raskin,609,0,0,0,609
+Carroll,005-001,Representative in Congress,8,LIB,Jasen Wunder,42,0,0,0,42
+Carroll,005-001,Representative in Congress,8,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,005-001,State Senator,9,REP,Gail H. Bates,879,0,0,0,879
+Carroll,005-001,State Senator,9,DEM,Katie Fry Hester,639,0,0,0,639
+Carroll,005-001,State Senator,9,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,005-001,House of Delegates,09A,REP,Trent Kittleman,881,0,0,0,881
+Carroll,005-001,House of Delegates,09A,REP,Warren E. Miller,669,0,0,0,669
+Carroll,005-001,House of Delegates,09A,DEM,Steven M. Bolen,472,0,0,0,472
+Carroll,005-001,House of Delegates,09A,DEM,Natalie Ziegler,584,0,0,0,584
+Carroll,005-001,House of Delegates,09A,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,005-001,County Commissioner,5,REP,Ed Rothstein,1202,0,0,0,1202
+Carroll,005-001,County Commissioner,5,BOT,Other Write-Ins,51,0,0,0,51
+Carroll,005-001,Judge of the Circuit Court,5,BOT,Maria L. Oesterreicher,803,0,0,0,803
+Carroll,005-001,Judge of the Circuit Court,5,BOT,Richard R. Titus,459,0,0,0,459
+Carroll,005-001,Judge of the Circuit Court,5,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,005-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,1035,0,0,0,1035
+Carroll,005-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,192,0,0,0,192
+Carroll,005-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,1014,0,0,0,1014
+Carroll,005-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,189,0,0,0,189
+Carroll,005-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,1004,0,0,0,1004
+Carroll,005-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,173,0,0,0,173
+Carroll,005-001,State's Attorney,,REP,Brian DeLeonardo,1171,0,0,0,1171
+Carroll,005-001,State's Attorney,,BOT,Other Write-Ins,23,0,0,0,23
+Carroll,005-001,Clerk Circuit Court,,REP,Heather DeWees,881,0,0,0,881
+Carroll,005-001,Clerk Circuit Court,,DEM,Terrie Connolly,574,0,0,0,574
+Carroll,005-001,Clerk Circuit Court,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,005-001,Register of Wills,,REP,Paul G. Zimmermann,1173,0,0,0,1173
+Carroll,005-001,Register of Wills,,BOT,Other Write-Ins,19,0,0,0,19
+Carroll,005-001,Judge Orphans Court,,REP,Margaret Peggy Bair,784,0,0,0,784
+Carroll,005-001,Judge Orphans Court,,REP,"Charles M. Coles, Jr.",680,0,0,0,680
+Carroll,005-001,Judge Orphans Court,,REP,"Donald Sealing, II",658,0,0,0,658
+Carroll,005-001,Judge Orphans Court,,DEM,Charles E. Harrison,527,0,0,0,527
+Carroll,005-001,Judge Orphans Court,,DEM,Frank Henry Rammes,445,0,0,0,445
+Carroll,005-001,Judge Orphans Court,,DEM,Anita Riley,561,0,0,0,561
+Carroll,005-001,Judge Orphans Court,,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,005-001,Sheriff,,REP,Jim DeWees,1145,0,0,0,1145
+Carroll,005-001,Sheriff,,BOT,Other Write-Ins,21,0,0,0,21
+Carroll,005-001,Board of Education,,NON,Tara Battaglia,532,0,0,0,532
+Carroll,005-001,Board of Education,,NON,Patricia Ann Dorsey,766,0,0,0,766
+Carroll,005-001,Board of Education,,NON,Doug Howard,512,0,0,0,512
+Carroll,005-001,Board of Education,,NON,Kenneth A. Kiler,355,0,0,0,355
+Carroll,005-001,Board of Education,,NON,Mary Kowalski,500,0,0,0,500
+Carroll,005-001,Board of Education,,NON,Bob Lord,368,0,0,0,368
+Carroll,005-001,Board of Education,,NON,Other Write-Ins,13,0,0,0,13
+Carroll,005-002,Governor / Lt. Governor,,REP,Larry Hogan,2025,0,0,0,2025
+Carroll,005-002,Governor / Lt. Governor,,DEM,Ben Jealous,370,0,0,0,370
+Carroll,005-002,Governor / Lt. Governor,,LIB,Shawn Quinn,20,0,0,0,20
+Carroll,005-002,Governor / Lt. Governor,,GRN,Ian Schlakman,11,0,0,0,11
+Carroll,005-002,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,005-002,Comptroller,,REP,Anjali Reed Phukan,1136,0,0,0,1136
+Carroll,005-002,Comptroller,,DEM,Peter Franchot,1200,0,0,0,1200
+Carroll,005-002,Comptroller,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,005-002,Attorney General,,REP,Craig Wolf,1493,0,0,0,1493
+Carroll,005-002,Attorney General,,DEM,Brian E. Frosh,875,0,0,0,875
+Carroll,005-002,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,005-002,U.S. Senator,,REP,Tony Campbell,1266,0,0,0,1266
+Carroll,005-002,U.S. Senator,,DEM,Ben Cardin,905,0,0,0,905
+Carroll,005-002,U.S. Senator,,LIB,Arvin Vohra,41,0,0,0,41
+Carroll,005-002,U.S. Senator,,UNF,Neal Simon,185,0,0,0,185
+Carroll,005-002,U.S. Senator,,DEM,Lih Young,2,0,0,0,2
+Carroll,005-002,U.S. Senator,,UNF,Michael B. Puskar,1,0,0,0,1
+Carroll,005-002,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Carroll,005-002,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,005-002,Representative in Congress,8,REP,John Walsh,1419,0,0,0,1419
+Carroll,005-002,Representative in Congress,8,DEM,Jamie Raskin,850,0,0,0,850
+Carroll,005-002,Representative in Congress,8,LIB,Jasen Wunder,91,0,0,0,91
+Carroll,005-002,Representative in Congress,8,BOT,Other Write-Ins,3,0,0,0,3
+Carroll,005-002,State Senator,5,REP,Justin Ready,1595,0,0,0,1595
+Carroll,005-002,State Senator,5,DEM,Jamie O'Marr,753,0,0,0,753
+Carroll,005-002,State Senator,5,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,005-002,House of Delegates,5,REP,Susan Krebs,1712,0,0,0,1712
+Carroll,005-002,House of Delegates,5,REP,April Rose,1312,0,0,0,1312
+Carroll,005-002,House of Delegates,5,REP,Haven Shoemaker,1209,0,0,0,1209
+Carroll,005-002,House of Delegates,5,DEM,Emily Shank,902,0,0,0,902
+Carroll,005-002,House of Delegates,5,BOT,Other Write-Ins,13,0,0,0,13
+Carroll,005-002,County Commissioner,5,REP,Ed Rothstein,1939,0,0,0,1939
+Carroll,005-002,County Commissioner,5,BOT,Other Write-Ins,50,0,0,0,50
+Carroll,005-002,Judge of the Circuit Court,5,BOT,Maria L. Oesterreicher,1312,0,0,0,1312
+Carroll,005-002,Judge of the Circuit Court,5,BOT,Richard R. Titus,693,0,0,0,693
+Carroll,005-002,Judge of the Circuit Court,5,BOT,Other Write-Ins,7,0,0,0,7
+Carroll,005-002,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,1695,0,0,0,1695
+Carroll,005-002,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,263,0,0,0,263
+Carroll,005-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,1670,0,0,0,1670
+Carroll,005-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,255,0,0,0,255
+Carroll,005-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,1629,0,0,0,1629
+Carroll,005-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,241,0,0,0,241
+Carroll,005-002,State's Attorney,,REP,Brian DeLeonardo,1911,0,0,0,1911
+Carroll,005-002,State's Attorney,,BOT,Other Write-Ins,33,0,0,0,33
+Carroll,005-002,Clerk Circuit Court,,REP,Heather DeWees,1504,0,0,0,1504
+Carroll,005-002,Clerk Circuit Court,,DEM,Terrie Connolly,765,0,0,0,765
+Carroll,005-002,Clerk Circuit Court,,BOT,Other Write-Ins,5,0,0,0,5
+Carroll,005-002,Register of Wills,,REP,Paul G. Zimmermann,1887,0,0,0,1887
+Carroll,005-002,Register of Wills,,BOT,Other Write-Ins,29,0,0,0,29
+Carroll,005-002,Judge Orphans Court,,REP,Margaret Peggy Bair,1375,0,0,0,1375
+Carroll,005-002,Judge Orphans Court,,REP,"Charles M. Coles, Jr.",1173,0,0,0,1173
+Carroll,005-002,Judge Orphans Court,,REP,"Donald Sealing, II",1157,0,0,0,1157
+Carroll,005-002,Judge Orphans Court,,DEM,Charles E. Harrison,715,0,0,0,715
+Carroll,005-002,Judge Orphans Court,,DEM,Frank Henry Rammes,533,0,0,0,533
+Carroll,005-002,Judge Orphans Court,,DEM,Anita Riley,766,0,0,0,766
+Carroll,005-002,Judge Orphans Court,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,005-002,Sheriff,,REP,Jim DeWees,1902,0,0,0,1902
+Carroll,005-002,Sheriff,,BOT,Other Write-Ins,34,0,0,0,34
+Carroll,005-002,Board of Education,,NON,Tara Battaglia,756,0,0,0,756
+Carroll,005-002,Board of Education,,NON,Patricia Ann Dorsey,1194,0,0,0,1194
+Carroll,005-002,Board of Education,,NON,Doug Howard,854,0,0,0,854
+Carroll,005-002,Board of Education,,NON,Kenneth A. Kiler,784,0,0,0,784
+Carroll,005-002,Board of Education,,NON,Mary Kowalski,722,0,0,0,722
+Carroll,005-002,Board of Education,,NON,Bob Lord,659,0,0,0,659
+Carroll,005-002,Board of Education,,NON,Other Write-Ins,25,0,0,0,25
+Carroll,005-003,Governor / Lt. Governor,,REP,Larry Hogan,1147,0,0,0,1147
+Carroll,005-003,Governor / Lt. Governor,,DEM,Ben Jealous,194,0,0,0,194
+Carroll,005-003,Governor / Lt. Governor,,LIB,Shawn Quinn,11,0,0,0,11
+Carroll,005-003,Governor / Lt. Governor,,GRN,Ian Schlakman,8,0,0,0,8
+Carroll,005-003,Governor / Lt. Governor,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,005-003,Comptroller,,REP,Anjali Reed Phukan,647,0,0,0,647
+Carroll,005-003,Comptroller,,DEM,Peter Franchot,668,0,0,0,668
+Carroll,005-003,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,005-003,Attorney General,,REP,Craig Wolf,859,0,0,0,859
+Carroll,005-003,Attorney General,,DEM,Brian E. Frosh,466,0,0,0,466
+Carroll,005-003,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,005-003,U.S. Senator,,REP,Tony Campbell,750,0,0,0,750
+Carroll,005-003,U.S. Senator,,DEM,Ben Cardin,483,0,0,0,483
+Carroll,005-003,U.S. Senator,,LIB,Arvin Vohra,22,0,0,0,22
+Carroll,005-003,U.S. Senator,,UNF,Neal Simon,93,0,0,0,93
+Carroll,005-003,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Carroll,005-003,U.S. Senator,,UNF,Michael B. Puskar,2,0,0,0,2
+Carroll,005-003,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Carroll,005-003,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,005-003,Representative in Congress,8,REP,John Walsh,842,0,0,0,842
+Carroll,005-003,Representative in Congress,8,DEM,Jamie Raskin,434,0,0,0,434
+Carroll,005-003,Representative in Congress,8,LIB,Jasen Wunder,47,0,0,0,47
+Carroll,005-003,Representative in Congress,8,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,005-003,State Senator,5,REP,Justin Ready,901,0,0,0,901
+Carroll,005-003,State Senator,5,DEM,Jamie O'Marr,403,0,0,0,403
+Carroll,005-003,State Senator,5,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,005-003,House of Delegates,5,REP,Susan Krebs,924,0,0,0,924
+Carroll,005-003,House of Delegates,5,REP,April Rose,759,0,0,0,759
+Carroll,005-003,House of Delegates,5,REP,Haven Shoemaker,687,0,0,0,687
+Carroll,005-003,House of Delegates,5,DEM,Emily Shank,505,0,0,0,505
+Carroll,005-003,House of Delegates,5,BOT,Other Write-Ins,12,0,0,0,12
+Carroll,005-003,County Commissioner,5,REP,Ed Rothstein,1107,0,0,0,1107
+Carroll,005-003,County Commissioner,5,BOT,Other Write-Ins,29,0,0,0,29
+Carroll,005-003,Judge of the Circuit Court,5,BOT,Maria L. Oesterreicher,636,0,0,0,636
+Carroll,005-003,Judge of the Circuit Court,5,BOT,Richard R. Titus,451,0,0,0,451
+Carroll,005-003,Judge of the Circuit Court,5,BOT,Other Write-Ins,3,0,0,0,3
+Carroll,005-003,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,918,0,0,0,918
+Carroll,005-003,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,174,0,0,0,174
+Carroll,005-003,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,885,0,0,0,885
+Carroll,005-003,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,183,0,0,0,183
+Carroll,005-003,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,888,0,0,0,888
+Carroll,005-003,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,169,0,0,0,169
+Carroll,005-003,State's Attorney,,REP,Brian DeLeonardo,1091,0,0,0,1091
+Carroll,005-003,State's Attorney,,BOT,Other Write-Ins,20,0,0,0,20
+Carroll,005-003,Clerk Circuit Court,,REP,Heather DeWees,863,0,0,0,863
+Carroll,005-003,Clerk Circuit Court,,DEM,Terrie Connolly,408,0,0,0,408
+Carroll,005-003,Clerk Circuit Court,,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,005-003,Register of Wills,,REP,Paul G. Zimmermann,1087,0,0,0,1087
+Carroll,005-003,Register of Wills,,BOT,Other Write-Ins,18,0,0,0,18
+Carroll,005-003,Judge Orphans Court,,REP,Margaret Peggy Bair,786,0,0,0,786
+Carroll,005-003,Judge Orphans Court,,REP,"Charles M. Coles, Jr.",689,0,0,0,689
+Carroll,005-003,Judge Orphans Court,,REP,"Donald Sealing, II",666,0,0,0,666
+Carroll,005-003,Judge Orphans Court,,DEM,Charles E. Harrison,353,0,0,0,353
+Carroll,005-003,Judge Orphans Court,,DEM,Frank Henry Rammes,292,0,0,0,292
+Carroll,005-003,Judge Orphans Court,,DEM,Anita Riley,417,0,0,0,417
+Carroll,005-003,Judge Orphans Court,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,005-003,Sheriff,,REP,Jim DeWees,1081,0,0,0,1081
+Carroll,005-003,Sheriff,,BOT,Other Write-Ins,23,0,0,0,23
+Carroll,005-003,Board of Education,,NON,Tara Battaglia,504,0,0,0,504
+Carroll,005-003,Board of Education,,NON,Patricia Ann Dorsey,641,0,0,0,641
+Carroll,005-003,Board of Education,,NON,Doug Howard,451,0,0,0,451
+Carroll,005-003,Board of Education,,NON,Kenneth A. Kiler,372,0,0,0,372
+Carroll,005-003,Board of Education,,NON,Mary Kowalski,455,0,0,0,455
+Carroll,005-003,Board of Education,,NON,Bob Lord,371,0,0,0,371
+Carroll,005-003,Board of Education,,NON,Other Write-Ins,13,0,0,0,13
+Carroll,005-004,Governor / Lt. Governor,,REP,Larry Hogan,3019,0,0,0,3019
+Carroll,005-004,Governor / Lt. Governor,,DEM,Ben Jealous,623,0,0,0,623
+Carroll,005-004,Governor / Lt. Governor,,LIB,Shawn Quinn,22,0,0,0,22
+Carroll,005-004,Governor / Lt. Governor,,GRN,Ian Schlakman,9,0,0,0,9
+Carroll,005-004,Governor / Lt. Governor,,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,005-004,Comptroller,,REP,Anjali Reed Phukan,1684,0,0,0,1684
+Carroll,005-004,Comptroller,,DEM,Peter Franchot,1862,0,0,0,1862
+Carroll,005-004,Comptroller,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,005-004,Attorney General,,REP,Craig Wolf,2193,0,0,0,2193
+Carroll,005-004,Attorney General,,DEM,Brian E. Frosh,1418,0,0,0,1418
+Carroll,005-004,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,005-004,U.S. Senator,,REP,Tony Campbell,1928,0,0,0,1928
+Carroll,005-004,U.S. Senator,,DEM,Ben Cardin,1426,0,0,0,1426
+Carroll,005-004,U.S. Senator,,LIB,Arvin Vohra,47,0,0,0,47
+Carroll,005-004,U.S. Senator,,UNF,Neal Simon,236,0,0,0,236
+Carroll,005-004,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Carroll,005-004,U.S. Senator,,UNF,Michael B. Puskar,2,0,0,0,2
+Carroll,005-004,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Carroll,005-004,U.S. Senator,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,005-004,Representative in Congress,8,REP,John Walsh,2145,0,0,0,2145
+Carroll,005-004,Representative in Congress,8,DEM,Jamie Raskin,1328,0,0,0,1328
+Carroll,005-004,Representative in Congress,8,LIB,Jasen Wunder,106,0,0,0,106
+Carroll,005-004,Representative in Congress,8,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,005-004,State Senator,9,REP,Gail H. Bates,2248,0,0,0,2248
+Carroll,005-004,State Senator,9,DEM,Katie Fry Hester,1339,0,0,0,1339
+Carroll,005-004,State Senator,9,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,005-004,House of Delegates,09A,REP,Trent Kittleman,2228,0,0,0,2228
+Carroll,005-004,House of Delegates,09A,REP,Warren E. Miller,1792,0,0,0,1792
+Carroll,005-004,House of Delegates,09A,DEM,Steven M. Bolen,1087,0,0,0,1087
+Carroll,005-004,House of Delegates,09A,DEM,Natalie Ziegler,1249,0,0,0,1249
+Carroll,005-004,House of Delegates,09A,BOT,Other Write-Ins,6,0,0,0,6
+Carroll,005-004,County Commissioner,5,REP,Ed Rothstein,2969,0,0,0,2969
+Carroll,005-004,County Commissioner,5,BOT,Other Write-Ins,111,0,0,0,111
+Carroll,005-004,Judge of the Circuit Court,5,BOT,Maria L. Oesterreicher,2068,0,0,0,2068
+Carroll,005-004,Judge of the Circuit Court,5,BOT,Richard R. Titus,1003,0,0,0,1003
+Carroll,005-004,Judge of the Circuit Court,5,BOT,Other Write-Ins,24,0,0,0,24
+Carroll,005-004,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,2495,0,0,0,2495
+Carroll,005-004,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,495,0,0,0,495
+Carroll,005-004,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,2470,0,0,0,2470
+Carroll,005-004,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,474,0,0,0,474
+Carroll,005-004,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,2469,0,0,0,2469
+Carroll,005-004,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,429,0,0,0,429
+Carroll,005-004,State's Attorney,,REP,Brian DeLeonardo,2918,0,0,0,2918
+Carroll,005-004,State's Attorney,,BOT,Other Write-Ins,79,0,0,0,79
+Carroll,005-004,Clerk Circuit Court,,REP,Heather DeWees,2256,0,0,0,2256
+Carroll,005-004,Clerk Circuit Court,,DEM,Terrie Connolly,1224,0,0,0,1224
+Carroll,005-004,Clerk Circuit Court,,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,005-004,Register of Wills,,REP,Paul G. Zimmermann,2907,0,0,0,2907
+Carroll,005-004,Register of Wills,,BOT,Other Write-Ins,72,0,0,0,72
+Carroll,005-004,Judge Orphans Court,,REP,Margaret Peggy Bair,2134,0,0,0,2134
+Carroll,005-004,Judge Orphans Court,,REP,"Charles M. Coles, Jr.",1801,0,0,0,1801
+Carroll,005-004,Judge Orphans Court,,REP,"Donald Sealing, II",1765,0,0,0,1765
+Carroll,005-004,Judge Orphans Court,,DEM,Charles E. Harrison,1176,0,0,0,1176
+Carroll,005-004,Judge Orphans Court,,DEM,Frank Henry Rammes,937,0,0,0,937
+Carroll,005-004,Judge Orphans Court,,DEM,Anita Riley,1245,0,0,0,1245
+Carroll,005-004,Judge Orphans Court,,BOT,Other Write-Ins,8,0,0,0,8
+Carroll,005-004,Sheriff,,REP,Jim DeWees,2871,0,0,0,2871
+Carroll,005-004,Sheriff,,BOT,Other Write-Ins,82,0,0,0,82
+Carroll,005-004,Board of Education,,NON,Tara Battaglia,1274,0,0,0,1274
+Carroll,005-004,Board of Education,,NON,Patricia Ann Dorsey,1777,0,0,0,1777
+Carroll,005-004,Board of Education,,NON,Doug Howard,1228,0,0,0,1228
+Carroll,005-004,Board of Education,,NON,Kenneth A. Kiler,1046,0,0,0,1046
+Carroll,005-004,Board of Education,,NON,Mary Kowalski,1230,0,0,0,1230
+Carroll,005-004,Board of Education,,NON,Bob Lord,1021,0,0,0,1021
+Carroll,005-004,Board of Education,,NON,Other Write-Ins,60,0,0,0,60
+Carroll,005-005,Governor / Lt. Governor,,REP,Larry Hogan,1066,0,0,0,1066
+Carroll,005-005,Governor / Lt. Governor,,DEM,Ben Jealous,263,0,0,0,263
+Carroll,005-005,Governor / Lt. Governor,,LIB,Shawn Quinn,12,0,0,0,12
+Carroll,005-005,Governor / Lt. Governor,,GRN,Ian Schlakman,2,0,0,0,2
+Carroll,005-005,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,005-005,Comptroller,,REP,Anjali Reed Phukan,570,0,0,0,570
+Carroll,005-005,Comptroller,,DEM,Peter Franchot,721,0,0,0,721
+Carroll,005-005,Comptroller,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,005-005,Attorney General,,REP,Craig Wolf,743,0,0,0,743
+Carroll,005-005,Attorney General,,DEM,Brian E. Frosh,564,0,0,0,564
+Carroll,005-005,Attorney General,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,005-005,U.S. Senator,,REP,Tony Campbell,658,0,0,0,658
+Carroll,005-005,U.S. Senator,,DEM,Ben Cardin,589,0,0,0,589
+Carroll,005-005,U.S. Senator,,LIB,Arvin Vohra,22,0,0,0,22
+Carroll,005-005,U.S. Senator,,UNF,Neal Simon,63,0,0,0,63
+Carroll,005-005,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Carroll,005-005,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Carroll,005-005,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Carroll,005-005,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,005-005,Representative in Congress,8,REP,John Walsh,715,0,0,0,715
+Carroll,005-005,Representative in Congress,8,DEM,Jamie Raskin,539,0,0,0,539
+Carroll,005-005,Representative in Congress,8,LIB,Jasen Wunder,47,0,0,0,47
+Carroll,005-005,Representative in Congress,8,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,005-005,State Senator,9,REP,Gail H. Bates,743,0,0,0,743
+Carroll,005-005,State Senator,9,DEM,Katie Fry Hester,543,0,0,0,543
+Carroll,005-005,State Senator,9,BOT,Other Write-Ins,3,0,0,0,3
+Carroll,005-005,House of Delegates,09A,REP,Trent Kittleman,739,0,0,0,739
+Carroll,005-005,House of Delegates,09A,REP,Warren E. Miller,624,0,0,0,624
+Carroll,005-005,House of Delegates,09A,DEM,Steven M. Bolen,452,0,0,0,452
+Carroll,005-005,House of Delegates,09A,DEM,Natalie Ziegler,496,0,0,0,496
+Carroll,005-005,House of Delegates,09A,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,005-005,County Commissioner,5,REP,Ed Rothstein,1042,0,0,0,1042
+Carroll,005-005,County Commissioner,5,BOT,Other Write-Ins,33,0,0,0,33
+Carroll,005-005,Judge of the Circuit Court,5,BOT,Maria L. Oesterreicher,694,0,0,0,694
+Carroll,005-005,Judge of the Circuit Court,5,BOT,Richard R. Titus,391,0,0,0,391
+Carroll,005-005,Judge of the Circuit Court,5,BOT,Other Write-Ins,3,0,0,0,3
+Carroll,005-005,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,898,0,0,0,898
+Carroll,005-005,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,136,0,0,0,136
+Carroll,005-005,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,876,0,0,0,876
+Carroll,005-005,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,156,0,0,0,156
+Carroll,005-005,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,881,0,0,0,881
+Carroll,005-005,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,121,0,0,0,121
+Carroll,005-005,State's Attorney,,REP,Brian DeLeonardo,1020,0,0,0,1020
+Carroll,005-005,State's Attorney,,BOT,Other Write-Ins,20,0,0,0,20
+Carroll,005-005,Clerk Circuit Court,,REP,Heather DeWees,762,0,0,0,762
+Carroll,005-005,Clerk Circuit Court,,DEM,Terrie Connolly,481,0,0,0,481
+Carroll,005-005,Clerk Circuit Court,,BOT,Other Write-Ins,5,0,0,0,5
+Carroll,005-005,Register of Wills,,REP,Paul G. Zimmermann,1014,0,0,0,1014
+Carroll,005-005,Register of Wills,,BOT,Other Write-Ins,18,0,0,0,18
+Carroll,005-005,Judge Orphans Court,,REP,Margaret Peggy Bair,682,0,0,0,682
+Carroll,005-005,Judge Orphans Court,,REP,"Charles M. Coles, Jr.",603,0,0,0,603
+Carroll,005-005,Judge Orphans Court,,REP,"Donald Sealing, II",585,0,0,0,585
+Carroll,005-005,Judge Orphans Court,,DEM,Charles E. Harrison,474,0,0,0,474
+Carroll,005-005,Judge Orphans Court,,DEM,Frank Henry Rammes,385,0,0,0,385
+Carroll,005-005,Judge Orphans Court,,DEM,Anita Riley,480,0,0,0,480
+Carroll,005-005,Judge Orphans Court,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,005-005,Sheriff,,REP,Jim DeWees,1015,0,0,0,1015
+Carroll,005-005,Sheriff,,BOT,Other Write-Ins,24,0,0,0,24
+Carroll,005-005,Board of Education,,NON,Tara Battaglia,437,0,0,0,437
+Carroll,005-005,Board of Education,,NON,Patricia Ann Dorsey,602,0,0,0,602
+Carroll,005-005,Board of Education,,NON,Doug Howard,469,0,0,0,469
+Carroll,005-005,Board of Education,,NON,Kenneth A. Kiler,366,0,0,0,366
+Carroll,005-005,Board of Education,,NON,Mary Kowalski,413,0,0,0,413
+Carroll,005-005,Board of Education,,NON,Bob Lord,348,0,0,0,348
+Carroll,005-005,Board of Education,,NON,Other Write-Ins,10,0,0,0,10
+Carroll,005-006,Governor / Lt. Governor,,REP,Larry Hogan,237,0,0,0,237
+Carroll,005-006,Governor / Lt. Governor,,DEM,Ben Jealous,67,0,0,0,67
+Carroll,005-006,Governor / Lt. Governor,,LIB,Shawn Quinn,0,0,0,0,0
+Carroll,005-006,Governor / Lt. Governor,,GRN,Ian Schlakman,2,0,0,0,2
+Carroll,005-006,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,005-006,Comptroller,,REP,Anjali Reed Phukan,110,0,0,0,110
+Carroll,005-006,Comptroller,,DEM,Peter Franchot,188,0,0,0,188
+Carroll,005-006,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,005-006,Attorney General,,REP,Craig Wolf,164,0,0,0,164
+Carroll,005-006,Attorney General,,DEM,Brian E. Frosh,142,0,0,0,142
+Carroll,005-006,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,005-006,U.S. Senator,,REP,Tony Campbell,144,0,0,0,144
+Carroll,005-006,U.S. Senator,,DEM,Ben Cardin,143,0,0,0,143
+Carroll,005-006,U.S. Senator,,LIB,Arvin Vohra,1,0,0,0,1
+Carroll,005-006,U.S. Senator,,UNF,Neal Simon,20,0,0,0,20
+Carroll,005-006,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Carroll,005-006,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Carroll,005-006,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Carroll,005-006,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,005-006,Representative in Congress,8,REP,John Walsh,168,0,0,0,168
+Carroll,005-006,Representative in Congress,8,DEM,Jamie Raskin,130,0,0,0,130
+Carroll,005-006,Representative in Congress,8,LIB,Jasen Wunder,4,0,0,0,4
+Carroll,005-006,Representative in Congress,8,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,005-006,State Senator,9,REP,Gail H. Bates,176,0,0,0,176
+Carroll,005-006,State Senator,9,DEM,Katie Fry Hester,126,0,0,0,126
+Carroll,005-006,State Senator,9,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,005-006,House of Delegates,09A,REP,Trent Kittleman,173,0,0,0,173
+Carroll,005-006,House of Delegates,09A,REP,Warren E. Miller,141,0,0,0,141
+Carroll,005-006,House of Delegates,09A,DEM,Steven M. Bolen,111,0,0,0,111
+Carroll,005-006,House of Delegates,09A,DEM,Natalie Ziegler,110,0,0,0,110
+Carroll,005-006,House of Delegates,09A,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,005-006,County Commissioner,5,REP,Ed Rothstein,226,0,0,0,226
+Carroll,005-006,County Commissioner,5,BOT,Other Write-Ins,6,0,0,0,6
+Carroll,005-006,Judge of the Circuit Court,5,BOT,Maria L. Oesterreicher,144,0,0,0,144
+Carroll,005-006,Judge of the Circuit Court,5,BOT,Richard R. Titus,91,0,0,0,91
+Carroll,005-006,Judge of the Circuit Court,5,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,005-006,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,221,0,0,0,221
+Carroll,005-006,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,18,0,0,0,18
+Carroll,005-006,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,217,0,0,0,217
+Carroll,005-006,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,21,0,0,0,21
+Carroll,005-006,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,213,0,0,0,213
+Carroll,005-006,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,17,0,0,0,17
+Carroll,005-006,State's Attorney,,REP,Brian DeLeonardo,220,0,0,0,220
+Carroll,005-006,State's Attorney,,BOT,Other Write-Ins,4,0,0,0,4
+Carroll,005-006,Clerk Circuit Court,,REP,Heather DeWees,170,0,0,0,170
+Carroll,005-006,Clerk Circuit Court,,DEM,Terrie Connolly,119,0,0,0,119
+Carroll,005-006,Clerk Circuit Court,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,005-006,Register of Wills,,REP,Paul G. Zimmermann,218,0,0,0,218
+Carroll,005-006,Register of Wills,,BOT,Other Write-Ins,3,0,0,0,3
+Carroll,005-006,Judge Orphans Court,,REP,Margaret Peggy Bair,164,0,0,0,164
+Carroll,005-006,Judge Orphans Court,,REP,"Charles M. Coles, Jr.",143,0,0,0,143
+Carroll,005-006,Judge Orphans Court,,REP,"Donald Sealing, II",139,0,0,0,139
+Carroll,005-006,Judge Orphans Court,,DEM,Charles E. Harrison,116,0,0,0,116
+Carroll,005-006,Judge Orphans Court,,DEM,Frank Henry Rammes,93,0,0,0,93
+Carroll,005-006,Judge Orphans Court,,DEM,Anita Riley,115,0,0,0,115
+Carroll,005-006,Judge Orphans Court,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,005-006,Sheriff,,REP,Jim DeWees,217,0,0,0,217
+Carroll,005-006,Sheriff,,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,005-006,Board of Education,,NON,Tara Battaglia,97,0,0,0,97
+Carroll,005-006,Board of Education,,NON,Patricia Ann Dorsey,150,0,0,0,150
+Carroll,005-006,Board of Education,,NON,Doug Howard,105,0,0,0,105
+Carroll,005-006,Board of Education,,NON,Kenneth A. Kiler,60,0,0,0,60
+Carroll,005-006,Board of Education,,NON,Mary Kowalski,92,0,0,0,92
+Carroll,005-006,Board of Education,,NON,Bob Lord,91,0,0,0,91
+Carroll,005-006,Board of Education,,NON,Other Write-Ins,0,0,0,0,0
+Carroll,006-001,Governor / Lt. Governor,,REP,Larry Hogan,2300,0,0,0,2300
+Carroll,006-001,Governor / Lt. Governor,,DEM,Ben Jealous,278,0,0,0,278
+Carroll,006-001,Governor / Lt. Governor,,LIB,Shawn Quinn,17,0,0,0,17
+Carroll,006-001,Governor / Lt. Governor,,GRN,Ian Schlakman,6,0,0,0,6
+Carroll,006-001,Governor / Lt. Governor,,BOT,Other Write-Ins,3,0,0,0,3
+Carroll,006-001,Comptroller,,REP,Anjali Reed Phukan,1426,0,0,0,1426
+Carroll,006-001,Comptroller,,DEM,Peter Franchot,1096,0,0,0,1096
+Carroll,006-001,Comptroller,,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,006-001,Attorney General,,REP,Craig Wolf,1918,0,0,0,1918
+Carroll,006-001,Attorney General,,DEM,Brian E. Frosh,625,0,0,0,625
+Carroll,006-001,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,006-001,U.S. Senator,,REP,Tony Campbell,1722,0,0,0,1722
+Carroll,006-001,U.S. Senator,,DEM,Ben Cardin,662,0,0,0,662
+Carroll,006-001,U.S. Senator,,LIB,Arvin Vohra,26,0,0,0,26
+Carroll,006-001,U.S. Senator,,UNF,Neal Simon,160,0,0,0,160
+Carroll,006-001,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Carroll,006-001,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Carroll,006-001,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Carroll,006-001,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,006-001,Representative in Congress,1,REP,Andy Harris,1905,0,0,0,1905
+Carroll,006-001,Representative in Congress,1,DEM,Jesse Colvin,611,0,0,0,611
+Carroll,006-001,Representative in Congress,1,LIB,Jenica Martin,58,0,0,0,58
+Carroll,006-001,Representative in Congress,1,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,006-001,State Senator,5,REP,Justin Ready,2052,0,0,0,2052
+Carroll,006-001,State Senator,5,DEM,Jamie O'Marr,510,0,0,0,510
+Carroll,006-001,State Senator,5,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,006-001,House of Delegates,5,REP,Susan Krebs,1871,0,0,0,1871
+Carroll,006-001,House of Delegates,5,REP,April Rose,1615,0,0,0,1615
+Carroll,006-001,House of Delegates,5,REP,Haven Shoemaker,1715,0,0,0,1715
+Carroll,006-001,House of Delegates,5,DEM,Emily Shank,684,0,0,0,684
+Carroll,006-001,House of Delegates,5,BOT,Other Write-Ins,20,0,0,0,20
+Carroll,006-001,County Commissioner,1,REP,Stephen Albert Wantz,2240,0,0,0,2240
+Carroll,006-001,County Commissioner,1,BOT,Other Write-Ins,34,0,0,0,34
+Carroll,006-001,Judge of the Circuit Court,5,BOT,Maria L. Oesterreicher,983,0,0,0,983
+Carroll,006-001,Judge of the Circuit Court,5,BOT,Richard R. Titus,1199,0,0,0,1199
+Carroll,006-001,Judge of the Circuit Court,5,BOT,Other Write-Ins,6,0,0,0,6
+Carroll,006-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,2164,0,0,0,2164
+Carroll,006-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,202,0,0,0,202
+Carroll,006-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,1852,0,0,0,1852
+Carroll,006-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,262,0,0,0,262
+Carroll,006-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,1841,0,0,0,1841
+Carroll,006-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,240,0,0,0,240
+Carroll,006-001,State's Attorney,,REP,Brian DeLeonardo,2219,0,0,0,2219
+Carroll,006-001,State's Attorney,,BOT,Other Write-Ins,24,0,0,0,24
+Carroll,006-001,Clerk Circuit Court,,REP,Heather DeWees,1807,0,0,0,1807
+Carroll,006-001,Clerk Circuit Court,,DEM,Terrie Connolly,665,0,0,0,665
+Carroll,006-001,Clerk Circuit Court,,BOT,Other Write-Ins,15,0,0,0,15
+Carroll,006-001,Register of Wills,,REP,Paul G. Zimmermann,2239,0,0,0,2239
+Carroll,006-001,Register of Wills,,BOT,Other Write-Ins,15,0,0,0,15
+Carroll,006-001,Judge Orphans Court,,REP,Margaret Peggy Bair,1752,0,0,0,1752
+Carroll,006-001,Judge Orphans Court,,REP,"Charles M. Coles, Jr.",1519,0,0,0,1519
+Carroll,006-001,Judge Orphans Court,,REP,"Donald Sealing, II",1607,0,0,0,1607
+Carroll,006-001,Judge Orphans Court,,DEM,Charles E. Harrison,482,0,0,0,482
+Carroll,006-001,Judge Orphans Court,,DEM,Frank Henry Rammes,396,0,0,0,396
+Carroll,006-001,Judge Orphans Court,,DEM,Anita Riley,551,0,0,0,551
+Carroll,006-001,Judge Orphans Court,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,006-001,Sheriff,,REP,Jim DeWees,2207,0,0,0,2207
+Carroll,006-001,Sheriff,,BOT,Other Write-Ins,31,0,0,0,31
+Carroll,006-001,Board of Education,,NON,Tara Battaglia,920,0,0,0,920
+Carroll,006-001,Board of Education,,NON,Patricia Ann Dorsey,965,0,0,0,965
+Carroll,006-001,Board of Education,,NON,Doug Howard,644,0,0,0,644
+Carroll,006-001,Board of Education,,NON,Kenneth A. Kiler,1374,0,0,0,1374
+Carroll,006-001,Board of Education,,NON,Mary Kowalski,727,0,0,0,727
+Carroll,006-001,Board of Education,,NON,Bob Lord,554,0,0,0,554
+Carroll,006-001,Board of Education,,NON,Other Write-Ins,15,0,0,0,15
+Carroll,006-002,Governor / Lt. Governor,,REP,Larry Hogan,2011,0,0,0,2011
+Carroll,006-002,Governor / Lt. Governor,,DEM,Ben Jealous,217,0,0,0,217
+Carroll,006-002,Governor / Lt. Governor,,LIB,Shawn Quinn,25,0,0,0,25
+Carroll,006-002,Governor / Lt. Governor,,GRN,Ian Schlakman,4,0,0,0,4
+Carroll,006-002,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,006-002,Comptroller,,REP,Anjali Reed Phukan,1157,0,0,0,1157
+Carroll,006-002,Comptroller,,DEM,Peter Franchot,987,0,0,0,987
+Carroll,006-002,Comptroller,,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,006-002,Attorney General,,REP,Craig Wolf,1620,0,0,0,1620
+Carroll,006-002,Attorney General,,DEM,Brian E. Frosh,574,0,0,0,574
+Carroll,006-002,Attorney General,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,006-002,U.S. Senator,,REP,Tony Campbell,1479,0,0,0,1479
+Carroll,006-002,U.S. Senator,,DEM,Ben Cardin,577,0,0,0,577
+Carroll,006-002,U.S. Senator,,LIB,Arvin Vohra,29,0,0,0,29
+Carroll,006-002,U.S. Senator,,UNF,Neal Simon,141,0,0,0,141
+Carroll,006-002,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Carroll,006-002,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Carroll,006-002,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Carroll,006-002,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,006-002,Representative in Congress,1,REP,Andy Harris,1632,0,0,0,1632
+Carroll,006-002,Representative in Congress,1,DEM,Jesse Colvin,527,0,0,0,527
+Carroll,006-002,Representative in Congress,1,LIB,Jenica Martin,62,0,0,0,62
+Carroll,006-002,Representative in Congress,1,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,006-002,State Senator,5,REP,Justin Ready,1778,0,0,0,1778
+Carroll,006-002,State Senator,5,DEM,Jamie O'Marr,420,0,0,0,420
+Carroll,006-002,State Senator,5,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,006-002,House of Delegates,5,REP,Susan Krebs,1678,0,0,0,1678
+Carroll,006-002,House of Delegates,5,REP,April Rose,1433,0,0,0,1433
+Carroll,006-002,House of Delegates,5,REP,Haven Shoemaker,1495,0,0,0,1495
+Carroll,006-002,House of Delegates,5,DEM,Emily Shank,605,0,0,0,605
+Carroll,006-002,House of Delegates,5,BOT,Other Write-Ins,14,0,0,0,14
+Carroll,006-002,County Commissioner,1,REP,Stephen Albert Wantz,1908,0,0,0,1908
+Carroll,006-002,County Commissioner,1,BOT,Other Write-Ins,32,0,0,0,32
+Carroll,006-002,Judge of the Circuit Court,5,BOT,Maria L. Oesterreicher,902,0,0,0,902
+Carroll,006-002,Judge of the Circuit Court,5,BOT,Richard R. Titus,962,0,0,0,962
+Carroll,006-002,Judge of the Circuit Court,5,BOT,Other Write-Ins,7,0,0,0,7
+Carroll,006-002,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,1816,0,0,0,1816
+Carroll,006-002,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,200,0,0,0,200
+Carroll,006-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,1589,0,0,0,1589
+Carroll,006-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,243,0,0,0,243
+Carroll,006-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,1562,0,0,0,1562
+Carroll,006-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,232,0,0,0,232
+Carroll,006-002,State's Attorney,,REP,Brian DeLeonardo,1912,0,0,0,1912
+Carroll,006-002,State's Attorney,,BOT,Other Write-Ins,22,0,0,0,22
+Carroll,006-002,Clerk Circuit Court,,REP,Heather DeWees,1564,0,0,0,1564
+Carroll,006-002,Clerk Circuit Court,,DEM,Terrie Connolly,593,0,0,0,593
+Carroll,006-002,Clerk Circuit Court,,BOT,Other Write-Ins,7,0,0,0,7
+Carroll,006-002,Register of Wills,,REP,Paul G. Zimmermann,1907,0,0,0,1907
+Carroll,006-002,Register of Wills,,BOT,Other Write-Ins,15,0,0,0,15
+Carroll,006-002,Judge Orphans Court,,REP,Margaret Peggy Bair,1518,0,0,0,1518
+Carroll,006-002,Judge Orphans Court,,REP,"Charles M. Coles, Jr.",1312,0,0,0,1312
+Carroll,006-002,Judge Orphans Court,,REP,"Donald Sealing, II",1346,0,0,0,1346
+Carroll,006-002,Judge Orphans Court,,DEM,Charles E. Harrison,438,0,0,0,438
+Carroll,006-002,Judge Orphans Court,,DEM,Frank Henry Rammes,353,0,0,0,353
+Carroll,006-002,Judge Orphans Court,,DEM,Anita Riley,472,0,0,0,472
+Carroll,006-002,Judge Orphans Court,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,006-002,Sheriff,,REP,Jim DeWees,1921,0,0,0,1921
+Carroll,006-002,Sheriff,,BOT,Other Write-Ins,28,0,0,0,28
+Carroll,006-002,Board of Education,,NON,Tara Battaglia,795,0,0,0,795
+Carroll,006-002,Board of Education,,NON,Patricia Ann Dorsey,919,0,0,0,919
+Carroll,006-002,Board of Education,,NON,Doug Howard,510,0,0,0,510
+Carroll,006-002,Board of Education,,NON,Kenneth A. Kiler,1018,0,0,0,1018
+Carroll,006-002,Board of Education,,NON,Mary Kowalski,661,0,0,0,661
+Carroll,006-002,Board of Education,,NON,Bob Lord,544,0,0,0,544
+Carroll,006-002,Board of Education,,NON,Other Write-Ins,19,0,0,0,19
+Carroll,007-001,Governor / Lt. Governor,,REP,Larry Hogan,554,0,0,0,554
+Carroll,007-001,Governor / Lt. Governor,,DEM,Ben Jealous,133,0,0,0,133
+Carroll,007-001,Governor / Lt. Governor,,LIB,Shawn Quinn,7,0,0,0,7
+Carroll,007-001,Governor / Lt. Governor,,GRN,Ian Schlakman,4,0,0,0,4
+Carroll,007-001,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,007-001,Comptroller,,REP,Anjali Reed Phukan,321,0,0,0,321
+Carroll,007-001,Comptroller,,DEM,Peter Franchot,352,0,0,0,352
+Carroll,007-001,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,007-001,Attorney General,,REP,Craig Wolf,401,0,0,0,401
+Carroll,007-001,Attorney General,,DEM,Brian E. Frosh,279,0,0,0,279
+Carroll,007-001,Attorney General,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,007-001,U.S. Senator,,REP,Tony Campbell,351,0,0,0,351
+Carroll,007-001,U.S. Senator,,DEM,Ben Cardin,281,0,0,0,281
+Carroll,007-001,U.S. Senator,,LIB,Arvin Vohra,9,0,0,0,9
+Carroll,007-001,U.S. Senator,,UNF,Neal Simon,49,0,0,0,49
+Carroll,007-001,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Carroll,007-001,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Carroll,007-001,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Carroll,007-001,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,007-001,Representative in Congress,8,REP,John Walsh,412,0,0,0,412
+Carroll,007-001,Representative in Congress,8,DEM,Jamie Raskin,244,0,0,0,244
+Carroll,007-001,Representative in Congress,8,LIB,Jasen Wunder,23,0,0,0,23
+Carroll,007-001,Representative in Congress,8,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,007-001,State Senator,5,REP,Justin Ready,457,0,0,0,457
+Carroll,007-001,State Senator,5,DEM,Jamie O'Marr,223,0,0,0,223
+Carroll,007-001,State Senator,5,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,007-001,House of Delegates,5,REP,Susan Krebs,441,0,0,0,441
+Carroll,007-001,House of Delegates,5,REP,April Rose,389,0,0,0,389
+Carroll,007-001,House of Delegates,5,REP,Haven Shoemaker,393,0,0,0,393
+Carroll,007-001,House of Delegates,5,DEM,Emily Shank,284,0,0,0,284
+Carroll,007-001,House of Delegates,5,BOT,Other Write-Ins,12,0,0,0,12
+Carroll,007-001,County Commissioner,3,REP,Dennis E. Frazier,438,0,0,0,438
+Carroll,007-001,County Commissioner,3,DEM,Maria Warburton,242,0,0,0,242
+Carroll,007-001,County Commissioner,3,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,007-001,Judge of the Circuit Court,5,BOT,Maria L. Oesterreicher,298,0,0,0,298
+Carroll,007-001,Judge of the Circuit Court,5,BOT,Richard R. Titus,292,0,0,0,292
+Carroll,007-001,Judge of the Circuit Court,5,BOT,Other Write-Ins,3,0,0,0,3
+Carroll,007-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,494,0,0,0,494
+Carroll,007-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,99,0,0,0,99
+Carroll,007-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,476,0,0,0,476
+Carroll,007-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,95,0,0,0,95
+Carroll,007-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,471,0,0,0,471
+Carroll,007-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,81,0,0,0,81
+Carroll,007-001,State's Attorney,,REP,Brian DeLeonardo,547,0,0,0,547
+Carroll,007-001,State's Attorney,,BOT,Other Write-Ins,9,0,0,0,9
+Carroll,007-001,Clerk Circuit Court,,REP,Heather DeWees,406,0,0,0,406
+Carroll,007-001,Clerk Circuit Court,,DEM,Terrie Connolly,254,0,0,0,254
+Carroll,007-001,Clerk Circuit Court,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,007-001,Register of Wills,,REP,Paul G. Zimmermann,540,0,0,0,540
+Carroll,007-001,Register of Wills,,BOT,Other Write-Ins,7,0,0,0,7
+Carroll,007-001,Judge Orphans Court,,REP,Margaret Peggy Bair,402,0,0,0,402
+Carroll,007-001,Judge Orphans Court,,REP,"Charles M. Coles, Jr.",328,0,0,0,328
+Carroll,007-001,Judge Orphans Court,,REP,"Donald Sealing, II",343,0,0,0,343
+Carroll,007-001,Judge Orphans Court,,DEM,Charles E. Harrison,210,0,0,0,210
+Carroll,007-001,Judge Orphans Court,,DEM,Frank Henry Rammes,173,0,0,0,173
+Carroll,007-001,Judge Orphans Court,,DEM,Anita Riley,228,0,0,0,228
+Carroll,007-001,Judge Orphans Court,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,007-001,Sheriff,,REP,Jim DeWees,547,0,0,0,547
+Carroll,007-001,Sheriff,,BOT,Other Write-Ins,9,0,0,0,9
+Carroll,007-001,Board of Education,,NON,Tara Battaglia,261,0,0,0,261
+Carroll,007-001,Board of Education,,NON,Patricia Ann Dorsey,338,0,0,0,338
+Carroll,007-001,Board of Education,,NON,Doug Howard,179,0,0,0,179
+Carroll,007-001,Board of Education,,NON,Kenneth A. Kiler,223,0,0,0,223
+Carroll,007-001,Board of Education,,NON,Mary Kowalski,254,0,0,0,254
+Carroll,007-001,Board of Education,,NON,Bob Lord,191,0,0,0,191
+Carroll,007-001,Board of Education,,NON,Other Write-Ins,7,0,0,0,7
+Carroll,007-002,Governor / Lt. Governor,,REP,Larry Hogan,1111,0,0,0,1111
+Carroll,007-002,Governor / Lt. Governor,,DEM,Ben Jealous,192,0,0,0,192
+Carroll,007-002,Governor / Lt. Governor,,LIB,Shawn Quinn,12,0,0,0,12
+Carroll,007-002,Governor / Lt. Governor,,GRN,Ian Schlakman,3,0,0,0,3
+Carroll,007-002,Governor / Lt. Governor,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,007-002,Comptroller,,REP,Anjali Reed Phukan,640,0,0,0,640
+Carroll,007-002,Comptroller,,DEM,Peter Franchot,621,0,0,0,621
+Carroll,007-002,Comptroller,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,007-002,Attorney General,,REP,Craig Wolf,868,0,0,0,868
+Carroll,007-002,Attorney General,,DEM,Brian E. Frosh,418,0,0,0,418
+Carroll,007-002,Attorney General,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,007-002,U.S. Senator,,REP,Tony Campbell,777,0,0,0,777
+Carroll,007-002,U.S. Senator,,DEM,Ben Cardin,420,0,0,0,420
+Carroll,007-002,U.S. Senator,,LIB,Arvin Vohra,18,0,0,0,18
+Carroll,007-002,U.S. Senator,,UNF,Neal Simon,79,0,0,0,79
+Carroll,007-002,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Carroll,007-002,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Carroll,007-002,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Carroll,007-002,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,007-002,Representative in Congress,8,REP,John Walsh,842,0,0,0,842
+Carroll,007-002,Representative in Congress,8,DEM,Jamie Raskin,389,0,0,0,389
+Carroll,007-002,Representative in Congress,8,LIB,Jasen Wunder,36,0,0,0,36
+Carroll,007-002,Representative in Congress,8,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,007-002,State Senator,5,REP,Justin Ready,958,0,0,0,958
+Carroll,007-002,State Senator,5,DEM,Jamie O'Marr,322,0,0,0,322
+Carroll,007-002,State Senator,5,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,007-002,House of Delegates,5,REP,Susan Krebs,883,0,0,0,883
+Carroll,007-002,House of Delegates,5,REP,April Rose,746,0,0,0,746
+Carroll,007-002,House of Delegates,5,REP,Haven Shoemaker,750,0,0,0,750
+Carroll,007-002,House of Delegates,5,DEM,Emily Shank,440,0,0,0,440
+Carroll,007-002,House of Delegates,5,BOT,Other Write-Ins,10,0,0,0,10
+Carroll,007-002,County Commissioner,3,REP,Dennis E. Frazier,878,0,0,0,878
+Carroll,007-002,County Commissioner,3,DEM,Maria Warburton,387,0,0,0,387
+Carroll,007-002,County Commissioner,3,BOT,Other Write-Ins,4,0,0,0,4
+Carroll,007-002,Judge of the Circuit Court,5,BOT,Maria L. Oesterreicher,499,0,0,0,499
+Carroll,007-002,Judge of the Circuit Court,5,BOT,Richard R. Titus,580,0,0,0,580
+Carroll,007-002,Judge of the Circuit Court,5,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,007-002,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,955,0,0,0,955
+Carroll,007-002,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,156,0,0,0,156
+Carroll,007-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,923,0,0,0,923
+Carroll,007-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,151,0,0,0,151
+Carroll,007-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,906,0,0,0,906
+Carroll,007-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,138,0,0,0,138
+Carroll,007-002,State's Attorney,,REP,Brian DeLeonardo,1085,0,0,0,1085
+Carroll,007-002,State's Attorney,,BOT,Other Write-Ins,16,0,0,0,16
+Carroll,007-002,Clerk Circuit Court,,REP,Heather DeWees,840,0,0,0,840
+Carroll,007-002,Clerk Circuit Court,,DEM,Terrie Connolly,390,0,0,0,390
+Carroll,007-002,Clerk Circuit Court,,BOT,Other Write-Ins,4,0,0,0,4
+Carroll,007-002,Register of Wills,,REP,Paul G. Zimmermann,1081,0,0,0,1081
+Carroll,007-002,Register of Wills,,BOT,Other Write-Ins,12,0,0,0,12
+Carroll,007-002,Judge Orphans Court,,REP,Margaret Peggy Bair,792,0,0,0,792
+Carroll,007-002,Judge Orphans Court,,REP,"Charles M. Coles, Jr.",666,0,0,0,666
+Carroll,007-002,Judge Orphans Court,,REP,"Donald Sealing, II",708,0,0,0,708
+Carroll,007-002,Judge Orphans Court,,DEM,Charles E. Harrison,298,0,0,0,298
+Carroll,007-002,Judge Orphans Court,,DEM,Frank Henry Rammes,227,0,0,0,227
+Carroll,007-002,Judge Orphans Court,,DEM,Anita Riley,313,0,0,0,313
+Carroll,007-002,Judge Orphans Court,,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,007-002,Sheriff,,REP,Jim DeWees,1095,0,0,0,1095
+Carroll,007-002,Sheriff,,BOT,Other Write-Ins,21,0,0,0,21
+Carroll,007-002,Board of Education,,NON,Tara Battaglia,448,0,0,0,448
+Carroll,007-002,Board of Education,,NON,Patricia Ann Dorsey,671,0,0,0,671
+Carroll,007-002,Board of Education,,NON,Doug Howard,357,0,0,0,357
+Carroll,007-002,Board of Education,,NON,Kenneth A. Kiler,460,0,0,0,460
+Carroll,007-002,Board of Education,,NON,Mary Kowalski,390,0,0,0,390
+Carroll,007-002,Board of Education,,NON,Bob Lord,392,0,0,0,392
+Carroll,007-002,Board of Education,,NON,Other Write-Ins,12,0,0,0,12
+Carroll,007-003,Governor / Lt. Governor,,REP,Larry Hogan,778,0,0,0,778
+Carroll,007-003,Governor / Lt. Governor,,DEM,Ben Jealous,233,0,0,0,233
+Carroll,007-003,Governor / Lt. Governor,,LIB,Shawn Quinn,9,0,0,0,9
+Carroll,007-003,Governor / Lt. Governor,,GRN,Ian Schlakman,3,0,0,0,3
+Carroll,007-003,Governor / Lt. Governor,,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,007-003,Comptroller,,REP,Anjali Reed Phukan,428,0,0,0,428
+Carroll,007-003,Comptroller,,DEM,Peter Franchot,553,0,0,0,553
+Carroll,007-003,Comptroller,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,007-003,Attorney General,,REP,Craig Wolf,560,0,0,0,560
+Carroll,007-003,Attorney General,,DEM,Brian E. Frosh,442,0,0,0,442
+Carroll,007-003,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,007-003,U.S. Senator,,REP,Tony Campbell,504,0,0,0,504
+Carroll,007-003,U.S. Senator,,DEM,Ben Cardin,427,0,0,0,427
+Carroll,007-003,U.S. Senator,,LIB,Arvin Vohra,19,0,0,0,19
+Carroll,007-003,U.S. Senator,,UNF,Neal Simon,61,0,0,0,61
+Carroll,007-003,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Carroll,007-003,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Carroll,007-003,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Carroll,007-003,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,007-003,Representative in Congress,8,REP,John Walsh,540,0,0,0,540
+Carroll,007-003,Representative in Congress,8,DEM,Jamie Raskin,417,0,0,0,417
+Carroll,007-003,Representative in Congress,8,LIB,Jasen Wunder,31,0,0,0,31
+Carroll,007-003,Representative in Congress,8,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,007-003,State Senator,5,REP,Justin Ready,606,0,0,0,606
+Carroll,007-003,State Senator,5,DEM,Jamie O'Marr,388,0,0,0,388
+Carroll,007-003,State Senator,5,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,007-003,House of Delegates,5,REP,Susan Krebs,618,0,0,0,618
+Carroll,007-003,House of Delegates,5,REP,April Rose,533,0,0,0,533
+Carroll,007-003,House of Delegates,5,REP,Haven Shoemaker,499,0,0,0,499
+Carroll,007-003,House of Delegates,5,DEM,Emily Shank,479,0,0,0,479
+Carroll,007-003,House of Delegates,5,BOT,Other Write-Ins,14,0,0,0,14
+Carroll,007-003,County Commissioner,3,REP,Dennis E. Frazier,561,0,0,0,561
+Carroll,007-003,County Commissioner,3,DEM,Maria Warburton,424,0,0,0,424
+Carroll,007-003,County Commissioner,3,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,007-003,Judge of the Circuit Court,5,BOT,Maria L. Oesterreicher,469,0,0,0,469
+Carroll,007-003,Judge of the Circuit Court,5,BOT,Richard R. Titus,413,0,0,0,413
+Carroll,007-003,Judge of the Circuit Court,5,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,007-003,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,728,0,0,0,728
+Carroll,007-003,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,145,0,0,0,145
+Carroll,007-003,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,705,0,0,0,705
+Carroll,007-003,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,143,0,0,0,143
+Carroll,007-003,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,711,0,0,0,711
+Carroll,007-003,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,123,0,0,0,123
+Carroll,007-003,State's Attorney,,REP,Brian DeLeonardo,806,0,0,0,806
+Carroll,007-003,State's Attorney,,BOT,Other Write-Ins,19,0,0,0,19
+Carroll,007-003,Clerk Circuit Court,,REP,Heather DeWees,552,0,0,0,552
+Carroll,007-003,Clerk Circuit Court,,DEM,Terrie Connolly,415,0,0,0,415
+Carroll,007-003,Clerk Circuit Court,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,007-003,Register of Wills,,REP,Paul G. Zimmermann,801,0,0,0,801
+Carroll,007-003,Register of Wills,,BOT,Other Write-Ins,18,0,0,0,18
+Carroll,007-003,Judge Orphans Court,,REP,Margaret Peggy Bair,558,0,0,0,558
+Carroll,007-003,Judge Orphans Court,,REP,"Charles M. Coles, Jr.",429,0,0,0,429
+Carroll,007-003,Judge Orphans Court,,REP,"Donald Sealing, II",441,0,0,0,441
+Carroll,007-003,Judge Orphans Court,,DEM,Charles E. Harrison,341,0,0,0,341
+Carroll,007-003,Judge Orphans Court,,DEM,Frank Henry Rammes,297,0,0,0,297
+Carroll,007-003,Judge Orphans Court,,DEM,Anita Riley,388,0,0,0,388
+Carroll,007-003,Judge Orphans Court,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,007-003,Sheriff,,REP,Jim DeWees,798,0,0,0,798
+Carroll,007-003,Sheriff,,BOT,Other Write-Ins,23,0,0,0,23
+Carroll,007-003,Board of Education,,NON,Tara Battaglia,353,0,0,0,353
+Carroll,007-003,Board of Education,,NON,Patricia Ann Dorsey,595,0,0,0,595
+Carroll,007-003,Board of Education,,NON,Doug Howard,265,0,0,0,265
+Carroll,007-003,Board of Education,,NON,Kenneth A. Kiler,288,0,0,0,288
+Carroll,007-003,Board of Education,,NON,Mary Kowalski,325,0,0,0,325
+Carroll,007-003,Board of Education,,NON,Bob Lord,343,0,0,0,343
+Carroll,007-003,Board of Education,,NON,Other Write-Ins,9,0,0,0,9
+Carroll,007-004,Governor / Lt. Governor,,REP,Larry Hogan,1871,0,0,0,1871
+Carroll,007-004,Governor / Lt. Governor,,DEM,Ben Jealous,428,0,0,0,428
+Carroll,007-004,Governor / Lt. Governor,,LIB,Shawn Quinn,23,0,0,0,23
+Carroll,007-004,Governor / Lt. Governor,,GRN,Ian Schlakman,18,0,0,0,18
+Carroll,007-004,Governor / Lt. Governor,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,007-004,Comptroller,,REP,Anjali Reed Phukan,1063,0,0,0,1063
+Carroll,007-004,Comptroller,,DEM,Peter Franchot,1189,0,0,0,1189
+Carroll,007-004,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,007-004,Attorney General,,REP,Craig Wolf,1412,0,0,0,1412
+Carroll,007-004,Attorney General,,DEM,Brian E. Frosh,877,0,0,0,877
+Carroll,007-004,Attorney General,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,007-004,U.S. Senator,,REP,Tony Campbell,1244,0,0,0,1244
+Carroll,007-004,U.S. Senator,,DEM,Ben Cardin,881,0,0,0,881
+Carroll,007-004,U.S. Senator,,LIB,Arvin Vohra,41,0,0,0,41
+Carroll,007-004,U.S. Senator,,UNF,Neal Simon,143,0,0,0,143
+Carroll,007-004,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Carroll,007-004,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Carroll,007-004,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Carroll,007-004,U.S. Senator,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,007-004,Representative in Congress,8,REP,John Walsh,1398,0,0,0,1398
+Carroll,007-004,Representative in Congress,8,DEM,Jamie Raskin,812,0,0,0,812
+Carroll,007-004,Representative in Congress,8,LIB,Jasen Wunder,64,0,0,0,64
+Carroll,007-004,Representative in Congress,8,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,007-004,State Senator,5,REP,Justin Ready,1536,0,0,0,1536
+Carroll,007-004,State Senator,5,DEM,Jamie O'Marr,734,0,0,0,734
+Carroll,007-004,State Senator,5,BOT,Other Write-Ins,4,0,0,0,4
+Carroll,007-004,House of Delegates,5,REP,Susan Krebs,1541,0,0,0,1541
+Carroll,007-004,House of Delegates,5,REP,April Rose,1327,0,0,0,1327
+Carroll,007-004,House of Delegates,5,REP,Haven Shoemaker,1318,0,0,0,1318
+Carroll,007-004,House of Delegates,5,DEM,Emily Shank,909,0,0,0,909
+Carroll,007-004,House of Delegates,5,BOT,Other Write-Ins,25,0,0,0,25
+Carroll,007-004,County Commissioner,3,REP,Dennis E. Frazier,1479,0,0,0,1479
+Carroll,007-004,County Commissioner,3,DEM,Maria Warburton,790,0,0,0,790
+Carroll,007-004,County Commissioner,3,BOT,Other Write-Ins,3,0,0,0,3
+Carroll,007-004,Judge of the Circuit Court,5,BOT,Maria L. Oesterreicher,998,0,0,0,998
+Carroll,007-004,Judge of the Circuit Court,5,BOT,Richard R. Titus,943,0,0,0,943
+Carroll,007-004,Judge of the Circuit Court,5,BOT,Other Write-Ins,8,0,0,0,8
+Carroll,007-004,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,1691,0,0,0,1691
+Carroll,007-004,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,287,0,0,0,287
+Carroll,007-004,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,1591,0,0,0,1591
+Carroll,007-004,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,302,0,0,0,302
+Carroll,007-004,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,1589,0,0,0,1589
+Carroll,007-004,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,267,0,0,0,267
+Carroll,007-004,State's Attorney,,REP,Brian DeLeonardo,1878,0,0,0,1878
+Carroll,007-004,State's Attorney,,BOT,Other Write-Ins,45,0,0,0,45
+Carroll,007-004,Clerk Circuit Court,,REP,Heather DeWees,1408,0,0,0,1408
+Carroll,007-004,Clerk Circuit Court,,DEM,Terrie Connolly,810,0,0,0,810
+Carroll,007-004,Clerk Circuit Court,,BOT,Other Write-Ins,5,0,0,0,5
+Carroll,007-004,Register of Wills,,REP,Paul G. Zimmermann,1872,0,0,0,1872
+Carroll,007-004,Register of Wills,,BOT,Other Write-Ins,33,0,0,0,33
+Carroll,007-004,Judge Orphans Court,,REP,Margaret Peggy Bair,1365,0,0,0,1365
+Carroll,007-004,Judge Orphans Court,,REP,"Charles M. Coles, Jr.",1118,0,0,0,1118
+Carroll,007-004,Judge Orphans Court,,REP,"Donald Sealing, II",1199,0,0,0,1199
+Carroll,007-004,Judge Orphans Court,,DEM,Charles E. Harrison,718,0,0,0,718
+Carroll,007-004,Judge Orphans Court,,DEM,Frank Henry Rammes,585,0,0,0,585
+Carroll,007-004,Judge Orphans Court,,DEM,Anita Riley,717,0,0,0,717
+Carroll,007-004,Judge Orphans Court,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,007-004,Sheriff,,REP,Jim DeWees,1849,0,0,0,1849
+Carroll,007-004,Sheriff,,BOT,Other Write-Ins,50,0,0,0,50
+Carroll,007-004,Board of Education,,NON,Tara Battaglia,840,0,0,0,840
+Carroll,007-004,Board of Education,,NON,Patricia Ann Dorsey,1289,0,0,0,1289
+Carroll,007-004,Board of Education,,NON,Doug Howard,631,0,0,0,631
+Carroll,007-004,Board of Education,,NON,Kenneth A. Kiler,762,0,0,0,762
+Carroll,007-004,Board of Education,,NON,Mary Kowalski,738,0,0,0,738
+Carroll,007-004,Board of Education,,NON,Bob Lord,699,0,0,0,699
+Carroll,007-004,Board of Education,,NON,Other Write-Ins,23,0,0,0,23
+Carroll,007-005,Governor / Lt. Governor,,REP,Larry Hogan,408,0,0,0,408
+Carroll,007-005,Governor / Lt. Governor,,DEM,Ben Jealous,65,0,0,0,65
+Carroll,007-005,Governor / Lt. Governor,,LIB,Shawn Quinn,5,0,0,0,5
+Carroll,007-005,Governor / Lt. Governor,,GRN,Ian Schlakman,1,0,0,0,1
+Carroll,007-005,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,007-005,Comptroller,,REP,Anjali Reed Phukan,159,0,0,0,159
+Carroll,007-005,Comptroller,,DEM,Peter Franchot,303,0,0,0,303
+Carroll,007-005,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,007-005,Attorney General,,REP,Craig Wolf,246,0,0,0,246
+Carroll,007-005,Attorney General,,DEM,Brian E. Frosh,213,0,0,0,213
+Carroll,007-005,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,007-005,U.S. Senator,,REP,Tony Campbell,209,0,0,0,209
+Carroll,007-005,U.S. Senator,,DEM,Ben Cardin,208,0,0,0,208
+Carroll,007-005,U.S. Senator,,LIB,Arvin Vohra,3,0,0,0,3
+Carroll,007-005,U.S. Senator,,UNF,Neal Simon,58,0,0,0,58
+Carroll,007-005,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Carroll,007-005,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Carroll,007-005,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Carroll,007-005,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,007-005,Representative in Congress,8,REP,John Walsh,261,0,0,0,261
+Carroll,007-005,Representative in Congress,8,DEM,Jamie Raskin,186,0,0,0,186
+Carroll,007-005,Representative in Congress,8,LIB,Jasen Wunder,8,0,0,0,8
+Carroll,007-005,Representative in Congress,8,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,007-005,State Senator,5,REP,Justin Ready,297,0,0,0,297
+Carroll,007-005,State Senator,5,DEM,Jamie O'Marr,166,0,0,0,166
+Carroll,007-005,State Senator,5,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,007-005,House of Delegates,5,REP,Susan Krebs,336,0,0,0,336
+Carroll,007-005,House of Delegates,5,REP,April Rose,273,0,0,0,273
+Carroll,007-005,House of Delegates,5,REP,Haven Shoemaker,256,0,0,0,256
+Carroll,007-005,House of Delegates,5,DEM,Emily Shank,201,0,0,0,201
+Carroll,007-005,House of Delegates,5,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,007-005,County Commissioner,3,REP,Dennis E. Frazier,270,0,0,0,270
+Carroll,007-005,County Commissioner,3,DEM,Maria Warburton,181,0,0,0,181
+Carroll,007-005,County Commissioner,3,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,007-005,Judge of the Circuit Court,5,BOT,Maria L. Oesterreicher,186,0,0,0,186
+Carroll,007-005,Judge of the Circuit Court,5,BOT,Richard R. Titus,200,0,0,0,200
+Carroll,007-005,Judge of the Circuit Court,5,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,007-005,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,351,0,0,0,351
+Carroll,007-005,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,33,0,0,0,33
+Carroll,007-005,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,329,0,0,0,329
+Carroll,007-005,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,35,0,0,0,35
+Carroll,007-005,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,315,0,0,0,315
+Carroll,007-005,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,33,0,0,0,33
+Carroll,007-005,State's Attorney,,REP,Brian DeLeonardo,351,0,0,0,351
+Carroll,007-005,State's Attorney,,BOT,Other Write-Ins,5,0,0,0,5
+Carroll,007-005,Clerk Circuit Court,,REP,Heather DeWees,253,0,0,0,253
+Carroll,007-005,Clerk Circuit Court,,DEM,Terrie Connolly,178,0,0,0,178
+Carroll,007-005,Clerk Circuit Court,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,007-005,Register of Wills,,REP,Paul G. Zimmermann,355,0,0,0,355
+Carroll,007-005,Register of Wills,,BOT,Other Write-Ins,3,0,0,0,3
+Carroll,007-005,Judge Orphans Court,,REP,Margaret Peggy Bair,268,0,0,0,268
+Carroll,007-005,Judge Orphans Court,,REP,"Charles M. Coles, Jr.",214,0,0,0,214
+Carroll,007-005,Judge Orphans Court,,REP,"Donald Sealing, II",200,0,0,0,200
+Carroll,007-005,Judge Orphans Court,,DEM,Charles E. Harrison,175,0,0,0,175
+Carroll,007-005,Judge Orphans Court,,DEM,Frank Henry Rammes,128,0,0,0,128
+Carroll,007-005,Judge Orphans Court,,DEM,Anita Riley,162,0,0,0,162
+Carroll,007-005,Judge Orphans Court,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,007-005,Sheriff,,REP,Jim DeWees,369,0,0,0,369
+Carroll,007-005,Sheriff,,BOT,Other Write-Ins,3,0,0,0,3
+Carroll,007-005,Board of Education,,NON,Tara Battaglia,136,0,0,0,136
+Carroll,007-005,Board of Education,,NON,Patricia Ann Dorsey,250,0,0,0,250
+Carroll,007-005,Board of Education,,NON,Doug Howard,129,0,0,0,129
+Carroll,007-005,Board of Education,,NON,Kenneth A. Kiler,165,0,0,0,165
+Carroll,007-005,Board of Education,,NON,Mary Kowalski,135,0,0,0,135
+Carroll,007-005,Board of Education,,NON,Bob Lord,177,0,0,0,177
+Carroll,007-005,Board of Education,,NON,Other Write-Ins,3,0,0,0,3
+Carroll,007-006,Governor / Lt. Governor,,REP,Larry Hogan,776,0,0,0,776
+Carroll,007-006,Governor / Lt. Governor,,DEM,Ben Jealous,162,0,0,0,162
+Carroll,007-006,Governor / Lt. Governor,,LIB,Shawn Quinn,2,0,0,0,2
+Carroll,007-006,Governor / Lt. Governor,,GRN,Ian Schlakman,2,0,0,0,2
+Carroll,007-006,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,007-006,Comptroller,,REP,Anjali Reed Phukan,412,0,0,0,412
+Carroll,007-006,Comptroller,,DEM,Peter Franchot,498,0,0,0,498
+Carroll,007-006,Comptroller,,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,007-006,Attorney General,,REP,Craig Wolf,597,0,0,0,597
+Carroll,007-006,Attorney General,,DEM,Brian E. Frosh,326,0,0,0,326
+Carroll,007-006,Attorney General,,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,007-006,U.S. Senator,,REP,Tony Campbell,512,0,0,0,512
+Carroll,007-006,U.S. Senator,,DEM,Ben Cardin,349,0,0,0,349
+Carroll,007-006,U.S. Senator,,LIB,Arvin Vohra,10,0,0,0,10
+Carroll,007-006,U.S. Senator,,UNF,Neal Simon,63,0,0,0,63
+Carroll,007-006,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Carroll,007-006,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Carroll,007-006,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Carroll,007-006,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,007-006,Representative in Congress,8,REP,John Walsh,575,0,0,0,575
+Carroll,007-006,Representative in Congress,8,DEM,Jamie Raskin,324,0,0,0,324
+Carroll,007-006,Representative in Congress,8,LIB,Jasen Wunder,15,0,0,0,15
+Carroll,007-006,Representative in Congress,8,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,007-006,State Senator,5,REP,Justin Ready,641,0,0,0,641
+Carroll,007-006,State Senator,5,DEM,Jamie O'Marr,274,0,0,0,274
+Carroll,007-006,State Senator,5,BOT,Other Write-Ins,4,0,0,0,4
+Carroll,007-006,House of Delegates,5,REP,Susan Krebs,646,0,0,0,646
+Carroll,007-006,House of Delegates,5,REP,April Rose,557,0,0,0,557
+Carroll,007-006,House of Delegates,5,REP,Haven Shoemaker,544,0,0,0,544
+Carroll,007-006,House of Delegates,5,DEM,Emily Shank,369,0,0,0,369
+Carroll,007-006,House of Delegates,5,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,007-006,County Commissioner,3,REP,Dennis E. Frazier,582,0,0,0,582
+Carroll,007-006,County Commissioner,3,DEM,Maria Warburton,320,0,0,0,320
+Carroll,007-006,County Commissioner,3,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,007-006,Judge of the Circuit Court,5,BOT,Maria L. Oesterreicher,367,0,0,0,367
+Carroll,007-006,Judge of the Circuit Court,5,BOT,Richard R. Titus,430,0,0,0,430
+Carroll,007-006,Judge of the Circuit Court,5,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,007-006,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,698,0,0,0,698
+Carroll,007-006,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,102,0,0,0,102
+Carroll,007-006,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,657,0,0,0,657
+Carroll,007-006,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,110,0,0,0,110
+Carroll,007-006,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,659,0,0,0,659
+Carroll,007-006,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,102,0,0,0,102
+Carroll,007-006,State's Attorney,,REP,Brian DeLeonardo,777,0,0,0,777
+Carroll,007-006,State's Attorney,,BOT,Other Write-Ins,9,0,0,0,9
+Carroll,007-006,Clerk Circuit Court,,REP,Heather DeWees,566,0,0,0,566
+Carroll,007-006,Clerk Circuit Court,,DEM,Terrie Connolly,335,0,0,0,335
+Carroll,007-006,Clerk Circuit Court,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,007-006,Register of Wills,,REP,Paul G. Zimmermann,782,0,0,0,782
+Carroll,007-006,Register of Wills,,BOT,Other Write-Ins,7,0,0,0,7
+Carroll,007-006,Judge Orphans Court,,REP,Margaret Peggy Bair,557,0,0,0,557
+Carroll,007-006,Judge Orphans Court,,REP,"Charles M. Coles, Jr.",472,0,0,0,472
+Carroll,007-006,Judge Orphans Court,,REP,"Donald Sealing, II",493,0,0,0,493
+Carroll,007-006,Judge Orphans Court,,DEM,Charles E. Harrison,271,0,0,0,271
+Carroll,007-006,Judge Orphans Court,,DEM,Frank Henry Rammes,218,0,0,0,218
+Carroll,007-006,Judge Orphans Court,,DEM,Anita Riley,295,0,0,0,295
+Carroll,007-006,Judge Orphans Court,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,007-006,Sheriff,,REP,Jim DeWees,775,0,0,0,775
+Carroll,007-006,Sheriff,,BOT,Other Write-Ins,14,0,0,0,14
+Carroll,007-006,Board of Education,,NON,Tara Battaglia,344,0,0,0,344
+Carroll,007-006,Board of Education,,NON,Patricia Ann Dorsey,480,0,0,0,480
+Carroll,007-006,Board of Education,,NON,Doug Howard,257,0,0,0,257
+Carroll,007-006,Board of Education,,NON,Kenneth A. Kiler,317,0,0,0,317
+Carroll,007-006,Board of Education,,NON,Mary Kowalski,285,0,0,0,285
+Carroll,007-006,Board of Education,,NON,Bob Lord,314,0,0,0,314
+Carroll,007-006,Board of Education,,NON,Other Write-Ins,14,0,0,0,14
+Carroll,007-007,Governor / Lt. Governor,,REP,Larry Hogan,1807,0,0,0,1807
+Carroll,007-007,Governor / Lt. Governor,,DEM,Ben Jealous,420,0,0,0,420
+Carroll,007-007,Governor / Lt. Governor,,LIB,Shawn Quinn,30,0,0,0,30
+Carroll,007-007,Governor / Lt. Governor,,GRN,Ian Schlakman,13,0,0,0,13
+Carroll,007-007,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,007-007,Comptroller,,REP,Anjali Reed Phukan,1032,0,0,0,1032
+Carroll,007-007,Comptroller,,DEM,Peter Franchot,1149,0,0,0,1149
+Carroll,007-007,Comptroller,,BOT,Other Write-Ins,4,0,0,0,4
+Carroll,007-007,Attorney General,,REP,Craig Wolf,1370,0,0,0,1370
+Carroll,007-007,Attorney General,,DEM,Brian E. Frosh,845,0,0,0,845
+Carroll,007-007,Attorney General,,BOT,Other Write-Ins,3,0,0,0,3
+Carroll,007-007,U.S. Senator,,REP,Tony Campbell,1194,0,0,0,1194
+Carroll,007-007,U.S. Senator,,DEM,Ben Cardin,865,0,0,0,865
+Carroll,007-007,U.S. Senator,,LIB,Arvin Vohra,48,0,0,0,48
+Carroll,007-007,U.S. Senator,,UNF,Neal Simon,138,0,0,0,138
+Carroll,007-007,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Carroll,007-007,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Carroll,007-007,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Carroll,007-007,U.S. Senator,,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,007-007,Representative in Congress,8,REP,John Walsh,1293,0,0,0,1293
+Carroll,007-007,Representative in Congress,8,DEM,Jamie Raskin,824,0,0,0,824
+Carroll,007-007,Representative in Congress,8,LIB,Jasen Wunder,92,0,0,0,92
+Carroll,007-007,Representative in Congress,8,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,007-007,State Senator,5,REP,Justin Ready,1460,0,0,0,1460
+Carroll,007-007,State Senator,5,DEM,Jamie O'Marr,744,0,0,0,744
+Carroll,007-007,State Senator,5,BOT,Other Write-Ins,5,0,0,0,5
+Carroll,007-007,House of Delegates,5,REP,Susan Krebs,1443,0,0,0,1443
+Carroll,007-007,House of Delegates,5,REP,April Rose,1314,0,0,0,1314
+Carroll,007-007,House of Delegates,5,REP,Haven Shoemaker,1243,0,0,0,1243
+Carroll,007-007,House of Delegates,5,DEM,Emily Shank,976,0,0,0,976
+Carroll,007-007,House of Delegates,5,BOT,Other Write-Ins,41,0,0,0,41
+Carroll,007-007,County Commissioner,3,REP,Dennis E. Frazier,1374,0,0,0,1374
+Carroll,007-007,County Commissioner,3,DEM,Maria Warburton,795,0,0,0,795
+Carroll,007-007,County Commissioner,3,BOT,Other Write-Ins,14,0,0,0,14
+Carroll,007-007,Judge of the Circuit Court,5,BOT,Maria L. Oesterreicher,994,0,0,0,994
+Carroll,007-007,Judge of the Circuit Court,5,BOT,Richard R. Titus,943,0,0,0,943
+Carroll,007-007,Judge of the Circuit Court,5,BOT,Other Write-Ins,6,0,0,0,6
+Carroll,007-007,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,1600,0,0,0,1600
+Carroll,007-007,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,319,0,0,0,319
+Carroll,007-007,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,1531,0,0,0,1531
+Carroll,007-007,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,323,0,0,0,323
+Carroll,007-007,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,1503,0,0,0,1503
+Carroll,007-007,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,306,0,0,0,306
+Carroll,007-007,State's Attorney,,REP,Brian DeLeonardo,1806,0,0,0,1806
+Carroll,007-007,State's Attorney,,BOT,Other Write-Ins,54,0,0,0,54
+Carroll,007-007,Clerk Circuit Court,,REP,Heather DeWees,1317,0,0,0,1317
+Carroll,007-007,Clerk Circuit Court,,DEM,Terrie Connolly,820,0,0,0,820
+Carroll,007-007,Clerk Circuit Court,,BOT,Other Write-Ins,11,0,0,0,11
+Carroll,007-007,Register of Wills,,REP,Paul G. Zimmermann,1811,0,0,0,1811
+Carroll,007-007,Register of Wills,,BOT,Other Write-Ins,42,0,0,0,42
+Carroll,007-007,Judge Orphans Court,,REP,Margaret Peggy Bair,1302,0,0,0,1302
+Carroll,007-007,Judge Orphans Court,,REP,"Charles M. Coles, Jr.",1084,0,0,0,1084
+Carroll,007-007,Judge Orphans Court,,REP,"Donald Sealing, II",1123,0,0,0,1123
+Carroll,007-007,Judge Orphans Court,,DEM,Charles E. Harrison,701,0,0,0,701
+Carroll,007-007,Judge Orphans Court,,DEM,Frank Henry Rammes,583,0,0,0,583
+Carroll,007-007,Judge Orphans Court,,DEM,Anita Riley,747,0,0,0,747
+Carroll,007-007,Judge Orphans Court,,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,007-007,Sheriff,,REP,Jim DeWees,1806,0,0,0,1806
+Carroll,007-007,Sheriff,,BOT,Other Write-Ins,57,0,0,0,57
+Carroll,007-007,Board of Education,,NON,Tara Battaglia,828,0,0,0,828
+Carroll,007-007,Board of Education,,NON,Patricia Ann Dorsey,1206,0,0,0,1206
+Carroll,007-007,Board of Education,,NON,Doug Howard,592,0,0,0,592
+Carroll,007-007,Board of Education,,NON,Kenneth A. Kiler,687,0,0,0,687
+Carroll,007-007,Board of Education,,NON,Mary Kowalski,721,0,0,0,721
+Carroll,007-007,Board of Education,,NON,Bob Lord,653,0,0,0,653
+Carroll,007-007,Board of Education,,NON,Other Write-Ins,24,0,0,0,24
+Carroll,007-008,Governor / Lt. Governor,,REP,Larry Hogan,750,0,0,0,750
+Carroll,007-008,Governor / Lt. Governor,,DEM,Ben Jealous,100,0,0,0,100
+Carroll,007-008,Governor / Lt. Governor,,LIB,Shawn Quinn,7,0,0,0,7
+Carroll,007-008,Governor / Lt. Governor,,GRN,Ian Schlakman,5,0,0,0,5
+Carroll,007-008,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,007-008,Comptroller,,REP,Anjali Reed Phukan,464,0,0,0,464
+Carroll,007-008,Comptroller,,DEM,Peter Franchot,368,0,0,0,368
+Carroll,007-008,Comptroller,,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,007-008,Attorney General,,REP,Craig Wolf,602,0,0,0,602
+Carroll,007-008,Attorney General,,DEM,Brian E. Frosh,242,0,0,0,242
+Carroll,007-008,Attorney General,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,007-008,U.S. Senator,,REP,Tony Campbell,525,0,0,0,525
+Carroll,007-008,U.S. Senator,,DEM,Ben Cardin,237,0,0,0,237
+Carroll,007-008,U.S. Senator,,LIB,Arvin Vohra,14,0,0,0,14
+Carroll,007-008,U.S. Senator,,UNF,Neal Simon,73,0,0,0,73
+Carroll,007-008,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Carroll,007-008,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Carroll,007-008,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Carroll,007-008,U.S. Senator,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,007-008,Representative in Congress,8,REP,John Walsh,606,0,0,0,606
+Carroll,007-008,Representative in Congress,8,DEM,Jamie Raskin,218,0,0,0,218
+Carroll,007-008,Representative in Congress,8,LIB,Jasen Wunder,16,0,0,0,16
+Carroll,007-008,Representative in Congress,8,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,007-008,State Senator,5,REP,Justin Ready,638,0,0,0,638
+Carroll,007-008,State Senator,5,DEM,Jamie O'Marr,204,0,0,0,204
+Carroll,007-008,State Senator,5,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,007-008,House of Delegates,5,REP,Susan Krebs,612,0,0,0,612
+Carroll,007-008,House of Delegates,5,REP,April Rose,533,0,0,0,533
+Carroll,007-008,House of Delegates,5,REP,Haven Shoemaker,524,0,0,0,524
+Carroll,007-008,House of Delegates,5,DEM,Emily Shank,259,0,0,0,259
+Carroll,007-008,House of Delegates,5,BOT,Other Write-Ins,11,0,0,0,11
+Carroll,007-008,County Commissioner,4,REP,Christopher Eric Bouchat,568,0,0,0,568
+Carroll,007-008,County Commissioner,4,DEM,Paul Johnson,258,0,0,0,258
+Carroll,007-008,County Commissioner,4,BOT,Other Write-Ins,3,0,0,0,3
+Carroll,007-008,Judge of the Circuit Court,5,BOT,Maria L. Oesterreicher,335,0,0,0,335
+Carroll,007-008,Judge of the Circuit Court,5,BOT,Richard R. Titus,399,0,0,0,399
+Carroll,007-008,Judge of the Circuit Court,5,BOT,Other Write-Ins,3,0,0,0,3
+Carroll,007-008,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,672,0,0,0,672
+Carroll,007-008,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,86,0,0,0,86
+Carroll,007-008,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,623,0,0,0,623
+Carroll,007-008,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,100,0,0,0,100
+Carroll,007-008,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,607,0,0,0,607
+Carroll,007-008,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,92,0,0,0,92
+Carroll,007-008,State's Attorney,,REP,Brian DeLeonardo,724,0,0,0,724
+Carroll,007-008,State's Attorney,,BOT,Other Write-Ins,11,0,0,0,11
+Carroll,007-008,Clerk Circuit Court,,REP,Heather DeWees,591,0,0,0,591
+Carroll,007-008,Clerk Circuit Court,,DEM,Terrie Connolly,227,0,0,0,227
+Carroll,007-008,Clerk Circuit Court,,BOT,Other Write-Ins,4,0,0,0,4
+Carroll,007-008,Register of Wills,,REP,Paul G. Zimmermann,738,0,0,0,738
+Carroll,007-008,Register of Wills,,BOT,Other Write-Ins,9,0,0,0,9
+Carroll,007-008,Judge Orphans Court,,REP,Margaret Peggy Bair,563,0,0,0,563
+Carroll,007-008,Judge Orphans Court,,REP,"Charles M. Coles, Jr.",473,0,0,0,473
+Carroll,007-008,Judge Orphans Court,,REP,"Donald Sealing, II",502,0,0,0,502
+Carroll,007-008,Judge Orphans Court,,DEM,Charles E. Harrison,193,0,0,0,193
+Carroll,007-008,Judge Orphans Court,,DEM,Frank Henry Rammes,141,0,0,0,141
+Carroll,007-008,Judge Orphans Court,,DEM,Anita Riley,200,0,0,0,200
+Carroll,007-008,Judge Orphans Court,,BOT,Other Write-Ins,3,0,0,0,3
+Carroll,007-008,Sheriff,,REP,Jim DeWees,721,0,0,0,721
+Carroll,007-008,Sheriff,,BOT,Other Write-Ins,17,0,0,0,17
+Carroll,007-008,Board of Education,,NON,Tara Battaglia,302,0,0,0,302
+Carroll,007-008,Board of Education,,NON,Patricia Ann Dorsey,465,0,0,0,465
+Carroll,007-008,Board of Education,,NON,Doug Howard,243,0,0,0,243
+Carroll,007-008,Board of Education,,NON,Kenneth A. Kiler,311,0,0,0,311
+Carroll,007-008,Board of Education,,NON,Mary Kowalski,227,0,0,0,227
+Carroll,007-008,Board of Education,,NON,Bob Lord,262,0,0,0,262
+Carroll,007-008,Board of Education,,NON,Other Write-Ins,5,0,0,0,5
+Carroll,008-001,Governor / Lt. Governor,,REP,Larry Hogan,1917,0,0,0,1917
+Carroll,008-001,Governor / Lt. Governor,,DEM,Ben Jealous,233,0,0,0,233
+Carroll,008-001,Governor / Lt. Governor,,LIB,Shawn Quinn,8,0,0,0,8
+Carroll,008-001,Governor / Lt. Governor,,GRN,Ian Schlakman,0,0,0,0,0
+Carroll,008-001,Governor / Lt. Governor,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,008-001,Comptroller,,REP,Anjali Reed Phukan,1138,0,0,0,1138
+Carroll,008-001,Comptroller,,DEM,Peter Franchot,937,0,0,0,937
+Carroll,008-001,Comptroller,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,008-001,Attorney General,,REP,Craig Wolf,1552,0,0,0,1552
+Carroll,008-001,Attorney General,,DEM,Brian E. Frosh,556,0,0,0,556
+Carroll,008-001,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,008-001,U.S. Senator,,REP,Tony Campbell,1391,0,0,0,1391
+Carroll,008-001,U.S. Senator,,DEM,Ben Cardin,581,0,0,0,581
+Carroll,008-001,U.S. Senator,,LIB,Arvin Vohra,32,0,0,0,32
+Carroll,008-001,U.S. Senator,,UNF,Neal Simon,129,0,0,0,129
+Carroll,008-001,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Carroll,008-001,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Carroll,008-001,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Carroll,008-001,U.S. Senator,,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,008-001,Representative in Congress,1,REP,Andy Harris,1556,0,0,0,1556
+Carroll,008-001,Representative in Congress,1,DEM,Jesse Colvin,547,0,0,0,547
+Carroll,008-001,Representative in Congress,1,LIB,Jenica Martin,38,0,0,0,38
+Carroll,008-001,Representative in Congress,1,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,008-001,State Senator,5,REP,Justin Ready,1657,0,0,0,1657
+Carroll,008-001,State Senator,5,DEM,Jamie O'Marr,449,0,0,0,449
+Carroll,008-001,State Senator,5,BOT,Other Write-Ins,3,0,0,0,3
+Carroll,008-001,House of Delegates,5,REP,Susan Krebs,1570,0,0,0,1570
+Carroll,008-001,House of Delegates,5,REP,April Rose,1379,0,0,0,1379
+Carroll,008-001,House of Delegates,5,REP,Haven Shoemaker,1503,0,0,0,1503
+Carroll,008-001,House of Delegates,5,DEM,Emily Shank,591,0,0,0,591
+Carroll,008-001,House of Delegates,5,BOT,Other Write-Ins,17,0,0,0,17
+Carroll,008-001,County Commissioner,2,REP,C. Richard Weaver,1842,0,0,0,1842
+Carroll,008-001,County Commissioner,2,BOT,Other Write-Ins,23,0,0,0,23
+Carroll,008-001,Judge of the Circuit Court,5,BOT,Maria L. Oesterreicher,738,0,0,0,738
+Carroll,008-001,Judge of the Circuit Court,5,BOT,Richard R. Titus,1023,0,0,0,1023
+Carroll,008-001,Judge of the Circuit Court,5,BOT,Other Write-Ins,4,0,0,0,4
+Carroll,008-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,1686,0,0,0,1686
+Carroll,008-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,202,0,0,0,202
+Carroll,008-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,1506,0,0,0,1506
+Carroll,008-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,251,0,0,0,251
+Carroll,008-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,1482,0,0,0,1482
+Carroll,008-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,214,0,0,0,214
+Carroll,008-001,State's Attorney,,REP,Brian DeLeonardo,1785,0,0,0,1785
+Carroll,008-001,State's Attorney,,BOT,Other Write-Ins,24,0,0,0,24
+Carroll,008-001,Clerk Circuit Court,,REP,Heather DeWees,1487,0,0,0,1487
+Carroll,008-001,Clerk Circuit Court,,DEM,Terrie Connolly,575,0,0,0,575
+Carroll,008-001,Clerk Circuit Court,,BOT,Other Write-Ins,7,0,0,0,7
+Carroll,008-001,Register of Wills,,REP,Paul G. Zimmermann,1793,0,0,0,1793
+Carroll,008-001,Register of Wills,,BOT,Other Write-Ins,15,0,0,0,15
+Carroll,008-001,Judge Orphans Court,,REP,Margaret Peggy Bair,1410,0,0,0,1410
+Carroll,008-001,Judge Orphans Court,,REP,"Charles M. Coles, Jr.",1262,0,0,0,1262
+Carroll,008-001,Judge Orphans Court,,REP,"Donald Sealing, II",1305,0,0,0,1305
+Carroll,008-001,Judge Orphans Court,,DEM,Charles E. Harrison,429,0,0,0,429
+Carroll,008-001,Judge Orphans Court,,DEM,Frank Henry Rammes,346,0,0,0,346
+Carroll,008-001,Judge Orphans Court,,DEM,Anita Riley,460,0,0,0,460
+Carroll,008-001,Judge Orphans Court,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,008-001,Sheriff,,REP,Jim DeWees,1782,0,0,0,1782
+Carroll,008-001,Sheriff,,BOT,Other Write-Ins,29,0,0,0,29
+Carroll,008-001,Board of Education,,NON,Tara Battaglia,777,0,0,0,777
+Carroll,008-001,Board of Education,,NON,Patricia Ann Dorsey,848,0,0,0,848
+Carroll,008-001,Board of Education,,NON,Doug Howard,503,0,0,0,503
+Carroll,008-001,Board of Education,,NON,Kenneth A. Kiler,1081,0,0,0,1081
+Carroll,008-001,Board of Education,,NON,Mary Kowalski,589,0,0,0,589
+Carroll,008-001,Board of Education,,NON,Bob Lord,458,0,0,0,458
+Carroll,008-001,Board of Education,,NON,Other Write-Ins,15,0,0,0,15
+Carroll,008-002,Governor / Lt. Governor,,REP,Larry Hogan,1376,0,0,0,1376
+Carroll,008-002,Governor / Lt. Governor,,DEM,Ben Jealous,181,0,0,0,181
+Carroll,008-002,Governor / Lt. Governor,,LIB,Shawn Quinn,13,0,0,0,13
+Carroll,008-002,Governor / Lt. Governor,,GRN,Ian Schlakman,3,0,0,0,3
+Carroll,008-002,Governor / Lt. Governor,,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,008-002,Comptroller,,REP,Anjali Reed Phukan,807,0,0,0,807
+Carroll,008-002,Comptroller,,DEM,Peter Franchot,718,0,0,0,718
+Carroll,008-002,Comptroller,,BOT,Other Write-Ins,4,0,0,0,4
+Carroll,008-002,Attorney General,,REP,Craig Wolf,1111,0,0,0,1111
+Carroll,008-002,Attorney General,,DEM,Brian E. Frosh,434,0,0,0,434
+Carroll,008-002,Attorney General,,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,008-002,U.S. Senator,,REP,Tony Campbell,978,0,0,0,978
+Carroll,008-002,U.S. Senator,,DEM,Ben Cardin,438,0,0,0,438
+Carroll,008-002,U.S. Senator,,LIB,Arvin Vohra,28,0,0,0,28
+Carroll,008-002,U.S. Senator,,UNF,Neal Simon,120,0,0,0,120
+Carroll,008-002,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Carroll,008-002,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Carroll,008-002,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Carroll,008-002,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,008-002,Representative in Congress,1,REP,Andy Harris,1112,0,0,0,1112
+Carroll,008-002,Representative in Congress,1,DEM,Jesse Colvin,419,0,0,0,419
+Carroll,008-002,Representative in Congress,1,LIB,Jenica Martin,31,0,0,0,31
+Carroll,008-002,Representative in Congress,1,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,008-002,State Senator,5,REP,Justin Ready,1201,0,0,0,1201
+Carroll,008-002,State Senator,5,DEM,Jamie O'Marr,332,0,0,0,332
+Carroll,008-002,State Senator,5,BOT,Other Write-Ins,3,0,0,0,3
+Carroll,008-002,House of Delegates,5,REP,Susan Krebs,1095,0,0,0,1095
+Carroll,008-002,House of Delegates,5,REP,April Rose,960,0,0,0,960
+Carroll,008-002,House of Delegates,5,REP,Haven Shoemaker,1062,0,0,0,1062
+Carroll,008-002,House of Delegates,5,DEM,Emily Shank,438,0,0,0,438
+Carroll,008-002,House of Delegates,5,BOT,Other Write-Ins,17,0,0,0,17
+Carroll,008-002,County Commissioner,2,REP,C. Richard Weaver,1355,0,0,0,1355
+Carroll,008-002,County Commissioner,2,BOT,Other Write-Ins,25,0,0,0,25
+Carroll,008-002,Judge of the Circuit Court,5,BOT,Maria L. Oesterreicher,603,0,0,0,603
+Carroll,008-002,Judge of the Circuit Court,5,BOT,Richard R. Titus,696,0,0,0,696
+Carroll,008-002,Judge of the Circuit Court,5,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,008-002,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,1254,0,0,0,1254
+Carroll,008-002,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,167,0,0,0,167
+Carroll,008-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,1103,0,0,0,1103
+Carroll,008-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,201,0,0,0,201
+Carroll,008-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,1086,0,0,0,1086
+Carroll,008-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,175,0,0,0,175
+Carroll,008-002,State's Attorney,,REP,Brian DeLeonardo,1353,0,0,0,1353
+Carroll,008-002,State's Attorney,,BOT,Other Write-Ins,20,0,0,0,20
+Carroll,008-002,Clerk Circuit Court,,REP,Heather DeWees,1060,0,0,0,1060
+Carroll,008-002,Clerk Circuit Court,,DEM,Terrie Connolly,443,0,0,0,443
+Carroll,008-002,Clerk Circuit Court,,BOT,Other Write-Ins,7,0,0,0,7
+Carroll,008-002,Register of Wills,,REP,Paul G. Zimmermann,1329,0,0,0,1329
+Carroll,008-002,Register of Wills,,BOT,Other Write-Ins,15,0,0,0,15
+Carroll,008-002,Judge Orphans Court,,REP,Margaret Peggy Bair,1002,0,0,0,1002
+Carroll,008-002,Judge Orphans Court,,REP,"Charles M. Coles, Jr.",873,0,0,0,873
+Carroll,008-002,Judge Orphans Court,,REP,"Donald Sealing, II",872,0,0,0,872
+Carroll,008-002,Judge Orphans Court,,DEM,Charles E. Harrison,337,0,0,0,337
+Carroll,008-002,Judge Orphans Court,,DEM,Frank Henry Rammes,277,0,0,0,277
+Carroll,008-002,Judge Orphans Court,,DEM,Anita Riley,358,0,0,0,358
+Carroll,008-002,Judge Orphans Court,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,008-002,Sheriff,,REP,Jim DeWees,1336,0,0,0,1336
+Carroll,008-002,Sheriff,,BOT,Other Write-Ins,28,0,0,0,28
+Carroll,008-002,Board of Education,,NON,Tara Battaglia,548,0,0,0,548
+Carroll,008-002,Board of Education,,NON,Patricia Ann Dorsey,620,0,0,0,620
+Carroll,008-002,Board of Education,,NON,Doug Howard,372,0,0,0,372
+Carroll,008-002,Board of Education,,NON,Kenneth A. Kiler,865,0,0,0,865
+Carroll,008-002,Board of Education,,NON,Mary Kowalski,439,0,0,0,439
+Carroll,008-002,Board of Education,,NON,Bob Lord,360,0,0,0,360
+Carroll,008-002,Board of Education,,NON,Other Write-Ins,19,0,0,0,19
+Carroll,008-003,Governor / Lt. Governor,,REP,Larry Hogan,1135,0,0,0,1135
+Carroll,008-003,Governor / Lt. Governor,,DEM,Ben Jealous,149,0,0,0,149
+Carroll,008-003,Governor / Lt. Governor,,LIB,Shawn Quinn,10,0,0,0,10
+Carroll,008-003,Governor / Lt. Governor,,GRN,Ian Schlakman,3,0,0,0,3
+Carroll,008-003,Governor / Lt. Governor,,BOT,Other Write-Ins,3,0,0,0,3
+Carroll,008-003,Comptroller,,REP,Anjali Reed Phukan,623,0,0,0,623
+Carroll,008-003,Comptroller,,DEM,Peter Franchot,622,0,0,0,622
+Carroll,008-003,Comptroller,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,008-003,Attorney General,,REP,Craig Wolf,854,0,0,0,854
+Carroll,008-003,Attorney General,,DEM,Brian E. Frosh,403,0,0,0,403
+Carroll,008-003,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,008-003,U.S. Senator,,REP,Tony Campbell,766,0,0,0,766
+Carroll,008-003,U.S. Senator,,DEM,Ben Cardin,404,0,0,0,404
+Carroll,008-003,U.S. Senator,,LIB,Arvin Vohra,24,0,0,0,24
+Carroll,008-003,U.S. Senator,,UNF,Neal Simon,92,0,0,0,92
+Carroll,008-003,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Carroll,008-003,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Carroll,008-003,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Carroll,008-003,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,008-003,Representative in Congress,1,REP,Andy Harris,854,0,0,0,854
+Carroll,008-003,Representative in Congress,1,DEM,Jesse Colvin,399,0,0,0,399
+Carroll,008-003,Representative in Congress,1,LIB,Jenica Martin,32,0,0,0,32
+Carroll,008-003,Representative in Congress,1,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,008-003,State Senator,5,REP,Justin Ready,946,0,0,0,946
+Carroll,008-003,State Senator,5,DEM,Jamie O'Marr,325,0,0,0,325
+Carroll,008-003,State Senator,5,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,008-003,House of Delegates,5,REP,Susan Krebs,841,0,0,0,841
+Carroll,008-003,House of Delegates,5,REP,April Rose,716,0,0,0,716
+Carroll,008-003,House of Delegates,5,REP,Haven Shoemaker,849,0,0,0,849
+Carroll,008-003,House of Delegates,5,DEM,Emily Shank,423,0,0,0,423
+Carroll,008-003,House of Delegates,5,BOT,Other Write-Ins,15,0,0,0,15
+Carroll,008-003,County Commissioner,2,REP,C. Richard Weaver,1100,0,0,0,1100
+Carroll,008-003,County Commissioner,2,BOT,Other Write-Ins,22,0,0,0,22
+Carroll,008-003,Judge of the Circuit Court,5,BOT,Maria L. Oesterreicher,544,0,0,0,544
+Carroll,008-003,Judge of the Circuit Court,5,BOT,Richard R. Titus,519,0,0,0,519
+Carroll,008-003,Judge of the Circuit Court,5,BOT,Other Write-Ins,6,0,0,0,6
+Carroll,008-003,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,1008,0,0,0,1008
+Carroll,008-003,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,112,0,0,0,112
+Carroll,008-003,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,899,0,0,0,899
+Carroll,008-003,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,131,0,0,0,131
+Carroll,008-003,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,881,0,0,0,881
+Carroll,008-003,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,133,0,0,0,133
+Carroll,008-003,State's Attorney,,REP,Brian DeLeonardo,1086,0,0,0,1086
+Carroll,008-003,State's Attorney,,BOT,Other Write-Ins,21,0,0,0,21
+Carroll,008-003,Clerk Circuit Court,,REP,Heather DeWees,851,0,0,0,851
+Carroll,008-003,Clerk Circuit Court,,DEM,Terrie Connolly,386,0,0,0,386
+Carroll,008-003,Clerk Circuit Court,,BOT,Other Write-Ins,3,0,0,0,3
+Carroll,008-003,Register of Wills,,REP,Paul G. Zimmermann,1085,0,0,0,1085
+Carroll,008-003,Register of Wills,,BOT,Other Write-Ins,12,0,0,0,12
+Carroll,008-003,Judge Orphans Court,,REP,Margaret Peggy Bair,802,0,0,0,802
+Carroll,008-003,Judge Orphans Court,,REP,"Charles M. Coles, Jr.",658,0,0,0,658
+Carroll,008-003,Judge Orphans Court,,REP,"Donald Sealing, II",683,0,0,0,683
+Carroll,008-003,Judge Orphans Court,,DEM,Charles E. Harrison,292,0,0,0,292
+Carroll,008-003,Judge Orphans Court,,DEM,Frank Henry Rammes,244,0,0,0,244
+Carroll,008-003,Judge Orphans Court,,DEM,Anita Riley,333,0,0,0,333
+Carroll,008-003,Judge Orphans Court,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,008-003,Sheriff,,REP,Jim DeWees,1083,0,0,0,1083
+Carroll,008-003,Sheriff,,BOT,Other Write-Ins,26,0,0,0,26
+Carroll,008-003,Board of Education,,NON,Tara Battaglia,501,0,0,0,501
+Carroll,008-003,Board of Education,,NON,Patricia Ann Dorsey,542,0,0,0,542
+Carroll,008-003,Board of Education,,NON,Doug Howard,266,0,0,0,266
+Carroll,008-003,Board of Education,,NON,Kenneth A. Kiler,666,0,0,0,666
+Carroll,008-003,Board of Education,,NON,Mary Kowalski,384,0,0,0,384
+Carroll,008-003,Board of Education,,NON,Bob Lord,237,0,0,0,237
+Carroll,008-003,Board of Education,,NON,Other Write-Ins,10,0,0,0,10
+Carroll,009-001,Governor / Lt. Governor,,REP,Larry Hogan,1402,0,0,0,1402
+Carroll,009-001,Governor / Lt. Governor,,DEM,Ben Jealous,216,0,0,0,216
+Carroll,009-001,Governor / Lt. Governor,,LIB,Shawn Quinn,8,0,0,0,8
+Carroll,009-001,Governor / Lt. Governor,,GRN,Ian Schlakman,8,0,0,0,8
+Carroll,009-001,Governor / Lt. Governor,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,009-001,Comptroller,,REP,Anjali Reed Phukan,924,0,0,0,924
+Carroll,009-001,Comptroller,,DEM,Peter Franchot,676,0,0,0,676
+Carroll,009-001,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,009-001,Attorney General,,REP,Craig Wolf,1167,0,0,0,1167
+Carroll,009-001,Attorney General,,DEM,Brian E. Frosh,455,0,0,0,455
+Carroll,009-001,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,009-001,U.S. Senator,,REP,Tony Campbell,1057,0,0,0,1057
+Carroll,009-001,U.S. Senator,,DEM,Ben Cardin,467,0,0,0,467
+Carroll,009-001,U.S. Senator,,LIB,Arvin Vohra,14,0,0,0,14
+Carroll,009-001,U.S. Senator,,UNF,Neal Simon,95,0,0,0,95
+Carroll,009-001,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Carroll,009-001,U.S. Senator,,UNF,Michael B. Puskar,1,0,0,0,1
+Carroll,009-001,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Carroll,009-001,U.S. Senator,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,009-001,Representative in Congress,8,REP,John Walsh,1162,0,0,0,1162
+Carroll,009-001,Representative in Congress,8,DEM,Jamie Raskin,426,0,0,0,426
+Carroll,009-001,Representative in Congress,8,LIB,Jasen Wunder,27,0,0,0,27
+Carroll,009-001,Representative in Congress,8,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,009-001,State Senator,5,REP,Justin Ready,1202,0,0,0,1202
+Carroll,009-001,State Senator,5,DEM,Jamie O'Marr,398,0,0,0,398
+Carroll,009-001,State Senator,5,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,009-001,House of Delegates,5,REP,Susan Krebs,1218,0,0,0,1218
+Carroll,009-001,House of Delegates,5,REP,April Rose,1060,0,0,0,1060
+Carroll,009-001,House of Delegates,5,REP,Haven Shoemaker,988,0,0,0,988
+Carroll,009-001,House of Delegates,5,DEM,Emily Shank,465,0,0,0,465
+Carroll,009-001,House of Delegates,5,BOT,Other Write-Ins,11,0,0,0,11
+Carroll,009-001,County Commissioner,4,REP,Christopher Eric Bouchat,1123,0,0,0,1123
+Carroll,009-001,County Commissioner,4,DEM,Paul Johnson,457,0,0,0,457
+Carroll,009-001,County Commissioner,4,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,009-001,Judge of the Circuit Court,5,BOT,Maria L. Oesterreicher,691,0,0,0,691
+Carroll,009-001,Judge of the Circuit Court,5,BOT,Richard R. Titus,652,0,0,0,652
+Carroll,009-001,Judge of the Circuit Court,5,BOT,Other Write-Ins,6,0,0,0,6
+Carroll,009-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,1136,0,0,0,1136
+Carroll,009-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,206,0,0,0,206
+Carroll,009-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,1118,0,0,0,1118
+Carroll,009-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,211,0,0,0,211
+Carroll,009-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,1114,0,0,0,1114
+Carroll,009-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,198,0,0,0,198
+Carroll,009-001,State's Attorney,,REP,Brian DeLeonardo,1386,0,0,0,1386
+Carroll,009-001,State's Attorney,,BOT,Other Write-Ins,23,0,0,0,23
+Carroll,009-001,Clerk Circuit Court,,REP,Heather DeWees,1155,0,0,0,1155
+Carroll,009-001,Clerk Circuit Court,,DEM,Terrie Connolly,416,0,0,0,416
+Carroll,009-001,Clerk Circuit Court,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,009-001,Register of Wills,,REP,Paul G. Zimmermann,1401,0,0,0,1401
+Carroll,009-001,Register of Wills,,BOT,Other Write-Ins,14,0,0,0,14
+Carroll,009-001,Judge Orphans Court,,REP,Margaret Peggy Bair,1055,0,0,0,1055
+Carroll,009-001,Judge Orphans Court,,REP,"Charles M. Coles, Jr.",938,0,0,0,938
+Carroll,009-001,Judge Orphans Court,,REP,"Donald Sealing, II",962,0,0,0,962
+Carroll,009-001,Judge Orphans Court,,DEM,Charles E. Harrison,343,0,0,0,343
+Carroll,009-001,Judge Orphans Court,,DEM,Frank Henry Rammes,279,0,0,0,279
+Carroll,009-001,Judge Orphans Court,,DEM,Anita Riley,380,0,0,0,380
+Carroll,009-001,Judge Orphans Court,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,009-001,Sheriff,,REP,Jim DeWees,1373,0,0,0,1373
+Carroll,009-001,Sheriff,,BOT,Other Write-Ins,28,0,0,0,28
+Carroll,009-001,Board of Education,,NON,Tara Battaglia,571,0,0,0,571
+Carroll,009-001,Board of Education,,NON,Patricia Ann Dorsey,716,0,0,0,716
+Carroll,009-001,Board of Education,,NON,Doug Howard,499,0,0,0,499
+Carroll,009-001,Board of Education,,NON,Kenneth A. Kiler,478,0,0,0,478
+Carroll,009-001,Board of Education,,NON,Mary Kowalski,522,0,0,0,522
+Carroll,009-001,Board of Education,,NON,Bob Lord,386,0,0,0,386
+Carroll,009-001,Board of Education,,NON,Other Write-Ins,8,0,0,0,8
+Carroll,009-002,Governor / Lt. Governor,,REP,Larry Hogan,720,0,0,0,720
+Carroll,009-002,Governor / Lt. Governor,,DEM,Ben Jealous,87,0,0,0,87
+Carroll,009-002,Governor / Lt. Governor,,LIB,Shawn Quinn,4,0,0,0,4
+Carroll,009-002,Governor / Lt. Governor,,GRN,Ian Schlakman,4,0,0,0,4
+Carroll,009-002,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,009-002,Comptroller,,REP,Anjali Reed Phukan,466,0,0,0,466
+Carroll,009-002,Comptroller,,DEM,Peter Franchot,325,0,0,0,325
+Carroll,009-002,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,009-002,Attorney General,,REP,Craig Wolf,577,0,0,0,577
+Carroll,009-002,Attorney General,,DEM,Brian E. Frosh,220,0,0,0,220
+Carroll,009-002,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,009-002,U.S. Senator,,REP,Tony Campbell,523,0,0,0,523
+Carroll,009-002,U.S. Senator,,DEM,Ben Cardin,212,0,0,0,212
+Carroll,009-002,U.S. Senator,,LIB,Arvin Vohra,9,0,0,0,9
+Carroll,009-002,U.S. Senator,,UNF,Neal Simon,63,0,0,0,63
+Carroll,009-002,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Carroll,009-002,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Carroll,009-002,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Carroll,009-002,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,009-002,Representative in Congress,8,REP,John Walsh,564,0,0,0,564
+Carroll,009-002,Representative in Congress,8,DEM,Jamie Raskin,212,0,0,0,212
+Carroll,009-002,Representative in Congress,8,LIB,Jasen Wunder,17,0,0,0,17
+Carroll,009-002,Representative in Congress,8,BOT,Other Write-Ins,5,0,0,0,5
+Carroll,009-002,State Senator,4,REP,Michael Hough,574,0,0,0,574
+Carroll,009-002,State Senator,4,DEM,Jessica Douglass,214,0,0,0,214
+Carroll,009-002,State Senator,4,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,009-002,House of Delegates,4,REP,Barrie S. Ciliberti,515,0,0,0,515
+Carroll,009-002,House of Delegates,4,REP,Dan Cox,535,0,0,0,535
+Carroll,009-002,House of Delegates,4,REP,Jesse T. Pippy,497,0,0,0,497
+Carroll,009-002,House of Delegates,4,DEM,Ysela Bravo,159,0,0,0,159
+Carroll,009-002,House of Delegates,4,DEM,Lois Jarman,192,0,0,0,192
+Carroll,009-002,House of Delegates,4,DEM,Darrin Ryan Smith,154,0,0,0,154
+Carroll,009-002,House of Delegates,4,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,009-002,County Commissioner,4,REP,Christopher Eric Bouchat,563,0,0,0,563
+Carroll,009-002,County Commissioner,4,DEM,Paul Johnson,221,0,0,0,221
+Carroll,009-002,County Commissioner,4,BOT,Other Write-Ins,3,0,0,0,3
+Carroll,009-002,Judge of the Circuit Court,5,BOT,Maria L. Oesterreicher,369,0,0,0,369
+Carroll,009-002,Judge of the Circuit Court,5,BOT,Richard R. Titus,277,0,0,0,277
+Carroll,009-002,Judge of the Circuit Court,5,BOT,Other Write-Ins,5,0,0,0,5
+Carroll,009-002,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,544,0,0,0,544
+Carroll,009-002,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,95,0,0,0,95
+Carroll,009-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,523,0,0,0,523
+Carroll,009-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,96,0,0,0,96
+Carroll,009-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,522,0,0,0,522
+Carroll,009-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,82,0,0,0,82
+Carroll,009-002,State's Attorney,,REP,Brian DeLeonardo,675,0,0,0,675
+Carroll,009-002,State's Attorney,,BOT,Other Write-Ins,7,0,0,0,7
+Carroll,009-002,Clerk Circuit Court,,REP,Heather DeWees,558,0,0,0,558
+Carroll,009-002,Clerk Circuit Court,,DEM,Terrie Connolly,204,0,0,0,204
+Carroll,009-002,Clerk Circuit Court,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,009-002,Register of Wills,,REP,Paul G. Zimmermann,673,0,0,0,673
+Carroll,009-002,Register of Wills,,BOT,Other Write-Ins,8,0,0,0,8
+Carroll,009-002,Judge Orphans Court,,REP,Margaret Peggy Bair,523,0,0,0,523
+Carroll,009-002,Judge Orphans Court,,REP,"Charles M. Coles, Jr.",459,0,0,0,459
+Carroll,009-002,Judge Orphans Court,,REP,"Donald Sealing, II",449,0,0,0,449
+Carroll,009-002,Judge Orphans Court,,DEM,Charles E. Harrison,176,0,0,0,176
+Carroll,009-002,Judge Orphans Court,,DEM,Frank Henry Rammes,142,0,0,0,142
+Carroll,009-002,Judge Orphans Court,,DEM,Anita Riley,189,0,0,0,189
+Carroll,009-002,Judge Orphans Court,,BOT,Other Write-Ins,3,0,0,0,3
+Carroll,009-002,Sheriff,,REP,Jim DeWees,672,0,0,0,672
+Carroll,009-002,Sheriff,,BOT,Other Write-Ins,8,0,0,0,8
+Carroll,009-002,Board of Education,,NON,Tara Battaglia,274,0,0,0,274
+Carroll,009-002,Board of Education,,NON,Patricia Ann Dorsey,361,0,0,0,361
+Carroll,009-002,Board of Education,,NON,Doug Howard,228,0,0,0,228
+Carroll,009-002,Board of Education,,NON,Kenneth A. Kiler,208,0,0,0,208
+Carroll,009-002,Board of Education,,NON,Mary Kowalski,244,0,0,0,244
+Carroll,009-002,Board of Education,,NON,Bob Lord,188,0,0,0,188
+Carroll,009-002,Board of Education,,NON,Other Write-Ins,7,0,0,0,7
+Carroll,010-001,Governor / Lt. Governor,,REP,Larry Hogan,438,0,0,0,438
+Carroll,010-001,Governor / Lt. Governor,,DEM,Ben Jealous,41,0,0,0,41
+Carroll,010-001,Governor / Lt. Governor,,LIB,Shawn Quinn,2,0,0,0,2
+Carroll,010-001,Governor / Lt. Governor,,GRN,Ian Schlakman,0,0,0,0,0
+Carroll,010-001,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,010-001,Comptroller,,REP,Anjali Reed Phukan,261,0,0,0,261
+Carroll,010-001,Comptroller,,DEM,Peter Franchot,197,0,0,0,197
+Carroll,010-001,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,010-001,Attorney General,,REP,Craig Wolf,369,0,0,0,369
+Carroll,010-001,Attorney General,,DEM,Brian E. Frosh,98,0,0,0,98
+Carroll,010-001,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,010-001,U.S. Senator,,REP,Tony Campbell,338,0,0,0,338
+Carroll,010-001,U.S. Senator,,DEM,Ben Cardin,109,0,0,0,109
+Carroll,010-001,U.S. Senator,,LIB,Arvin Vohra,4,0,0,0,4
+Carroll,010-001,U.S. Senator,,UNF,Neal Simon,18,0,0,0,18
+Carroll,010-001,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Carroll,010-001,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Carroll,010-001,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Carroll,010-001,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,010-001,Representative in Congress,1,REP,Andy Harris,373,0,0,0,373
+Carroll,010-001,Representative in Congress,1,DEM,Jesse Colvin,91,0,0,0,91
+Carroll,010-001,Representative in Congress,1,LIB,Jenica Martin,10,0,0,0,10
+Carroll,010-001,Representative in Congress,1,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,010-001,State Senator,5,REP,Justin Ready,380,0,0,0,380
+Carroll,010-001,State Senator,5,DEM,Jamie O'Marr,87,0,0,0,87
+Carroll,010-001,State Senator,5,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,010-001,House of Delegates,5,REP,Susan Krebs,375,0,0,0,375
+Carroll,010-001,House of Delegates,5,REP,April Rose,314,0,0,0,314
+Carroll,010-001,House of Delegates,5,REP,Haven Shoemaker,330,0,0,0,330
+Carroll,010-001,House of Delegates,5,DEM,Emily Shank,100,0,0,0,100
+Carroll,010-001,House of Delegates,5,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,010-001,County Commissioner,1,REP,Stephen Albert Wantz,424,0,0,0,424
+Carroll,010-001,County Commissioner,1,BOT,Other Write-Ins,3,0,0,0,3
+Carroll,010-001,Judge of the Circuit Court,5,BOT,Maria L. Oesterreicher,166,0,0,0,166
+Carroll,010-001,Judge of the Circuit Court,5,BOT,Richard R. Titus,204,0,0,0,204
+Carroll,010-001,Judge of the Circuit Court,5,BOT,Other Write-Ins,3,0,0,0,3
+Carroll,010-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,354,0,0,0,354
+Carroll,010-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,31,0,0,0,31
+Carroll,010-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,331,0,0,0,331
+Carroll,010-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,36,0,0,0,36
+Carroll,010-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,334,0,0,0,334
+Carroll,010-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,30,0,0,0,30
+Carroll,010-001,State's Attorney,,REP,Brian DeLeonardo,416,0,0,0,416
+Carroll,010-001,State's Attorney,,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,010-001,Clerk Circuit Court,,REP,Heather DeWees,345,0,0,0,345
+Carroll,010-001,Clerk Circuit Court,,DEM,Terrie Connolly,111,0,0,0,111
+Carroll,010-001,Clerk Circuit Court,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,010-001,Register of Wills,,REP,Paul G. Zimmermann,421,0,0,0,421
+Carroll,010-001,Register of Wills,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,010-001,Judge Orphans Court,,REP,Margaret Peggy Bair,331,0,0,0,331
+Carroll,010-001,Judge Orphans Court,,REP,"Charles M. Coles, Jr.",305,0,0,0,305
+Carroll,010-001,Judge Orphans Court,,REP,"Donald Sealing, II",292,0,0,0,292
+Carroll,010-001,Judge Orphans Court,,DEM,Charles E. Harrison,75,0,0,0,75
+Carroll,010-001,Judge Orphans Court,,DEM,Frank Henry Rammes,59,0,0,0,59
+Carroll,010-001,Judge Orphans Court,,DEM,Anita Riley,88,0,0,0,88
+Carroll,010-001,Judge Orphans Court,,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,010-001,Sheriff,,REP,Jim DeWees,415,0,0,0,415
+Carroll,010-001,Sheriff,,BOT,Other Write-Ins,3,0,0,0,3
+Carroll,010-001,Board of Education,,NON,Tara Battaglia,159,0,0,0,159
+Carroll,010-001,Board of Education,,NON,Patricia Ann Dorsey,197,0,0,0,197
+Carroll,010-001,Board of Education,,NON,Doug Howard,132,0,0,0,132
+Carroll,010-001,Board of Education,,NON,Kenneth A. Kiler,140,0,0,0,140
+Carroll,010-001,Board of Education,,NON,Mary Kowalski,135,0,0,0,135
+Carroll,010-001,Board of Education,,NON,Bob Lord,138,0,0,0,138
+Carroll,010-001,Board of Education,,NON,Other Write-Ins,1,0,0,0,1
+Carroll,011-001,Governor / Lt. Governor,,REP,Larry Hogan,1067,0,0,0,1067
+Carroll,011-001,Governor / Lt. Governor,,DEM,Ben Jealous,130,0,0,0,130
+Carroll,011-001,Governor / Lt. Governor,,LIB,Shawn Quinn,9,0,0,0,9
+Carroll,011-001,Governor / Lt. Governor,,GRN,Ian Schlakman,5,0,0,0,5
+Carroll,011-001,Governor / Lt. Governor,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,011-001,Comptroller,,REP,Anjali Reed Phukan,604,0,0,0,604
+Carroll,011-001,Comptroller,,DEM,Peter Franchot,562,0,0,0,562
+Carroll,011-001,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,011-001,Attorney General,,REP,Craig Wolf,826,0,0,0,826
+Carroll,011-001,Attorney General,,DEM,Brian E. Frosh,349,0,0,0,349
+Carroll,011-001,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,011-001,U.S. Senator,,REP,Tony Campbell,743,0,0,0,743
+Carroll,011-001,U.S. Senator,,DEM,Ben Cardin,347,0,0,0,347
+Carroll,011-001,U.S. Senator,,LIB,Arvin Vohra,22,0,0,0,22
+Carroll,011-001,U.S. Senator,,UNF,Neal Simon,77,0,0,0,77
+Carroll,011-001,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Carroll,011-001,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Carroll,011-001,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Carroll,011-001,U.S. Senator,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,011-001,Representative in Congress,8,REP,John Walsh,825,0,0,0,825
+Carroll,011-001,Representative in Congress,8,DEM,Jamie Raskin,299,0,0,0,299
+Carroll,011-001,Representative in Congress,8,LIB,Jasen Wunder,46,0,0,0,46
+Carroll,011-001,Representative in Congress,8,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,011-001,State Senator,5,REP,Justin Ready,896,0,0,0,896
+Carroll,011-001,State Senator,5,DEM,Jamie O'Marr,279,0,0,0,279
+Carroll,011-001,State Senator,5,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,011-001,House of Delegates,5,REP,Susan Krebs,886,0,0,0,886
+Carroll,011-001,House of Delegates,5,REP,April Rose,749,0,0,0,749
+Carroll,011-001,House of Delegates,5,REP,Haven Shoemaker,745,0,0,0,745
+Carroll,011-001,House of Delegates,5,DEM,Emily Shank,356,0,0,0,356
+Carroll,011-001,House of Delegates,5,BOT,Other Write-Ins,5,0,0,0,5
+Carroll,011-001,County Commissioner,4,REP,Christopher Eric Bouchat,773,0,0,0,773
+Carroll,011-001,County Commissioner,4,DEM,Paul Johnson,379,0,0,0,379
+Carroll,011-001,County Commissioner,4,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,011-001,Judge of the Circuit Court,5,BOT,Maria L. Oesterreicher,462,0,0,0,462
+Carroll,011-001,Judge of the Circuit Court,5,BOT,Richard R. Titus,537,0,0,0,537
+Carroll,011-001,Judge of the Circuit Court,5,BOT,Other Write-Ins,4,0,0,0,4
+Carroll,011-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,897,0,0,0,897
+Carroll,011-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,111,0,0,0,111
+Carroll,011-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,848,0,0,0,848
+Carroll,011-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,128,0,0,0,128
+Carroll,011-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,852,0,0,0,852
+Carroll,011-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,108,0,0,0,108
+Carroll,011-001,State's Attorney,,REP,Brian DeLeonardo,1016,0,0,0,1016
+Carroll,011-001,State's Attorney,,BOT,Other Write-Ins,10,0,0,0,10
+Carroll,011-001,Clerk Circuit Court,,REP,Heather DeWees,787,0,0,0,787
+Carroll,011-001,Clerk Circuit Court,,DEM,Terrie Connolly,338,0,0,0,338
+Carroll,011-001,Clerk Circuit Court,,BOT,Other Write-Ins,15,0,0,0,15
+Carroll,011-001,Register of Wills,,REP,Paul G. Zimmermann,1017,0,0,0,1017
+Carroll,011-001,Register of Wills,,BOT,Other Write-Ins,5,0,0,0,5
+Carroll,011-001,Judge Orphans Court,,REP,Margaret Peggy Bair,747,0,0,0,747
+Carroll,011-001,Judge Orphans Court,,REP,"Charles M. Coles, Jr.",669,0,0,0,669
+Carroll,011-001,Judge Orphans Court,,REP,"Donald Sealing, II",671,0,0,0,671
+Carroll,011-001,Judge Orphans Court,,DEM,Charles E. Harrison,287,0,0,0,287
+Carroll,011-001,Judge Orphans Court,,DEM,Frank Henry Rammes,222,0,0,0,222
+Carroll,011-001,Judge Orphans Court,,DEM,Anita Riley,286,0,0,0,286
+Carroll,011-001,Judge Orphans Court,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,011-001,Sheriff,,REP,Jim DeWees,1001,0,0,0,1001
+Carroll,011-001,Sheriff,,BOT,Other Write-Ins,13,0,0,0,13
+Carroll,011-001,Board of Education,,NON,Tara Battaglia,399,0,0,0,399
+Carroll,011-001,Board of Education,,NON,Patricia Ann Dorsey,556,0,0,0,556
+Carroll,011-001,Board of Education,,NON,Doug Howard,343,0,0,0,343
+Carroll,011-001,Board of Education,,NON,Kenneth A. Kiler,430,0,0,0,430
+Carroll,011-001,Board of Education,,NON,Mary Kowalski,323,0,0,0,323
+Carroll,011-001,Board of Education,,NON,Bob Lord,378,0,0,0,378
+Carroll,011-001,Board of Education,,NON,Other Write-Ins,6,0,0,0,6
+Carroll,012-001,Governor / Lt. Governor,,REP,Larry Hogan,402,0,0,0,402
+Carroll,012-001,Governor / Lt. Governor,,DEM,Ben Jealous,52,0,0,0,52
+Carroll,012-001,Governor / Lt. Governor,,LIB,Shawn Quinn,5,0,0,0,5
+Carroll,012-001,Governor / Lt. Governor,,GRN,Ian Schlakman,0,0,0,0,0
+Carroll,012-001,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,012-001,Comptroller,,REP,Anjali Reed Phukan,230,0,0,0,230
+Carroll,012-001,Comptroller,,DEM,Peter Franchot,205,0,0,0,205
+Carroll,012-001,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,012-001,Attorney General,,REP,Craig Wolf,301,0,0,0,301
+Carroll,012-001,Attorney General,,DEM,Brian E. Frosh,144,0,0,0,144
+Carroll,012-001,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,012-001,U.S. Senator,,REP,Tony Campbell,276,0,0,0,276
+Carroll,012-001,U.S. Senator,,DEM,Ben Cardin,144,0,0,0,144
+Carroll,012-001,U.S. Senator,,LIB,Arvin Vohra,4,0,0,0,4
+Carroll,012-001,U.S. Senator,,UNF,Neal Simon,27,0,0,0,27
+Carroll,012-001,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Carroll,012-001,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Carroll,012-001,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Carroll,012-001,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,012-001,Representative in Congress,8,REP,John Walsh,301,0,0,0,301
+Carroll,012-001,Representative in Congress,8,DEM,Jamie Raskin,131,0,0,0,131
+Carroll,012-001,Representative in Congress,8,LIB,Jasen Wunder,10,0,0,0,10
+Carroll,012-001,Representative in Congress,8,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,012-001,State Senator,5,REP,Justin Ready,333,0,0,0,333
+Carroll,012-001,State Senator,5,DEM,Jamie O'Marr,118,0,0,0,118
+Carroll,012-001,State Senator,5,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,012-001,House of Delegates,5,REP,Susan Krebs,329,0,0,0,329
+Carroll,012-001,House of Delegates,5,REP,April Rose,266,0,0,0,266
+Carroll,012-001,House of Delegates,5,REP,Haven Shoemaker,271,0,0,0,271
+Carroll,012-001,House of Delegates,5,DEM,Emily Shank,137,0,0,0,137
+Carroll,012-001,House of Delegates,5,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,012-001,County Commissioner,4,REP,Christopher Eric Bouchat,284,0,0,0,284
+Carroll,012-001,County Commissioner,4,DEM,Paul Johnson,155,0,0,0,155
+Carroll,012-001,County Commissioner,4,BOT,Other Write-Ins,4,0,0,0,4
+Carroll,012-001,Judge of the Circuit Court,5,BOT,Maria L. Oesterreicher,151,0,0,0,151
+Carroll,012-001,Judge of the Circuit Court,5,BOT,Richard R. Titus,213,0,0,0,213
+Carroll,012-001,Judge of the Circuit Court,5,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,012-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,327,0,0,0,327
+Carroll,012-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,52,0,0,0,52
+Carroll,012-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,317,0,0,0,317
+Carroll,012-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,57,0,0,0,57
+Carroll,012-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,312,0,0,0,312
+Carroll,012-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,48,0,0,0,48
+Carroll,012-001,State's Attorney,,REP,Brian DeLeonardo,383,0,0,0,383
+Carroll,012-001,State's Attorney,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,012-001,Clerk Circuit Court,,REP,Heather DeWees,246,0,0,0,246
+Carroll,012-001,Clerk Circuit Court,,DEM,Terrie Connolly,158,0,0,0,158
+Carroll,012-001,Clerk Circuit Court,,BOT,Other Write-Ins,27,0,0,0,27
+Carroll,012-001,Register of Wills,,REP,Paul G. Zimmermann,380,0,0,0,380
+Carroll,012-001,Register of Wills,,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,012-001,Judge Orphans Court,,REP,Margaret Peggy Bair,257,0,0,0,257
+Carroll,012-001,Judge Orphans Court,,REP,"Charles M. Coles, Jr.",241,0,0,0,241
+Carroll,012-001,Judge Orphans Court,,REP,"Donald Sealing, II",241,0,0,0,241
+Carroll,012-001,Judge Orphans Court,,DEM,Charles E. Harrison,110,0,0,0,110
+Carroll,012-001,Judge Orphans Court,,DEM,Frank Henry Rammes,86,0,0,0,86
+Carroll,012-001,Judge Orphans Court,,DEM,Anita Riley,101,0,0,0,101
+Carroll,012-001,Judge Orphans Court,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,012-001,Sheriff,,REP,Jim DeWees,354,0,0,0,354
+Carroll,012-001,Sheriff,,BOT,Other Write-Ins,10,0,0,0,10
+Carroll,012-001,Board of Education,,NON,Tara Battaglia,167,0,0,0,167
+Carroll,012-001,Board of Education,,NON,Patricia Ann Dorsey,212,0,0,0,212
+Carroll,012-001,Board of Education,,NON,Doug Howard,129,0,0,0,129
+Carroll,012-001,Board of Education,,NON,Kenneth A. Kiler,174,0,0,0,174
+Carroll,012-001,Board of Education,,NON,Mary Kowalski,112,0,0,0,112
+Carroll,012-001,Board of Education,,NON,Bob Lord,121,0,0,0,121
+Carroll,012-001,Board of Education,,NON,Other Write-Ins,0,0,0,0,0
+Carroll,013-001,Governor / Lt. Governor,,REP,Larry Hogan,3064,0,0,0,3064
+Carroll,013-001,Governor / Lt. Governor,,DEM,Ben Jealous,596,0,0,0,596
+Carroll,013-001,Governor / Lt. Governor,,LIB,Shawn Quinn,15,0,0,0,15
+Carroll,013-001,Governor / Lt. Governor,,GRN,Ian Schlakman,6,0,0,0,6
+Carroll,013-001,Governor / Lt. Governor,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,013-001,Comptroller,,REP,Anjali Reed Phukan,1909,0,0,0,1909
+Carroll,013-001,Comptroller,,DEM,Peter Franchot,1654,0,0,0,1654
+Carroll,013-001,Comptroller,,BOT,Other Write-Ins,3,0,0,0,3
+Carroll,013-001,Attorney General,,REP,Craig Wolf,2352,0,0,0,2352
+Carroll,013-001,Attorney General,,DEM,Brian E. Frosh,1267,0,0,0,1267
+Carroll,013-001,Attorney General,,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,013-001,U.S. Senator,,REP,Tony Campbell,2133,0,0,0,2133
+Carroll,013-001,U.S. Senator,,DEM,Ben Cardin,1288,0,0,0,1288
+Carroll,013-001,U.S. Senator,,LIB,Arvin Vohra,41,0,0,0,41
+Carroll,013-001,U.S. Senator,,UNF,Neal Simon,200,0,0,0,200
+Carroll,013-001,U.S. Senator,,DEM,Lih Young,1,0,0,0,1
+Carroll,013-001,U.S. Senator,,UNF,Michael B. Puskar,1,0,0,0,1
+Carroll,013-001,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Carroll,013-001,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,013-001,Representative in Congress,8,REP,John Walsh,2305,0,0,0,2305
+Carroll,013-001,Representative in Congress,8,DEM,Jamie Raskin,1231,0,0,0,1231
+Carroll,013-001,Representative in Congress,8,LIB,Jasen Wunder,67,0,0,0,67
+Carroll,013-001,Representative in Congress,8,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,013-001,State Senator,4,REP,Michael Hough,2356,0,0,0,2356
+Carroll,013-001,State Senator,4,DEM,Jessica Douglass,1245,0,0,0,1245
+Carroll,013-001,State Senator,4,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,013-001,House of Delegates,4,REP,Barrie S. Ciliberti,2156,0,0,0,2156
+Carroll,013-001,House of Delegates,4,REP,Dan Cox,2190,0,0,0,2190
+Carroll,013-001,House of Delegates,4,REP,Jesse T. Pippy,2018,0,0,0,2018
+Carroll,013-001,House of Delegates,4,DEM,Ysela Bravo,1083,0,0,0,1083
+Carroll,013-001,House of Delegates,4,DEM,Lois Jarman,1100,0,0,0,1100
+Carroll,013-001,House of Delegates,4,DEM,Darrin Ryan Smith,985,0,0,0,985
+Carroll,013-001,House of Delegates,4,BOT,Other Write-Ins,8,0,0,0,8
+Carroll,013-001,County Commissioner,4,REP,Christopher Eric Bouchat,2240,0,0,0,2240
+Carroll,013-001,County Commissioner,4,DEM,Paul Johnson,1326,0,0,0,1326
+Carroll,013-001,County Commissioner,4,BOT,Other Write-Ins,6,0,0,0,6
+Carroll,013-001,Judge of the Circuit Court,5,BOT,Maria L. Oesterreicher,1655,0,0,0,1655
+Carroll,013-001,Judge of the Circuit Court,5,BOT,Richard R. Titus,1299,0,0,0,1299
+Carroll,013-001,Judge of the Circuit Court,5,BOT,Other Write-Ins,15,0,0,0,15
+Carroll,013-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,2459,0,0,0,2459
+Carroll,013-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,466,0,0,0,466
+Carroll,013-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,2423,0,0,0,2423
+Carroll,013-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,463,0,0,0,463
+Carroll,013-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,2430,0,0,0,2430
+Carroll,013-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,408,0,0,0,408
+Carroll,013-001,State's Attorney,,REP,Brian DeLeonardo,2932,0,0,0,2932
+Carroll,013-001,State's Attorney,,BOT,Other Write-Ins,59,0,0,0,59
+Carroll,013-001,Clerk Circuit Court,,REP,Heather DeWees,2357,0,0,0,2357
+Carroll,013-001,Clerk Circuit Court,,DEM,Terrie Connolly,1120,0,0,0,1120
+Carroll,013-001,Clerk Circuit Court,,BOT,Other Write-Ins,3,0,0,0,3
+Carroll,013-001,Register of Wills,,REP,Paul G. Zimmermann,2933,0,0,0,2933
+Carroll,013-001,Register of Wills,,BOT,Other Write-Ins,45,0,0,0,45
+Carroll,013-001,Judge Orphans Court,,REP,Margaret Peggy Bair,2195,0,0,0,2195
+Carroll,013-001,Judge Orphans Court,,REP,"Charles M. Coles, Jr.",1947,0,0,0,1947
+Carroll,013-001,Judge Orphans Court,,REP,"Donald Sealing, II",1932,0,0,0,1932
+Carroll,013-001,Judge Orphans Court,,DEM,Charles E. Harrison,1011,0,0,0,1011
+Carroll,013-001,Judge Orphans Court,,DEM,Frank Henry Rammes,886,0,0,0,886
+Carroll,013-001,Judge Orphans Court,,DEM,Anita Riley,1107,0,0,0,1107
+Carroll,013-001,Judge Orphans Court,,BOT,Other Write-Ins,3,0,0,0,3
+Carroll,013-001,Sheriff,,REP,Jim DeWees,2922,0,0,0,2922
+Carroll,013-001,Sheriff,,BOT,Other Write-Ins,62,0,0,0,62
+Carroll,013-001,Board of Education,,NON,Tara Battaglia,1207,0,0,0,1207
+Carroll,013-001,Board of Education,,NON,Patricia Ann Dorsey,1802,0,0,0,1802
+Carroll,013-001,Board of Education,,NON,Doug Howard,1019,0,0,0,1019
+Carroll,013-001,Board of Education,,NON,Kenneth A. Kiler,976,0,0,0,976
+Carroll,013-001,Board of Education,,NON,Mary Kowalski,1151,0,0,0,1151
+Carroll,013-001,Board of Education,,NON,Bob Lord,1014,0,0,0,1014
+Carroll,013-001,Board of Education,,NON,Other Write-Ins,37,0,0,0,37
+Carroll,014-001,Governor / Lt. Governor,,REP,Larry Hogan,1179,0,0,0,1179
+Carroll,014-001,Governor / Lt. Governor,,DEM,Ben Jealous,203,0,0,0,203
+Carroll,014-001,Governor / Lt. Governor,,LIB,Shawn Quinn,11,0,0,0,11
+Carroll,014-001,Governor / Lt. Governor,,GRN,Ian Schlakman,2,0,0,0,2
+Carroll,014-001,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,014-001,Comptroller,,REP,Anjali Reed Phukan,678,0,0,0,678
+Carroll,014-001,Comptroller,,DEM,Peter Franchot,674,0,0,0,674
+Carroll,014-001,Comptroller,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,014-001,Attorney General,,REP,Craig Wolf,884,0,0,0,884
+Carroll,014-001,Attorney General,,DEM,Brian E. Frosh,486,0,0,0,486
+Carroll,014-001,Attorney General,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,014-001,U.S. Senator,,REP,Tony Campbell,804,0,0,0,804
+Carroll,014-001,U.S. Senator,,DEM,Ben Cardin,480,0,0,0,480
+Carroll,014-001,U.S. Senator,,LIB,Arvin Vohra,20,0,0,0,20
+Carroll,014-001,U.S. Senator,,UNF,Neal Simon,82,0,0,0,82
+Carroll,014-001,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Carroll,014-001,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Carroll,014-001,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Carroll,014-001,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,014-001,Representative in Congress,8,REP,John Walsh,887,0,0,0,887
+Carroll,014-001,Representative in Congress,8,DEM,Jamie Raskin,440,0,0,0,440
+Carroll,014-001,Representative in Congress,8,LIB,Jasen Wunder,42,0,0,0,42
+Carroll,014-001,Representative in Congress,8,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,014-001,State Senator,5,REP,Justin Ready,952,0,0,0,952
+Carroll,014-001,State Senator,5,DEM,Jamie O'Marr,415,0,0,0,415
+Carroll,014-001,State Senator,5,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,014-001,House of Delegates,5,REP,Susan Krebs,954,0,0,0,954
+Carroll,014-001,House of Delegates,5,REP,April Rose,819,0,0,0,819
+Carroll,014-001,House of Delegates,5,REP,Haven Shoemaker,742,0,0,0,742
+Carroll,014-001,House of Delegates,5,DEM,Emily Shank,469,0,0,0,469
+Carroll,014-001,House of Delegates,5,BOT,Other Write-Ins,5,0,0,0,5
+Carroll,014-001,County Commissioner,5,REP,Ed Rothstein,1146,0,0,0,1146
+Carroll,014-001,County Commissioner,5,BOT,Other Write-Ins,17,0,0,0,17
+Carroll,014-001,Judge of the Circuit Court,5,BOT,Maria L. Oesterreicher,661,0,0,0,661
+Carroll,014-001,Judge of the Circuit Court,5,BOT,Richard R. Titus,454,0,0,0,454
+Carroll,014-001,Judge of the Circuit Court,5,BOT,Other Write-Ins,8,0,0,0,8
+Carroll,014-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,961,0,0,0,961
+Carroll,014-001,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,166,0,0,0,166
+Carroll,014-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,961,0,0,0,961
+Carroll,014-001,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,151,0,0,0,151
+Carroll,014-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,943,0,0,0,943
+Carroll,014-001,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,148,0,0,0,148
+Carroll,014-001,State's Attorney,,REP,Brian DeLeonardo,1119,0,0,0,1119
+Carroll,014-001,State's Attorney,,BOT,Other Write-Ins,17,0,0,0,17
+Carroll,014-001,Clerk Circuit Court,,REP,Heather DeWees,914,0,0,0,914
+Carroll,014-001,Clerk Circuit Court,,DEM,Terrie Connolly,416,0,0,0,416
+Carroll,014-001,Clerk Circuit Court,,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,014-001,Register of Wills,,REP,Paul G. Zimmermann,1123,0,0,0,1123
+Carroll,014-001,Register of Wills,,BOT,Other Write-Ins,12,0,0,0,12
+Carroll,014-001,Judge Orphans Court,,REP,Margaret Peggy Bair,836,0,0,0,836
+Carroll,014-001,Judge Orphans Court,,REP,"Charles M. Coles, Jr.",732,0,0,0,732
+Carroll,014-001,Judge Orphans Court,,REP,"Donald Sealing, II",716,0,0,0,716
+Carroll,014-001,Judge Orphans Court,,DEM,Charles E. Harrison,394,0,0,0,394
+Carroll,014-001,Judge Orphans Court,,DEM,Frank Henry Rammes,277,0,0,0,277
+Carroll,014-001,Judge Orphans Court,,DEM,Anita Riley,376,0,0,0,376
+Carroll,014-001,Judge Orphans Court,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,014-001,Sheriff,,REP,Jim DeWees,1112,0,0,0,1112
+Carroll,014-001,Sheriff,,BOT,Other Write-Ins,15,0,0,0,15
+Carroll,014-001,Board of Education,,NON,Tara Battaglia,485,0,0,0,485
+Carroll,014-001,Board of Education,,NON,Patricia Ann Dorsey,627,0,0,0,627
+Carroll,014-001,Board of Education,,NON,Doug Howard,483,0,0,0,483
+Carroll,014-001,Board of Education,,NON,Kenneth A. Kiler,361,0,0,0,361
+Carroll,014-001,Board of Education,,NON,Mary Kowalski,409,0,0,0,409
+Carroll,014-001,Board of Education,,NON,Bob Lord,347,0,0,0,347
+Carroll,014-001,Board of Education,,NON,Other Write-Ins,8,0,0,0,8
+Carroll,014-002,Governor / Lt. Governor,,REP,Larry Hogan,2097,0,0,0,2097
+Carroll,014-002,Governor / Lt. Governor,,DEM,Ben Jealous,307,0,0,0,307
+Carroll,014-002,Governor / Lt. Governor,,LIB,Shawn Quinn,24,0,0,0,24
+Carroll,014-002,Governor / Lt. Governor,,GRN,Ian Schlakman,4,0,0,0,4
+Carroll,014-002,Governor / Lt. Governor,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,014-002,Comptroller,,REP,Anjali Reed Phukan,1269,0,0,0,1269
+Carroll,014-002,Comptroller,,DEM,Peter Franchot,1092,0,0,0,1092
+Carroll,014-002,Comptroller,,BOT,Other Write-Ins,3,0,0,0,3
+Carroll,014-002,Attorney General,,REP,Craig Wolf,1685,0,0,0,1685
+Carroll,014-002,Attorney General,,DEM,Brian E. Frosh,719,0,0,0,719
+Carroll,014-002,Attorney General,,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,014-002,U.S. Senator,,REP,Tony Campbell,1494,0,0,0,1494
+Carroll,014-002,U.S. Senator,,DEM,Ben Cardin,709,0,0,0,709
+Carroll,014-002,U.S. Senator,,LIB,Arvin Vohra,35,0,0,0,35
+Carroll,014-002,U.S. Senator,,UNF,Neal Simon,180,0,0,0,180
+Carroll,014-002,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Carroll,014-002,U.S. Senator,,UNF,Michael B. Puskar,2,0,0,0,2
+Carroll,014-002,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Carroll,014-002,U.S. Senator,,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,014-002,Representative in Congress,8,REP,John Walsh,1643,0,0,0,1643
+Carroll,014-002,Representative in Congress,8,DEM,Jamie Raskin,666,0,0,0,666
+Carroll,014-002,Representative in Congress,8,LIB,Jasen Wunder,73,0,0,0,73
+Carroll,014-002,Representative in Congress,8,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,014-002,State Senator,9,REP,Gail H. Bates,1704,0,0,0,1704
+Carroll,014-002,State Senator,9,DEM,Katie Fry Hester,677,0,0,0,677
+Carroll,014-002,State Senator,9,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,014-002,House of Delegates,09A,REP,Trent Kittleman,1667,0,0,0,1667
+Carroll,014-002,House of Delegates,09A,REP,Warren E. Miller,1457,0,0,0,1457
+Carroll,014-002,House of Delegates,09A,DEM,Steven M. Bolen,562,0,0,0,562
+Carroll,014-002,House of Delegates,09A,DEM,Natalie Ziegler,638,0,0,0,638
+Carroll,014-002,House of Delegates,09A,BOT,Other Write-Ins,8,0,0,0,8
+Carroll,014-002,County Commissioner,4,REP,Christopher Eric Bouchat,1640,0,0,0,1640
+Carroll,014-002,County Commissioner,4,DEM,Paul Johnson,707,0,0,0,707
+Carroll,014-002,County Commissioner,4,BOT,Other Write-Ins,5,0,0,0,5
+Carroll,014-002,Judge of the Circuit Court,5,BOT,Maria L. Oesterreicher,1099,0,0,0,1099
+Carroll,014-002,Judge of the Circuit Court,5,BOT,Richard R. Titus,914,0,0,0,914
+Carroll,014-002,Judge of the Circuit Court,5,BOT,Other Write-Ins,7,0,0,0,7
+Carroll,014-002,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,1663,0,0,0,1663
+Carroll,014-002,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,311,0,0,0,311
+Carroll,014-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,1620,0,0,0,1620
+Carroll,014-002,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,335,0,0,0,335
+Carroll,014-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,1618,0,0,0,1618
+Carroll,014-002,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,309,0,0,0,309
+Carroll,014-002,State's Attorney,,REP,Brian DeLeonardo,2052,0,0,0,2052
+Carroll,014-002,State's Attorney,,BOT,Other Write-Ins,23,0,0,0,23
+Carroll,014-002,Clerk Circuit Court,,REP,Heather DeWees,1641,0,0,0,1641
+Carroll,014-002,Clerk Circuit Court,,DEM,Terrie Connolly,671,0,0,0,671
+Carroll,014-002,Clerk Circuit Court,,BOT,Other Write-Ins,4,0,0,0,4
+Carroll,014-002,Register of Wills,,REP,Paul G. Zimmermann,2028,0,0,0,2028
+Carroll,014-002,Register of Wills,,BOT,Other Write-Ins,17,0,0,0,17
+Carroll,014-002,Judge Orphans Court,,REP,Margaret Peggy Bair,1556,0,0,0,1556
+Carroll,014-002,Judge Orphans Court,,REP,"Charles M. Coles, Jr.",1349,0,0,0,1349
+Carroll,014-002,Judge Orphans Court,,REP,"Donald Sealing, II",1359,0,0,0,1359
+Carroll,014-002,Judge Orphans Court,,DEM,Charles E. Harrison,594,0,0,0,594
+Carroll,014-002,Judge Orphans Court,,DEM,Frank Henry Rammes,453,0,0,0,453
+Carroll,014-002,Judge Orphans Court,,DEM,Anita Riley,642,0,0,0,642
+Carroll,014-002,Judge Orphans Court,,BOT,Other Write-Ins,3,0,0,0,3
+Carroll,014-002,Sheriff,,REP,Jim DeWees,1993,0,0,0,1993
+Carroll,014-002,Sheriff,,BOT,Other Write-Ins,26,0,0,0,26
+Carroll,014-002,Board of Education,,NON,Tara Battaglia,863,0,0,0,863
+Carroll,014-002,Board of Education,,NON,Patricia Ann Dorsey,1144,0,0,0,1144
+Carroll,014-002,Board of Education,,NON,Doug Howard,782,0,0,0,782
+Carroll,014-002,Board of Education,,NON,Kenneth A. Kiler,616,0,0,0,616
+Carroll,014-002,Board of Education,,NON,Mary Kowalski,751,0,0,0,751
+Carroll,014-002,Board of Education,,NON,Bob Lord,666,0,0,0,666
+Carroll,014-002,Board of Education,,NON,Other Write-Ins,18,0,0,0,18
+Carroll,014-003,Governor / Lt. Governor,,REP,Larry Hogan,306,0,0,0,306
+Carroll,014-003,Governor / Lt. Governor,,DEM,Ben Jealous,44,0,0,0,44
+Carroll,014-003,Governor / Lt. Governor,,LIB,Shawn Quinn,4,0,0,0,4
+Carroll,014-003,Governor / Lt. Governor,,GRN,Ian Schlakman,2,0,0,0,2
+Carroll,014-003,Governor / Lt. Governor,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,014-003,Comptroller,,REP,Anjali Reed Phukan,206,0,0,0,206
+Carroll,014-003,Comptroller,,DEM,Peter Franchot,139,0,0,0,139
+Carroll,014-003,Comptroller,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,014-003,Attorney General,,REP,Craig Wolf,250,0,0,0,250
+Carroll,014-003,Attorney General,,DEM,Brian E. Frosh,96,0,0,0,96
+Carroll,014-003,Attorney General,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,014-003,U.S. Senator,,REP,Tony Campbell,230,0,0,0,230
+Carroll,014-003,U.S. Senator,,DEM,Ben Cardin,97,0,0,0,97
+Carroll,014-003,U.S. Senator,,LIB,Arvin Vohra,6,0,0,0,6
+Carroll,014-003,U.S. Senator,,UNF,Neal Simon,18,0,0,0,18
+Carroll,014-003,U.S. Senator,,DEM,Lih Young,0,0,0,0,0
+Carroll,014-003,U.S. Senator,,UNF,Michael B. Puskar,0,0,0,0,0
+Carroll,014-003,U.S. Senator,,UNF,Edward Shlikas,0,0,0,0,0
+Carroll,014-003,U.S. Senator,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,014-003,Representative in Congress,8,REP,John Walsh,241,0,0,0,241
+Carroll,014-003,Representative in Congress,8,DEM,Jamie Raskin,90,0,0,0,90
+Carroll,014-003,Representative in Congress,8,LIB,Jasen Wunder,13,0,0,0,13
+Carroll,014-003,Representative in Congress,8,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,014-003,State Senator,5,REP,Justin Ready,255,0,0,0,255
+Carroll,014-003,State Senator,5,DEM,Jamie O'Marr,87,0,0,0,87
+Carroll,014-003,State Senator,5,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,014-003,House of Delegates,5,REP,Susan Krebs,270,0,0,0,270
+Carroll,014-003,House of Delegates,5,REP,April Rose,210,0,0,0,210
+Carroll,014-003,House of Delegates,5,REP,Haven Shoemaker,186,0,0,0,186
+Carroll,014-003,House of Delegates,5,DEM,Emily Shank,97,0,0,0,97
+Carroll,014-003,House of Delegates,5,BOT,Other Write-Ins,6,0,0,0,6
+Carroll,014-003,County Commissioner,4,REP,Christopher Eric Bouchat,250,0,0,0,250
+Carroll,014-003,County Commissioner,4,DEM,Paul Johnson,94,0,0,0,94
+Carroll,014-003,County Commissioner,4,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,014-003,Judge of the Circuit Court,5,BOT,Maria L. Oesterreicher,171,0,0,0,171
+Carroll,014-003,Judge of the Circuit Court,5,BOT,Richard R. Titus,106,0,0,0,106
+Carroll,014-003,Judge of the Circuit Court,5,BOT,Other Write-Ins,1,0,0,0,1
+Carroll,014-003,Judge Court of Appeals,3,BOT,Joseph M. Getty - Yes,220,0,0,0,220
+Carroll,014-003,Judge Court of Appeals,3,BOT,Joseph M. Getty - No,48,0,0,0,48
+Carroll,014-003,Judge Special Appeals At Large,,BOT,Donald E. Beachley - Yes,220,0,0,0,220
+Carroll,014-003,Judge Special Appeals At Large,,BOT,Donald E. Beachley - No,48,0,0,0,48
+Carroll,014-003,Judge Special Appeals At Large,,BOT,Matthew J. Fader - Yes,222,0,0,0,222
+Carroll,014-003,Judge Special Appeals At Large,,BOT,Matthew J. Fader - No,42,0,0,0,42
+Carroll,014-003,State's Attorney,,REP,Brian DeLeonardo,297,0,0,0,297
+Carroll,014-003,State's Attorney,,BOT,Other Write-Ins,3,0,0,0,3
+Carroll,014-003,Clerk Circuit Court,,REP,Heather DeWees,249,0,0,0,249
+Carroll,014-003,Clerk Circuit Court,,DEM,Terrie Connolly,88,0,0,0,88
+Carroll,014-003,Clerk Circuit Court,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,014-003,Register of Wills,,REP,Paul G. Zimmermann,295,0,0,0,295
+Carroll,014-003,Register of Wills,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,014-003,Judge Orphans Court,,REP,Margaret Peggy Bair,212,0,0,0,212
+Carroll,014-003,Judge Orphans Court,,REP,"Charles M. Coles, Jr.",197,0,0,0,197
+Carroll,014-003,Judge Orphans Court,,REP,"Donald Sealing, II",189,0,0,0,189
+Carroll,014-003,Judge Orphans Court,,DEM,Charles E. Harrison,86,0,0,0,86
+Carroll,014-003,Judge Orphans Court,,DEM,Frank Henry Rammes,67,0,0,0,67
+Carroll,014-003,Judge Orphans Court,,DEM,Anita Riley,81,0,0,0,81
+Carroll,014-003,Judge Orphans Court,,BOT,Other Write-Ins,0,0,0,0,0
+Carroll,014-003,Sheriff,,REP,Jim DeWees,303,0,0,0,303
+Carroll,014-003,Sheriff,,BOT,Other Write-Ins,2,0,0,0,2
+Carroll,014-003,Board of Education,,NON,Tara Battaglia,117,0,0,0,117
+Carroll,014-003,Board of Education,,NON,Patricia Ann Dorsey,158,0,0,0,158
+Carroll,014-003,Board of Education,,NON,Doug Howard,108,0,0,0,108
+Carroll,014-003,Board of Education,,NON,Kenneth A. Kiler,88,0,0,0,88
+Carroll,014-003,Board of Education,,NON,Mary Kowalski,104,0,0,0,104
+Carroll,014-003,Board of Education,,NON,Bob Lord,95,0,0,0,95
+Carroll,014-003,Board of Education,,NON,Other Write-Ins,6,0,0,0,6
+Carroll,001-001,Ballot Question 1,,,Yes,1261,0,0,0,1261
+Carroll,001-001,Ballot Question 1,,,No,215,0,0,0,215
+Carroll,001-001,Ballot Question 2,,,Yes,639,0,0,0,639
+Carroll,001-001,Ballot Question 2,,,No,875,0,0,0,875
+Carroll,001-002,Ballot Question 1,,,Yes,925,0,0,0,925
+Carroll,001-002,Ballot Question 1,,,No,139,0,0,0,139
+Carroll,001-002,Ballot Question 2,,,Yes,514,0,0,0,514
+Carroll,001-002,Ballot Question 2,,,No,564,0,0,0,564
+Carroll,002-001,Ballot Question 1,,,Yes,573,0,0,0,573
+Carroll,002-001,Ballot Question 1,,,No,94,0,0,0,94
+Carroll,002-001,Ballot Question 2,,,Yes,279,0,0,0,279
+Carroll,002-001,Ballot Question 2,,,No,397,0,0,0,397
+Carroll,002-002,Ballot Question 1,,,Yes,677,0,0,0,677
+Carroll,002-002,Ballot Question 1,,,No,144,0,0,0,144
+Carroll,002-002,Ballot Question 2,,,Yes,327,0,0,0,327
+Carroll,002-002,Ballot Question 2,,,No,515,0,0,0,515
+Carroll,003-001,Ballot Question 1,,,Yes,1334,0,0,0,1334
+Carroll,003-001,Ballot Question 1,,,No,234,0,0,0,234
+Carroll,003-001,Ballot Question 2,,,Yes,640,0,0,0,640
+Carroll,003-001,Ballot Question 2,,,No,947,0,0,0,947
+Carroll,004-001,Ballot Question 1,,,Yes,2114,0,0,0,2114
+Carroll,004-001,Ballot Question 1,,,No,364,0,0,0,364
+Carroll,004-001,Ballot Question 2,,,Yes,1087,0,0,0,1087
+Carroll,004-001,Ballot Question 2,,,No,1421,0,0,0,1421
+Carroll,004-002,Ballot Question 1,,,Yes,870,0,0,0,870
+Carroll,004-002,Ballot Question 1,,,No,186,0,0,0,186
+Carroll,004-002,Ballot Question 2,,,Yes,463,0,0,0,463
+Carroll,004-002,Ballot Question 2,,,No,602,0,0,0,602
+Carroll,004-003,Ballot Question 1,,,Yes,1681,0,0,0,1681
+Carroll,004-003,Ballot Question 1,,,No,319,0,0,0,319
+Carroll,004-003,Ballot Question 2,,,Yes,858,0,0,0,858
+Carroll,004-003,Ballot Question 2,,,No,1189,0,0,0,1189
+Carroll,005-001,Ballot Question 1,,,Yes,1299,0,0,0,1299
+Carroll,005-001,Ballot Question 1,,,No,151,0,0,0,151
+Carroll,005-001,Ballot Question 2,,,Yes,808,0,0,0,808
+Carroll,005-001,Ballot Question 2,,,No,659,0,0,0,659
+Carroll,005-002,Ballot Question 1,,,Yes,2057,0,0,0,2057
+Carroll,005-002,Ballot Question 1,,,No,246,0,0,0,246
+Carroll,005-002,Ballot Question 2,,,Yes,1135,0,0,0,1135
+Carroll,005-002,Ballot Question 2,,,No,1192,0,0,0,1192
+Carroll,005-003,Ballot Question 1,,,Yes,1107,0,0,0,1107
+Carroll,005-003,Ballot Question 1,,,No,173,0,0,0,173
+Carroll,005-003,Ballot Question 2,,,Yes,598,0,0,0,598
+Carroll,005-003,Ballot Question 2,,,No,692,0,0,0,692
+Carroll,005-004,Ballot Question 1,,,Yes,3060,0,0,0,3060
+Carroll,005-004,Ballot Question 1,,,No,419,0,0,0,419
+Carroll,005-004,Ballot Question 2,,,Yes,1822,0,0,0,1822
+Carroll,005-004,Ballot Question 2,,,No,1683,0,0,0,1683
+Carroll,005-005,Ballot Question 1,,,Yes,1129,0,0,0,1129
+Carroll,005-005,Ballot Question 1,,,No,134,0,0,0,134
+Carroll,005-005,Ballot Question 2,,,Yes,671,0,0,0,671
+Carroll,005-005,Ballot Question 2,,,No,602,0,0,0,602
+Carroll,005-006,Ballot Question 1,,,Yes,217,0,0,0,217
+Carroll,005-006,Ballot Question 1,,,No,57,0,0,0,57
+Carroll,005-006,Ballot Question 2,,,Yes,134,0,0,0,134
+Carroll,005-006,Ballot Question 2,,,No,146,0,0,0,146
+Carroll,006-001,Ballot Question 1,,,Yes,2038,0,0,0,2038
+Carroll,006-001,Ballot Question 1,,,No,370,0,0,0,370
+Carroll,006-001,Ballot Question 2,,,Yes,1011,0,0,0,1011
+Carroll,006-001,Ballot Question 2,,,No,1446,0,0,0,1446
+Carroll,006-002,Ballot Question 1,,,Yes,1807,0,0,0,1807
+Carroll,006-002,Ballot Question 1,,,No,284,0,0,0,284
+Carroll,006-002,Ballot Question 2,,,Yes,933,0,0,0,933
+Carroll,006-002,Ballot Question 2,,,No,1181,0,0,0,1181
+Carroll,007-001,Ballot Question 1,,,Yes,582,0,0,0,582
+Carroll,007-001,Ballot Question 1,,,No,69,0,0,0,69
+Carroll,007-001,Ballot Question 2,,,Yes,366,0,0,0,366
+Carroll,007-001,Ballot Question 2,,,No,291,0,0,0,291
+Carroll,007-002,Ballot Question 1,,,Yes,1080,0,0,0,1080
+Carroll,007-002,Ballot Question 1,,,No,144,0,0,0,144
+Carroll,007-002,Ballot Question 2,,,Yes,610,0,0,0,610
+Carroll,007-002,Ballot Question 2,,,No,627,0,0,0,627
+Carroll,007-003,Ballot Question 1,,,Yes,835,0,0,0,835
+Carroll,007-003,Ballot Question 1,,,No,123,0,0,0,123
+Carroll,007-003,Ballot Question 2,,,Yes,566,0,0,0,566
+Carroll,007-003,Ballot Question 2,,,No,403,0,0,0,403
+Carroll,007-004,Ballot Question 1,,,Yes,1897,0,0,0,1897
+Carroll,007-004,Ballot Question 1,,,No,291,0,0,0,291
+Carroll,007-004,Ballot Question 2,,,Yes,1132,0,0,0,1132
+Carroll,007-004,Ballot Question 2,,,No,1086,0,0,0,1086
+Carroll,007-005,Ballot Question 1,,,Yes,369,0,0,0,369
+Carroll,007-005,Ballot Question 1,,,No,54,0,0,0,54
+Carroll,007-005,Ballot Question 2,,,Yes,185,0,0,0,185
+Carroll,007-005,Ballot Question 2,,,No,241,0,0,0,241
+Carroll,007-006,Ballot Question 1,,,Yes,772,0,0,0,772
+Carroll,007-006,Ballot Question 1,,,No,102,0,0,0,102
+Carroll,007-006,Ballot Question 2,,,Yes,408,0,0,0,408
+Carroll,007-006,Ballot Question 2,,,No,483,0,0,0,483
+Carroll,007-007,Ballot Question 1,,,Yes,1894,0,0,0,1894
+Carroll,007-007,Ballot Question 1,,,No,245,0,0,0,245
+Carroll,007-007,Ballot Question 2,,,Yes,1134,0,0,0,1134
+Carroll,007-007,Ballot Question 2,,,No,1025,0,0,0,1025
+Carroll,007-008,Ballot Question 1,,,Yes,728,0,0,0,728
+Carroll,007-008,Ballot Question 1,,,No,90,0,0,0,90
+Carroll,007-008,Ballot Question 2,,,Yes,356,0,0,0,356
+Carroll,007-008,Ballot Question 2,,,No,467,0,0,0,467
+Carroll,008-001,Ballot Question 1,,,Yes,1729,0,0,0,1729
+Carroll,008-001,Ballot Question 1,,,No,288,0,0,0,288
+Carroll,008-001,Ballot Question 2,,,Yes,855,0,0,0,855
+Carroll,008-001,Ballot Question 2,,,No,1177,0,0,0,1177
+Carroll,008-002,Ballot Question 1,,,Yes,1286,0,0,0,1286
+Carroll,008-002,Ballot Question 1,,,No,210,0,0,0,210
+Carroll,008-002,Ballot Question 2,,,Yes,633,0,0,0,633
+Carroll,008-002,Ballot Question 2,,,No,881,0,0,0,881
+Carroll,008-003,Ballot Question 1,,,Yes,1063,0,0,0,1063
+Carroll,008-003,Ballot Question 1,,,No,147,0,0,0,147
+Carroll,008-003,Ballot Question 2,,,Yes,578,0,0,0,578
+Carroll,008-003,Ballot Question 2,,,No,637,0,0,0,637
+Carroll,009-001,Ballot Question 1,,,Yes,1304,0,0,0,1304
+Carroll,009-001,Ballot Question 1,,,No,233,0,0,0,233
+Carroll,009-001,Ballot Question 2,,,Yes,647,0,0,0,647
+Carroll,009-001,Ballot Question 2,,,No,902,0,0,0,902
+Carroll,009-002,Ballot Question 1,,,Yes,636,0,0,0,636
+Carroll,009-002,Ballot Question 1,,,No,99,0,0,0,99
+Carroll,009-002,Ballot Question 2,,,Yes,304,0,0,0,304
+Carroll,009-002,Ballot Question 2,,,No,445,0,0,0,445
+Carroll,010-001,Ballot Question 1,,,Yes,366,0,0,0,366
+Carroll,010-001,Ballot Question 1,,,No,71,0,0,0,71
+Carroll,010-001,Ballot Question 2,,,Yes,174,0,0,0,174
+Carroll,010-001,Ballot Question 2,,,No,273,0,0,0,273
+Carroll,011-001,Ballot Question 1,,,Yes,934,0,0,0,934
+Carroll,011-001,Ballot Question 1,,,No,175,0,0,0,175
+Carroll,011-001,Ballot Question 2,,,Yes,508,0,0,0,508
+Carroll,011-001,Ballot Question 2,,,No,620,0,0,0,620
+Carroll,012-001,Ballot Question 1,,,Yes,353,0,0,0,353
+Carroll,012-001,Ballot Question 1,,,No,60,0,0,0,60
+Carroll,012-001,Ballot Question 2,,,Yes,195,0,0,0,195
+Carroll,012-001,Ballot Question 2,,,No,222,0,0,0,222
+Carroll,013-001,Ballot Question 1,,,Yes,2936,0,0,0,2936
+Carroll,013-001,Ballot Question 1,,,No,491,0,0,0,491
+Carroll,013-001,Ballot Question 2,,,Yes,1648,0,0,0,1648
+Carroll,013-001,Ballot Question 2,,,No,1816,0,0,0,1816
+Carroll,014-001,Ballot Question 1,,,Yes,1131,0,0,0,1131
+Carroll,014-001,Ballot Question 1,,,No,182,0,0,0,182
+Carroll,014-001,Ballot Question 2,,,Yes,605,0,0,0,605
+Carroll,014-001,Ballot Question 2,,,No,713,0,0,0,713
+Carroll,014-002,Ballot Question 1,,,Yes,1920,0,0,0,1920
+Carroll,014-002,Ballot Question 1,,,No,381,0,0,0,381
+Carroll,014-002,Ballot Question 2,,,Yes,977,0,0,0,977
+Carroll,014-002,Ballot Question 2,,,No,1362,0,0,0,1362
+Carroll,014-003,Ballot Question 1,,,Yes,280,0,0,0,280
+Carroll,014-003,Ballot Question 1,,,No,44,0,0,0,44
+Carroll,014-003,Ballot Question 2,,,Yes,150,0,0,0,150
+Carroll,014-003,Ballot Question 2,,,No,177,0,0,0,177

@@ -1,0 +1,663 @@
+precinct,county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Talbot,001-001,President - Vice Pres,,REP,Donald J. Trump,1589,934,450,48,157
+Talbot,001-001,President - Vice Pres,,DEM,Joe Biden,2188,638,1377,64,109
+Talbot,001-001,President - Vice Pres,,LIB,Jo Jorgensen,31,11,12,3,5
+Talbot,001-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,14,7,6,0,1
+Talbot,001-001,President - Vice Pres,,BAR,Jerome M. Segal,5,5,0,0,0
+Talbot,001-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,OTH,Shawn Howard,1,0,1,0,0
+Talbot,001-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Talbot,001-001,President - Vice Pres,,BOT,Other Write-Ins,36,11,22,0,3
+Talbot,001-001,Representative in Congress,01,REP,Andy Harris,1800,1006,575,40,179
+Talbot,001-001,Representative in Congress,01,DEM,Mia Mason,1986,589,1246,59,92
+Talbot,001-001,Representative in Congress,01,BOT,Other Write-Ins,8,0,8,0,0
+Talbot,001-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,2859,1219,1360,70,210
+Talbot,001-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,414,184,172,15,43
+Talbot,001-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,2780,1175,1319,70,216
+Talbot,001-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,374,180,146,13,35
+Talbot,001-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,2961,1262,1424,72,203
+Talbot,001-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,385,172,146,15,52
+Talbot,001-001,Board of Education,002,NON,Candace Henry,615,248,298,11,58
+Talbot,001-001,Board of Education,002,NON,Other Write-Ins,6,3,2,0,1
+Talbot,001-001,Board of Education,005,NON,Susan Delean-Botkin,313,139,129,7,38
+Talbot,001-001,Board of Education,005,NON,Other Write-Ins,5,3,1,0,1
+Talbot,001-001,Board of Education,006,NON,Mary E. Wheeler,620,246,318,12,44
+Talbot,001-001,Board of Education,006,NON,Other Write-Ins,7,4,3,0,0
+Talbot,001-002,President - Vice Pres,,REP,Donald J. Trump,1748,1087,393,22,246
+Talbot,001-002,President - Vice Pres,,DEM,Joe Biden,2328,868,1258,52,150
+Talbot,001-002,President - Vice Pres,,LIB,Jo Jorgensen,50,23,14,1,12
+Talbot,001-002,President - Vice Pres,,GRN,Howie Gresham Hawkins,16,11,4,0,1
+Talbot,001-002,President - Vice Pres,,BAR,Jerome M. Segal,7,4,2,0,1
+Talbot,001-002,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,OTH,Brian Carroll,3,0,3,0,0
+Talbot,001-002,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,OTH,Shawn Howard,2,2,0,0,0
+Talbot,001-002,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Talbot,001-002,President - Vice Pres,,BOT,Other Write-Ins,27,11,14,0,2
+Talbot,001-002,Representative in Congress,01,REP,Andy Harris,1939,1155,500,22,262
+Talbot,001-002,Representative in Congress,01,DEM,Mia Mason,2175,826,1160,54,135
+Talbot,001-002,Representative in Congress,01,BOT,Other Write-Ins,6,0,4,0,2
+Talbot,001-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,3014,1487,1176,56,295
+Talbot,001-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,489,244,173,8,64
+Talbot,001-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,2954,1453,1160,55,286
+Talbot,001-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,476,237,161,10,68
+Talbot,001-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,3116,1514,1248,58,296
+Talbot,001-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,452,233,151,7,61
+Talbot,001-002,Board of Education,002,NON,Candace Henry,989,442,440,16,91
+Talbot,001-002,Board of Education,002,NON,Other Write-Ins,7,3,3,0,1
+Talbot,001-002,Board of Education,005,NON,Susan Delean-Botkin,49,30,13,6,0
+Talbot,001-002,Board of Education,005,NON,Other Write-Ins,4,1,2,0,1
+Talbot,001-003,President - Vice Pres,,REP,Donald J. Trump,911,606,136,24,145
+Talbot,001-003,President - Vice Pres,,DEM,Joe Biden,1214,522,548,36,108
+Talbot,001-003,President - Vice Pres,,LIB,Jo Jorgensen,39,23,9,0,7
+Talbot,001-003,President - Vice Pres,,GRN,Howie Gresham Hawkins,10,4,4,1,1
+Talbot,001-003,President - Vice Pres,,BAR,Jerome M. Segal,5,3,2,0,0
+Talbot,001-003,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Talbot,001-003,President - Vice Pres,,BOT,Other Write-Ins,11,3,7,0,1
+Talbot,001-003,Representative in Congress,01,REP,Andy Harris,982,643,166,26,147
+Talbot,001-003,Representative in Congress,01,DEM,Mia Mason,1147,493,521,29,104
+Talbot,001-003,Representative in Congress,01,BOT,Other Write-Ins,9,5,2,0,2
+Talbot,001-003,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,1549,858,464,42,185
+Talbot,001-003,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,301,156,98,6,41
+Talbot,001-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1527,849,467,38,173
+Talbot,001-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,286,141,88,7,50
+Talbot,001-003,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,1583,864,501,40,178
+Talbot,001-003,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,289,149,85,8,47
+Talbot,001-003,Board of Education,002,NON,Candace Henry,517,315,131,20,51
+Talbot,001-003,Board of Education,002,NON,Other Write-Ins,13,8,1,0,4
+Talbot,001-003,Board of Education,006,NON,Mary E. Wheeler,362,188,115,6,53
+Talbot,001-003,Board of Education,006,NON,Other Write-Ins,4,2,2,0,0
+Talbot,001-005,President - Vice Pres,,REP,Donald J. Trump,1414,906,285,25,198
+Talbot,001-005,President - Vice Pres,,DEM,Joe Biden,1014,371,568,30,45
+Talbot,001-005,President - Vice Pres,,LIB,Jo Jorgensen,29,14,12,0,3
+Talbot,001-005,President - Vice Pres,,GRN,Howie Gresham Hawkins,12,8,1,0,3
+Talbot,001-005,President - Vice Pres,,BAR,Jerome M. Segal,2,1,0,0,1
+Talbot,001-005,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,OTH,Todd Cella,1,0,1,0,0
+Talbot,001-005,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Talbot,001-005,President - Vice Pres,,BOT,Other Write-Ins,11,6,4,0,1
+Talbot,001-005,Representative in Congress,01,REP,Andy Harris,1491,936,333,23,199
+Talbot,001-005,Representative in Congress,01,DEM,Mia Mason,944,353,512,29,50
+Talbot,001-005,Representative in Congress,01,BOT,Other Write-Ins,5,1,3,0,1
+Talbot,001-005,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,1756,966,581,34,175
+Talbot,001-005,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,325,170,100,10,45
+Talbot,001-005,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1764,964,583,32,185
+Talbot,001-005,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,275,149,83,11,32
+Talbot,001-005,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,1836,983,639,36,178
+Talbot,001-005,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,291,166,76,8,41
+Talbot,001-005,Board of Education,002,NON,Candace Henry,545,308,147,15,75
+Talbot,001-005,Board of Education,002,NON,Other Write-Ins,11,8,2,0,1
+Talbot,001-005,Board of Education,006,NON,Mary E. Wheeler,975,498,387,15,75
+Talbot,001-005,Board of Education,006,NON,Other Write-Ins,20,11,8,0,1
+Talbot,002-001,President - Vice Pres,,REP,Donald J. Trump,765,346,167,16,236
+Talbot,002-001,President - Vice Pres,,DEM,Joe Biden,1095,269,694,26,106
+Talbot,002-001,President - Vice Pres,,LIB,Jo Jorgensen,18,6,10,0,2
+Talbot,002-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,4,1,2,0,1
+Talbot,002-001,President - Vice Pres,,BAR,Jerome M. Segal,2,0,0,0,2
+Talbot,002-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Talbot,002-001,President - Vice Pres,,BOT,Other Write-Ins,9,1,6,0,2
+Talbot,002-001,Representative in Congress,01,REP,Andy Harris,848,365,223,17,243
+Talbot,002-001,Representative in Congress,01,DEM,Mia Mason,1015,251,643,23,98
+Talbot,002-001,Representative in Congress,01,BOT,Other Write-Ins,2,1,0,1,0
+Talbot,002-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,1340,447,616,32,245
+Talbot,002-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,208,80,89,4,35
+Talbot,002-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1341,440,632,29,240
+Talbot,002-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,180,74,68,4,34
+Talbot,002-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,1400,465,659,31,245
+Talbot,002-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,180,68,70,3,39
+Talbot,002-001,Board of Education,006,NON,Mary E. Wheeler,116,40,53,6,17
+Talbot,002-001,Board of Education,006,NON,Other Write-Ins,3,1,1,0,1
+Talbot,002-002,President - Vice Pres,,REP,Donald J. Trump,254,114,68,3,69
+Talbot,002-002,President - Vice Pres,,DEM,Joe Biden,221,56,136,14,15
+Talbot,002-002,President - Vice Pres,,LIB,Jo Jorgensen,6,2,2,0,2
+Talbot,002-002,President - Vice Pres,,GRN,Howie Gresham Hawkins,2,2,0,0,0
+Talbot,002-002,President - Vice Pres,,BAR,Jerome M. Segal,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Talbot,002-002,President - Vice Pres,,BOT,Other Write-Ins,2,0,2,0,0
+Talbot,002-002,Representative in Congress,01,REP,Andy Harris,279,123,77,5,74
+Talbot,002-002,Representative in Congress,01,DEM,Mia Mason,199,49,128,12,10
+Talbot,002-002,Representative in Congress,01,BOT,Other Write-Ins,0,0,0,0,0
+Talbot,002-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,319,113,136,13,57
+Talbot,002-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,67,24,22,3,18
+Talbot,002-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,316,114,134,12,56
+Talbot,002-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,59,20,20,2,17
+Talbot,002-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,344,126,150,11,57
+Talbot,002-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,51,14,13,5,19
+Talbot,002-003,President - Vice Pres,,REP,Donald J. Trump,510,284,127,10,89
+Talbot,002-003,President - Vice Pres,,DEM,Joe Biden,429,121,268,8,32
+Talbot,002-003,President - Vice Pres,,LIB,Jo Jorgensen,17,5,3,0,9
+Talbot,002-003,President - Vice Pres,,GRN,Howie Gresham Hawkins,4,2,1,1,0
+Talbot,002-003,President - Vice Pres,,BAR,Jerome M. Segal,2,1,1,0,0
+Talbot,002-003,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Talbot,002-003,President - Vice Pres,,BOT,Other Write-Ins,5,1,4,0,0
+Talbot,002-003,Representative in Congress,01,REP,Andy Harris,536,291,138,10,97
+Talbot,002-003,Representative in Congress,01,DEM,Mia Mason,411,114,257,9,31
+Talbot,002-003,Representative in Congress,01,BOT,Other Write-Ins,3,0,3,0,0
+Talbot,002-003,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,651,287,267,13,84
+Talbot,002-003,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,126,61,37,0,28
+Talbot,002-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,652,290,262,12,88
+Talbot,002-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,115,56,37,1,21
+Talbot,002-003,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,698,303,298,13,84
+Talbot,002-003,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,103,48,29,1,25
+Talbot,002-003,Board of Education,006,NON,Mary E. Wheeler,732,329,284,13,106
+Talbot,002-003,Board of Education,006,NON,Other Write-Ins,12,6,5,0,1
+Talbot,003-001,President - Vice Pres,,REP,Donald J. Trump,1024,627,196,13,188
+Talbot,003-001,President - Vice Pres,,DEM,Joe Biden,723,250,391,15,67
+Talbot,003-001,President - Vice Pres,,LIB,Jo Jorgensen,23,10,5,0,8
+Talbot,003-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,6,4,0,0,2
+Talbot,003-001,President - Vice Pres,,BAR,Jerome M. Segal,6,4,2,0,0
+Talbot,003-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Talbot,003-001,President - Vice Pres,,BOT,Other Write-Ins,14,6,8,0,0
+Talbot,003-001,Representative in Congress,01,REP,Andy Harris,1096,651,234,11,200
+Talbot,003-001,Representative in Congress,01,DEM,Mia Mason,667,235,355,16,61
+Talbot,003-001,Representative in Congress,01,BOT,Other Write-Ins,3,1,2,0,0
+Talbot,003-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,1291,666,418,21,186
+Talbot,003-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,222,120,66,1,35
+Talbot,003-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1256,647,408,18,183
+Talbot,003-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,205,107,58,3,37
+Talbot,003-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,1316,681,444,17,174
+Talbot,003-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,216,107,59,5,45
+Talbot,003-001,Board of Education,005,NON,Susan Delean-Botkin,1349,681,443,21,204
+Talbot,003-001,Board of Education,005,NON,Other Write-Ins,44,16,21,0,7
+Talbot,003-003,President - Vice Pres,,REP,Donald J. Trump,352,201,97,2,52
+Talbot,003-003,President - Vice Pres,,DEM,Joe Biden,470,146,294,13,17
+Talbot,003-003,President - Vice Pres,,LIB,Jo Jorgensen,9,3,4,1,1
+Talbot,003-003,President - Vice Pres,,GRN,Howie Gresham Hawkins,4,1,2,0,1
+Talbot,003-003,President - Vice Pres,,BAR,Jerome M. Segal,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,OTH,Mark Charles,1,1,0,0,0
+Talbot,003-003,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Talbot,003-003,President - Vice Pres,,BOT,Other Write-Ins,9,1,6,0,2
+Talbot,003-003,Representative in Congress,01,REP,Andy Harris,406,206,136,8,56
+Talbot,003-003,Representative in Congress,01,DEM,Mia Mason,436,141,268,9,18
+Talbot,003-003,Representative in Congress,01,BOT,Other Write-Ins,1,0,1,0,0
+Talbot,003-003,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,670,294,304,13,59
+Talbot,003-003,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,66,28,26,3,9
+Talbot,003-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,623,274,283,13,53
+Talbot,003-003,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,74,30,28,3,13
+Talbot,003-003,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,671,284,315,14,58
+Talbot,003-003,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,76,32,31,3,10
+Talbot,003-003,Board of Education,005,NON,Susan Delean-Botkin,676,278,323,15,60
+Talbot,003-003,Board of Education,005,NON,Other Write-Ins,16,7,3,0,6
+Talbot,004-001,President - Vice Pres,,REP,Donald J. Trump,1738,1172,311,27,228
+Talbot,004-001,President - Vice Pres,,DEM,Joe Biden,785,316,400,14,55
+Talbot,004-001,President - Vice Pres,,LIB,Jo Jorgensen,34,20,5,2,7
+Talbot,004-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,9,2,3,0,4
+Talbot,004-001,President - Vice Pres,,BAR,Jerome M. Segal,4,1,1,0,2
+Talbot,004-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,OTH,Deborah Rouse,1,1,0,0,0
+Talbot,004-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Talbot,004-001,President - Vice Pres,,BOT,Other Write-Ins,11,4,6,0,1
+Talbot,004-001,Representative in Congress,01,REP,Andy Harris,1787,1178,342,28,239
+Talbot,004-001,Representative in Congress,01,DEM,Mia Mason,750,313,370,15,52
+Talbot,004-001,Representative in Congress,01,BOT,Other Write-Ins,3,1,2,0,0
+Talbot,004-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,1838,1059,532,28,219
+Talbot,004-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,365,225,98,6,36
+Talbot,004-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,1820,1053,516,31,220
+Talbot,004-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,343,214,95,2,32
+Talbot,004-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,1912,1105,560,30,217
+Talbot,004-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,327,204,85,5,33
+Talbot,005-001,President - Vice Pres,,REP,Donald J. Trump,280,110,54,5,111
+Talbot,005-001,President - Vice Pres,,DEM,Joe Biden,341,78,197,16,50
+Talbot,005-001,President - Vice Pres,,LIB,Jo Jorgensen,9,1,3,0,5
+Talbot,005-001,President - Vice Pres,,GRN,Howie Gresham Hawkins,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,BAR,Jerome M. Segal,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,OTH,Kanye West,2,1,0,0,1
+Talbot,005-001,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Talbot,005-001,President - Vice Pres,,BOT,Other Write-Ins,3,0,2,0,1
+Talbot,005-001,Representative in Congress,01,REP,Andy Harris,291,110,60,5,116
+Talbot,005-001,Representative in Congress,01,DEM,Mia Mason,337,78,194,15,50
+Talbot,005-001,Representative in Congress,01,BOT,Other Write-Ins,0,0,0,0,0
+Talbot,005-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,437,135,175,12,115
+Talbot,005-001,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,87,30,27,3,27
+Talbot,005-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,434,138,166,12,118
+Talbot,005-001,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,83,26,32,3,22
+Talbot,005-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,457,138,185,13,121
+Talbot,005-001,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,80,29,25,3,23
+Talbot,005-002,President - Vice Pres,,REP,Donald J. Trump,361,48,55,5,253
+Talbot,005-002,President - Vice Pres,,DEM,Joe Biden,254,49,140,9,56
+Talbot,005-002,President - Vice Pres,,LIB,Jo Jorgensen,9,1,5,0,3
+Talbot,005-002,President - Vice Pres,,GRN,Howie Gresham Hawkins,2,1,1,0,0
+Talbot,005-002,President - Vice Pres,,BAR,Jerome M. Segal,2,1,1,0,0
+Talbot,005-002,President - Vice Pres,,DEM,Sharon Wallace,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,OTH,Dennis Andrew Ball,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,OTH,Barbara Bellar,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,OTH,President Boddie,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,OTH,Mary Ruth Caro Simmons,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,OTH,Brian Carroll,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,OTH,Todd Cella,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,OTH,Mark Charles,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,OTH,Phil Collins,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,OTH,Roque Rocky De La Fuente,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,OTH,Ryan Ehrenreich,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,OTH,Randall Foltyniewkz,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,OTH,Tom Hoefling,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,OTH,Shawn Howard,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,OTH,Johnson Lee,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,OTH,Susan B. Lochocki,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,OTH,Brock Pierce,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,OTH,Deborah Rouse,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,OTH,Peter W. Sherrill,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,OTH,Jade Simmons,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,OTH,Kasey Wells,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,OTH,Kanye West,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,UNF,Gloria La Riva,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,UNF,Albert Raley,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,UNF,Benjamin Schwalb,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,UNF,Edward Shlikas,0,0,0,0,0
+Talbot,005-002,President - Vice Pres,,BOT,Other Write-Ins,6,0,6,0,0
+Talbot,005-002,Representative in Congress,01,REP,Andy Harris,383,53,63,6,261
+Talbot,005-002,Representative in Congress,01,DEM,Mia Mason,239,46,140,7,46
+Talbot,005-002,Representative in Congress,01,BOT,Other Write-Ins,0,0,0,0,0
+Talbot,005-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - Yes,405,78,120,7,200
+Talbot,005-002,Judge Court of Appeals,01,BOT,Brynja M. Booth - No,100,17,25,3,55
+Talbot,005-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - Yes,408,78,122,8,200
+Talbot,005-002,Judge Special Appeals At Large,,BOT,E. Gregory Wells - No,90,16,23,2,49
+Talbot,005-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - Yes,432,76,133,8,215
+Talbot,005-002,Judge Special Appeals,01,BOT,Christopher B. Kehoe - No,86,18,19,1,48
+Talbot,001-001,Ballot Question 1,,,Yes,2416,964,1207,79,166
+Talbot,001-001,Ballot Question 1,,,No,1053,518,427,18,90
+Talbot,001-001,Ballot Question 2,,,Yes,2202,944,998,76,184
+Talbot,001-001,Ballot Question 2,,,No,1388,572,713,23,80
+Talbot,001-001,Ballot Question A,,,Yes,1627,667,819,31,110
+Talbot,001-001,Ballot Question A,,,No,1829,809,835,34,151
+Talbot,001-001,Ballot Question B,,,Yes,2561,1074,1283,51,153
+Talbot,001-001,Ballot Question B,,,No,808,385,306,13,104
+Talbot,001-001,Ballot Question C,,,Yes,2395,997,1194,44,160
+Talbot,001-001,Ballot Question C,,,No,1033,472,438,22,101
+Talbot,001-001,Ballot Question D,,,Yes,2208,905,1119,43,141
+Talbot,001-001,Ballot Question D,,,No,1293,585,562,25,121
+Talbot,001-002,Ballot Question 1,,,Yes,2610,1223,1102,44,241
+Talbot,001-002,Ballot Question 1,,,No,1097,591,357,19,130
+Talbot,001-002,Ballot Question 2,,,Yes,2488,1236,936,44,272
+Talbot,001-002,Ballot Question 2,,,No,1387,637,615,25,110
+Talbot,001-002,Ballot Question A,,,Yes,1626,748,686,35,157
+Talbot,001-002,Ballot Question A,,,No,2105,1057,812,28,208
+Talbot,001-002,Ballot Question B,,,Yes,2695,1282,1143,36,234
+Talbot,001-002,Ballot Question B,,,No,938,505,281,23,129
+Talbot,001-002,Ballot Question C,,,Yes,2593,1238,1069,46,240
+Talbot,001-002,Ballot Question C,,,No,1098,569,384,17,128
+Talbot,001-002,Ballot Question D,,,Yes,2455,1144,1047,40,224
+Talbot,001-002,Ballot Question D,,,No,1329,695,458,28,148
+Talbot,001-003,Ballot Question 1,,,Yes,1402,731,468,43,160
+Talbot,001-003,Ballot Question 1,,,No,532,317,134,5,76
+Talbot,001-003,Ballot Question 2,,,Yes,1430,766,438,39,187
+Talbot,001-003,Ballot Question 2,,,No,599,324,202,13,60
+Talbot,001-003,Ballot Question A,,,Yes,854,437,277,23,117
+Talbot,001-003,Ballot Question A,,,No,1084,611,324,24,125
+Talbot,001-003,Ballot Question B,,,Yes,1429,775,461,34,159
+Talbot,001-003,Ballot Question B,,,No,489,273,125,14,77
+Talbot,001-003,Ballot Question C,,,Yes,1368,727,448,38,155
+Talbot,001-003,Ballot Question C,,,No,558,315,152,10,81
+Talbot,001-003,Ballot Question D,,,Yes,1186,628,396,32,130
+Talbot,001-003,Ballot Question D,,,No,785,431,226,18,110
+Talbot,001-005,Ballot Question 1,,,Yes,1501,766,550,34,151
+Talbot,001-005,Ballot Question 1,,,No,707,424,189,12,82
+Talbot,001-005,Ballot Question 2,,,Yes,1550,818,519,42,171
+Talbot,001-005,Ballot Question 2,,,No,769,419,280,5,65
+Talbot,001-005,Ballot Question A,,,Yes,889,443,335,25,86
+Talbot,001-005,Ballot Question A,,,No,1333,745,428,17,143
+Talbot,001-005,Ballot Question B,,,Yes,1500,784,532,29,155
+Talbot,001-005,Ballot Question B,,,No,676,401,189,15,71
+Talbot,001-005,Ballot Question C,,,Yes,1465,786,501,34,144
+Talbot,001-005,Ballot Question C,,,No,738,401,243,11,83
+Talbot,001-005,Ballot Question D,,,Yes,1288,678,455,31,124
+Talbot,001-005,Ballot Question D,,,No,969,526,322,14,107
+Talbot,002-001,Ballot Question 1,,,Yes,1161,365,578,29,189
+Talbot,002-001,Ballot Question 1,,,No,507,194,188,9,116
+Talbot,002-001,Ballot Question 2,,,Yes,1029,339,463,24,203
+Talbot,002-001,Ballot Question 2,,,No,710,236,342,15,117
+Talbot,002-001,Ballot Question A,,,Yes,733,239,377,21,96
+Talbot,002-001,Ballot Question A,,,No,944,323,395,17,209
+Talbot,002-001,Ballot Question B,,,Yes,1220,390,604,30,196
+Talbot,002-001,Ballot Question B,,,No,403,162,132,8,101
+Talbot,002-001,Ballot Question C,,,Yes,1168,378,547,33,210
+Talbot,002-001,Ballot Question C,,,No,495,185,209,6,95
+Talbot,002-001,Ballot Question D,,,Yes,1045,347,497,32,169
+Talbot,002-001,Ballot Question D,,,No,659,223,284,9,143
+Talbot,002-002,Ballot Question 1,,,Yes,295,96,131,13,55
+Talbot,002-002,Ballot Question 1,,,No,134,58,50,2,24
+Talbot,002-002,Ballot Question 2,,,Yes,277,97,116,8,56
+Talbot,002-002,Ballot Question 2,,,No,172,63,78,7,24
+Talbot,002-002,Ballot Question A,,,Yes,199,70,97,10,22
+Talbot,002-002,Ballot Question A,,,No,238,83,92,6,57
+Talbot,002-002,Ballot Question B,,,Yes,312,111,137,13,51
+Talbot,002-002,Ballot Question B,,,No,110,37,47,1,25
+Talbot,002-002,Ballot Question C,,,Yes,304,114,127,10,53
+Talbot,002-002,Ballot Question C,,,No,123,39,58,4,22
+Talbot,002-002,Ballot Question D,,,Yes,253,98,104,10,41
+Talbot,002-002,Ballot Question D,,,No,188,57,87,4,40
+Talbot,002-003,Ballot Question 1,,,Yes,561,222,261,10,68
+Talbot,002-003,Ballot Question 1,,,No,287,150,81,6,50
+Talbot,002-003,Ballot Question 2,,,Yes,569,253,223,10,83
+Talbot,002-003,Ballot Question 2,,,No,327,134,148,8,37
+Talbot,002-003,Ballot Question A,,,Yes,338,133,155,5,45
+Talbot,002-003,Ballot Question A,,,No,527,241,200,10,76
+Talbot,002-003,Ballot Question B,,,Yes,582,243,264,9,66
+Talbot,002-003,Ballot Question B,,,No,268,129,83,5,51
+Talbot,002-003,Ballot Question C,,,Yes,548,221,246,8,73
+Talbot,002-003,Ballot Question C,,,No,307,151,105,7,44
+Talbot,002-003,Ballot Question D,,,Yes,471,190,216,8,57
+Talbot,002-003,Ballot Question D,,,No,411,191,150,9,61
+Talbot,003-001,Ballot Question 1,,,Yes,1072,523,377,20,152
+Talbot,003-001,Ballot Question 1,,,No,511,273,157,4,77
+Talbot,003-001,Ballot Question 2,,,Yes,1092,543,376,18,155
+Talbot,003-001,Ballot Question 2,,,No,564,290,190,6,78
+Talbot,003-001,Ballot Question A,,,Yes,712,347,251,13,101
+Talbot,003-001,Ballot Question A,,,No,889,454,300,10,125
+Talbot,003-001,Ballot Question B,,,Yes,1078,528,395,15,140
+Talbot,003-001,Ballot Question B,,,No,491,265,140,7,79
+Talbot,003-001,Ballot Question C,,,Yes,1064,522,371,18,153
+Talbot,003-001,Ballot Question C,,,No,517,280,165,5,67
+Talbot,003-001,Ballot Question D,,,Yes,903,438,328,19,118
+Talbot,003-001,Ballot Question D,,,No,712,373,224,4,111
+Talbot,003-003,Ballot Question 1,,,Yes,550,221,278,11,40
+Talbot,003-003,Ballot Question 1,,,No,237,103,100,5,29
+Talbot,003-003,Ballot Question 2,,,Yes,447,193,204,8,42
+Talbot,003-003,Ballot Question 2,,,No,366,136,190,9,31
+Talbot,003-003,Ballot Question A,,,Yes,365,136,179,10,40
+Talbot,003-003,Ballot Question A,,,No,423,189,196,7,31
+Talbot,003-003,Ballot Question B,,,Yes,581,227,292,12,50
+Talbot,003-003,Ballot Question B,,,No,206,95,85,5,21
+Talbot,003-003,Ballot Question C,,,Yes,544,228,257,10,49
+Talbot,003-003,Ballot Question C,,,No,248,103,115,7,23
+Talbot,003-003,Ballot Question D,,,Yes,488,194,246,12,36
+Talbot,003-003,Ballot Question D,,,No,322,139,142,5,36
+Talbot,004-001,Ballot Question 1,,,Yes,1439,804,430,25,180
+Talbot,004-001,Ballot Question 1,,,No,856,542,221,11,82
+Talbot,004-001,Ballot Question 2,,,Yes,1625,938,445,29,213
+Talbot,004-001,Ballot Question 2,,,No,784,463,244,8,69
+Talbot,004-001,Ballot Question A,,,Yes,868,496,245,16,111
+Talbot,004-001,Ballot Question A,,,No,1451,852,424,19,156
+Talbot,004-001,Ballot Question B,,,Yes,1484,849,445,21,169
+Talbot,004-001,Ballot Question B,,,No,794,495,199,12,88
+Talbot,004-001,Ballot Question C,,,Yes,1484,860,436,17,171
+Talbot,004-001,Ballot Question C,,,No,811,494,210,16,91
+Talbot,004-001,Ballot Question D,,,Yes,1244,710,366,21,147
+Talbot,004-001,Ballot Question D,,,No,1101,665,300,14,122
+Talbot,005-001,Ballot Question 1,,,Yes,373,117,147,16,93
+Talbot,005-001,Ballot Question 1,,,No,182,55,71,1,55
+Talbot,005-001,Ballot Question 2,,,Yes,365,116,135,11,103
+Talbot,005-001,Ballot Question 2,,,No,229,66,104,6,53
+Talbot,005-001,Ballot Question A,,,Yes,239,72,103,6,58
+Talbot,005-001,Ballot Question A,,,No,329,101,128,11,89
+Talbot,005-001,Ballot Question B,,,Yes,377,112,170,14,81
+Talbot,005-001,Ballot Question B,,,No,175,55,50,3,67
+Talbot,005-001,Ballot Question C,,,Yes,370,115,148,13,94
+Talbot,005-001,Ballot Question C,,,No,189,56,77,4,52
+Talbot,005-001,Ballot Question D,,,Yes,333,97,149,9,78
+Talbot,005-001,Ballot Question D,,,No,246,82,84,8,72
+Talbot,005-002,Ballot Question 1,,,Yes,389,73,139,8,169
+Talbot,005-002,Ballot Question 1,,,No,173,21,47,3,102
+Talbot,005-002,Ballot Question 2,,,Yes,370,63,104,8,195
+Talbot,005-002,Ballot Question 2,,,No,218,33,89,5,91
+Talbot,005-002,Ballot Question A,,,Yes,237,46,95,4,92
+Talbot,005-002,Ballot Question A,,,No,335,46,97,8,184
+Talbot,005-002,Ballot Question B,,,Yes,356,67,138,6,145
+Talbot,005-002,Ballot Question B,,,No,207,24,51,4,128
+Talbot,005-002,Ballot Question C,,,Yes,363,72,131,7,153
+Talbot,005-002,Ballot Question C,,,No,208,23,58,5,122
+Talbot,005-002,Ballot Question D,,,Yes,306,58,120,8,120
+Talbot,005-002,Ballot Question D,,,No,278,38,70,5,165
