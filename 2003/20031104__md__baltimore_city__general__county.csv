@@ -1,0 +1,93 @@
+county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Baltimore City,Mayor,,REP,Elbert R. Henderson,24445,,22901,141,1403
+Baltimore City,Mayor,,DEM,Martin O'Malley,173030,,163958,1207,7865
+Baltimore City,Mayor,,DEM,Charles U. Smith,4,,4,0,0
+Baltimore City,Mayor,,DEM,Frank M. Conaway,926,,866,8,52
+Baltimore City,Mayor,,BOT,Other Write-Ins,772,,566,15,191
+Baltimore City,President of the City Council,,DEM,Sheila Dixon,155049,,146926,1163,6960
+Baltimore City,President of the City Council,,GRN,Joan L. Floyd,29743,,27724,163,1856
+Baltimore City,President of the City Council,,BOT,Other Write-Ins,639,,460,12,167
+Baltimore City,Comptroller,,DEM,Joan M. Pratt,165778,,156823,1230,7725
+Baltimore City,Comptroller,,BOT,Other Write-Ins,1144,,789,21,334
+Baltimore City,Member of the City Council,1,REP,Roberto L. Marsili,2673,,2513,23,137
+Baltimore City,Member of the City Council,1,DEM,James B. Kraft,8285,,7835,50,400
+Baltimore City,Member of the City Council,1,GRN,Matt Clark,1882,,1762,15,105
+Baltimore City,Member of the City Council,1,BOT,Other Write-Ins,11,,11,0,0
+Baltimore City,Member of the City Council,2,REP,Will Bauer,1277,,1193,6,78
+Baltimore City,Member of the City Council,2,DEM,"Nicholas C. D'Adamo, Jr.",10482,,10043,95,344
+Baltimore City,Member of the City Council,2,LIB,Lorenzo Gaztanaga,525,,473,7,45
+Baltimore City,Member of the City Council,2,BOT,Other Write-Ins,25,,21,0,4
+Baltimore City,Member of the City Council,3,REP,Carlos M. Torres,2320,,2180,11,129
+Baltimore City,Member of the City Council,3,DEM,Robert W. Curran,11252,,10726,72,454
+Baltimore City,Member of the City Council,3,GRN,Bill Barry,1707,,1608,5,94
+Baltimore City,Member of the City Council,3,BOT,Other Write-Ins,27,,19,0,8
+Baltimore City,Member of the City Council,4,REP,Armand F. Girard,1419,,1297,4,118
+Baltimore City,Member of the City Council,4,DEM,"Kenneth N. Harris, Sr.",12223,,11602,89,532
+Baltimore City,Member of the City Council,4,GRN,David G. S. Greene,1601,,1510,9,82
+Baltimore City,Member of the City Council,4,BOT,Other Write-Ins,11,,8,0,3
+Baltimore City,Member of the City Council,5,REP,Elliott Cahan,1741,,1557,9,175
+Baltimore City,Member of the City Council,5,DEM,Rochelle Rikki Spector,13484,,12478,55,951
+Baltimore City,Member of the City Council,5,GRN,Terrence T. Fitzgerald,2649,,2477,11,161
+Baltimore City,Member of the City Council,5,BOT,Other Write-Ins,25,,19,0,6
+Baltimore City,Member of the City Council,6,REP,Melvin A. Bilal,3257,,3083,13,161
+Baltimore City,Member of the City Council,6,DEM,Stephanie Rawlings-Blake,11325,,10616,74,635
+Baltimore City,Member of the City Council,6,BOT,Other Write-Ins,31,,21,0,10
+Baltimore City,Member of the City Council,7,REP,Owen B. Hanratty,1151,,1084,11,56
+Baltimore City,Member of the City Council,7,DEM,Belinda K. Conaway,11388,,10914,73,401
+Baltimore City,Member of the City Council,7,BOT,Other Write-Ins,41,,37,0,4
+Baltimore City,Member of the City Council,8,DEM,Helen L. Holton,8930,,8453,78,399
+Baltimore City,Member of the City Council,8,IND,"Jacquiline ""Jackie"" Johnson",5613,,5362,39,212
+Baltimore City,Member of the City Council,8,BOT,Other Write-Ins,20,,13,2,5
+Baltimore City,Member of the City Council,9,DEM,Agnes Welch,9148,,8694,88,366
+Baltimore City,Member of the City Council,9,BOT,Other Write-Ins,56,,44,1,11
+Baltimore City,Member of the City Council,10,REP,"Joe Collins, Jr.",3598,,3434,20,144
+Baltimore City,Member of the City Council,10,DEM,Edward L. Reisinger,8474,,8079,63,332
+Baltimore City,Member of the City Council,10,BOT,Other Write-Ins,33,,28,0,5
+Baltimore City,Member of the City Council,11,REP,James Carlos Quigley,1416,,1283,16,117
+Baltimore City,Member of the City Council,11,DEM,"Keiffer J. Mitchell, Jr.",12450,,11646,111,693
+Baltimore City,Member of the City Council,11,BOT,Other Write-Ins,49,,33,2,14
+Baltimore City,Member of the City Council,12,REP,Dale Warren Hargrave,475,,418,3,54
+Baltimore City,Member of the City Council,12,DEM,"Bernard C. ""Jack"" Young",8313,,7905,62,346
+Baltimore City,Member of the City Council,12,GRN,Paul H. Dibos,743,,698,6,39
+Baltimore City,Member of the City Council,12,BOT,Other Write-Ins,17,,9,2,6
+Baltimore City,Member of the City Council,13,REP,Joe DiMatteo,794,,740,5,49
+Baltimore City,Member of the City Council,13,DEM,Paula Johnson Branch,8107,,7780,83,244
+Baltimore City,Member of the City Council,13,GRN,Glenn Lowell Ross,1243,,1188,24,31
+Baltimore City,Member of the City Council,13,BOT,Other Write-Ins,16,,14,0,2
+Baltimore City,Member of the City Council,14,DEM,Mary Pat Clarke,13000,,12080,85,835
+Baltimore City,Member of the City Council,14,GRN,Myles B. Hoenig,1643,,1508,11,124
+Baltimore City,Member of the City Council,14,BOT,Other Write-Ins,12,,8,0,4
+Baltimore City,Ballot Question A,,,Yes,111598,,6050,911,104637
+Baltimore City,Ballot Question A,,,No,39047,,1965,206,36876
+Baltimore City,Ballot Question B,,,Yes,113004,,6087,879,106038
+Baltimore City,Ballot Question B,,,No,35142,,1768,218,33156
+Baltimore City,Ballot Question C,,,Yes,120633,,6469,921,113243
+Baltimore City,Ballot Question C,,,No,26907,,1383,163,25361
+Baltimore City,Ballot Question D,,,Yes,113069,,5885,830,106354
+Baltimore City,Ballot Question D,,,No,27858,,1408,210,26240
+Baltimore City,Ballot Question E,,,Yes,70186,,3285,567,66334
+Baltimore City,Ballot Question E,,,No,81552,,5036,538,75978
+Baltimore City,Ballot Question F,,,Yes,131578,,7509,1102,122967
+Baltimore City,Ballot Question F,,,No,19324,,1187,96,18041
+Baltimore City,Ballot Question G,,,Yes,134393,,6486,983,126924
+Baltimore City,Ballot Question G,,,No,31800,,1829,176,29795
+Baltimore City,Ballot Question H,,,Yes,124341,,5987,881,117473
+Baltimore City,Ballot Question H,,,No,37147,,2196,240,34711
+Baltimore City,Ballot Question I,,,Yes,122890,,5876,863,116151
+Baltimore City,Ballot Question I,,,No,36593,,2233,254,34106
+Baltimore City,Ballot Question J,,,Yes,146388,,7383,1072,137933
+Baltimore City,Ballot Question J,,,No,20550,,1196,95,19259
+Baltimore City,Ballot Question K,,,Yes,149821,,7969,1103,140749
+Baltimore City,Ballot Question K,,,No,16299,,875,99,15325
+Baltimore City,Ballot Question L,,,Yes,121199,,6184,828,114187
+Baltimore City,Ballot Question L,,,No,45381,,2288,330,42763
+Baltimore City,Ballot Question M,,,Yes,153113,,7891,1135,144087
+Baltimore City,Ballot Question M,,,No,18819,,960,76,17783
+Baltimore City,Ballot Question N,,,Yes,113202,,5924,720,106558
+Baltimore City,Ballot Question N,,,No,48810,,2474,418,45918
+Baltimore City,Ballot Question O,,,Yes,122824,,6483,859,115482
+Baltimore City,Ballot Question O,,,No,40907,,2020,295,38592
+Baltimore City,Ballot Question P,,,Yes,123683,,6400,820,116463
+Baltimore City,Ballot Question P,,,No,42483,,2125,330,40028
+Baltimore City,Ballot Question Q,,,Yes,125226,,6482,838,117906
+Baltimore City,Ballot Question Q,,,No,40432,,2025,306,38101

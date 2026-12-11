@@ -1,0 +1,101 @@
+county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Baltimore City,Mayor,,DEM,A. Robert Kaufman,667,,645,,22
+Baltimore City,Mayor,,DEM,Andrey Bundley,28551,,28186,,365
+Baltimore City,Mayor,,DEM,Charles U. Smith,288,,266,,22
+Baltimore City,Mayor,,DEM,Martin O'Malley,59569,,58178,,1391
+Baltimore City,Mayor,,DEM,Marvin Ray Jones,348,,337,,11
+Baltimore City,President of the City Council,,DEM,Carl Stokes,13175,,12905,,270
+Baltimore City,President of the City Council,,DEM,Catherine Pugh,26409,,26003,,406
+Baltimore City,President of the City Council,,DEM,"James Hugh Jones, II",770,,750,,20
+Baltimore City,President of the City Council,,DEM,Sheila Dixon,47736,,46640,,1096
+Baltimore City,Comptroller,,DEM,Joan M. Pratt,71191,,69721,,1470
+Baltimore City,Member of the City Council,1,DEM,Baltimore Bob Murray,228,,220,,8
+Baltimore City,Member of the City Council,1,DEM,Barry Glassman,284,,276,,8
+Baltimore City,Member of the City Council,1,DEM,Benjamin A. Neil,1470,,1434,,36
+Baltimore City,Member of the City Council,1,DEM,Angelo Solera,482,,472,,10
+Baltimore City,Member of the City Council,1,DEM,Art McGreevy,591,,581,,10
+Baltimore City,Member of the City Council,1,DEM,Nicholle O'Malley,218,,212,,6
+Baltimore City,Member of the City Council,1,DEM,James B. Kraft,1717,,1690,,27
+Baltimore City,Member of the City Council,2,DEM,Florentina Pantalunan,52,,50,,2
+Baltimore City,Member of the City Council,2,DEM,David A. Lessner,32,,32,,0
+Baltimore City,Member of the City Council,2,DEM,Lois Garey,800,,791,,9
+Baltimore City,Member of the City Council,2,DEM,"Nicholas C. D'Adamo, Jr.",2629,,2587,,42
+Baltimore City,Member of the City Council,2,DEM,"Phillip A. Brown, Jr.",198,,191,,7
+Baltimore City,Member of the City Council,2,DEM,Austin O. Oparanma,10,,10,,0
+Baltimore City,Member of the City Council,2,DEM,Cheryl D. Glenn,1562,,1549,,13
+Baltimore City,Member of the City Council,3,DEM,Beatrice M. Brown,1062,,1030,,32
+Baltimore City,Member of the City Council,3,DEM,Robert W. Curran,3770,,3701,,69
+Baltimore City,Member of the City Council,3,DEM,Michael L. Hamilton,569,,552,,17
+Baltimore City,Member of the City Council,3,DEM,James Butler,1038,,1028,,10
+Baltimore City,Member of the City Council,4,DEM,"Kenneth N. Harris, Sr.",3880,,3807,,73
+Baltimore City,Member of the City Council,4,DEM,Monica L. Gaines,496,,489,,7
+Baltimore City,Member of the City Council,4,DEM,"V. Lee Brady, Jr.",351,,339,,12
+Baltimore City,Member of the City Council,4,DEM,William 'Bill' Goodin,542,,539,,3
+Baltimore City,Member of the City Council,4,DEM,Bill Henry,1794,,1754,,40
+Baltimore City,Member of the City Council,5,DEM,Rochelle Rikki Spector,6227,,6065,,162
+Baltimore City,Member of the City Council,5,DEM,Leonard J. Kerpelman,1364,,1329,,35
+Baltimore City,Member of the City Council,6,DEM,Kevin L. Williams,135,,132,,3
+Baltimore City,Member of the City Council,6,DEM,Kelley C. Brohawn,245,,243,,2
+Baltimore City,Member of the City Council,6,DEM,Seth A. Rosenberg,496,,487,,9
+Baltimore City,Member of the City Council,6,DEM,Vincent 'Rick' Fullard,255,,251,,4
+Baltimore City,Member of the City Council,6,DEM,Stephanie Rawlings-Blake,3772,,3679,,93
+Baltimore City,Member of the City Council,6,DEM,Charese Williams,2798,,2765,,33
+Baltimore City,Member of the City Council,7,DEM,Belinda K. Conaway,2567,,2516,,51
+Baltimore City,Member of the City Council,7,DEM,Timothy Mercer,353,,353,,0
+Baltimore City,Member of the City Council,7,DEM,Shawn Z. Tarrant,2490,,2463,,27
+Baltimore City,Member of the City Council,7,DEM,John Burke,919,,912,,7
+Baltimore City,Member of the City Council,7,DEM,John Holmes,125,,122,,3
+Baltimore City,Member of the City Council,8,DEM,Helen L. Holton,2402,,2344,,58
+Baltimore City,Member of the City Council,8,DEM,David Maurice Smallwood,1786,,1769,,17
+Baltimore City,Member of the City Council,8,DEM,Melva Cole-Fleet,38,,35,,3
+Baltimore City,Member of the City Council,8,DEM,W. Keith Matthews,44,,40,,4
+Baltimore City,Member of the City Council,8,DEM,Patrick J. Burns,771,,746,,25
+Baltimore City,Member of the City Council,8,DEM,Melvin L. Stukes,1860,,1804,,56
+Baltimore City,Member of the City Council,8,DEM,Beatrice Hawkins,161,,156,,5
+Baltimore City,Member of the City Council,9,DEM,Cortly 'C.D.' Witherspoon,130,,128,,2
+Baltimore City,Member of the City Council,9,DEM,Wendy Foy,2250,,2234,,16
+Baltimore City,Member of the City Council,9,DEM,Agnes Welch,2845,,2767,,78
+Baltimore City,Member of the City Council,9,DEM,Ernest M. King,129,,127,,2
+Baltimore City,Member of the City Council,10,DEM,Edward L. Reisinger,1912,,1873,,39
+Baltimore City,Member of the City Council,10,DEM,Mark A. Muhammad,180,,177,,3
+Baltimore City,Member of the City Council,10,DEM,Nicole Pastore-Klein,1788,,1764,,24
+Baltimore City,Member of the City Council,10,DEM,Charlie Metz,1044,,1037,,7
+Baltimore City,Member of the City Council,11,DEM,Bill Marker,275,,271,,4
+Baltimore City,Member of the City Council,11,DEM,Eric Easton,427,,420,,7
+Baltimore City,Member of the City Council,11,DEM,Robert Siewierski,80,,73,,7
+Baltimore City,Member of the City Council,11,DEM,James Feld,50,,48,,2
+Baltimore City,Member of the City Council,11,DEM,Michael Seipp,1628,,1583,,45
+Baltimore City,Member of the City Council,11,DEM,"Keiffer J. Mitchell, Jr.",3732,,3650,,82
+Baltimore City,Member of the City Council,12,DEM,Frank William Richardson,175,,169,,6
+Baltimore City,Member of the City Council,12,DEM,Ertha Harris,170,,168,,2
+Baltimore City,Member of the City Council,12,DEM,Leon Cliff Purnell,243,,236,,7
+Baltimore City,Member of the City Council,12,DEM,Pamela V. Carter,1228,,1181,,47
+Baltimore City,Member of the City Council,12,DEM,Annie Chambers,176,,170,,6
+Baltimore City,Member of the City Council,12,DEM,Bernard C. 'Jack' Young,2723,,2657,,66
+Baltimore City,Member of the City Council,13,DEM,Constance Maddox,158,,157,,1
+Baltimore City,Member of the City Council,13,DEM,Mel Freeman,1291,,1280,,11
+Baltimore City,Member of the City Council,13,DEM,Paula Johnson Branch,2840,,2782,,58
+Baltimore City,Member of the City Council,13,DEM,Kevin Parson,396,,393,,3
+Baltimore City,Member of the City Council,13,DEM,Emmett Guyton,600,,592,,8
+Baltimore City,Member of the City Council,14,DEM,Grenville B. Whitman,78,,73,,5
+Baltimore City,Member of the City Council,14,DEM,Elizabeth Smith,284,,282,,2
+Baltimore City,Member of the City Council,14,DEM,Kelly N. Fox,824,,818,,6
+Baltimore City,Member of the City Council,14,DEM,Mary Pat Clarke,5618,,5453,,165
+Baltimore City,Mayor,,REP,Elbert R. Henderson,2504,,2267,,237
+Baltimore City,Member of the City Council,1,REP,Brandon S. Katz,145,,136,,9
+Baltimore City,Member of the City Council,1,REP,Roberto L. Marsili,152,,140,,12
+Baltimore City,Member of the City Council,2,REP,Will Bauer,184,,167,,17
+Baltimore City,Member of the City Council,3,REP,Carlos M. Torres,176,,156,,20
+Baltimore City,Member of the City Council,3,REP,Lorraine B. Pontillo,133,,121,,12
+Baltimore City,Member of the City Council,4,REP,Armand F. Girard,59,,51,,8
+Baltimore City,Member of the City Council,4,REP,Bruce W. Fleming,125,,118,,7
+Baltimore City,Member of the City Council,5,REP,Elliott Cahan,193,,178,,15
+Baltimore City,Member of the City Council,6,REP,Melvin A. Bilal,160,,142,,18
+Baltimore City,Member of the City Council,7,REP,Carlton 'Yummy' Dotson,82,,73,,9
+Baltimore City,Member of the City Council,7,REP,Owen B. Hanratty,85,,84,,1
+Baltimore City,Member of the City Council,7,REP,Almaajid Muhammad El,33,,30,,3
+Baltimore City,Member of the City Council,10,REP,Duane Shelton,121,,113,,8
+Baltimore City,Member of the City Council,10,REP,"Joe Collins, Jr.",214,,204,,10
+Baltimore City,Member of the City Council,11,REP,James Quigley,165,,149,,16
+Baltimore City,Member of the City Council,12,REP,Dale Warren Hargrave,107,,82,,25
+Baltimore City,Member of the City Council,13,REP,Joe DiMatteo,96,,79,,17
