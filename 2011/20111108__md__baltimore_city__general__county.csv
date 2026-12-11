@@ -1,0 +1,60 @@
+county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Baltimore City,Mayor,,DEM,Stephanie Rawlings-Blake,40125,,33881,1620,465
+Baltimore City,Mayor,,REP,"Alfred V. Griffin, III",6108,,5377,217,59
+Baltimore City,Mayor,,REP,Armand F. Girard,13,,12,0,0
+Baltimore City,Mayor,,REP,Steven H. Smith,74,,61,1,0
+Baltimore City,Mayor,,BOT,Other Write-Ins,1183,,1028,52,21
+Baltimore City,President City Council,,DEM,Bernard C. Jack Young,38708,,32614,1585,468
+Baltimore City,President City Council,,REP,David Anthony Wiggins,4967,,4336,208,50
+Baltimore City,President City Council,,LIB,Lorenzo Gaztanaga,2480,,2185,72,19
+Baltimore City,President City Council,,DEM,Charles U. Smith,24,,15,3,3
+Baltimore City,President City Council,,BOT,Other Write-Ins,646,,571,18,9
+Baltimore City,Comptroller,,DEM,Joan M. Pratt,41571,,35129,1697,500
+Baltimore City,Comptroller,,BOT,Other Write-Ins,610,,519,27,6
+Baltimore City,Member City Council,001,DEM,James B. Kraft,2036,,1716,49,10
+Baltimore City,Member City Council,001,BOT,Other Write-Ins,126,,106,2,0
+Baltimore City,Member City Council,002,DEM,Brandon M. Scott,2334,,1944,83,14
+Baltimore City,Member City Council,002,REP,Shereese Maynard-Tucker,260,,222,13,0
+Baltimore City,Member City Council,002,BOT,Other Write-Ins,19,,13,1,0
+Baltimore City,Member City Council,003,DEM,Robert W. Curran,2738,,2272,108,10
+Baltimore City,Member City Council,003,REP,Gary M. Collins,455,,404,20,0
+Baltimore City,Member City Council,003,GRN,Bill Barry,634,,581,9,3
+Baltimore City,Member City Council,003,BOT,Other Write-Ins,24,,16,3,0
+Baltimore City,Member City Council,004,DEM,Bill Henry,3641,,2919,124,19
+Baltimore City,Member City Council,004,REP,Ebony R. Edwards,377,,309,22,1
+Baltimore City,Member City Council,004,BOT,Other Write-Ins,32,,28,2,1
+Baltimore City,Member City Council,005,DEM,Rochelle Rikki Spector,3478,,2731,186,20
+Baltimore City,Member City Council,005,REP,Ari Winokur,512,,434,26,1
+Baltimore City,Member City Council,005,BOT,Other Write-Ins,66,,51,4,1
+Baltimore City,Member City Council,006,DEM,Sharon Green Middleton,3655,,3102,153,20
+Baltimore City,Member City Council,006,BOT,Other Write-Ins,73,,64,2,0
+Baltimore City,Member City Council,007,DEM,Nick Mosby,3075,,2720,109,30
+Baltimore City,Member City Council,007,REP,Michael John Bradley,188,,167,11,1
+Baltimore City,Member City Council,007,DEM,Belinda K. Conaway,761,,573,135,15
+Baltimore City,Member City Council,007,BOT,Other Write-Ins,15,,14,0,0
+Baltimore City,Member City Council,008,DEM,Helen Holton,3484,,2696,172,14
+Baltimore City,Member City Council,008,REP,Dennis Betzel,424,,347,13,1
+Baltimore City,Member City Council,008,BOT,Other Write-Ins,55,,37,3,0
+Baltimore City,Member City Council,009,DEM,William Pete Welch,2467,,2156,109,31
+Baltimore City,Member City Council,009,DEM,Quianna M. Cooke,67,,64,2,1
+Baltimore City,Member City Council,009,DEM,Michael Eugene Johnson,199,,182,1,2
+Baltimore City,Member City Council,009,BOT,Other Write-Ins,84,,73,7,1
+Baltimore City,Member City Council,010,DEM,Edward L. Reisinger,1521,,1402,52,21
+Baltimore City,Member City Council,010,DEM,Erica S. White,18,,16,0,0
+Baltimore City,Member City Council,010,IND,Adam Van Bavel,190,,172,4,4
+Baltimore City,Member City Council,010,BOT,Other Write-Ins,27,,27,0,0
+Baltimore City,Member City Council,011,DEM,William Cole,2537,,2310,105,27
+Baltimore City,Member City Council,011,REP,Duane Shelton,634,,592,19,6
+Baltimore City,Member City Council,011,LIB,Doug McNeil,153,,141,9,1
+Baltimore City,Member City Council,011,BOT,Other Write-Ins,37,,25,6,0
+Baltimore City,Member City Council,012,DEM,Carl Stokes,2436,,2220,81,32
+Baltimore City,Member City Council,012,REP,"Kent Boles, Jr.",253,,242,3,4
+Baltimore City,Member City Council,012,LIB,Scott James Spencer,98,,91,4,0
+Baltimore City,Member City Council,012,BOT,Other Write-Ins,68,,63,2,2
+Baltimore City,Member City Council,013,DEM,Warren Maurice Branch,1741,,1572,34,16
+Baltimore City,Member City Council,013,LIB,Ronald M. Owens-Bey,166,,141,4,2
+Baltimore City,Member City Council,013,DEM,Shannon Sneed,1489,,1355,13,12
+Baltimore City,Member City Council,013,BOT,Other Write-Ins,27,,26,1,0
+Baltimore City,Member City Council,014,DEM,Mary Pat Clarke,3636,,3080,190,20
+Baltimore City,Member City Council,014,GRN,Douglas Armstrong,417,,380,20,4
+Baltimore City,Member City Council,014,BOT,Other Write-Ins,22,,18,1,0

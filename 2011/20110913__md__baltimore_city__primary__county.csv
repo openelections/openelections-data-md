@@ -1,0 +1,82 @@
+county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Baltimore City,Mayor,,DEM,Frank M. Conaway,2095,,1738,89,76
+Baltimore City,Mayor,,DEM,"Joseph T. Jody Landers, III",5089,,4521,131,45
+Baltimore City,Mayor,,DEM,Catherine E. Pugh,18797,,16298,248,462
+Baltimore City,Mayor,,DEM,Stephanie Rawlings-Blake,38829,,32978,1020,598
+Baltimore City,Mayor,,DEM,Otis Rolley,9415,,8186,128,178
+Baltimore City,Mayor,,DEM,Wilton Wilson,235,,194,15,2
+Baltimore City,President City Council,,DEM,"Leon Winthly Hector, Sr.",3353,,2919,90,69
+Baltimore City,President City Council,,DEM,Tom Kiefaber,5691,,4936,181,77
+Baltimore City,President City Council,,DEM,Charles U. Smith,4501,,3902,98,118
+Baltimore City,President City Council,,DEM,Renold B. Smith,3207,,2685,55,65
+Baltimore City,President City Council,,DEM,Bernard C. Jack Young,49863,,42501,1020,910
+Baltimore City,Comptroller,,DEM,Joan M. Pratt,56799,,48249,1348,1086
+Baltimore City,Member City Council,001,DEM,Jason Kahler,320,,279,4,4
+Baltimore City,Member City Council,001,DEM,James B. Kraft,2357,,1968,38,22
+Baltimore City,Member City Council,001,DEM,Helene J. Luce,849,,672,26,6
+Baltimore City,Member City Council,002,DEM,Sharita M. Daniels Obiora,318,,268,7,2
+Baltimore City,Member City Council,002,DEM,Cynthia A. Gross,303,,254,8,5
+Baltimore City,Member City Council,002,DEM,Emmett Guyton,705,,593,11,10
+Baltimore City,Member City Council,002,DEM,Anthony Hamilton,440,,401,5,4
+Baltimore City,Member City Council,002,DEM,Brandon M. Scott,2361,,2090,32,14
+Baltimore City,Member City Council,002,DEM,Jamaal D. Simpson,122,,99,8,1
+Baltimore City,Member City Council,003,DEM,Jerome A. Bivens,506,,435,9,7
+Baltimore City,Member City Council,003,DEM,Robert W. Curran,3598,,3073,81,18
+Baltimore City,Member City Council,003,DEM,"George M. Vanhook, Sr.",1374,,1221,16,12
+Baltimore City,Member City Council,004,DEM,Scherod Barnes,2620,,2107,57,26
+Baltimore City,Member City Council,004,DEM,Bill Henry,3794,,3147,67,23
+Baltimore City,Member City Council,005,DEM,Scott M. Carberry,444,,378,13,5
+Baltimore City,Member City Council,005,DEM,"Luke Durant, Jr.",378,,321,5,3
+Baltimore City,Member City Council,005,DEM,Curtis Jones,1000,,806,16,7
+Baltimore City,Member City Council,005,DEM,Derrick Lennon,665,,492,13,5
+Baltimore City,Member City Council,005,DEM,Rochelle Rikki Spector,3435,,2752,137,13
+Baltimore City,Member City Council,006,DEM,Mark E. Hughes,1258,,1104,27,17
+Baltimore City,Member City Council,006,DEM,Sharon Green Middleton,3652,,3043,91,43
+Baltimore City,Member City Council,006,DEM,Rhonda Wimbish,914,,812,15,13
+Baltimore City,Member City Council,007,DEM,"Henry W. Brim, Jr.",141,,126,4,3
+Baltimore City,Member City Council,007,DEM,Belinda K. Conaway,2218,,1933,65,41
+Baltimore City,Member City Council,007,DEM,Allen Hicks,286,,252,5,6
+Baltimore City,Member City Council,007,DEM,Timothy Mercer,139,,119,3,10
+Baltimore City,Member City Council,007,DEM,Nick Mosby,2871,,2638,24,51
+Baltimore City,Member City Council,008,DEM,Haki Shakur Ammi,148,,114,5,1
+Baltimore City,Member City Council,008,DEM,Helen Holton,3401,,2565,112,35
+Baltimore City,Member City Council,008,DEM,Dayvon Love,535,,476,9,12
+Baltimore City,Member City Council,008,DEM,David Maurice Smallwood,2461,,2075,46,26
+Baltimore City,Member City Council,009,DEM,Janet Bailey,223,,194,9,6
+Baltimore City,Member City Council,009,DEM,Abigail Breiseth,676,,626,5,10
+Baltimore City,Member City Council,009,DEM,John T. Bullock,569,,516,6,11
+Baltimore City,Member City Council,009,DEM,Quianna M. Cooke,424,,379,15,8
+Baltimore City,Member City Council,009,DEM,Derwin Hannah,75,,69,3,2
+Baltimore City,Member City Council,009,DEM,Michael Eugene Johnson,489,,413,8,11
+Baltimore City,Member City Council,009,DEM,Waymon E. LeFall,102,,86,1,3
+Baltimore City,Member City Council,009,DEM,Chris Taylor,648,,593,8,14
+Baltimore City,Member City Council,009,DEM,William Pete Welch,1721,,1528,32,34
+Baltimore City,Member City Council,010,DEM,Bill Marker,706,,671,6,8
+Baltimore City,Member City Council,010,DEM,Edward L. Reisinger,1540,,1449,24,32
+Baltimore City,Member City Council,010,DEM,Erica S. White,298,,274,3,10
+Baltimore City,Member City Council,011,DEM,William Cole,3454,,3164,90,46
+Baltimore City,Member City Council,012,DEM,Devon Brown,583,,551,11,10
+Baltimore City,Member City Council,012,DEM,Jason Curtis,388,,350,10,9
+Baltimore City,Member City Council,012,DEM,Ertha Harris,67,,59,0,3
+Baltimore City,Member City Council,012,DEM,Jermaine Jones,143,,123,6,4
+Baltimore City,Member City Council,012,DEM,Odette Ramos,1085,,977,16,18
+Baltimore City,Member City Council,012,DEM,Frank W. Richardson,135,,123,1,6
+Baltimore City,Member City Council,012,DEM,Carl Stokes,2378,,2169,55,65
+Baltimore City,Member City Council,013,DEM,Kimberly M. Armstrong,302,,272,1,8
+Baltimore City,Member City Council,013,DEM,Warren Maurice Branch,1776,,1603,22,41
+Baltimore City,Member City Council,013,DEM,Antonio Tony Glover,693,,624,5,18
+Baltimore City,Member City Council,013,DEM,"Gamaliel Harris, Jr.",69,,63,1,0
+Baltimore City,Member City Council,013,DEM,Shannon Sneed,1733,,1573,7,28
+Baltimore City,Member City Council,014,DEM,Mary Pat Clarke,5335,,4587,193,51
+Baltimore City,Mayor,,REP,"Alfred V. Griffin, III",908,,751,29,39
+Baltimore City,Mayor,,REP,Vicki Ann Harding,882,,721,36,33
+Baltimore City,President City Council,,REP,Armand F. Girard,632,,509,26,35
+Baltimore City,President City Council,,REP,David Anthony Wiggins,1144,,956,40,36
+Baltimore City,Member City Council,002,REP,Shereese Maynard-Tucker,118,,96,7,4
+Baltimore City,Member City Council,003,REP,Gary M. Collins,185,,149,6,5
+Baltimore City,Member City Council,004,REP,Ebony R. Edwards,95,,75,5,3
+Baltimore City,Member City Council,005,REP,Ari Winokur,178,,139,4,4
+Baltimore City,Member City Council,007,REP,Michael John Bradley,86,,77,0,5
+Baltimore City,Member City Council,008,REP,Dennis Betzel,71,,55,0,4
+Baltimore City,Member City Council,011,REP,Duane Shelton,143,,129,1,7
+Baltimore City,Member City Council,012,REP,"Kent Boles, Jr.",65,,56,0,5
