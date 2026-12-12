@@ -102,10 +102,13 @@ def parse_dump(fn):
                           r" (Candidate\(s\)|Votes)$", header)
             if m:
                 party = PARTY_MAP[m.group(1)]
-            # candidate row
+            # candidate row; skip any continuation label rows (empty first cell, used by the
+            # 1996 equivalent format between candidate and county rows)
             i += 1
             cands = [clean(c) for c in rows[i][1:]]
             i += 1
+            while i < len(rows) and rows[i] and clean(rows[i][0]) == "" and any(clean(c) for c in rows[i][1:]):
+                i += 1
             while i < len(rows) and rows[i] and clean(rows[i][0]):
                 county = COUNTY_MAP[clean(rows[i][0])]
                 for cand, votes in zip(cands, rows[i][1:]):
